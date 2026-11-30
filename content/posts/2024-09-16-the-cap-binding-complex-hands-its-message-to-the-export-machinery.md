@@ -6,7 +6,7 @@ categories: [science]
 description: "A cryo-electron microscopy structure of the nuclear cap-binding complex bound to ALYREF shows the RNA recognition motif contacting both subunits, which is the handover that links a capped messenger RNA to the export machinery."
 ---
 
-Messenger RNA acquires a 7-methylguanosine cap at its 5′ end as soon as it emerges from RNA polymerase II, and the cap is then read by a heterodimer, the nuclear cap-binding complex. That complex accompanies the transcript through splicing and polyadenylation, and it is also the point at which export begins. The cap is added co-transcriptionally, so the complex is present while the transcript is still being made, and its cargo is a molecule in flux.
+Messenger RNA acquires a 7-methylguanosine cap at its \(5^{\prime}\) end as soon as it emerges from RNA polymerase II, and the cap is then read by a heterodimer, the nuclear cap-binding complex. That complex accompanies the transcript through splicing and polyadenylation, and it is also the point at which export begins. The cap is added co-transcriptionally, so the complex is present while the transcript is still being made, and its cargo is a molecule in flux.
 
 A paper in *eLife* on 16 September 2024 reports the first structure of the complex bound to an export factor. The factor is ALYREF, which connects the cap to the TREX complex and thereby to the nuclear pore, and the structure was obtained by cryo-electron microscopy. Cryo-electron microscopy suits the problem because the complex is large enough to resolve and flexible enough that crystallography has been difficult.
 

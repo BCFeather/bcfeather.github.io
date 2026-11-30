@@ -192,6 +192,8 @@ Within TeX, single Latin and Greek letters are italic variables and are written 
 
 Chemical species follow the same split, with the element symbols upright and the charge carried in the superscript: `\(\mathrm{Fe}^{2+}\)`, `\(\mathrm{Fe}(\mathrm{OH})_{3}\)`. The Unicode superscript and subscript characters stay out of the source, because the text faces carry no glyph for most of them and TeX is the only rendering the site guarantees.
 
+Primes are written as a command inside TeX, never as a bare apostrophe: the 5′ end of an mRNA is `\(5^{\prime}\)`. KaTeX accepts `'` and raises it as a prime, but the straight-quote pass in the browser runs over the prose before the formula is typeset, turns the apostrophe into a right quotation mark, and leaves KaTeX a character that no longer means prime. The command form carries no apostrophe, so it survives either order.
+
 * *Variable, bare italic*: `\(a_\mu\)`
 * *Upright formula name*: `\(\mathrm{PI}(3,4)P_2\)`
 * *Scientific notation*: `\(1.16\times10^{-11}\)`
