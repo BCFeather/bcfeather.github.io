@@ -1,0 +1,19 @@
+---
+slug: "buffett-dies-74-days-after-handing-over-the-chair"
+title: "Buffett dies at 96, 74 days after handing over the chair"
+date: "2026-12-02T09:10:00+08:00"
+categories: [business]
+description: "Berkshire's chairman emeritus died at 96 with the chief executive's job and the board chair already filled, leaving a founder's stake promised to charity and a cash pile waiting on his successor."
+---
+
+Berkshire Hathaway announced late on 1 December that Warren Buffett, its chairman emeritus, had died that day at 96. The release keeps to a single adverb, 'peacefully', and to an arrangement the company had already published: Greg Abel has run Berkshire since 1 January, Howard Buffett has held the board chair since 18 September, and the founder's own title had been honorary since then. In the tribute attached to the same release, Abel opens with the claim that will be argued over for as long as the shares trade: 'History will record Warren as the greatest investor of all time.'
+
+Seventy-four days separate the transfer of the chair from the death, and that interval explains the price. Class B shares closed at $573.72, 40 cents lower, with the announcement arriving after the bell; the after-hours quote fell about 1 per cent and then thinned out. At roughly $1.2 trillion of market value, or 1.6 times the $761 billion of shareholders' equity reported for September, the company lost the man who turned a failing New England textile mill into it, and the tape treated the news as an adjustment.
+
+The letter Abel wrote is a document about teaching. Buffett called Munger the architect of the modern company and himself the general contractor, and when asked once how he wished to be remembered he chose the word he had used for his own father, teacher. Abel's account of 27 years beside him turns on questions before answers: the Saturday in 1999 when Buffett asked what could threaten MidAmerican's returns rather than what those returns might be, and the energy crisis a year later when he wanted to know whether the utility was earning a windfall or running a business. His Thanksgiving note put the same idea in one line, that kindness 'compounds, and at a better rate than anything Charlie and I ever bought'.
+
+What he leaves is a machine that no longer needs him at the controls. Operating earnings came to $12.7 billion in the third quarter against $13.5 billion a year earlier, with insurance underwriting down 43 per cent to $1.35 billion. Buybacks reached $9.6 billion in the quarter and $14.4 billion across nine months, float stood at $178.5 billion, and the first acquisition of the new era, the homebuilder Taylor Morrison at $8.5 billion, closed in July. Cash, equivalents and Treasury bills came to $352 billion net of purchases settled after the quarter closed, the largest single figure on the balance sheet and the one his successor has to spend.
+
+The estate is the slower story. After the November gifts, Buffett held 182,140 Class A shares and 1,162 Class B shares, which at Tuesday's close came to about $157 billion and 12.8 per cent of the company. He has said the whole position goes to four family foundations, the last of it by 31 December 2034, with the annual grants to the three run by his children rising each year. Eight years of scheduled sales into a stock the company itself repurchases is a supply the market can absorb, provided the price stays where the buyback is willing to meet it.
+
+Berkshire will honour him at the next annual meeting, in the hall where he took questions for six decades. That meeting will be the first at which the only voice speaking for capital allocation belongs to Abel. A cash pile of $352 billion and a shareholder base trained to expect one large deal a decade set his test, and the verdict will arrive as a purchase, if it arrives.
