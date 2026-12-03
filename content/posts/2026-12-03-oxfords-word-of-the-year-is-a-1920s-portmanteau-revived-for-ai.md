@@ -1,0 +1,19 @@
+---
+slug: "oxfords-word-of-the-year-is-a-1920s-portmanteau-revived-for-ai"
+title: "Oxford's word of the year is a 1920s portmanteau revived for AI"
+date: "2026-12-03T21:40:00+08:00"
+categories: [culture]
+description: "Oxford Languages gave its annual title to a word coined in the 1920s for badly made work and now applied to propaganda generated and distributed by artificial intelligence, after a corpus analysis and a public vote."
+---
+
+Oxford Languages named slopaganda its word of the year on 1 December, defining it as 'low-quality propaganda produced using generative artificial intelligence and widely distributed online, especially via social media'. The title followed an analysis of a 32-billion-word corpus, a public vote that closed on 24 November, and an assessment of the commentary each candidate attracted. The other three finalists were doomerism, microdrama and post-literate.
+
+Use of the word rose 1,300 per cent in relative frequency against last year, which puts the annual figure at roughly fourteen times its 2025 level. The monthly series published with the announcement tells a sharper story than the average. Across 2024 and most of 2025 the line sits near zero, at a few thousandths of a mention per million words; it climbs through the spring, peaks just under 0.18 in May 2026, and falls back to about 0.01 by July, where it holds through the autumn. A year-on-year percentage of that size is an average taken over one spike, and the release does not say what produced the spring.
+
+What rose was an old word. Slop entered English as a name for unappetizing mush, literal and figurative, and the blend was in use by the 1920s for work badly made or carried through without analysis. The modern sense dates from the end of 2025, when three academic researchers took the term up to describe what happens when generative systems are used to create and distribute political messaging. Oxford presents the revival as ordinary lexical recycling, an existing word bent towards a new referent.
+
+Three consecutive choices now describe one pipeline. Brain rot, in 2024, named the consumption that serves as escape; rage bait, in 2025, named the provocation that wins attention; slopaganda, in 2026, names the step that converts attention into influence. Casper Grathwohl, president of Oxford Languages, draws that line himself, and the word's shape carries an argument of its own: slop is a claim about quality, propaganda a claim about intent, and the compound asserts that the two now arrive together, at a speed and a cost that older propaganda could not reach.
+
+The definition is broad in a way worth noticing. Quality is a judgement, and a corpus counts strings of characters, so a rise in slopaganda records discussion of the phenomenon as much as the phenomenon itself; the same count would rise if the practice were receding and everyone had begun to name it. Grathwohl's illustration, geese with human hands carrying machine guns along Lake Ontario, is a picture built to be absurd, and he notes the contrast with deepfakes meant to deceive by lying. Much of what the term covers is plausible enough to pass, which is the harder case.
+
+Ten years separate this choice from post-truth, and Oxford draws the connection explicitly, describing a decade in which feeling outran fact and left the ground ready for material produced by the tonne. That the shortlist carried doomerism while the winner's champion declared himself no doomerist is the quiet joke of the announcement: the vocabulary of alarm is being catalogued from a slight distance. Grathwohl's answer is that describing a tactic is the first step towards resisting it, and the frequency curve already in the release shows both halves of the problem, a term arriving within a season and losing most of its volume again by midsummer.
