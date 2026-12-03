@@ -67,10 +67,10 @@
       var h3 = document.createElement('h3');
       h3.textContent = p.t;
       a.appendChild(h3);
-      if (p.s) {
+      if (p.e || p.s) {
         var ds = document.createElement('p');
         ds.className = 'desc';
-        ds.textContent = p.s;
+        if (p.e) { ds.innerHTML = p.e; } else { ds.textContent = p.s; }
         a.appendChild(ds);
       }
       track.appendChild(a);

@@ -6,7 +6,19 @@
   {{- with .Params.categories }}{{ $c = delimit . ", " }}{{ end -}}
   {{- $g := "" -}}
   {{- with .Params.tags }}{{ $g = delimit . ", " }}{{ end -}}
+  {{- $e := "" -}}
   {{- with .Description }}{{ $s = . | markdownify | plainify | truncate 120 }}{{ end -}}
+  {{- with .Description -}}
+    {{- $h := . | markdownify -}}
+    {{- $h = replace $h "<p>" "" -}}
+    {{- $h = replace $h "</p>" "" -}}
+    {{- $h = replace $h "<em>" "@@EM@@" -}}
+    {{- $h = replace $h "</em>" "@@/EM@@" -}}
+    {{- $h = replaceRE "<[^>]*>" "" $h -}}
+    {{- $h = replace $h "@@EM@@" "<em>" -}}
+    {{- $h = replace $h "@@/EM@@" "</em>" -}}
+    {{- $e = $h | replaceRE "\\s+" " " -}}
+  {{- end -}}
   {{- $x := .Content | plainify | replaceRE "\\s+" " " | truncate 160 -}}
   {{- $items = $items | append (dict
       "t" .Title
@@ -17,6 +29,7 @@
       "y" (.Date.Format "2 Jan 2006")
       "n" (int (.Date.Format "20060102"))
       "s" $s
+      "e" $e
       "x" $x
   ) -}}
 {{- end -}}

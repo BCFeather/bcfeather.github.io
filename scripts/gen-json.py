@@ -33,6 +33,7 @@ for p in posts:
         't': p['t'],
         'd': '%d %s %d' % (dt.day, dt.strftime('%b'), dt.year),
         's': p['s'],
+        'e': p.get('e', ''),
     })
     index.append({'t': p['t'], 'u': p['u'], 'd': dt.strftime('%Y%m%d')})
 
