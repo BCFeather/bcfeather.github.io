@@ -14,6 +14,8 @@ if ! command -v "$HUGO_BIN" >/dev/null 2>&1; then
   done
 fi
 
+python3 scripts/ensure-archives.py
+
 rm -rf public
 "$HUGO_BIN" --buildFuture --gc -d public
 python3 scripts/gen-json.py public
