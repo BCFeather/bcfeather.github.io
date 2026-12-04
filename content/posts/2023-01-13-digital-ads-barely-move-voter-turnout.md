@@ -1,0 +1,19 @@
+---
+slug: "digital-ads-barely-move-voter-turnout"
+title: "Two-million-voter field experiment finds digital ads barely move turnout"
+date: "2023-01-13T17:05:00+08:00"
+categories: [science]
+description: "An 8.9 million dollar campaign-wide experiment among two million persuadable voters in five battleground states found no average turnout effect, only modest differential mobilization, in *Nature Human Behaviour*."
+---
+
+Digital advertising now dominates campaign spending, yet its causal effect on voter turnout remains hard to estimate because exposure is confounded with interest, geography and prior political leaning. Large randomized field experiments that cover an entire campaign are rare, so the magnitude of any turnout effect, and whether it differs across voter groups, has remained uncertain. A campaign-wide intervention with enough participants to detect small effects can address both the average impact and heterogeneity.
+
+Writing in *Nature Human Behaviour* on 12 January 2023, researchers reported the results of an 8.9 million dollar campaign-wide field experiment conducted among two million moderate- and low-information persuadable voters in five battleground states during the 2020 United States presidential election. Treatment-group participants were exposed to an eight-month advertising programme delivered through social media, designed to persuade people to vote against Donald Trump and for Joe Biden, while a comparison group did not receive the same programme.
+
+The study found no evidence that the programme increased or decreased turnout on average. There was evidence of differential turnout effects by modelled level of Trump support: the campaign increased voting among Biden leaners by 0.4 percentage points with a standard error of 0.2 points and decreased voting among Trump leaners by 0.3 percentage points with a standard error of 0.3 points, for a difference in conditional average treatment effects of 0.7 points, with t equal to minus 2.09, P equal to 0.036 and a 95 percent confidence interval of minus 0.014 to 0 points.
+
+An important but exploratory finding was that the strongest differential effects appeared in early voting data, which may inform future work on early campaigning in a post-COVID electoral environment. The pattern suggests that the campaign did not simply mobilize everyone equally but shifted turnout in opposite directions among groups with different baseline preferences, producing little net change in overall participation. The exploratory early-voting signal should be treated as a hypothesis for future campaigns rather than a settled mechanism, because early voting patterns vary by state and election.
+
+What the study does not establish is that digital advertising has no effect in other elections, formats or populations. The experiment was tied to a specific high-salience presidential campaign in 2020, used one social-media programme and measured turnout from administrative records, so the results may not generalize to lower-profile races, other platforms or different creative strategies. The subgroup analysis was exploratory, and the confidence interval for the difference touches zero, so the heterogeneity should be interpreted cautiously.
+
+The central lesson is that even large digital advertising campaigns in presidential elections are likely to produce modest differential mobilization effects rather than large shifts in aggregate turnout. Campaigns and researchers should therefore expect small average effects, design experiments that can detect heterogeneity, and avoid treating platform-level exposure as proof of voter mobilization without randomized evidence. The experiment also illustrates why large platform exposure alone is a poor proxy for persuasion, and why campaign evaluations should measure turnout directly against a randomized comparison group.

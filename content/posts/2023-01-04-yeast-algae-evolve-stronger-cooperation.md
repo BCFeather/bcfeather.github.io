@@ -1,0 +1,19 @@
+---
+slug: "yeast-algae-evolve-stronger-cooperation"
+title: "Yeast and algae evolve stronger cooperation when they share a community"
+date: "2023-01-04T16:30:00+08:00"
+categories: [science]
+description: "Barcode lineage tracking in a yeast-alga community shows that the presence of the alga shifts selection towards yeast mutations that raise both species' yields, in *Nature Ecology & Evolution*."
+---
+
+Species interactions drive evolution, and evolution in turn reshapes those interactions. The resulting eco-evolutionary dynamics and their repeatability depend on how the adaptive mutations available to community members affect fitness and ecologically relevant traits. The diversity of such mutations is not well characterized, and it remains unclear how the ecological setting changes which mutations succeed and which are lost. A controlled two-species community offers a tractable way to separate the effect of the partner species from the intrinsic fitness effects of mutations.
+
+Writing in *Nature Ecology & Evolution* on 2 January 2023, researchers used barcode lineage tracking to address this question in a community of the yeast Saccharomyces cerevisiae and the alga Chlamydomonas reinhardtii. The two species have a net commensal relationship that emerges from a balance between competitive and mutualistic interactions, making the pair a useful model for how weak cooperation can be maintained or strengthened over short evolutionary timescales. Barcodes allow individual yeast lineages carrying mutations to be followed through time and compared between communities grown alone and together.
+
+Yeast had access to many adaptive mutations with diverse ecological consequences, including mutations that increased and others that reduced the yields of both species. The presence of the alga did not change which mutations were adaptive in yeast, meaning there was no fitness trade-off for yeast between growing alone and growing with the alga. Instead, the alga shifted selection to favour yeast mutants that increased the yields of both species and made the mutualism stronger, so the same set of mutations was filtered differently depending on the community context.
+
+In the presence of the alga, adaptive mutations contending for fixation in yeast were more likely to enhance the mutualism, even though cooperativity was not directly favoured by natural selection in the experimental system. The results show that ecological interactions can alter not only the trajectory of evolution but also its repeatability, and that weak mutualisms can repeatably evolve to become stronger when the community context biases which mutations are favoured. The partner species thus acts as an environmental filter that rewards mutations with beneficial effects on both members.
+
+What the study does not show is that the same bias operates in complex natural communities or over long evolutionary timescales. The experiment used two laboratory strains under controlled conditions, and barcode tracking follows early adaptation rather than the full history of coevolution. Yields of the two species served as proxies for fitness, so the findings may not capture other traits such as resource use, defence or dispersal in wild settings, and the direction of selection could change as the interaction evolves.
+
+The work carries a practical message for microbiome engineering and community ecology. Even when cooperation is not directly selected, the presence of a partner can skew the mutations that fix towards mutualistic outcomes, offering a route by which simple two-species systems can become more integrated. Testing the same logic in multi-species communities, under fluctuating environments and over longer periods would show whether the effect generalizes beyond this model pair and whether it can be harnessed to stabilize engineered microbial consortia.

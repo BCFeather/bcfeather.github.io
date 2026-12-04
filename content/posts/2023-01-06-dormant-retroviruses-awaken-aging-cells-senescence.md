@@ -1,0 +1,19 @@
+---
+slug: "dormant-retroviruses-awaken-ageing-cells-senescence"
+title: "Dormant retroviruses awaken in ageing cells and spread senescence to neighbors"
+date: "2023-01-06T14:10:00+08:00"
+categories: [science]
+description: "The youngest human endogenous retrovirus HERVK is unlocked in senescent cells, produces virus-like particles that transmit senescence to young cells, and is active in aged primates and mice in *Cell*."
+---
+
+Roughly eight percent of the human genome consists of ancient retroviral sequences inherited from germline infections, and most are silent in healthy cells. Whether these dormant elements can be awakened during ageing and contribute to the decline of tissues has remained largely unknown. A new study examined the most recently integrated human endogenous retrovirus, HERVK, also called HML-2, in senescent cells and asked whether its reactivation is a cause or merely a consequence of the ageing process.
+
+Writing in *Cell* on 6 January 2023, researchers found that HERVK is unlocked in human senescent cells, where it transcribes viral genes and produces retrovirus-like particles, or RVLPs. These particles carried a transmissible signal that could elicit senescence phenotypes in young cells, and neutralizing antibodies blocked that spread. Activation of the retrovirus was also observed in organs of aged primates and mice, as well as in human tissues and serum from elderly donors, placing the phenomenon across species and in real human material.
+
+The evidence linked the particles to a causal chain rather than a mere marker. HERVK RVLPs produced by senescent cells induced senescence in previously young cells in culture, and antibodies against the particles interrupted that transfer. Repressing HERVK activation alleviated cellular senescence and tissue degeneration and, to some extent, organismal ageing in the models examined, placing the retroviral element upstream of part of the ageing phenotype rather than downstream of it. The transfer experiments used young cells that had not been exposed to senescence-inducing stress, so the appearance of senescence markers after particle exposure supports a transmissible effect rather than pre-existing damage.
+
+The mechanism fits a broader view in which ageing erodes the epigenetic repression that normally keeps mobile genetic elements quiet. As cells accumulate damage and lose chromatin control, ancient viral sequences can be derepressed, and their products can act as intercellular messengers that propagate a senescent state through a tissue. The particles thus function as a transmissible ageing signal rather than simply a byproduct of old cells, helping explain how a small number of damaged cells can influence a larger tissue.
+
+Cross-species observations strengthen the plausibility of the mechanism. Activation appeared in aged primates and mice and in elderly human samples, suggesting that derepression of endogenous retroviruses is not confined to a single laboratory cell line. The work also identifies a potential intervention point, since neutralizing antibodies or transcriptional repression could in principle limit the spread of senescence signals and slow the accumulation of damaged cells in ageing tissues. Whether the same intervention works in naturally aged human tissues remains an open question, but the cross-species data provide a rationale for further testing.
+
+What the study does not show is that HERVK activation drives human ageing as a whole or that blocking it would extend human lifespan. The animal and cell experiments support a causal contribution in specific models, but the relative share of ageing attributable to retroviral reactivation versus other damage pathways is unknown, and antibody or repression strategies have not been tested for safety in people. Longitudinal human data and targeted interventions in ageing models would be needed before the findings translate into a therapy.
