@@ -1,6 +1,6 @@
 ---
 slug: "ten-days-of-festival-and-a-hundred-and-fifty-seven-billion-in-spending"
-title: "Ten days of festival and a hundred and fifty-seven billion in spending"
+title: "Beijing's film festival sells 190,000 tickets and reports 15.7 billion yuan of local spending"
 date: "2026-04-27T12:40:00+08:00"
 categories: [culture]
 description: "The sixteenth Beijing International Film Festival sold 16 million yuan of tickets across 800 screenings and reported 15.7 billion yuan of spending in the districts around its venues."

@@ -1,6 +1,6 @@
 ---
 slug: "one-hour-fifty-nine-and-thirty-seconds"
-title: "One hour, fifty-nine minutes and thirty seconds"
+title: "Sawe breaks two hours in the London Marathon at one fifty-nine and thirty"
 date: "2026-04-26T22:30:00+08:00"
 categories: [sport]
 description: "Sabastian Sawe won the London Marathon in 1:59:30, taking more than a minute off the world record and becoming the first man to break two hours in a sanctioned race."

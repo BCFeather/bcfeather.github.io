@@ -1,6 +1,6 @@
 ---
 slug: "a-first-title-and-a-career-completed-on-the-same-afternoon"
-title: "A first title and a career completed on the same afternoon"
+title: "Shi Yuqi wins a first Asian title in Ningbo as An Se-young completes her majors"
 date: "2026-04-12T21:40:00+08:00"
 categories: [sport]
 description: "Shi Yuqi won the Asian badminton championships for the first time, and An Se-young completed a career grand slam, in a final day at Ningbo that split the titles between China and Korea."

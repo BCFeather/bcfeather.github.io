@@ -1,6 +1,6 @@
 ---
 slug: "four-point-five-eight-seconds-up-a-wall"
-title: "Four point five eight seconds up a wall"
+title: "Zhao Yicheng climbs a speed wall in four point five eight seconds"
 date: "2026-04-28T23:20:00+08:00"
 categories: [sport]
 description: "Zhao Yicheng set a men's speed-climbing world record of 4.58 seconds at the Asian Beach Games, then took the final when his opponent was called for a false start."

@@ -1,6 +1,6 @@
 ---
 slug: "a-second-title-in-three-months-for-a-teenager"
-title: "A second title in three months for a teenager"
+title: "Wen Ruibo takes a second adult singles title three months after his first"
 date: "2026-04-12T19:10:00+08:00"
 categories: [sport]
 description: "Wen Ruibo won the singles and the doubles at the WTT Contender in Taiyuan, his second adult international singles title in a season that began with one in Muscat."

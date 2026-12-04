@@ -1,6 +1,6 @@
 ---
 slug: "an-economy-that-grew-five-per-cent-in-its-first-quarter"
-title: "An economy that grew five per cent in its first quarter"
+title: "China's economy grew five per cent in the first quarter on services and industry"
 date: "2026-04-16T11:20:00+08:00"
 categories: [business]
 description: "First-quarter output reached 334,193 billion yuan, 5.0 per cent higher than a year earlier and half a point faster than the previous quarter, the statistics bureau reported."

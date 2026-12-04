@@ -1,6 +1,6 @@
 ---
 slug: "a-month-at-the-cinema-that-fell-short-of-a-billion-yuan"
-title: "A month at the cinema that fell short of a billion"
+title: "April's box office took 1.035 billion yuan, thirteen per cent below a year earlier"
 date: "2026-04-30T23:10:00+08:00"
 categories: [culture]
 description: "April takings reached 1.035 billion yuan by the evening of the last day, 13.3 per cent below the same month a year earlier, with imported films the only segment that grew."

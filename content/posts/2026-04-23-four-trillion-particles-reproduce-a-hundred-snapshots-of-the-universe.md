@@ -1,6 +1,6 @@
 ---
 slug: "four-trillion-particles-reproduce-a-hundred-snapshots-of-the-universe"
-title: "A hundred snapshots from four trillion particles"
+title: "Four trillion particles trace a hundred snapshots of cosmic structure"
 date: "2026-04-23T20:30:00+08:00"
 categories: [science]
 description: "The Qianyan simulation tracked 4.2 trillion dark-matter particles through 100 stages of cosmic evolution across a volume about 12 billion light-years wide."

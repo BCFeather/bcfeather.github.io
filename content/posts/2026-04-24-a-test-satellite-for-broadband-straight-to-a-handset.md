@@ -1,6 +1,6 @@
 ---
 slug: "a-test-satellite-for-broadband-straight-to-a-handset"
-title: "A test satellite for broadband straight to a handset"
+title: "A test satellite opens a broadband link from orbit to an unmodified phone"
 date: "2026-04-24T18:10:00+08:00"
 categories: [technology]
 description: "A satellite launched from Xichang on 24 April will test direct broadband links between orbit and ordinary phones, and the integration of space and ground networks."

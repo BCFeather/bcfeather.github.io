@@ -1,6 +1,6 @@
 ---
 slug: "a-third-satellite-for-a-neighbouring-imaging-constellation"
-title: "A third satellite for a neighbouring imaging constellation"
+title: "A third imaging satellite joins Pakistan's constellation in a dedicated launch"
 date: "2026-04-25T22:10:00+08:00"
 categories: [technology]
 description: "A Long March 6 put Pakistan's PRSC-EO3 into orbit from Taiyuan on 25 April, the third launch China has provided for the constellation and the 640th flight of the rocket family."
