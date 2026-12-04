@@ -1,0 +1,19 @@
+---
+slug: "splice-correction-of-a-single-cryptic-exon-restores-synapses-after-tdp-43-loss"
+title: "Splice correction of a single cryptic exon restores synapses after TDP-43 loss"
+date: "2026-11-11T14:50:00+08:00"
+categories: [science]
+description: "Correcting one cryptic splicing event restores synaptic vesicle release in human neurons after TDP-43 loss, a strategy relevant to most ALS cases, the authors report in *Nature*."
+---
+
+In ALS and frontotemporal dementia, the protein TDP-43 leaves the nucleus, and hundreds of transcripts acquire cryptic splicing errors. The consequence for neurons has been assumed to be degeneration, but the assumption skipped a stage: whether synapses fail before the cell dies, and whether fixing the splicing fixes the synapses. The distinction matters for therapy, because a silent but living neuron is a target a dying one is not. Cryptic exons are sequences normally skipped, included once the splicing regulator leaves the nucleus, and the stage between that mis-splicing and cell death is where an intervention can act.
+
+Human neurons and a humanized mouse model, reported in *Nature* on 11 November, answer both. TDP-43 loss induces a predegenerative state in which neurons remain structurally intact while synaptic communication breaks down, and genetic correction of a single cryptic splicing event in the gene *UNC13A* was sufficient to rescue the deficits. The rescue is genetic first, so the causal chain from one splicing event to synaptic function is closed before any drug enters. The humanized mouse carries the human sequence, so the cryptic event is the human one.
+
+What the correction restores is release. Splice-switching antisense oligonucleotides corrected the cryptic exon in human cortical and spinal motor neurons, restoring spontaneous and evoked synaptic vesicle release, release probability at individual synapses, and wider network synchrony. One splicing event, one gene, and the synaptic phenotype reverses, with the oligonucleotide doing the same work the genetic correction did. Release probability is the per-synapse quantity behind the vesicle counts, and network synchrony is what the population does with it.
+
+Targeting a single event among hundreds is the strategic finding. The cryptic exon in *UNC13A* disrupts the protein that primes vesicles for release, so its inclusion disables the synapse's release machinery while leaving the cell alive. Correcting it addresses the functional deficit at its source, and the genetic validation in the humanized mouse model ties the rescue to the same event, which is the evidence a therapeutic programme needs before it spends on optimization.
+
+The reach is broad. TDP-43 pathology defines roughly 97 per cent of ALS cases and roughly 50 per cent of frontotemporal dementia, so a correction aimed at this event addresses the majority of both diseases at the mechanistic level. The oligonucleotides are a modality with clinical precedent in other neurological diseases, and the humanized model is the bridge the field asks for between a human neuron in a dish and a patient. The correction is upstream of the aggregation the field usually targets.
+
+Because the rescue happens in the predegenerative window, the therapeutic question is timing: whether the correction can be delivered while neurons are intact but silent, and whether the restored release translates into function in a living animal. The paper establishes the mechanism and the tool; the disease-modifying claim is the next experiment, and the window is the thing that experiment must catch. Antisense oligonucleotides already reach the nervous system in approved treatments for other conditions, which is the practical bridge from this paper to a trial.

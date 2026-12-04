@@ -1,0 +1,19 @@
+---
+slug: "engineered-gut-probiotic-ameliorates-mash-after-a-single-dose"
+title: "Engineered gut probiotic ameliorates MASH after a single dose"
+date: "2026-11-30T10:05:00+08:00"
+categories: [science]
+description: "A probiotic engineered to make stercobilinogen in the gut relieves metabolic steatohepatitis after one dose in two mouse models, the authors report in *Cell*."
+---
+
+For the gut microbiota, converting bilirubin to stercobilinogen is a core function, the chemistry that ends in the pigment of faeces, and the pathway had remained unclear despite its ubiquity. The pathway's ubiquity made its obscurity surprising: every gut runs it, and the enzymes were unassigned. The clinical hint was a correlation: lower abundance of the producing bacterium and its enzyme tracks more severe metabolic liver disease, and the direction of the association suggested the molecule might be protective instead of merely present.
+
+Activity-guided purification, function prediction and biochemical assays, reported in *Cell* on 30 November, delineate the pathway. A prevalent gut bacterium, proposed as *Fastidiosymbionella stercobilinogena*, produces stercobilinogen through I-urobilinogen reductase, and the full bilirubin-to-stercobilinogen route is a four-step, four-enzyme cooperation across bacterial phyla. The pathway is a community product, which is why a single organism had not been credited with it before. Each step belongs to a different enzyme, and the four together span phyla that rarely share one host, so the route exists only where the community does.
+
+What the cohorts and animals add is the direction. Lower *F. stercobilinogena* and I-uroR gene abundances associate with greater steatotic liver disease severity, and animal experiments confirm stercobilinogen ameliorates metabolic dysfunction-associated steatohepatitis, MASH. The animal experiments confirm the molecule's effect, moving the correlation towards causation, and the enzymes give patient cohorts a measurable marker. The molecule is protective, and the producing bacterium is the delivery system nature uses, so the therapeutic question becomes how to keep that system running in a patient.
+
+Engineering the delivery is the therapeutic move. Stercobilinogen is unstable in vitro, so dosing the molecule directly is impractical, and the team built a gut-colonizing probiotic, MEc30-SBG, that synthesizes it in situ. A single-dose gavage ameliorated MASH in two mouse models, the probiotic establishing itself and running the pathway where the substrate arrives. The probiotic colonizes and synthesizes where the substrate arrives, the gut itself, and the instability that blocks a conventional drug is sidestepped by making the molecule where it is used.
+
+The proof is preclinical. Two mouse models and one dose establish the concept, and the human liver disease, with its longer timeline and different microbiota, is the translation. The human microbiota differs, and the engineered cooperation's stability there is untested. A strain that carries four foreign enzymes is a strain under four new metabolic loads, and which one it drops first is the question a long passage experiment answers. The four-step pathway spans phyla, so the engineered strain carries a cooperation that normally lives across species, and engraftment, the probiotic's persistence, is the variable a single mouse dose cannot settle.
+
+Because the intervention is a colonizing probiotic instead of a daily drug, the dosing question becomes an engraftment question, and the pathway elucidation gives the field the enzymes to measure in patient cohorts. The correlation, the mechanism and the engineered delivery arrive in one paper, which is the shape a microbiome therapeutic needs, and the single dose is the claim the next experiments must repeat in a longer-lived gut.

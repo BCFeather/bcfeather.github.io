@@ -1,0 +1,19 @@
+---
+slug: "seven-year-brightening-in-andromeda-records-a-common-envelope-inspiral"
+title: "Seven-year brightening in Andromeda records a common envelope inspiral"
+date: "2026-11-18T14:35:00+08:00"
+categories: [science]
+description: "A seven-year brightening in Andromeda records a low-mass companion spiralling into a giant's envelope, giving a direct measurement of the drag efficiency that binary-evolution models assume, the team reports in *Nature*."
+---
+
+Binary evolution's common-envelope phase, the stage where a companion star spirals inside a giant's envelope and ejects it, decides whether a binary merges or survives as a close pair, and the drag efficiency that sets the outcome is a free parameter in population models. The phase lasts years and had never been watched; the evidence was the close binaries left behind, with the inspiral itself inferred. The simulations had the parameter; the event supplies the measurement, and the binaries are the evidence while the inspiral was the missing middle.
+
+AT 2025abao, an event in the Andromeda galaxy reported in *Nature* on 18 November, is that watch. Spectroscopy and photometry before, during and after the outburst show a roughly \(0.7\) solar-mass companion entering the envelope of a roughly \(7\) solar-mass asymptotic-giant-branch star, a brightening lasting seven years, and a hot luminous remnant left behind. The sequence is the common-envelope phase with its stages resolved, and the spectroscopy times them. The brightening's slowness is the signature of an inspiral instead of an eruption.
+
+What the spectra time is the ejection. Shock breakout marks the companion's entry, plateau evolution tracks the inspiral, and the late spectra show the envelope leaving. The ejected mass is about 10 per cent of the outer envelope, moving at roughly ten times the escape velocity, so the envelope is unbound decisively instead of merely stirred. The energy budget closes on the companion's orbital decay, and the ejection speed confirms the unbinding.
+
+The measurement the event gives is the efficiency. Comparing the envelope's binding energy with the orbital energy released yields \(\alpha\) between about 0.01 and 0.4, a direct constraint on the parameter population-synthesis codes assume. The range is broad because the drag depends on the companion and the orbit, and the point is that it is now measured from one system with its masses and energies from the same event. Earlier estimates came from the survivors, whose final separations reflect the efficiency through a chain of further assumptions; an inspiral caught in progress removes those links. The lower end of the range leaves part of the envelope bound, which is where the boundary between ejection and a long-lived envelope sits.
+
+Andromeda sits close enough for the spectroscopy to resolve the system, and the seven-year baseline is what made the stages separable. The next events will be found by surveys looking for slow brightenings instead of fast transients, and the efficiency distribution will build from them. The single measurement anchors the parameter; the population needs more, and the surveys will supply them. The event shows the signatures are there to find. A seven-year rise also sets the cadence the searches need, since a survey sampling once a season would resolve the plateau and miss the entry.
+
+Because the common-envelope phase sets the close-binary population, the drag efficiency propagates into the predicted rates of the mergers gravitational-wave detectors see, and a measured range replaces an assumed one. The event is a calibration point for binary evolution, and the seven-year light curve puts a number on how promptly a giant sheds its envelope once a companion reaches the right orbit, which is the part the survivors could not time. The calibration is the paper's gift to the binary-evolution models, with the binary outcome the part the old evidence already knew.

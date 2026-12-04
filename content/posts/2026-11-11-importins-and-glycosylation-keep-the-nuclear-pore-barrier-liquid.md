@@ -1,0 +1,19 @@
+---
+slug: "importins-and-glycosylation-keep-the-nuclear-pore-barrier-liquid"
+title: "Importins and glycosylation keep the nuclear pore barrier liquid"
+date: "2026-11-11T09:20:00+08:00"
+categories: [science]
+description: "The nuclear pore's disordered barrier stays liquid in living cells because importin-β and a sugar modification stabilize it, the team shows in *Nature*."
+---
+
+When a molecule crosses the nuclear pore, it passes a barrier made of disordered protein chains, and the physical state of those chains has been argued over for two decades: hydrogel, polymer brush, liquid condensate, each model explaining some experiments and failing others. The debate mattered because the barrier must be selective and fast at once, and a solid-like gel and a liquid suggest different transport physics. The reconstituted experiments that fed the argument were missing the cell. The barrier's selectivity and speed are the two properties any model must explain together.
+
+Site-specific labelling with time-resolved fluorescence anisotropy, reported in *Nature* on 11 November, measures the chains in living cells. The FG domains of the nucleoporins show nanosecond-scale, liquid-like segmental motion in vivo, while reconstituted FG condensates undergo a liquid-to-solid transition in vitro. The live barrier is liquid; the test-tube version hardens, and the difference is the cellular context, which the new measurements identify instead of assuming. The anisotropy decays report how fast the chain segments reorient, and nanosecond decay is the liquid signature.
+
+What keeps it liquid is a pair of stabilizers. Importin-β, the principal nuclear transport receptor, and O-linked β-N-acetylglucosamine, a sugar modification of the FG chains, together maintain the dynamic network, with finely balanced FG-FG and FG-importin interactions. Experiments and molecular-dynamics simulations agree on the balance, and removing it lets the network drift towards the solid state the reconstituted system reaches. The transport receptor is part of the barrier it crosses. The balance is fine: too much FG-FG attraction and the network gels, too little and it loses the barrier.
+
+In the pore's geometry, the balance produces a radial organization: importin-β enriches near the periphery while extended FG domains occupy the central channel, forming the transport barrier. The arrangement explains rim-biased transport trajectories seen in recent MINFLUX imaging, and the authors support it with direct MINFLUX imaging of importin-β in mammalian cells. The conflicting models reconcile as different views of one organized, liquid network, each capturing a region or a timescale. The rim-biased trajectories are the transport paths hugging the periphery, where importin-β sits.
+
+The measurements are nanosecond and nanometre. The anisotropy reports segmental motion, and the radial picture is inferred from labelling and imaging together with simulation; the disease relevance, how the balance fails in ageing or neurodegeneration, is the framework the paper offers instead of a measured pathology. The liquid state is established for the live pore, and the tuning knobs are named, with their failure modes left for the next study. The simulations and the live-cell measurements agree on the liquidity, which is the cross-check the argument needs.
+
+Seen from transport, the result replaces the state-of-matter argument with a tuned one: the barrier is liquid because the cell keeps it liquid, with importins and glycosylation as the knobs. The framework extends to disordered proteins generally, where cellular context turns out to be a variable the reconstituted experiments were missing, and the pore is the case where the variable can be measured directly. Glycosylation and transport receptors become the two handles a cell uses to tune a disordered network.

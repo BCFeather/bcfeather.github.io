@@ -1,6 +1,6 @@
 ---
-slug: "seven-days-on-a-wrist-catch-hypertension-the-office-cuff-misses"
-title: "Seven days on a wrist catch hypertension the office cuff misses"
+slug: "smartwatch-screening-beats-the-office-cuff-on-hypertension-sensitivity"
+title: "Smartwatch screening beats the office cuff on hypertension sensitivity"
 date: "2026-11-05T09:40:00+08:00"
 categories: [science]
 description: "A week of smartwatch pulse and motion data flags hypertension with higher sensitivity than the office cuff, without any cuff calibration, the group reports in *Nature*."

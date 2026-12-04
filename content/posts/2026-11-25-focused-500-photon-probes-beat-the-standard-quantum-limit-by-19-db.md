@@ -1,0 +1,19 @@
+---
+slug: "focused-500-photon-probes-beat-the-standard-quantum-limit-by-19-db"
+title: "Focused 500-photon probes beat the standard quantum limit by 19 dB"
+date: "2026-11-25T12:55:00+08:00"
+categories: [science]
+description: "A programmable bosonic platform prepares and refocuses 500-photon probes with constant-depth circuits, beating the standard quantum limit by 19.20 dB in displacement sensing, the authors report in *Nature*."
+---
+
+Quantum metrology's large probes are hard to make and hard to read: highly non-classical states with many excitations carry the sensitivity, and preparing them and then measuring them both scale badly. Bosonic platforms, which encode information in a mode's photon number, offer a route around the scaling, and the record-size probes had been probabilistic. The practical advantage requires the probe to arrive deterministically, so sensing uses ensembles because single large probes fail. The preparation and readout fail differently, and both must be solved; the record sizes had spent their advantage on repetition.
+
+A programmable continuous-variable platform, reported in *Nature* on 25 November, delivers the determinism. Deterministic preparation of large Fock-state superpositions combines with a refocusing protocol, the time-reversed evolution that maps the accumulated signal back onto a measurable observable, giving a constant-depth preparation at record size. The coherent state is the platform's easy state, the Fock-like probe the hard one, and the constant depth is what makes the hard state routine. With a coherent state the uncertainty falls as the square root of the mean photon number, the standard quantum limit, while a Fock-state superposition in the ideal case improves linearly, and the experiment sits on the second scaling with the loss of a real cavity included.
+
+The numbers are the claim: \(N = 500\) mean photon number, a variance reduction of \(21.5 \pm 1.1\) dB, and a metrological gain of \(19.20 \pm 0.20\) dB beyond the standard quantum limit in a displacement-sensing task. The variance reduction is the preparation quality, the gain the sensing payoff, and the advantage is delivered per run. The two numbers separate the probe's quality from its use.
+
+What the refocusing does is close the readout loop. The signal displaces the probe in phase space, and the inverse evolution concentrates the displacement onto an observable the platform measures efficiently, a generalized confocal arrangement in Fock space with a forward and reverse lens transformation. The lens is a bosonic circuit instead of a glass element, and the focusing is in the mode's number space. The confocal protocol is the focusing step, the measurement the refocusing.
+
+The platform is programmable superconducting cavities, and the constant operational depth is the scaling statement: the circuit cost stays fixed as the probe grows, which is the property that makes larger \(N\) reachable. The measurement of the 500-photon probe's variance is the verification, and the scaling to larger \(N\) is the open engineering. The determinism means every run prepares the probe, with no postselection spending the advantage, so the repetition rate is the platform's full rate. Averaging over many runs is then available at no extra cost per run, which is how a metrology protocol turns a single-shot advantage into a measurement.
+
+Because the gain is per run and deterministic, the sensing advantage is available to a measurement that cannot afford to postselect, which is most of them, and the protocol is the deliverable other bosonic platforms can borrow. A trapped ion, a mechanical oscillator and a microwave cavity all speak the same algebra of displacement and phase, so a refocusing sequence written once translates into each of them. The bosonic mathematics is the same across platforms, so the protocol travels, and the experiment demonstrates the principle at the size where it matters.
