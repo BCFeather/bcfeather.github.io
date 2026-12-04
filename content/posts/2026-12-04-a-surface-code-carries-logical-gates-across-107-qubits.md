@@ -1,0 +1,19 @@
+---
+slug: "a-surface-code-carries-logical-gates-across-107-qubits"
+title: "A surface code carries logical gates across 107 qubits"
+date: "2026-12-04T16:10:00+08:00"
+categories: [technology]
+description: "A superconducting processor of 107 qubits runs logical routing and a Clifford set on distance-three surface-code patches, with every shot decoded and none discarded."
+---
+
+Error correction on a superconducting chip has spent several years demonstrating that a logical qubit can be made more reliable than the physical qubits under it. Memory was the easy half: hold the encoded state, measure the stabilizers, correct. Computing needs operations that move information between patches, reshape them, and entangle them, and each of those operations has to preserve the protection while it runs. A team at the University of Science and Technology of China and the Shanghai Research Center for Quantum Science reports that the whole set now runs on one 107-qubit processor.
+
+The architecture is planar and the operations are geometric, in the manner of lattice surgery. Patches of the surface code are merged and split, expanded and shrunk, and deformed through domain walls and twist defects, and those five primitives carry the work that a compiler would otherwise have to express as a long sequence of two-qubit gates. Routing a logical qubit from one place on the chip to another becomes a merge, a move and a split; a two-qubit gate becomes an operation on the boundary where two patches touch.
+
+Composition is the claim that matters. The primitives were chained into logical state routing and into controlled-NOT, Hadamard and phase gates, which together generate the Clifford group, the full set that a fault-tolerant machine needs before it can reach for non-Clifford operations. Each gate is built from the same five moves, so a compiler can schedule them from a small instruction set. Every operation ran on distance-three patches, the smallest code that can correct a single error, with syndrome extraction repeated over many rounds and a neural network decoding the outcomes.
+
+Running without postselection is the detail that separates a demonstration from a measurement of the best shots. A device that keeps only the runs where no error occurred can report an impressive fidelity and teach nothing about the machine; here every shot entered the decode, and the neural network had to resolve the syndrome sequences that real hardware produces, including the correlated ones that a lookup table handles badly.
+
+Distance three bounds what the numbers can mean. A code of that size corrects one error per patch and fails at two, so logical error rates per operation remain far above what a computation of any length tolerates, and the paper's achievement is that the operations exist and compose with the protection intact, as the group reports in *Science* on 3 December. Clifford gates alone also stop short of universality: a non-Clifford gate requires magic-state injection and distillation, which costs qubits and adds a component the experiment did not exercise. Decoding by neural network brings its own question, since the inference has to run inside the cycle time of the machine, and latency at 107 qubits does not settle latency at 1,000.
+
+Next comes the comparison the field will read closely: the same operations at distance five and seven, where a logical error rate that falls as the patch grows is the evidence that the code is working below threshold, and where the decoder's latency can be measured against a real cycle. Two thresholds have to be crossed for a machine to be useful, the physical one that sets whether correction helps at all and the engineering one that sets whether decoding finishes before the next round arrives, and only the first has been shown here. A machine that shows both would have moved from demonstrating primitives to operating a computer.

@@ -1,0 +1,19 @@
+---
+slug: "an-older-eruption-left-a-septum-between-tobas-two-magma-bodies"
+title: "An older eruption left a septum between Toba's two magma bodies"
+date: "2026-12-03T14:20:00+08:00"
+categories: [science]
+description: "A joint seismic and petrological inversion puts a 180-cubic-kilometre sill of meltable magma under the northern rim of Toba, walled off from a smaller chamber by the frozen residue of the eruption that came before it."
+---
+
+Seventy-four thousand years ago the Toba caldera produced the largest volcanic eruption of the Quaternary, some 2,800 cubic kilometres of dense-rock equivalent, and left a depression 100 km long and 30 km wide that now holds Lake Toba. What sits beneath that depression today is a question with practical weight, and the seismic images that answer it have always been read qualitatively: a patch of slow waves is called a mush, a patch of faster waves is called solid, and petrology is laid alongside the section as a check. The reading reverses the order, letting petrology and seismology constrain each other inside one inversion.
+
+Magrini and colleagues inverted surface-wave speeds for anisotropy together with melt fraction and melt chemistry, using a probabilistic scheme in which the petrological evidence sets priors on what a given velocity can mean. The result is a family of models rather than one image with a caption, and each member carries the trade-off between how much melt is present and how it is arranged: aligned in cracks, the melt slows shear waves differently from the way isolated pockets do, so the anisotropy term is what separates a body that can flow from one that merely contains liquid.
+
+Two bodies emerge from the inversion, which the group reports in *Science* on 3 December. Under the northern rim a sill system lies 13 to 16 km down and holds about 180 cubic kilometres of magma, and the inversion puts its melt fraction in the range where the material can move, which is what the authors mean when they call it eruptible. South of it, beneath Martimbang, a second reservoir of roughly 50 cubic kilometres sits separately. Between the two lies the plutonic remnant of the Oldest Toba Tuff, the frozen plumbing of an earlier eruption in the same caldera complex, now acting as a wall.
+
+That septum is the part worth dwelling on. Caldera plumbing is usually drawn as a single transcrustal column that fills and empties, and the older system's residue is treated as inert country rock. Here the residue divides one reservoir from another and sets how far each can grow before they interact, which makes the history of the volcano a control on its present geometry. The same logic explains why the northern sill can sit at a melt fraction high enough to be mobile while the smaller body to the south does not.
+
+Resolution is the constraint on all of it. Surface waves average over tens of kilometres, so a sill a few kilometres thick appears as a broader anomaly whose melt fraction absorbs the uncertainty in layer thickness; the seismic inversion cannot see a body smaller than its shortest wavelength, and the chemistry enters as a prior that pushes the answer towards the assemblage sampled at the surface. An eruptible state is a statement about the material, and it says nothing about when, or whether, the material moves.
+
+Testing the picture needs measurements that do not come from the same inversion: deformation from satellite radar and precise levelling over the resurgent dome, denser arrays across the northern rim, and drill cores that could confirm the depth and composition of the plutonic remnant directly. Until then the sill is a well-constrained hypothesis about volume and a weaker one about state, and the difference between the two is what any hazard assessment would have to carry. The 74,000-year eruption supplies the upper bound that such an assessment works from, and the new numbers describe only what is left of the system that produced it.

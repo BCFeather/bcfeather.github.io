@@ -1,0 +1,19 @@
+---
+slug: "bennu-carries-phosphate-esters-that-no-organism-made"
+title: "Bennu carries phosphate esters that no organism made"
+date: "2026-12-03T09:40:00+08:00"
+categories: [science]
+description: "Methyl and ethyl phosphate turn up in samples returned from the asteroid Bennu at tens to hundreds of picomoles per gram, the first natural phosphoesters found without a cell to make them."
+---
+
+Every genetic and metabolic system on Earth runs through the phosphate ester, the C-O-P link that joins nucleotides into a backbone and hangs phosphate onto a sugar in ATP. Chemists build these compounds in a flask easily enough. What has been missing is evidence that nature assembles them without a cell, and the missing evidence is the reason origin-of-life chemistry has had to argue from laboratory reactions, with no rock to point at. Samples returned from the asteroid Bennu now supply that evidence, the authors write in *Nature* on 2 December: methyl phosphate and ethyl phosphate, at 30 to 200 picomoles per gram.
+
+The team, led from the Japan Agency for Marine-Earth Science and Technology, worked with two fractions of the returned material, a mottled lithology and a homogenised aggregate, keeping the fabric of each intact through extraction. Mass spectrometry paired with chromatographic separation searched for the intact C-O-P group, which is harder than looking for phosphate mineral and is the reason earlier surveys of carbonaceous material missed it. Contamination is the standing hazard at these concentrations, so the analysis carried controls for reagents, for laboratory air and for each step of the handling chain.
+
+Concentrations of 30 to 200 picomoles per gram place the compounds at the edge of detection, a few parts per billion once molecular mass is accounted for. The distribution carries more weight than the average. Mottled Bennu material holds more of both esters than the homogenised aggregate does, so the signal tracks a lithology rather than the vial it was stored in, and a contamination story has no reason to prefer one fabric of the same meteorite over the other.
+
+Where the chemistry happened is the paper's second argument. Bennu's parent body carried phosphate-rich brines, and evaporation of those fluids in the presence of organic molecules would concentrate phosphate and methanol together while removing water, which is the condition esterification needs. The group reproduced the step in the laboratory, making methyl phosphate from inorganic phosphate and methanol under aqueous conditions, and the route matches proposals for prebiotic phosphorylation on the early Earth. Water is needed to build the brine, and dryness to finish the reaction, so the parent body has to have been wet and then dried.
+
+At a picomole per gram the esters are a trace of the organic inventory, and whether they could have supplied early biology is a separate question that the measurement does not reach. The identification rests on retention time and mass, which distinguishes the compound class far better than it distinguishes a delivered molecule from one formed in a sealed vial during curation. And the abundance varies by lithology, so a single figure understates how uneven the material is.
+
+Ryugu samples are the obvious test of whether the result generalises, since they came from a different parent asteroid with a different alteration history, and a detection there would make abiotic phosphorylation a property of the whole class of carbonaceous asteroids. Carbon isotope ratios would do the other half of the work, separating a relict extraterrestrial signature from terrestrial contamination with a measurement that no control experiment can substitute for. The samples themselves came home in 2023, when the capsule delivered 121.6 g of Bennu material to the Utah desert, more than twice what the mission had promised.
