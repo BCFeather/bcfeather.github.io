@@ -1,0 +1,19 @@
+---
+slug: "moths-steer-by-magnetic-inclination-when-the-stars-are-gone"
+title: "Moths steer by magnetic inclination when the stars are gone"
+date: "2026-11-18T14:05:00+08:00"
+categories: [science]
+description: "Tethered Bogong moths steer by the tilt of the geomagnetic field under a randomized sky, and the compass fails without violet-blue light, the team shows in *Nature*."
+---
+
+Every spring, Bogong moths fly up to 1,000 km from the breeding plains of eastern Australia to a handful of sites in the Australian Alps, and every autumn they fly back. Earlier work showed that *Agrotis infusa* steers by the stars on clear nights, yet the moths keep their bearing under cloud as well, which pointed to a second compass working in the dark. The magnetic sense behind that reserve had never been characterized: its geometry, its light requirements and its physical mechanism were all open, and the migration was the strongest behavioural evidence that something magnetic was there.
+
+Tethered flight tests reported in *Nature* on 18 November isolated the magnetic compass from every other cue. Moths flew in an arena under a full-spectrum artificial night sky whose stars were randomized, so the sky offered light but no direction, while the geomagnetic field alone carried navigational information. The animals held their inherited migratory heading. When the horizontal field was rotated by 180 degrees, or the inclination was inverted, the moths reversed; when polarity alone was inverted, they failed to turn at all.
+
+Blind to the sign of the field, an inclination compass reads the tilt of the field lines towards or away from the Earth and separates poleward from equatorward. That geometry, established in birds decades ago, is exactly what the reversal pattern shows here: inverted inclination flips the heading, inverted polarity does nothing. A polarity-based needle would have responded to both manipulations, so the moth compass belongs to the inclination class, and the migratory direction it serves is inherited rather than learned.
+
+Removing violet-blue light between 380 and 500 nm from the illumination abolished magnetic orientation, and so did exposing the tethered moths to weak broadband radiofrequency fields from 150 kHz to 60 MHz. Both dependencies are the fingerprints of a radical-pair mechanism, in which light creates correlated electron spins whose chemistry the magnetic field steers. The authors read the pair of abolitions as evidence for a light-dependent radical-pair sense, the same class of mechanism proposed for the bird compass, now demonstrated in a nocturnal insect.
+
+What the experiments leave unidentified is the molecule. A radical-pair inference rests on behavioural signatures, and the receptor itself has not been isolated in any moth; the radiofrequency assay in particular is an indirect test whose interpretation has long been debated. Tethered flight also fixes the animal in place, so the study measures heading decisions instead of completed journeys, and how the magnetic compass and the star compass share control on a real migration night remains to be worked out.
+
+For navigation research, the value is a nocturnal insect whose magnetic geometry is now pinned down: an inclination compass, light-dependent, radiofrequency-sensitive, running alongside a star compass in the same head. Identifying the photoreceptor and testing free-flying moths under shifted fields are the next moves. How the two compasses hand over control on a cloudy migration night is the question the field data have been asking for years, and the arena now offers a way to answer it.
