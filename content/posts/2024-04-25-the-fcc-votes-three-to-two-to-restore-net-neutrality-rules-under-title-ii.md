@@ -1,0 +1,19 @@
+---
+slug: "the-fcc-votes-three-to-two-to-restore-net-neutrality-rules-under-title-ii"
+title: "FCC votes 3-2 to restore net neutrality rules under Title II"
+date: "2024-04-25T12:05:00+08:00"
+categories: [technology]
+description: "The Federal Communications Commission voted 3-2 on 25 April 2024 to reclassify broadband as a Title II telecommunications service and restore rules against blocking, throttling and paid prioritisation, with industry lawsuits expected."
+---
+
+The Federal Communications Commission voted 3-2 on 25 April 2024 to restore net neutrality rules by reclassifying broadband internet access as a telecommunications service under Title II of the Communications Act. The decision, recorded as FCC-24-52, reverses the 2017 reversal of the 2015 Open Internet Order and places fixed and mobile broadband providers under common-carrier-style oversight.
+
+The restored rules prohibit internet service providers from blocking lawful content, throttling traffic or offering paid prioritisation, and they retain transparency requirements for network management. The commission also preserved exemptions for reasonable network management, emergency communications and certain specialised services, recognising that traffic engineering and security measures must remain permissible. The vote split along party lines, with the three Democratic commissioners in favour and the two Republican commissioners opposed.
+
+Set out in the order, the procedural path scheduled publication in the Federal Register on 7 May and formal publication on 22 May, at which point the 89 FR 45404 document would begin the comment and effective-date process, with enforcement expected from 22 July. The timing matters because the rules do not take effect on the vote date itself, and the commission still had to complete the administrative steps before enforcement could begin.
+
+Industry groups and broadband providers signalled immediate legal challenge, arguing that Title II classification imposes utility-style regulation on a competitive market and that the commission lacks authority to reclassify broadband after the courts had twice examined the issue. The legal fight is likely to centre on the commission's statutory authority, the treatment of mobile broadband and the scope of the reasonable-network-management exemption, and it could reach the Supreme Court.
+
+Restoring a framework that had been in place for two years before 2017, the April vote does not by itself guarantee durability. The long-term fate of the rules depends on the courts and on future commission majorities, and the substantive question for users is whether the rules change observable network behaviour. The answer will depend on enforcement, complaint handling and the outcome of the expected litigation rather than on the vote alone.
+
+Wednesday's vote restores a framework but does not settle its durability. The 3-2 decision reclassifies broadband as a Title II telecommunications service and bars blocking, throttling and paid prioritisation, while preserving reasonable network management and emergency communications. The rules were scheduled for Federal Register publication in May and enforcement from 22 July, but industry lawsuits are expected to challenge the commission's authority, the treatment of mobile broadband and the scope of the exemption, and the dispute could reach the Supreme Court. A future commission majority could also reverse the classification, as it did in 2017. For users, the practical effect will depend on enforcement, complaint handling and the litigation outcome rather than the vote itself, and the April decision should be read as the opening of a renewed legal and regulatory cycle. The commission's next moves on enforcement and the expected court filings will be the clearest signals of how much the restored rules change day-to-day broadband service.
