@@ -1,0 +1,19 @@
+---
+slug: "the-signals-that-warn-of-a-tipping-point-are-ambiguous"
+title: "Rising variance can mean a fold or a drift, a tipping point perspective warns"
+date: "2025-04-29T09:10:00+08:00"
+categories: [science]
+description: "Early warning indicators built from rising variance and slowing recovery can mislead, a *Nature Climate Change* perspective argues, because the statistics do not distinguish a slow drift from an approaching fold."
+---
+
+A system approaching a fold in its dynamics tends to recover more slowly from small perturbations, and a slow recovery shows up as rising variance in a time series. That reasoning has produced a family of early warning indicators, and the indicators have been applied to lakes, to forests and to ice sheets. The reasoning is general and it has been applied to systems that differ in almost everything else. Generality is the appeal of the method and also the reason it is easy to misuse. A detector that works on any time series works without knowing what the series describes.
+
+A perspective in *Nature Climate Change* on 29 April 2025 argues that the indicators are less informative than their use suggests. The authors show that several mechanisms produce the same statistical signature without any approach to a fold, and the coincidence is not rare. A signature that several causes share is a signature that cannot identify a cause. Their argument is that the indicators measure a property of the trajectory rather than of the landscape. A trajectory that slows can be slowing towards a fold or slowing because the forcing has changed. The statistics do not separate the two, and the separation requires a model.
+
+The mechanisms they assemble are ordinary ones. A system driven by a slowly changing external variable can show rising variance as the variable moves, and a system with a changing noise amplitude shows it too. Neither case implies that a threshold is near, and both cases look the same to a detector. A changing noise amplitude is a common feature of observational series and a rare feature of models. Models are usually written with constant noise, which is why the ambiguity is invisible in simulation. An indicator validated on constant noise models is validated on a case that does not occur.
+
+The distinction the authors draw is between a critical transition and a critical slowing. Slowing is a property of the dynamics near a fixed point, and a transition is a property of the parameter path. Measuring the first does not establish the second, and the literature has often treated them as interchangeable. Critical slowing is a linear property, and a fold is a nonlinear event. A linear measurement cannot locate a nonlinear event without assumptions about the rest of the system. Those assumptions are what the perspective asks authors to state.
+
+Their remedy is to constrain the indicators with a mechanistic model. A statistical signature becomes evidence when a mechanistic model predicts the signature and the competing models do not. That is the ordinary standard of inference, and it is the standard the indicators were allowed to skip. Mechanistic models are cheap to write and expensive to falsify, and the standard is the falsification. A signature that two models predict equally is a signature that discriminates neither. The paper's standard is ordinary, and its application to this literature would change how results are reported.
+
+What the critique changes is the language that gets used. A rising variance in a monitored lake is an observation, and an observation that could mean several things should be reported as one. The paper is a warning about confidence, and warnings of that kind are cheap to heed. Reporting an observation as an observation is the discipline the paper asks for. A lake that shows rising variance is a lake to keep watching, and watching is not the same as predicting. The critique is therefore conservative in its effect and useful in its precision.
