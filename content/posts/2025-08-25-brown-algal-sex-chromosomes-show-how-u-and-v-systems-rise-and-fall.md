@@ -6,7 +6,7 @@ categories: [science]
 description: "Genomes of nine brown algae trace U and V sex chromosomes to a single origin between 450 and 224 million years ago, and show two separate routes by which they later disappeared."
 ---
 
-Sex chromosomes are usually taught as pairs of equals that diverge: X and Y, Z and W, two copies that stop recombining and then specialise. A second arrangement exists in algae and bryophytes, where one sex carries a chromosome the other lacks, and the systems are labelled U and V.
+Sex chromosomes are usually taught as pairs of equals that diverge: X and Y, Z and W, two copies that stop recombining and then specialize. A second arrangement exists in algae and bryophytes, where one sex carries a chromosome the other lacks, and the systems are labelled U and V.
 
 These U/V systems have been difficult to study because the chromosomes are small, repetitive and absent from half the population. A paper in *Nature Ecology and Evolution* on 25 August 2025 compares genomes from nine brown algal species that use different sexual systems, which allows the history to be read across lineages rather than within one.
 

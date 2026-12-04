@@ -3,7 +3,7 @@ slug: "brazilian-trial-stops-aspirin-four-days-after-stenting"
 title: "Brazilian trial stops aspirin four days after stenting and continues a P2Y12 inhibitor alone"
 date: "2025-08-31T11:15:00+08:00"
 categories: [science]
-description: "A Brazilian trial randomised patients with acute coronary syndromes to stop aspirin within four days of successful stenting and continue a potent P2Y12 inhibitor alone, against twelve months of dual therapy."
+description: "A Brazilian trial randomized patients with acute coronary syndromes to stop aspirin within four days of successful stenting and continue a potent P2Y12 inhibitor alone, against twelve months of dual therapy."
 ---
 
 Dual antiplatelet therapy after stenting prevents stent thrombosis and causes bleeding, and the two effects have been balanced for twenty years by extending the combination for a fixed period. The balance has shifted as stents have improved, because a modern stent thromboses less often than the devices the original trials tested.
@@ -18,4 +18,4 @@ The population is a limitation in both directions. An open-label design in one c
 
 There is also a version of the argument that concerns the other drug. Prasugrel and ticagrelor are more potent and less forgiving than clopidogrel, and monotherapy with either leaves no second agent to cover a missed dose. A regimen that is simpler to take and harder to take incorrectly is not the same regimen, and the trial's adherence data will be read with that in mind.
 
-A final consideration is the one patients raise. Aspirin is the drug they recognise and the one they are told never to stop, and a strategy that stops it requires an explanation at discharge that a trial protocol does not have to give. Whether the explanation is delivered is a determinant of whether the strategy works. The four-day window is also the period in which bleeding risk at the arterial puncture is highest, so the strategy withdraws aspirin exactly when the access site is least stable. That is a feature a clinician will weigh, and it is the reason the timing is reported in days rather than in months.
+A final consideration is the one patients raise. Aspirin is the drug they recognize and the one they are told never to stop, and a strategy that stops it requires an explanation at discharge that a trial protocol does not have to give. Whether the explanation is delivered is a determinant of whether the strategy works. The four-day window is also the period in which bleeding risk at the arterial puncture is highest, so the strategy withdraws aspirin exactly when the access site is least stable. That is a feature a clinician will weigh, and it is the reason the timing is reported in days rather than in months.

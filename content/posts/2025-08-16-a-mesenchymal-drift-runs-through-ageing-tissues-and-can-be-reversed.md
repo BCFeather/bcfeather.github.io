@@ -6,7 +6,7 @@ categories: [science]
 description: "Across more than 40 human tissues and 20 diseases, cells drift towards mesenchymal gene programmes, and partial reprogramming pulls the drift back before pluripotency appears."
 ---
 
-Ageing is usually described as a loss of function, and the molecular description that fits best is a loss of identity. Cells in an old liver, an old lung or a diseased kidney start to express genes that belong to mesenchyme, the connective tissue programme, and the tissue they belong to becomes harder to recognise in a transcriptome.
+Ageing is usually described as a loss of function, and the molecular description that fits best is a loss of identity. Cells in an old liver, an old lung or a diseased kidney start to express genes that belong to mesenchyme, the connective tissue programme, and the tissue they belong to becomes harder to recognize in a transcriptome.
 
 A paper in *Cell* on 14 August 2025 puts a number on that observation. Analysing expression data from more than 40 human tissues and 20 diseases, the authors find mesenchymal genes upregulated across cell types and a changed composition of stromal populations, a pattern they name mesenchymal drift.
 
