@@ -2,7 +2,7 @@
 slug: "mailed-mifepristone-matches-clinic-dispensing"
 title: "Mailed mifepristone after in-person screening matches clinic dispensing"
 date: "2024-08-01T09:10:00+08:00"
-categories: [medicine]
+categories: [science]
 description: "Dispensing mifepristone by mail after in-person screening produced abortion outcomes comparable to clinic dispensing, a study in *JAMA Internal Medicine* reports."
 ---
 

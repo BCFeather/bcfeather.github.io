@@ -2,7 +2,7 @@
 slug: "belzutifan-beats-everolimus-in-kidney-cancer"
 title: "Belzutifan beats everolimus in previously treated kidney cancer"
 date: "2024-08-21T09:30:00+08:00"
-categories: [medicine]
+categories: [science]
 description: "Belzutifan slowed progression more than everolimus in previously treated advanced renal-cell carcinoma, a trial in *The New England Journal of Medicine* reports."
 ---
 
