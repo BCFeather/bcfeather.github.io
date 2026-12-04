@@ -1,6 +1,6 @@
 ---
 slug: "a-tin-perovskite-led-trades-lifetime-for-a-different-failure"
-title: "A tin perovskite LED trades one failure for another"
+title: "Blocking tin oxidation takes a lead-free perovskite LED to 920 hours"
 date: "2026-08-20T13:30:00+08:00"
 categories: [technology]
 description: "Tin iodide perovskite light emitters fail because excess holes oxidise tin and convert the crystal to a non-emissive phase; blocking that path with formamidinium doping and a phosphine oxide gives 21.2 per cent external quantum efficiency and 920 hours of operation."

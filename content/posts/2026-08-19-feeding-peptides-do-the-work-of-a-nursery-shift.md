@@ -1,6 +1,6 @@
 ---
 slug: "feeding-peptides-do-the-work-of-a-nursery-shift"
-title: "Feeding peptides do the work of a nursery shift"
+title: "Neuropeptide F raises brood care in ants and allatostatin A suppresses it"
 date: "2026-08-19T14:45:00+08:00"
 categories: [science]
 description: "In a clonal raider ant, neuropeptide F raises alloparental care and allatostatin A lowers it, and the two peptides stay tied to nutritional state, which suggests an ancestral feeding circuit retuned for cooperative brood care."
