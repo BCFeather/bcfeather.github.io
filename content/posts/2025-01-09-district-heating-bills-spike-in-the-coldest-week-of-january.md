@@ -12,7 +12,7 @@ What a household can see of the system is the bill. In most northern cities the 
 
 The metering reform has been the attempt to change that. A building that installs a heat meter and a valve on each radiator can charge by consumption, and the households that participate pay less when they turn the valve down. The reform has been slow because the pipe network in an old building was designed for a single flow, and the household at the end of the corridor is the one that suffers when the neighbours turn their valves down.
 
-The gas behind the heat is a national question. The winter load curve in the north rises sharply in the coldest weeks, and the supply is met by the pipeline gas, the imported liquefied gas and the storage that the operators fill in the summer. The storage is the cheapest insurance and it is also the least visible, and the cities that built it are the ones that can hold the temperature when a cold front arrives for a week.
+Gas behind the heat is a national question. The winter load curve in the north rises sharply in the coldest weeks, and the supply is met by the pipeline gas, the imported liquefied gas and the storage that the operators fill in the summer. The storage is the cheapest insurance and it is also the least visible, and the cities that built it are the ones that can hold the temperature when a cold front arrives for a week.
 
 The cold week also produces the complaints that the hotline records. A radiator that is cold in one room, a building that is heated at six in the evening and cold at six in the morning, a charge that is levied on an empty flat. The complaints are about the service and the service is about the pipe, and the pipe is a piece of infrastructure that the city laid decades ago and cannot easily change.
 

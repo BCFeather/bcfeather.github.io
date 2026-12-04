@@ -6,7 +6,7 @@ categories: [culture]
 description: "The second day of the lunar year is the day of the visit to the wife's family, and the journey that a family makes on that morning has a route that is planned weeks in advance."
 ---
 
-The second day of the lunar year is the day on which a married daughter returns to her parents' home, and in the parts of the country where the custom is strongest the morning is spent on a road. The car is loaded the night before, the gifts are counted, the child is dressed in the red coat that was bought for the occasion, and the route is planned around the traffic that the navigation app predicts for the hour after breakfast.
+Day two of the lunar year is when a married daughter returns to her parents' home, and in the parts of the country where the custom is strongest the morning is spent on a road. The car is loaded the night before, the gifts are counted, the child is dressed in the red coat that was bought for the occasion, and the route is planned around the traffic that the navigation app predicts for the hour after breakfast.
 
 Custom has an old explanation and a current one. The old one is about the household that a woman left when she married, and the visit was the annual return to it. The current one is about the calendar. The first day belongs to the household she lives in, the second belongs to the household she came from, and the two are balanced by a rule that everyone accepts.
 

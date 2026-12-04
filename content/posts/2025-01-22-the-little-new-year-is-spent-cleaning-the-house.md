@@ -18,4 +18,4 @@ Its timing explains the urgency. The days between the little new year and the ev
 
 What the day shows is that a ritual can lose its explanation and keep its schedule. The kitchen god has gone and the sweet is still sold, the paper image has gone and the house is still swept, and the two survivals are what the calendar does to a practice. The date remains and the reason changes, and the household that cleans on the twenty-third is keeping a promise it cannot quite explain.
 
-For the family that has moved to a city, the day is also a link to a village. The cleaning in a rented flat is smaller than the cleaning in a farmhouse, and the sweet is bought in a supermarket rather than made at home. The scale has changed and the sequence has not, and the sequence is what the day is for.
+A family that has moved to a city finds the day a link to a village. The cleaning in a rented flat is smaller than the cleaning in a farmhouse, and the sweet is bought in a supermarket rather than made at home. The scale has changed and the sequence has not, and the sequence is what the day is for.

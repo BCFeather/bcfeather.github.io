@@ -18,4 +18,4 @@ What it costs to attend is a barrier that shapes what the public sees. A booth o
 
 What the show leaves behind, after the four days, is a set of videos and a set of contacts, and the value of the second is the part that the industry talks about. The deal that begins at a booth is a deal that a person can start with a handshake and a demonstration, and the demonstration is the reason that the show still exists in an age when a product can be launched on a website.
 
-For the visitor who is not in the industry, the show is a preview of the objects that will be in the shops in the autumn, and the preview is usually accurate about the category and wrong about the date. The gadget that is shown in January reaches a shelf in September, and the version that ships is the version that the supply chain allowed.
+A visitor from outside the industry sees the show as a preview of the objects that will be in the shops in the autumn, and the preview is usually accurate about the category and wrong about the date. The gadget that is shown in January reaches a shelf in September, and the version that ships is the version that the supply chain allowed.

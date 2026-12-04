@@ -6,13 +6,13 @@ categories: [society]
 description: "The spring travel period opens on the fourteenth of January and runs for forty days. The first morning is quiet and the last week is not, and the shape of the period is what the operators plan for."
 ---
 
-The spring travel period opens on the fourteenth of January and runs for forty days, until the twenty-second of February. The first morning is quiet in most stations, because the passengers who travel early are the ones who have finished their work for the year, and the peak that the newspapers photograph arrives in the last week before the holiday rather than on the first day.
+Spring travel opens on the fourteenth of January and runs for forty days, until the twenty-second of February. The first morning is quiet in most stations, because the passengers who travel early are the ones who have finished their work for the year, and the peak that the newspapers photograph arrives in the last week before the holiday and not on the first day.
 
-The period is a calendar invention as much as a transport one. The holiday itself is a week, the factories close for a variable stretch around it, and the schools have a longer break. The forty days are the window in which the country's movement is expected, and the operators schedule the extra trains, the extra flights and the extra staff inside that window rather than across the year.
+This period is a calendar invention as much as a transport one. The holiday itself is a week, the factories close for a variable stretch around it, and the schools have a longer break. The forty days are the window in which the country's movement is expected, and the operators schedule the extra trains, the extra flights and the extra staff inside that window and not across the year.
 
 The numbers that the transport ministry publishes each January are estimates made in December, and they have been accurate enough to plan with. The total in recent years has passed four billion passenger journeys, of which the railway carries a fraction and the highway carries most. The share that the highway carries is the part that has grown, because the car has made a journey that used to take two days into one.
 
-The railway's part of the period is the one that gets the attention. The tickets for the busiest routes sell out in minutes, the extra trains are scheduled overnight, and the stations run a queuing system that the staff rehearse in December. The capacity is stretched and it is also finite, and the finite part is the track.
+Railways carry the part of the period that gets the attention. The tickets for the busiest routes sell out in minutes, the extra trains are scheduled overnight, and the stations run a queuing system that the staff rehearse in December. The capacity is stretched and it is also finite, and the finite part is the track.
 
 What the period does to the places at both ends is a change that the local economies plan for. The coastal cities lose a share of their workforce for two or three weeks, the restaurants and the building sites slow down, and the inland counties that receive the travellers have their busiest retail month. The money that is earned in one place is spent in another, and the period is the mechanism.
 
