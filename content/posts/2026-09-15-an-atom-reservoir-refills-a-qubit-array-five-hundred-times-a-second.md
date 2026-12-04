@@ -10,7 +10,7 @@ Arrays of neutral atoms are among the most promising platforms for a large quant
 
 The new scheme separates the problem into a reservoir and a register. A continuously loaded cloud of ytterbium atoms sits beside the computing zone, and optical tweezers can pull atoms from it on demand, at rates up to 500 per second. The reservoir never empties because it is fed continuously. The tweezers are steered acousto-optically, so a new trap can be created at an empty site without moving the array.
 
-Initialisation is the number that matters for a computer. Including single-atom preparation, non-destructive imaging and state initialisation, a randomized filling procedure reaches 30 qubits per second. That is far below the delivery rate from the reservoir, because the preparation and the verification cost more time than the transfer.
+Initialization is the number that matters for a computer. Including single-atom preparation, non-destructive imaging and state initialization, a randomized filling procedure reaches 30 qubits per second. That is far below the delivery rate from the reservoir, because the preparation and the verification cost more time than the transfer.
 
 Holding the atoms in a metastable state of ytterbium is what makes the scheme compatible with a working register. Atoms already computing are not disturbed by the reloading, because the light used to move new atoms couples to a transition the metastable qubits do not use. Filling the array therefore does not scramble the circuit. Non-destructive imaging is what lets the system check that a site is occupied before a gate is scheduled there.
 

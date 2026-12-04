@@ -6,7 +6,7 @@ categories: [science]
 description: "Sequential insertion and removal of a nitrogen atom rearranges pyridine so that substituents end up at predictable new positions, turning positional isomers that each needed a synthesis into one reaction."
 ---
 
-Pyridine isomers differ only in where the nitrogen sits, and that difference decides how a molecule binds, how it is metabolised and whether it is a drug. Converting one isomer into another has not been possible directly, so medicinal chemists have had to build each ring separately, which is slow and often incompatible with the rest of a molecule. Each isomer is a separate target, and a medicinal chemistry campaign often makes all of them to find which one binds. That is expensive in time and in material, and it is why a rearrangement would matter more than another coupling.
+Pyridine isomers differ only in where the nitrogen sits, and that difference decides how a molecule binds, how it is metabolized and whether it is a drug. Converting one isomer into another has not been possible directly, so medicinal chemists have had to build each ring separately, which is slow and often incompatible with the rest of a molecule. Each isomer is a separate target, and a medicinal chemistry campaign often makes all of them to find which one binds. That is expensive in time and in material, and it is why a rearrangement would matter more than another coupling.
 
 A reaction now moves the nitrogen. The strategy is to insert a nitrogen atom into the ring and then remove a different one, so that the heteroatom ends up at a new position while the ring itself survives. Because the intermediates are aromatic and the operations are selective, the sequence works on molecules far more elaborate than pyridine itself.
 

@@ -6,7 +6,7 @@ categories: [science]
 description: "A scaffolded DNA computer executes ten programs, including multiplication by three and a hundred-bit addition, without error correction or fine kinetic control, because its strand displacement steps are thermodynamically downhill."
 ---
 
-DNA computing has usually been described as a series of reactions that a chemist has to tune: concentrations, temperatures, strand lengths and hybridization rates all matter, and a circuit that works on one bench fails on another. A design reported now executes arithmetic without that tuning, and the authors argue the reason lies in thermodynamics and not in kinetics. Earlier circuits added small numbers or recognised patterns, and each needed its own buffer, its own temperature and its own readout.
+DNA computing has usually been described as a series of reactions that a chemist has to tune: concentrations, temperatures, strand lengths and hybridization rates all matter, and a circuit that works on one bench fails on another. A design reported now executes arithmetic without that tuning, and the authors argue the reason lies in thermodynamics and not in kinetics. Earlier circuits added small numbers or recognized patterns, and each needed its own buffer, its own temperature and its own readout.
 
 The device is built on a scaffold, with the logic implemented as strand displacement across a fixed architecture. Ten programs were run on it, including multiplication by three, division by two, an eight-bit parity check and the addition of 25-digit numbers, which is a hundred bits of computation. Small instances finish in under a minute. The scaffold is a long single strand folded into a rectangle, with the gates held at fixed positions so that a signal travels along a defined path.
 
