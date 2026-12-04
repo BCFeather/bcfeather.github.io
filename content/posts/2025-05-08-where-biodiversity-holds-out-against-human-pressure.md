@@ -16,4 +16,4 @@ The result is that the places where biodiversity persists are not always the pla
 
 Sampling is the limit. Survey coverage is uneven, and a region that has been studied less will look emptier than it is. Authors weight by coverage and report the regions where the correction is largest, and those regions are where the map is weakest. Uneven sampling is the oldest problem in global ecology, and it is a problem of where the money went. A region studied by few surveys is a region whose map value is a guess with a confidence interval.
 
-What the map is for is prioritisation. A conservation budget spent where pressure is high and persistence is still possible buys more than one spent where nothing is left, and the map identifies that middle ground. The middle ground is also the ground that a political process finds hardest to protect.
+What the map is for is prioritization. A conservation budget spent where pressure is high and persistence is still possible buys more than one spent where nothing is left, and the map identifies that middle ground. The middle ground is also the ground that a political process finds hardest to protect.
