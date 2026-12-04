@@ -1,14 +1,14 @@
 ---
 slug: "a-relative-of-animals-forms-bodies-by-gathering"
-title: "Ministeria vibrans gathers into stable groups that express animal genes"
+title: "*Ministeria vibrans* gathers into stable groups that express animal genes"
 date: "2026-08-19T09:20:00+08:00"
 categories: [science]
-description: "The marine phagotroph Ministeria vibrans builds aggregates whose kinetics repeat and whose cells express animal adhesion, signalling and transcription genes, which places aggregative multicellularity close to the animal stem."
+description: "The marine phagotroph *Ministeria vibrans* builds aggregates whose kinetics repeat and whose cells express animal adhesion, signalling and transcription genes, which places aggregative multicellularity close to the animal stem."
 ---
 
 Multicellularity has been invented many times, and the routes differ in how cells arrive in the same body. Slime moulds and some bacteria aggregate and later disperse, while animals build theirs from a single cell that divides. The single-celled lineages closest to animals have mostly been studied for what they lack, which is why a report that one of them aggregates is worth attention. The behaviour had been reported anecdotally before, and what is new is that it can now be triggered on demand and measured.
 
-Ministeria vibrans is a marine cell that swims, extends fine processes and feeds on bacteria. In culture it forms aggregates that are homogeneous, repeat the same kinetics from one run to the next, and persist for long periods. Crowding alone does not explain them, since the cells join under conditions where dispersed growth continues alongside. Aggregates form within hours, reach a stable size and stay intact for days, which is long enough for feeding and mating to matter.
+*Ministeria vibrans* is a marine cell that swims, extends fine processes and feeds on bacteria. In culture it forms aggregates that are homogeneous, repeat the same kinetics from one run to the next, and persist for long periods. Crowding alone does not explain them, since the cells join under conditions where dispersed growth continues alongside. Aggregates form within hours, reach a stable size and stay intact for days, which is long enough for feeding and mating to matter.
 
 Two ordinary benefits plausibly maintain the behaviour. Feeding improves inside a group, because a cluster of cells intercepts prey that a solitary swimmer would miss. Mating may improve as well, since relatives that stay close encounter each other more often than cells that drift apart, and the authors present both as candidate drivers. The authors counted prey captured per cell and pairs formed, so both benefits are measured and not merely asserted.
 

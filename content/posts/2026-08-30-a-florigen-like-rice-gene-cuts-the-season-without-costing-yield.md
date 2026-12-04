@@ -3,12 +3,12 @@ slug: "a-florigen-like-rice-gene-cuts-the-season-without-costing-yield"
 title: "A florigen-like rice gene cuts the season without costing yield"
 date: "2026-08-30T08:25:00+08:00"
 categories: [science]
-description: "The rice locus TGW1a carries a florigen-like gene that advances flowering and enlarges grain, and separating it from a linked allele that limits grain number gives both a shorter season and a higher yield."
+description: "The rice locus *TGW1a* carries a florigen-like gene that advances flowering and enlarges grain, and separating it from a linked allele that limits grain number gives both a shorter season and a higher yield."
 ---
 
 Farming systems that grow two or three crops a year need each crop to finish quickly, and the constraint has been that early flowering usually costs yield. The plant has less time to fill grain, so a short season buys calendar space at the price of tonnage. A rice locus that advances flowering while increasing grain size therefore matters beyond the field it was found in. A shorter season also spreads labour and machinery across the year, which is why agronomists keep asking breeders for early varieties.
 
-TGW1a is the name of the locus, and it turned up in a comparison of rice accessions that differ in flowering time and in grain yield. Instead of studying one elite variety, the authors screened a panel and looked for a region associated with both traits at once, which is the design that can find a coupling rather than assume one.
+*TGW1a* is the name of the locus, and it turned up in a comparison of rice accessions that differ in flowering time and in grain yield. Instead of studying one elite variety, the authors screened a panel and looked for a region associated with both traits at once, which is the design that can find a coupling rather than assume one.
 
 Underneath sits a gene encoding a protein resembling florigen, the mobile signal that travels from leaf to shoot apex and tells the plant to flower. Its concentration rises in leaves under inductive day lengths, and the shoot apex responds once enough has arrived. Florigen dosage is a known lever on heading date, so a variant that raises it early is consistent with what the physiology predicts.
 
