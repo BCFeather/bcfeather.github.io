@@ -1,0 +1,19 @@
+---
+slug: diamond-deepclust-sorts-19-billion-proteins-into-544-million-clusters-and-improves-alphafold2
+title: DIAMOND DeepClust sorts 19 billion proteins into 544 million clusters and improves AlphaFold2
+date: 2026-03-24T09:25:00+08:00
+categories: [science]
+description: A cascaded clustering method scales to trillions of sequences, aggregates 19 billion biosphere proteins into 544 million nonsingleton clusters, and the resulting database improves structure prediction with AlphaFold2, *Nature Methods* reports.
+---
+
+Comparative genomics now compares billions of proteins, and a multiple sequence alignment needs a set of homologues to be useful. Clustering is how that set is defined, and clustering at planetary scale must stay sensitive at low identity, where homologues are faint. Structure prediction depends on the depth of the alignment, so a missed homologue is a worse model. Deep alignments improve a model because covariation between positions is the signal a structure predictor learns from. Clustering is also how a protein family is counted, and the count changes with the identity threshold.
+
+The authors developed DIAMOND DeepClust, a cascaded and fast clustering method for organising protein space. They clustered 19 billion biosphere proteins and released the resulting database for download. They then tested whether the clusters improve structure prediction with AlphaFold2. The paper appeared in Nature Methods on 24 March. A cascade is a sequence of filters, and each filter is tuned to a different level of similarity. The database is distributed for download, which makes the clustering a resource rather than a result.
+
+The 19 billion proteins fall into 544 million nonsingleton clusters. The method scales to trillions of sequences while retaining sensitivity at low identity. Using the DeepClust database enhances structure prediction with AlphaFold2. 544 million clusters from 19 billion proteins averages about 35 members, and the distribution is far from even.
+
+A cascade runs progressively more sensitive searches, so cheap comparisons remove the easy homologues first and expensive alignments are spent only where the answer is uncertain. That structure is what lets the method reach trillions of sequences without abandoning low-identity matches. Cluster membership also defines the alignment depth that a structure predictor consumes, which is the link between the database and the improved models. Low-identity sensitivity is where a fast method usually fails, since speed comes from discarding weak matches. The improvement in AlphaFold2 is the test that the clusters contain homologues a predictor can use.
+
+Cluster quality is judged by downstream performance, and a clustering that merges distant families will still produce deep alignments that mislead. Fragmented proteins and multidomain sequences are hard to place, and a cluster is a set rather than a phylogeny. The computational cost of the cascade is not reported in the abstract, and the resource requirement decides who can rebuild the database. A cluster that mixes two families produces an alignment whose columns do not correspond, and the predictor learns noise. Updates are a practical problem, since a database this size is rebuilt rarely and sequences accumulate continuously.
+
+Metagenomic dark matter is the largest set of sequences with no cultured representative, and clustering is the first step towards giving them a function. A cluster is also a unit for annotation transfer, which is how a protein with no experiment acquires a name. Refining the clusters with structural information is the next improvement. Annotation transfer from a characterised member is the function a cluster most directly supplies. Adding structure to the clustering criterion would separate families that sequence alone cannot resolve.
