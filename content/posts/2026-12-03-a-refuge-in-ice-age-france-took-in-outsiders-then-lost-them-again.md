@@ -1,0 +1,19 @@
+---
+slug: "a-refuge-in-ice-age-france-took-in-outsiders-then-lost-them-again"
+title: "A refuge in ice-age France took in outsiders, then lost them again"
+date: "2026-12-03T17:05:00+08:00"
+categories: [science]
+description: "A genomic transect across ten thousand years of the last ice age finds southwestern France keeping its own ancestry while admitting Siberian and Italian lineages that later vanish from the record."
+---
+
+Southwestern France has long served as the textbook glacial refugium, a corner of Europe where people were supposed to have sat out the cold in place, and the density of painted caves along the Dordogne made the story easy to believe. Genomes have complicated it. A transect of ancient DNA covering 23,000 to 13,000 years before present finds the Franco-Iberian line persisting throughout, punctuated by arrivals that appear once and then disappear.
+
+Six individuals carry the transect, which the group reports in *Nature* on 2 December, several of them drawn from museum collections that were excavated a century ago. That provenance shapes what the set can support: the sampling is opportunistic at each end of the period, and the density of genomes thins exactly where the transitions happen. Each specimen was dated directly and sequenced to the standard the field now sets, with the checks for contamination that decide whether a trace ancestry is real, and a comparison against present-day and published ancient genomes in place of any assumption about who was living where.
+
+The oldest genome, from a Badegoulian context laid down near the coldest part of the last glaciation, holds ancestry from Ancient North Eurasians, whose source is Siberia, and it also carries the earliest trace of ancestry associated with the Balkan and Italian refugia. Three ancestries meet in one person in the middle of a glacial maximum, and the mix does not persist: later genomes from the same region carry none of the combination, so the snapshot stands alone at the coldest point of the record.
+
+Franco-Iberian ancestry endures, and then takes two separate injections from the Italian refuge, both of which fall near climate upturns. The first arrives around 19,200 years before present, during the Middle Magdalenian. The second comes at about 14,200 years before present and belongs to the larger turnover at the end of the Upper Palaeolithic. Both land near the warm intervals that interrupt the glacial sequence in the North Atlantic, which is the pattern a climate-driven movement of people between refugia would produce, and also the pattern that a better-dated coincidence would produce by accident. Transient admixture of that kind is a record of contact without integration, or of integration followed by replacement.
+
+Neanderthal ancestry supplies an independent line of evidence. Genomes carrying Franco-Iberian ancestry hold a higher share of it than other ancient Eurasian genomes do, which fits the refugium having escaped the dilution that came with later dispersals elsewhere. Two readings fit. A long residence beside Neanderthals in Iberia would give the refugium more opportunity for the mixture that later dispersals carried away elsewhere; so would isolation, since a small population loses archaic segments slowly and drifts them to high frequency by chance. The transect holds both open, and distinguishing them needs samples from before the refuge formed.
+
+Six genomes cannot carry a demographic model, and the paper treats them as a transect rather than as a census. The gaps are wide enough that an arrival could be missed entirely, and a lineage that appears once may have been present for centuries before the individual who carries it died. Sampling the Pyrenees on both sides, and filling the intervals around 19,200 and 14,200 years before present, is the work that would turn a sequence of snapshots into a rate.
