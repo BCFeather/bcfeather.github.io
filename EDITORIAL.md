@@ -133,6 +133,8 @@ The description is a sentence of narrative, not a citation. It says what happene
 
 A title names the finding, the object or the turn, and it is read in a list of thirty others. Plain noun phrases, verb phrases and clauses do the work. Titles opening on `A`, `An` or `The` are limited rather than banned, and the `A/The [noun] that [verb]` shape is avoided because it reads as a catalogue entry.
 
+A title carries a named subject and the verb that says what happened to it: what was measured, what rose or fell, what the mechanism turned out to be. Two or three words of abstraction are a heading rather than a title, since a reader scanning thirty of them cannot tell one result from another, and the same few nouns recur across a month until the list stops distinguishing anything.
+
 A title is roman from the first word to the last. Anything the body would have to italicize — a journal title, the title of a work, a gene symbol, a Latin binomial, a variable, an algebraic formula — is kept out of the title rather than set in a form that cannot carry it. A formula in a title is a sign that the title is naming the notation instead of the finding.
 
 * *Verb clause*: `Bicarbonate does not save lives in acidotic shock`
@@ -140,6 +142,9 @@ A title is roman from the first word to the last. Anything the body would have t
 * *Colon, object and angle*: `Optical links in orbit: why satellites stopped calling home`
 * *Catalogue shape to avoid*: `The paper that rewrote the field`
 * *Variable kept out of the title, rejected*: `Six-sevenths of n colours suffice` → `Six-sevenths as many colours as vertices suffice`
+* *Heading, rejected*: `Ocean heat` → `Ocean heat reaches the deepest basin on record`
+* *Heading, rejected*: `Gut bacteria` → `Gut bacteria set the dose at which a common drug stops working`
+* *Heading, rejected*: `A new map` → `A map of every fold in the viruses of the open ocean`
 
 A colon title is welcome where it carries both object and angle, and colon titles are capped at **a fifth of a month's posts**; the ceiling is a ceiling and not a target. Mechanical uniformity across a batch is a defect even where every individual title passes.
 
