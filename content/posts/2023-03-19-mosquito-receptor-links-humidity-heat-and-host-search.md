@@ -1,0 +1,19 @@
+---
+slug: "mosquito-receptor-links-humidity-heat-and-host-search"
+title: "A mosquito receptor links humidity, heat and the search for a host"
+date: "2023-03-19T16:05:00+08:00"
+categories: [science]
+description: "The ionotropic receptor *Ir93a* mediates both humidity and heat sensing in malaria and dengue mosquitoes, guiding host proximity, blood feeding and the search for egg-laying sites, the team reports in *Neuron*."
+---
+
+Female mosquitoes need blood meals to reproduce and humid sites to lay eggs, and both host location and oviposition depend on sensory cues that include heat and humidity. The receptors that detect humidity in mosquitoes have been difficult to identify, partly because genetic tools are harder to apply in non-traditional model organisms. A receptor shared between the malaria vector Anopheles gambiae and the dengue vector Aedes aegypti would be a plausible target for control.
+
+In *Neuron* in March 2023, the authors identify the mosquito humidity sensors using generalizable genetic approaches and show that the ionotropic receptor Ir93a mediates both hygrosensation and thermosensation. They tested its role in host proximity detection and blood feeding, then followed gravid females after a blood meal to ask whether the same receptor guides them to high-humidity egg-laying sites. The work spans two major vector species and links a molecular receptor to behaviour.
+
+Ir93a-dependent sensors drive human host proximity detection and blood-feeding behaviour, consistent with the overlapping short-range heat and humidity gradients that a host emits. After blood feeding, gravid females require Ir93a to seek the high humidity associated with preferred egg-laying sites, so one receptor contributes to two stages of the reproductive cycle. The shared reliance on Ir93a in Anopheles gambiae and Aedes aegypti indicates a conserved sensory solution across distantly related vectors.
+
+The design is credible because the authors use genetic perturbation in both species and connect the receptor to distinct behaviours rather than only to neural responses. Heat and humidity are physically coupled near a host, and a receptor that responds to both can simplify the sensory task of locating a warm, moist body, while the post-feeding oviposition role shows that the same channel is reused in a different behavioural context. The conservation across two genera strengthens the case that Ir93a is a broad vector-control target.
+
+The experiments were conducted in laboratory and controlled behavioural settings, and field conditions include wind, odour and visual cues that may compensate when Ir93a is disrupted. The study does not show that blocking Ir93a would reduce disease transmission in wild mosquito populations, and receptor redundancy or alternative humidity sensors could preserve some behaviour. The ecological role of humidity sensing in non-vector insects and the safety of any intervention also remain to be assessed. The receptor was characterized mainly through loss-of-function mutants and behavioural assays, so the precise ion currents and the neural circuits that convert humidity into a search decision are not fully mapped, and those details matter for designing a selective compound that does not disturb other sensory channels.
+
+Field trials with receptor disruption or targeted repellents, together with tests of how other cues compensate, would determine whether Ir93a is a practical control target. For vector biology, the result unifies host seeking and oviposition around a shared humidity-and-heat receptor and suggests that interventions aimed at sensory disruption could affect multiple stages of the mosquito life cycle. The next step is to translate the receptor biology into compounds or genetic strategies that work under real-world conditions.

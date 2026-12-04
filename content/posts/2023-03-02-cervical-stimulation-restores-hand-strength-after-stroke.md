@@ -1,0 +1,19 @@
+---
+slug: "cervical-stimulation-restores-hand-strength-after-stroke"
+title: "Cervical spinal cord stimulation restores hand strength after stroke in two patients"
+date: "2023-03-02T10:25:00+08:00"
+categories: [science]
+description: "Two stroke survivors with chronic arm paralysis gained grip strength and hand speed from epidural stimulation of the cervical spinal cord in a first-in-human study, the team reports in *Nature Medicine*."
+---
+
+After a stroke damages descending commands from the motor cortex, the arm and hand can remain paralysed for years even though the spinal circuits below the lesion stay intact. Rehabilitation and conventional stimulation target muscle or peripheral nerves, and they help some patients but rarely restore the fine control that daily tasks require. The unresolved question was whether stimulating the cervical spinal cord itself could recruit the surviving motor circuits and translate that recruitment into usable hand movement.
+
+In *Nature Medicine* in March 2023, a first-in-human study reports results from two participants with chronic post-stroke hemiparesis. Each was implanted for 29 days with two linear leads in the dorsolateral epidural space, targeting spinal roots C3 to T1 so that excitation of arm and hand motoneurons would rise. Continuous stimulation through selected contacts was paired with rehabilitation, and the team measured strength, kinematics and functional tasks before, during and after the implant period.
+
+The central numbers come from the two participants rather than a group average. Grip force rose by 40 per cent in the first participant and by 108 per cent in the second, while movement speed improved by roughly 30 to 40 per cent. Both could perform movements during stimulation that they could not perform without it, and some gains persisted after stimulation was switched off. No serious adverse events were reported over the implantation period, which is reassuring but cannot establish safety in a larger population.
+
+The design makes the mechanism plausible because the leads sit over the cervical roots that supply the arm and hand, and stimulation is tuned to contacts that recruit the relevant motoneuron pools without triggering painful contractions. Pairing stimulation with practice matters, since the spinal circuits are asked to drive movement while the patient repeats functional tasks, and the persistence of some improvement after stimulation stops suggests that training and plasticity contribute alongside the immediate electrical effect. The team used individualized contact selection rather than a fixed programme, which suits the different lesion locations and residual pathways of the two participants.
+
+Two participants cannot establish efficacy, and the authors say so explicitly. The study has no control group, no blinding of the participants to stimulation, and only a short follow-up, so placebo effects, practice and natural recovery cannot be separated from the device. The participants were selected for a specific pattern of residual function, and results in two carefully chosen cases may not generalize to severe paralysis or to strokes at other levels. The persistence of gains also needs a longer observation window, since improvements that fade after the leads are removed would change the clinical model.
+
+A larger controlled trial with standardized stimulation, blinded assessment and longer follow-up would determine whether the approach helps a defined subgroup and whether the benefit survives after the implant is removed. The practical question for practice is which patients retain enough spinal circuitry to respond, and imaging or electrophysiological markers could identify them before surgery. If the effect replicates, cervical stimulation would sit alongside rehabilitation as an assistive and possibly restorative tool, but the current evidence is a promising signal from two cases rather than a treatment ready for routine use.

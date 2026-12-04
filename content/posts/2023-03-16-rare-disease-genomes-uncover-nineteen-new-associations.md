@@ -1,0 +1,19 @@
+---
+slug: "rare-disease-genomes-uncover-nineteen-new-associations"
+title: "Seventy-seven thousand genomes uncover nineteen new rare-disease associations"
+date: "2023-03-16T10:15:00+08:00"
+categories: [science]
+description: "A compact database of rare variants and phenotypes from 77,539 sequenced participants, analysed with a Bayesian association method, identifies 19 previously unknown gene-disease links across 269 rare disease classes, the team reports in *Nature Medicine*."
+---
+
+More than half of rare diseases still lack a known genetic cause, even though large sequencing cohorts now exist. The bottleneck is analytical: rare variants are sparse, phenotypes are heterogeneous, and a method must combine genotypes and clinical labels across tens of thousands of people without drowning in noise. A compact, portable database and a Bayesian association method offer a way to find new gene-disease links at scale.
+
+In *Nature Medicine* in March 2023, the authors describe Rareservoir, a compact database of rare-variant genotypes and phenotypes from 77,539 participants sequenced by the 100,000 Genomes Project. They used the Bayesian association method BeviMed to infer links between genes and each of 269 rare disease classes assigned by clinicians, then validated the strongest candidates in other cohorts and with bioinformatic and experimental work. The pipeline is designed to be lightweight enough for other rare-disease cohorts to reuse.
+
+The analysis identified 241 known associations and 19 previously unidentified ones across the 269 disease classes. Three new links were validated in detail: loss-of-function variants in *ERG* cause primary lymphoedema, truncating variants in the last exon of *PMEPA1* produce Loeys-Dietz syndrome, and loss-of-function variants in *GPR156* give rise to recessive congenital hearing impairment. The validation combined pedigree searches in independent cohorts with functional evidence, so the three claims rest on more than a statistical association.
+
+The design makes the discovery credible because the cohort is large and phenotyped by clinicians, the Bayesian method borrows strength across variants in a gene, and the new candidates are checked against external pedigrees rather than accepted on the internal data alone. The *ERG* and *PMEPA1* findings fit known biology of lymphatic development and transforming growth factor signalling, while *GPR156* fits a receptor role in hearing, which supplies mechanistic plausibility. The compact database also lowers the computing barrier for groups that cannot store and process a full genome cohort.
+
+Nineteen new associations among 269 classes leave many rare diseases unsolved, and the work does not claim that the remaining causes are found. The cohort is drawn from a specific health system and ancestry mix, Bayesian associations depend on prior assumptions and on the accuracy of clinical labels, and the three validated genes are a selected subset rather than proof that every new link is causal. The experimental validation for some candidates is limited, and rare variants in non-European populations may be underrepresented, which matters because rare disease genetics is strongly ancestry-dependent and diagnostic panels built on one population can miss causes in others.
+
+Repeating the analysis in more diverse cohorts, with functional assays for every candidate and with standardized phenotype ontologies, would broaden the reach and strengthen the causal claims. For clinicians, the 19 associations offer new diagnostic targets and candidate genes for unsolved cases, and the Rareservoir model shows how a large cohort can be compressed into a reusable resource. The practical next step is integration with diagnostic sequencing pipelines, so that newly validated genes can be returned to patients and families.

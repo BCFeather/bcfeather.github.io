@@ -1,0 +1,19 @@
+---
+slug: "base-editing-restores-t-cells-in-cd3d-scid"
+title: "Adenine base editing restores T-cell generation in CD3 delta SCID cells"
+date: "2023-03-22T10:30:00+08:00"
+categories: [science]
+description: "Adenine base editing corrected the pathogenic CD3D mutation in patient haematopoietic stem cells at 71.2 per cent efficiency and restored mature T-cell production in organoids and mice, the team reports in *Cell*."
+---
+
+CD3 delta severe combined immunodeficiency is a devastating inherited immune disorder caused by mutations in CD3D, which encodes an invariant chain of the T-cell receptor complex. Without functional CD3 delta, thymocytes cannot mature into T cells, and patients require lifelong immune support or a stem-cell transplant. A one-time gene-editing approach that corrects the mutation in the patient's own blood stem cells would avoid donor matching and graft-versus-host disease.
+
+In *Cell* in March 2023, the authors used adenine base editing to restore CD3 delta in autologous haematopoietic stem and progenitor cells from a patient with CD3 delta SCID. They delivered mRNA encoding a laboratory-evolved adenine base editor together with a guide RNA, then tested edited cells in artificial thymic organoids and in immunodeficient mice. The work moves from correction efficiency to T-cell function and long-term stem-cell engraftment.
+
+The editing achieved a 71.2 per cent plus or minus 7.85 per cent correction of the pathogenic mutation in three patient samples. Edited stem cells differentiated in artificial thymic organoids into mature T cells with diverse T-cell receptor repertoires and receptor-dependent functions, and transplantation into immunodeficient mice produced an 88 per cent reversion of the CD3D defect in human CD34-positive cells isolated from bone marrow after 16 weeks. The mouse result indicates correction of long-term repopulating stem cells rather than only short-lived progenitors. The corrected cells retained receptor-dependent function, meaning the mature T cells could respond through their T-cell receptor rather than merely expressing the CD3 protein.
+
+The design is credible because it tests the full chain from molecular correction to functional T cells and then to engraftment. Base editing corrects the point mutation without creating double-strand DNA breaks, which reduces the risk of large rearrangements associated with nuclease cutting, and the organoid assay provides a human thymic environment in which T-cell maturation can be measured. The diverse receptor repertoire is important, since a corrected cell population that produces only a few clones would not restore broad immunity.
+
+Preclinical evidence from a small number of patient samples and mice cannot establish safety or efficacy in humans. Editing efficiency varied around the mean, and off-target base edits, delivery efficiency and the durability of corrected stem cells require careful measurement before clinical use. The artificial organoids and immunodeficient mice do not fully reproduce a human thymus or immune system, and the study does not report clinical outcomes in a treated patient. The three patient samples and the mouse xenograft model are preclinical, and the work does not report manufacturing yield, dosing or engraftment in a human recipient.
+
+A clinical trial with long-term follow-up, off-target sequencing and immune-function monitoring would determine whether the approach can restore durable T-cell immunity. For patients with CD3 delta SCID, the strategy offers a potential autologous one-time treatment, and the platform could extend to other point-mutation immunodeficiencies. The next step is manufacturing-scale editing and safety testing, so that the preclinical promise can be translated without delaying the standard transplant options that patients currently have.

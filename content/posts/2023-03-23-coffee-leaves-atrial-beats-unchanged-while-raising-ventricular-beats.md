@@ -1,0 +1,19 @@
+---
+slug: "coffee-leaves-atrial-beats-unchanged-while-raising-ventricular-beats"
+title: "Coffee leaves atrial beats unchanged while raising ventricular beats in a trial"
+date: "2023-03-23T13:50:00+08:00"
+categories: [science]
+description: "A randomized case-crossover trial of 100 adults found caffeinated coffee did not significantly increase premature atrial contractions but was associated with more premature ventricular contractions, more steps and less sleep, the authors report in *The New England Journal of Medicine*."
+---
+
+Coffee is consumed by billions of people, yet its acute effects on heart rhythm, activity, sleep and glucose remain debated, and observational studies are vulnerable to confounding by the habits of coffee drinkers. A randomized crossover design in which the same adults alternate between caffeinated coffee and caffeine avoidance can isolate short-term effects while controlling for stable personal differences. Continuous monitors make the outcomes objective rather than dependent on recall.
+
+In *The New England Journal of Medicine* in March 2023, the authors report a prospective randomized case-crossover trial in 100 adults who wore a continuous electrocardiogram device, a wrist accelerometer and a continuous glucose monitor. Over 14 days, daily text messages randomly instructed participants to consume caffeinated coffee or avoid caffeine, and adherence was checked through surveys, receipts and geofencing of coffee-shop visits. The primary outcome was the mean number of daily premature atrial contractions.
+
+Caffeinated coffee was associated with 58 daily premature atrial contractions compared with 53 on caffeine-free days, a rate ratio of 1.09 with a 95 per cent confidence interval of 0.98 to 1.20 and *P*=0.10, so the primary outcome was not significantly different. Premature ventricular contractions were higher, at 154 versus 102 daily events, rate ratio 1.51 with an interval of 1.18 to 1.94. Coffee days also brought about 1,058 more steps, 36 fewer minutes of sleep, and essentially unchanged glucose, at 95 versus 96 milligrams per decilitre.
+
+The crossover design makes the comparison credible because each participant serves as their own control, and randomization across days balances time-varying factors such as schedule and sleep. The continuous ECG and accelerometer capture outcomes that participants cannot reliably report, and the adherence checks reduce the chance that assigned avoidance was ignored. The trial measured several outcomes in the same people, which gives a coherent picture of acute effects rather than a single isolated endpoint.
+
+The trial lasted only 14 days and enrolled 100 generally ambulatory adults, so it does not establish long-term effects on arrhythmia, cardiovascular events or diabetes, and the results may not apply to people with established heart disease or heavy caffeine use. The secondary outcomes were numerous, and some associations, such as the ventricular beats, should be interpreted with attention to multiple testing, and the trial was not designed to detect rare arrhythmic events or clinical outcomes such as stroke. Caffeinated coffee is a complex mixture, so the trial cannot attribute every effect to caffeine alone, and sleep reduction may reflect timing or dose.
+
+Longer trials in patients with arrhythmia risk, with standardized caffeine doses and clinical endpoints, would clarify whether the transient increase in ventricular beats matters. For healthy adults, the result supports a nuanced message: coffee did not significantly raise atrial contractions, but it was associated with more ventricular beats, more activity and less sleep. The practical next step is individualized advice that considers timing, sleep and personal rhythm history rather than a blanket recommendation to avoid or increase coffee.

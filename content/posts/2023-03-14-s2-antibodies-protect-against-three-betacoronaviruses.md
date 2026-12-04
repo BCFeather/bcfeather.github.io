@@ -1,0 +1,19 @@
+---
+slug: "s2-antibodies-protect-against-three-betacoronaviruses"
+title: "Antibodies against the conserved S2 region protect against three betacoronaviruses"
+date: "2023-03-14T16:40:00+08:00"
+categories: [science]
+description: "Antibodies isolated from recovered and vaccinated donors target the conserved S2 fusion machinery and protect animals against SARS-CoV-1, SARS-CoV-2 and MERS-CoV, the group reports in *Immunity*."
+---
+
+The receptor-binding domain of the coronavirus spike has dominated vaccine design, but it mutates quickly, and Omicron and its subvariants have shown how antibodies focused on that domain can lose neutralizing power. The S2 region of the spike is more conserved because it carries the fusion machinery that merges the viral and host membranes, making it an attractive target for antibodies that work across coronaviruses. Whether antibodies against S2 can protect against the three deadly betacoronaviruses that have spilled into humans remained to be shown.
+
+In *Immunity* in March 2023, the authors isolated a large panel of broadly neutralizing antibodies from donors who had recovered from SARS-CoV-2 and then been vaccinated, and screened them against the conserved S2 fusion region. Selected antibodies were tested in animal models against SARS-CoV-1, SARS-CoV-2 and MERS-CoV, and structural studies mapped how they bind the spike. The combination of human antibodies, in vivo challenge and structure links a molecular target to protection.
+
+The selected antibodies showed broad in vivo protection against all three deadly betacoronaviruses, a range that antibodies aimed at the variable receptor-binding domain rarely achieve. The structural analysis identified common binding features on S2 that the antibodies share, which suggests a route to vaccines that elicit similar responses rather than relying on a single variant-specific epitope. The paper does not report a single headline neutralization titre in the abstract, so the strength of protection should be read from the challenge outcomes and the structural breadth rather than from one number.
+
+Credibility comes from the design, because the antibodies come from human donors with hybrid immunity, the state in which the immune system has seen both infection and vaccination, and because protection is tested across three viruses rather than only against SARS-CoV-2. Structural mapping shows that the antibodies engage conserved elements of the fusion machinery, which explains why they remain active as the receptor-binding domain evolves. The shared features also indicate which epitopes a pan-betacoronavirus vaccine should present to the immune system.
+
+Animal challenges do not establish protection in humans, and the antibodies were selected from a small set of donors whose immune histories may not represent the general population. The study does not show that S2 antibodies alone prevent infection, since they may reduce disease rather than block entry, and the durability of the response and the risk of viral escape at the conserved site remain open. Structural breadth in a dish and protection in mice are different levels of evidence, and the route from a monoclonal antibody to a vaccine is long.
+
+Human challenge or efficacy trials, together with longer follow-up of antibody persistence and escape monitoring, would determine whether S2-directed antibodies translate into clinical protection. For vaccine design, the shared structural features offer a template for immunogens that focus the response on the fusion machinery, and the antibodies themselves could be developed as passive therapies for high-risk patients. The immediate contribution is a set of validated targets and a demonstration that one conserved region can cover three coronaviruses, while the clinical and vaccine work remains ahead.

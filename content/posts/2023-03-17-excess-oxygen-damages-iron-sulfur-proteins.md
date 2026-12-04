@@ -1,0 +1,19 @@
+---
+slug: "excess-oxygen-damages-iron-sulfur-proteins"
+title: "Excess oxygen damages iron-sulfur proteins and cycles damage through respiration"
+date: "2023-03-17T09:25:00+08:00"
+categories: [science]
+description: "High oxygen destabilizes a specific set of iron-sulfur cluster proteins, with the electron transport chain most vulnerable, creating a feedback loop of tissue hyperoxia and further damage, the authors report in *Molecular Cell*."
+---
+
+Oxygen is essential for aerobic life but toxic in excess, and the molecular pathways that hyperoxia damages have been difficult to isolate because many cellular processes fail at once. Iron-sulfur cluster proteins are plausible targets, since their metal cofactors are sensitive to oxidation, but the specific subset and the sequence of damage remain unclear. A systematic mapping across pathways, cells and a mouse model can identify the vulnerable machinery and the feedback that amplifies injury.
+
+In *Molecular Cell* in March 2023, the authors systematically examined major cellular pathways affected by excess molecular oxygen, using biochemical assays, primary human lung cells and a mouse model of pulmonary oxygen toxicity. They focused on proteins containing iron-sulfur clusters and traced the consequences for diphthamide synthesis, purine metabolism, nucleotide excision repair and the electron transport chain. The combination of purified systems, human cells and an animal model links a molecular lesion to tissue-level injury.
+
+Hyperoxia destabilized a specific subset of iron-sulfur cluster-containing proteins rather than damaging every such protein equally. The electron transport chain proved the most vulnerable, and its impairment reduced mitochondrial oxygen consumption, which left more oxygen available in the tissue and drove further hyperoxia, creating a cyclic damage loop that spread to the other iron-sulfur-dependent pathways. In the Ndufs4 knockout mouse, a primary defect in complex I caused lung tissue hyperoxia and markedly increased sensitivity to hyperoxia-mediated cluster damage, supporting the feedback model.
+
+The design makes the mechanism credible because the authors move from a controlled oxygen exposure in cells to a genetic perturbation in mice. The Ndufs4 model is particularly informative: if a primary respiratory defect raises tissue oxygen and worsens cluster damage, then the cycle is not merely a consequence of external oxygen but an internal amplification process. The affected pathways span metabolism, DNA repair and protein modification, which explains why hyperoxia produces broad cellular failure rather than a single symptom.
+
+The experiments use controlled hyperoxia that may exceed the exposures encountered in clinical oxygen therapy, and the mouse lung model does not reproduce the full complexity of human critical illness. The study identifies vulnerable proteins and a feedback loop but does not show that every iron-sulfur protein is damaged in patients, nor that blocking the cycle would prevent injury. The link to bronchopulmonary dysplasia, ischaemia-reperfusion and ageing is mechanistically plausible but remains an extrapolation from model systems, and the relevant oxygen doses and timings in humans need measurement.
+
+Testing antioxidants or iron-sulfur cluster protectors in controlled hyperoxia models, followed by studies in patients receiving high-concentration oxygen, would determine whether the cycle can be interrupted. For medicine, the result reframes oxygen toxicity as a self-amplifying process centered on respiratory-chain and cluster damage, and it suggests that monitoring tissue oxygen rather than only inspired oxygen may matter. The next step is a dose-response study in human lung cells and a clinical biomarker of cluster damage, so that oxygen therapy can be tuned to the vulnerable pathways.
