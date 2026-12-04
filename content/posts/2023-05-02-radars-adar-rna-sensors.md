@@ -1,0 +1,19 @@
+---
+slug: "radars-adar-rna-sensors"
+title: "Engineered ADAR sensors gate protein translation on the presence of specific RNAs"
+date: "2023-05-02T09:25:00+08:00"
+categories: [science]
+description: "Reprogrammable ADAR sensors use RNA editing to remove a stop codon only when a target transcript binds, achieving a 277-fold activation gain and detecting endogenous RNA at 13 transcripts per million, the team reports in *Nature Biotechnology*."
+---
+
+Programmable approaches that sense and respond to the presence of specific RNAs have broad applications in research, diagnostics and therapeutics, but existing RNA sensors often suffer from low activation and limited sensitivity in living systems. Adenosine deaminases acting on RNA, or ADAR, naturally edit double-stranded RNA, and harnessing that activity to control protein production offers a way to couple detection of an endogenous transcript to a functional output. The unresolved challenge was to engineer a sensor that activates strongly only when the intended RNA is present.
+
+In *Nature Biotechnology* in May 2023, researchers engineer reprogrammable ADAR sensors, called RADARS, which harness RNA editing by ADAR to gate translation of a cargo protein by the presence of endogenous RNA transcripts. A stop codon introduced in a guide upstream of the cargo makes translation contingent on binding of an endogenous transcript to the guide, leading to ADAR editing of the stop codon and allowing translational readthrough. Through systematic sensor engineering, the team achieves a 277-fold improvement in sensor activation.
+
+Diverse cargo proteins are supported by the engineered sensors, including luciferases, fluorescent proteins, recombinases and caspases, and they enable detection sensitivity on endogenous transcripts expressed at levels as low as 13 transcripts per million. RADARS are functional as either expressed DNA or synthetic messenger RNA and with either exogenous or endogenous ADAR, which broadens the delivery options and the cell types in which they can operate.
+
+An editing-based gate is the design principle. The guide RNA pairs with the target transcript to form a substrate that ADAR recognizes, and editing converts the stop codon into a coding signal so the cargo is translated only in target-positive cells. The authors apply RADARS in multiple contexts, including tracking transcriptional states, RNA-sensing-induced cell death, cell-type identification and control of synthetic messenger RNA translation, demonstrating that the same sensing core can drive different downstream actions.
+
+Sensor performance depends on ADAR availability and editing efficiency, and off-target editing or background readthrough could produce false-positive signals in cells with high ADAR activity. The study demonstrates function in experimental systems rather than a validated therapeutic, and delivery, immunogenicity and long-term stability remain to be addressed for in vivo use. The 13-transcripts-per-million sensitivity is reported for the tested transcripts and may vary with target sequence, secondary structure and cell type.
+
+RADARS provide a programmable platform for linking RNA detection to protein output, with potential uses in cell sorting, diagnostics and RNA-based therapies. Future work would improve specificity, reduce dependence on exogenous ADAR and test the sensors in tissues and animal models, while careful controls would quantify off-target editing. The immediate contribution is a substantially improved RNA-sensing architecture with several demonstrated cargoes and applications, while clinical translation remains a separate and substantial step. The platform also illustrates how an RNA-sensing core can be rewired to different outputs without redesigning the detection mechanism, and background readthrough in ADAR-rich cells remains a key control to quantify.

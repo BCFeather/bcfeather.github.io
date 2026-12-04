@@ -1,0 +1,19 @@
+---
+slug: "ancient-metalloenzyme-metal-preference-sodfm"
+title: "An ancient metalloenzyme slides between manganese and iron preference over evolution"
+date: "2023-05-10T15:40:00+08:00"
+categories: [science]
+description: "A family of iron and manganese superoxide dismutases spans five subfamilies whose metal preference can be tuned by a few conserved residues, showing that metalloenzymes can shift cofactor use as metal availability changes, the team reports in *Nature Ecology & Evolution*."
+---
+
+Almost half of enzymes require metals, and metalloproteins tend to optimize the physicochemical properties of a specific metal cofactor. Life has had to adapt to changes in metal bioavailability, including the transition from anoxic to oxic Earth and the nutritional immunity that pathogens face inside hosts, and those changes can challenge a metalloenzyme's activity. The unresolved question was how readily natural proteins can evolve a preference for one metal over another within a single enzyme family, and whether the switch requires a wholesale redesign of the protein fold.
+
+In *Nature Ecology & Evolution* in May 2023, researchers studied metal-preference evolution within the natural diversity of the iron and manganese superoxide dismutase family, called SodFM, which scavenges reactive oxygen species. The team combined phylogenetics, biochemistry and structural biology, sampling proteins across the tree of life and evaluating them in a single experimental system so that differences in metal use could be compared directly rather than confounded by different assay conditions.
+
+Five SodFM subfamilies emerge from the analysis, and conserved residues are identified with roles in determining metal preference. When combined with an understanding of the proteins' evolutionary history, those residues improve prediction of metal utilization across the subfamilies. The authors show that SodFM metal utilization can be evolutionarily fine tuned by sliding along a scale between perfect manganese specificity and perfect iron specificity, with intermediate enzymes occupying stable positions between the two extremes.
+
+A sliding-scale model is the mechanistic result. Rather than switching abruptly between iron and manganese, the enzymes occupy intermediate preferences set by a small number of residues, and over the history of life the preference has been modulated multiple independent times within different evolutionary and ecological contexts. The authors note that the change can occur within short evolutionary timeframes, which helps explain how enzymes respond to shifting metal availability without redesigning the whole fold, and it suggests that metal preference is a tunable trait rather than a fixed property of a family.
+
+Metal preference is measured in a controlled experimental system and does not directly reconstruct the ancient environments in which each shift occurred. The five subfamilies and residue rules are derived from sampled diversity, so unsampled lineages could reveal additional states, and the experiments do not establish how often metal switching conferred a fitness advantage in nature. The work also focuses on one enzyme family, so the generality of the sliding-scale mechanism across other metalloenzymes remains to be tested, and biochemical preference in a dish need not equal activity inside a cell.
+
+For prediction and engineering, the result provides a framework for designing metal preference in antioxidant enzymes and for interpreting the evolutionary history of metalloproteins. Future work would test the residue rules in additional families and in environments that mimic ancient metal chemistry, and would link biochemical preference to organismal fitness. The immediate contribution is a documented evolutionary flexibility in cofactor use, while the broader role of metal switching in adaptation to planetary and host changes remains an open question for experimental evolution.

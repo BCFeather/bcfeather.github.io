@@ -1,0 +1,19 @@
+---
+slug: "use-the-best-heuristic-deception-detection"
+title: "A single best cue lets people detect lies better than intuitive judgement"
+date: "2023-05-08T16:05:00+08:00"
+categories: [science]
+description: "Across nine studies, participants judged lies and truths at chance when free to use any cue, but reliably discriminated them when instructed to rely only on detailedness, the most diagnostic cue, researchers report in *Nature Human Behaviour*."
+---
+
+Decades of research show that people are poor at detecting deception, and a common explanation is that they struggle to integrate the many putative cues to deception into an accurate veracity judgement. Heuristics simplify difficult decisions by ignoring most information and relying instead on only the most diagnostic cue, yet deception research has often emphasized broad intuitive processing rather than a single well-chosen rule. The unresolved question was whether a deliberately simple cue could outperform free-form judgement when the same statements were available.
+
+In *Nature Human Behaviour* in May 2023, researchers conducted nine studies in which participants evaluated honest and deceptive handwritten statements, video transcripts, videotaped interviews or live interviews. The studies compare intuitive judgements made with any available cue against judgements made under an instruction to rely only on the best available cue, detailedness. The range of stimulus formats tests whether the effect depends on one presentation mode or generalizes across written and spoken material.
+
+Participants performed at the chance level when they made intuitive judgements, free to use any possible cue. When instructed to rely only on the best available cue, detailedness, they were consistently able to discriminate lies from truths across the studies. The result indicates that the failure of intuitive judgement lies in cue integration rather than in a complete absence of detectable information, because the same statements become distinguishable when attention is narrowed to one feature.
+
+A use-the-best heuristic is the mechanism the authors propose. By ignoring the many weak or misleading cues and concentrating on detailedness, the judge avoids the noise that accompanies broad integration, and detailedness itself tracks the richer memory and planning that truthful accounts often contain. The simplicity and accuracy of the rule challenge the notion that people lack the potential to detect deception, and they point to a training strategy based on a single diagnostic feature rather than a long list of unreliable signs.
+
+Laboratory stimuli are constructed and presented under controlled conditions, so the results do not automatically transfer to high-stakes real-world interviews where liars may prepare and cues may be manipulated. Detailedness may be less diagnostic in some cultures, languages or statement types, and the studies do not show that a brief instruction produces durable skill outside the experiment. The authors also do not claim that detailedness is the only valid cue or that the heuristic works for every deception context. Its diagnostic value should therefore be tested across the full range of statement types and cultural settings encountered in real investigations before it is adopted as a standalone interview rule.
+
+For deception research and practical training, the findings provide a promising new avenue because a simple rule is easier to teach and apply than a complex cue catalogue. Further work would test the heuristic in field settings, across languages and cultures, and with motivated deceivers, and would compare it with established interview techniques. The immediate contribution is experimental evidence that narrowing attention to one strong cue can improve lie detection, while real-world effectiveness and durability remain to be established.

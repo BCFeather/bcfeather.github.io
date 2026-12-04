@@ -1,0 +1,19 @@
+---
+slug: "supernatural-explanations-114-societies"
+title: "Supernatural explanations cluster on natural events across 114 societies"
+date: "2023-05-06T14:20:00+08:00"
+categories: [science]
+description: "Quantitative analysis of ethnographic texts from 114 societies finds supernatural explanations more common for natural phenomena such as storms and disease than for social events, while urbanized groups invoke them more for social phenomena, the authors write in *Nature Human Behaviour*."
+---
+
+People across the globe use supernatural beliefs to explain the world around them, and a long-standing question is whether cultural groups invoke the supernatural more often for natural phenomena such as storms and disease outbreaks or for social phenomena such as murder and warfare. The answer bears on theories that ground the origin of religious belief in a human tendency to perceive intent and agency in the natural world. Most prior evidence came from single societies or qualitative comparisons rather than a broad quantitative sample spanning many regions.
+
+In *Nature Human Behaviour* in May 2023, researchers examine ethnographic text across 114 geographically and culturally diverse societies to compare supernatural explanations for natural and social phenomena. The study codes explanations from existing ethnographic records and compares their prevalence across domains and social organization, allowing a cross-cultural test that is not tied to one region or tradition. The breadth of the sample is the main advantage over earlier single-site studies.
+
+Supernatural explanations are more prevalent for natural than for social phenomena across the sample, consistent with theories that locate the origin of religious belief in an evolved tendency to detect agency and intent in nature. Despite the dominance of supernatural explanations of natural events, supernatural explanations of social phenomena were especially prevalent in urbanized societies with more socially complex and anonymous groups. The pattern links the domain of explanation to the scale and structure of the community rather than to a single universal content of belief.
+
+Comparing small-scale and urbanized groups is the interpretive core. In small-scale communities, natural events such as weather and illness are salient and difficult to control, and supernatural explanations provide a framework for them, whereas larger anonymous societies face a wider range of social conflicts and coordination problems that may be explained through supernatural and moral agency. The authors frame supernatural beliefs as explanatory tools whose application shifts with the social environment.
+
+Ethnographic texts produced by fieldworkers and coded by researchers underpin the analysis, so coding choices and the availability of records can influence the counts. The design is cross-sectional and observational, so it does not establish that urbanization caused the shift towards social explanations, and the sample does not cover every society or every belief system. The study also measures the presence of explanations rather than the strength of belief or their causal role in behaviour, and it cannot recover the historical sequence in which domains were first explained.
+
+Across the sample, supernatural beliefs function as explanatory tools in non-industrial societies, and their application varies between small-scale communities and large urbanized groups. Future work could combine text coding with contemporary survey data and longitudinal evidence to test causal links between social complexity and explanation domains. The immediate contribution is a broad cross-cultural pattern, while the psychological and historical mechanisms behind the shift remain open to further study and to direct experimental testing. The dataset also provides a baseline against which future changes in the domains of supernatural explanation can be compared.

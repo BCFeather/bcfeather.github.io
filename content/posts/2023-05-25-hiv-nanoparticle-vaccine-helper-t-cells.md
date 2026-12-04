@@ -1,0 +1,19 @@
+---
+slug: "hiv-nanoparticle-vaccine-helper-t-cells"
+title: "An HIV nanoparticle vaccine primes broad helper T-cell responses in humans"
+date: "2023-05-25T09:35:00+08:00"
+categories: [science]
+description: "The eOD-GT8 60-mer nanoparticle vaccine induced CD4 helper responses to the HIV immunogen in 84 per cent of recipients and to its lumazine synthase component in 93 per cent, with one hotspot targeted by 85 per cent, the team reports in *Science Translational Medicine*."
+---
+
+Engineered outer domain germline-targeting version 8, or eOD-GT8, 60-mer nanoparticle was designed to prime VRC01-class HIV-specific B cells that would later be matured through additional heterologous immunizations into broadly neutralizing antibody-producing cells. CD4 T-cell help is critical for developing high-affinity neutralizing antibody responses, so the helper T-cell response to the prime immunogen matters for vaccine design. The unresolved question was whether the nanoparticle induces robust and broadly targeted CD4 responses in humans.
+
+In *Science Translational Medicine* on 24 May 2023, researchers assessed the induction and epitope specificities of vaccine-specific T cells from the IAVI G001 phase 1 clinical trial of eOD-GT8 60-mer adjuvanted with AS01B. The trial tested two vaccinations at 20- or 100-microgram doses, and the analysis measured polyfunctional CD4 T cells specific for eOD-GT8 and for the lumazine synthase, or LumSyn, component of the nanoparticle.
+
+Robust polyfunctional CD4 T cells specific for eOD-GT8 and LumSyn were induced after two vaccinations with either dose. Antigen-specific CD4 helper responses to eOD-GT8 and LumSyn were observed in 84 per cent and 93 per cent of vaccine recipients, respectively. CD4 helper T-cell epitope hotspots preferentially targeted across participants were identified within both proteins, and CD4 responses specific to one of three LumSyn epitope hotspots were observed in 85 per cent of vaccine recipients.
+
+Helper T-cell and B-cell memory correlation strengthens the vaccine rationale. Induction of vaccine-specific peripheral CD4 T cells correlated with expansion of eOD-GT8-specific memory B cells, consistent with CD4 help supporting the B-cell response that the nanoparticle was designed to prime. The identified immunodominant epitopes may improve responses to heterologous boost immunogens after this prime or to other human vaccine immunogens that use the same nanoparticle scaffold.
+
+A phase 1 immunogenicity analysis with a small number of participants and no efficacy endpoint limits the study, so it does not show protection against HIV acquisition. The prime alone does not produce broadly neutralizing antibodies, and the heterologous boosts needed for maturation remain to be tested. Epitope mapping was performed in a limited cohort, and the durability of the CD4 responses and their relevance to different human leukocyte antigen backgrounds require larger studies. The durability of the CD4 responses, their recognition of diverse human leukocyte antigen backgrounds, and the magnitude of help needed for high-affinity antibody maturation all remain to be quantified in larger and more diverse cohorts.
+
+For an HIV vaccine candidate priming immunogen, the findings demonstrate strong human CD4 T-cell responses and identify immunodominant epitopes that could guide boost design. Future work would evaluate the prime-boost sequence, durability and protective efficacy in larger trials, and would test whether the hotspot epitopes generalize across populations. The immediate contribution is mechanistic evidence that the nanoparticle engages helper T cells alongside the targeted B-cell lineage, while clinical protection remains a separate and unproven goal. The identified epitope hotspots could also inform vaccine design beyond HIV, because nanoparticle scaffolds often share helper T-cell requirements.

@@ -1,0 +1,19 @@
+---
+slug: "relin-colbos-alzheimer-resilience"
+title: "Rare RELN variant protects an Alzheimer mutation carrier from dementia"
+date: "2023-05-15T10:45:00+08:00"
+categories: [science]
+description: "A man carrying the *PSEN1*-E280A Alzheimer mutation stayed cognitively intact to age 67 despite heavy amyloid plaques, and a rare gain-of-function *RELN* variant that reduces tau phosphorylation offers a new resilience pathway, the team reports in *Nature Medicine*."
+---
+
+Autosomal dominant Alzheimer's disease caused by mutations such as *PSEN1*-E280A typically produces early-onset dementia, and rare individuals who remain cognitively intact despite carrying the mutation offer a direct route to protective biology. The first extensively characterized case was a woman homozygous for the APOE3 Christchurch variant, whose resilience was linked to reduced tau pathology despite heavy amyloid deposition. A second ascertained case allows the common features of extreme resilience to be compared across two different genetic backgrounds and helps separate shared protective mechanisms from variant-specific ones.
+
+In *Nature Medicine* in May 2023, researchers characterize the world's second case with ascertained extreme resilience to autosomal dominant Alzheimer's disease. The male case is compared side by side with the previously reported female APOE3 Christchurch carrier, and the study combines clinical characterization, neuropathological markers and functional experiments in a knockin mouse model. The comparison is designed to identify features that recur in both protected individuals rather than traits unique to one family.
+
+This male remained cognitively intact until 67 years of age despite carrying the *PSEN1*-E280A mutation. Like the APOE3 Christchurch carrier, he had extremely elevated amyloid plaque burden and limited entorhinal tau tangle burden, yet he did not carry the APOE3 Christchurch variant. Instead he was heterozygous for a rare variant in *RELN*, H3447R, termed COLBOS after the Colombia-Boston biomarker research study, and the variant was inherited from his father, who also carried it.
+
+The *RELN*-COLBOS variant is a gain-of-function change. Reelin is a ligand that, like apolipoprotein E, binds the VLDLr and APOEr2 receptors, and the variant shows a stronger ability to activate its canonical protein target Dab1 and to reduce human tau phosphorylation in a knockin mouse. The functional assay connects the human genetic observation to a molecular effect on tau, the pathology most closely tied to cognitive decline, and it suggests that enhanced Reelin signaling can protect neurons even when amyloid plaques accumulate.
+
+A single case cannot establish causality, and the mouse experiments model a human variant in a controlled background rather than reproducing the full disease. The study does not provide longitudinal biomarker data across the man's life, and the rarity of the variant means its population-level effect size is unknown. The comparison with the APOE3 Christchurch case also cannot distinguish shared resilience mechanisms from features specific to each carrier, and the authors present the finding as a clue rather than a validated therapy.
+
+Taken together, the result suggests a role for *RELN* signaling in resilience to dementia and identifies a pathway worth testing in larger cohorts and in experimental models. Future work would screen additional mutation carriers for *RELN* variants, measure tau and Reelin signaling longitudinally, and test whether enhancing the pathway protects against tau-driven neurodegeneration. The immediate contribution is a second protective genetic case with a plausible mechanism, while a treatment would require evidence that modulating Reelin signaling is safe and effective in broader Alzheimer's populations.

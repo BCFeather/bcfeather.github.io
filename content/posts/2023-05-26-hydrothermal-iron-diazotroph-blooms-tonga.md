@@ -1,0 +1,19 @@
+---
+slug: "hydrothermal-iron-diazotroph-blooms-tonga"
+title: "Shallow hydrothermal vents fertilize ocean blooms with iron from the Tonga arc"
+date: "2023-05-26T16:30:00+08:00"
+categories: [science]
+description: "Fluids from shallow hydrothermal vents along the Tonga volcanic arc lift iron into sunlit surface waters, sparking a 360,000 square kilometre chlorophyll patch with two to eight times higher nitrogen fixation, the researchers write in *Science*."
+---
+
+Iron is an essential nutrient that regulates productivity in roughly 30 per cent of the ocean, and hydrothermal activity at mid-ocean ridges is known to supply iron to the deep ocean interior. Most known vent sources lie deeper than 2,000 metres, where their iron is trapped below the sunlit layer, while shallow hydrothermal fluids below 500 metres could plausibly reach the surface ecosystem but their effect had not been measured. The missing link was direct evidence that shallow vents fertilize the photic zone at basin scale.
+
+In *Science* on 26 May 2023, researchers report observations along the Tonga volcanic arc in the South Pacific, where shallow hydrothermal fluids emit into waters that can exchange with the sunlit layer. The team combines water-column chemistry, satellite chlorophyll and biological rate measurements to trace iron from the vents into surface blooms. The setting is unusually favourable because the arc's shallow vents sit close enough to the photic zone for vertical diffusion to carry dissolved iron upward.
+
+The enriched fluids produce a substantial iron signal in the photic layer through vertical diffusion and stimulate biological activity, resulting in an extensive chlorophyll patch covering 360,000 square kilometres. Diazotroph activity, the nitrogen-fixing process carried out by specialized microbes, is two to eight times higher in iron-enriched waters than in adjacent unfertilized waters, and carbon export fluxes are two to three times higher. The comparison with adjacent waters helps isolate the vent influence from the broader regional background.
+
+Vertical diffusion is the mechanism that connects the deep source to the surface bloom. Iron emitted by shallow vents mixes upward through the water column, and because iron limits nitrogen fixation in large ocean regions, the added supply allows diazotrophs to fix nitrogen and support a broader phytoplankton bloom. The elevated carbon export indicates that a fraction of the fixed carbon sinks towards the deep ocean, which is the pathway that makes the bloom relevant to atmospheric carbon dioxide removal.
+
+The observations are regional and seasonal rather than a global budget. The study documents one volcanic arc and one bloom event, and it does not quantify how much iron reaches the atmosphere or how long the exported carbon remains sequestered. The authors describe a previously undescribed mechanism of natural iron fertilization that fuels regional hotspot sinks, but the result should not be read as evidence that shallow vents offset a fixed fraction of global emissions or that artificial iron addition would behave the same way.
+
+Further surveys across other shallow arcs and time series would establish how widespread the mechanism is and how variable the export is between events. The finding also informs debates over ocean iron fertilization, because natural vents provide a calibrated example of a supply pathway that engineered additions would need to mimic. The immediate contribution is a documented natural source-to-bloom chain, while the global carbon significance remains an open quantitative question. The Tonga observations also offer a natural analogue for evaluating engineered iron addition, where the same source-to-bloom chain would need to be reproduced without unintended ecological side effects.

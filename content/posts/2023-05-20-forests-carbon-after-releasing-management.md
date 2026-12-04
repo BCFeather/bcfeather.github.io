@@ -1,0 +1,19 @@
+---
+slug: "forests-carbon-after-releasing-management"
+title: "Releasing forests from management could store 44 petagrams of extra carbon"
+date: "2023-05-20T10:25:00+08:00"
+categories: [science]
+description: "Machine-learning maps of forest biomass and management suggest that removing human intervention could raise global aboveground carbon by up to 44.1 petagrams, a 15 to 16 per cent gain that equals roughly four years of current emissions, the team reports in *Science*."
+---
+
+Carbon storage in forests is a cornerstone of policy aimed at holding global warming below 1.5 degrees Celsius, yet the global impact of management such as harvesting on the forest carbon budget remains poorly quantified. Local studies show that protected and unmanaged stands accumulate biomass differently, but a consistent global counterfactual has been hard to construct because management, climate and carbon dioxide fertilization vary together across regions. The unresolved question is how much carbon existing forests could hold if human intervention were removed under today's climate.
+
+In *Science* on 19 May 2023, researchers integrated global maps of forest biomass and management with machine learning to estimate the carbon that existing forests could store without human intervention. The analysis holds current climatic conditions and current atmospheric carbon dioxide concentration fixed, so the estimated gain reflects management removal rather than future warming or fertilization. The global map allows the counterfactual to be applied consistently across biomes and countries.
+
+Under those assumptions, existing global forests could increase their aboveground biomass by up to 44.1 petagrams of carbon, with an error range of 21.0 to 63.0 petagrams. That gain equals an increase of 15 to 16 per cent over current aboveground levels and corresponds to roughly four years of current anthropogenic carbon dioxide emissions. The central estimate is substantial in absolute terms, but the authors emphasize that it is modest relative to the emissions trajectory needed to meet climate targets. The error range spans a wide interval because biomass maps and management classifications carry substantial uncertainty, and the upper estimate should be treated as a ceiling rather than a forecast.
+
+The integrated mapping is the design that makes the estimate possible. Machine learning separates the signature of management from the underlying biomass potential, and the counterfactual compares observed managed forests with the biomass the same locations could reach without harvesting or tending. Because the calculation is restricted to aboveground biomass, it does not claim to capture soil carbon, deadwood or the full ecosystem carbon stock, and the wide error range reflects uncertainty in both the maps and the model.
+
+The result does not show that leaving forests unmanaged can compensate for present emissions. The authors state that without strong reductions in emissions the strategy holds low mitigation potential, and the estimate is conditioned on current climate rather than the warmer conditions of the future. Management definitions, harvest rotation and regrowth rates also vary across the mapped datasets, and the study does not quantify the economic or social consequences of removing management from working forests.
+
+Policy should preserve the existing forest sink to offset residual carbon emissions rather than treat it as a substitute for cutting fossil emissions. Future work would need to include soil carbon, disturbance risk from fire and drought, and the costs of protection to turn the global counterfactual into credible policy. The study supplies a quantified ceiling for one component of forest carbon, while the climate value of forests still depends on emissions reductions and on keeping the stored carbon in place over decades.

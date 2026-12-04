@@ -1,0 +1,19 @@
+---
+slug: "elastocaloric-cooling-system-260-watts"
+title: "A nitinol tube elastocaloric cooler delivers 260 watts of cooling power"
+date: "2023-05-19T09:15:00+08:00"
+categories: [science]
+description: "A multimode heat-exchange architecture using fatigue-resistant nitinol tubes produces 260 watts of cooling power and a 22.5 kelvin temperature span, among the highest reported for a caloric system, the team reports in *Science*."
+---
+
+Elastocaloric cooling uses the heat released and absorbed when a shape-memory alloy is compressed and released, offering a refrigerant-free route to cooling with no global-warming-potential working fluid. The technique emerged only about eight years before this report, and scaling it from small demonstration coupons to technologically meaningful power has been the central obstacle. Most prototypes trade cooling power against temperature span, and few reach both at once, while fatigue of the alloy under repeated compression limits service life.
+
+In *Science* on 19 May 2023, researchers describe an elastocaloric system built from fatigue-resistant nitinol tubes arranged in a versatile multimode heat-exchange architecture. The design compresses the tubes in a configuration that harvests both high delivered cooling power and a large temperature span. The multimode arrangement lets the same hardware emphasize either throughput or span depending on the operating regime, which addresses the usual trade-off between the two performance measures.
+
+The system reaches a maximum cooling power of 260 watts and a maximum temperature span of 22.5 kelvin, values the authors place among the highest reported for any caloric cooling system. The multimode architecture lets the same hardware operate across regimes that favour power or span, rather than forcing a single compromise point, and the reported numbers come from a complete system rather than an isolated alloy sample.
+
+Tube geometry and heat exchange are the engineering core. Nitinol tubes withstand repeated compression better than thin wires or plates, and the multimode arrangement routes heat transfer fluid through the loaded alloy in patterns that match the compression cycle. The architecture therefore addresses the two bottlenecks together: mechanical fatigue and the rate at which heat can be moved into and out of the alloy, and the authors emphasize the heat-exchange design as much as the material itself.
+
+The reported performance is a prototype result under controlled conditions, and the paper does not establish coefficient of performance, lifetime over millions of cycles or cost at production scale. The 260-watt figure is a maximum, and real cooling loads, part-load efficiency and noise remain to be measured in a packaged appliance. The report also does not show how the system performs over the long compression cycles that a commercial cooler would accumulate, so the durability claim rests on the chosen nitinol rather than a full lifetime test.
+
+Commercialization would require long-duration fatigue testing, integrated heat exchangers and a clear efficiency comparison with vapour-compression refrigeration. If the tube architecture sustains its performance over service life, elastocaloric cooling could enter small air-conditioning and refrigeration niches where refrigerant regulation and efficiency pressures favour a solid-state alternative. The immediate result is a system-level performance benchmark, while the path to market still depends on reliability, energy efficiency and manufacturing cost that the prototype study does not settle. The authors note that the multimode design can be tuned for different cooling duties, but the reported maximum power and maximum span should not be read as simultaneous operating points, and a packaged appliance would need its own part-load measurements.

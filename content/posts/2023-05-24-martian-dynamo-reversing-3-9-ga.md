@@ -1,0 +1,19 @@
+---
+slug: "martian-dynamo-reversing-3-9-ga"
+title: "Mars may have hosted a reversing dynamo until about 3.9 billion years ago"
+date: "2023-05-24T15:10:00+08:00"
+categories: [science]
+description: "Magnetic mapping of 100-micrometre mineral assemblages in the Allan Hills 84001 meteorite reveals two nearly antipodal magnetization directions consistent with a reversing Martian dynamo active until roughly 3.9 billion years ago, researchers write in *Science Advances*."
+---
+
+Allan Hills 84001, a 4.1-billion-year-old meteorite, may preserve a magnetic record of the extinct Martian dynamo, but previous paleomagnetic studies reported heterogeneous, non-unidirectional magnetization at submillimetre scales. That heterogeneity raised doubt about whether the meteorite records a global dynamo field or only local impact and alteration signals. Resolving the scale and direction of the magnetization would clarify when the Martian core dynamo ceased and whether it reversed polarity like Earth's geodynamo.
+
+In *Science Advances* on 24 May 2023, researchers used a quantum diamond microscope to examine igneous iron-sulfide minerals in Allan Hills 84001 that may carry remanence as old as 4.1 billion years. The microscope maps magnetic fields at micrometre resolution, allowing individual mineral assemblages to be measured rather than averaging the whole meteorite, and the study compares the observed directions with the known impact and thermal history of the rock.
+
+Individual 100-micrometre-scale ferromagnetic mineral assemblages are strongly magnetized in two nearly antipodal directions. The pattern suggests that the meteorite recorded strong fields following impact heating at 4.1 to 3.95 billion years ago, after which at least one further impact heterogeneously remagnetized the meteorite in a nearly antipodal local field. The authors argue that the observations are most simply explained by a reversing Martian dynamo that was active until 3.9 billion years ago, implying a late cessation for the dynamo.
+
+A late and reversing dynamo is the interpretation that ties the two directions together. A global dynamo field that reversed polarity would leave antipodal remanence in minerals formed at different times, while later impacts can add local overprints that must be separated from the primary record. The quantum diamond microscope's spatial resolution is what makes that separation possible, because it resolves adjacent assemblages rather than collapsing them into a bulk measurement that could hide opposing directions.
+
+Evidence from a single meteorite remains inferential, and impact heating and shock can remagnetize minerals without a global dynamo, so the reversing interpretation is not direct observation. The exact timing of the final dynamo cessation and the number of reversals are not established by one rock, and the magnetic record depends on the age and alteration history of the iron-sulfides. The study does not rule out local impact fields as a contributor to the measured directions, and the meteorite's journey to Earth adds further uncertainty about its original orientation.
+
+A late cessation follows from the interpretation, and the result potentially documents reversing behavior in a nonterrestrial planetary dynamo. Additional Martian meteorites with well-constrained ages and magnetic minerals would test whether the antipodal pattern is regional or global, and spacecraft measurements of crustal magnetism can provide independent constraints. The immediate contribution is a high-resolution magnetic argument for a long-lived, reversing early Martian dynamo, while its timing, global extent and reversal history await further samples and orbital evidence. The meteorite's magnetic record therefore offers one of the few direct windows onto the early Martian core, even though the interpretation remains provisional.

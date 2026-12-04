@@ -1,0 +1,19 @@
+---
+slug: "dabrafenib-trametinib-rare-cancers-roar"
+title: "Dabrafenib plus trametinib shows broad activity across rare BRAF-mutant cancers"
+date: "2023-05-03T10:10:00+08:00"
+categories: [science]
+description: "A phase 2 basket trial across eight rare cancer cohorts finds response rates from 0 to 89 per cent for dabrafenib plus trametinib in BRAF V600E tumours, with manageable toxicity, the investigators report in *Nature Medicine*."
+---
+
+BRAF V600E alterations occur across multiple tumour types, and patients with rare advanced cancers often lack disease-specific trials or approved targeted options. The combination of the BRAF kinase inhibitor dabrafenib and the MEK inhibitor trametinib is established in common BRAF-mutant cancers, but its activity across the heterogeneous rare-tumour landscape needed a systematic basket evaluation. A basket design tests one targeted regimen across several histologies sharing the same molecular alteration, which is especially useful when each rare disease is too uncommon for a standalone trial.
+
+In *Nature Medicine* in May 2023, researchers present final efficacy and safety results of a phase 2 basket trial of dabrafenib plus trametinib in eight cohorts of patients with BRAF V600E-mutated advanced rare cancers. The cohorts cover anaplastic thyroid carcinoma with 36 patients, biliary tract cancer with 43, gastrointestinal stromal tumour with 1, adenocarcinoma of the small intestine with 3, low-grade glioma with 13, high-grade glioma with 45, hairy cell leukemia with 55 and multiple myeloma with 19.
+
+Investigator-assessed overall response rate, the primary endpoint, was 56 per cent, 53 per cent, 0 per cent, 67 per cent, 54 per cent, 33 per cent, 89 per cent and 50 per cent across the eight cohorts. Median duration of response ranged from 7.7 to 31.2 months where reached, median progression-free survival from 5.5 to 9.5 months in evaluable cohorts, and median overall survival from 13.5 to 33.9 months. The most frequent treatment-related adverse events at or above 20 per cent were pyrexia at 40.8 per cent, fatigue and chills at 25.7 per cent each, nausea at 23.8 per cent and rash at 20.4 per cent.
+
+A shared molecular target makes the basket structure informative across rare diseases. Every cohort shares the BRAF V600E driver, so the trial tests whether the molecular target predicts response despite different tissue origins, and the same regimen and assessment rules apply across cohorts. The encouraging tumour-agnostic activity supports the idea that a shared oncogenic driver can justify a targeted treatment in several rare cancers, while the cohort-specific rates also show that histology and biology still matter.
+
+Single-arm design and small cohorts limit the evidence, including one patient with gastrointestinal stromal tumour and three with small-intestinal adenocarcinoma, so the response estimates in those groups are imprecise. There is no randomized comparator, and investigator-assessed response can differ from independent review. The study does not establish comparative survival benefit against standard therapy, and the safety profile reflects a selected trial population with performance status suitable for treatment.
+
+On this evidence, the authors conclude that dabrafenib plus trametinib could be a promising treatment approach for some patients with BRAF V600E-mutated advanced rare cancers. Confirmation would require larger cohorts, independent response review and longer follow-up for durability, and the zero response in one small cohort cautions against assuming universal activity. The immediate value is a structured evidence base for clinicians considering the combination in molecularly matched rare tumours, while definitive approval and guideline placement depend on the strength of evidence that this phase 2 basket provides.

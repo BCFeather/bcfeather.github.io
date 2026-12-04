@@ -1,0 +1,19 @@
+---
+slug: "coastal-species-plastic-debris-north-pacific"
+title: "Coastal invertebrates survive and reproduce on plastic debris in the open Pacific"
+date: "2023-05-09T09:55:00+08:00"
+categories: [science]
+description: "Plastic rafts in the North Pacific Subtropical Gyre carry 37 coastal invertebrate taxa, three times the richness of pelagic taxa, with coastal species present on 70.5 per cent of debris items, the team reports in *Nature Ecology & Evolution*."
+---
+
+High-seas colonization was historically considered blocked for coastal species because natural floating substrate was scarce, and the open ocean was thought to be limited to pelagic organisms adapted to life in the water column. The vast and expanding sea of plastic debris now provides persistent rafts, raising the question of whether coastal species can cross the open ocean and establish reproducing populations far from shore. The key unresolved issue was whether plastic merely transports stranded individuals or supports a sustained floating community with its own reproduction.
+
+In *Nature Ecology & Evolution* in May 2023, researchers analyzed rafting plastic debris in the eastern North Pacific Subtropical Gyre. The survey identified the invertebrate taxa attached to debris items and compared coastal and pelagic richness, and it examined life-history traits that could allow long-term persistence on rafts. The region is the core of the Great Pacific Garbage Patch and offers a large, well-studied accumulation zone where debris has spent long periods at sea.
+
+Across the debris, 37 coastal invertebrate taxa, largely of Western Pacific origin, exceeded pelagic taxa richness by threefold. Coastal taxa occurred on 70.5 per cent of debris items, and the community included diverse taxonomic groups and life-history traits. Most coastal taxa possessed either direct development or asexual reproduction, features that can facilitate long-term persistence on rafts because a single individual or small fragment can establish a population without a planktonic larval stage.
+
+Substrate availability and reproductive strategy together explain the result. Plastic debris persists for years and travels across ocean basins, providing the hard surface that coastal invertebrates require, while direct development and asexual reproduction allow colonization from a small founding group. The authors argue that the historical lack of available substrate, rather than physiological or ecological constraints, limited open-ocean colonization by coastal species, and that plastic now sustains a substantial neopelagic community.
+
+A particular gyre and time window define the survey, and the presence of taxa on debris does not by itself prove that every species completed its full life cycle at sea. The study does not quantify population sizes, genetic connectivity or the ecological effects of the new community on native pelagic food webs, and plastic debris may also transport invasive species and pathogens. The inferred Western Pacific origin rests on taxonomic and biogeographic matching rather than full genomic tracing, so source attribution remains provisional.
+
+Plastic pollution is reshaping open-ocean communities by creating a permanent substrate for coastal species, with potential consequences for biogeography and marine ecosystems. Future work would use genetic and long-term monitoring data to confirm reproduction and dispersal, and would assess whether the rafts alter food webs or facilitate invasions. The immediate contribution is a documented coastal-to-open-ocean community supported by plastic, while the broader ecological and management consequences remain open to targeted study. Because debris travels across ocean basins, the same raft can connect coastal and open-ocean biotas over thousands of kilometres, making source tracking and debris reduction part of the ecological question.

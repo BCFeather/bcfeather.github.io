@@ -1,0 +1,19 @@
+---
+slug: "chemoid-glioblastoma-stem-cell-assay"
+title: "Stem-cell-guided chemotherapy extends survival in recurrent glioblastoma"
+date: "2023-05-16T11:05:00+08:00"
+categories: [science]
+description: "A randomized trial of a cancer stem cell assay that selects chemotherapy found median survival of 12.5 months versus 9.0 months with physician choice and a hazard ratio of 0.44 for death, the investigators report in *Cell Reports Medicine*."
+---
+
+Therapy-resistant cancer stem cells contribute to the poor outcomes of patients with recurrent glioblastoma who fail standard of care, and choosing among approved chemotherapies remains largely empirical. The ChemoID assay is a clinically validated test designed to identify cytotoxic therapies that target cancer stem cells in solid tumours, but its ability to improve survival in recurrent glioblastoma needed randomized evidence. The unresolved question was whether assay-guided treatment selection outperforms physician-chosen chemotherapy in this aggressive disease.
+
+In *Cell Reports Medicine* on 16 May 2023, researchers report a randomized clinical trial, NCT03632135, in which the ChemoID assay guided selection of the most effective treatment from United States Food and Drug Administration-approved chemotherapies for patients with recurrent glioblastoma under the 2016 World Health Organization classification. The trial compares the assay-guided approach with physician-chosen chemotherapy and uses interim efficacy analysis.
+
+In the ChemoID assay-guided group, median survival was 12.5 months with a 95 per cent confidence interval of 10.2 to 14.7 months, compared with 9.0 months with an interval of 4.2 to 13.8 months in the physician-choice group, a p value of 0.010. The assay-guided group also had a significantly lower risk of death, with a hazard ratio of 0.44 and a 95 per cent confidence interval of 0.24 to 0.81, p equals 0.008. The authors note that the approach could offer more affordable treatment for patients in lower socioeconomic groups in the United States and around the world.
+
+Personalized selection rather than a new drug is the assay's mechanism. It tests candidate chemotherapies against the cancer stem cell compartment that is thought to drive recurrence, and the selected regimen is then used in treatment, which aligns the choice with the resistant cell population. Randomization and a physician-choice comparator strengthen the inference that the selection strategy, rather than differences in patient mix, accounts for the survival difference.
+
+An interim analysis of a relatively small randomized trial limits the results, and the confidence interval for the physician-choice median survival is wide, so the exact magnitude of benefit remains uncertain. The study does not establish the assay's performance across all glioblastoma molecular subtypes or against modern standard regimens, and assay availability, turnaround time and cost may limit access. Overall survival in recurrent glioblastoma is influenced by subsequent therapies and supportive care, which the trial may not fully capture. The trial's interim nature means the survival estimate could change with longer follow-up and additional events.
+
+For recurrent glioblastoma, the findings offer a promising way to personalize chemotherapy selection, but a larger confirmatory trial with mature survival data and independent validation would be needed before broad adoption. Future work would compare the assay with molecular profiling and modern treatment options, and would assess quality of life and cost-effectiveness. The immediate contribution is randomized evidence that stem-cell-guided selection can improve survival in a difficult-to-treat population, while definitive clinical practice changes depend on confirmation and implementation studies. Independent validation and mature survival data remain essential before broad adoption.

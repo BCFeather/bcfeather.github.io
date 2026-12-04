@@ -1,0 +1,19 @@
+---
+slug: "aneuploidy-gene-expression-three-cell-types"
+title: "Sex-chromosome aneuploidy effects persist across cell types only for genes on the affected chromosome"
+date: "2023-05-23T15:25:00+08:00"
+categories: [science]
+description: "A comparison of lymphoblastoid cells, fibroblasts and neurons shows that dosage effects of X and Y chromosome aneuploidy are preserved across tissues for genes on the affected chromosome, while trans effects mostly do not, the team reports in *PNAS*."
+---
+
+Aneuploidy syndromes affect multiple organ systems, but understanding of tissue-specific aneuploidy effects remains limited, especially when comparing accessible peripheral tissues with relatively inaccessible tissues such as the brain. Sex chromosome aneuploidies offer a particularly wide karyotype range for dosage analysis, because individuals can carry one, two, three or more X and Y chromosomes. The unresolved question was whether gene-expression changes measured in blood-derived cells reliably represent the changes in neurons and other tissues.
+
+In *PNAS* on 23 May 2023, researchers studied transcriptomic effects of chromosome X, Y and 21 aneuploidies in lymphoblastoid cell lines, fibroblasts and induced pluripotent stem cell-derived neurons. The analysis roots itself in sex chromosome dosages and uses a large lymphoblastoid RNA-sequencing dataset from 197 individuals with one of six sex chromosome dosages: XX, XXX, XY, XXY, XYY and XXYY. The three cell types allow a direct comparison between a readily sampled model and harder-to-access neural cells.
+
+The large lymphoblastoid dataset validates theoretical models of sex chromosome dosage sensitivity and defines an expanded set of 41 genes that show obligate dosage sensitivity and all lie in cis, meaning on the X or Y chromosome. Cis effects in lymphoblastoid cells are preserved in both fibroblasts, with 32 samples, and neurons, with 24 samples, whereas trans effects on autosomal gene expression are mostly not preserved. Analysis of additional datasets confirms that the greater cross-cell-type reproducibility of cis versus trans effects also appears in trisomy 21 cell lines.
+
+The cis-trans distinction is the central mechanism. Genes on the affected chromosome respond directly to copy number, so their dosage response is robust across cell types, while downstream trans effects on other chromosomes depend on tissue-specific regulatory networks and are therefore less transferable. The result supports lymphoblastoid cell lines as a reasonable model for understanding cis effects of aneuploidy in harder-to-access cell types, while cautioning against extrapolating trans effects from blood to brain.
+
+Cultured cell models rather than intact tissues underpin the study, and the neuronal cells are derived from induced pluripotent stem cells rather than sampled directly from patient brains. Sample sizes for fibroblasts and neurons are modest, and the analysis does not establish how the expression differences translate into clinical phenotypes or disease severity. The trisomy 21 confirmation supports generality but does not cover every aneuploidy or every tissue, and primary neuronal data would be needed to confirm the cis signature in the brain.
+
+Future work would compare primary tissues and larger neuronal cohorts and link the conserved cis dosage signature to clinical outcomes. The practical value is a clearer rule for using accessible cell lines in aneuploidy research: they are reliable for the direct dosage response of genes on the affected chromosome, but tissue-specific downstream effects require tissue-matched models. The study thus narrows the valid scope of peripheral-cell studies rather than claiming that blood cells fully represent every organ. Such cohorts would also test whether the conserved cis response predicts severity across individuals with different karyotypes.

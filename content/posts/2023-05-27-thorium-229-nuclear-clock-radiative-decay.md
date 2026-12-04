@@ -1,0 +1,19 @@
+---
+slug: "thorium-229-nuclear-clock-radiative-decay"
+title: "Thorium-229 nuclear clock isomer emits its long-sought radiative decay"
+date: "2023-05-27T10:15:00+08:00"
+categories: [science]
+description: "Vacuum-ultraviolet spectroscopy of thorium-229 embedded in crystal measures the isomer radiative decay at 8.338 electronvolts with a half-life of 670 seconds, narrowing the energy uncertainty for a future nuclear clock, the team reports in *Nature*."
+---
+
+The thorium-229 nucleus holds an isomer with an exceptionally low excitation energy, a candidate for a nuclear optical clock that would probe fundamental physics with unprecedented precision. Indirect evidence for the state is old, and its existence was confirmed only recently through electron-conversion decay, but the radiative decay that a clock design needs had remained unobserved. The missing photon channel left the isomer energy and lifetime less certain than laser excitation requires, and a nuclear clock cannot be built around a transition whose radiative signature is unknown.
+
+In *Nature* on 25 May 2023, a team at CERN's ISOLDE facility reports detection of the radiative decay of the low-energy thorium-229 isomer. The researchers embed the isotope in large-bandgap calcium fluoride and magnesium fluoride crystals and perform vacuum-ultraviolet spectroscopy on the emitted photons. The crystal host is chosen because its wide band gap lets the high-energy photons escape without being absorbed, while the solid matrix provides a stable environment for the radioactive nuclei during measurement.
+
+Photons of 8.338, with an uncertainty of 0.024 electronvolts, are measured, in agreement with recent values and with the uncertainty reduced by a factor of seven. The half-life of the isomer embedded in magnesium fluoride is determined to be 670 seconds with an uncertainty of 102 seconds, giving a concrete lifetime for the crystal environment a clock would use. The improved energy value narrows the search window for direct laser excitation of the nucleus, which is the step that would turn a spectroscopic observation into a controllable clock transition.
+
+Embedding the nucleus in a wide-bandgap crystal is the credible design choice. The crystal hosts the isomer in a solid matrix that suppresses competing decay channels and allows the emitted vacuum-ultraviolet photons to escape for detection, while the spectroscopy directly identifies the radiative transition rather than inferring it from electron conversion. The measured energy also eases the search for direct laser excitation of the atomic nucleus, and the comparison between calcium fluoride and magnesium fluoride shows how the host material shapes the observed lifetime.
+
+The observation is a spectroscopic milestone rather than a working clock. The team has detected decay photons, not yet stabilized a nuclear transition against a laser, and the measured lifetime depends on the crystal host, so magnesium fluoride and calcium fluoride may behave differently. The report does not establish the clock's stability, systematic shifts or performance relative to atomic clocks, and the route from a crystal-embedded isomer to a portable frequency standard remains long. The result also does not by itself demonstrate the fundamental-physics tests that motivate nuclear clocks.
+
+Direct laser excitation and a trapped or crystal-hosted nuclear oscillator are the next rungs. Once the transition is driven coherently, its narrow linewidth could test variation of fundamental constants and dark-matter couplings, and the improved energy value from this measurement is what makes that excitation search practical. The immediate contribution is a sharper target for experimentalists, while the clock itself will require coherent control, frequency stabilization and a clear comparison against the best atomic standards before its metrological promise can be assessed.

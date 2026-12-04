@@ -1,0 +1,19 @@
+---
+slug: "snse-thermoelectric-lattice-plainification"
+title: "Copper filling lifts tin selenide thermoelectrics to a figure of merit near 1.5 at room temperature"
+date: "2023-05-26T10:50:00+08:00"
+categories: [science]
+description: "Filling tin vacancies with copper weakens defect scattering in tin selenide crystals, raising the room-temperature thermoelectric figure of merit to about 1.5 and a seven-pair cooling module to a 61.2 kelvin temperature span, the group writes in *Science*."
+---
+
+Tin selenide is a leading thermoelectric crystal for waste-heat recovery and solid-state cooling, but its off-stoichiometric defects strongly scatter charge carriers and limit the power factor. The material's high performance at elevated temperature has not translated cleanly into room-temperature operation, where cooling applications would need it most. The unresolved design problem was how to repair the lattice without adding dopants that degrade transport, and a defect-engineering route that preserved the low thermal conductivity would be valuable for both power generation and refrigeration.
+
+In *Science* on 26 May 2023, researchers report a lattice plainification strategy in which copper fills tin vacancies in tin selenide crystals. The copper atoms occupy the missing sites, weaken defect scattering and boost carrier mobility, and the authors demonstrate both power generation and Peltier cooling in measured devices. The strategy targets the vacancies themselves rather than introducing a separate dopant species, which keeps the crystal chemistry relatively simple and avoids the carrier compensation that can accompany conventional doping.
+
+The power factor exceeds roughly 100 microwatts per centimetre per square kelvin, and the dimensionless figure of merit reaches about 1.5 at 300 kelvin with an average of about 2.2 across 300 to 773 kelvin. A single-leg efficiency of about 12.2 per cent is measured under a temperature difference near 300 kelvin, and a seven-pair Peltier cooler reaches a maximum temperature span of about 61.2 kelvin at ambient temperature. The combination of room-temperature figure of merit and a demonstrated cooling span is the part that distinguishes the result from material-only measurements.
+
+Vacancy filling is the mechanism that makes the result credible. Off-stoichiometric tin vacancies act as scattering centres, and copper occupying them smooths the periodic potential so carriers move more freely while the lattice still scatters phonons, preserving the low thermal conductivity that thermoelectrics need. The device measurements, rather than material-only calculations, show that the gain survives assembly into legs and pairs, and the authors connect the microscopic defect chemistry to the measured power factor and cooling performance.
+
+The results come from laboratory crystals and small modules, so scale-up and long-term stability remain open. Copper diffusion under sustained temperature gradients, contact resistance and manufacturing yield are not fully settled by the reported devices, and the cooling span is a maximum under controlled conditions rather than a field rating. The report does not quantify performance under repeated thermal cycling or in a packaged appliance, and the average figure of merit over a broad temperature range should not be read as a single operating point.
+
+Further work would grow larger crystals and test modules under repeated thermal cycling and realistic heat loads. If the vacancy-filling chemistry proves stable at module scale, tin selenide could move from high-temperature power generation towards room-temperature cooling, where zero-global-warming-potential solid-state devices compete with vapour-compression systems. The near-term evidence is a materials and prototype demonstration, while commercial adoption will depend on cost, reliability and efficiency comparisons with established cooling technologies.
