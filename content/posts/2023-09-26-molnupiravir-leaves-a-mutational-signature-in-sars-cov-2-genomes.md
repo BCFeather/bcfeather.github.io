@@ -1,0 +1,19 @@
+---
+slug: "molnupiravir-leaves-a-mutational-signature-in-sars-cov-2-genomes"
+title: "Molnupiravir leaves a mutational signature in global SARS-CoV-2 genomes"
+date: "2023-09-26T09:32:00+08:00"
+categories: [science]
+description: "A global scan of SARS-CoV-2 genomes finds the mutation fingerprint left by molnupiravir, with evidence that drug-derived lineages sometimes transmitted, the team reports in *Nature*."
+---
+
+For an antiviral designed to push a virus past its error threshold, molnupiravir leaves a distinctive trace. The drug is a nucleoside analogue that viral polymerase incorporates while copying the SARS-CoV-2 genome, and most resulting mutations cripple or kill the virus. That mechanism also creates a fingerprint: a treated infection can carry a biased mutation pattern, and a patient who fails to clear the virus could, in principle, pass a mutated lineage onward. Whether that trace appears at population scale has been difficult to establish from individual case reports alone.
+
+Reported in *Nature* on 25 September 2023, a systematic search of global SARS-CoV-2 sequencing databases set out to find that trace. The team grouped viral genomes into phylogenetic branches and isolated branches carrying an unusually high load of the two substitution classes molnupiravir is known to produce, G-to-A and C-to-T changes. Database mining was paired with mutation spectra measured in patients known to have received the drug, so the population signal could be checked against a direct clinical signature rather than inferred from sequence alone.
+
+The signal was concentrated in time and place. A particular class of long branches, marked by a high proportion of G-to-A and C-to-T mutations, appeared almost exclusively in sequences collected from 2022, after molnupiravir entered widespread use. Those branches were also concentrated in countries and age groups where the drug was used most heavily. The pattern matched the mutation spectrum recovered from treated patients, including the preferred nucleotide contexts in which the substitutions occurred, giving the population scan a clinical anchor.
+
+Because molnupiravir biases which bases change and in which sequence contexts, its fingerprint differs from the noise of ordinary replication errors. The investigators then followed a subset of the matching lineages through the phylogeny and found cases in which molnupiravir-derived viruses had moved between people. Treatment records tied the high G-to-A branches to documented molnupiravir exposure, and the design pairs a broad population scan with patient-level evidence, which makes the association stronger than a coincidence of timing.
+
+More important than the signature itself is what the study cannot claim. The evidence remains observational, and the analysis does not show that every flagged branch came from molnupiravir, nor that the transmitted viruses retained the fitness needed to spread widely. Sequencing databases overrepresent some countries and severe infections, and the authors could not reconstruct every treatment history. The work also leaves open whether the mutated lineages alter disease severity or vaccine recognition, so a database signature cannot by itself quantify the public-health risk.
+
+Clinicians treating persistent infections in immunocompromised patients can pair antiviral therapy with careful follow-up, where incomplete clearance is most likely. Prospective sampling of treated patients and their contacts would test how often mutated viruses transmit and whether they remain viable. The practical message points towards surveillance that tracks drug-associated signatures alongside routine variant monitoring, and the fingerprint now gives epidemiologists a tool to separate drug-driven mutation from ordinary viral evolution. The signature also offers a way to audit treatment programmes at population scale, including in settings where sequencing capacity is limited.

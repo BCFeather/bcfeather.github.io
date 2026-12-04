@@ -1,0 +1,19 @@
+---
+slug: "regenerated-neurons-restore-walking-after-spinal-injury"
+title: "Guided axon regrowth to natural targets restores walking after spinal injury in mice"
+date: "2023-09-23T11:08:00+08:00"
+categories: [science]
+description: "Directing regenerating axons from specific neurons back to their natural targets restores walking in mice with complete spinal cord injury, whereas regrowth across the lesion alone does not, the team reports in *Science*."
+---
+
+When the spinal cord is completely severed, axons can be induced to regenerate across the injury site, yet robust functional restoration has remained elusive. A growing body of work suggests that simply bridging the lesion is insufficient, because regenerating fibres must reconnect with the correct downstream circuits to restore coordinated movement. Whether restoring neurological function requires directed regeneration of axons from specific neuronal subpopulations to their natural target regions had not been tested directly in a complete-injury model.
+
+Writing in *Science* on 22 September 2023, researchers used projection-specific and comparative single-nucleus RNA sequencing to identify the neuronal subpopulations that restore walking after incomplete spinal cord injury in mice. The sequencing distinguished neurons whose projections and gene-expression profiles correlated with recovery from those that did not, giving the team a defined set of cells to target in a complete-injury model and a molecular signature for the recovery-associated population. The sequencing was projection-specific, meaning that neurons were labelled according to the axonal pathways they extend rather than by broad cell type alone.
+
+The team then chemoattracted and guided the transected axons of those identified neurons to their natural target region. The directed regrowth led to substantial recovery of walking after complete spinal cord injury in the mice. By contrast, regeneration of axons simply across the lesion, without guidance to the appropriate targets, produced no functional benefit, showing that axon length alone does not determine recovery. The guidance used a chemoattractant to draw the cut axons towards the original target region, and the treated mice were assessed for coordinated stepping and weight support.
+
+To identify the relevant neurons, the investigators compared the transcriptional states of projection-defined populations before and after injury and linked those states to locomotor recovery. The design separated the act of axon growth from the quality of the reconnection, showing that the destination and the identity of the regenerating fibres matter as much as the length of the bridge. The sequencing also provided markers that could be used to track the targeted population during regeneration.
+
+The experiments were performed in mice under controlled injury and treatment conditions, and the study does not establish that the same neuronal populations or guidance cues will work in human spinal cord injury. Recovery was measured over a limited follow-up period, and the extent to which the restored circuits persist and adapt over time remains open. The approach also depends on delivering guidance signals precisely to the injured cord, a translational challenge not resolved by the mouse experiments.
+
+Regeneration strategies should make reestablishing the natural projections of characterized neurons an essential part of the design rather than an optional refinement. Future work will test the approach in larger animals and in chronic injuries, where glial scarring and long-standing circuit changes may complicate guidance. The findings also give clinicians a clearer criterion for evaluating regenerative therapies: axon crossing alone is not evidence of functional repair, and the target circuit must be reached. The approach would also need to be tested after longer delays following injury, when the spinal cord has formed a mature scar.

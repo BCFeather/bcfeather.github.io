@@ -1,0 +1,19 @@
+---
+slug: "gut-gamma-delta-t-cells-selected-by-btln-proteins"
+title: "Gut gamma-delta T cells selected by epithelial proteins hold inflammatory bowel disease in check"
+date: "2023-09-16T10:24:00+08:00"
+categories: [science]
+description: "A distinct subset of gut gamma-delta T cells selected by epithelial BTNL proteins is depleted in inflammatory bowel disease, and its restoration tracks with remission, the team reports in *Science*."
+---
+
+For the gut immune system, tissue-resident gamma-delta T cells form a first line of defence at the epithelial surface, and in mice a protective subset is selected by butyrophilin-like, or BTNL, protein heteromers. Whether the same selection logic operates in humans has been unclear, and inflammatory bowel disease, which includes Crohn's disease and ulcerative colitis, is driven by a breakdown of tolerance between the immune system and the intestinal lining. A human counterpart would offer a concrete cellular target for therapy and a marker of disease control.
+
+Published in *Science* on 15 September 2023, a study of the human colonic gamma-delta T-cell compartment identified a diverse repertoire that includes a phenotypically distinct subset coexpressing the T-cell receptor Vγ4 and the epithelium-binding integrin CD103. The investigators compared these cells across healthy donors and patients with inflammatory bowel disease, then followed their behaviour during treatment. The human subset closely resembles the protective population previously described in mice, supporting a conserved selection mechanism across mammals.
+
+The CD103-positive Vγ4-positive subset was disproportionately diminished and dysregulated in inflammatory bowel disease. On treatment, restoration of these CD103-positive gamma-delta T cells was associated with sustained remission, linking the return of the cells to clinical improvement rather than to a transient inflammatory signal. The association held across patients receiving different therapies, which strengthens the case that the subset tracks disease control rather than reflecting one particular drug. The restoration pattern was strongest in patients who reached clinical remission, while the subset remained depleted in those with active disease.
+
+Because epithelial BTNL proteins guide the selection and maintenance of these cells, the team examined people carrying germline variants in BTNL3 and BTNL8. Individuals with reduced function of these genes showed the same loss and dysregulation of the CD103-positive Vγ4-positive population, and the hypomorphic genotype was identified as a risk factor for penetrating Crohn's disease. The genetic evidence connects the mouse selection mechanism to human disease risk and suggests that epithelial genotype can shape the resident immune repertoire.
+
+The findings are observational, and the study does not prove that restoring the subset directly causes remission, since treatment may restore both the cells and the broader immune environment. The genetic association involves a relatively rare variant and was measured in a cohort of limited size, so the effect size and population prevalence need confirmation. The work also leaves open whether the cells act through direct tissue repair, cytokine signalling or regulation of other immune cells, and whether their loss is a cause or a consequence of inflammation.
+
+More broadly, the results identify a conserved epithelial selection axis that limits progression of a complex, multifactorial disease of rising global incidence. Therapies that preserve or expand the BTNL-dependent subset, or that mimic its protective signals, could be tested in preclinical models and then in patient cohorts. Longitudinal sampling before and after treatment would separate cause from consequence and show whether the subset can serve as a reliable biomarker of durable remission. A longer follow-up would also test whether the cells predict relapse after treatment is withdrawn.

@@ -1,0 +1,19 @@
+---
+slug: "oldest-three-dimensional-vertebrate-neurocranium-found"
+title: "The oldest three-dimensional vertebrate neurocranium comes from Colorado"
+date: "2023-09-21T10:05:00+08:00"
+categories: [science]
+description: "Computed tomography of an Ordovician fossil from Colorado reveals a cartilaginous brain case that predates the oldest known three-dimensional vertebrate neurocrania, the authors write in *Nature*."
+---
+
+For a structure that houses the brain, the neurocranium has a surprisingly patchy early fossil record. Living jawed vertebrates and jawless cyclostomes, such as hagfishes and lampreys, build the case in strikingly different ways, and a roughly 100-million-year gap separates the Cambrian appearance of vertebrates from the oldest three-dimensionally preserved neurocrania. A fossil that bridges that gap would clarify how the modern brain case took shape and when its separate cartilage elements fused into a single unit.
+
+Published in *Nature* on 20 September 2023, a computed-tomography study describes a fossilized head of Eriptychius americanus, an Ordovician stem-group jawed vertebrate from the Harding Sandstone of Colorado. The scan resolved a symmetrical set of cartilages interpreted as the preorbital neurocranium, enclosing the fronts of the laterally placed orbits, the terminal mouth, the olfactory bulbs and the pineal organ. The specimen preserves delicate anatomy that earlier surface examination and conventional preparation could not reveal. The scan used X-ray computed tomography to render the internal cartilage in three dimensions without destroying the fossil.
+
+The cartilages occupied the space between the dermal skeleton and the brain, much as they do in galeaspids, osteostracans and placoderms, and unlike the condition in cyclostomes. That arrangement suggests that, in the earliest jawed vertebrates, the neurocranium filled the gap between the outer armour and the brain rather than forming a single enclosed box. The fossil therefore places a familiar jawed-vertebrate layout deep in the Ordovician, before the diversification of the better-known armoured fishes that dominate later deposits.
+
+Because the cartilages were not fused into one neurocranial unit, the authors read the fused condition of later jawed vertebrates as a derived trait rather than the ancestral state. Fusion into a single case likely evolved gradually, as separate cartilage elements became integrated and the brain case assumed the compact form seen in living gnathostomes. The unfused arrangement in Eriptychius supplies a concrete intermediate anatomy for that transition, which had previously been inferred mainly from later and more complete fossils.
+
+A single fossil cannot recover soft tissues or the exact original material of the cartilages, and the computed-tomography interpretation depends on contrast and preservation. The phylogenetic position of Eriptychius as a stem-group jawed vertebrate remains a matter of debate, and the find does not by itself date the origin of neurocranial fusion. Taphonomic distortion could also alter the apparent arrangement of delicate elements, so the reconstruction should be tested against additional Ordovician material before it is treated as a general ancestral condition.
+
+Further fossils from the Harding Sandstone and comparable deposits would show whether the unfused, space-filling condition was widespread among early jawed vertebrates. Comparative scans of lampreys, hagfishes and early armoured fishes can then map the sequence in which cartilage elements fused and the brain case expanded. For evolutionary biologists, the Colorado specimen supplies a rare three-dimensional anchor for a transition that had been reconstructed mainly from later remains, and it narrows the gap between the Cambrian origin of vertebrates and their first well-preserved heads.
