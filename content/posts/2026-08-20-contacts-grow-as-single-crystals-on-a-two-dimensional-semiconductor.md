@@ -1,0 +1,21 @@
+---
+slug: "contacts-grow-as-single-crystals-on-a-two-dimensional-semiconductor"
+title: "Contacts grow as single crystals on a two-dimensional semiconductor"
+date: "2026-08-20T08:55:00+08:00"
+categories: [technology]
+description: "Stepwise evaporation grows single-crystal bismuth and palladium electrodes directly on monolayer semiconductors, reaching contact resistances of 36 and 145 ohm-micrometres while approaching the Schottky-Mott limit."
+---
+
+Metal contacts are the part of a two-dimensional transistor that has resisted the most effort. A monolayer has no bulk to dope, so the junction between metal and semiconductor carries whatever barrier the interface produces, and an evaporated film arrives as a mosaic of grains whose boundaries pin the Fermi level. Contacts now grown as single crystals on the semiconductor itself bring the resistance down to where the physics says it should be. The gap between the resistance a contact should have and the resistance it does have has been a factor of ten or more, and it has kept monolayer transistors out of circuits.
+
+The growth method is a sequence of atomic-scale evaporations, and the sequence is the invention. Each step adds a small amount of metal and pauses, which opens a window in which the first islands coalesce sideways into a continuous crystal instead of nucleating a second layer on top. The result is van der Waals epitaxy: the metal adopts an orientation set by the semiconductor beneath it without sharing its bonds. The pause between doses is what matters, since it lets arriving atoms find the edge of the existing crystal before they find each other.
+
+Five metals worked on two monolayer hosts. Bismuth, silver, indium, gold and palladium each grew as single crystals on molybdenum disulfide and on tungsten diselenide, which suggests the window belongs to the interface and not to one favourable pair. The films are thin enough to serve as their own conductive channels and show a work function uniform across the sample. That the same window works for five metals with different cohesion energies suggests the controlling variable is the surface and not the deposit.
+
+As electrodes they behave close to the Schottky-Mott limit, where the barrier is set by the difference between the metal work function and the semiconductor electron affinity and the interface adds little of its own. With bismuth the n-type contact resistance is 36 ohm-micrometres; with palladium the p-type figure is 145. Short-channel devices of both kinds carry more than 1.1 milliamps per micrometre. Both figures sit within a small factor of the quantum limit for a single conducting channel per unit width.
+
+The mechanism behind the improvement is the absence of grain boundaries at the junction. A polycrystalline film contacts the semiconductor through many grains with different orientations, and each one pins the Fermi level differently, so the measured barrier is an average of defects. A single crystal removes that spread and leaves the intrinsic interface, which is why the numbers approach a limit that evaporated contacts could not reach. Grain boundaries also act as diffusion paths for metal atoms, so a single crystal should be more stable under bias, which the annealing tests support.
+
+Scale is the unresolved part. These devices are made one flake at a time, and a technology needs a wafer-scale process that grows the same crystal on every device. Thermal stability helps the case, since a contact that survives annealing is compatible with the back-end steps a circuit requires, but uniformity across millions of transistors is a different measurement from uniformity across a sample. Reproducibility across flakes is the second question, since a window that depends on a particular surface preparation may be narrow.
+
+What the result establishes is that the contact problem is solvable at the interface rather than at the circuit level. If a manufacturable version follows, two-dimensional transistors become plausible for logic that needs low parasitic resistance and thin channels, and the design space for the rest of the device opens up. The approach should transfer to contacts on other layered semiconductors, including the p-type ones that have lagged furthest behind.
