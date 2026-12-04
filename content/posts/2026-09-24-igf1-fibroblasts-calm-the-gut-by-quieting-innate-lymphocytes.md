@@ -1,0 +1,21 @@
+---
+slug: "igf1-fibroblasts-calm-the-gut-by-quieting-innate-lymphocytes"
+title: "IGF1 fibroblasts calm the gut by quieting innate lymphocytes"
+date: "2026-09-24T09:10:00+08:00"
+categories: [science]
+description: "Fibroblasts that produce insulin-like growth factor 1 restrain type 3 innate lymphoid cells from making CXCL10 and recruiting plasmacytoid dendritic cells, and that population is depleted in inflammatory bowel disease."
+---
+
+Chronic inflammation in the gut is usually described in terms of immune cells attacking tissue, and the stromal cells that hold the tissue together have been treated as scenery. A study of inflammatory bowel disease puts a fibroblast population at the centre of the control loop, and its absence in patients explains part of why the inflammation persists. That omission is being corrected, because the stroma decides which immune cells are allowed to accumulate and where they sit. A fibroblast that changes its secretion during inflammation therefore changes the immune environment around it.
+
+The population is defined by insulin-like growth factor 1. In tissue from patients with inflammatory bowel disease, fibroblasts expressing IGF1 were reduced compared with controls, and the reduction was the first clue that the population does something protective rather than merely structural. The comparison used biopsies from inflamed and uninflamed segments of the same patients, which controls for differences between individuals. Loss of the population was graded, with the lowest numbers in the most severely affected tissue.
+
+In mouse models of intestinal inflammation, the authors found a dialogue between these fibroblasts and type 3 innate lymphoid cells. IGF1 acting on the lymphocytes limited their production of CXCL10, a chemokine that recruits plasmacytoid dendritic cells, and the recruitment is what sustains the inflammatory cycle. CXCL10 attracts cells that carry the receptor for it, and plasmacytoid dendritic cells are among the most abundant of those in inflamed intestine. The authors blocked each step in turn, which is how the order of the circuit was established.
+
+Removing the brake makes the disease worse. When the fibroblast population or the IGF1 signal was interrupted, the lymphocytes produced more CXCL10, more plasmacytoid dendritic cells arrived, and inflammation increased. Restoring the signal reversed part of the damage. The gain of function experiment is the one that matters for a therapy, since it shows the circuit can be pushed in the protective direction. The effect was partial, which is what a single node in a redundant network would produce.
+
+Conservation across species is the next question. Human ILC3s responded to IGF1 in the same direction, and the authors argue that the circuit is intact in healthy human intestine and impaired in disease. That claim rests on tissue samples and on in vitro stimulation, which is suggestive and not definitive. Stimulation with IGF1 in culture changed the lymphocyte programme within hours, which is fast enough to be a direct effect. Whether the same cells are present in the mouse and human niches is less clear, and the markers used for each differ.
+
+Therapeutic implications are the reason the result matters. IGF1 itself is a growth factor with wide effects and would be a poor drug, but the circuit offers two more specific handles: the fibroblast population and the chemokine axis. A treatment that restores the fibroblasts would act on the tissue and not on the immune cells. A drug against the chemokine receptor would act downstream of the fibroblasts and would not restore them. That distinction matters because the two strategies would help different patients.
+
+The open question is causality in patients. A mouse model can show that a circuit controls inflammation, and a human biopsy can show that the circuit is depleted, and neither alone shows that restoring it would help. That requires a trial, and the markers reported here are what such a trial would measure. Biopsies taken before and after treatment would show whether the population recovers in responders. That is a cheap addition to a trial that is already collecting tissue, and it would turn a mouse result into a clinical hypothesis.
