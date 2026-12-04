@@ -1,0 +1,19 @@
+---
+slug: ano2-reactive-cd4-t-cells-cross-react-with-ebna1-and-worsen-mouse-encephalomyelitis
+title: ANO2-reactive CD4 T cells cross-react with EBNA1 and worsen mouse encephalomyelitis
+date: 2026-01-13T18:40:00+08:00
+categories: [science]
+description: CD4 T cells specific for the astrocytic chloride channel ANO2 are more frequent in multiple sclerosis, and cross-react with an Epstein-Barr virus antigen, according to *Cell*.
+---
+
+Epstein-Barr virus is a prerequisite for multiple sclerosis in the epidemiological sense: almost everyone is infected, and the small fraction who are not essentially never develop the disease. A prerequisite is not an explanation, and the mechanism connecting a common herpesvirus to a demyelinating disease has been the hard part. Molecular mimicry is the oldest candidate, and it needs a pair of antigens that a single T cell receptor can recognise. Mimicry needs a pair of peptides that one receptor reads as the same shape, and candidates have been proposed for years without a functional test.
+
+The authors measured CD4 T cells specific for anoctamin-2, a chloride channel expressed on astrocytes and neurons, in people with multiple sclerosis and in controls. They then immunised mice with ANO2 or with EBNA1, the EBV nuclear antigen, and followed the T cell and antibody responses. Clones cross-reactive for both antigens were isolated from patients treated with natalizumab, and T cell receptor sequences from the two specificities were compared. The paper appeared in Cell on 13 January. Measuring a T cell response requires knowing which peptide to present, and the authors worked from overlapping libraries of both proteins.
+
+ANO2-specific CD4 T cells are more frequent in patients. Immunisation with either antigen produced cross-reactive CD4 T cell and antibody responses in mice, and pre-immunisation with ANO2 worsened experimental autoimmune encephalomyelitis in a way that depended on CD4 T cells, as adoptive transfer confirmed. Sequencing found significant overlap between the EBNA1 and ANO2 receptor repertoires, which is the signature of a shared recognition target. Adoptive transfer separates a T cell effect from an antibody effect, and it is why the mouse result can be read as cellular.
+
+Two directions of evidence hold the claim together: a human frequency difference and a mouse disease model, joined by receptor sequences. ANO2 sits on the cell that myelinates and on the neuron that is myelinated, so an attack on it damages the target tissue directly. A mimicry pair that produces worse disease on immunisation is as close to a mechanism as immunology usually gets. The overlap is a population statement, many receptors rather than one clone, which is what a real autoimmune repertoire looks like.
+
+Mice with experimental encephalomyelitis are not patients with relapsing multiple sclerosis, and the model is induced rather than spontaneous. The frequency difference is modest in absolute terms and was measured in cohorts whose treatment and disease stage vary. Natalizumab keeps lymphocytes out of the central nervous system, which changes what circulates and therefore what a blood sample contains. Patients on natalizumab are a selected group, and their clones may be easier to find in blood because the drug keeps them out of tissue.
+
+Clinical questions are whether ANO2 reactivity predicts conversion from a first demyelinating event, and whether it falls under therapy that works. An EBV vaccine, long discussed and now in trials, would test the other direction: remove the virus and see whether the mimicry substrate disappears. The T cell receptor overlap gives those studies a specific readout to follow. Conversion studies need prospective cohorts sampled before the first event, and cohorts built for other purposes could be repurposed.

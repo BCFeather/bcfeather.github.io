@@ -1,0 +1,19 @@
+---
+slug: ion-mobility-mass-cytometry-reads-800-metabolites-from-a-single-cell-at-attomole-sensitivity
+title: Ion mobility mass cytometry reads 800 metabolites from a single cell at attomole sensitivity
+date: 2026-02-09T13:30:00+08:00
+categories: [science]
+description: Ion mobility-resolved mass cytometry with selective ion accumulation detects over 5,000 metabolic peaks and annotates about 800 metabolites per cell at attomole sensitivity, resolving cell types across 45,603 liver cells from ageing mice, *Nature Methods* reports.
+---
+
+Single-cell metabolomics lags behind single-cell transcriptomics because metabolites are small, numerous and chemically diverse. A mass spectrometer must measure thousands of ions from a volume of femtolitres, and the signal is close to the noise. Sensitivity, robustness and coverage have all limited what a single cell can report. Transcriptomics amplifies nucleic acid, and metabolites cannot be amplified, which is the asymmetry behind the gap. A cell holds metabolites across many orders of magnitude in concentration.
+
+The authors built an ion mobility-resolved mass cytometry platform that couples high-throughput single-cell injection with ion mobility-mass spectrometry. Selective ion accumulation and a cell superposition strategy amplify the signal, and a computational tool called MetCell handles the data. The paper appeared in Nature Methods on 9 February. Injection speed sets throughput and ion optics set sensitivity, so the two subsystems were designed together. MetCell handles peak alignment and cell classification, and it is part of the method rather than an afterthought.
+
+Detection reaches more than 5,000 metabolic peaks and annotation of roughly 800 metabolites per cell, a three- to ten-fold improvement over existing methods. Sensitivity reaches the attomole level and covers a broad dynamic range. Applied to 45,603 primary liver cells from ageing mice, it resolved cell types accurately. Attomole sensitivity is roughly a million molecules, a useful scale for one cell. The ageing dataset is a test of robustness, since old and young liver differ in composition.
+
+Ion mobility adds a separation dimension before the mass analyser, which resolves isomers and reduces chemical background that would otherwise swamp weak signals. Accumulating selected ions rather than scanning across the full range concentrates acquisition time where the metabolites are. Superimposing cells increases the material per measurement, trading throughput for depth in a way that the injection scheme has to balance. Chemical background is the limiting noise in single-cell mass spectrometry, and mobility separation removes much of it. Superimposing cells averages signal, and it assumes the cells are similar enough to pool.
+
+Throughput per cell falls as depth rises, and the platform sits at a chosen point on that trade-off. Ion mobility resolves some isomers and not all, and annotation from mass alone remains tentative without standards. Ageing mice are a model, and the metabolites detected are those the platform can ionise. Identification from accurate mass and mobility alone is a hypothesis, and standards are needed to confirm it. Throughput per cell is the cost, and a study that needs ten thousand cells pays it. Ion suppression varies with the matrix, so a metabolite's signal depends on what else the cell contains.
+
+Ageing liver supplies the demonstration of scale, since 45,603 cells is a cohort rather than a pilot. Applying the method to perturbations would test whether the 800-metabolite panel is stable enough for comparison across conditions. The gain in coverage is the result that matters, because a metabolite not measured cannot be interpreted. A panel of 800 metabolites is a fraction of the metabolome and a large fraction for one cell. Comparison across conditions requires the panel to be stable, and stability across batches is the next test.

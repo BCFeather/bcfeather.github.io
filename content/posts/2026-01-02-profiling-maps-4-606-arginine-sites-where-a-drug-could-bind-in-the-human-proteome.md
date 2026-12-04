@@ -1,0 +1,19 @@
+---
+slug: profiling-maps-4-606-arginine-sites-where-a-drug-could-bind-in-the-human-proteome
+title: Profiling maps 4,606 arginine sites where a drug could bind in the human proteome
+date: 2026-01-02T17:15:00+08:00
+categories: [science]
+description: Activity-based profiling with phenylglyoxal probes quantifies 4,606 arginine sites in human cells and produces a ligandability map across 60 dicarbonyl compounds, *Nature Chemistry* reports.
+---
+
+Arginine carries a positive charge, forms hydrogen bonds and sits at interfaces where proteins meet, which makes it a residue that matters in regulation. It also participates in liquid-liquid phase separation, where its charge balance sets how a condensate forms. Covalent drug discovery has concentrated on cysteine because its thiol is easy to target, and arginine has been left aside as too reactive to control. A proteome-wide map would say whether that assumption is right. A residue that is charged at physiological pH is also one that binds phosphates and carboxylates, which is why interfaces are where it concentrates.
+
+The authors used activity-based protein profiling with phenylglyoxal-based probes, which form a cyclic adduct with the guanidinium group. They screened derivatives for coverage and selectivity, then quantified sites across human cell lines. Reactivity was cross-checked by on-bead reductive dimethylation proteomics, and competitive screening with data-independent acquisition produced a ligandability map. The paper appeared in Nature Chemistry on 2 January. Phenylglyoxal chemistry is old, and the contribution here is the scale and the quantification rather than the reagent.
+
+Quantification with the chosen probe recovers 4,606 arginine sites. A subset of those is hyper-reactive, and the hyper-reactive residues include ones that regulate phase separation. Sixty dicarbonyl compounds were screened competitively, and the resulting map marks arginines that can be occupied by a small molecule. Some of those sites modulate protein activity, particularly protein-protein interactions, which is where a covalent handle is most useful. A hyper-reactive subset is the useful part of a map, since reactivity that every arginine shares says nothing about selectivity.
+
+Phenylglyoxal is a small dicarbonyl that reacts with the guanidinium group through a cyclisation, and the rate depends on the local environment around the residue. That environment dependence is what turns a reactivity measurement into a functional map, since a buried arginine and a surface arginine behave differently. Competitive profiling adds the second dimension: a compound that shifts the signal is a compound that binds the site. Both measurements together give ligandability rather than mere reactivity. Ligandability differs from reactivity: a site can be reactive and still be a poor target if no compound reaches it without touching others.
+
+The map comes from cell lines, not from tissues, and a probe with a particular chemistry selects for the residues that chemistry can reach. Sixty compounds is a library of dicarbonyls, and other electrophiles would produce a different map. Covalent occupancy in a lysate does not establish that the adduct forms in a living cell at a useful dose. Cell-line proteomes differ from one another, and a site found in one line may be absent or buried in another.
+
+Chemical expansion is the straightforward next step, with other arginine-reactive scaffolds and with probes that work in vivo. Functional testing of the ligandable sites, knocking them out or occupying them and measuring the interaction they control, would separate a binding event from a biological effect. If a handful of those sites prove druggable, arginine joins cysteine as a residue that medicinal chemistry can plan around. A covalent arginine drug would need selectivity against the thousands of reactive sites the map now makes visible.

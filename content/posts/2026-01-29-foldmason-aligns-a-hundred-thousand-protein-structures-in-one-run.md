@@ -1,0 +1,19 @@
+---
+slug: foldmason-aligns-a-hundred-thousand-protein-structures-in-one-run
+title: FoldMason aligns a hundred thousand protein structures in one run
+date: "2026-01-29T14:20:00+08:00"
+categories: [science]
+description: "A progressive aligner built on existing pairwise structural comparison aligns hundreds of thousands of protein structures at two orders of magnitude less cost than earlier methods, and recovers phylogeny where sequence alignment fails, the group reports in *Science*."
+---
+
+Structure survives substitutions that sequence does not, so an alignment of many structures can place a protein in a family that a sequence alignment would leave unconnected. Cost has been the obstacle: pairwise structural comparison is expensive, and the number of predicted structures has grown past what those methods can chew through. The largest collections are therefore analysed one family at a time, and the family is chosen by the sequence, which is the evidence the method was meant to supplement. Sequence-based taxonomy has a floor, and everything below the floor has been organized by hand, family by family, by groups with an interest in that family.
+
+FoldMason, reported in *Science* on 29 January, aligns hundreds of thousands of structures progressively, using the pairwise aligners Foldseek and TM-align as its steps. Alignment quality matches or exceeds the best multiple-structure methods while running time falls by two orders of magnitude, the difference between a method a group can use on a proteome and one it uses on a family. The gain comes from reusing pairwise comparisons inside a progressive scheme instead of recomputing every pair against every other, the step that becomes impossible at a hundred thousand inputs.
+
+The demonstration uses flavivirus glycoproteins, a set where sequence divergence has pushed ordinary alignment into the twilight zone, the region below roughly twenty per cent identity where homology becomes a guess. Structural alignment recovered a phylogeny across that region, which is what a method of this kind is for, since the deepest relationships in a protein family are the ones sequence cannot reach. Twilight-zone relationships are the ones that matter for the deepest branches of a tree, and they are the ones a sequence method reports as unresolved.
+
+Design decisions carry the result. Progressive alignment builds a guide tree and aligns along it, so the quality of the tree decides the quality of the output, and the authors report confidence scores that let a user see where an alignment is supported and where it is inferred. The software is open and free, which for a method whose value depends on being run on everything is part of the claim. An open release also decides who can check the tree, and a phylogeny that only its authors can rebuild is a claim rather than a result.
+
+Limits follow from the same design. A guide tree computed from pairwise similarities can be wrong at the root, and a wrong root misaligns everything below it. Structural similarity also arises from convergent physics, two proteins folding alike for reasons unrelated to ancestry, and an alignment cannot distinguish convergence from descent. Confidence scores are heuristics, and a benchmark of other aligners is not a benchmark of truth. Predicted models carry errors that propagate into the alignment, and an alignment of wrong models is confidently wrong.
+
+Use at proteome scale is the next test. Aligning predicted structures across a phylum, where model confidence varies, will show whether the speed gain survives the accuracy demand, and whether a phylogeny built from structure alone can be reconciled with the sequence trees on which current taxonomy rests. The comparison that would decide the method's place is an alignment of a clade against a curated reference tree, scored branch by branch.

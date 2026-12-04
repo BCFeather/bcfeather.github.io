@@ -1,0 +1,19 @@
+---
+slug: obesity-raises-dntps-through-samhd1-and-fires-the-nlrp3-inflammasome
+title: Obesity raises dNTPs through SAMHD1 and fires the NLRP3 inflammasome
+date: "2026-01-15T22:05:00+08:00"
+categories: [science]
+description: "Loss of the dNTP hydrolase SAMHD1 in obesity floods mitochondria with nucleotide precursors, and the oxidized mitochondrial DNA that follows keeps the NLRP3 inflammasome switched on, the group reports in *Science*."
+---
+
+Obesity raises circulating interleukin-1β, and the inflammasome that produces it is a known node in the pathology of insulin resistance and steatohepatitis. Why the node stays on in adipose tissue, rather than firing once and settling, had not been explained, and a chronic signal needs a chronic source. Interleukin-1 beta has a short half-life and a local action, so a chronic elevation is evidence of continuous production rather than of storage.
+
+The answer traced to *SAMHD1*, a hydrolase that keeps deoxynucleoside triphosphate pools in balance. In obesity the protein was disabled, dNTPs accumulated, and the precursors were carried into mitochondria, where they set off new mitochondrial DNA synthesis. The oxidized product of that synthesis triggered NLRP3, so the inflammasome is fed by a metabolic route rather than by a microbial one, and the route runs through an organelle the cell already owns. Mitochondrial DNA synthesis in a cell that is not dividing is a repair response, and this route turns that response into a signal the immune system reads as damage.
+
+Deleting *SAMHD1* reproduced the hyperactivation in cells from zebrafish, mice and humans, a triple that strengthens the claim considerably, since a mechanism that holds across that range of physiology is a mechanism about nucleotide metabolism and not about one model organism. Mice without the gene showed raised circulating IL-1β, insulin resistance and metabolic dysfunction-associated steatohepatitis. The zebrafish arm matters because the same hydrolase exists there, which places the mechanism deep in vertebrate evolution rather than in mammalian physiology alone.
+
+The step that would be drugged is the transport. Blocking dNTP entry into mitochondria prevented the hyperactivation in macrophages taken from obese patients and from the deficient mice, which means the effect can be interrupted downstream of the loss and without restoring the hydrolase itself. That is the more tractable target of the two, since a transporter has a binding site and a hydrolase whose activity is lost to an unknown modification does not. A transport inhibitor is a cleaner experiment than a genetic deletion, since it removes the flux without removing the protein and its other functions.
+
+What remains open is the upstream signal. The paper establishes that SAMHD1 activity falls in obesity without fixing the modification or the enzyme that reduces it, and a mechanism that begins with an unnamed cause has a missing first step. The transport blocker is a tool compound rather than a drug, and the mouse model of steatohepatitis is a model. Steatohepatitis in the mouse model is diet-driven, and a diet-driven model differs from human disease in the time it takes and in the tissue that fails first.
+
+A target is the transporter, and the test is whether inhibiting it in adipose tissue lowers IL-1β without disturbing nucleotide pools elsewhere, since dNTP balance is a requirement of every dividing cell. Whether the same route explains inflammasome activity in liver, kidney and vasculature is the wider question, and it decides whether this is a mechanism of obesity or a mechanism of metabolic inflammation. The study that would follow is a short trial in obese volunteers with a transport inhibitor and a measure of the cytokine in adipose tissue, which is a biopsy question rather than a blood question.
