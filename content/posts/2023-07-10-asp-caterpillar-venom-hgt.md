@@ -1,0 +1,19 @@
+---
+slug: "asp-caterpillar-venom-hgt"
+title: "A caterpillar's painful venom borrowed a pore-forming toxin from bacteria"
+date: "2023-07-10T11:20:00+08:00"
+categories: [science]
+description: "The asp caterpillar's venom contains aerolysin-like megalysins acquired by horizontal gene transfer from bacteria, which form pores and trigger pain and swelling in mice, a study in *PNAS* reports."
+---
+
+The asp caterpillar, Megalopyge opercularis, carries bristles that deliver a sting causing intense pain and local swelling, yet the molecular identity of its venom has remained poorly understood. Many caterpillar venoms are mixtures of peptides and proteins, and identifying the pain-causing components is difficult because the animals are small and the toxins are often novel. A surprising possibility is that some venom genes were borrowed from distant organisms through horizontal gene transfer rather than evolving entirely within insects. The caterpillar's bristles are hollow and deliver venom on contact, and the sting is known for disproportionate pain relative to the animal's size.
+
+Published in *PNAS* on 10 July, a study led by Andrew Walker and colleagues examined the venom of the asp caterpillar and identified a family of proteins called megalysins. The authors used transcriptomics and proteomics to find the toxin genes, expressed the proteins in the laboratory, and tested their activity in cells and in mice, combining sequence analysis with functional assays to establish both origin and effect. The team combined transcriptomics and proteomics to identify the expressed toxins, then expressed candidates for functional testing.
+
+Among the venom components, the megalysins are aerolysin-like pore-forming toxins, a class previously known mainly from bacteria, and the evidence indicates that the caterpillar acquired the encoding genes through horizontal gene transfer. In mice, the purified toxins produced sustained pain and swelling, matching the symptoms of a natural sting, and the proteins formed pores in membranes, providing a mechanistic link between the borrowed toxin and the sensation of pain. The pore-forming activity was confirmed in membrane assays, and the purified proteins reproduced pain-like responses in mice.
+
+Mechanistically, these toxins fit the known biology of aerolysin-like proteins. These toxins bind membranes, oligomerize and insert pores that disrupt ion balance and cell integrity, which can activate pain-sensing neurons and inflammatory pathways. The caterpillar appears to have repurposed a bacterial pore-forming scaffold for defensive venom, illustrating how horizontal gene transfer can supply an animal with a ready-made molecular weapon. Aerolysin-like toxins are common in bacteria and bind membrane lipids before oligomerizing into pores that disrupt cells.
+
+The findings do not show that every component of the caterpillar's sting comes from megalysins, nor that the same transfer occurred in all stinging caterpillars. The mouse assays demonstrate pain and swelling under experimental exposure, but they do not fully reproduce a natural bristle sting, and the exact route and timing of the gene transfer remain uncertain. The study also does not establish whether the toxins have additional roles in digestion or defence beyond pain. The study does not establish that megalysins account for the entire sting, and the mouse model only approximates a natural bristle exposure.
+
+Further work can trace the transfer event across related species and test whether blocking megalysin activity reduces sting symptoms. The paper in *PNAS* shows that a painful insect venom can draw on a bacterial toxin family, adding a striking example of horizontal gene transfer shaping animal defence. Comparative work across stinging caterpillars could reveal how often bacterial toxin genes were recruited into insect venoms.

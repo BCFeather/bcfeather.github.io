@@ -1,0 +1,21 @@
+---
+slug: "nlrp11-lps-receptor"
+title: "NLRP11 senses bacterial LPS in the human cytosol and drives caspase-4 inflammasome activation"
+date: "2023-07-21T11:05:00+08:00"
+categories: [science]
+description: "The primate-specific protein NLRP11 acts as a cytosolic pattern-recognition receptor for bacterial lipopolysaccharide and is required for efficient caspase-4 inflammasome activation in human macrophages, a study in *Science Immunology* reports."
+---
+
+Cytosolic bacterial lipopolysaccharide, or LPS, is a potent trigger of lethal sepsis through excessive innate immune activation. In human macrophages, cytosolic LPS assembles an inflammasome containing caspases-4 and -5, while mice use caspase-11, and these caspases can bind and activate LPS directly in vitro. Whether a dedicated host pattern-recognition receptor for cytosolic LPS exists has remained unclear, because the caspases themselves appear to recognize the ligand. Sepsis remains a major cause of death, and excessive cytosolic LPS sensing drives inflammatory cytokine release, pyroptotic cell death and organ injury in macrophages.
+
+Published in *Science Immunology* on 21 July, a study led by the group of Kate Fitzgerald and colleagues identified the primate-specific protein NLRP11 as a pattern-recognition receptor for cytosolic LPS. The team combined human macrophage infection, electroporation of purified LPS, biochemical binding assays and reconstitution in HEK293T cells to separate receptor recognition from direct caspase binding. The team focused on a primate-specific protein that had largely escaped mouse-based innate immune screens, illustrating how species differences can hide human-specific receptors.
+
+In human macrophages, NLRP11 was required for efficient activation of caspase-4 during infection with intracellular Gram-negative bacteria and upon electroporation of LPS. NLRP11 could bind LPS and separately bind caspase-4, forming a high-molecular-weight complex with caspase-4 in HEK293T cells. The protein is present in humans and other primates but absent in mice, which helps explain why it was overlooked in earlier screens carried out mainly in murine systems. The complex was reconstituted in HEK293T cells, where NLRP11, LPS and caspase-4 could be isolated and their physical association tested with biochemical assays.
+
+The receptor works as an upstream sensor that brings cytosolic LPS into the caspase-4 inflammasome pathway. By binding both the ligand and the caspase, NLRP11 provides a scaffold that promotes efficient inflammasome assembly and caspase activation in human cells, adding a receptor layer to a pathway previously described through direct caspase-LPS interaction. Its primate restriction also means that mouse models may not fully reproduce the human response to intracellular Gram-negative bacteria. By binding both the ligand and the caspase, NLRP11 concentrates the components of the inflammasome and lowers the threshold for efficient caspase-4 activation in human macrophages.
+
+What the study does not show is the full physiological contribution of NLRP11 in sepsis or its value as a therapeutic target. The experiments use cultured human macrophages and cell lines, and the paper does not report animal or patient outcomes after NLRP11 blockade. The precise structural basis of LPS recognition and the relationship between NLRP11 and direct caspase binding also remain to be resolved. The paper does not establish whether NLRP11 is protective, pathogenic or both across different bacterial infections, and it reports no sepsis outcome data in patients.
+
+Future screens in human cells and primate models, together with structural work on the NLRP11-LPS-caspase-4 complex, should clarify how the receptor is activated and whether inhibiting it can limit inflammatory damage without impairing bacterial clearance. The findings in *Science Immunology* identify a human-specific cytosolic LPS sensor and refine the architecture of the caspase-4 inflammasome. Structural studies and human genetic or pharmacological perturbation will be needed to judge whether NLRP11 is a safe and effective anti-inflammatory target.
+
+The finding also explains why mouse models, which lack NLRP11, may underrepresent a receptor layer that is prominent in human macrophage responses to intracellular bacteria.

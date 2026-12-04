@@ -1,0 +1,19 @@
+---
+slug: "wallaces-line-vertebrates"
+title: "Ancient climates shaped which vertebrates crossed Wallace's Line"
+date: "2023-07-07T17:30:00+08:00"
+categories: [science]
+description: "Analysis of more than 20,000 vertebrate species shows that paleoenvironments, not just ocean barriers, governed exchanges between Asia and Australia across Wallace's Line, reports *Science*."
+---
+
+Wallace's Line, the deep-water boundary between Asian and Australian faunas, has long been read as a sharp biogeographic divide set by plate tectonics and sea barriers. Yet the line is not an absolute barrier, and the relative roles of ocean gaps, climate and habitat in allowing vertebrates to cross remain debated. A large-scale analysis of species distributions and past environments can test whether the modern boundary reflects only geography or also the changing suitability of islands as stepping stones. The line runs between Borneo and Sulawesi and has been interpreted both as a tectonic boundary and as a climatic filter.
+
+Writing in *Science* on 6 July, a team led by Alexander Skeels and Loic Pellissier assembled data for more than 20,000 vertebrate species and reconstructed paleoenvironments across the Indonesian archipelago and nearby regions. The authors combined current distributions with geological and climatic history to model how connectivity and habitat suitability changed over millions of years, then compared the predicted exchange routes with the observed composition of faunas on either side of the line. The dataset spans terrestrial vertebrates with varied dispersal capacities, from flying bats and birds to poorly dispersing amphibians and reptiles.
+
+Across the species dataset, the analysis indicates that paleoenvironments shaped the exchange of terrestrial vertebrates across Wallace's Line, with past climate and habitat conditions influencing which lineages could persist on islands and move between landmasses. The scale of the dataset, covering more than 20,000 species, lets the authors look beyond a few well-known dispersal events and identify general patterns in how dispersal, extinction and environmental filtering produced the modern divide. The reconstruction links species distributions to paleoclimate and paleogeography rather than relying on the modern ocean gap alone.
+
+The mechanism is a combination of barrier and bridge. Deep water blocks many terrestrial vertebrates, but islands and changing sea levels created stepping stones, while past temperature, rainfall and vegetation determined whether a colonizing species could survive after arrival. The model therefore treats the line as a dynamic filter rather than a fixed wall, with the strength of the filter varying through time and among groups with different dispersal abilities. Past temperature and rainfall shaped vegetation and the availability of island stepping stones, while sea-level change altered connectivity.
+
+The study does not reconstruct every individual crossing, and distribution data for poorly sampled taxa remain incomplete. The paleoenvironmental reconstructions carry uncertainty, especially for older periods and for islands with limited fossil evidence, and the analysis cannot by itself prove the exact route or timing of any single lineage. It also focuses on vertebrates, so the pattern may differ for plants, insects or marine organisms. The model cannot recover every historical crossing, and fossil and distribution records are uneven across the archipelago.
+
+Future work can integrate fossils, phylogenies and finer paleoclimate reconstructions to date specific dispersal events and test the model's predictions. The paper in *Science* reframes Wallace's Line as a product of both geography and ancient environments, offering a broader explanation for why the two faunas differ as they do. Phylogenetic dating and finer paleoclimate layers would help separate the effects of dispersal, extinction and environmental filtering.

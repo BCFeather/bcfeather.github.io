@@ -1,0 +1,19 @@
+---
+slug: "indo-european-language-trees"
+title: "Sampled-ancestor language trees place Indo-European roots south of the Caucasus"
+date: "2023-07-28T10:40:00+08:00"
+categories: [science]
+description: "Ancestry-enabled Bayesian phylogenetic analysis of a large Indo-European core-vocabulary database estimates a root age of about 8,120 years before present and supports a hybrid homeland south of the Caucasus, reports *Science*."
+---
+
+The origins of the Indo-European language family are fiercely debated, with Bayesian analyses of core vocabulary producing conflicting results. One tradition supports a farming expansion out of Anatolia around 9,000 years before present, while another supports a spread with horse-based pastoralism from the Pontic-Caspian Steppe around 6,000 years before present. Resolving the debate requires both cleaner cognate data and phylogenetic models that allow ancient written languages to sit as ancestors rather than only as terminal tips. Few ancient written languages are returned as direct ancestors of modern clades, which is why the sampled-ancestor approach matters for interpreting the tree.
+
+Published in *Science* on 28 July, a study led by Paul Heggarty and Russell Gray presented an extensive new database of Indo-European core vocabulary that removes past inconsistencies in cognate coding. The team used ancestry-enabled Bayesian phylogenetic analysis, which can test whether ancient languages such as Classical Latin and Vedic Sanskrit are direct ancestors of modern Romance and Indic branches. The chronology was robust across alternative phylogenetic models and sensitivity analyses that varied data subsets and other parameters.
+
+The analysis finds a median root age for Indo-European of about 8,120 years before present, with a 95 per cent highest posterior density interval of 6,740 to 9,610 years before present. Indo-European had already diverged rapidly into multiple major branches by about 7,000 years before present, without a coherent non-Anatolian core, and Indo-Iranic shows no close relationship with Balto-Slavic. The lack of a close Indo-Iranic and Balto-Slavic relationship weakens the case for a simple steppe-driven spread of those branches together.
+
+A hybrid model reconciles the language tree with recent ancient-DNA evidence. The results are consistent with an ultimate homeland south of the Caucasus, with one major branch spreading north onto the steppe as a secondary homeland and then across Europe, while the Anatolian branch cannot be sourced to the steppe. The Yamnaya-related expansions from about 5,000 years before present appear too late to explain the earliest language divergence. The hybrid proposal keeps a southern initial homeland while allowing a later steppe stage for some branches, rather than choosing either classic hypothesis wholesale.
+
+What the phylogeny does not show is a direct migration route or a causal link between a specific genetic expansion and language spread. Language dates depend on cognate coding, calibration and model assumptions, and the wide posterior interval reflects genuine uncertainty. Ancient DNA and linguistic trees are correlated evidence, and the paper does not establish that a particular population carried a particular language. The authors note that language shift, borrowing and migration can decouple linguistic history from genetic ancestry, so the two records should be read together rather than equated.
+
+Further work combining denser ancient lexical data, improved calibration and ancient genomes from the Caucasus and northern Fertile Crescent could refine the hybrid scenario. The paper in *Science* offers a tree-based compromise between the classic farming and steppe hypotheses. The estimated age is a posterior median with a broad interval, and it should be treated as a model-dependent estimate rather than a single fixed date.

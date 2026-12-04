@@ -1,0 +1,19 @@
+---
+slug: "ute2-spin-triplet-superconductor"
+title: "NMR reveals spin reorientation inside the pressure-induced superconducting phases of UTe2"
+date: "2023-07-26T16:40:00+08:00"
+categories: [science]
+description: "Nuclear magnetic resonance and susceptibility measurements on single-crystal uranium ditelluride show a spin reorientation in a high-pressure superconducting phase, supporting spin-triplet pairing with remaining spin degrees of freedom, reports *Science Advances*."
+---
+
+Uranium ditelluride, UTe2, is a recently discovered topological superconductor that exhibits several superconducting phases under pressure. Spin-triplet superconductivity can support multiple phases because of spin and orbital degrees of freedom, but direct observation of spin-direction rotation inside the superconducting state has been rare. Mapping how the spin susceptibility changes across pressure phases can constrain the pairing symmetry and the role of multiple order parameters. The pressure phase diagram provides a controlled way to tune the superconducting state without changing chemical composition, making UTe2 a useful platform for testing triplet pairing.
+
+Published in *Science Advances* in July 2023, a study led by the group of Yuji Matsuda and colleagues performed nuclear magnetic resonance and alternating-current susceptibility measurements on a single crystal of UTe2. Under pressure the material shows an ambient-pressure superconducting state called SC1, a high-temperature state above 0.5 gigapascal called SC2, and a low-temperature state above 0.5 gigapascal called SC3. The unchanged b-axis susceptibility in SC2 contrasts with SC1 and indicates a different spin configuration in the high-temperature high-pressure phase.
+
+The b-axis spin susceptibility remained unchanged in SC2, unlike in SC1, and decreased below the SC2-SC3 transition with spin modulation. The authors attribute the distinctive properties of SC3 to the coexistence of two superconducting order parameters. The decrease and modulation below the SC2-SC3 transition signal a further spin reorganization tied to the emergence of a second order parameter.
+
+In a singlet superconductor the spin susceptibility falls towards zero once pairs form, because the two electrons in each pair carry opposite spins and no longer respond to a field; a susceptibility that stays flat as the sample cools through the transition therefore says the pairs keep a net spin component along that axis. The NMR results confirm spin-triplet superconductivity with the superconducting spin parallel to the b axis in SC2 and reveal that spin degrees of freedom remain active in superconducting UTe2. The spin reorientation across the SC2-SC3 boundary shows that the high-pressure phases are not simply identical copies of the ambient state but involve a reorganization of the spin structure. Spin-triplet pairing is of broad interest because it can support unconventional and potentially topological superconducting states.
+
+What the measurements do not establish is the microscopic pairing mechanism or the exact identity of the two order parameters. The experiments are performed on a single crystal under pressure and characterize spin response rather than directly measuring the pairing glue, and the paper does not resolve how the pressure phases connect to topological surface states. The result constrains theoretical models but does not by itself settle the long-standing debate over the pairing mechanism in uranium-based superconductors.
+
+Further work combining NMR with thermodynamic, transport and theoretical studies would clarify the order-parameter structure and its implications for topological superconductivity. The paper in *Science Advances* adds a rare observation of superconducting spin rotation in UTe2. Future measurements across more orientations and pressures could map the full spin structure and test whether the reorientation is universal across UTe2 samples.

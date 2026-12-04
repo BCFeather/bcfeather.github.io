@@ -1,0 +1,19 @@
+---
+slug: "dyskerin-mrna-pseudouridylation"
+title: "Dyskerin pseudouridylates thousands of mRNAs and slows their translation"
+date: "2023-07-27T11:20:00+08:00"
+categories: [science]
+description: "The pseudouridine synthase dyskerin binds thousands of mRNAs and modifies them in chromatin, and loss of this modification enhances protein synthesis, with reduced pseudouridylation in dyskeratosis congenita, reports *Science Advances*."
+---
+
+Posttranscriptional modifications of messenger RNA have emerged as regulators of gene expression, and pseudouridylation is the most abundant such modification, yet its biological role remains poorly understood. The pseudouridine synthase dyskerin, encoded by DKC1, is best known for its role in ribosomal RNA modification and telomere maintenance, and inherited DKC1 mutations cause dyskeratosis congenita. Whether dyskerin also modifies mRNA and how that affects translation has been unclear. The association with RNA polymerase II places the modification at the site of transcription, allowing dyskerin to act on nascent transcripts before they leave the nucleus.
+
+Published in *Science Advances* in July 2023, a study led by the group of Jean-Yves Masson and colleagues demonstrated that dyskerin associates with RNA polymerase II, binds thousands of mRNAs and is responsible for their pseudouridylation. The modification occurs in chromatin and does not appear to require a guide RNA with full complementarity. The enhanced protein synthesis after dyskerin loss indicates that pseudouridylation generally restrains translation in the tested cells, though individual transcripts may respond differently.
+
+In cells lacking dyskerin, mRNA pseudouridylation was reduced while de novo protein synthesis was enhanced, indicating that the modification interferes with translation. Messenger RNAs with fewer pseudouridines after dyskerin knockdown were translated more efficiently, and mRNA pseudouridylation was severely reduced in patients with dyskeratosis congenita caused by inherited DKC1 mutations. The patient data connect the molecular finding to an inherited disease, but they do not isolate mRNA modification from dyskerin's better-known telomere and ribosomal roles.
+
+Pseudouridine stiffens the RNA backbone and changes how bases stack, and that altered geometry can shift the secondary structure a transcript adopts and the ease with which the ribosome and RNA-binding proteins engage it. The mechanism links a chromatin-associated enzyme to co-transcriptional mRNA modification, so pseudouridylation is deposited as transcripts are produced and can influence their later translation efficiency. The absence of a strict guide-RNA requirement suggests that dyskerin can recognize a broad set of transcripts through features beyond canonical guide pairing. The broad binding profile across thousands of mRNAs suggests a global regulatory layer rather than a small set of specialized targets.
+
+What the experiments do not show is the full set of mRNA targets in every tissue or the causal contribution of mRNA pseudouridylation to the clinical features of dyskeratosis congenita. The work uses cell models and patient samples, and the translation effect may depend on transcript context, modification position and cellular state. The guide-independent recognition mechanism also remains to be structurally resolved. Understanding how dyskerin selects sites without a fully complementary guide RNA will require structural and biochemical work.
+
+Further studies in patient-derived tissues and animal models would connect dyskerin-dependent mRNA modification to disease phenotypes and test whether modulating pseudouridylation can alter protein output. The paper in *Science Advances* expands dyskerin's role from ribosomal RNA to broad mRNA regulation. The findings may inform studies of dyskeratosis congenita and other disorders linked to defects in RNA modification.

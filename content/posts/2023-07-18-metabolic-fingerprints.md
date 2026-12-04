@@ -1,0 +1,21 @@
+---
+slug: "metabolic-fingerprints"
+title: "Twenty-six plasma metabolic fingerprints screen for metabolic syndrome in 13,554 people"
+date: "2023-07-18T15:15:00+08:00"
+categories: [science]
+description: "Metabolomic analysis of 13,554 participants identified 26 hub plasma metabolic fingerprints for metabolic syndrome and pre-metabolic syndrome, with machine-learning models validated independently, reports *Cell Reports Medicine*."
+---
+
+Metabolic syndrome combines obesity, hypertension, dyslipidaemia and hyperglycaemia and raises the risk of diabetes and cardiovascular disease, yet its diagnosis relies on thresholds that overlook biological heterogeneity. Plasma metabolites capture downstream metabolic state and could provide earlier, more granular markers than routine clinical measurements. A large cohort with metabolomic profiling and independent validation would be needed to turn candidate fingerprints into robust screening tools. Metabolic syndrome is common and its component conditions often cluster, yet patients with the same clinical label can differ substantially in lipid, glucose and inflammatory profiles.
+
+Published in *Cell Reports Medicine* on 18 July, a study performed metabolomic analysis in 13,554 participants from a natural cohort and identified 26 hub plasma metabolic fingerprints associated with metabolic syndrome and its early identification, or pre-metabolic syndrome. The authors used machine learning to build diagnostic models for both pre-metabolic syndrome and metabolic syndrome and validated their performance in independent datasets. The cohort provided enough samples to discover reproducible metabolite hubs and to train machine-learning models that were then tested on independent participant datasets.
+
+The fingerprints were used to assess the relative contributions of the four major risk factors, ranked as hyperglycaemia, hypertension, dyslipidaemia and obesity. The study also devised a personalized three-dimensional plasma metabolic risk stratification that revealed three distinct risk patterns, suggesting that people with similar clinical labels can have different metabolic signatures and potentially different intervention needs. The 26 fingerprints were derived from hub metabolites that summarized correlated changes across the plasma metabolome rather than from isolated single compounds.
+
+The approach combines high-dimensional metabolomics with supervised learning and independent validation, which helps separate reproducible markers from cohort-specific noise. The three-dimensional risk stratification is intended to summarize heterogeneous metabolic phenotypes in a way that could support personalized screening, while the ranking of risk factors reflects their association with the metabolite fingerprints in this population. The three-dimensional stratification grouped participants by combined metabolic risk, offering a visual summary that conventional binary diagnosis based on thresholds does not provide.
+
+What the results do not show is that the fingerprints cause metabolic syndrome or that screening with them improves outcomes. The study is observational, so the metabolites may be markers rather than drivers, and the models were developed and validated in specific cohorts whose demographics and assays may not transfer to other populations. Clinical utility, cost-effectiveness and performance in prospective screening remain untested. Because the design is cross-sectional, the study cannot determine whether the fingerprints precede the onset of disease or arise from established metabolic dysfunction.
+
+Prospective validation in diverse populations is the next step in diverse populations and trials of whether fingerprint-guided risk stratification changes management. The paper in *Cell Reports Medicine* offers a metabolomic framework for early detection and personalized risk grouping of metabolic syndrome. Longitudinal cohorts and intervention studies are needed to establish whether fingerprint-guided risk stratification can improve prevention, treatment selection and patient outcomes.
+
+Before any clinical adoption is considered, the models should be assessed for calibration and fairness across age, sex and ethnic groups.
