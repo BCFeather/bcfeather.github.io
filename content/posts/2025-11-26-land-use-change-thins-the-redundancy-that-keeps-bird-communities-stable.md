@@ -6,7 +6,7 @@ categories: [science]
 description: "Morphological measurements of 3,696 bird species across 1,281 sites show that land-use change raises the share of tolerant species while cutting functional redundancy, so the survivors are less able to absorb further losses."
 ---
 
-A disturbed habitat often holds fewer species, and the ones that remain are the ones that tolerate disturbance. Whether that simplification makes an ecosystem more or less stable has been an open question with two plausible answers. Functional redundancy is the number of species that do the same job, and it is a property of the assemblage rather than of any species. The paper argues that redundancy should join richness as a monitoring target, since it falls before richness does.
+A disturbed habitat often holds fewer species, and the ones that remain are the ones that tolerate disturbance. Whether that simplification makes an ecosystem more or less stable has been an open question with two plausible answers. Functional redundancy is the number of species that do the same job, and it is a property of the assemblage rather than of any species. The paper argues that redundancy should join richness as a monitoring target, since it falls before richness does. The study is reported in *Nature* on 26 November.
 
 One answer is that the sensitive species are the fragile ones, so removing them leaves a robust community. The other is that the survivors occupy the same niches, so redundancy falls and the next extinction costs more. The paper tests the two with a trait data set large enough to measure redundancy. Morphology is a proxy for function, and a wing and a beak describe what a bird can eat and where it can forage better than a taxonomic list does.
 

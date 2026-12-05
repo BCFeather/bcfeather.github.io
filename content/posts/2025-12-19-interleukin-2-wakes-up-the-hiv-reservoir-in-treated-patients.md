@@ -6,7 +6,7 @@ categories: [science]
 description: "Four days of recombinant interleukin-2 in nine men with suppressed HIV raised plasma viral RNA from below twenty copies to a mean of 301 at day seven, with natural killer and T cell activation, making it one of the most potent latency reversal agents tested."
 ---
 
-Antiretroviral therapy holds HIV below detection and does not remove the provirus that sits silent in a few million T cells. A cure needs those cells to reveal themselves, and latency reversal is the strategy for making them do it. A reservoir is measured by a viral outgrowth assay, and the assay underestimates what is there. A reservoir that reactivates under a cytokine is a reservoir that immune pressure could clear if the pressure were strong enough.
+Antiretroviral therapy holds HIV below detection and does not remove the provirus that sits silent in a few million T cells. A cure needs those cells to reveal themselves, and latency reversal is the strategy for making them do it. A reservoir is measured by a viral outgrowth assay, and the assay underestimates what is there. A reservoir that reactivates under a cytokine is a reservoir that immune pressure could clear if the pressure were strong enough. The study is reported in *Science Advances* on 19 December.
 
 Nine men with suppressed infection received a single four-day cycle of recombinant interleukin-2. Plasma viral RNA rose from below twenty copies per millilitre to a mean of 301 by day seven, an increase of about eight tenths of a log. Interleukin-2 drives T cell proliferation through the high-affinity receptor, and the same receptor marks regulatory T cells. The viral load returned to baseline after the cycle, which is what a safe reversal requires.
 

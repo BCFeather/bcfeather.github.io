@@ -6,7 +6,7 @@ categories: [science]
 description: "A task in which mice formed several memories and kept only some revealed waves of transcription in a thalamocortical circuit, with CAMTA1 required for maintenance over days and TCF4 and ASH1L required later for weeks."
 ---
 
-A memory that lasts a day and a memory that lasts a month are stored by different processes, and the molecular difference has been hard to catch because the comparison is between animals rather than within one. Persistence is a different problem from storage, and a field that measures recall at twenty-four hours cannot see it. Within-animal comparison removes the variance that comes from different brains having different thresholds.
+A memory that lasts a day and a memory that lasts a month are stored by different processes, and the molecular difference has been hard to catch because the comparison is between animals rather than within one. Persistence is a different problem from storage, and a field that measures recall at twenty-four hours cannot see it. Within-animal comparison removes the variance that comes from different brains having different thresholds. The study is reported in *Nature* on 26 November.
 
 A task was built in which a mouse formed multiple memories in the same session and consolidated some of them, which puts the remembered and the forgotten in the same brain. Molecular programmes could then be compared between engram populations that had met different fates. Engram labelling with an activity-dependent promoter lets the two populations be sorted after the fact, and the sorting is the technical advance. Mice were trained across weeks so that memories of different ages existed at the same moment, which is what makes the design powerful.
 

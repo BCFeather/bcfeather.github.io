@@ -6,7 +6,7 @@ categories: [science]
 description: "A tissue-clearing method called vCATCH labels covalently bound cancer drugs throughout an intact adult mouse at cellular resolution, and it recovered the known targets of afatinib and ibrutinib plus sites that were not known."
 ---
 
-A covalent inhibitor attaches itself to whatever it meets, and knowing where it attached is the whole pharmacology. Bulk tissue homogenates lose that geography, and a whole body is too thick to image. Afatinib is an EGFR inhibitor and ibrutinib is a BTK inhibitor, and both form a covalent bond with a cysteine in the active site. Quantification is in raw fluorescence, and a calibration against a known standard is what makes two animals comparable.
+A covalent inhibitor attaches itself to whatever it meets, and knowing where it attached is the whole pharmacology. Bulk tissue homogenates lose that geography, and a whole body is too thick to image. Afatinib is an EGFR inhibitor and ibrutinib is a BTK inhibitor, and both form a covalent bond with a cysteine in the active site. Quantification is in raw fluorescence, and a calibration against a known standard is what makes two animals comparable. The study is reported in *Cell* on 22 December.
 
 vCATCH uses the kinetics of a click reaction to drive a label through a cleared tissue, and the labelling is homogeneous across a three-dimensional specimen. Clearing makes a mouse transparent and click chemistry makes the drug visible, and the combination is what the paper had to solve. A click reaction joins an azide and an alkyne, and the pair is bioorthogonal because nothing in a cell reacts with either. A compound that binds a tissue nobody expected will now have to be explained, and explanation is where safety starts.
 

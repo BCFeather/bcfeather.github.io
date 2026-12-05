@@ -6,7 +6,7 @@ categories: [science]
 description: "Full-length BCL-w forms a symmetric dimer that binds oligomeric BAX, blocks its membrane poration and reverses the curvature it imposes, a mode of apoptotic control that sits downstream of the classic monomer-to-monomer blockade."
 ---
 
-Apoptosis is decided at the mitochondrial membrane, where BAX and BAK open a pore and release cytochrome c. The textbook account has anti-apoptotic proteins holding pro-apoptotic monomers in check, and the account is incomplete. BCL-2 family proteins decide whether a cell dies, and the family is a set of pairings between pro- and anti-apoptotic members. BH3 mimetics are the clinical class, and they compete for a groove on the monomer, which is the paradigm the paper moves past.
+Apoptosis is decided at the mitochondrial membrane, where BAX and BAK open a pore and release cytochrome c. The textbook account has anti-apoptotic proteins holding pro-apoptotic monomers in check, and the account is incomplete. BCL-2 family proteins decide whether a cell dies, and the family is a set of pairings between pro- and anti-apoptotic members. BH3 mimetics are the clinical class, and they compete for a groove on the monomer, which is the paradigm the paper moves past. The study is reported in *Cell* on 21 November.
 
 Full-length BCL-w forms a symmetric dimer, and the dimer is the active species in this paper. It binds BAX that has already oligomerised, which is a step further along the pathway than a monomeric handshake. BAX sits in the cytosol until a stress signal reaches it, and the movement to the mitochondrion is the commitment step. Dimerisation is a switch that a cell could regulate, and a switch is easier to control than an equilibrium.
 
