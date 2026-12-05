@@ -12,7 +12,7 @@ The prefusion form is metastable and collapses into a postfusion form spontaneou
 
 A search for a local rearrangement that precedes the global one and mutated the residues that permit it. Blocking a hinge is cheaper than bracing the whole structure. Stabilisation had been achieved with a set of prolines and a cavity-filling substitution, and those constructs are in licensed vaccines. A structural insight that is cheap to apply is a rare combination, and the series of mutants is the evidence.
 
-A series of mutants was screened for stability and for the retention of the antigenic sites that neutralising antibodies recognise. Stability without the epitopes is useless. A local rearrangement in the head domain precedes the global refolding, and a disulphide or a bulkier residue can block it.
+A series of mutants was screened for stability and for the retention of the antigenic sites that neutralising antibodies recognize. Stability without the epitopes is useless. A local rearrangement in the head domain precedes the global refolding, and a disulphide or a bulkier residue can block it.
 
 Immunogenicity in animals was at least as good as the licensed stabilised protein, which is the benchmark that matters. A benchmark comparison is the honest test. Antigenicity was checked with a panel of monoclonal antibodies that classify the conformation, and the panel is the field standard.
 
