@@ -12,7 +12,7 @@ Method is a cohort study. The authors tracked 412 players from eight clubs over 
 
 The financial estimate uses squad cost rather than salary. The authors value a player-week of unavailability at the club's cost per player-week, and multiply by the excess weeks attributable to the window. The 11 million figure is that product for the two leagues, with a stated uncertainty of plus or minus three million.
 
-Counterarguments exist and are reasonable. The unions argue that international revenue funds the game below the top tier, and that a shorter window would reduce the number of matches and therefore the money that flows to grassroots programmes. The study does not contest this; it prices one side of the ledger.
+Counterarguments exist and are reasonable. The unions argue that international revenue funds the game below the top tier, and that a shorter window would reduce the number of matches and therefore the money that flows to grassroots programmes. The study does not contest this; it prices only one side of the arrangement.
 
 Comparisons with other sports are instructive. Football's international windows are shorter and more frequent, and the club-versus-country dispute has been managed through a compensation scheme agreed with the continental body. Rugby has no equivalent mechanism, which is why the cost sits where it lands. Proposals on the table include a longer window with fewer matches, a mandatory rest week after international duty, and a compensation payment from unions to clubs. Each has an obstacle: the first reduces revenue, the second shortens the season, and the third requires an agreement between parties whose interests do not align.
 

@@ -6,7 +6,7 @@ categories: [science]
 description: "A 60-year model of iron fertilization across ten ocean regions finds carbon removal of 1.1 to 5.3 parts per million, with the Southern Ocean carrying the smallest ecological bill."
 ---
 
-For three decades ocean iron fertilization has been a proposal with a diagram and no ledger: scatter iron over high-nutrient water, grow phytoplankton, sink the carbon, and trust that the ecosystem absorbs the rest. What the field lacked was a pair of numbers, one for carbon held down and one for the plankton, oxygen and nutrients the same water would lose downstream. A modelling study now puts both on the same account, across ten ocean regions and 60 years.
+For three decades ocean iron fertilization has been a proposal with a diagram and no numbers: scatter iron over high-nutrient water, grow phytoplankton, sink the carbon, and trust that the ecosystem absorbs the rest. What the field lacked was a pair of numbers, one for carbon held down and one for the plankton, oxygen and nutrients the same water would lose downstream. A modelling study now puts both on the same account, across ten ocean regions and 60 years.
 
 Built into the model is an explicit marine ecosystem: plankton groups with their own nutrient requirements and grazing rates, checked against observed nutrient and biomass distributions before any iron was added, then run with iron supplied at several intensities in each region. Earlier assessments either simulated a single patch for a season or treated the ocean as one well-mixed box, which hides the central problem of the technology, that fertilization in one place consumes macronutrients another place was using.
 

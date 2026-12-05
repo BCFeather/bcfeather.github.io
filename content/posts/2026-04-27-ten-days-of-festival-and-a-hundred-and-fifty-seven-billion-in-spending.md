@@ -6,7 +6,7 @@ categories: [culture]
 description: "The sixteenth Beijing International Film Festival sold 16 million yuan of tickets across 800 screenings and reported 15.7 billion yuan of spending in the districts around its venues."
 ---
 
-A film festival is judged by its programme and by its ledger, and the two audiences rarely meet. The sixteenth edition in Beijing ran for ten days in April, screened 260 films in more than 800 sessions across 28 cinemas, and sold a little over 16 million yuan of tickets to about 190,000 admissions. The programme is the part that survives the ledger, and 260 films in ten days is a selection rather than a survey.
+A film festival is judged by its programme and by its takings, and the two audiences rarely meet. The sixteenth edition in Beijing ran for ten days in April, screened 260 films in more than 800 sessions across 28 cinemas, and sold a little over 16 million yuan of tickets to about 190,000 admissions. The programme is the part that survives the takings, and 260 films in ten days is a selection rather than a survey.
 
 Those numbers describe a festival that is large by attendance and small by revenue, which is the normal shape for an event whose purpose is to show films that will never have a wide release. The parallel market and the forums are where the industry does its business, and the public screenings are where the city meets the films.
 

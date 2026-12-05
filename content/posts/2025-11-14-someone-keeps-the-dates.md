@@ -36,7 +36,7 @@ Food is where the feeling gets spoken, because the words are unreliable. 'Have y
 
 Money enters quietly. A parent who disapproves of a grown child's choices still pays the deposit and still drives four hours to a city he dislikes, because the alternative is a two-day wait for a train. He does not say the word love during any of it. He says the traffic was bad.
 
-Care can also be a cage, and the households that pretend otherwise are the ones that suffer longest. A mother keeps every date and resents every date. A ledger is kept in silence, itemized and never produced. The control arrives dressed as concern, asking where you were and why the phone was off. Love that will not let a person leave is still love, and it is also the thing they have to escape.
+Care can also be a cage, and the households that pretend otherwise are the ones that suffer longest. A mother keeps every date and resents every date. A tally is kept in silence, itemized and never produced. The control arrives dressed as concern, asking where you were and why the phone was off. Love that will not let a person leave is still love, and it is also the thing they have to escape.
 
 The grandmother's handwriting appears on the older forms in the drawer, the ones from 1998 and 2004, squared and careful. She stopped filling them in the year her eyes went, and for two years afterwards the forms were filled for her by a daughter who had learned her signature from watching. The reversal is not announced. It happens in the small print, in the line where the patient's name is written by another hand.
 

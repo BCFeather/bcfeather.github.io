@@ -12,7 +12,7 @@ Capital is the harder part. A cooperative that sells into a bulk contract receiv
 
 Consolidation follows from that arithmetic. Buyers prefer to contract with cooperatives large enough to fill a container and organized enough to document it, and the number of such organizations in any producing region is small. The farmers outside them continue to sell bulk, at a price that increasingly reflects the discount for unverifiable origin.
 
-Chocolate makers describe the shift as quality differentiation. The economics is closer to vertical coordination: a buyer that specifies fermentation, drying and traceability is managing a supplier, not buying a commodity, and the management costs are real even when they appear on the supplier's side of the ledger.
+Chocolate makers describe the shift as quality differentiation. The economics is closer to vertical coordination: a buyer that specifies fermentation, drying and traceability is managing a supplier, not buying a commodity, and the management costs are real even when they appear on the supplier's side of the contract.
 
 Certification costs are the third transfer. A single-origin lot must be documented against a standard, and the audit, the sampling and the laboratory analysis of cadmium and pesticide residues are paid by the seller. A cooperative that ships four containers a year absorbs these costs across a smaller volume than an exporter that ships four hundred, and the per-tonne cost can consume a fifth of the premium.
 

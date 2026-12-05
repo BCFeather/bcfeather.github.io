@@ -1,6 +1,7 @@
 ---
-slug: "the-soil-carbon-ledger-gets-an-audit"
-title: "The soil carbon ledger gets an audit"
+slug: "soil-carbon-accounting-meets-a-three-country-field-trial"
+aliases: ["/posts/the-soil-carbon-ledger-gets-an-audit/"]
+title: "Soil carbon accounting meets a three-country field trial"
 date: "2026-10-18T08:55:00+08:00"
 categories: [science]
 description: "A field trial in three countries has tested whether the soil carbon credits sold to companies actually correspond to carbon that stayed in the ground. The measured gain was smaller than the modelled gain, and the difference says something about how the credits are accounted for rather than about the farmers."
