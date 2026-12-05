@@ -6,7 +6,7 @@ categories: [science]
 description: "Osmium isotopes in lavas from the 2021 Fagradalsfjall fires show that the magma was fractionally crystallised and strongly contaminated by crust, revising the reading that the eruption sampled a deeper mantle source."
 ---
 
-The Reykjanes Peninsula erupted after eight centuries of quiet, and the first lavas were read as a signal from a deeper source. A paper in *Nature* uses osmium to argue that crust is the simpler explanation. The peninsula is a ridge above a spreading centre, and the melt that feeds it crosses a thick crust on the way up. A mantle source that is inferred from a contaminated lava is a source that may not exist.
+The Reykjanes Peninsula erupted after eight centuries of quiet, and the first lavas were read as a signal from a deeper source. A paper in *Nature* uses osmium to argue that crust is the simpler explanation. The peninsula is a ridge above a spreading centre, and the melt that feeds it crosses a thick crust on the way up. A mantle source that is inferred from a contaminated lava is a source that may not exist. A shallow reservoir that assimilates its roof is a reservoir that a seismic survey can find, and the two datasets are being combined.
 
 Osmium isotopes are sensitive to crustal material because the crust has a high ratio and the mantle has a low one, so a little assimilation moves the ratio a long way. A sensitive tracer is a tracer that can be trusted with a small signal. Osmium is a highly siderophile element, and its isotopes in a basalt track the mantle and the crust rather than the atmosphere. The finding is a caution for every geochemical province where a shallow plumbing system sits in old crust.
 

@@ -18,4 +18,4 @@ The lateral amygdala encodes a threat association, and the sparse ensemble is th
 
 A result from one region and one task, and a general rule about allocation is the larger claim. A rule from one structure is a hypothesis about the cortex. Histone acetylation is the most likely mediator of the accessibility, and a drug that raises it increased allocation.
 
-An epigenetic state that is set by experience or by chance would bias a memory toward certain cells, and the bias is testable in a second task. A memory that is stored in a biased population is a memory that a drug could make more or less likely to form.
+An epigenetic state that is set by experience or by chance would bias a memory towards certain cells, and the bias is testable in a second task. A memory that is stored in a biased population is a memory that a drug could make more or less likely to form.
