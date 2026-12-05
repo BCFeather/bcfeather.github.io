@@ -1,5 +1,5 @@
 ---
-slug: "meta-pays-its-first-dividend-and-authorises-fifty-billion-dollars-of-buybacks"
+slug: "meta-pays-its-first-dividend-and-authorizes-fifty-billion-dollars-of-buybacks"
 title: "Meta pays its first dividend and authorizes fifty billion dollars of buybacks"
 date: "2024-02-02T09:20:00+08:00"
 categories: [business]

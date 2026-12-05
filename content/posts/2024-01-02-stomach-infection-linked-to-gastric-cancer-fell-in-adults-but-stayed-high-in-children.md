@@ -1,0 +1,19 @@
+---
+slug: "stomach-infection-linked-to-gastric-cancer-fell-in-adults-but-stayed-high-in-children"
+title: "Stomach infection linked to gastric cancer fell in adults but stayed high in children"
+date: "2024-01-02T08:05:00+08:00"
+categories: [science]
+description: "A global meta-analysis of 1,748 studies finds that Helicobacter pylori prevalence fell among adults over three decades but remained high in children, the team reports in *Gastroenterology*."
+---
+
+Infection with *Helicobacter pylori*, the bacterium linked to gastric cancer, became less common among adults over the three decades to 2022, while children and adolescents showed no comparable decline. A systematic review and meta-analysis of 1,748 articles from 111 countries, published in *Gastroenterology* on 2 January, pools prevalence estimates from 16,976 screened records and pairs them with gastric cancer incidence from the Global Burden of Disease Study and Cancer Incidence in Five Continents.
+
+Crude prevalence is pooled first, then multivariate meta-regression adjusts for differences in study design, region and sampling, and the secular trend is estimated across periods rather than from a single comparison. Adult and child populations are analysed separately, because the transmission pattern and the public-health interventions differ between them, and gastric cancer incidence is drawn from independent registries rather than from the same studies that report infection. Where a survey reported both age groups, the meta-analysis kept the estimates apart instead of pooling them into a single all-ages prevalence, since infection acquisition and persistence differ sharply across the life course.
+
+Among adults, crude global prevalence fell from 52.6 per cent, with a 95 per cent confidence interval of 49.6 to 55.6 per cent, before 1990 to 43.9 per cent, with an interval of 42.3 to 45.5 per cent, in 2015 to 2022. The adjusted decline over three decades is 15.9 per cent, with a 95 per cent interval of minus 20.5 to minus 11.3 per cent. In children and adolescents, prevalence in the latest period remains 35.1 per cent, with an interval of 30.5 to 40.1 per cent, and no significant decline appears in any World Health Organization region.
+
+Concentrated in the Western Pacific, South-East Asian and African regions, the adult reduction still leaves substantial prevalence in parts of the world where gastric cancer incidence remains high. Gastric cancer incidence fell globally and in several countries where infection prevalence declined, a parallel that fits the proposed pathway from chronic infection to atrophic gastritis and malignancy, although the ecological comparison cannot isolate infection from other changes such as diet, smoking and salt intake.
+
+The meta-analysis inherits the heterogeneity of the underlying surveys: testing methods, age ranges and sampling frames differ across 111 countries, and the child estimates rest on fewer and often smaller studies than the adult ones. The link between falling prevalence and falling cancer incidence is observational at the country level, and the authors present population-wide eradication as a hypothesis to be tested in large clinical trials rather than as an established causal effect. The review also does not separate the effects of treatment, sanitation and antibiotic use, all of which could drive the adult trend.
+
+Large randomized trials of eradication in high-prevalence populations, with gastric cancer incidence as the endpoint, would turn the ecological association into a causal estimate and show whether treating infection at scale reduces cancer cases. For children, the absence of a decline makes the transmission question urgent: identifying where children acquire the bacterium and whether household-level treatment interrupts that route would guide any future paediatric strategy.

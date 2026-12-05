@@ -1,0 +1,19 @@
+---
+slug: "process-informed-subsampling-improves-central-american-rainfall-forecasts"
+title: "Subsampling forecast members by wind and sea-surface skill improves Central American rainfall outlooks"
+date: "2024-01-05T21:10:00+08:00"
+categories: [science]
+description: "Subsampling forecast ensemble members by their representation of wind direction and Pacific and Atlantic sea-surface temperatures improves monthly rainfall skill in Costa Rica and Guatemala, the team reports in *Geophysical Research Letters*."
+---
+
+Monthly rainfall forecasts for Central America carry useful skill only when the ensemble members represent the processes that drive the region's wet and dry seasons, and a process-informed subsampling method improves both error scores and extreme-event detection in Costa Rica and Guatemala. The study appears in *Geophysical Research Letters* on 5 January and tests whether selecting forecast members by their representation of wind and sea-surface conditions beats using the full multimodel ensemble.
+
+The authors draw 130 members from five dynamic forecasting models in the C3S multimodel ensemble and subsample them at initialization according to how well each member represents zonal wind direction and Pacific and Atlantic sea surface temperatures. The selected members are combined into a constrained ensemble mean for the following month, and the method is evaluated against observed rainfall in the two test countries across multiple months and locations. The C3S ensemble pools models from several forecasting centres, and its members differ in resolution, parameterization and bias, so the raw mean can be dragged by members that reproduce the large-scale circulation poorly.
+
+In several months and locations, the constrained mean raises mean squared error skill by 0.4 and improves detection rates of rainfall extremes. The gain is measured against the unsubsampled ensemble mean and is not uniform across the region, and the authors tie success to the subsampling logic: when wind and sea-surface errors grow, members that fail to represent the full rainfall distribution are removed, leaving a mean that tracks the relevant large-scale drivers more closely. The extreme-detection improvement appears in months where the wind and sea-surface predictors carry the strongest signal.
+
+Slowly evolving large-scale patterns govern Central American rainfall, including cross-equatorial wind flow and the contrasting Pacific and Atlantic sea-surface temperature gradients, so members that capture those predictors at initialization tend to carry the correct monthly signal. Process-informed subsampling uses that physical structure instead of weighting members solely by past forecast error, which can be unstable when the climate state shifts.
+
+The evidence covers two countries and a limited set of months, and the 0.4 skill improvement is reported without a confidence interval in the summary, so its precision and statistical significance remain to be judged from the full analysis. The method assumes that the selected predictors remain relevant under climate change and that the five models span the relevant uncertainty; transfer to other regions is plausible for processes driven by slowly changing predictors but is not demonstrated here. Subsampling also reduces ensemble size, which can narrow uncertainty estimates even when the mean improves. The evaluation targets the following month, so skill at shorter lead times or beyond 30 days is not established by this test.
+
+Testing the approach across more of Central America and across seasons, with out-of-sample years and calibrated uncertainty, would establish whether the gain is robust enough for operational use. If the predictor-based selection transfers to other monsoon and tropical regions, it offers a low-cost way to improve subseasonal and monthly forecasts without adding new models.

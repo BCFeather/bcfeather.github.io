@@ -1,0 +1,19 @@
+---
+slug: "single-palladium-atoms-in-copper-drive-nitric-oxide-reduction-to-ammonia"
+title: "Single palladium atoms in copper drive nitric oxide reduction to ammonia at industrial current density"
+date: "2024-01-07T09:30:00+08:00"
+categories: [technology]
+description: "Isolated palladium atoms in a copper host drive nitric oxide reduction to ammonia at 210.3 milliamperes per square centimetre with 85.5 per cent Faradaic efficiency over 200 hours, the group reports in *Nano Letters*."
+---
+
+Electrochemical reduction of nitric oxide to ammonia offers a route to ammonia synthesis that runs at ambient conditions, and a single-atom palladium alloyed copper catalyst now reaches industrial-scale current density with high selectivity and 200 hours of durability. The catalyst, reported in *Nano Letters* on 7 January, places isolated palladium atoms in a copper host and uses the electronic coupling between one palladium atom and its two copper neighbours to activate nitric oxide.
+
+Designed as Pd1Cu, a copper catalyst with atomically dispersed palladium, the material is examined with operando spectroscopy and density functional calculations that trace the reaction pathway. The measurements identify how the palladium site changes nitric oxide adsorption and the protonation steps that lead to ammonia, while the calculations compare the competing hydrogen evolution reaction that wastes current on hydrogen gas. The spectroscopy tracks the surface under reaction conditions, and the calculations compare adsorption energies and barriers for nitric oxide, ammonia and hydrogen intermediates.
+
+In a flow cell, the Pd1Cu catalyst delivers an ammonia yield rate of 1,341.3 µmol h\(^{-1}\) cm\(^{-2}\) at an ammonia Faradaic efficiency of 85.5 per cent and a current density of 210.3 mA cm\(^{-2}\), with stable operation for 200 hours of electrolysis. The authors describe the performance as among the highest reported for nitric oxide reduction, and the current density sits above the 0.2 A cm\(^{-2}\) threshold they use to define industrial-level operation. The yield rate is normalized to geometric electrode area, and the 85.5 per cent Faradaic efficiency means that most of the current drives ammonia formation rather than hydrogen evolution.
+
+The Pd1Cu2 motif, one palladium atom coupled to two adjacent copper atoms, supplies the electronic structure behind the result: the palladium site strongly couples to the neighbouring copper atoms, enhancing nitric oxide activation while lowering the energetic cost of the protonation steps that produce ammonia. The same coupling suppresses competitive hydrogen evolution, which keeps the Faradaic efficiency high at large current density.
+
+A 200-hour laboratory run demonstrates durability rather than the thousands of hours required for industrial electrolysis, and the flow-cell measurements use controlled nitric oxide feed rather than dilute waste streams. Faradaic efficiency and yield rate are reported for the optimized cell, while energy efficiency, ammonia recovery and catalyst cost are not summarized here, and the single-atom structure must survive scale-up and membrane-electrode assembly fabrication. The comparison to prior catalysts depends on consistent reporting of current density and feed concentration. Nitric oxide is a pollutant in industrial exhaust and a precursor to nitrogen oxides, so a dilute or mixed feed would change both the kinetics and the separation requirements.
+
+Longer runs with dilute nitric oxide feeds, membrane-electrode assemblies and measured energy efficiency would move the catalyst towards application, and operando characterization over the full test would show whether the isolated palladium sites remain dispersed. If the selectivity and durability hold at module scale, nitric oxide reduction could pair with industrial waste streams to produce ammonia while removing a nitrogen pollutant.

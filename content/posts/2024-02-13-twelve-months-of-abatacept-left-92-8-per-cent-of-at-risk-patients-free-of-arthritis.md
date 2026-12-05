@@ -1,0 +1,19 @@
+---
+slug: "twelve-months-of-abatacept-left-92-8-per-cent-of-at-risk-patients-free-of-arthritis"
+title: "Twelve months of abatacept left 92.8 per cent of at-risk patients free of arthritis"
+date: "2024-02-13T09:20:00+08:00"
+categories: [science]
+description: "In 213 people with arthralgia who tested positive for anti-citrullinated protein antibodies and rheumatoid factor, a year of abatacept produced arthritis-free rates of 92.8 per cent against 69.2 per cent with placebo and delayed progression by a median of 53 days over two years, in *The Lancet*."
+---
+
+Rheumatoid arthritis usually announces itself months before the joints swell, through arthralgia in people whose blood carries anti-citrullinated protein antibodies and rheumatoid factor. Whether treating that stage can prevent the disease was the question behind a trial reported in *The Lancet* on 13 February, which used abatacept, a fusion protein that blocks T-cell co-stimulation. The rationale is that the autoimmune response is already organized by the time symptoms appear, so interrupting it earlier should be easier than suppressing it later.
+
+APIPPRA recruited at 28 centres in the United Kingdom and three in the Netherlands, and enrolled people with inflammatory arthralgia who were positive for both antibodies, a group with a high risk of progression. Participants received 125 mg of abatacept subcutaneously weekly or placebo for 12 months, with follow-up to 24 months. The primary endpoint was the proportion who did not meet the classification criteria for rheumatoid arthritis at 12 months, analysed with a generalized estimating equation in the planned population. That choice reflects the fact that classification criteria can be met and later un-met, so a single time point would misrepresent the state of a patient.
+
+At 12 months, 92.8 per cent of the abatacept group and 69.2 per cent of the placebo group were free of arthritis, with standard errors of 2.6 and 4.7 percentage points. The difference is large, and the standard errors show that the estimate is precise enough to bear on clinical decisions for this risk group. The comparison also holds against a placebo arm that received the same injections and the same follow-up, which is what makes the contrast interpretable in a condition where symptoms fluctuate.
+
+Kaplan-Meier estimates and a log-rank test gave *P* = 0.044 at 24 months, and restricted mean survival time analysis put the difference at 53 days, with a confidence interval of 28 to 78. So the benefit persists after treatment stops, and it is smaller than the 12-month contrast suggests. Adverse events were balanced between the groups, which is the result a prevention trial needs, because the population is well and the intervention is a biologic given to people who may never develop the disease. A therapy that works but causes infections in healthy people has a different risk calculus from one used in established disease.
+
+Twelve months of treatment followed by a stop is what the design tested, so it cannot say whether longer treatment would hold the benefit or whether the delay simply moves the onset. The trial also selected a high-risk group defined by two antibodies, which is a small fraction of people with arthralgia in primary care. Imaging and biomarker substudies may sharpen the risk definition, and the paper does not report whether the participants who progressed differed at baseline in ways that would allow targeting.
+
+The result establishes that the pre-arthritis phase is a treatable target, and the size and durability of the effect will decide how the risk balance is struck. Cost and case-finding are the practical barriers, since the antibodies are measured routinely only when a clinician already suspects the disease. A screening pathway that identifies the at-risk group cheaply would be the piece that turns a trial result into a prevention programme.

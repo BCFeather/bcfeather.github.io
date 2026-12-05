@@ -1,0 +1,19 @@
+---
+slug: "five-metal-high-entropy-alloy-beats-platinum-for-hydrogen-evolution"
+title: "A five-metal high-entropy alloy beats platinum for hydrogen evolution by escaping the volcano peak"
+date: "2024-01-08T14:05:00+08:00"
+categories: [technology]
+description: "A five-metal PtFeCoNiCu high-entropy alloy reaches a 10.8 mV overpotential for hydrogen evolution and 4.6 times the intrinsic activity of platinum-on-carbon, the authors report in *Nature Communications*."
+---
+
+The Sabatier principle places the best hydrogen-evolution catalyst at the peak of a volcano plot, where hydrogen binds neither too weakly nor too strongly, and a five-metal high-entropy alloy now shows that the peak can be escaped on a complex alloy surface. The work, published in *Nature Communications* on 8 January, combines density functional calculations with a synthesized PtFeCoNiCu catalyst and reports an overpotential of 10.8 mV at minus 10 mA cm\(^{-2}\).
+
+Density functional calculations first map hydrogen adsorption free energies on high-entropy alloy surfaces, then propose a new descriptor that captures the unusual behaviour of the multi-metal surface. A proof-of-concept PtFeCoNiCu alloy is synthesized and tested in the hydrogen evolution reaction, with intrinsic activity compared against a state-of-the-art platinum-on-carbon catalyst. The descriptor is built from the distribution of hydrogen adsorption energies across the alloy surface rather than a single averaged binding energy, and the five-metal composition is chosen to span the relevant electronic environments.
+
+At a current density of minus 10 mA cm\(^{-2}\), the PtFeCoNiCu catalyst reaches an overpotential of 10.8 mV, and its intrinsic activity is 4.6 times that of the state-of-the-art Pt/C benchmark. The calculations identify an unusual Sabatier behaviour on the high-entropy surface in which the conventional 'just right' binding value, \(\Delta G_{\mathrm{H}^{*}}=0\) eV, does not mark the optimum in the usual way, and the authors argue that the principle extends to other catalytic reactions. The 10.8 mV overpotential is reported at a standard hydrogen-evolution benchmark, and the 4.6-fold intrinsic activity is normalized to the electrochemically active surface area rather than the geometric electrode area.
+
+The diversity of local environments on a high-entropy alloy supplies the mechanism: neighbouring Fe, Co, Ni, Cu and Pt atoms create a distribution of adsorption sites and electronic structures, so the surface can stabilize reaction intermediates across several sites rather than at a single uniform binding energy. The new descriptor captures that distribution and guides the alloy composition, offering a design route beyond the single volcano peak.
+
+Measured under laboratory conditions, the 10.8 mV overpotential comes without long-term stability, catalyst loading or membrane-electrode performance in the summary, so the result should be read as a proof of concept rather than a ready replacement for platinum. Density functional calculations approximate the complex alloy surface, and the proposed descriptor is validated on one composition and one reaction before the claimed extension to other reactions. The 4.6-fold intrinsic-activity comparison depends on normalizing activity by the correct active surface area. High-entropy alloys contain several elements in near-equal proportions, and their surfaces can reconstruct under operating conditions, so the as-synthesized composition may differ from the active surface during electrolysis.
+
+Durability tests, loading optimization and extension of the descriptor to oxygen reduction and carbon dioxide reduction would test whether the unusual Sabatier behaviour is general, and operando spectroscopy would confirm which surface sites carry the reaction. If the design rule survives those tests, high-entropy alloys offer a route to catalysts that combine several metals without relying on a single precious-metal site.

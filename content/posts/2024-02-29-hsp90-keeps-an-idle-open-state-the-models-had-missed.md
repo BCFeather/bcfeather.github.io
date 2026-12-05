@@ -10,7 +10,7 @@ Single-molecule traces of a protein switching between conformations are usually 
 
 Hsp90 is the hard case. The chaperone is a multi-domain protein whose cycle runs through open, closed and twisted conformations, and a standard analysis that chooses the number of states by the Bayesian information criterion cannot account for the long-lived states that the traces contain, which is a failure of the model, not of the data. The long-lived states are the ones that carry the biology, since a chaperone that waits is a chaperone whose kinetics matter.
 
-A preprint posted to arXiv on 29 February 2024 takes the opposite approach. The authors impose constraints instead of searching freely, forbidding transitions that the structure of the protein makes implausible and adding states one at a time with a stated reason, and they tune the model until the criterion improves instead of accepting whatever the optimiser returns.
+A preprint posted to arXiv on 29 February 2024 takes the opposite approach. The authors impose constraints instead of searching freely, forbidding transitions that the structure of the protein makes implausible and adding states one at a time with a stated reason, and they tune the model until the criterion improves instead of accepting whatever the optimizer returns.
 
 The statistics allow it. The traces contain several thousand observable transitions, which is enough to estimate dwell times per state, and the authors check that the residence times in each reconstructed state follow an exponential distribution, the signature of a Markovian state and not of a lumped pair. Several thousand transitions is an order of magnitude more than the earlier analyses of this protein had to work with.
 

@@ -1,0 +1,19 @@
+---
+slug: "human-blood-group-genes-shape-structural-variation-in-gut-bacterium"
+title: "Human blood-group genes shape structural variation in a common gut bacterium"
+date: "2024-01-03T19:30:00+08:00"
+categories: [science]
+description: "A meta-analysis of 9,015 people links the human ABO and FUT2 blood-group genotypes to a sugar-utilization gene cluster in the gut bacterium Faecalibacterium prausnitzii, the authors report in *Nature*."
+---
+
+Human genetic variation shapes the structural variation inside gut bacteria as well as which taxa a person carries, according to a meta-analysis of 9,015 individuals from four Dutch cohorts. The study, published in *Nature* on 3 January, links host blood-group genotypes to the presence of a gene cluster in *Faecalibacterium prausnitzii* that lets the bacterium use a sugar found on type A red blood cells. Earlier host-genetics work established associations with taxon abundance and diversity, while the genetic content within a species, including complete metabolic pathways, had received far less attention.
+
+Combining host genome-wide genotypes with metagenomic structural-variation calls across four cohorts, the authors tested associations between human variants and the presence of bacterial segments, then replicated the leading signal in a Tanzanian cohort. Structural variation matters because a segment can carry a complete metabolic pathway, and its presence or absence changes what a strain can eat, a dimension that taxonomic abundance alone does not capture.
+
+The leading association centres on a segment in *F. prausnitzii* carrying an N-acetylgalactosamine, or GalNAc, utilization gene cluster. The segment is more often present in people who secrete the type A oligosaccharide antigen that terminates in GalNAc, a trait jointly determined by the *ABO* and *FUT2* genotypes, and the association replicates in the Tanzanian group. In laboratory culture, GalNAc supports growth as the sole carbohydrate source for *F. prausnitzii* strains that carry the pathway, and further in silico and culture work identifies *Collinsella aerofaciens* as another species able to use the sugar.
+
+A host-to-microbe nutrient link supplies the mechanism: the secreted A antigen presents GalNAc in the gut lumen, and bacterial strains equipped with the utilization cluster can harvest it, giving those strains a selective advantage in A-secreting hosts. The in vitro experiments used GalNAc as the sole carbohydrate source, a stringent test of pathway function rather than a modest growth boost. The same GalNAc utilization genes also associate with host cardiometabolic health, most clearly in people with mucosal A-antigen, although the direction of that association and the pathway between bacterial sugar use and metabolism remain to be established.
+
+The association does not by itself show that the bacterial segment causes the cardiometabolic difference, because host genotype, diet and microbiome composition are correlated and the meta-analysis is observational. The Dutch cohorts are predominantly European, and replication in Tanzania supports portability but does not cover the full range of diets and ancestries; the in vitro growth experiments establish metabolic capability, not competition in a living gut. Structural-variation calling from short-read metagenomics can also miss or merge segments, and the study does not measure expression of the cluster in situ.
+
+Longitudinal sampling with strain-resolved long-read sequencing and controlled GalNAc feeding would show whether the cluster changes in abundance when the host sugar supply changes, and gnotobiotic experiments with defined *F. prausnitzii* strains could test the competitive advantage directly. A cardiometabolic endpoint measured alongside the microbiome would then separate a bacterial mediation effect from a direct effect of the *ABO* genotype.
