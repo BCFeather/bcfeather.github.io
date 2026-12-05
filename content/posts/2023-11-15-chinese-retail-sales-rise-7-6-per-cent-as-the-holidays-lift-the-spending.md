@@ -12,7 +12,7 @@ Holidays did the work. The eight-day break at the start of the month brought abo
 
 Industrial output rose by 4.6 per cent, and the production of the electric cars and the solar cells grew by about 30 per cent. A line that runs is a demand that the orders support. The output of the industrial robots fell by about 3 per cent, and the one of the cement fell by about 4 as the construction slowed. The output of the cars rose by about 9 per cent, and the exports of the electric ones reached about 1.2 million in the ten months.
 
-Property kept falling. The investment dropped 9.3 per cent in the first ten months, and the sales of the floor space fell by about 8 per cent. A site that is unfinished is a balance sheet that is stuck. The floor space sold fell by 7.8 per cent, and the prices of the new homes in the largest cities fell by about 0.3 per cent on the month.
+Property kept falling. The investment dropped 9.3 per cent in the first ten months, and the sales of the floor space fell by about 8 per cent. An unfinished site keeps the developer's money tied up until the flats are sold. The floor space sold fell by 7.8 per cent, and the prices of the new homes in the largest cities fell by about 0.3 per cent on the month.
 
 Unemployment was steady. The rate in the cities was 5 per cent, and the youth rate was about 17 per cent after the method changed in the summer. A job that is not found is a spending that is deferred. The number of the young people out of work is still above 2 million, and the government has promised the support for the hiring. The rate for the people aged 25 to 59 was about 4.2 per cent, and the one for the graduates is the part the policy is aimed at.
 
