@@ -1,0 +1,19 @@
+---
+slug: "2026-09-01-gene-therapy-leaves-wiskott-aldrich-patients-with-a-tenth-of-their-severe-infections"
+title: "Gene therapy leaves Wiskott-Aldrich patients with a tenth of their severe infections"
+date: "2026-09-01T09:20:00+08:00"
+categories: [science]
+description: "A lentiviral correction of *WAS* in the patient's own stem cells held five-year survival at 96 per cent and cut severe infections from two a year to 0.15, the group reports in *The New England Journal of Medicine*."
+---
+
+Wiskott-Aldrich syndrome sits on the X chromosome and shows up in boys as a triad: small platelets that bleed, eczema, and an immune system that loses ground against encapsulated bacteria. A matched transplant corrects the blood and the immunity together, at the cost of graft failure, graft-versus-host disease and a long immune reconstitution in a small child. Correcting the patient's own stem cells has been the alternative for two decades, and the questions have moved from whether the correction takes to how long it holds and what it does to infection and bleeding.
+
+Twenty-seven patients received etuvetidigene autotemcel, an autologous graft of CD34-positive haematopoietic stem and progenitor cells transduced ex vivo with a lentiviral vector carrying *WAS* complementary DNA. The numbers come from a phase 1-2 study of eight, a phase 3 study of ten and an expanded-access programme of nine, pooled in *The New England Journal of Medicine* on 1 September. Each patient had a single intravenous infusion after rituximab and reduced-intensity conditioning. Median follow-up among survivors was 5.7 years, with a range from 2.3 to 13.3, and the median age at treatment was 2.6 years, with the oldest patient at 35.
+
+Survival was 96 per cent at one year and 96 per cent at five, with one death in the cohort. Severe infections fell from 2.00 per person-year in the twelve months before treatment, with a 95 per cent confidence interval of 1.50 to 2.61, to 0.15 per person-year between six and eighteen months after it, confidence interval 0.04 to 0.39. Moderate and severe bleeding fell from 2.00 per person-year, on the same interval, to 0.80 in the first year after infusion, confidence interval 0.49 to 1.22.
+
+Each patient serves as his own baseline, with the pre-treatment year counted from the same records, which makes the two rates comparable without a control arm. Insertional oncogenesis, the risk that shadowed the first generation of retroviral trials, was not seen in the clonal tracking reported here. The commonest adverse event of grade 3 or higher was infection of the central venous catheter, a feature of the transplant procedure rather than of the vector. A stem cell population that renews itself is what allows one infusion to keep producing corrected platelets and lymphocytes for years.
+
+Bleeding responded less than infection did, and the platelet biology explains the gap: counts rise after gene therapy and often settle below normal, and the platelet defect in this syndrome includes a problem of formation that correction of *WAS* only partly reaches. The cohort is small, at 27 patients, and young, and follow-up stands at 5.7 years at the median, so the comparison against transplant rests on a single-arm series. Conditioning carries its own risk, and the rituximab is given to protect the graft rather than the patient's B cells.
+
+Settling the comparison would need a trial that randomises gene therapy against transplant in patients who have a matched donor, and none is running. Until one reports, the practical question is which boy is offered which route, and that turns on donor availability, age, and the platelet count a family is willing to live with. The analyses to watch report clonal diversity and platelet counts year by year, since durability is where the two routes will diverge.
