@@ -6,7 +6,7 @@ categories: [science]
 description: "Sunlight-heated refugia raise frog body temperature high enough to clear chytrid infection, and recovered animals resist reinfection even under cool conditions, a cheap intervention for a disease that has driven ninety species extinct."
 ---
 
-Chytridiomycosis is a fungal disease that has spread through amphibian populations on every continent and has no cure in the wild. Eradicating it is not possible, so the question becomes how to live with it. A fungus that has lost the ability to survive at thirty degrees is a fungus that a warm frog can clear, and the refugia push body temperature into that range. Two threatened species used the shelters, which suggests that the behaviour is not a peculiarity of one frog.
+Chytridiomycosis is a fungal disease that has spread through amphibian populations on every continent and has no cure in the wild. Eradicating it is not possible, so the question becomes how to live with it. A fungus that has lost the ability to survive at thirty degrees is a fungus that a warm frog can clear, and the refugia push body temperature into that range. Two threatened species used the shelters, which suggests that the behaviour is not a peculiarity of one frog. A refuge that is used by one species may be used by another, and the design is cheap enough to test both.
 
 Fungi grow best at cool temperatures, and a frog that can warm itself clears an infection. The intervention is a pile of rocks that catches the sun and gives an endangered species a warm place to sit. Amphibians are ectotherms, so behaviour is their fever, and a shaded forest offers no way to raise a temperature. A shelter that reaches forty degrees is too hot, so the material and the depth have to be tuned to the local sun.
 

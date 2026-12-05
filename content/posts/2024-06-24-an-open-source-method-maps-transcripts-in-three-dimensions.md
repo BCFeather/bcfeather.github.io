@@ -3,7 +3,7 @@ slug: "an-open-source-method-maps-transcripts-in-three-dimensions"
 title: "An open-source method maps transcripts in three dimensions"
 date: "2024-06-24T11:00:00+08:00"
 categories: [science]
-description: "Open-ST is a sequencing-based spatial transcriptomics resource, open in experiment and in code, that reaches subcellular resolution in mouse brain and reconstructs three-dimensional organisation in human tumours and lymph nodes."
+description: "Open-ST is a sequencing-based spatial transcriptomics resource, open in experiment and in code, that reaches subcellular resolution in mouse brain and reconstructs three-dimensional organization in human tumours and lymph nodes."
 ---
 
 Spatial transcriptomics has been expensive, closed and mostly two-dimensional, and a field that cannot afford a method cannot check it. A paper in *Cell* publishes a protocol, a pipeline and the data. A capture array carries barcodes at fixed positions, and each transcript is tagged with the address where it was captured. Resolution comes from the array pitch and the diffusion of transcripts, and both are documented. A tumour margin is a place where a cell state can be read from its neighbours, and a section is a slice through that relation.
@@ -14,7 +14,7 @@ In mouse brain the method resolved transcripts at subcellular scale and rebuilt 
 
 Primary head and neck tumours, with patient-matched healthy and metastatic lymph nodes, were profiled in three dimensions and validated against imaging-based spatial methods. Agreement between two chemistries is the calibration. Head and neck tumours are heterogeneous, and a three-dimensional map shows that the interfaces are where the interesting states sit. Open data means the same section can be analysed again with a better alignment, and that is how the method will be improved.
 
-Cell states organise around structures, and a three-dimensional map shows which interfaces are crowded with immune cells and which are not. A distance in a section is a distance in a tissue only if the section is representative. A lymph node is a structure with a known architecture, and the method recovered it, which is a fair test.
+Cell states organize around structures, and a three-dimensional map shows which interfaces are crowded with immune cells and which are not. A distance in a section is a distance in a tissue only if the section is representative. A lymph node is a structure with a known architecture, and the method recovered it, which is a fair test.
 
 The method is cheap enough for a laboratory that is not a sequencing centre, and the code is on a public repository. Access is part of the claim, and it is the part that changes who does the work. Cost per section is the number that decides whether a laboratory can adopt a method, and the authors report a figure that is low.
 
