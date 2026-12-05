@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://bcfeather.github.io/</id>
+  <title>BlogFeather</title>
+  <subtitle>Your view also matters.</subtitle>
+  <updated>2026-12-05T16:44:30&#43;00:00</updated>
+  <author>
+    <name>Caozhe Bao</name>
+    <uri>https://bcfeather.github.io/</uri>
+  </author>
+  <link rel="self" type="application/atom+xml" href="https://bcfeather.github.io/feed.xml"/>
+  <link rel="alternate" type="text/html" hreflang="en" href="https://bcfeather.github.io/"/>
+  <generator uri="https://gohugo.io/">Hugo</generator>
+  <rights>© 2026 Caozhe Bao</rights>
+  <icon>/assets/img/favicons/favicon.ico</icon>
+  <logo>/assets/img/favicons/favicon-96x96.png</logo>
+  <entry>
+    <title>Tianwen-2 touches a 57-metre asteroid spinning every 28 minutes and collects a sample</title>
+    <link href="https://bcfeather.github.io/posts/tianwen-2-touches-a-57-metre-asteroid-spinning-every-28-minutes-and-collects-a-sample/" rel="alternate" type="text/html" title="Tianwen-2 touches a 57-metre asteroid spinning every 28 minutes and collects a sample"/>
+    <published>2026-12-05T21:16:00&#43;08:00</published>
+    <updated>2026-12-05T21:16:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/tianwen-2-touches-a-57-metre-asteroid-spinning-every-28-minutes-and-collects-a-sample/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="science"/>
+    <summary>China's Tianwen-2 descended to thirty metres above the asteroid 2016 HO3, matched its twenty-eight-minute spin, touched the surface and lifted off with material to be returned in 2027.</summary>
+  </entry>
+  <entry>
+    <title>391 death reports, 520 payouts, and no finding of cause</title>
+    <link href="https://bcfeather.github.io/posts/391-death-reports-520-payouts-and-no-finding-of-cause/" rel="alternate" type="text/html" title="391 death reports, 520 payouts, and no finding of cause"/>
+    <published>2026-12-05T16:25:00&#43;08:00</published>
+    <updated>2026-12-05T16:25:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/391-death-reports-520-payouts-and-no-finding-of-cause/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="society"/>
+    <summary>Japan counted 391 deaths among people who took the recalled beni-koji tablets, Kobayashi Pharmaceutical has paid 520 claims for kidney injury, and the two figures answer different questions.</summary>
+  </entry>
+  <entry>
+    <title>Tyre fire 600 metres from the exit leaves 26 dead in Jikeng tunnel</title>
+    <link href="https://bcfeather.github.io/posts/tyre-fire-600-metres-from-the-exit-leaves-26-dead-in-jikeng-tunnel/" rel="alternate" type="text/html" title="Tyre fire 600 metres from the exit leaves 26 dead in Jikeng tunnel"/>
+    <published>2026-12-05T14:40:00&#43;08:00</published>
+    <updated>2026-12-05T14:40:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/tyre-fire-600-metres-from-the-exit-leaves-26-dead-in-jikeng-tunnel/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="news"/>
+    <summary>A trailer burned inside a twin-bore tunnel on the Shenhai expressway in Fujian, and smoke drawn from its plastic cargo is the initial explanation for most of the 26 deaths.</summary>
+  </entry>
+  <entry>
+    <title>III-V gain and silicon nitride waveguides now share a wafer</title>
+    <link href="https://bcfeather.github.io/posts/iii-v-gain-and-silicon-nitride-waveguides-now-share-a-wafer/" rel="alternate" type="text/html" title="III-V gain and silicon nitride waveguides now share a wafer"/>
+    <published>2026-12-05T02:33:00&#43;08:00</published>
+    <updated>2026-12-05T02:33:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/iii-v-gain-and-silicon-nitride-waveguides-now-share-a-wafer/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="technology"/>
+    <summary>Direct bonding of III-V material onto foundry-made silicon nitride circuits puts lasers, amplifiers, nonlinear conversion and entangled light on one wafer, with interlayer coupling losses below 25 mdB.</summary>
+  </entry>
+  <entry>
+    <title>A surface code carries logical gates across 107 qubits</title>
+    <link href="https://bcfeather.github.io/posts/a-surface-code-carries-logical-gates-across-107-qubits/" rel="alternate" type="text/html" title="A surface code carries logical gates across 107 qubits"/>
+    <published>2026-12-04T16:10:00&#43;08:00</published>
+    <updated>2026-12-04T16:10:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/a-surface-code-carries-logical-gates-across-107-qubits/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="technology"/>
+    <summary>A superconducting processor of 107 qubits runs logical routing and a Clifford set on distance-three surface-code patches, with every shot decoded and none discarded.</summary>
+  </entry>
+  <entry>
+    <title>Disputed figures drift towards one, as both accounts predict</title>
+    <link href="https://bcfeather.github.io/posts/disputed-figures-drift-towards-one-as-both-accounts-predict/" rel="alternate" type="text/html" title="Disputed figures drift towards one, as both accounts predict"/>
+    <published>2026-12-04T15:20:00&#43;08:00</published>
+    <updated>2026-12-04T15:20:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/disputed-figures-drift-towards-one-as-both-accounts-predict/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="science"/>
+    <summary>Six anonymous comments on a sodium-channel paper, two replies from its authors and no correction registered yet, in a dispute that the published tables cannot resolve on their own.</summary>
+  </entry>
+  <entry>
+    <title>People carried wallabies across 100 km of open sea 42,000 years ago</title>
+    <link href="https://bcfeather.github.io/posts/people-carried-wallabies-across-100-km-of-open-sea-42000-years-ago/" rel="alternate" type="text/html" title="People carried wallabies across 100 km of open sea 42,000 years ago"/>
+    <published>2026-12-04T11:35:00&#43;08:00</published>
+    <updated>2026-12-04T11:35:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/people-carried-wallabies-across-100-km-of-open-sea-42000-years-ago/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="science"/>
+    <summary>Two wallaby species whose remains fill a rock shelter on Fordata Island could only have reached an island that never joined the mainland if people took them there.</summary>
+  </entry>
+  <entry>
+    <title>Octopus brains are built from organs beside the eyes</title>
+    <link href="https://bcfeather.github.io/posts/octopus-brains-are-built-from-organs-beside-the-eyes/" rel="alternate" type="text/html" title="Octopus brains are built from organs beside the eyes"/>
+    <published>2026-12-04T08:50:00&#43;08:00</published>
+    <updated>2026-12-04T08:50:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/octopus-brains-are-built-from-organs-beside-the-eyes/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="science"/>
+    <summary>The neural progenitors that let a squid or octopus brain grow more than a thousandfold after hatching sit outside the brain altogether, in tissues next to the eyes, and cells migrate from there into the lobes.</summary>
+  </entry>
+  <entry>
+    <title>Oxford&#39;s word of the year is a 1920s portmanteau revived for AI</title>
+    <link href="https://bcfeather.github.io/posts/oxfords-word-of-the-year-is-a-1920s-portmanteau-revived-for-ai/" rel="alternate" type="text/html" title="Oxford&#39;s word of the year is a 1920s portmanteau revived for AI"/>
+    <published>2026-12-03T21:40:00&#43;08:00</published>
+    <updated>2026-12-03T21:40:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/oxfords-word-of-the-year-is-a-1920s-portmanteau-revived-for-ai/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="culture"/>
+    <summary>Oxford Languages gave its annual title to a word coined in the 1920s for badly made work and now applied to propaganda generated and distributed by artificial intelligence, after a corpus analysis and a public vote.</summary>
+  </entry>
+  <entry>
+    <title>Zhang Yuxuan chose a Tokyo platform without doors, then pushed a student into a train</title>
+    <link href="https://bcfeather.github.io/posts/zhang-yuxuan-chose-a-platform-without-doors-then-pushed-a-student-into-a-train/" rel="alternate" type="text/html" title="Zhang Yuxuan chose a Tokyo platform without doors, then pushed a student into a train"/>
+    <published>2026-12-03T19:52:00&#43;08:00</published>
+    <updated>2026-12-03T19:52:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/zhang-yuxuan-chose-a-platform-without-doors-then-pushed-a-student-into-a-train/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="news"/>
+    <summary>A 19-year-old student was pushed into an arriving train at a Tokyo station with no platform doors, and the doors there were not due until 2028.</summary>
+  </entry>
+</feed>
