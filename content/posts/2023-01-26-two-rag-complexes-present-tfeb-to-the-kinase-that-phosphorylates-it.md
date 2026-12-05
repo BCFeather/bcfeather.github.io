@@ -1,0 +1,21 @@
+---
+slug: "two-rag-complexes-present-tfeb-to-the-kinase-that-phosphorylates-it"
+title: "Two Rag complexes present TFEB to the kinase that phosphorylates it"
+date: "2023-01-26T12:40:00+08:00"
+categories: [science]
+description: "Cryo-electron microscopy of the lysosomal megacomplex showed two full Rag-Ragulator assemblies holding TFEB against mTORC1, with a RagC GDP dependent clamp that decides whether the factor stays out of the nucleus."
+---
+
+TFEB turns on lysosomal biogenesis and autophagy, and mTORC1 keeps it out of the nucleus by phosphorylating it. A paper in *Nature* shows how the kinase is handed its substrate. Lysosomal biogenesis is a response to starvation, and a response that must be switchable needs a gate. TFEB is a transcription factor, and a factor that shuttles between cytosol and nucleus is controlled at the shuttle. Nutrient sensing pathways are conserved from yeast, and the two complex arrangement may be a metazoan elaboration. Biochemical assays confirmed that the clamp mutation leaves mTORC1 binding intact, and an assay plus a structure is a closed argument.
+
+TFEB lacks the motif that recruits other mTORC1 substrates, and a substrate without the usual handle needs a different presentation. FLCN is the GTPase activating protein for RagC, and the strong dependence on FLCN is explained by the double use of RagC GDP contacts. Autophagy induction is a therapeutic goal in neurodegeneration, and a gate that can be opened chemically is a target. Kinase specificity is often about recruitment rather than catalysis, and this structure is an example of that rule. Other MiT family factors share the docking domain, and a shared domain means the mechanism generalises.
+
+Two full Rag-Ragulator complexes appear in the structure, and two copies where one would do is the surprise. Rag GTPases report amino acid availability, and a reader of nutrient state is the natural gatekeeper. The structure came from a reconstituted system, and reconstitution with defined lipids is the next refinement. Drugs that block the clamp would activate TFEB, and activation is the direction a lysosomal therapy wants. A single structure cannot show the kinetics of assembly, and kinetics would tell how fast the switch flips.
+
+One Rag-Ragulator binds Raptor in the canonical way, and that canonical contact anchors the assembly. The remaining hundred and eight residues of the docking domain wind around Raptor and back to RagA, and a long flexible tether covers the distance. Phosphorylation sites on TFEB sit in the region the clamp holds, and the geometry explains why mTOR reaches them. A megacomplex of this size sits at the edge of what cryo-electron microscopy resolves well, and map quality matters. Targeting a protein interface is harder than targeting an active site, and difficulty is why the mechanism had to be solved first.
+
+The second docks onto the first through a RagC GDP dependent contact with the second Ragulator, and a nucleotide state as a docking determinant makes the assembly conditional on amino acid status. Substrate recruitment that costs two complexes is expensive, and expense usually signals regulation. A mutation that mimics GDP locking would test the model in cells, and the genetics already points that way. Autophagy and lysosomal function decline with age, and a switch that can be pushed is relevant to ageing. Lysosomal storage diseases involve failed clearance, and a factor that boosts clearance is relevant to them.
+
+The non-canonical Rag dimer grips the first helix of TFEB with an aspartate clamp in the cleft between the Rag G domains, and a clamp holds a factor still enough to be phosphorylated. Cryo-electron microscopy of a lysosomal complex needs a membrane mimetic, and the mimetic is the caveat. Ragulator sits on the lysosome, and lysosomal localisation is what makes the circuit respond to the organelle's state. A structure that names a nucleotide state as a determinant connects metabolism to transcription, and that connection is the biological point. TFEB activation also changes metabolism, and a transcription factor with broad effects invites caution about a drug.
+
+Mutation of that clamp sent TFEB into the nucleus constitutively while leaving mTORC1 in place, and separating two behaviours is the genetic proof.

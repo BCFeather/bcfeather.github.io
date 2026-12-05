@@ -1,0 +1,21 @@
+---
+slug: "low-serine-and-fat-in-the-wrong-place-drive-a-diabetic-nerve-to-fail"
+title: "Low serine and fat in the wrong place drive a diabetic nerve to fail"
+date: "2023-01-25T11:00:00+08:00"
+categories: [science]
+description: "Diabetic mice with neuropathy had low systemic serine and glycine, a serine tolerance test detected the deficit, and restoring serine or lowering sphingolipids alleviated the nerve damage."
+---
+
+Nerve damage is one of the complications that makes diabetes a disease of organs rather than of sugar alone, and the metabolic route to it has been obscure. A paper in *Nature* names serine. Peripheral neuropathy begins in the small fibres, and small fibres carry pain and temperature before they carry strength. Small fibre neuropathy is common in prediabetes, and a mechanism that appears before glucose crosses a threshold is a warning. Nerve conduction is slow to change, and a biomarker that moves earlier would shorten a trial. Sphingolipid metabolism is a target in other neurodegenerative diseases, and the shared chemistry invites comparison.
+
+Serine and glycine are non-essential amino acids that run low in metabolic syndrome, and low levels of both had been noted without an explanation. Numb feet are the usual first symptom, and a symptom that arrives late in a clinic has usually been present for years. Serine is also a substrate for glycine and for one carbon metabolism, and the breadth of its roles makes a deficiency consequential. Serine supplementation is cheap, and cheap interventions get tested in small studies first. The findings do not prove that every diabetic neuropathy is a serine neuropathy, and heterogeneity is the honest frame.
+
+Diabetic mice with peripheral neuropathy showed the same deficiency, and a mouse model that reproduces a human metabotype is the starting point. Serine is a precursor for sphingolipids, and the lipid connection explains why a single amino acid reaches a nerve. Diet composition changed the outcome, and diet is a modifiable exposure that a patient could act on. A serine tolerance test in patients would cost little, and a cheap diagnostic step is the easiest translation.
+
+A serine tolerance test measured how much serine the animal took up and disposed of, and a tolerance test turns a level into a flux. Dyslipidaemia had been treated as a vascular risk factor, and a direct lipid effect on neurons is a different story. Diabetes trials have failed on neuropathy endpoints for decades, and a metabolic target gives those trials something to measure. High fat intake and low serine were combined, and the combination is a model of a common human diet. Complication screening happens annually, and a blood test that adds a risk factor fits an existing visit.
+
+Restricting serine and glycine in the diet of young mice together with high fat intake brought on small fibre neuropathy faster, and a dietary reproduction is a strong causal claim. Myriocin blocks serine palmitoyltransferase, and blocking the first step of sphingolipid synthesis is a clean pharmacological test. The tolerance test is a functional readout, and a functional readout is what a clinical study needs in place of a questionnaire. Adiposity fell while neuropathy rose, and the dissociation removes the simplest explanation. Dietary advice is already part of diabetes care, and a new reason to give it is a modest but real gain.
+
+The same manipulation lowered adiposity, so the neuropathy arrived without obesity, and separating the two outcomes matters because diabetes is usually discussed as a weight problem. Sphingolipids are structural in myelin, and myelin is what a nerve needs to conduct quickly. Mice were young when the diet began, and age of onset is a variable that human studies rarely control. Insulin resistance was not the driver in this model, and a driver that is independent of insulin is important for type 2 patients who are well controlled. Nutritional deficiency and metabolic overload meet in one pathway here, and the meeting is the conceptual novelty.
+
+Restoring serine by supplementation and lowering sphingolipids with myriocin both relieved the neuropathy, and two independent interventions pointing at one pathway is the mechanistic core.
