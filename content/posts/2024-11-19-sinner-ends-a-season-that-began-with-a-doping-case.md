@@ -16,4 +16,4 @@ Tennis is the reason the season stands on its own. Sinner's serve improved throu
 
 Comparison with his rival is the frame the tour prefers. Carlos Alcaraz won two majors as well, and the two of them split the four titles between them for the second year running. A sport with two dominant players in their early twenties is a sport with a story that will last a decade. A rivalry that splits the majors is a rivalry that sells tickets in every market.
 
-What the year leaves unresolved is the appeal. A decision that arrives in the spring could remove results or impose a suspension, and either outcome would rewrite a season that has already been recorded. The record is what the ranking measures, and the ranking does not wait. Once the record is entered, an appeal cannot edit it.
+What the year leaves unresolved is the appeal. A decision that arrives in the spring could remove results or impose a suspension, and either outcome would rewrite a season that has already been recorded. The record is what the ranking measures, and the ranking does not wait. Once the record is entered for the year, an appeal cannot alter the titles or the points already awarded.
