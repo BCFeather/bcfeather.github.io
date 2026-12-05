@@ -1,7 +1,7 @@
 ---
 slug: "adolescence-films-a-family-in-one-unbroken-take"
 title: "Adolescence films a family in one unbroken take per episode"
-date: 2025-03-19
+date: "2025-03-19T13:23:00+08:00"
 categories: [culture]
 description: "A four-part Netflix drama shot each episode as a single continuous movement, and the technique turns a familiar story about a boy accused of murder into an argument about what a camera can see."
 ---

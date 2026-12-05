@@ -1,7 +1,7 @@
 ---
 slug: "nvidia-puts-blackwell-ultra-on-a-2025-calendar"
 title: "NVIDIA puts Blackwell Ultra on a 2025 calendar and Rubin on 2026"
-date: 2025-03-17
+date: "2025-03-17T20:49:00+08:00"
 categories: [technology]
 description: "At its March developer conference the company named three successive accelerators and raised the power a rack is expected to draw."
 ---

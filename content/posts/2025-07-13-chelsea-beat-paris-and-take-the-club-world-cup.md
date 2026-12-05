@@ -6,7 +6,7 @@ categories: [sport]
 description: "Chelsea won the expanded club World Cup on 13 July, beating Paris Saint-Germain 3-0 in New Jersey with two goals from Cole Palmer and a prize of about 114 million dollars."
 ---
 
-A tournament that was announced as a controversy ended with a result that was not in doubt, and Chelsea's 3-0 win over Paris Saint-Germain in the final at MetLife Stadium on 13 July gave the expanded club World Cup a champion and its organisers an argument. Palmer scored twice and set up the third, and the English side was ahead within twenty minutes.
+A tournament that was announced as a controversy ended with a result that was not in doubt, and Chelsea's 3-0 win over Paris Saint-Germain in the final at MetLife Stadium on 13 July gave the expanded club World Cup a champion and its organizers an argument. Palmer scored twice and set up the third, and the English side was ahead within twenty minutes.
 
 Palmer was the difference in a match that had been billed as a contest between two midfield projects. He finished a low cross in the eighth minute, scored again from the edge of the area before the half hour, and played the pass that released the third, and a player who had been left out of the England squad in the spring was the best player on the pitch in July. A final that was decided inside half an hour is the outcome that a tournament of this shape produces when one team has played together for a month and the other has played together for a fortnight.
 

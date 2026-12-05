@@ -1,5 +1,5 @@
 ---
-slug: "phage-protein-e-phiX174"
+slug: "phage-protein-e-phix174"
 title: "A tiny phage protein bridges two bacterial proteins to kill its host"
 date: "2023-07-14T09:50:00+08:00"
 categories: [science]

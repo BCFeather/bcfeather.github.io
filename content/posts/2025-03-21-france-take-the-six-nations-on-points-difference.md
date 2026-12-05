@@ -1,7 +1,7 @@
 ---
 slug: "france-take-the-six-nations-on-points-difference"
 title: "France take the Six Nations on points difference"
-date: 2025-03-21
+date: "2025-03-21T19:57:00+08:00"
 categories: [sport]
 description: "France finished level with England on wins and took the title on a margin of thirty-eight points, decided in the last match of the tournament."
 ---

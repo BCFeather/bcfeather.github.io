@@ -3,12 +3,12 @@ slug: snipe-cleaves-phage-dna-while-it-is-still-being-injected
 title: SNIPE cleaves phage DNA while it is still being injected
 date: 2026-02-25T08:30:00+08:00
 categories: [science]
-description: A membrane-bound bacterial nuclease called SNIPE cuts phage lambda DNA as it enters the cell, defending against siphoviruses without recognising any sequence, *Nature* reports.
+description: A membrane-bound bacterial nuclease called SNIPE cuts phage lambda DNA as it enters the cell, defending against siphoviruses without recognizing any sequence, *Nature* reports.
 ---
 
-Bacteria defend against phages with systems that recognise the invader, and CRISPR and restriction-modification are the two best studied. Both read a signature, either a sequence or a methylation pattern, and both act after the DNA is inside. A defence that acts earlier would have to intercept the genome at the surface. Entry is the point at which a phage commits, so a defence that acts there has a smaller window and a larger consequence.
+Bacteria defend against phages with systems that recognize the invader, and CRISPR and restriction-modification are the two best studied. Both read a signature, either a sequence or a methylation pattern, and both act after the DNA is inside. A defence that acts earlier would have to intercept the genome at the surface. Entry is the point at which a phage commits, so a defence that acts there has a smaller window and a larger consequence.
 
-The authors characterised SNIPE, a system that sits constitutively at the bacterial membrane in Escherichia coli. They followed radiolabelled phage DNA and used time-lapse microscopy to track genomes after infection. Proximity labelling identified the host and phage proteins that SNIPE sits beside. The paper appeared in Nature on 25 February. Restriction-modification can also cut DNA, and the difference is the address where the cut happens.
+The authors characterized SNIPE, a system that sits constitutively at the bacterial membrane in Escherichia coli. They followed radiolabelled phage DNA and used time-lapse microscopy to track genomes after infection. Proximity labelling identified the host and phage proteins that SNIPE sits beside. The paper appeared in *Nature* on 25 February. Restriction-modification can also cut DNA, and the difference is the address where the cut happens.
 
 SNIPE blocks infection by phage lambda and cleaves its DNA during genome injection, before the genome reaches the cytoplasm. It associates with host proteins required for lambda entry and with the phage tape measure protein, which guides the genome across the inner membrane. The system also defends against diverse siphoviruses, probably through their tape measure proteins. Tape measure proteins vary between phages, and a system that binds one family may fail against another with a different injection apparatus. Blocking before entry also means the cell does not have to repair its own genome afterwards.
 

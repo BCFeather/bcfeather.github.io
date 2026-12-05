@@ -14,7 +14,7 @@ Sinner arrives as the top seed and as the best player of the season. He had won 
 
 Women's draw is more open by construction. The last decade has produced a different champion almost every year, and the top seed's record at the event is a record of early exits, which is what happens when a surface rewards a serve and a slice that few players practise. A draw of 128 with four or five plausible winners is a draw that a bracket cannot predict.
 
-Money is a record again. The total prize fund is the largest in the sport, the first round pays more than a year on the lower tour, and the allocation has moved towards the early rounds as the organisers have argued that a player who loses in the first round should not lose money by attending. A prize structure is a labour policy.
+Money is a record again. The total prize fund is the largest in the sport, the first round pays more than a year on the lower tour, and the allocation has moved towards the early rounds as the organizers have argued that a player who loses in the first round should not lose money by attending. A prize structure is a labour policy.
 
 Grass itself is a managed surface. The courts are sown in the autumn, cut to eight millimetres in the fortnight, and watered to a speed that the committee chooses, and the choice between a fast and a slow court is a choice between a serve-dominated event and a rally. A tournament that controls its own surface controls its own product.
 

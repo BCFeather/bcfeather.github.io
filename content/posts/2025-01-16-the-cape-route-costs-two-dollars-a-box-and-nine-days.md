@@ -8,7 +8,7 @@ description: "Routing container ships around the Cape instead of through the Sue
 
 Freight rates are a price for a service that nobody can store, and the service is a slot on a ship that leaves on a date. When a route is closed, the slots that remain are fewer and longer, and the price of a slot moves before the volume of trade does. The detour around the Cape of Good Hope adds about 9,000 nautical miles to a voyage from Asia to northern Europe, which is eleven days at 16 knots.
 
-Fuel for that detour is the largest single item. A 20,000-teu ship burns about 60 tonnes of heavy fuel a day at sea, and eleven extra days is 660 tonnes, which at 600 dollars a tonne is about 400,000 dollars per voyage. Divided among the boxes the ship carries at 90 per cent utilisation, that is roughly two dollars a box.
+Fuel for that detour is the largest single item. A 20,000-teu ship burns about 60 tonnes of heavy fuel a day at sea, and eleven extra days is 660 tonnes, which at 600 dollars a tonne is about 400,000 dollars per voyage. Divided among the boxes the ship carries at 90 per cent utilization, that is roughly two dollars a box.
 
 Two dollars a box is trivial against a freight rate that peaked above 4,000 dollars for a forty-foot container on the Asia-Europe route in early 2024. The part of the cost that matters is the other part: eleven days of extra transit means the same ship delivers fewer voyages per year, and a fleet that makes six round trips instead of eight needs a third more ships to carry the same volume. Charter rates rose accordingly, and the charter market is where the detour was actually paid for.
 

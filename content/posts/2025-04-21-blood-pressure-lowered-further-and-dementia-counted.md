@@ -3,12 +3,12 @@ slug: "blood-pressure-lowered-further-and-dementia-counted"
 title: "Intensive blood pressure lowering cuts all-cause dementia in a cluster trial"
 date: "2025-04-21T09:40:00+08:00"
 categories: [science]
-description: "A cluster-randomised trial in *Nature Medicine* reports that intensive blood pressure reduction lowered the incidence of all-cause dementia in people with uncontrolled hypertension."
+description: "A cluster-randomized trial in *Nature Medicine* reports that intensive blood pressure reduction lowered the incidence of all-cause dementia in people with uncontrolled hypertension."
 ---
 
 Dementia has few modifiable risk factors, and blood pressure is the one with the strongest observational support. The support is from cohorts, and cohorts cannot separate the effect of treatment from the health of the people who receive it. A trial is the only design that can. The observational association is strong and it is also confounded by exactly the factors that a trial removes. A trial of a cheap and familiar drug is still worth running when the outcome is one that no cohort can settle.
 
-The trial randomised clusters rather than individuals, and the design is chosen when a treatment is delivered by a system. Villages or clinics are assigned to a strategy, and everyone within them receives it. The unit of randomisation is the delivery, and the unit of analysis is the person. Cluster assignment also avoids contamination, since a clinic assigned to one strategy does not treat its neighbour's patients. Contamination is the reason individual randomisation fails when the treatment is a protocol.
+The trial randomized clusters rather than individuals, and the design is chosen when a treatment is delivered by a system. Villages or clinics are assigned to a strategy, and everyone within them receives it. The unit of randomization is the delivery, and the unit of analysis is the person. Cluster assignment also avoids contamination, since a clinic assigned to one strategy does not treat its neighbour's patients. Contamination is the reason individual randomization fails when the treatment is a protocol.
 
 Clustering costs statistical power. People in the same cluster resemble each other more than people in different clusters, and the design effect is the price of assigning the treatment to a group. The authors report the intracluster correlation and adjust for it, and the adjustment is where a cluster trial earns its credibility. An unadjusted analysis of a cluster trial overstates precision by the design effect, often by a large factor.
 

@@ -1,7 +1,7 @@
 ---
 slug: "blue-ghost-lands-upright-in-mare-crisium"
 title: "Blue Ghost lands upright in Mare Crisium and runs for fourteen days"
-date: 2025-03-09
+date: "2025-03-09T09:33:00+08:00"
 categories: [technology]
 description: "A Firefly lunar lander touched down inside an ancient impact basin and completed a full lunar day of payload operations."
 ---

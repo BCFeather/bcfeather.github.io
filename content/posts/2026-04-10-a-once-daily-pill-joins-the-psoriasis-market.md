@@ -3,7 +3,7 @@ slug: "a-once-daily-pill-joins-the-psoriasis-market"
 title: "A daily oral pill clears psoriasis plaques in seventy per cent of a phase 3 cohort"
 date: "2026-04-10T18:20:00+08:00"
 categories: [science]
-description: "Icotrokinra, an oral blocker of the interleukin-23 receptor, cleared or nearly cleared the skin of about seventy per cent of patients by four months, according to the approval notice summarised in *JAMA*."
+description: "Icotrokinra, an oral blocker of the interleukin-23 receptor, cleared or nearly cleared the skin of about seventy per cent of patients by four months, according to the approval notice summarized in *JAMA*."
 ---
 
 Plaque psoriasis has been treated for a decade with injected antibodies against interleukin-23 or its p19 subunit, and those drugs work well enough that the bar for a new entrant is high. The limitation is the needle: patients who dislike injections, or who live far from a clinic that gives them, often stay on older oral drugs that clear less skin and demand more monitoring.

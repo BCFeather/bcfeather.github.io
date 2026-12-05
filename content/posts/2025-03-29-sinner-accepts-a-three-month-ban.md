@@ -1,7 +1,7 @@
 ---
 slug: "sinner-accepts-a-three-month-ban"
 title: "Sinner accepts a three-month ban and returns before the clay season"
-date: 2025-03-29
+date: "2025-03-29T17:13:00+08:00"
 categories: [sport]
 description: "The world number one settled an anti-doping case with a suspension that ended in May, and the agreement avoided a hearing that would have run through the season."
 ---

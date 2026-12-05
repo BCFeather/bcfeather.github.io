@@ -1,5 +1,5 @@
 ---
-slug: "NVIDIA-forecasts-a-revenue-of-16-billion-dollars-as-the-ai-orders-surge"
+slug: "nvidia-forecasts-a-revenue-of-16-billion-dollars-as-the-ai-orders-surge"
 title: "NVIDIA forecasts a revenue of 16 billion dollars as the AI orders surge"
 date: "2023-08-23T09:20:00+08:00"
 categories: [business]

@@ -1,7 +1,7 @@
 ---
 slug: "a-salt-cavern-holds-hydrogen-through-a-week-of-calm"
 title: "A salt cavern holds hydrogen through a week of calm weather"
-date: 2025-03-15
+date: "2025-03-15T14:15:00+08:00"
 categories: [technology]
 description: "A German storage trial kept a week of electrolytic hydrogen in a solution-mined cavern and returned most of the energy it put in."
 ---

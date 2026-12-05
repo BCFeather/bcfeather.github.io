@@ -3,7 +3,7 @@ slug: "tuberculosis-vaccine-reaches-54-per-cent-at-three-years"
 title: "Tuberculosis vaccine reaches 54 per cent at three years"
 date: "2025-10-17T10:50:00+08:00"
 categories: [science]
-description: "A trial of a tuberculosis vaccine in 12,000 adolescents reports 54 per cent efficacy against sustained infection at three years, a result that is better than the field's recent record and short of the 75 per cent that programs hoped for."
+description: "A trial of a tuberculosis vaccine in 12,000 adolescents reports 54 per cent efficacy against sustained infection at three years, a result that is better than the field's recent record and short of the 75 per cent that programmes hoped for."
 ---
 
 Tuberculosis vaccine development has a long record of candidates that worked in animals and failed in trials, and the field has learned to report efficacy with care. A trial in 12,000 adolescents reported this month that a candidate reduced sustained infection by 54 per cent over three years.

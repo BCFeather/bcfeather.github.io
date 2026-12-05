@@ -1,5 +1,5 @@
 ---
-slug: "AMD-forecasts-a-revenue-of-5-7-billion-dollars-as-the-ai-chips-ship"
+slug: "amd-forecasts-a-revenue-of-5-7-billion-dollars-as-the-ai-chips-ship"
 title: "AMD forecasts a revenue of 5.7 billion dollars as the AI chips ship"
 date: "2023-08-01T09:20:00+08:00"
 categories: [business]

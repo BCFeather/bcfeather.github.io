@@ -6,7 +6,7 @@ categories: [science]
 description: "A global catalogue of marine microbial genomes, reported in *Nature*, turned up a compact Cas9, ten antimicrobial peptides and three enzymes that break down PET."
 ---
 
-The ocean's microbes are the least catalogued part of the biosphere, and most of them have never been cultured. Sequencing has replaced culturing for the discovery step, and the last decade has produced millions of partial genomes from seawater. The question is what a catalogue of that size is good for beyond taxonomy. A catalogue is a hypothesis library, and its value is realised only when someone searches it.
+The ocean's microbes are the least catalogued part of the biosphere, and most of them have never been cultured. Sequencing has replaced culturing for the discovery step, and the last decade has produced millions of partial genomes from seawater. The question is what a catalogue of that size is good for beyond taxonomy. A catalogue is a hypothesis library, and its value is realized only when someone searches it.
 
 Work in *Nature* on 4 September 2024 assembles a global set of marine microbial genomes and searches it for functions that industry and medicine already need. The authors build the catalogue from samples collected across ocean basins and from public archives, then annotate it with predicted proteins. Searching a catalogue is cheap once it exists, and that is the argument for building it. Annotation is the weak link, since a predicted function is a guess that the assay must test.
 

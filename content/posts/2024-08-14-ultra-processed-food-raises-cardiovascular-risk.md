@@ -3,10 +3,10 @@ slug: "ultra-processed-food-raises-cardiovascular-risk"
 title: "Ultra-processed food raises cardiovascular risk beyond its nutrients"
 date: "2024-08-14T09:20:00+08:00"
 categories: [economy]
-description: "A UK Biobank analysis in *The Lancet Regional Health – Europe* links ultra-processed food intake to cardiovascular disease, including plant-based products."
+description: "A UK Biobank analysis in *The Lancet Regional Health - Europe* links ultra-processed food intake to cardiovascular disease, including plant-based products."
 ---
 
-Ultra-processed food is defined by the degree of industrial processing rather than by its nutrient content, and the definition is what makes the category interesting. A product can be low in sugar and salt and still belong to it, because it is assembled from fractions and additives. Whether the category carries risk beyond its nutrients is the question that the epidemiology has been trying to answer. An analysis in *The Lancet Regional Health – Europe* in August 2024 answers it in a large British cohort. The category is a description of how a product was made, and that is why nutrient labelling cannot carry it.
+Ultra-processed food is defined by the degree of industrial processing rather than by its nutrient content, and the definition is what makes the category interesting. A product can be low in sugar and salt and still belong to it, because it is assembled from fractions and additives. Whether the category carries risk beyond its nutrients is the question that the epidemiology has been trying to answer. An analysis in *The Lancet Regional Health - Europe* in August 2024 answers it in a large British cohort. The category is a description of how a product was made, and that is why nutrient labelling cannot carry it.
 
 The authors use repeated dietary questionnaires in the UK Biobank and follow participants for cardiovascular events over more than a decade. Intake is expressed as a share of total energy from ultra-processed food, and the models adjust for smoking, deprivation, physical activity and the nutrient profile of the diet. Adjusting for nutrients is the key step, since it tests whether the category adds anything to what the nutrients already explain. Adjustment for nutrients is the test that the food industry has argued for, and the study passes it.
 

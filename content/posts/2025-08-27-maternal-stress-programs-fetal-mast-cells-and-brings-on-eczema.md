@@ -1,6 +1,6 @@
 ---
 slug: "maternal-stress-programs-fetal-mast-cells-and-brings-on-eczema"
-title: "Maternal stress programs fetal mast cells and brings on eczema"
+title: "Maternal stress programmes fetal mast cells and brings on eczema"
 date: "2025-08-27T13:15:00+08:00"
 categories: [science]
 description: "Stress during pregnancy raises amniotic corticosterone, which reprograms skin mast cells and sensory neurons in the fetus, so that harmless friction produces eczema after birth."

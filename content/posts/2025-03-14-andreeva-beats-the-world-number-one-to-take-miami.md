@@ -1,7 +1,7 @@
 ---
 slug: "andreeva-beats-the-world-number-one-to-take-miami"
 title: "Andreeva beats the world number one to take Miami at seventeen"
-date: 2025-03-14
+date: "2025-03-14T11:58:00+08:00"
 categories: [sport]
 description: "The Russian teenager beat Aryna Sabalenka in straight sets to win her second WTA 1000 title in three weeks."
 ---

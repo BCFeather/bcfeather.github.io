@@ -15,7 +15,7 @@ Plate is 50 per cent of capital cost, so 21 per cent on plate is 10.5 per cent o
 
 Contract timing decides who pays. A project that ordered plate before the duty pays the old price and one that tendered after pays the new one, so the same pipeline has two prices depending on a date. The date is what the industry calls the tariff line, and projects are now scheduled around it.
 
-Domestic capacity is the constraint the duty was meant to relieve. The mills that can supply the specification run at 88 per cent utilisation, and the remaining 12 per cent is the room a project needs for a delivery window. A duty that raises the price and not the capacity raises the price for good.
+Domestic capacity is the constraint the duty was meant to relieve. The mills that can supply the specification run at 88 per cent utilization, and the remaining 12 per cent is the room a project needs for a delivery window. A duty that raises the price and not the capacity raises the price for good.
 
 Smaller buyers feel it differently, since the order falls below the minimum a mill will roll. A utility needing 20,000 tonnes buys from a distributor at a premium that rose by 30 per cent, which is more than the duty. The tariff bites hardest on the buyer who cannot buy direct. What the numbers do not capture is the delay. A mill's order book runs 7 months and the pipeline's schedule is 18, and a project that slips a quarter adds financing cost above the duty.
 

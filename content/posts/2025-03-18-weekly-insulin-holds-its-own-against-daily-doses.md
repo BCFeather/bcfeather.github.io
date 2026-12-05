@@ -1,7 +1,7 @@
 ---
 slug: "weekly-insulin-holds-its-own-against-daily-doses"
 title: "Weekly insulin holds its own against daily doses in type 2 diabetes"
-date: 2025-03-18
+date: "2025-03-18T10:06:00+08:00"
 categories: [science]
 description: "A trial in people with type 2 diabetes found that one injection a week controlled blood sugar about as well as one a day, with more low readings in the weekly arm."
 ---

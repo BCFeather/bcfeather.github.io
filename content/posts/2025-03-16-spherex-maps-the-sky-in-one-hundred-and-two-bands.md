@@ -1,7 +1,7 @@
 ---
 slug: "spherex-maps-the-sky-in-one-hundred-and-two-bands"
 title: "SPHEREx maps the sky in one hundred and two colour bands"
-date: 2025-03-16
+date: "2025-03-16T17:32:00+08:00"
 categories: [science]
 description: "A NASA telescope launched in March will survey the whole sky six times in infrared colours chosen to trace water ice, dust and the history of galaxies."
 ---

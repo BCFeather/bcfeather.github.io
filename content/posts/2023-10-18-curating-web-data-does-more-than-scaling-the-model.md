@@ -14,7 +14,7 @@ The balance is the whole idea, and it is cheap to implement. Web data over-repre
 
 Applied to 400 million image-text pairs drawn from a web crawl, the recipe reached 70.8 per cent zero-shot accuracy on ImageNet with a base-size vision transformer, against 68.3 per cent for the data used to train CLIP. Scaling to a billion pairs, at the same training cost, gave 72.4 per cent, and a large backbone reached 80.5 per cent. The scaling result uses the same training budget, so the comparison is against data and not against compute.
 
-Isolation is what makes the comparison clean. The model and the training recipe are held fixed across arms, so the only variable is the data, which is exactly the variable the paper is about. A gain under those conditions is a gain from curation. Holding the recipe fixed also rules out a longer schedule or a better optimiser as the source.
+Isolation is what makes the comparison clean. The model and the training recipe are held fixed across arms, so the only variable is the data, which is exactly the variable the paper is about. A gain under those conditions is a gain from curation. Holding the recipe fixed also rules out a longer schedule or a better optimizer as the source.
 
 Caveats follow from the same design. ImageNet is one benchmark, and zero-shot accuracy on it is a narrow proxy for generality. The released material is the curation code and a distribution over metadata rather than the filtered pairs themselves, and the concept vocabulary comes from an English-language model. An English vocabulary also limits what the balance can cover in other languages.
 

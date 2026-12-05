@@ -1,7 +1,7 @@
 ---
 slug: "a-drone-spectrometer-traces-methane-to-a-well-pad"
 title: "A drone-mounted spectrometer traces methane to a well pad"
-date: 2025-03-26
+date: "2025-03-26T08:22:00+08:00"
 categories: [science]
 description: "A lightweight laser instrument flying a fixed pattern can attribute a plume to a single site, which is the measurement that a regulator needs and a satellite cannot deliver."
 ---

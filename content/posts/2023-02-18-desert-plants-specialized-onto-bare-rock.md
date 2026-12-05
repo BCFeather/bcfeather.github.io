@@ -1,5 +1,5 @@
 ---
-slug: "desert-plants-specialised-onto-bare-rock"
+slug: "desert-plants-specialized-onto-bare-rock"
 title: "Desert plants specialized onto bare rock"
 date: "2023-02-18T09:20:00+08:00"
 categories: [science]

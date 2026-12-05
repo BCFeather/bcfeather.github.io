@@ -1,5 +1,5 @@
 ---
-slug: "ireland-norway-and-spain-recognise-a-palestinian-state"
+slug: "ireland-norway-and-spain-recognize-a-palestinian-state"
 title: "Ireland, Norway and Spain recognize a Palestinian state"
 date: "2024-05-22T23:35:00+08:00"
 categories: [news]

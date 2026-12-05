@@ -8,7 +8,7 @@ description: "Zhao Yicheng set a men's speed-climbing world record of 4.58 secon
 
 Speed climbing is the most measurable event in the sport and the least forgiving of error. Two athletes climb an identical 15-metre wall on parallel lanes, a false start ends the run, and a slip ends it too, so a record is a statement about a single attempt rather than about a season. The wall is identical at every competition, so a record compares athletes rather than routes.
 
-At the sixth Asian Beach Games on 28 April, Zhao Yicheng climbed the wall in 4.58 seconds during qualification, which the organisers recorded as a men's world record for the event. In the evening final his opponent was judged to have left early, and Zhao took the gold without a second climb. Qualification runs count for records, which is why a mark can fall before a medal is decided.
+At the sixth Asian Beach Games on 28 April, Zhao Yicheng climbed the wall in 4.58 seconds during qualification, which the organizers recorded as a men's world record for the event. In the evening final his opponent was judged to have left early, and Zhao took the gold without a second climb. Qualification runs count for records, which is why a mark can fall before a medal is decided.
 
 The record is small in absolute terms and large in the currency of the sport. The previous mark was within a few hundredths of a second, and improvements now arrive in hundredths as the technique of the start, the rhythm of the first three moves and the precision of the touch at the top are refined rather than reinvented.
 

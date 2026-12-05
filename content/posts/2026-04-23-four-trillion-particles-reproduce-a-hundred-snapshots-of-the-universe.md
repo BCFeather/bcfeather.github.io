@@ -14,7 +14,7 @@ Resolution at that scale is what makes the output useful. A halo resolved into t
 
 The calculation ran on a domestic supercomputer, and the machine is part of the claim: a run of this size is a computing achievement as much as an astrophysical one, and the group presents it as infrastructure that survey teams can use for years. Dark matter and dark energy are the stated targets, but the immediate product is a test bed for the standard model.
 
-Baryon acoustic oscillations, the cluster mass function, halo shapes and the statistics of voids can each be measured in the synthetic sky and compared with the real one, and a discrepancy is easier to interpret when the mock catalogue comes from a single, well-characterised run. That is the practical value of a large simulation: it turns a comparison into a controlled one.
+Baryon acoustic oscillations, the cluster mass function, halo shapes and the statistics of voids can each be measured in the synthetic sky and compared with the real one, and a discrepancy is easier to interpret when the mock catalogue comes from a single, well-characterized run. That is the practical value of a large simulation: it turns a comparison into a controlled one.
 
 A simulation is not an observation, and the released snapshots inherit whatever the model assumes about dark matter, the amplitude of primordial fluctuations and the expansion history. The group describes the output as a digital guide to the sky rather than as a result about the universe, which is the honest framing while the survey data are still being collected.
 

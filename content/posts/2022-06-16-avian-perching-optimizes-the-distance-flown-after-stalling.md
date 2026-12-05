@@ -1,5 +1,5 @@
 ---
-slug: "avian-perching-optimises-the-distance-flown-after-stalling"
+slug: "avian-perching-optimizes-the-distance-flown-after-stalling"
 title: "Avian perching is optimized for safety, not for time"
 date: "2022-06-16T09:15:00+08:00"
 categories: [science]

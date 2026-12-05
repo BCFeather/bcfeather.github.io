@@ -1,16 +1,16 @@
 ---
 slug: long-term-warming-cuts-fish-biomass-by-up-to-20-percent-a-year-while-heatwaves-hand-176-percent-gains-to-cold-edge-stocks
-title: Long-term warming cuts fish biomass by up to 20 percent a year while heatwaves hand 176 percent gains to cold-edge stocks
+title: Long-term warming cuts fish biomass by up to 20 per cent a year while heatwaves hand 176 per cent gains to cold-edge stocks
 date: 2026-02-25T16:20:00+08:00
 categories: [science]
-description: Across 702,037 biomass estimates from 33,990 fish populations, chronic warming reduced biomass by as much as 19.8 percent annually, while short heatwaves cost warm-edge stocks 43.4 percent and gave cold-edge stocks gains of up to 176 percent, *Nature Ecology and Evolution* reports.
+description: Across 702,037 biomass estimates from 33,990 fish populations, chronic warming reduced biomass by as much as 19.8 per cent annually, while short heatwaves cost warm-edge stocks 43.4 per cent and gave cold-edge stocks gains of up to 176 per cent, *Nature Ecology and Evolution* reports.
 ---
 
 Marine fish stocks face three temperature pressures at once: a slow trend, year-to-year variability and discrete heatwaves. Studies usually estimate one of them, because separating the three requires a dataset long enough to hold all three signals. Without separation, a management plan cannot tell a transient gain from a durable loss. The three terms differ in timescale by orders of magnitude, and a dataset spanning three decades is the minimum needed to separate them. Survey programmes vary in gear and season, which is why the authors modelled change in biomass rather than absolute biomass.
 
-The authors assembled 702,037 estimates of biomass change covering 33,990 fish populations of 1,566 species between 1993 and 2021, in the major Northern Hemisphere basins. They modelled long-term warming, interannual temperature variability and marine heatwaves as separate terms. The paper appeared in Nature Ecology and Evolution on 25 February. A population is a stock in a defined area, so the same species enters the record many times.
+The authors assembled 702,037 estimates of biomass change covering 33,990 fish populations of 1,566 species between 1993 and 2021, in the major Northern Hemisphere basins. They modelled long-term warming, interannual temperature variability and marine heatwaves as separate terms. The paper appeared in *Nature Ecology and Evolution* on 25 February. A population is a stock in a defined area, so the same species enters the record many times.
 
-Chronic warming was associated with an annual biomass decline of up to 19.8 percent. On shorter timescales, warmer years and heatwaves produced losses of up to 43.4 percent in populations at the warm edge of a species' range. The same events produced increases of up to 176 percent at the cold edge. A 19.8 percent annual decline compounded over a decade would remove most of a stock, which is why the figure is quoted as a maximum.
+Chronic warming was associated with an annual biomass decline of up to 19.8 per cent. On shorter timescales, warmer years and heatwaves produced losses of up to 43.4 per cent in populations at the warm edge of a species' range. The same events produced increases of up to 176 per cent at the cold edge. A 19.8 per cent annual decline compounded over a decade would remove most of a stock, which is why the figure is quoted as a maximum.
 
 Asymmetry follows from thermal range: a population already near its upper thermal limit loses when the water warms, while a population near its lower limit gains. Separating the terms is what makes the edge effect visible, because a heatwave looks like noise in a trend estimate. The magnitude of the cold-edge gain is why the authors warn against reading a boom as a new equilibrium. A cold-edge gain is real at the time, and it invites effort that a declining trend will not support. A warm-edge loss is the same mechanism seen from the other end of the range.
 

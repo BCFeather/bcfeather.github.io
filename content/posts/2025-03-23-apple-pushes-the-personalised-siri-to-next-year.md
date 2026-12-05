@@ -1,7 +1,7 @@
 ---
 slug: "apple-pushes-the-personalised-siri-to-next-year"
 title: "Apple pushes the personalised Siri to next year"
-date: 2025-03-23
+date: "2025-03-23T12:31:00+08:00"
 categories: [technology]
 description: "A voice assistant that was announced with the new phones has been postponed, and the delay is the second admission that the feature is not ready."
 ---

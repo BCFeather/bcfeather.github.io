@@ -14,7 +14,7 @@ Initialization is the number that matters for a computer. Including single-atom 
 
 Holding the atoms in a metastable state of ytterbium is what makes the scheme compatible with a working register. Atoms already computing are not disturbed by the reloading, because the light used to move new atoms couples to a transition the metastable qubits do not use. Filling the array therefore does not scramble the circuit. Non-destructive imaging is what lets the system check that a site is occupied before a gate is scheduled there.
 
-Error correction is why this matters. A fault-tolerant processor has to replace atoms continuously while the logical qubits keep running, and a scheme that has to stop and re-optimise the whole array cannot do that. Continuous loading turns loss from a fatal event into a maintenance cost, which is the change a scalable architecture needs.
+Error correction is why this matters. A fault-tolerant processor has to replace atoms continuously while the logical qubits keep running, and a scheme that has to stop and re-optimize the whole array cannot do that. Continuous loading turns loss from a fatal event into a maintenance cost, which is the change a scalable architecture needs.
 
 The overhead is the open issue. Thirty qubits per second per site is enough for a circuit if gates are fast, and it is slow if a logical qubit needs many physical atoms. Where the crossover lands depends on the error rate of the gates, which is improving and is not yet at the threshold that fault tolerance requires. The number also depends on how many atoms a logical qubit needs, and published surface-code designs differ by an order of magnitude on that.
 

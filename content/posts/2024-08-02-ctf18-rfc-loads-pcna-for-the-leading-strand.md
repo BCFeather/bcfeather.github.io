@@ -6,7 +6,7 @@ categories: [science]
 description: "Structures of the Ctf18-RFC complex show how a dedicated loader places the PCNA clamp on the leading strand of a replication fork, according to *Science*."
 ---
 
-Replication treats the two strands differently in more than direction, and the difference has consequences for how a fork fails. The lagging strand is copied in fragments and needs its sliding clamp reloaded for each one, while the leading strand is copied continuously and, in the textbook account, keeps a single clamp from the moment the fork opens. That asymmetry has organised thinking about fork architecture for two decades. Which strand keeps its clamp, and for how long, is a question the field has been answering by inference.
+Replication treats the two strands differently in more than direction, and the difference has consequences for how a fork fails. The lagging strand is copied in fragments and needs its sliding clamp reloaded for each one, while the leading strand is copied continuously and, in the textbook account, keeps a single clamp from the moment the fork opens. That asymmetry has organized thinking about fork architecture for two decades. Which strand keeps its clamp, and for how long, is a question the field has been answering by inference.
 
 Structures described in *Science* on 2 August 2024 disturb the account. The authors solve the architecture of Ctf18-RFC, a variant clamp loader, bound to a primer-template junction and to the clamp itself, and the complex is built for the leading strand rather than for the lagging one, with a subunit arrangement that the canonical loader does not have. The subunit that distinguishes the variant loader contacts the polymerase, and that contact is what gives the complex its strand preference.
 

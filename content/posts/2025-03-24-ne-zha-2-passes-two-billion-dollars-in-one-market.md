@@ -1,7 +1,7 @@
 ---
 slug: "ne-zha-2-passes-two-billion-dollars-in-one-market"
 title: "Ne Zha 2 passes two billion dollars in one market"
-date: 2025-03-24
+date: "2025-03-24T15:48:00+08:00"
 categories: [culture]
 description: "An animated sequel became the first film to take more than two billion dollars at the box office inside a single country."
 ---

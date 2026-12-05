@@ -1,9 +1,9 @@
 ---
 slug: "paris-puts-on-a-fast-meet-and-a-few-arguments"
-title: "Paris yields 34 records and a 1500 metres world record for Johannes Liebmann"
+title: "Paris yields 34 records and a 1,500 metres world record for Johannes Liebmann"
 date: "2026-08-25T08:40:00+08:00"
 categories: [sport]
-description: "The European Aquatics Championships returned to Paris with 34 international records, a world record in the 1500 metres from Johannes Liebmann and a 50 backstroke mark from Sara Curtis, against a backdrop of absent events and thin fields."
+description: "The European Aquatics Championships returned to Paris with 34 international records, a world record in the 1,500 metres from Johannes Liebmann and a 50 backstroke mark from Sara Curtis, against a backdrop of absent events and thin fields."
 ---
 
 Two years after the Olympics, the European Aquatics Championships came back to the same pool in Paris, and the seven-day meet produced 34 international records. A fast pool and a fast generation are part of the explanation, and so is a calendar that left some events without their usual entrants. Both facts belong in the assessment of what the week meant.

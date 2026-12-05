@@ -1,5 +1,5 @@
 ---
-slug: "ECB-raises-rates-to-3-5-per-cent-and-says-the-job-is-not-done"
+slug: "ecb-raises-rates-to-3-5-per-cent-and-says-the-job-is-not-done"
 title: "ECB raises rates to 3.5 per cent and says the job is not done"
 date: "2023-06-15T09:20:00+08:00"
 categories: [economy]

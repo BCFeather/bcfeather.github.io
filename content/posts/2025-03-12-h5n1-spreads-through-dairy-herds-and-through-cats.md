@@ -1,7 +1,7 @@
 ---
 slug: "h5n1-spreads-through-dairy-herds-and-through-cats"
 title: "H5N1 spreads through dairy herds and into the cats that drink the milk"
-date: 2025-03-12
+date: "2025-03-12T18:24:00+08:00"
 categories: [science]
 description: "Virologists tracking the American outbreak found the virus moving between farms on equipment and personnel, and found it killing cats fed raw milk."
 ---

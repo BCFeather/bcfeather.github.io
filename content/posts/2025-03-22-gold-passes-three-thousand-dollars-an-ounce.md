@@ -1,7 +1,7 @@
 ---
 slug: "gold-passes-three-thousand-dollars-an-ounce"
 title: "Gold passes 3,000 dollars an ounce for the first time"
-date: 2025-03-22
+date: "2025-03-22T09:14:00+08:00"
 categories: [economy]
 description: "The metal crossed a level that had stood as a round number for a decade, and the move came with central banks buying and a dollar that was softening."
 ---

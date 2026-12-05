@@ -1,7 +1,7 @@
 ---
 slug: "mickey-17-opens-well-below-its-budget"
 title: "Mickey 17 opens well below its budget"
-date: 2025-03-28
+date: "2025-03-28T14:56:00+08:00"
 categories: [culture]
 description: "A science-fiction film with a large budget and a well-known director arrived to a soft opening, and the gap is a lesson about what a theatrical release now costs."
 ---

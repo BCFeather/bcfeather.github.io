@@ -1,7 +1,7 @@
 ---
 slug: "measles-returns-to-a-county-that-had-forgotten-it"
 title: "Measles returns to a county that had forgotten it"
-date: 2025-03-13
+date: "2025-03-13T08:41:00+08:00"
 categories: [news]
 description: "An outbreak that began in a Mennonite community in west Texas grew past three hundred cases and produced the first American measles death in a decade."
 ---

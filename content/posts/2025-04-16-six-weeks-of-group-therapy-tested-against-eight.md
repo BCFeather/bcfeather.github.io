@@ -3,7 +3,7 @@ slug: "six-weeks-of-group-therapy-tested-against-eight"
 title: "Six weeks of group interpersonal therapy matches eight for depression"
 date: "2025-04-16T09:15:00+08:00"
 categories: [science]
-description: "A shorter course of interpersonal psychotherapy matched a longer one in a randomised comparison reported in *JAMA Network Open*, with the follow-up doing most of the arguing."
+description: "A shorter course of interpersonal psychotherapy matched a longer one in a randomized comparison reported in *JAMA Network Open*, with the follow-up doing most of the arguing."
 ---
 
 Depression treatment is limited by supply as much as by pharmacology. A course of psychotherapy takes weeks of a trained clinician's time, and the time is the scarce resource in every service that delivers it. Shortening a course without losing effect is therefore a way of treating more people with the same staff. Waiting lists are the usual form in which that scarcity appears, and a shorter course shortens them. Shortening is also the intervention that a service can adopt without new staff or new money. The risk is that a shortened course produces a smaller effect and the saving is paid for by the patients.

@@ -1,7 +1,7 @@
 ---
 slug: "a-commercial-lander-that-tips-over-still-delivers"
 title: "A second commercial lander tips over on the Moon and still returns data"
-date: 2025-03-10
+date: "2025-03-10T12:50:00+08:00"
 categories: [technology]
 description: "Intuitive Machines put its second lunar spacecraft down near the south pole, where it fell onto its side and kept transmitting from a tilted deck."
 ---

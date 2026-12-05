@@ -1,7 +1,7 @@
 ---
 slug: "a-sodium-ion-cell-passes-one-thousand-cycles"
 title: "A sodium-ion cell passes one thousand cycles at four fifths of its capacity"
-date: 2025-03-27
+date: "2025-03-27T11:39:00+08:00"
 categories: [technology]
 description: "A supplier reported a prismatic cell that holds most of its capacity after a thousand charges, which moves the chemistry towards the applications that a lithium cell cannot serve on cost."
 ---
