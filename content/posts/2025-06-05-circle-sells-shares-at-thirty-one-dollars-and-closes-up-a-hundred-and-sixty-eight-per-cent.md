@@ -10,7 +10,7 @@ A stablecoin issuer is a company whose product is a promise that one dollar is w
 
 Business model is simple and unusual. Circle earns interest on the reserves that back USDC, which are held in money market funds and in short Treasury bills, and it passes some of that income to the partners that distribute the token, Coinbase chief among them. A company whose revenue is a share of the federal funds rate is a company that makes more money when rates are high.
 
-Supply of the token is the growth metric. USDC in circulation had grown to more than 60 billion dollars by the spring, and each dollar of circulation produces interest income, which means the revenue line moves with adoption rather than with a price. A stablecoin is a utility with a balance sheet, and the balance sheet is the product.
+Supply of the token is the growth metric. USDC in circulation had grown to more than 60 billion dollars by the spring, and each dollar of circulation produces interest income, which means the revenue line moves with adoption rather than with a price. A stablecoin is a utility, and the reserves behind it are the product.
 
 Regulation is the reason the deal could be priced at all. The GENIUS Act, which the Senate had advanced in May, would create a federal framework for dollar-backed tokens with reserve, disclosure and audit requirements, and a company that has been lobbying for those rules for years is a company that benefits from being the compliant one. A rule that raises the cost of entry raises the value of the incumbent.
 
