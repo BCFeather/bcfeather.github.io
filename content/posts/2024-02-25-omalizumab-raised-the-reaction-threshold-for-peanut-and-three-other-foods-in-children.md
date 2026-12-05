@@ -10,7 +10,7 @@ Oral immunotherapy is approved for peanut allergy and requires months of dosing 
 
 Screening covered people aged 1 to 55 who were allergic to peanut and to at least two of six other foods: cashew, milk, egg, walnut, wheat and hazelnut. Inclusion required a reaction to 100 mg or less of peanut protein and to 300 mg or less of the two other foods in a qualifying challenge. The qualifying challenge establishes that each participant reacted at a low dose, which is what makes a threshold gain meaningful.
 
-Participants were randomly assigned in a 2:1 ratio to omalizumab or placebo, dosed by weight and IgE level and given subcutaneously every two to four weeks for 16 to 20 weeks, after which the food challenges were repeated. Of 462 people screened, 180 were randomised, and the analysis population was the 177 children and adolescents aged 1 to 17. Weight-based dosing reflects how IgE levels and body mass set the amount of antibody needed to suppress the pathway.
+Participants were randomly assigned in a 2:1 ratio to omalizumab or placebo, dosed by weight and IgE level and given subcutaneously every two to four weeks for 16 to 20 weeks, after which the food challenges were repeated. Of 462 people screened, 180 were randomized, and the analysis population was the 177 children and adolescents aged 1 to 17. Weight-based dosing reflects how IgE levels and body mass set the amount of antibody needed to suppress the pathway.
 
 Ingestion of at least 600 mg of peanut protein in a single dose without dose-limiting symptoms. That threshold was met by 79 of 118 omalizumab recipients, or 67 per cent, against 4 of 59 on placebo, or 7 per cent. The contrast between 67 and 7 per cent is large enough that the trial's size was sufficient to detect it.
 

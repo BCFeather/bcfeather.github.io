@@ -5,7 +5,7 @@ date: "2024-05-30T13:30:00+08:00"
 categories: [science]
 description: "Epitope-scaffold nanoparticles targeting precursors of the broadly neutralising HIV antibody 10E8 induced precursor responses in mice and rhesus macaques, the group reports in *Nature Immunology*."
 ---
-A central barrier to an HIV vaccine that induces broadly neutralising antibodies is designing priming immunogens that activate the rare precursor B cells capable of maturing into such antibodies. A study in *Nature Immunology* on 30 May 2024 targets the gp41 epitope recognised by the broadly neutralising antibody 10E8.
+A central barrier to an HIV vaccine that induces broadly neutralising antibodies is designing priming immunogens that activate the rare precursor B cells capable of maturing into such antibodies. A study in *Nature Immunology* on 30 May 2024 targets the gp41 epitope recognized by the broadly neutralising antibody 10E8.
 
 The 10E8 epitope is recessed within gp41, and the antibody requires an unusually long heavy-chain complementarity-determining region 3 with a specific binding motif, which makes ordinary envelope trimers poor priming immunogens. The authors therefore developed germline-targeting epitope scaffolds with affinity for 10E8-class precursors and engineered nanoparticles for multivalent display.
 
