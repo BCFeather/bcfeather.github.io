@@ -1,12 +1,12 @@
 ---
 slug: "perovskite-nanocrystals-print-into-2550-pixel-full-colour"
-title: "Perovskite nanocrystals print into 2550-pixel full colour"
+title: "Perovskite nanocrystals print into 2,550-pixel full colour"
 date: "2022-10-26T12:00:00+08:00"
 categories: [science]
-description: "Double-layer transfer printing yields red, green and blue perovskite nanocrystal pixels at 2550 pixels per inch on a stretchable substrate, with external quantum efficiencies of 15.3, 14.8 and 2.5 per cent."
+description: "Double-layer transfer printing yields red, green and blue perovskite nanocrystal pixels at 2,550 pixels per inch on a stretchable substrate, with external quantum efficiencies of 15.3, 14.8 and 2.5 per cent."
 ---
 
-A display needs three colours in small pixels and a substrate that can bend. A perovskite nanocrystal emits a pure colour and it is fragile when it is transferred. The authors print the nanocrystals in a double-layer process that keeps the film from cracking. The pattern reaches 2550 pixels per inch for full colour. A monochrome pattern reaches 33,000 line pairs per inch. A pixel that is a few micrometres across is invisible at reading distance, and the density is what a near-eye display needs.
+A display needs three colours in small pixels and a substrate that can bend. A perovskite nanocrystal emits a pure colour and it is fragile when it is transferred. The authors print the nanocrystals in a double-layer process that keeps the film from cracking. The pattern reaches 2,550 pixels per inch for full colour. A monochrome pattern reaches 33,000 line pairs per inch. A pixel that is a few micrometres across is invisible at reading distance, and the density is what a near-eye display needs.
 
 Transfer printing is the method, and a stamp picks up a film and places it on a device. A film that cracks during the lift loses its emission. The authors add a second layer that carries the mechanical load. The load path is what prevents the crack. The double layer is the innovation. A stamp that is soft distributes the force evenly, and the authors choose a polymer for it.
 
