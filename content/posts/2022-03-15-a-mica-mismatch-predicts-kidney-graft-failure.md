@@ -6,7 +6,7 @@ categories: [science]
 description: "In 1,356 kidney transplants, mismatches at MICA were associated with a hazard ratio of 2.12 for graft loss, and anti-MICA antibodies raised the risk of antibody-mediated rejection by nearly fourfold."
 ---
 
-Kidney allocation matches donor and recipient at the human leukocyte antigen loci, and a proportion of grafts still fail for reasons that the matching scheme cannot explain. Antibody-mediated rejection in a patient with no donor-specific HLA antibodies is the clearest of those unexplained failures, and it points to a histocompatibility locus that the standard panel does not cover. Matching at HLA reduces rejection and does not eliminate it, and the residual failures have been attributed to non-adherence, to ischaemic injury and to loci that the panel does not type.
+Kidney allocation matches donor and recipient at the human leucocyte antigen loci, and a proportion of grafts still fail for reasons that the matching scheme cannot explain. Antibody-mediated rejection in a patient with no donor-specific HLA antibodies is the clearest of those unexplained failures, and it points to a histocompatibility locus that the standard panel does not cover. Matching at HLA reduces rejection and does not eliminate it, and the residual failures have been attributed to non-adherence, to ischaemic injury and to loci that the panel does not type.
 
 MICA is a major histocompatibility complex class I gene that is highly polymorphic, expressed on epithelial and endothelial cells, and not included in routine matching. A French multicentre cohort of 1,356 transplants tested whether mismatches and antibodies at this locus carry the risk that the immunology predicts. The study appeared in *Nature Medicine*, 14 March 2022.
 

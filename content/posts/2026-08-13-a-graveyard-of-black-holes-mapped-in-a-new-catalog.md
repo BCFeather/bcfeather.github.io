@@ -1,6 +1,6 @@
 ---
 slug: "a-graveyard-of-black-holes-mapped-in-a-new-catalog"
-title: "A graveyard of black holes, mapped in a new catalog"
+title: "A graveyard of black holes, mapped in a new catalogue"
 date: "2026-08-13T20:47:00+08:00"
 categories: [science]
 description: "On 26 August 2025 the LIGO-Virgo-KAGRA network released GWTC-4.0, adding 128 new gravitational-wave candidates from the first part of its fourth observing run. What the expanded stellar graveyard reveals about the black holes the universe is actually making."

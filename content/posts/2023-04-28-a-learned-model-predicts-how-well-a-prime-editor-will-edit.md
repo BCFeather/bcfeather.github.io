@@ -12,7 +12,7 @@ The training set contained 338,996 pegRNA pairs and 3,979 engineered pegRNAs, an
 
 DeepPrime covers eight prime editing systems, seven cell types and edits of up to three base pairs. Coverage matters because a model trained on one editor does not transfer to a variant with a different reverse transcriptase. The same argument applies to cell type, where chromatin and repair machinery both differ. Features include the composition of the extension, the melting temperature of the spacer and the local chromatin signal.
 
-The model beat earlier predictors on held out data, and a held out comparison is the only test that distinguishes learning from memorisation. Gains were largest at sites where the earlier models failed, which is where a predictor has value. Improvements at easy sites would change little in practice. The model predicts a continuous score, so a user can rank candidates instead of choosing between pass and fail.
+The model beat earlier predictors on held out data, and a held out comparison is the only test that distinguishes learning from memorization. Gains were largest at sites where the earlier models failed, which is where a predictor has value. Improvements at easy sites would change little in practice. The model predicts a continuous score, so a user can rank candidates instead of choosing between pass and fail.
 
 Sequence features enter the model through a convolutional encoder, and the encoder learns which motifs near the edit site matter. A learned representation replaces the hand built rules that earlier tools relied on. Hand built rules struggle once the number of relevant features grows. Training data came from published screens and from new libraries built for the study, and combining sources widened the range of sites.
 

@@ -16,6 +16,6 @@ A constitutively active inhibitor cannot be switched off, which is a permanent d
 
 Heart failure is a syndrome with several causes, and a therapy that works on contractility may help one and harm another. The trial reports the ejection fraction and the clinical events apart, and a patient with an ejection fraction below thirty per cent has little reserve. A trial in a disease with a five-year mortality above half needs a large effect to be visible, and a phase 1 cannot see one.
 
-The sample is small and the follow-up is short, and a phase 1 in a population with a high event rate can look encouraging by chance. The next trial will need a randomised design and a functional endpoint, and what this one establishes is that the vector can be given and the target engaged. The programme will need a biomarker of target engagement, and the paper proposes one.
+The sample is small and the follow-up is short, and a phase 1 in a population with a high event rate can look encouraging by chance. The next trial will need a randomized design and a functional endpoint, and what this one establishes is that the vector can be given and the target engaged. The programme will need a biomarker of target engagement, and the paper proposes one.
 
 A phosphatase is a brake, and an inhibitor of a brake is an accelerator, which is why the safety question is about arrhythmia rather than about immunity. AAV vectors persist, and a second dose is difficult because the immune system has seen the capsid.

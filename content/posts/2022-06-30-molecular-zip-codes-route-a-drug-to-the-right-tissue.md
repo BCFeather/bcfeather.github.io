@@ -8,7 +8,7 @@ description: "A review argues that the adhesion molecules that direct a cell to 
 
 A drug that reaches the wrong tissue produces a side effect and no benefit. The problem is as old as chemotherapy and it has been attacked with antibodies and with nanoparticles. A nanoparticle can carry a payload and it still needs an address. The address is a molecule on the surface of the target cell. A side effect that comes from the wrong tissue is a side effect that a better address would remove, and the removal is the promise of the field.
 
-Authors review the adhesion system that directs a cell to a tissue. Integrins and cadherins and selectins bind partners on the endothelium and they allow a cell to slow down and to exit. The system is a postal service that evolution built. The review argues that a drug can borrow it. A system that a leukocyte uses is a system that a particle can borrow, and the borrowing is the thesis of the review.
+Authors review the adhesion system that directs a cell to a tissue. Integrins and cadherins and selectins bind partners on the endothelium and they allow a cell to slow down and to exit. The system is a postal service that evolution built. The review argues that a drug can borrow it. A system that a leucocyte uses is a system that a particle can borrow, and the borrowing is the thesis of the review.
 
 Anatomically the address has, the address has two parts. A molecule that slows the carrier in the capillary and a molecule that triggers the exit, and both are needed. A carrier with only the first part circulates and never leaves. The review makes the two-part requirement explicit. A slow step in the capillary and a trigger at the wall are the two parts, and a carrier needs both to leave the blood.
 

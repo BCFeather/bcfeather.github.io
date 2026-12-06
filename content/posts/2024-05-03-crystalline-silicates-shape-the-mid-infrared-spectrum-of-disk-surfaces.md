@@ -14,7 +14,7 @@ The spatial distribution comes from DISKLAB, and the spectrum comes from MCMax. 
 
 Feature strengths respond to the assumed distribution. Varying the vertical and radial profiles changes the contrast between the crystalline bands and the amorphous continuum, so a spectrum is a probe of where the crystals are and not only of how many there are, and a profile that concentrates them near the surface brightens the bands against the continuum. Vertical mixing is what makes the surface spectrum report on the midplane instead of on a thin skin.
 
-Modeled spectra agree with observations qualitatively, and one discrepancy is instructive. The modeled 10 micrometre feature is far too strongly dominated by crystalline dust, and only models with reduced crystallinity and a depletion of small crystals in the inner disk match the data, which differ from the standard assumption by a factor of two in the feature-to-continuum ratio.
+Modelled spectra agree with observations qualitatively, and one discrepancy is instructive. The modelled 10 micrometre feature is far too strongly dominated by crystalline dust, and only models with reduced crystallinity and a depletion of small crystals in the inner disk match the data, which differ from the standard assumption by a factor of two in the feature-to-continuum ratio.
 
 The lesson is about what the observations mean. Mid-infrared light from the surface traces the radial distribution of small dust in the midplane, the inner disk dominates the shorter wavelengths and the outer disk the longer ones, and amorphization in the outer disk and sublimation near the star remove crystals, so a census is computed only after those losses are accounted for.
 

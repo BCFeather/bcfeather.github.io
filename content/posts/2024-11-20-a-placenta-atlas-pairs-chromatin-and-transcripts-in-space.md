@@ -3,7 +3,7 @@ slug: "a-placenta-atlas-pairs-chromatin-and-transcripts-in-space"
 title: "A placenta atlas pairs chromatin and transcripts in space"
 date: "2024-11-20T15:00:00+08:00"
 categories: [science]
-description: "A spatially resolved multimodal census of the first trimester human placenta paired single-nucleus chromatin accessibility with RNA sequencing and mapped both in tissue, revealing regulatory programs that resemble those of a tumour."
+description: "A spatially resolved multimodal census of the first trimester human placenta paired single-nucleus chromatin accessibility with RNA sequencing and mapped both in tissue, revealing regulatory programmes that resemble those of a tumour."
 ---
 
 The placenta invades the uterine wall and remodels blood vessels, and the programme resembles a tumour in its aggression. An atlas in *Nature Medicine* maps the regulation behind it. Trophoblast cells are the outer layer of the blastocyst, and they are the cells that contact maternal tissue. A first trimester atlas is a baseline, and a baseline is what a later comparison needs. Invasion of the spiral arteries converts them into low-resistance vessels, and the conversion is what supplies the fetus. The comparison to a tumour is not a metaphor, since both tissues invade and both remodel vasculature. A paired measurement of two layers of regulation is the closest a tissue atlas gets to a causal claim about control.

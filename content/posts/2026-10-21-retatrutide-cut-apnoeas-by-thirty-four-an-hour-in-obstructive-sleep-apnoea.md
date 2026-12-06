@@ -10,7 +10,7 @@ Obstructive sleep apnoea is treated with a machine that keeps the airway open, a
 
 Retatrutide activates the receptors for glucose-dependent insulinotropic polypeptide, glucagon-like peptide 1 and glucagon, and the glucagon arm is what distinguishes it from the dual agonists already approved for weight loss. Glucagon raises energy expenditure as well as reducing intake, and the hope is that the extra arm buys more weight loss at the same dose, though it also brings nausea and a rise in heart rate. The trade is central to the class: efficacy that depends on how much drug a patient will tolerate.
 
-The two trials were nested within larger basket programmes and randomised participants with an apnoea-hypopnoea index of at least 15 and a body-mass index of at least 27 to 4, 9 or 12 mg of retatrutide or placebo for 80 weeks. One enrolled people without diabetes, with 243 participants, and the other enrolled people with type 2 diabetes, with 448.
+The two trials were nested within larger basket programmes and randomized participants with an apnoea-hypopnoea index of at least 15 and a body-mass index of at least 27 to 4, 9 or 12 mg of retatrutide or placebo for 80 weeks. One enrolled people without diabetes, with 243 participants, and the other enrolled people with type 2 diabetes, with 448.
 
 Baseline severity was high: mean indices of 58.6 and 55.9 events an hour, and mean body weights of 119.6 and 115.9 kg. At 80 weeks the index fell by 22.9 events an hour at 4 mg, 34.3 at 9 mg and 31.7 at 12 mg in the trial without diabetes, against 9.9 with placebo, differences of 13.0, 24.4 and 21.9 events an hour. The 12 mg dose did no better than 9 mg, which is the shape a dose-response curve takes when the mechanism is saturating.
 

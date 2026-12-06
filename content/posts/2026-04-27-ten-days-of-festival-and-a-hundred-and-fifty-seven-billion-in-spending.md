@@ -10,7 +10,7 @@ A film festival is judged by its programme and by its takings, and the two audie
 
 Those numbers describe a festival that is large by attendance and small by revenue, which is the normal shape for an event whose purpose is to show films that will never have a wide release. The parallel market and the forums are where the industry does its business, and the public screenings are where the city meets the films.
 
-The figure the organizers put beside the tickets is the one that reads as economic policy: more than 15.7 billion yuan of spending in the business, tourism and retail districts the festival touched, spread across more than fifty commercial areas. A festival that draws visitors into shops is a festival that a city can justify subsidising. A district that gains footfall for ten days gains it at the cost of road closures and security, and the net figure is rarely published.
+The figure the organizers put beside the tickets is the one that reads as economic policy: more than 15.7 billion yuan of spending in the business, tourism and retail districts the festival touched, spread across more than fifty commercial areas. A festival that draws visitors into shops is a festival that a city can justify subsidizing. A district that gains footfall for ten days gains it at the cost of road closures and security, and the net figure is rarely published.
 
 The subsidy is explicit. Vouchers worth 5 million yuan were issued for spring cinema-going and were used across more than 80,000 admissions, which is a direct transfer from the municipal budget to the box office. Whether a voucher creates a habit or merely discounts a purchase is a question the following months will answer.
 

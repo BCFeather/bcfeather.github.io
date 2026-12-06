@@ -1,6 +1,6 @@
 ---
 slug: "dormant-retroviruses-awaken-ageing-cells-senescence"
-title: "Dormant retroviruses awaken in ageing cells and spread senescence to neighbors"
+title: "Dormant retroviruses awaken in ageing cells and spread senescence to neighbours"
 date: "2023-01-06T14:10:00+08:00"
 categories: [science]
 description: "The youngest human endogenous retrovirus HERVK is unlocked in senescent cells, produces virus-like particles that transmit senescence to young cells, and is active in aged primates and mice in *Cell*."

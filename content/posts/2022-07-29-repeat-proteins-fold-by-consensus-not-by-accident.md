@@ -12,7 +12,7 @@ The authors assemble a library of variants in which the repeats are mutated in a
 
 Deviations that sit at the interfaces between modules are tolerated, and deviations that sit in the core are not. The pattern is what a simple model predicts, and the authors quantify how much destabilization each class causes. The quantification is the contribution, since the qualitative rule was known. A deviation that is buried costs more than a deviation that is exposed, and the measurements confirm the ordering of the two classes.
 
-Folding kinetics turn out to depend on where the deviations are placed along the chain, because a module that folds early can seed the ones next to it. The authors show this by moving a destabilising mutation from one end to the other and watching the rate change. A route that starts in the middle is faster than one that starts at an end.
+Folding kinetics turn out to depend on where the deviations are placed along the chain, because a module that folds early can seed the ones next to it. The authors show this by moving a destabilizing mutation from one end to the other and watching the rate change. A route that starts in the middle is faster than one that starts at an end.
 
 Natural repeat proteins show the same pattern, and the authors compare their designed set with a family of naturally occurring ones. The natural sequences are less consensus-like than the designs and they are also less stable, which fits the idea that function constrains stability. A protein that has to change shape cannot be maximally rigid. A protein that must open and close cannot afford the stability of a consensus scaffold, and the natural sequences sit where the trade-off allows them to.
 

@@ -12,7 +12,7 @@ A tariff that is passed through to consumers is a tax on the buyer and a cost fo
 
 Markets read the meeting as a cut delayed and not a cut cancelled. Futures pricing moved a little, the ten-year yield fell, and equities rose, which is the response of a market that expects weaker growth and slower tightening rather than a recession. A mortgage rate that falls is the channel through which a household meets a policy. A refinancing at a lower rate is a stimulus that no vote in the committee produces.
 
-Committee members who spoke afterwards described the balance differently. One emphasised the risk that inflation stays above target for a third year, and another emphasised the risk that hiring stops before prices do. A committee with both views in it is a committee that will move slowly. A member who speaks after the meeting is a member who is signalling a preference. A committee with two readings of the same data moves at the pace of the slower one.
+Committee members who spoke afterwards described the balance differently. One emphasized the risk that inflation stays above target for a third year, and another emphasized the risk that hiring stops before prices do. A committee with both views in it is a committee that will move slowly. A member who speaks after the meeting is a member who is signalling a preference. A committee with two readings of the same data moves at the pace of the slower one.
 
 dollar and the mortgage rate are the channels that reach a household. A mortgage rate that follows the ten-year yield fell within a week, and a refinancing that becomes possible at a lower rate is the transmission that a policy statement does not mention.
 

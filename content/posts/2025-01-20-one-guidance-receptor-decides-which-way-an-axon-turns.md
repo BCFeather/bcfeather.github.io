@@ -14,7 +14,7 @@ Quantitative imaging puts the number of receptors at the tip at 200 per square m
 
 The mechanism downstream is the local depletion of a GTPase that the receptor activates. Activation consumes the GTPase within 2 micrometres of the membrane, and the depletion stops the actin assembly there, so the tip retracts on one side and extends on the other. The retraction is what a turn looks like at the scale of a micrometre.
 
-Turning is not the same as stopping, and the paper separates the two with a mutant that binds the kinase and cannot be internalised. The mutant turns and does not stop, which shows that the two outcomes are set by different parts of the tail and by different durations of the same binding.
+Turning is not the same as stopping, and the paper separates the two with a mutant that binds the kinase and cannot be internalized. The mutant turns and does not stop, which shows that the two outcomes are set by different parts of the tail and by different durations of the same binding.
 
 The finding that changes the picture is the role of the cell's own geometry. A tip on a curved surface turns more readily than a tip on a flat one, because the receptors on a curved membrane are already clustered, and the clustering is half of the gradient that a signal would otherwise have to supply. A tip on a flat surface needs twice the ligand concentration that a tip on a curved one needs, which is a result that the geometry of a pipette explains.
 

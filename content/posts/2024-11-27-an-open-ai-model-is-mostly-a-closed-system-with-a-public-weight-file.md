@@ -18,4 +18,4 @@ Compute is the input with the steepest concentration, and a resource that few ca
 
 Data curation and annotation are labour, and labour is invisible in a discussion of licences. Concentration in compute is a fact about capital, and capital is the input that a public licence cannot distribute.
 
-Both sides of the policy debate describe openness as a property with a single valence, and the analysis shows that it is a bundle of properties with different effects. Openness in software meant anyone could run and modify a program, and a model is cheap to run and expensive to build.
+Both sides of the policy debate describe openness as a property with a single valence, and the analysis shows that it is a bundle of properties with different effects. Openness in software meant anyone could run and modify a programme, and a model is cheap to run and expensive to build.

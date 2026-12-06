@@ -3,12 +3,12 @@ slug: "aflibercept-first-and-bevacizumab-first-converge"
 title: "Aflibercept first and bevacizumab first converge"
 date: "2022-07-14T09:25:00+08:00"
 categories: [science]
-description: "In 312 eyes with diabetic macular edema, two years of aflibercept monotherapy gained 15.0 letters against 14.0 for a bevacizumab-first strategy that switched 70 per cent of eyes to aflibercept, with more serious adverse events on monotherapy."
+description: "In 312 eyes with diabetic macular oedema, two years of aflibercept monotherapy gained 15.0 letters against 14.0 for a bevacizumab-first strategy that switched 70 per cent of eyes to aflibercept, with more serious adverse events on monotherapy."
 ---
 
-Diabetic macular edema is treated with an injection into the eye, and the two drugs that ophthalmologists use differ by a factor of thirty in price. The trial that compared them with a treat-and-switch protocol is a study of cost as much as of efficacy. A factor of thirty in price is the reason the trial exists, and the trial is a comparison of strategies and not of molecules.
+Diabetic macular oedema is treated with an injection into the eye, and the two drugs that ophthalmologists use differ by a factor of thirty in price. The trial that compared them with a treat-and-switch protocol is a study of cost as much as of efficacy. A factor of thirty in price is the reason the trial exists, and the trial is a comparison of strategies and not of molecules.
 
-Randomization covered 312 eyes of 270 adults with centre-involving edema and a visual acuity letter score of 24 to 69 to aflibercept at 2.0 milligrams or bevacizumab at 1.25 milligrams, with a switch to aflibercept from 12 weeks if protocol criteria were met. The paper appeared in *The New England Journal of Medicine*, 14 July 2022. A treat-and-switch protocol is what a clinic actually does, because a patient who does not respond to the cheaper drug is escalated rather than switched at random.
+Randomization covered 312 eyes of 270 adults with centre-involving oedema and a visual acuity letter score of 24 to 69 to aflibercept at 2.0 milligrams or bevacizumab at 1.25 milligrams, with a switch to aflibercept from 12 weeks if protocol criteria were met. The paper appeared in *The New England Journal of Medicine*, 14 July 2022. A treat-and-switch protocol is what a clinic actually does, because a patient who does not respond to the cheaper drug is escalated rather than switched at random.
 
 Over two years the bevacizumab-first group gained 14.0 letters and the aflibercept monotherapy group gained 15.0, an adjusted difference of 0.8 letters with an interval from minus 0.9 to 2.5. Seventy per cent of the bevacizumab-first eyes were switched. A difference of one letter is below the threshold that a patient can perceive, and the interval excludes a difference that would matter clinically.
 

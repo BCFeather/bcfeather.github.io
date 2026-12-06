@@ -6,7 +6,7 @@ categories: [science]
 description: "A comparison of mask mandates across regions finds a measurable reduction in transmission, with the size of the effect depending on how quickly a mandate was introduced."
 ---
 
-A mask reduces the droplets that a person emits, and the physics is not in dispute. Whether a population that wears masks transmits less is a separate question, and the separate question has been hard to answer. Randomised trials are few, and the observational data are confounded by everything else that changed at the same time. A study that cannot randomise has to find a comparison that mimics randomisation, and matching is the closest approximation available.
+A mask reduces the droplets that a person emits, and the physics is not in dispute. Whether a population that wears masks transmits less is a separate question, and the separate question has been hard to answer. Randomized trials are few, and the observational data are confounded by everything else that changed at the same time. A study that cannot randomize has to find a comparison that mimics randomization, and matching is the closest approximation available.
 
 Authors compared regions that introduced a mandate with regions that did not, and they matched the regions on a set of covariates. The comparison uses the timing of the mandate as the intervention and the growth rate of cases as the outcome. A matched design reduces the confounding without eliminating it, and the authors say so. A growth rate is a better outcome than a count, because a count depends on how many tests a region ran in a week.
 

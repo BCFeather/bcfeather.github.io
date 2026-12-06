@@ -8,7 +8,7 @@ description: "After a median follow-up of 90.1 months in PALOMA-2, palbociclib p
 
 Adding a CDK4/6 inhibitor to an aromatase inhibitor doubled progression-free survival in advanced breast cancer, and the question that followed was whether that translated into longer life. PALOMA-2 has now reported its overall survival analysis in the *Journal of Clinical Oncology* on 22 January, and the answer is that survival did not move.
 
-The trial randomized 666 postmenopausal women with estrogen receptor-positive, HER2-negative advanced breast cancer and no prior systemic therapy for advanced disease in a 2:1 ratio to palbociclib plus letrozole or to placebo plus letrozole.
+The trial randomized 666 postmenopausal women with oestrogen receptor-positive, HER2-negative advanced breast cancer and no prior systemic therapy for advanced disease in a 2:1 ratio to palbociclib plus letrozole or to placebo plus letrozole.
 
 After a median follow-up of 90.1 months, 405 deaths had occurred and 155 patients were known to be alive. Median overall survival was 53.9 months (95 per cent confidence interval 49.8 to 60.8) with the combination against 51.2 months (43.7 to 58.9) with letrozole alone, a hazard ratio of 0.96 (0.78 to 1.18) and a stratified one-sided *P* = 0.34. A hazard ratio of 0.96 with an upper bound of 1.18 rules out a large survival gain and leaves a small one possible, which is the reading the authors adopt.
 

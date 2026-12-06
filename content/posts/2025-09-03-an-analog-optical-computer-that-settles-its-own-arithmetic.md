@@ -1,14 +1,14 @@
 ---
 slug: "an-analog-optical-computer-that-settles-its-own-arithmetic"
-title: "Analog light computer settles AI work in fixed point"
+title: "Analogue light computer settles AI work in fixed point"
 date: "2025-09-03T10:00:00+08:00"
 categories: [technology]
-description: "A hybrid optical and analog electronic machine runs inference and combinatorial optimization without shuttling data through digital converters on every step."
+description: "A hybrid optical and analogue electronic machine runs inference and combinatorial optimization without shuttling data through digital converters on every step."
 ---
 
-Digital accelerators spend much of their power moving numbers between memory and arithmetic, and the conversions at the edge of an analog block cost as much again. An analog computer that could hold a problem in physical variables for many iterations would avoid both, but analog drift has kept such machines in the laboratory. The field has produced optical matrix multipliers, memristor crossbars and Ising machines, and each covers one class of problem while the conversions around it consume the gain.
+Digital accelerators spend much of their power moving numbers between memory and arithmetic, and the conversions at the edge of an analogue block cost as much again. An analogue computer that could hold a problem in physical variables for many iterations would avoid both, but analogue drift has kept such machines in the laboratory. The field has produced optical matrix multipliers, memristor crossbars and Ising machines, and each covers one class of problem while the conversions around it consume the gain.
 
-A paper in *Nature* describes a machine that combines three-dimensional optics with analog electronics and runs both neural inference and combinatorial optimization on one platform. A fixed-point search replaces the digital conversion at each iteration, so the state stays in the hardware and noise is handled by the algorithm. Fixed point here means an iteration that settles on a state the hardware can hold, with the residual error corrected in the electronics instead of in a converter at every step. The abstraction is the contribution, letting one formulation serve a network and an optimizer without a second design.
+A paper in *Nature* describes a machine that combines three-dimensional optics with analogue electronics and runs both neural inference and combinatorial optimization on one platform. A fixed-point search replaces the digital conversion at each iteration, so the state stays in the hardware and noise is handled by the algorithm. Fixed point here means an iteration that settles on a state the hardware can hold, with the residual error corrected in the electronics instead of in a converter at every step. The abstraction is the contribution, letting one formulation serve a network and an optimizer without a second design.
 
 The authors demonstrate four cases: image classification, nonlinear regression, medical image reconstruction and financial transaction settlement. The last is a combinatorial problem with constraints, which is where the dual-domain claim earns its place, since a machine built for matrix multiplication alone would not express it. The classification case uses a small network and the reconstruction case uses measured medical data, so each is scored against an established digital result instead of a self-defined target.
 

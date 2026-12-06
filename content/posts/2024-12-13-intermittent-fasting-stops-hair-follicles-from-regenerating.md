@@ -3,10 +3,10 @@ slug: "intermittent-fasting-stops-hair-follicles-from-regenerating"
 title: "Intermittent fasting stops hair follicles from regenerating"
 date: "2024-12-13T10:00:00+08:00"
 categories: [science]
-description: "Fasting regimens killed activated hair follicle stem cells in mice through a signal from the adrenal gland to dermal fat, and a randomised trial found slower hair growth in people."
+description: "Fasting regimens killed activated hair follicle stem cells in mice through a signal from the adrenal gland to dermal fat, and a randomized trial found slower hair growth in people."
 ---
 
-Intermittent fasting is popular for metabolic reasons, and its effect on stem cells in other tissues has been assumed to be good. A paper in *Cell* reports the opposite for hair. A randomised trial of the same regimen found slower hair growth in people, and a human result alongside a mouse mechanism is the strongest pairing available. Fasting has metabolic benefits in other tissues, and a tissue specific cost is compatible with a systemic benefit. Fatty acid composition varies with diet, and diet is a variable the study could not fully control. Nothing suggests that fasting damages follicles permanently, and recovery after refeeding is the likely outcome.
+Intermittent fasting is popular for metabolic reasons, and its effect on stem cells in other tissues has been assumed to be good. A paper in *Cell* reports the opposite for hair. A randomized trial of the same regimen found slower hair growth in people, and a human result alongside a mouse mechanism is the strongest pairing available. Fasting has metabolic benefits in other tissues, and a tissue specific cost is compatible with a systemic benefit. Fatty acid composition varies with diet, and diet is a variable the study could not fully control. Nothing suggests that fasting damages follicles permanently, and recovery after refeeding is the likely outcome.
 
 Common fasting regimens reduced hair follicle regeneration in mice, and a regeneration assay is a direct measure of stem cell output. Hair cycles between growth and rest, and a stem cell that is activated is the vulnerable state. Topical antioxidants are cheap, and a simple countermeasure is worth testing in people. Stem cell protection is the general question, and skin is a convenient place to ask it. An organ axis from adrenal to skin is a new map for a familiar behaviour.
 

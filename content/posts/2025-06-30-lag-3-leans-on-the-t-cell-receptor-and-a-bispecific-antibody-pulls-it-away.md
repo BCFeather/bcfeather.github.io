@@ -14,7 +14,7 @@ Removing the motif or separating the two proteins with a bispecific antibody rai
 
 The same interaction offers a route in the other direction. An agent that stabilizes the association would dampen an overactive T cell, and the authors report that such an agent reduced severity in a mouse model of autoimmunity. An agent that stabilizes the pair is also a way to test the mechanism, since a stabilizer should do the opposite of a blocker in the same model.
 
-Proximity is the finding rather than the binding partner alone. A receptor that sits in the same complex as the T cell receptor can act within seconds of engagement, and that timescale is where an inhibitory signal has to work. A signal that arrives within seconds is one that acts on the receptor before it is internalised, and internalization is where most of the slower inhibitory effects live.
+Proximity is the finding rather than the binding partner alone. A receptor that sits in the same complex as the T cell receptor can act within seconds of engagement, and that timescale is where an inhibitory signal has to work. A signal that arrives within seconds is one that acts on the receptor before it is internalized, and internalization is where most of the slower inhibitory effects live.
 
 Mouse models are the limit. A tumour that grows in a mouse within three weeks is not a human tumour that took a decade, and the antibody is a research reagent rather than a clinical candidate.
 

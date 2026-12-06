@@ -12,7 +12,7 @@ Chimpanzees were given conflicting evidence about the location of a hidden rewar
 
 Proportional revision is the interesting part, since a binary switch between two beliefs would also look rational in a coarse test. A subject that moves halfway when the evidence is ambiguous is a subject that is integrating rather than guessing. Conflicting evidence can be spatial or social, and the paper uses a spatial cue that the animal can see and remember.
 
-The design has to rule out the simpler strategies, such as a win-stay rule or a bias towards the last place visited. The authors report the search patterns that those strategies predict, and the observed patterns differ. If the capacity is shared, then the human specialty is not revision but the ability to represent the evidence explicitly, which is a different claim.
+The design has to rule out the simpler strategies, such as a win-stay rule or a bias towards the last place visited. The authors report the search patterns that those strategies predict, and the observed patterns differ. If the capacity is shared, then the human speciality is not revision but the ability to represent the evidence explicitly, which is a different claim.
 
 Chimpanzees are the closest living relative, and a capacity shared with them is a capacity that was probably present in the common ancestor. That inference is the reason the result matters beyond comparative psychology. A chimpanzee that revises is a chimpanzee that can be surprised, and surprise is the signal that a belief was wrong.
 

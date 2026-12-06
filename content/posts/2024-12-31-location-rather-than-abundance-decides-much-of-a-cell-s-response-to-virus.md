@@ -16,6 +16,6 @@ The network shows which compartments exchange material, and exchange is invisibl
 
 Infection with HCoV-OC43 remodelled the layout, and a virus is a good stress test for a mapping method. Spatial networks imply that compartments are coupled, and coupling is what a cell wide response looks like. Antibody specificity decides the capture, and a cross reacting antibody would blur two compartments. A spatial map is a hypothesis generator, and the ferroptosis finding is the demonstration.
 
-Many proteins changed location while their abundance stayed flat, and redistribution is a form of regulation that abundance data cannot see. A common cold coronavirus is a mild pathogen, and a mild pathogen is a useful model for the general response. Membrane proteins are hard to solubilise, and the method had to handle that class. Viral replication sites reorganize membranes, and reorganization is exactly what the method detects.
+Many proteins changed location while their abundance stayed flat, and redistribution is a form of regulation that abundance data cannot see. A common cold coronavirus is a mild pathogen, and a mild pathogen is a useful model for the general response. Membrane proteins are hard to solubilize, and the method had to handle that class. Viral replication sites reorganize membranes, and reorganization is exactly what the method detects.
 
 Ferroptosis turned out to be essential for that infection, and the link came from the spatial analysis rather than from a hypothesis.

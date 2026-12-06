@@ -16,7 +16,7 @@ Simulations reproduce the shapes that the experiments find, and the agreement is
 
 The optical properties shift when the lattice changes, and the authors use the shift as a readout of the wrapping. A tube that is bent has a different electronic structure from a straight one, and the change is visible in photoluminescence. The optical measurement is faster than the microscopy and it can be applied to a suspension. A readout that works in suspension is a readout that can be scaled, and microscopy cannot be scaled in the same way.
 
-Applications are speculative at this stage, and the authors mention sensing and the alignment of tubes in a film. A tube whose shape is programmed could act as a mechanical element at a scale where nothing else works, and the DNA provides the program. Whether such a device can be mass-produced is a separate question that the paper does not answer.
+Applications are speculative at this stage, and the authors mention sensing and the alignment of tubes in a film. A tube whose shape is programmed could act as a mechanical element at a scale where nothing else works, and the DNA provides the programme. Whether such a device can be mass-produced is a separate question that the paper does not answer.
 
 The result belongs to a line of work in which DNA is used as a building material and as a carrier of information, and this example adds a curved surface to the flat ones that the field has used. The authors argue that the same logic applies to other cylinders, including biological filaments. Their last paragraph lists the ones they intend to try.
 

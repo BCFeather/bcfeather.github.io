@@ -3,10 +3,10 @@ slug: "a-blood-pressure-target-below-120-beat-below-140-in-eleven-thousand-chine
 title: "A blood pressure target below 120 beat below 140 in eleven thousand patients"
 date: "2024-06-27T10:30:00+08:00"
 categories: [science]
-description: "The ESPRIT trial randomised 11,255 high-risk patients in China to systolic targets below 120 or below 140 mm Hg and found fewer cardiovascular events with intensive treatment, at the cost of more syncope."
+description: "The ESPRIT trial randomized 11,255 high-risk patients in China to systolic targets below 120 or below 140 mm Hg and found fewer cardiovascular events with intensive treatment, at the cost of more syncope."
 ---
 
-Guidelines disagree about how low systolic pressure should go, and the disagreement matters for hundreds of millions of people. A trial in the *Lancet* randomises eleven thousand patients and answers the question for a high-risk group. High-risk patients were enrolled from hospitals and from communities, so the sample is broader than a referral clinic. A target below 120 was once thought hazardous in patients with coronary disease, and the trial enrolled them without harm. Intensive treatment costs an extra visit and an extra tablet, and the benefit is a stroke avoided.
+Guidelines disagree about how low systolic pressure should go, and the disagreement matters for hundreds of millions of people. A trial in the *Lancet* randomizes eleven thousand patients and answers the question for a high-risk group. High-risk patients were enrolled from hospitals and from communities, so the sample is broader than a referral clinic. A target below 120 was once thought hazardous in patients with coronary disease, and the trial enrolled them without harm. Intensive treatment costs an extra visit and an extra tablet, and the benefit is a stroke avoided.
 
 Participants came from 116 hospitals and communities in China, and the design was open label with blinded outcome assessment, which is the practical compromise for a target trial. A target cannot be blinded, so the adjudication is blinded instead. Titration in the first three months was excluded from the mean, which is the fair way to report achieved pressure. Home measurement and office measurement differ, and the trial used office pressure with a standard protocol. A trial in eleven thousand patients is large enough to detect a twelve per cent difference, and that is the effect size that matters.
 

@@ -10,7 +10,7 @@ DNA methylation is the most stable mark a cell carries, and it is the mark that 
 
 Depth is what makes the atlas useful. A shallow profile gives a methylation fraction per site, and a deep profile gives the pattern of methylation across a fragment, which is a signature that distinguishes cell types more sharply than any single site.
 
-The paper's markers are therefore fragment-level. A region that is unmethylated in one cell type and methylated in another, in a coherent block, is a marker that survives the noise of a mixture, and the atlas catalogs those blocks across the cell types sampled.
+The paper's markers are therefore fragment-level. A region that is unmethylated in one cell type and methylated in another, in a coherent block, is a marker that survives the noise of a mixture, and the atlas catalogues those blocks across the cell types sampled.
 
 Deconvolution is the application the authors emphasize. Given a bulk profile, a reference matrix lets an algorithm estimate the proportions of the cell types present, and a reference built from normal cells is what makes the estimate interpretable in disease, where the tumour's contribution can be separated from the stroma and the immune infiltrate.
 

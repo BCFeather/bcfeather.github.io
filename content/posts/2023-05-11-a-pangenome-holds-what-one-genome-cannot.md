@@ -14,7 +14,7 @@ Graph structure is the technical departure. A linear reference forces every geno
 
 Ancestry is the design's point, since a reference dominated by one population makes the variants of others look like errors, and donors chosen for diversity reduce that bias. Assembly quality is the foundation, because long-read sequencing produces contiguous sequence through regions short reads cannot resolve, and the graph's usability rests on that continuity.
 
-Clinically, variant calling improves. A pipeline comparing a patient's genome with a graph finds variants a linear reference would misplace, and the gain is largest where structure is complex. The immune region demonstrates it, because the human leukocyte antigen locus varies so widely that no single path can represent its combinations, and the graph resolves haplotypes a linear reference collapses.
+Clinically, variant calling improves. A pipeline comparing a patient's genome with a graph finds variants a linear reference would misplace, and the gain is largest where structure is complex. The immune region demonstrates it, because the human leucocyte antigen locus varies so widely that no single path can represent its combinations, and the graph resolves haplotypes a linear reference collapses.
 
 Sample size sets the limitation, since a few dozen donors are a beginning rather than a census and coverage of rare populations stays thin. Routine use is what the paper does not yet show, because a graph costs computation, and a clinic running thousands of samples needs tools as fast as the linear ones.
 

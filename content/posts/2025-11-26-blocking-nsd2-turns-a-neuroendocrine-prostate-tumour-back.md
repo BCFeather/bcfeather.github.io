@@ -14,7 +14,7 @@ CRISPR targeting of NSD2 in organoids derived from engineered mice reversed the 
 
 Restoring the programme restores the drug, since an adenocarcinoma responds to enzalutamide and a neuroendocrine tumour does not. A tumour that is made sensitive again is a tumour that a licensed drug can treat, which is the practical value of a plasticity therapy. Enzalutamide was the drug that selected the resistant state, and using it again after reversal is a neat piece of pharmacology. An epigenetic inhibitor has to reach a solid tumour, and the xenograft result says something about exposure as well as about mechanism.
 
-A first-in-class small molecule inhibitor of NSD2 reproduced the genetic result in patient-derived organoids of several castration-resistant subtypes, and it synergised with enzalutamide in culture and in xenografts. The inhibitor is early, and a first-in-class molecule is a probe before it is a drug.
+A first-in-class small molecule inhibitor of NSD2 reproduced the genetic result in patient-derived organoids of several castration-resistant subtypes, and it synergized with enzalutamide in culture and in xenografts. The inhibitor is early, and a first-in-class molecule is a probe before it is a drug.
 
 Lineage plasticity as a therapy target is an idea with few successes, since the state is maintained by several layers of regulation. A methyltransferase is a tractable node in that network, and the reversibility the authors demonstrate is what makes the node worth drugging. A combination trial would need a biomarker of neuroendocrine transdifferentiation, and the mark is a candidate.
 

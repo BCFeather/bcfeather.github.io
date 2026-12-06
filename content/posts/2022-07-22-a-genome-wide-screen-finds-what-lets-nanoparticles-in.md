@@ -14,7 +14,7 @@ The hits cluster into pathways that the field recognizes, including the machiner
 
 Uptake and delivery turn out to be separable, because a gene that raises the amount inside the cell can lower the amount that reaches the cytosol. The authors make this point with a comparison of two hits that move the two readouts in opposite directions. A screen that measured only total fluorescence would have missed it. A separation of the two steps is what an engineer needs, because a carrier can be tuned for one without disturbing the other.
 
-Cell type matters, and the authors repeat the screen in a second line and find that the ranking changes. The shared hits are the ones worth engineering against, and the differences explain why a carrier that works in a culture dish can fail in a tumour. The paper reports both lists rather than only the intersection. A difference between cell lines is a warning against generalising from a single culture, which the field has done for years.
+Cell type matters, and the authors repeat the screen in a second line and find that the ranking changes. The shared hits are the ones worth engineering against, and the differences explain why a carrier that works in a culture dish can fail in a tumour. The paper reports both lists rather than only the intersection. A difference between cell lines is a warning against generalizing from a single culture, which the field has done for years.
 
 What the screen does not say is how a hit acts, only that it matters, and the authors are explicit about that limit. Follow-up work on each gene would be a project of its own, and they suggest that the highest-ranked ones are the places to start. The value of the list is that it narrows a search that was previously done one gene at a time.
 

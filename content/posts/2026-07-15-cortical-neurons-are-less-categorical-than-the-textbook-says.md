@@ -18,4 +18,4 @@ There is a functional argument for the arrangement. A mixed population can suppo
 
 The caveats are about the species and the task. Mice are not primates, and the prefrontal cortex that carries the human version of this argument is proportionally small in a mouse. One task with two categories is a narrow test of a code that in daily life has to handle many. And the recordings sample neurons, not all of them, which biases any claim about how distributed a representation is.
 
-What survives is a correction of emphasis. Cortex does contain neurons that look like the textbook, and they sit where the textbook's logic predicts: at the input and at the output. The middle, where most of the neurons are, represents the world in a way that no individual cell would recognise.
+What survives is a correction of emphasis. Cortex does contain neurons that look like the textbook, and they sit where the textbook's logic predicts: at the input and at the output. The middle, where most of the neurons are, represents the world in a way that no individual cell would recognize.

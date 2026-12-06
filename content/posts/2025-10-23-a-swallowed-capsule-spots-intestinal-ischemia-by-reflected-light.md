@@ -1,12 +1,12 @@
 ---
 slug: "a-swallowed-capsule-spots-intestinal-ischemia-by-reflected-light"
-title: "Swallowed capsule spots intestinal ischemia by reflected light"
+title: "Swallowed capsule spots intestinal ischaemia by reflected light"
 date: "2025-10-23T10:00:00+08:00"
 categories: [technology]
 description: "An ingestible capsule that illuminates the small intestine at ten wavelengths and computes a luminance biomarker on board reached 90 per cent accuracy in pigs."
 ---
 
-Acute mesenteric ischemia cuts the blood supply to the gut, and the tissue dies within hours, yet the early symptoms are vague enough that diagnosis usually waits for imaging that a patient has to be transported to receive. A test that could be taken at the bedside, or swallowed, would shorten that delay. Optical methods can see the change before the tissue looks discoloured, because oxygen saturation and scattering shift while the surface still appears normal. Colour is a late signal, and by the time the bowel looks ischaemic the window for treatment has narrowed.
+Acute mesenteric ischaemia cuts the blood supply to the gut, and the tissue dies within hours, yet the early symptoms are vague enough that diagnosis usually waits for imaging that a patient has to be transported to receive. A test that could be taken at the bedside, or swallowed, would shorten that delay. Optical methods can see the change before the tissue looks discoloured, because oxygen saturation and scattering shift while the surface still appears normal. Colour is a late signal, and by the time the bowel looks ischaemic the window for treatment has narrowed.
 
 *Science Robotics* published the capsule on 22 October 2025. The device, called FIREFLI, activates when the pH it senses confirms it has reached the small intestine. Three radially distributed white light-emitting diodes then pulse, ten wavelengths of reflected light are measured, and the diagnostic decision is made on the capsule's own processor before a result is sent wirelessly to a phone. Activation by pH rather than by time keeps the battery for the intestine instead of spending it in the stomach, and the radial layout lets the optics see the whole circumference.
 

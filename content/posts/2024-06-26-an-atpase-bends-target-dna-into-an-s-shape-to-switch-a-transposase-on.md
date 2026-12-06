@@ -3,7 +3,7 @@ slug: "an-atpase-bends-target-dna-into-an-s-shape-to-switch-a-transposase-on"
 title: "An ATPase bends target DNA into an S shape to switch a transposase on"
 date: "2024-06-26T16:10:00+08:00"
 categories: [science]
-description: "Cryogenic electron microscopy and solution studies of the IS21 system show how the IstB ATPase assembles into an autoinhibited pentamer of dimers, curls target DNA into a half-coil and, on dimerisation, kinks it into an S shape that licenses integration."
+description: "Cryogenic electron microscopy and solution studies of the IS21 system show how the IstB ATPase assembles into an autoinhibited pentamer of dimers, curls target DNA into a half-coil and, on dimerization, kinks it into an S shape that licenses integration."
 ---
 
 A transposase cuts and pastes DNA, and many of them cannot do it alone. A dedicated ATPase chooses the site, recruits the enzyme and switches it on, and this paper shows how in atomic detail. Transposons move antibiotic resistance between species, and the machinery that moves them is a public health concern. A curvature readout is a mechanical code, and mechanical codes are rare in biology and satisfying when found. A target that is bent is a target that is marked, and the mark is read by the enzyme that cuts.

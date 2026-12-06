@@ -12,7 +12,7 @@ The ensemble persists, and that is the finding that matters. A signal that decay
 
 Reinforcement comes from repetition. A second experience of the same kind adds to the ensemble rather than replacing it, and the added cells are consistent with a state change that the first experience primed. That is a description of consolidation in the language of a different cell type, and it fits the behavioural finding that repeated emotional experience produces a more durable memory than a single one.
 
-The relationship to neurons is the question the paper has to answer to be convincing. An astrocytic ensemble that mirrors a neuronal one could be a readout of the neurons rather than a participant. The evidence that it is a participant is that manipulating the astrocytes changes the memory, and that is the experiment the field will scrutinise.
+The relationship to neurons is the question the paper has to answer to be convincing. An astrocytic ensemble that mirrors a neuronal one could be a readout of the neurons rather than a participant. The evidence that it is a participant is that manipulating the astrocytes changes the memory, and that is the experiment the field will scrutinize.
 
 Mechanistically, the link runs through calcium and through the metabolic support astrocytes provide. A synapse that is supported by an astrocyte in an activated state recovers faster and fires more reliably, and a set of synapses supported by a coordinated ensemble would be a set that holds together as a circuit. Memory as a property of a tissue rather than of a cell is a plausible reading of that picture.
 

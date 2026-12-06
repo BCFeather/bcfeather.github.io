@@ -10,7 +10,7 @@ Molecules offer quantum states that atoms do not have, and they are hard to cool
 
 A microwave field works by dressing the molecules with microwaves so that the colliding pair sees a barrier instead of an attraction. Elastic collisions survive, which is what cooling needs, and the inelastic channels that heat the sample are pushed out of reach. The authors tune the field until the ratio of good to bad collisions is favourable enough to proceed. A barrier that turns an attractive encounter into a repulsive one is the whole trick, and the tuning range of the field is what makes it practical.
 
-Evaporation removes the hottest molecules and lets the rest rethermalise at a lower temperature, and the process only works if the elastic rate is high relative to the loss rate. The authors report the ratio they achieve and show that it improves as the field is optimized. The improvement is what turns a demonstration into a method.
+Evaporation removes the hottest molecules and lets the rest rethermalize at a lower temperature, and the process only works if the elastic rate is high relative to the loss rate. The authors report the ratio they achieve and show that it improves as the field is optimized. The improvement is what turns a demonstration into a method.
 
 The signature of degeneracy is a sudden change in the momentum distribution, and the paper shows the bimodal shape that appears when a condensate forms. The transition was reached with a gas of polar molecules in their ground rotational state, and the authors verify the state with spectroscopy. The temperature and the number are consistent with a condensate rather than a cold thermal cloud.
 

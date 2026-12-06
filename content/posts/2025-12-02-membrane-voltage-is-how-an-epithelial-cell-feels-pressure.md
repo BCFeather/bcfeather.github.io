@@ -14,7 +14,7 @@ A shift in potential then controls cell number density in an epithelium, by sett
 
 Signalling runs through Hippo and MAPK, both of which begin at the membrane, and the canonical Hippo input has been the missing link in that pathway for years. A voltage that gates the upstream step is a candidate for the missing link. Mitogen-activated protein kinases respond to stretch in many tissues, and a voltage gate would unify the two pathways. Density and voltage are both easy to measure, which is why the model can be tested cheaply in many systems.
 
-Biomass density is an unusual variable to put at the centre of mechanotransduction, and it is measurable by interferometry. The measurement is what allows the authors to order the steps. Cell extrusion removes a cell that is out of place, and an epithelium that cannot extrude becomes disorganised.
+Biomass density is an unusual variable to put at the centre of mechanotransduction, and it is measurable by interferometry. The measurement is what allows the authors to order the steps. Cell extrusion removes a cell that is out of place, and an epithelium that cannot extrude becomes disorganized.
 
 Epithelia are where density matters most, since a tissue that packs cells too tightly must remove some of them. Extrusion is a voltage-dependent decision under this model, and extrusion is how an epithelium keeps its own number. Cancer cells often have depolarized membranes, and a mechanotransduction route through voltage connects the observation to growth control.
 
