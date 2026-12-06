@@ -12,7 +12,7 @@ Grammars describe it as a separator between independent clauses, a definition th
 
 Writers who love it describe it as a way of holding two thoughts in one breath. Writers who hate it, and there are famous ones, treat it as an affectation, a sign that the author has been to a certain kind of school. Both descriptions assume the mark carries a tone; the disagreement is about which tone.
 
-Kurt Vonnegut's advice that a semicolon shows only that you have been to college is the famous version of the objection, and it is worth noticing that he kept writing them in his own fiction, where they appear beside sentences that break every other rule in the book. The mark's defenders have included authors with very different styles, which is another way of saying that it does not belong to a register but to a habit of mind.
+Kurt Vonnegut's advice that a semicolon shows only that you have been to college is the famous version of the objection, and it is worth noticing that he kept writing them in his own fiction, where they appear beside sentences that break every other rule in the book. The mark's defenders have included authors with very different styles, which suggests the mark travels with a habit of mind across registers, appearing in the plain stylist and the ornate one alike.
 
 In practice the mark does a job that no other punctuation can do cleanly: it admits that a sentence has two centres and refuses to choose between them. A full stop would break the link, and a comma would subordinate one half to the other. The semicolon keeps them equal and adjacent, which is often exactly the relation the writer means.
 
