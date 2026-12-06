@@ -1,0 +1,20 @@
+---
+slug: "an-oral-sodium-channel-blocker-eased-acute-pain-only-at-its-highest-dose"
+title: "An oral sodium channel blocker eased acute pain only at its highest dose"
+date: "2023-08-01T09:30:00+08:00"
+categories: [science]
+description: "VX-548, a selective NaV1.8 inhibitor, reduced pain after abdominoplasty and bunionectomy at the top dose alone, with a 48-hour pain score difference near 38 points, two phase 2 trials in *The New England Journal of Medicine* report."
+---
+Opioids remain the default for acute pain after surgery because nothing else works as reliably, and the search for an alternative has been running for as long as the opioid crisis has. Voltage-gated sodium channels in peripheral nociceptors are the most attractive target in that search, since blocking them should silence pain signalling without touching the brain. The channel is also the target of a widely used anticonvulsant and of a marine toxin, which is why selectivity against the cardiac subtype was the first problem the chemists had to solve.
+
+NaV1.8 is the subtype that carries the current in small dorsal root ganglion neurons that respond to noxious heat and mechanical insult, and it is expressed almost nowhere else. VX-548 is an oral inhibitor built for selectivity against the other sodium channel subtypes that keep the heart and the central nervous system running, and the selectivity was established in vitro before any patient was dosed. Selectivity was measured against NaV1.5 in cardiac myocytes and against the central subtypes, and the compound was more than a hundredfold selective in those assays.
+
+Two phase 2 trials tested it in acute pain after abdominoplasty, with 303 participants, and after bunionectomy, with 274. Participants received a high dose of VX-548, a middle dose, a low dose in the bunionectomy trial only, hydrocodone bitartrate with acetaminophen, or placebo, all for 48 hours, with the primary endpoint the time-weighted sum of the pain intensity difference over that period. The abdominoplasty model produces deep somatic pain and the bunionectomy model produces pain in a small, densely innervated area, and the two were chosen because they respond differently to existing drugs.
+
+The highest dose separated from placebo. The least-squares mean difference in the 48-hour pain score was 37.8 points after abdominoplasty, with a 95 per cent confidence interval from 9.2 to 66.4, and 36.8 points after bunionectomy, with an interval from 4.6 to 69.0. Lower doses produced results similar to placebo, which is a dose-response curve with the response at the wrong end. A confidence interval that wide reflects the variance of pain scores rather than a small sample, and it leaves the true effect compatible with a clinically trivial benefit.
+
+Headache and constipation were the common adverse events, and they were mild to moderate, which is the tolerability profile a drug intended to replace opioids needs. There was no respiratory depression to report, and no sedation, and those absences are the clinical point of the programme. Constipation is a class effect of sodium channel blockade in the gut, and it appeared at a rate similar to the opioid comparator rather than below it.
+
+A 48-hour window in two surgical models is a narrow test of an analgesic. Chronic pain, neuropathic pain and the inflammatory pain of a medical illness behave differently, and a sodium channel blocker that works on a surgical incision may do nothing for a patient with pancreatitis or with a compressed nerve root. The trials enrolled only patients who could take oral medication within hours of surgery, which excludes the population that most needs a non-opioid alternative.
+
+The sponsor has moved the compound into phase 3 in acute pain, and the design of those trials will decide whether the highest dose is a therapeutic dose or the first dose that showed a signal. A drug that requires the top of its range to beat placebo has a narrow margin before adverse events take over. Whether the compound reduces opioid consumption when given alongside one is a separate and more practical question, and these trials did not answer it.
