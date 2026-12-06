@@ -12,7 +12,7 @@ Services did most of the monthly work. Prices for services rose 0.3 per cent, wi
 
 Households paid for April's spending out of savings. Nominal spending rose 0.5 per cent but real spending only 0.1 per cent, down from 0.3 per cent in March, and personal income was unchanged after a 0.5 per cent gain. The saving rate fell to 2.6 per cent from 3.6 per cent, which is a thin buffer by the standards of the past decade and one that cannot absorb another month of energy prices at this level.
 
-Growth was revised down in the same release. First-quarter output is now estimated at an annualised 1.6 per cent, from 2.0 per cent, with weaker inventory investment accounting for much of the difference. Wage growth over the year came in at 2.5 per cent, below the inflation rate, so the average worker is losing ground in real terms for a second consecutive quarter.
+Growth was revised down in the same release. First-quarter output is now estimated at an annualised 1.6 per cent, from 2.0 per cent. Wage growth over the year came in at 2.5 per cent, below the inflation rate, so the average worker is losing ground in real terms for a second consecutive quarter.
 
 The politics of the number changed in January, when Kevin Warsh took over as chair of the Federal Reserve. A core rate stuck above 3 per cent with the saving rate at 2.6 per cent gives him an argument for holding rates where they are and against the cuts that markets had priced for the autumn, and it gives the officials who worry about credibility an argument of their own.
 
