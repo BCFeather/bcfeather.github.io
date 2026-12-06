@@ -6,7 +6,7 @@ categories: [economy]
 description: "The Federal Reserve's preferred inflation measure rose 0.2 per cent in April and 3.3 per cent over the year, as the personal saving rate dropped to 2.6 per cent."
 ---
 
-Core personal consumption expenditures rose 0.2 per cent in April and 3.3 per cent over twelve months, the highest annual reading since November 2023 and a tenth above March's 3.2. The headline index rose 0.4 per cent in the month and 3.8 per cent over the year, matching the consumer price index published a fortnight earlier. The Bureau of Economic Analysis released the figures on 28 May, and they arrive with a domestic picture that has weakened underneath the inflation.
+Core personal consumption expenditures rose 0.2 per cent in April and 3.3 per cent over twelve months, the highest annual reading since November 2023 and a tenth of a point above March's 3.2. The headline index rose 0.4 per cent in the month and 3.8 per cent over the year, matching the consumer price index published a fortnight earlier. The Bureau of Economic Analysis released the figures on 28 May, and they arrive with a domestic picture that has weakened underneath the inflation.
 
 Services did most of the monthly work. Prices for services rose 0.3 per cent, with housing up 0.5 per cent, the largest gain since January 2025, and food services and accommodation up 0.5 per cent. Goods rose 0.7 per cent on the month, led by gasoline at 5.5 per cent. Strip housing out of services and the monthly gain falls to 0.2 per cent, which is the series the Federal Reserve watches for evidence that domestic price pressure is easing.
 

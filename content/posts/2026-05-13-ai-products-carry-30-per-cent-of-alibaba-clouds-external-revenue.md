@@ -6,7 +6,7 @@ categories: [business]
 description: "Cloud Intelligence Group grew 38 per cent in the March quarter and its external revenue 40 per cent, with AI-related products at RMB8.97 billion, Alibaba Group reports."
 ---
 
-Cloud Intelligence Group booked RMB41.6 billion of revenue in the March quarter, 38 per cent more than a year earlier, and sales to customers outside the group grew faster still at 40 per cent. AI-related products contributed RMB8.97 billion of that external business, or 30 per cent, the twelfth consecutive quarter in which that line has grown by triple digits in percentage terms. Alibaba Group published the figures on 13 May.
+Cloud Intelligence Group booked RMB41.6 billion of revenue in the March quarter, 38 per cent more than a year earlier, and sales to customers outside the group grew faster still at 40 per cent. AI-related products contributed RMB8.97 billion of that external business, or 30 per cent, the eleventh consecutive quarter in which that line has grown by triple digits in percentage terms. Alibaba Group published the figures on 13 May.
 
 The consolidated picture is flatter. Group revenue reached RMB243.38 billion, up 3 per cent as reported and 11 per cent on a like-for-like basis that strips out Sun Art and Intime, the retail assets sold during the year. Cloud growth has climbed steadily through the year, from 36 per cent in the December quarter to 38 per cent in this one, which is the opposite trajectory to the group total. China e-commerce revenue rose 6 per cent to RMB122.22 billion, while total e-commerce revenue fell 1 per cent, a gap that comes from the disposal accounting.
 

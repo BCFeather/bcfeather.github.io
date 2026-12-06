@@ -6,7 +6,7 @@ categories: [economy]
 description: "Consumer prices rose 0.6 per cent in April and 3.8 per cent over the year, with energy accounting for more than 40 per cent of the monthly increase, the Bureau of Labor Statistics reports."
 ---
 
-Energy supplied more than 40 per cent of April's monthly increase in American consumer prices, which rose 0.6 per cent after 0.9 per cent in March. The annual rate climbed to 3.8 per cent from 3.3 per cent, the highest since May 2023, and the energy index itself was 17.9 per cent above its level a year earlier. Gasoline did the heaviest lifting, up 28.4 per cent over twelve months and 3.8 per cent in the month.
+Energy supplied more than 40 per cent of April's monthly increase in American consumer prices, which rose 0.6 per cent after 0.9 per cent in March. The annual rate climbed to 3.8 per cent from 3.3 per cent, the highest since May 2023, and the energy index itself was 17.9 per cent above its level a year earlier. Gasoline did the heaviest lifting, at 28.4 per cent over twelve months, and energy rose 3.8 per cent in the month.
 
 Core prices, which exclude food and energy, rose 0.4 per cent in April and 2.8 per cent over the year, against 2.6 per cent in March. That acceleration is smaller than the headline move and points to a pass-through from fuel into services, and a broad reflation would have lifted more categories. Shelter rose 0.6 per cent, air fares 2.8 per cent in the month and 20.7 per cent over the year, and apparel and household furnishings each added 0.6 and 0.7 per cent.
 
