@@ -1,0 +1,19 @@
+---
+slug: "cxmt-rises-466-per-cent-on-its-first-day"
+title: "CXMT rises 466 per cent on its first day and becomes China's most valuable company"
+date: "2026-07-27T18:35:00+08:00"
+categories: [business]
+description: "The Hefei memory maker sold 6.69 billion shares at 8.66 yuan, raised 57.9 billion yuan and closed its first session at 49 yuan, above Industrial and Commercial Bank of China."
+---
+
+CXMT lost money in each of the nine years between its founding in 2016 and 2024, and the accumulated deficit stood at 36.65 billion yuan at the end of 2025. The Hefei company makes dynamic random-access memory, and three firms, Samsung, SK Hynix and Micron, held more than ninety per cent of world sales between them. A Chinese entrant had to build fabs, buy tools that export rules restrict, and wait for a price cycle that would let it sell at a profit.
+
+Subscriptions opened on 16 July and trading began on the Shanghai exchange's STAR board on 27 July, at 8.66 yuan for each of 6.69 billion new shares, a tenth of the enlarged capital. The offer raised 57.9 billion yuan before the greenshoe and 66.6 billion if the underwriters place the extra tenth, which makes it the largest float the board has carried, past the 53.2 billion yuan that Semiconductor Manufacturing International raised in 2020. Retail demand carried the book: 9.43 million accounts bid, the allotment rate came to 0.47 per cent, and the issue was priced at 309 times the 2025 profit against an industry average of 76.
+
+At the open the shares stood at 49.50 yuan, 471 per cent above the offer, and at the close at 49.00, a gain of 466 per cent that left the company worth 3.28 trillion yuan. That figure put it above Industrial and Commercial Bank of China, which had held the top place in the market. Turnover reached 141.19 billion yuan, the first single-stock session in A-share history above 100 billion, and 66.4 per cent of the tradable shares changed hands. The range for the day ran from 38.11 yuan to 55.03 yuan.
+
+Earnings explain the multiple. Revenue went from 9.09 billion yuan in 2023 to 24.18 billion in 2024 and 61.80 billion in 2025, and the first quarter of 2026 alone brought 50.80 billion, eight times the same quarter a year earlier, with 24.76 billion of profit attributable to shareholders. Prices did most of that work: DRAM has been short since the second half of 2025 as AI server builders took capacity that handsets and personal computers had counted on. CXMT's share of world DRAM sales reached 7.67 per cent in the last quarter of 2025 on Omdia's count, fourth behind Samsung, SK Hynix and Micron, about sixteen points behind the nearest.
+
+What a first session does not establish is what the company is worth at an ordinary point in the cycle. The 309 multiple rests on 2025, a year in which CXMT earned 1.88 billion yuan after nine years of losses, and on a float of one tenth of the capital, so the price is set by the scarcest part of the register. Memory prices have halved within a year before: in 2023 the average price of a DDR chip fell 46.6 per cent and the company wrote down 11.5 billion of inventory. Its own prospectus puts first-half revenue at 110 to 120 billion yuan and profit at 50 to 57 billion, all of it earned inside the same shortage.
+
+The half-year report, due in August, will test that valuation, and so will the share of revenue that comes from high-bandwidth memory, which is where the AI demand actually sits. Proceeds are earmarked for a 7.5 billion yuan upgrade of an existing line, 13 billion for DRAM process development and 9 billion for research on the next generation, against a building programme the company has run at 95.7 per cent utilisation across its three fabs. Whether memory prices hold depends on capacity that no single vendor controls, and the three incumbents are adding their own.
