@@ -12,7 +12,7 @@ That asymmetry is the experimental problem. An electron couples to charge, so a 
 
 A measurement reported in *Nature* on 29 March used the J/psi meson. A photon fluctuates into a small colour dipole, the dipole scatters off the proton, and the cross-section for producing a J/psi near threshold depends on how the gluons are distributed. The dependence is Fourier-related to the gravitational form factors. Threshold is the region where the photon fluctuates slowly, and a slow fluctuation is a large dipole that interacts strongly with the glue.
 
-Form factors were extracted with several models of the scattering amplitude. Every model gave a mass radius that is notably smaller than the charge radius, which is the result that the paper emphasises. The size of the glue is smaller than the size of the charge. The models differ in how they treat the transverse momentum of the gluons and in the shape they assume for the amplitude.
+Form factors were extracted with several models of the scattering amplitude. Every model gave a mass radius that is notably smaller than the charge radius, which is the result that the paper emphasizes. The size of the glue is smaller than the size of the charge. The models differ in how they treat the transverse momentum of the gluons and in the shape they assume for the amplitude.
 
 Agreement with lattice QCD is partial. Some of the models reproduce the radius that first-principles calculations predict, and others do not. The spread among the models is the dominant uncertainty, and it is larger than the statistical error on the cross-section. A radius that agrees with lattice QCD in one model and not in another is a radius whose systematic error is not yet under control.
 

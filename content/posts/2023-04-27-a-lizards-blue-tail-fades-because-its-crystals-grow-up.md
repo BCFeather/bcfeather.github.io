@@ -14,7 +14,7 @@ Work published in *Proceedings of the National Academy of Sciences* on 27 April 
 
 Blue comes from scattering. Guanine crystals in immature iridophores are small and disordered, and an ensemble of that kind scatters short wavelengths without the coherence that a mirror needs. What emerges is an incoherent blue, the colour of a cloudless sky in miniature, and not the colour of a soap film.
 
-Maturation reorganises the same cells. The crystals grow and stack into a multilayer reflector, and xanthophores beneath them begin to deposit pigment at the same time. A reflector tuned by crystal spacing combined with an absorbing layer produces the brown that the adult needs, and no new cell type appears. A single cell therefore carries both optical systems, and which one it displays depends on how old it is.
+Maturation reorganizes the same cells. The crystals grow and stack into a multilayer reflector, and xanthophores beneath them begin to deposit pigment at the same time. A reflector tuned by crystal spacing combined with an absorbing layer produces the brown that the adult needs, and no new cell type appears. A single cell therefore carries both optical systems, and which one it displays depends on how old it is.
 
 The mechanism is not universal. Other blue-tailed lizards use multilayer interference while they are blue, which means that a similar trait has at least two optical routes. A phylogeny of tail colour across the family shows that conspicuous hatchling tails evolved repeatedly, which fits a solution that is easy to reach. A lineage that already builds guanine crystals can produce a signal and then withdraw it by letting the crystals finish growing.
 
