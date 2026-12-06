@@ -3,7 +3,7 @@ slug: "cold-rivers-gain-fish-species-while-warm-ones-lose-them"
 title: "Cold rivers gain fish species while warm ones lose them"
 date: "2025-09-26T11:15:00+08:00"
 categories: [science]
-description: ""Harmonized biomonitoring records from 2,992 sites and 389 species over 27 years show fish biodiversity rising in cold streams and falling in warm ones across the United States."
+description: "Harmonized biomonitoring records from 2,992 sites and 389 species over 27 years show fish biodiversity rising in cold streams and falling in warm ones across the United States."
 ---
 
 Freshwater fish are the most endangered group of vertebrates in North America, and the threats are usually listed together: warming, invasive species, and the stocking of game fish for anglers. Separating them requires a record long enough to see a trend and wide enough to see a pattern. Species counts are also a crude measure of a community, since a river that swaps a native cold-water fish for an introduced warm-water one keeps its count and loses its character. A river that warms by two degrees over three decades is a river where the coldest microhabitats, a spring or a shaded pool, become the only places a cold-water species can hold. An angler who fishes a cold trout stream is also an observer who will notice a change that no agency samples, and citizen records are the cheapest monitoring a state has.
