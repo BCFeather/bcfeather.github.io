@@ -14,7 +14,7 @@ A product transition is the reason. The company was moving its customers from on
 
 Demand is the part that the company cannot control. The customers are a small number of large buyers who are building data centres, and their spending plans are set by their own businesses rather than by the chip maker. A quarter of that size depends on a handful of purchase orders, and the concentration is a risk that the filing lists.
 
-Shares fell by several per cent on the following day, and the fall is the market's judgment about the margin rather than about the revenue. The company's revenue beat the consensus and the guidance for the next quarter was in line, and the shares still fell, which tells you what the buyers had already priced in.
+Shares fell by several per cent on the following day, and the fall is the market's judgement about the margin rather than about the revenue. The company's revenue beat the consensus and the guidance for the next quarter was in line, and the shares still fell, which tells you what the buyers had already priced in.
 
 What the quarter shows is that a company at the centre of a boom is measured on its second derivative. The growth was enormous and the question that the market asked was whether it was accelerating, and the answer was that it was not. The number that the company reported was a record, and the record was the reason the shares fell.
 

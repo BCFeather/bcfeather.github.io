@@ -10,7 +10,7 @@ A festival jury has to choose between films that are good and films that matter,
 
 Story is drawn from the director's own imprisonment. Panahi was arrested in 2010, convicted of propaganda against the regime, banned from filmmaking for twenty years, and kept working anyway, smuggling *This Is Not a Film* to Cannes on a flash drive in 2011. A travel ban of fifteen years was lifted in 2023, and this was his first return to the festival in two decades.
 
-Award is a vindication with a commercial edge. Neon, the American distributor, has now won six consecutive Palmes, from *Parasite* in 2019 through *Titane*, *Triangle of Sadness*, *Anatomy of a Fall* and *Anora*, and it will release this one in the United States. A distributor's streak is not an artistic judgment, and it is a fact about how a small company has learned to buy the winners.
+Award is a vindication with a commercial edge. Neon, the American distributor, has now won six consecutive Palmes, from *Parasite* in 2019 through *Titane*, *Triangle of Sadness*, *Anatomy of a Fall* and *Anora*, and it will release this one in the United States. A distributor's streak is not an artistic judgement, and it is a fact about how a small company has learned to buy the winners.
 
 Rest of the list was French. Seven of the eight prizes went to French productions or co-productions, including the Palme, which was made with Les Films Pelleas and Arte France, and the Grand Prix, which went to Joachim Trier's *Sentimental Value*, a Norwegian film starring Renate Reinsve, Elle Fanning and Stellan Skarsgard. Twenty-two films competed, and the jury was chaired by Juliette Binoche.
 

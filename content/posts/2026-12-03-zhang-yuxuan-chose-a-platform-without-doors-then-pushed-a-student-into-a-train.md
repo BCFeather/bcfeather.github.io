@@ -10,7 +10,7 @@ At 18:40 on 30 November, a young woman stood at the front of the queue on Platfo
 
 Nineteen years old and in her first year at university, she lived in Yotsukaido, in Chiba Prefecture, and was on her way home. Police describe the two as strangers. The man arrested at the scene is Zhang Yuxuan, 20, a Chinese national who arrived in Japan in October and is enrolled at a Japanese language school in Asakusabashi, in Taito Ward, where he lives in a dormitory. He was held on suspicion of attempted murder, and the allegation was changed to murder once the death had been confirmed.
 
-What he told investigators, as the police quote him, is an account of choosing a place and a person. He said he had paced the platform for about 15 minutes beforehand, that he had travelled from Tokyo Station towards Chiba and got off at Bakurocho because it has no platform doors, and that he chose a woman shorter than himself on the judgment that she could not resist.
+What he told investigators, as the police quote him, is an account of choosing a place and a person. He said he had paced the platform for about 15 minutes beforehand, that he had travelled from Tokyo Station towards Chiba and got off at Bakurocho because it has no platform doors, and that he chose a woman shorter than himself on the judgement that she could not resist.
 
 Aware, he said, that a person struck by a train would die, he had avoided men as likelier to fight back. Two and a half hours earlier he had telephoned his mother in China and asked her to come; she said she could not, and he said he had thought a crime in Japan would bring her.
 

@@ -3,7 +3,7 @@ slug: "language-models-judge-dialect-and-hide-it"
 title: "Language models judge dialect and hide it"
 date: "2024-09-05T09:50:00+08:00"
 categories: [science]
-description: "Large language models assign covertly racist judgments to speakers of African American English while disclaiming racism, experiments reported in *Nature* find."
+description: "Large language models assign covertly racist judgements to speakers of African American English while disclaiming racism, experiments reported in *Nature* find."
 ---
 
 A model trained on text learns the associations that the text carries, and one of those associations is between a dialect and a speaker's perceived competence. The association is measurable, and whether it changes a model's decisions is the question that matters. A study in *Nature* on 5 September 2024 measures both. Measuring an association is easy, and measuring its consequence is the hard part.

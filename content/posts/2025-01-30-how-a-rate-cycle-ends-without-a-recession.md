@@ -3,7 +3,7 @@ slug: "how-a-rate-cycle-ends-without-a-recession"
 title: "How a rate cycle ends without a recession"
 date: "2025-01-30T09:20:00+08:00"
 categories: [economy]
-description: "The difference between a pause and a pivot is a judgment about the neutral rate, and the judgment is made with data that arrives late."
+description: "The difference between a pause and a pivot is a judgement about the neutral rate, and the judgement is made with data that arrives late."
 ---
 
 Central banks describe the end of a tightening cycle as a pivot, and the word hides a decision that is genuinely difficult. A pause says that policy is restrictive enough for now; a pivot says that the next move will be a cut. The distance between the two is an estimate of the neutral rate, the level at which policy neither restrains nor stimulates, and that estimate is not observable. The estimate is a range, published with wide confidence bands, and committees disagree about it without saying so in public.
