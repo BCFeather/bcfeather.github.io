@@ -5,7 +5,7 @@ date: "2023-08-16T13:25:00+08:00"
 categories: [science]
 description: "Platelet factor 4 was higher in the plasma of young mice and people, and giving it to aged mice reduced hippocampal inflammation and improved cognition through CXCR3, *Nature* reports."
 ---
-Young blood has been reported to rejuvenate old tissue for a century and a half, and the modern version of the claim comes from parabiosis experiments in which shared circulation improved muscle, liver and brain in the older animal. Which component of the blood did the work has been the question ever since. Parabiosis has been criticised for the shared organ burden it imposes on the smaller animal, and a plasma-fraction design avoids that confound.
+Young blood has been reported to rejuvenate old tissue for a century and a half, and the modern version of the claim comes from parabiosis experiments in which shared circulation improved muscle, liver and brain in the older animal. Which component of the blood did the work has been the question ever since. Parabiosis has been criticized for the shared organ burden it imposes on the smaller animal, and a plasma-fraction design avoids that confound.
 
 Platelets were an unlikely candidate. They are fragments and not cells, they are known for clotting, and they release a store of chemokines that had been studied in vascular disease and in immunity, not in ageing. Platelets carry three granular stores, and the alpha granules hold the chemokines that were the subject of the screen.
 

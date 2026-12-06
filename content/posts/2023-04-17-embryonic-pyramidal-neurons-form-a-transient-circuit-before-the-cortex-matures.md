@@ -14,7 +14,7 @@ By late gestation the single motif had split into three types, and the three cor
 
 Connections were mapped by rabies tracing and by electrophysiology, and the two methods describe anatomy and function. Agreement between them is what allows a wiring diagram to be called a circuit. Synaptic currents confirmed that the traced contacts conduct. Patch clamping measured currents in the same cells, and a current confirms that a contact releases transmitter.
 
-Synchrony across layers could hold together neurons that will later occupy different layers. Synchrony during development is a known driver of neuronal survival and of map refinement. The embryonic circuit may therefore serve as scaffolding for the assembly. Spontaneous activity in the embryonic cortex shapes maps, and a multilayered circuit would synchronise more cells.
+Synchrony across layers could hold together neurons that will later occupy different layers. Synchrony during development is a known driver of neuronal survival and of map refinement. The embryonic circuit may therefore serve as scaffolding for the assembly. Spontaneous activity in the embryonic cortex shapes maps, and a multilayered circuit would synchronize more cells.
 
 Each adult subtype takes a different route out of the cortex, and the three differ in their long range targets. Subtypes that share a layer still project to different structures, so layer identity alone does not determine a projection. The developmental split is where that difference first appears. Layer five subtypes project to the spinal cord, the striatum and the cortex, and each target has its own function.
 

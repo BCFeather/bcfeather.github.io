@@ -8,7 +8,7 @@ description: "Structural work on the base of the cilium resolves the order in wh
 
 A cilium is built from the inside out by trains of particles that run along its microtubules, and every train starts at a base that sorts and loads it. The new structural study maps that base at a resolution that shows the order of assembly, with modules arriving one after another rather than all at once. The result explains why a missing piece blocks the whole organelle. An organelle that assembles itself without ribosomes inside it has to import every part, and the import is the bottleneck that the base governs.
 
-Intraflagellar transport carries tubulin and other cargo to the tip and returns the spent material, and the motors that do the work are kinesin and dynein. Both motors ride the same particle, which has to switch direction at the end, and the switch is organised at the base. The paper shows where the switch components sit relative to the microtubule triplets.
+Intraflagellar transport carries tubulin and other cargo to the tip and returns the spent material, and the motors that do the work are kinesin and dynein. Both motors ride the same particle, which has to switch direction at the end, and the switch is organized at the base. The paper shows where the switch components sit relative to the microtubule triplets.
 
 Two imaging approaches are combined, one that gives the overall architecture of a cell in three dimensions and one that resolves the fine detail of a smaller region. The first locates the base within the cell and the second places the proteins within the base, and the authors register the two so that a molecule can be assigned to a position. The registration is the technical achievement.
 

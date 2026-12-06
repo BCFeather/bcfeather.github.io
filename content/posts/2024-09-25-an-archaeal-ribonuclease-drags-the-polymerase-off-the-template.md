@@ -14,7 +14,7 @@ FttA sits so that the RNA leaving the polymerase channel enters its catalytic si
 
 An endonucleolytic cut is followed by exonucleolytic digestion in the five to three direction, and FttA moves along the RNA as it digests. Movement along a substrate is a motor, and the motor generates force. Structural work on a pre-termination complex requires a template that pauses the enzyme at a defined position. Three domains of life sharing a mechanism is an argument that the mechanism is ancient.
 
-Force applied to the elongation complex destabilises it, and destabilisation is the termination event. A mechanical account of termination is unusual and it fits the geometry. A pause can be engineered with a hairpin or with a nucleotide analogue, and a defined pause makes the average structure meaningful. Termination is also a target for antibiotics in bacteria, so a structural analogy is a lead for drug design.
+Force applied to the elongation complex destabilizes it, and destabilization is the termination event. A mechanical account of termination is unusual and it fits the geometry. A pause can be engineered with a hairpin or with a nucleotide analogue, and a defined pause makes the average structure meaningful. Termination is also a target for antibiotics in bacteria, so a structural analogy is a lead for drug design.
 
 Spt5 bridges FttA and the polymerase, which explains why Spt5 stimulates the reaction. A bridge in a structure is a plausible explanation for a genetic interaction. Spt4 and Spt5 are conserved processivity factors, and Spt5 has a repetitive carboxy-terminal region in eukaryotes. The comparison to eukaryotes matters because the eukaryotic factor is involved in RNA quality control as well as in termination.
 

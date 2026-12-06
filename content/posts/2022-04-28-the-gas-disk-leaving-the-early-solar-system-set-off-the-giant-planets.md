@@ -3,7 +3,7 @@ slug: "the-gas-disk-leaving-the-early-solar-system-set-off-the-giant-planets"
 title: "The gas disk leaving the early Solar System set off the giant planets"
 date: "2022-04-28T22:38:00+08:00"
 categories: [science]
-description: "Simulations show that the dispersal of the Sun's gaseous disk destabilised the orbits of the giant planets, which dates the instability and explains the architecture of the outer Solar System."
+description: "Simulations show that the dispersal of the Sun's gaseous disk destabilized the orbits of the giant planets, which dates the instability and explains the architecture of the outer Solar System."
 ---
 
 Across the outer Solar System, the orbits of the giant planets are not where they formed. Their eccentricities and inclinations, and the distribution of the small bodies that share their resonances, are the record of a period in which the planets moved. The standard account has them migrating inward while the Sun's gaseous disk was present and then undergoing an instability that scattered them into their present arrangement. A planetary system that formed in place would have a different distribution of small bodies, and the distribution is the evidence that the planets moved.

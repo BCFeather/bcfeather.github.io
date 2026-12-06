@@ -11,7 +11,7 @@ The company reported 82.7 million daily active users and average revenue per use
 
 Widening to 575.1 million dollars was the GAAP net loss, driven by stock compensation tied to the March listing. Adjusted EBITDA was positive at 10.0 million dollars, compared with a loss of 50.2 million dollars in the prior-year quarter, and gross margin improved to 88.6 per cent from 83.6 per cent.
 
-Reddit guided second-quarter revenue to between 240 million and 255 million dollars and adjusted EBITDA to between zero and 15 million dollars. The outlook frames the company as an advertising business still scaling its monetisation while testing new revenue streams from data licensing and user economy products.
+Reddit guided second-quarter revenue to between 240 million and 255 million dollars and adjusted EBITDA to between zero and 15 million dollars. The outlook frames the company as an advertising business still scaling its monetization while testing new revenue streams from data licensing and user economy products.
 
 The IPO-related compensation distorts the headline result, so adjusted profitability is the cleaner comparison. Advertising growth also depends on the broader digital ad cycle and on Reddit's ability to convert its community engagement into measurable ad performance. The first report shows acceleration, but the durability of the licensing line and the path to sustained profitability remain open.
 

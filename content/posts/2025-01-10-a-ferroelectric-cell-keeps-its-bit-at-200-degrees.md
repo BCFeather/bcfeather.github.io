@@ -6,9 +6,9 @@ categories: [technology]
 description: "A memory cell built from a ferroelectric layer retains its state after 1,000 hours at 200 degrees Celsius, which is the temperature a chip beside a power device has to survive."
 ---
 
-Memory that loses its state when the power is removed is the reason a computer boots, and memory that keeps it through a power cycle is the reason a chip can be placed next to a switching device. The candidate that has been pursued for a decade is the ferroelectric cell, in which a polarisation rather than a charge holds the bit, and the obstacle has been that the polarisation fades as the cell is heated.
+Memory that loses its state when the power is removed is the reason a computer boots, and memory that keeps it through a power cycle is the reason a chip can be placed next to a switching device. The candidate that has been pursued for a decade is the ferroelectric cell, in which a polarization rather than a charge holds the bit, and the obstacle has been that the polarization fades as the cell is heated.
 
-Cells described in *Nature Nanotechnology* use a 12-nanometre film of a hafnium zirconium oxide between two electrodes, with a titanium nitride layer that pins the oxygen vacancies at one interface. The pinning is what stabilises the polarisation, and the structure is the same one that a CMOS line can deposit.
+Cells described in *Nature Nanotechnology* use a 12-nanometre film of a hafnium zirconium oxide between two electrodes, with a titanium nitride layer that pins the oxygen vacancies at one interface. The pinning is what stabilizes the polarization, and the structure is the same one that a CMOS line can deposit.
 
 Retention was measured at 200 degrees Celsius for 1,000 hours, and the two states remained separated by a factor of 40 in current at the reading voltage. At 250 degrees the separation fell to a factor of 6 after 100 hours, which places the practical ceiling near 220. Room-temperature retention is extrapolated to ten years from the same data.
 

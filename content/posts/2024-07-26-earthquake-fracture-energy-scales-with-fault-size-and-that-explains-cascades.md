@@ -14,7 +14,7 @@ Fracture energy was found to scale linearly with fault size, and a linear law ma
 
 Large earthquakes are more efficient, which is why a rupture can jump from one fault to another and produce a cascade. Cascading is the observation that the model explains. Small events are numerous and well recorded, and large events are rare and poorly sampled, which is why the calibration is uneven.
 
-Dynamic weakening by frictional melting and by thermal pressurisation is more effective on a long slip surface, and the effectiveness grows with slip. A mechanism that grows with size produces a scaling law. Fracture energy that grows with size implies that a large rupture is easier to sustain than to start, and a cascade is a sequence of starts.
+Dynamic weakening by frictional melting and by thermal pressurization is more effective on a long slip surface, and the effectiveness grows with slip. A mechanism that grows with size produces a scaling law. Fracture energy that grows with size implies that a large rupture is easier to sustain than to start, and a cascade is a sequence of starts.
 
 The model is calibrated on a set of well-recorded events and extrapolated to the largest, and the extrapolation is a factor of a thousand in size. Extrapolation is where a scaling law earns its keep and where it can fail. The implication for ground motion is that a cascade radiates more energy at low frequency, and low frequency is what damages tall buildings.
 

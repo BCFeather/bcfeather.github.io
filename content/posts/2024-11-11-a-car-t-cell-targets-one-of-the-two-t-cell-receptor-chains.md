@@ -18,4 +18,4 @@ The approach preserves a partial T cell repertoire, and a preserved repertoire i
 
 Patients were treated in a phase one and two design, and a combined design is typical for a therapy with no precedent. A partial repertoire can recover from the thymus in a young patient and less well in an older one, and age is a variable in the outcome. An allogeneic product would need the same chain logic in a donor, and a donor-derived product is the next engineering step.
 
-The idea generalises to any clonal T cell disease, and generality is what makes a targeting trick worth reporting. The strategy also applies to T cell acute lymphoblastic leukaemia, where the same logic holds. The trial reports patients who had failed multiple lines, and a heavily pretreated group is the standard population for a first-in-human study.
+The idea generalizes to any clonal T cell disease, and generality is what makes a targeting trick worth reporting. The strategy also applies to T cell acute lymphoblastic leukaemia, where the same logic holds. The trial reports patients who had failed multiple lines, and a heavily pretreated group is the standard population for a first-in-human study.

@@ -1,6 +1,6 @@
 ---
-slug: "closing-chromatin-stabilises-a-new-memory"
-title: "Chromatin that closes after induction stabilises a new memory"
+slug: "closing-chromatin-stabilizes-a-new-memory"
+title: "Chromatin that closes after induction stabilizes a new memory"
 date: "2024-08-08T09:20:00+08:00"
 categories: [science]
 description: "Chromatin compaction at specific loci constrains the gene expression that memory formation requires, according to work in *Science*."
@@ -10,7 +10,7 @@ A memory is a change in a circuit, and the change is built from transcription. H
 
 Work in *Science* on 8 August 2024 measures the packing during that response. The authors combine chromatin accessibility assays with imaging in hippocampal neurons after a learning task, and they track which regions open and which close as the circuit consolidates. Accessibility assays average over thousands of cells, so the timing the authors report is a population's timing. Imaging adds the spatial dimension that the assay loses, and the two are used together here. The authors' combination is what makes the claim more than a correlation between two averages.
 
-The pattern is not a general opening. Regions that carry activity-dependent genes open early, while other regions close over the following hours, and the closing is what the authors associate with the stabilisation of the new state rather than with its induction. Closing is the step that a model of memory has to explain, since induction alone would predict a transient burst and no retention. Blocking the closing impaired retention in the authors' behavioural test, which is the causal handle. A retained memory and a transient response differ by the closing, which is why the closing is the interesting step.
+The pattern is not a general opening. Regions that carry activity-dependent genes open early, while other regions close over the following hours, and the closing is what the authors associate with the stabilization of the new state rather than with its induction. Closing is the step that a model of memory has to explain, since induction alone would predict a transient burst and no retention. Blocking the closing impaired retention in the authors' behavioural test, which is the causal handle. A retained memory and a transient response differ by the closing, which is why the closing is the interesting step.
 
 The mechanism involves the nucleosome's position rather than only its presence. A gene whose promoter sits on a tightly positioned nucleosome is one whose induction is delayed, and the authors show that shifting the nucleosome by a few bases changes the delay, which is a quantitative link between packing and timing. A shift of a few bases changes the energy needed to expose a promoter, which is why the effect is graded rather than binary. The authors' nucleosome mapping gives the positions, and the delay follows from them. Graded effects are harder to publish and easier to believe, and the authors report a dose-response rather than a switch.
 

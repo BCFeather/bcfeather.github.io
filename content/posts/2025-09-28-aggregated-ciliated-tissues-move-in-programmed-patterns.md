@@ -16,6 +16,6 @@ Control of the pattern is the advance rather than control of the speed. A biobot
 
 The cells are human airway epithelium, which is a well-understood tissue with a well-understood ciliary beat. That choice makes the system reproducible in a way that a novel cell type would not be. The field has been held back by irreproducibility, and a shape that can be specified is a step towards a part number.
 
-Nothing in the paper suggests a route into a patient. A tissue that is not vascularised survives for days, and an aggregate in a blood vessel would be a clot before it was a vehicle. For a physiologist, the result is a reminder that an epithelium is a machine whose output depends on its boundary conditions as much as on its cells.
+Nothing in the paper suggests a route into a patient. A tissue that is not vascularized survives for days, and an aggregate in a blood vessel would be a clot before it was a vehicle. For a physiologist, the result is a reminder that an epithelium is a machine whose output depends on its boundary conditions as much as on its cells.
 
 As a platform, the result is a way to study how tissue geometry sets fluid transport, which matters for mucus clearance in a lung as much as for a robot in a dish.

@@ -6,7 +6,7 @@ categories: [science]
 description: "Indole-3-lactic acid from *Lactobacillus* reduced intestinal inflammation and shifted the gut community towards indole producers in two mouse models of colitis, the authors report in *Microbiome*."
 ---
 
-Tryptophan metabolites from gut bacteria are among the better characterised mediators between diet and immune state, and the indole family is the branch most often linked to barrier integrity. Which member of the family does the work, and whether it acts alone, has been unsettled. Indole metabolites signal through the aryl hydrocarbon receptor on epithelial and immune cells, which is the receptor most of this family is thought to use.
+Tryptophan metabolites from gut bacteria are among the better characterized mediators between diet and immune state, and the indole family is the branch most often linked to barrier integrity. Which member of the family does the work, and whether it acts alone, has been unsettled. Indole metabolites signal through the aryl hydrocarbon receptor on epithelial and immune cells, which is the receptor most of this family is thought to use.
 
 The authors identify indole-3-lactic acid as the molecule produced by *Lactobacillus* that protects against intestinal inflammation and corrects microbial dysbiosis. Lactic acid bacteria are common in fermented food and in the small intestine, and their tryptophan metabolism is strain dependent. Strain level differences inside a genus are the usual reason a probiotic fails, and this paper works at the molecule rather than the species. The receptor belongs to a family whose other ligands include dioxins, so the same receptor can drive repair or toxicity depending on the ligand and the tissue.
 

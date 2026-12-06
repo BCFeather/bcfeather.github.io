@@ -3,7 +3,7 @@ slug: "a-fibroblast-hub-under-the-skin-is-lost-in-scleroderma"
 title: "A fibroblast hub under the skin is lost in scleroderma"
 date: "2022-04-04T11:33:00+08:00"
 categories: [science]
-description: "A population-scale single-cell atlas of skin and blood finds that LGR5-expressing fibroblasts organise the dermal neighbourhood, and that this hub is depleted in scleroderma before fibrosis becomes visible."
+description: "A population-scale single-cell atlas of skin and blood finds that LGR5-expressing fibroblasts organize the dermal neighbourhood, and that this hub is depleted in scleroderma before fibrosis becomes visible."
 ---
 
 Systemic sclerosis is a disease in which the skin and the internal organs stiffen, and the stiffening comes from fibroblasts that deposit too much collagen. The disease has no cure, and the treatments that exist act on the immune system rather than on the fibroblast. Which fibroblast population drives the process has been unclear because the skin contains several.

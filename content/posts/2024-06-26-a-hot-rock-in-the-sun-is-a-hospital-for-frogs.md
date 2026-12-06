@@ -16,6 +16,6 @@ An immune response trained by a cleared infection is the mechanism, and it conve
 
 Cheapness is the intervention, requires no laboratory and can be built by a local group, which is what makes it usable in the places where amphibians are disappearing. A solution that needs refrigeration is a solution that does not travel. Resistance after recovery was tested by re-exposure at a temperature that favours the fungus, and the protected animals survived.
 
-Chytrid has two main lineages, and the resistance achieved in one species is not automatically transferable. The thermal refuge is a general principle, and each species will need its own rock pile. An immunised population is a population that can persist with a pathogen, which is the definition of endemic coexistence.
+Chytrid has two main lineages, and the resistance achieved in one species is not automatically transferable. The thermal refuge is a general principle, and each species will need its own rock pile. An immunized population is a population that can persist with a pathogen, which is the definition of endemic coexistence.
 
 A field experiment with a control with an appropriate control, and the authors report recovery and resistance in the same animals. Coexistence is a lower ambition than eradication, and it is the one that is available. The intervention does not move animals, does not use fungicide and does not need a permit for release, and those are the practical virtues.

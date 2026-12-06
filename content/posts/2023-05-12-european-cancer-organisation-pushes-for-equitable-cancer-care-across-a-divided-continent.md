@@ -1,5 +1,5 @@
 ---
-slug: "european-cancer-organisation-pushes-for-equitable-cancer-care-across-a-divided-continent"
+slug: "european-cancer-organization-pushes-for-equitable-cancer-care-across-a-divided-continent"
 title: "European Cancer Organisation pushes for fairer care across a divided continent"
 date: "2023-05-12T03:54:00+08:00"
 categories: [society]

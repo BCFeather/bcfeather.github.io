@@ -14,7 +14,7 @@ Depleted animals developed fewer tumours, and the difference was in distal tissu
 
 Bacteria reduce the compound to a reactive intermediate that alkylates DNA, and the intermediate was detected in blood and in liver. Chemistry in the lumen becomes chemistry in the liver. The liver is the first tissue that sees a metabolite absorbed from the portal vein, and the tumours appeared there. A biotransformation that is beneficial for one compound may be harmful for another, and the microbiome does both.
 
-Germ-free animals and colonisation with a defined consortium reproduced the effect in both directions. A defined consortium is what turns a correlation into a mechanism. Antibiotic depletion of the flora is a blunt instrument, and the authors followed it with a defined consortium to be specific.
+Germ-free animals and colonization with a defined consortium reproduced the effect in both directions. A defined consortium is what turns a correlation into a mechanism. Antibiotic depletion of the flora is a blunt instrument, and the authors followed it with a defined consortium to be specific.
 
 Human faecal samples vary in their capacity to perform the reduction, which suggests that the risk is not uniform across people. Variation between people is where a biomarker would come from. A consortium of four species was sufficient, which makes the pathway tractable in the laboratory.
 

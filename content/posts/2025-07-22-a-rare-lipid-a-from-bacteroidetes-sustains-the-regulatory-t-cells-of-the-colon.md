@@ -6,7 +6,7 @@ categories: [science]
 description: "The most abundant lipid A in a common gut symbiont does nothing to the immune system, while a minor tetra-acylated form drives the interferon response that keeps the colon calm."
 ---
 
-Lipid A is the anchor of bacterial lipopolysaccharide and the structure that toll-like receptor 4 recognises. Textbooks treat it as one signal, a warning of gram-negative infection that sends a macrophage into a fury. The bacteria that live in a healthy colon carry lipid A too, in variants that differ by acyl chains and by the geometry of the head group, and what those variants do to a host that has learned to tolerate them had not been worked out.
+Lipid A is the anchor of bacterial lipopolysaccharide and the structure that toll-like receptor 4 recognizes. Textbooks treat it as one signal, a warning of gram-negative infection that sends a macrophage into a fury. The bacteria that live in a healthy colon carry lipid A too, in variants that differ by acyl chains and by the geometry of the head group, and what those variants do to a host that has learned to tolerate them had not been worked out.
 
 Lipid A structures from commensal Bacteroidetes were purified and tested against human and mouse immune cells, with the downstream response traced through receptor trafficking and read out in the colon of mice. The work appeared in *Cell* on 22 July 2025.
 

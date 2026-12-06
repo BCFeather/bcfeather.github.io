@@ -6,7 +6,7 @@ categories: [science]
 description: "Neuroblastoma depends on polyamines it makes itself, and removing the upstream amino acids from the diet amplified the effect of an inhibitor enough to force tumour differentiation in mice."
 ---
 
-Neuroblastoma arises from neural crest cells that stopped differentiating, and the standard treatment for high-risk disease is intense and often fails. A tumour that is stuck at an immature stage is a tumour that might be pushed forward rather than killed, and pushing is what a differentiation therapy does. Polyamines stabilise DNA and RNA and are required for translation, and a cell that cannot make enough of them slows its growth before it dies, which is exactly the state a differentiation therapy wants.
+Neuroblastoma arises from neural crest cells that stopped differentiating, and the standard treatment for high-risk disease is intense and often fails. A tumour that is stuck at an immature stage is a tumour that might be pushed forward rather than killed, and pushing is what a differentiation therapy does. Polyamines stabilize DNA and RNA and are required for translation, and a cell that cannot make enough of them slows its growth before it dies, which is exactly the state a differentiation therapy wants.
 
 Polyamines are small polycations that a dividing cell needs in quantity, and neuroblastoma cells make them locally rather than importing them. Difluoromethylornithine blocks the first committed step of that synthesis and has shown activity in patients, which makes the pathway a validated target. The two amino acids in question are abundant in a normal diet, and removing them from a child's food is a change that a family can make only with a dietitian and only with a supply of the restricted formula.
 

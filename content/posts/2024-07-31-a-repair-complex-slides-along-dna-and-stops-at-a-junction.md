@@ -12,7 +12,7 @@ FANCD2-FANCI is loaded onto DNA and slides, and it does not need a specific sequ
 
 The complex stalls where double-stranded DNA meets single-stranded DNA, and a stalled fork presents exactly that junction. Recognition by geometry is a general solution to a general problem. The stall is at a junction and not at a lesion, so the complex marks the place where repair has to begin. A repair pathway that is understood is a pathway that a synthetic lethal strategy can exploit, and several cancers are sensitive to it.
 
-A crosslink creates a fork that cannot progress, and the junction persists until the lesion is removed. A persistent junction is a persistent signal. Two incisions flank the crosslink, and the coordination of the cuts is the step that D2-I organises. Single-molecule work on human proteins is technically demanding, and the yield is the advance.
+A crosslink creates a fork that cannot progress, and the junction persists until the lesion is removed. A persistent junction is a persistent signal. Two incisions flank the crosslink, and the coordination of the cuts is the step that D2-I organizes. Single-molecule work on human proteins is technically demanding, and the yield is the advance.
 
 Mutations in the pathway cause Fanconi anaemia, which includes bone marrow failure and a high cancer risk. A mechanism is a target for a diagnosis that is currently genetic. Fork protection is the second job, and a clamp that sits on a stalled fork shields it from a nuclease. A clamp that diffuses has no sequence preference, which is why the pathway can protect any fork.
 

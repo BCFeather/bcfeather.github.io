@@ -6,7 +6,7 @@ categories: [sport]
 description: "Egypt reached the round of 16 with a 4-2 shoot-out win after a 1-1 draw in Dallas, and Australia missed the first knockout win in the history of their men's team."
 ---
 
-Egypt reached the round of 16 of the World Cup by beating Australia 4-2 on penalties in Dallas, after a round-of-32 tie that finished 1-1 at the end of extra time. Emam Ashour put Egypt ahead in the 13th minute. Australia equalised in the second half when a free kick from Aiden O'Neill was turned into the net by Mohamed Hany, and neither side found a winner in the additional thirty minutes. It was a round-of-32 tie, a stage the expanded tournament has added to the route of every team that finishes second in its group, and the extra match showed in the last twenty minutes.
+Egypt reached the round of 16 of the World Cup by beating Australia 4-2 on penalties in Dallas, after a round-of-32 tie that finished 1-1 at the end of extra time. Emam Ashour put Egypt ahead in the 13th minute. Australia equalized in the second half when a free kick from Aiden O'Neill was turned into the net by Mohamed Hany, and neither side found a winner in the additional thirty minutes. It was a round-of-32 tie, a stage the expanded tournament has added to the route of every team that finishes second in its group, and the extra match showed in the last twenty minutes.
 
 The shoot-out turned on the first and fourth Australian kicks. Harry Souttar sent the opening penalty over the bar, and Lucas Herrington, a teenager, struck the crossbar with the fourth. Egypt converted all four of theirs, and Patrick Beach's saves during the match, which had kept Australia level through several clear chances, counted for nothing in the sequence that decided it.
 

@@ -6,7 +6,7 @@ categories: [science]
 description: "Genomes from 131 people buried under the floors of a Neolithic town show that houses held biological families at first and unrelated households later, with maternal ties dominating throughout."
 ---
 
-Çatalhöyük is the settlement that archaeologies of the Neolithic keep returning to, a town of mud-brick houses packed shoulder to shoulder with no streets between them, where the dead were buried beneath the floors of the rooms the living used. Who was buried with whom is therefore a question about how the household was organised. The absence of streets is what makes the question sharp: a household had no door onto a public way, so the roof was the threshold and the floor was the cemetery.
+Çatalhöyük is the settlement that archaeologies of the Neolithic keep returning to, a town of mud-brick houses packed shoulder to shoulder with no streets between them, where the dead were buried beneath the floors of the rooms the living used. Who was buried with whom is therefore a question about how the household was organized. The absence of streets is what makes the question sharp: a household had no door onto a public way, so the roof was the threshold and the floor was the cemetery.
 
 Genomes from 131 individuals were combined with bioarchaeological and archaeological data covering 7100 to 5950 BCE, a span of more than a thousand years at the East Mound. The study appeared in *Science* on 26 June 2025. The span also covers the moment when the settlement reached its largest population, so the change in household composition is not an artefact of a shrinking town.
 

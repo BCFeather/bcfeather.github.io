@@ -3,7 +3,7 @@ slug: "a-rydberg-simulator-breaks-a-continuous-symmetry-and-finds-the-goldstone-
 title: "A Rydberg simulator breaks a continuous symmetry and finds the Goldstone mode"
 date: "2023-02-27T09:40:00+08:00"
 categories: [science]
-description: "A programmable two dimensional array of Rydberg atoms realised a dipolar XY model, and adiabatic preparation produced both the ferromagnet and the antiferromagnet with long range order that the dipolar interaction allows."
+description: "A programmable two dimensional array of Rydberg atoms realized a dipolar XY model, and adiabatic preparation produced both the ferromagnet and the antiferromagnet with long range order that the dipolar interaction allows."
 ---
 
 Phase transitions are classified by which symmetry breaks, and a continuous symmetry breaks differently from a discrete one. A paper in *Nature* builds a simulator for that case. Goldstone modes are the soft excitations that a broken continuous symmetry leaves behind. Finite size limits the correlation length, and size is the main systematic in these experiments. Symmetry breaking is a language for matter, and a controllable example teaches the language. The experiment measured correlations across the array, and correlations are the order parameter in practice. Comparing Ising and XY results on one platform removes differences that come from apparatus.
@@ -16,6 +16,6 @@ The XY ferromagnet and the XY antiferromagnet both formed, and two ordered phase
 
 Long range XY order appeared with the dipolar coupling, and order of that kind is forbidden without it in two dimensions. Microwave dressing can convert the blockade into a softer interaction, and dressing is the knob that produces a dipole. The platform also supports dynamics far from equilibrium, and dynamics is where the next experiments will go. Rydberg lifetimes are microseconds, and the ramp must finish inside that window.
 
-Earlier Rydberg work realised Ising interactions with a discrete symmetry, and the continuous case completes the pair. The array is assembled atom by atom with tweezers, and assembly sets the geometry exactly. Error rates from atom loss and dephasing bound the useful window, and a window of microseconds is enough for adiabatic ramps. Goldstone modes would appear as slow spatial variation, and variation is visible in site resolved images.
+Earlier Rydberg work realized Ising interactions with a discrete symmetry, and the continuous case completes the pair. The array is assembled atom by atom with tweezers, and assembly sets the geometry exactly. Error rates from atom loss and dephasing bound the useful window, and a window of microseconds is enough for adiabatic ramps. Goldstone modes would appear as slow spatial variation, and variation is visible in site resolved images.
 
 Programmable arrays let the couplings be set site by site, and programmability is what turns an experiment into a simulator.

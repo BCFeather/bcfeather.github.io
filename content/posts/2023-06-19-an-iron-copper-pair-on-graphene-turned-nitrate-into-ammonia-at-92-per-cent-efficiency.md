@@ -6,9 +6,9 @@ categories: [science]
 description: "A diatomic Fe/Cu catalyst on holey nitrogen-doped graphene reached a Faradaic efficiency of 92.51 per cent for nitrate reduction to ammonia, *Nature Communications* reports."
 ---
 
-Ammonia is made by the Haber-Bosch process, which consumes one to two per cent of the world's energy and releases a matching share of its carbon dioxide. The same molecule is also a pollutant when it arrives in water as nitrate from fertiliser and sewage, where it feeds algal blooms and contaminates wells. Every tonne of ammonia carries about 1.8 tonnes of carbon dioxide when it comes from natural gas, which is why a route that consumes electricity instead has attracted so much attention.
+Ammonia is made by the Haber-Bosch process, which consumes one to two per cent of the world's energy and releases a matching share of its carbon dioxide. The same molecule is also a pollutant when it arrives in water as nitrate from fertilizer and sewage, where it feeds algal blooms and contaminates wells. Every tonne of ammonia carries about 1.8 tonnes of carbon dioxide when it comes from natural gas, which is why a route that consumes electricity instead has attracted so much attention.
 
-Electrochemistry can join the two problems. Nitrate reduced at a cathode becomes ammonia, which is a fertiliser precursor and a hydrogen carrier, and the electricity can come from a renewable source at a plant that would otherwise be treating waste water. Hydrogen evolution is the rival reaction at every cathode potential negative enough to reduce nitrate, and suppressing it is what separates a catalyst from an electrode.
+Electrochemistry can join the two problems. Nitrate reduced at a cathode becomes ammonia, which is a fertilizer precursor and a hydrogen carrier, and the electricity can come from a renewable source at a plant that would otherwise be treating waste water. Hydrogen evolution is the rival reaction at every cathode potential negative enough to reduce nitrate, and suppressing it is what separates a catalyst from an electrode.
 
 The reaction is hard to steer because it competes with hydrogen evolution and stops at nitrite if the intermediate is not held on the surface. A catalyst must adsorb nitrate strongly, weaken its nitrogen-oxygen bonds and keep the nitrogen intermediates close enough to be reduced all the way.
 

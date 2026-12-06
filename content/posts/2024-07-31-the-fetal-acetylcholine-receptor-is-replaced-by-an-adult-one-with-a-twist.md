@@ -14,7 +14,7 @@ Structures came from bovine skeletal muscle in transition, so the two population
 
 An epsilon subunit shortens the open time, which sharpens a twitch and reduces the calcium load. A sharper signal is what a mature muscle uses to move quickly. Calcium overload is toxic to muscle, so a fast receptor is also a protective receptor. The epsilon subunit adds a patch of negative charge at the pore entrance, and the patch alters conductance.
 
-Myasthenia gravis targets the adult receptor, and congenital myasthenic syndromes include mutations that block the switch. A structure of both forms is a template for a diagnosis. Congenital myasthenic syndrome can be caused by a mutation in the epsilon subunit, and the structure localises it.
+Myasthenia gravis targets the adult receptor, and congenital myasthenic syndromes include mutations that block the switch. A structure of both forms is a template for a diagnosis. Congenital myasthenic syndrome can be caused by a mutation in the epsilon subunit, and the structure localizes it.
 
 Comparison between two states of one protein in one tissue, which is the cleanest kind of structural comparison. The conformational change is described at a resolution that supports it. Denervation causes the fetal form to return, and the return is why a drug can lose effect in a diseased muscle.
 

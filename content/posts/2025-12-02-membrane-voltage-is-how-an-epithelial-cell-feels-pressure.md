@@ -16,6 +16,6 @@ Signalling runs through Hippo and MAPK, both of which begin at the membrane, and
 
 Biomass density is an unusual variable to put at the centre of mechanotransduction, and it is measurable by interferometry. The measurement is what allows the authors to order the steps. Cell extrusion removes a cell that is out of place, and an epithelium that cannot extrude becomes disorganised.
 
-Epithelia are where density matters most, since a tissue that packs cells too tightly must remove some of them. Extrusion is a voltage-dependent decision under this model, and extrusion is how an epithelium keeps its own number. Cancer cells often have depolarised membranes, and a mechanotransduction route through voltage connects the observation to growth control.
+Epithelia are where density matters most, since a tissue that packs cells too tightly must remove some of them. Extrusion is a voltage-dependent decision under this model, and extrusion is how an epithelium keeps its own number. Cancer cells often have depolarized membranes, and a mechanotransduction route through voltage connects the observation to growth control.
 
 Cultured cells are the evidence and organoids, and a tissue under a microscope is not a tissue under load in a body. The claim is mechanistic and testable, and a voltage-sensitive dye in a developing embryo is the experiment that would test it. A voltage-sensitive dye is a standard tool, and a developing epithelium is thin enough to image.

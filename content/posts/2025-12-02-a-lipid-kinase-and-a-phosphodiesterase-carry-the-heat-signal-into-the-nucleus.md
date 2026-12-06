@@ -12,7 +12,7 @@ Heat stress remodels the lipids of the plasma membrane, and diacylglycerol kinas
 
 Metal-dependent phosphodiesterase 1 binds phosphatidic acid, and binding is what switches the enzyme on. The activated enzyme moves into the nucleus and degrades cyclic AMP, which changes the transcriptional landscape. Cyclic AMP is a second messenger that a plant uses in stress responses, and degrading it is a way to erase a signal. A heat sensor that is a lipid enzyme is a sensor that could be tuned chemically, and a sprayable protectant is the commercial dream.
 
-The two messengers run in series, with a lipid outside and a nucleotide inside, and the nuclear step is where a physical signal becomes a decision. A cascade that crosses a membrane and a nuclear envelope is a cascade that can amplify. A phosphodiesterase that moves into the nucleus is a protein with a localisation switch, and the switch is the lipid.
+The two messengers run in series, with a lipid outside and a nucleotide inside, and the nuclear step is where a physical signal becomes a decision. A cascade that crosses a membrane and a nuclear envelope is a cascade that can amplify. A phosphodiesterase that moves into the nucleus is a protein with a localization switch, and the switch is the lipid.
 
 A G protein subunit called thermotolerance 2 inhibits the kinase by dephosphorylating a serine, which closes a feedback loop. A brake on the sensor is what allows a plant to return to normal after the heat passes, and a sensor without a brake would exhaust the response. Dephosphorylation of a serine is a reversible modification, and reversible is what a thermostat needs.
 

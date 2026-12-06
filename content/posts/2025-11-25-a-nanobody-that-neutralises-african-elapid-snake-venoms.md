@@ -1,5 +1,5 @@
 ---
-slug: "a-nanobody-that-neutralises-african-elapid-snake-venoms"
+slug: "a-nanobody-that-neutralizes-african-elapid-snake-venoms"
 title: "Eight nanobodies cover 17 of 18 African elapid venoms"
 date: "2025-11-25T09:20:00+08:00"
 categories: [science]

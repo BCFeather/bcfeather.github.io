@@ -6,7 +6,7 @@ categories: [economy]
 description: "First-quarter output rose 0.5 per cent from the previous three months and 2.1 per cent at an annual rate, with consumption and exports doing the work ahead of the energy squeeze."
 ---
 
-Japan's economy grew 0.5 per cent in the January to March quarter and 2.1 per cent at an annual rate, the Cabinet Office reported on 19 May, beating forecasts of about 1.7 per cent and marking a second consecutive quarter of expansion. Private consumption rose 0.3 per cent, business investment 0.3 per cent and public demand 0.3 per cent, with exports up 1.7 per cent and imports 0.5 per cent. In nominal terms output rose 0.8 per cent on the quarter, 3.4 per cent annualised.
+Japan's economy grew 0.5 per cent in the January to March quarter and 2.1 per cent at an annual rate, the Cabinet Office reported on 19 May, beating forecasts of about 1.7 per cent and marking a second consecutive quarter of expansion. Private consumption rose 0.3 per cent, business investment 0.3 per cent and public demand 0.3 per cent, with exports up 1.7 per cent and imports 0.5 per cent. In nominal terms output rose 0.8 per cent on the quarter, 3.4 per cent annualized.
 
 Exports carried the quarter. Shipments to the United States recovered as automotive volumes returned after the tariff disruption of last year, and machinery and electrical equipment for industrial use held up. March exports were 11.5 per cent higher than a year earlier, with semiconductor equipment up 29.3 per cent, which is the same AI capital cycle that shows in China's customs data and in the orders of every equipment maker between Tokyo and Seoul.
 

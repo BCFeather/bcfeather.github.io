@@ -14,7 +14,7 @@ A soft matrix with fast relaxation supported normal acinus formation. Invasion r
 
 Independence is the design achievement. Stiffness and relaxation are coupled in a collagen gel and in Matrigel, and a material that decouples them turns a correlation into an experiment. Matrigel is derived from a mouse tumour, and the variability that comes with it is one reason the field has been hard to replicate.
 
-An engineered material is also reproducible, which matters for a field that has struggled to compare results between laboratories. A defined hydrogel is a baseline that a result can be measured against. Alginate is cheap and food-grade, and a material that a laboratory can make from a powder is a material that a start-up can standardise.
+An engineered material is also reproducible, which matters for a field that has struggled to compare results between laboratories. A defined hydrogel is a baseline that a result can be measured against. Alginate is cheap and food-grade, and a material that a laboratory can make from a powder is a material that a start-up can standardize.
 
 Alginate is not a protein, and it lacks the adhesion landscape of a real basement membrane. The peptide supplies one integrin-binding motif and a real membrane has many, which is the simplification the design accepts. Invasion in a dish is not metastasis in a patient, and the assay is a model of the first step.
 

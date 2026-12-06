@@ -10,7 +10,7 @@ A repeat protein is a chain of similar modules stacked into a solenoid, and its 
 
 The authors assemble a library of variants in which the repeats are mutated in a controlled way, and they measure folding for each variant. A consensus design, in which every repeat takes the most common residue at each position, folds well and it is the reference against which the variants are compared. The comparison isolates the effect of each deviation.
 
-Deviations that sit at the interfaces between modules are tolerated, and deviations that sit in the core are not. The pattern is what a simple model predicts, and the authors quantify how much destabilisation each class causes. The quantification is the contribution, since the qualitative rule was known. A deviation that is buried costs more than a deviation that is exposed, and the measurements confirm the ordering of the two classes.
+Deviations that sit at the interfaces between modules are tolerated, and deviations that sit in the core are not. The pattern is what a simple model predicts, and the authors quantify how much destabilization each class causes. The quantification is the contribution, since the qualitative rule was known. A deviation that is buried costs more than a deviation that is exposed, and the measurements confirm the ordering of the two classes.
 
 Folding kinetics turn out to depend on where the deviations are placed along the chain, because a module that folds early can seed the ones next to it. The authors show this by moving a destabilising mutation from one end to the other and watching the rate change. A route that starts in the middle is faster than one that starts at an end.
 

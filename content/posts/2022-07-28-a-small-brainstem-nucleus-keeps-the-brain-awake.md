@@ -3,12 +3,12 @@ slug: "a-small-brainstem-nucleus-keeps-the-brain-awake"
 title: "A small brainstem nucleus keeps the brain awake"
 date: "2022-07-28T17:30:00+08:00"
 categories: [science]
-description: "Activating one excitatory population in the midbrain wakes an anaesthetised animal within seconds, and silencing it deepens sleep."
+description: "Activating one excitatory population in the midbrain wakes an anaesthetized animal within seconds, and silencing it deepens sleep."
 ---
 
 Waking up is a switch that has to be thrown by a small number of cells, and the identity of those cells has been argued over for decades. The new work points to an excitatory population in a nucleus that sits between the midbrain and the pons, and it shows that the population is both necessary and sufficient for arousal. The demonstration uses the two tools that make such a claim possible. A switch that a few thousand cells can throw is a switch that a circuit can be mapped, and the paper maps it with two manipulations rather than with a correlate.
 
-One tool activates the cells with light, and a second silences them with a drug that the cells carry. Activation in an anaesthetised animal produces cortical signs of waking within a few seconds, and the animal moves. Silencing in an awake animal slows the cortex and the animal settles, which is the converse and it is the half of the argument that is usually missing.
+One tool activates the cells with light, and a second silences them with a drug that the cells carry. Activation in an anaesthetized animal produces cortical signs of waking within a few seconds, and the animal moves. Silencing in an awake animal slows the cortex and the animal settles, which is the converse and it is the half of the argument that is usually missing.
 
 The nucleus projects to the thalamus and to the basal forebrain, and the authors trace the projections and then test them one at a time. The thalamic branch carries most of the effect on the cortex, and the forebrain branch contributes to arousal without changing the cortical rhythm. Two branches with two jobs is the wiring pattern the paper describes.
 

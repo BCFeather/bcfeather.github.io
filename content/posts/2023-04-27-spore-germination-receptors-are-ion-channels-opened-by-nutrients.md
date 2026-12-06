@@ -3,7 +3,7 @@ slug: "spore-germination-receptors-are-ion-channels-opened-by-nutrients"
 title: "Spore germination receptors are ion channels opened by nutrients"
 date: "2023-04-27T09:00:00+08:00"
 categories: [science]
-description: "The conserved nutrient receptors in bacterial spore membranes assemble into oligomeric channels, and mutations that widened the pore triggered germination without nutrients while narrowing ones blocked ion release, showing that depolarisation starts the exit from dormancy."
+description: "The conserved nutrient receptors in bacterial spore membranes assemble into oligomeric channels, and mutations that widened the pore triggered germination without nutrients while narrowing ones blocked ion release, showing that depolarization starts the exit from dormancy."
 ---
 
 A spore waits for years and then wakes within minutes, and how a chemical signal becomes an irreversible decision had been unresolved. A paper in *Science* identifies the receptor as an ion channel and traces the path from nutrient to commitment. Spores resist heat, radiation and antibiotics, and that resistance is why the mechanism matters in food processing and in hospitals. Germination converts a dormant spore into a growing cell within minutes, and the conversion is irreversible once the coat is breached.
@@ -12,7 +12,7 @@ The receptors sit in the spore membrane and detect germinants, so their position
 
 Mutations predicted to widen the pore started germination with no nutrient present. A gain of function produced by widening the channel is direct evidence that ion flow, and not a bound ligand, is the trigger. Mutations that narrowed the pore blocked ion release and blocked germination, so the argument closes from both directions. The cortex is degraded by lytic enzymes, and those enzymes activate only after the ion signal has passed.
 
-Widened channels expressed during growth collapsed the membrane potential and killed the cells, which confirms what the pore does when it opens without a cue. Adding germinants to cells carrying normal receptors depolarised the membrane, and depolarisation is the physiological readout of channel opening. The native receptor and the mutated one therefore act through the same ion conducting step. Receptor mutants that stay open kill vegetative cells, which suggests that the pore has to be gated tightly.
+Widened channels expressed during growth collapsed the membrane potential and killed the cells, which confirms what the pore does when it opens without a cue. Adding germinants to cells carrying normal receptors depolarized the membrane, and depolarization is the physiological readout of channel opening. The native receptor and the mutated one therefore act through the same ion conducting step. Receptor mutants that stay open kill vegetative cells, which suggests that the pore has to be gated tightly.
 
 Potassium and other ions move within the first minute of germination, and ion movement precedes the restart of metabolism. Dipicolinic acid is released early as well, and its release gives the field a convenient marker for the point of no return. Dormancy keeps metabolism near zero, so a decision that consumes the spore coat has to be made quickly and without a trial period. Species of Bacillus and Clostridium share the receptor architecture, and the shared architecture spans very different niches.
 

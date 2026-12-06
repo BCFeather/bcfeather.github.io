@@ -6,7 +6,7 @@ categories: [science]
 description: "A cutinase from a soil fungus hydrolyses the ester bonds in a polyurethane foam, and the foam loses a fifth of its mass in four weeks at ambient temperature."
 ---
 
-Polyurethane is held together by a mixture of urethane and ester linkages, and the ester bonds are the ones that hydrolysis can reach. A fungus isolated from a landfill has been found to secrete an enzyme that cuts them, and the enzyme belongs to the cutinase family, which is the family that plants use to break down the cuticle of a leaf. The finding, published in *PNAS*, is the first case in which a single purified enzyme has been shown to depolymerise a commercial foam.
+Polyurethane is held together by a mixture of urethane and ester linkages, and the ester bonds are the ones that hydrolysis can reach. A fungus isolated from a landfill has been found to secrete an enzyme that cuts them, and the enzyme belongs to the cutinase family, which is the family that plants use to break down the cuticle of a leaf. The finding, published in *PNAS*, is the first case in which a single purified enzyme has been shown to depolymerize a commercial foam.
 
 Activity was measured on a polyester-based foam, the kind used in mattresses and shoe soles, incubated at 30 degrees Celsius in a buffer at pH 7.5. Mass loss over four weeks reached 21 per cent, and the products in solution were a mixture of oligomers and the diol that the foam was built from. A control incubated with a heat-denatured enzyme lost 2 per cent, which is the abiotic baseline.
 

@@ -12,7 +12,7 @@ A strategy called RNA codon expansion was built to create a blank codon that the
 
 Three codons were converted, pseudouridine-GA, -AA and -AG, and each was decoded by its own transfer RNA and synthetase pair. The three pairs were mutually orthogonal, meaning that each reads only its own codon and none interferes with the others or with the cell's normal translation. Orthogonality is what makes a three-codon system usable, because each new codon needs a decoder that ignores the other two and the twenty natural ones.
 
-Specificity was the point of the design. The system produced fewer off-target incorporations across the translatome and the proteome than stop-codon reassignment, because a pseudouridine codon is not recognised by any natural component and therefore has no competitor. Off-target incorporation is the failure that matters in a therapeutic protein, where one wrong residue can create an immunogenic species.
+Specificity was the point of the design. The system produced fewer off-target incorporations across the translatome and the proteome than stop-codon reassignment, because a pseudouridine codon is not recognized by any natural component and therefore has no competitor. Off-target incorporation is the failure that matters in a therapeutic protein, where one wrong residue can create an immunogenic species.
 
 The system also worked alongside conventional genetic code expansion, so a single cell could insert two different non-canonical amino acids at two defined sites. That combination is what a protein chemist needs to attach two orthogonal labels or two reactive handles in one chain.
 

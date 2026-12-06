@@ -3,7 +3,7 @@ slug: "two-macrophage-genes-sorted-head-and-neck-tumours-better-than-the-m1-and-
 title: "Two macrophage genes sorted head and neck tumours better than the M1 and M2 labels"
 date: "2023-08-03T11:00:00+08:00"
 categories: [science]
-description: "Polarity measured by CXCL9 and SPP1 expression, rather than by the conventional M1 and M2 markers, predicted outcome across 52 head and neck tumours and organised a coordinated network of immune programmes, *Science* reports."
+description: "Polarity measured by CXCL9 and SPP1 expression, rather than by the conventional M1 and M2 markers, predicted outcome across 52 head and neck tumours and organized a coordinated network of immune programmes, *Science* reports."
 ---
 The M1 and M2 classification of macrophages has been useful for describing inflammation in a dish and unreliable for describing a tumour. Real tumours contain macrophages that express mixtures of both programmes, and the labels say little about what the cells are doing to the cancer around them. Single-cell studies have made the mismatch worse by showing that individual macrophages co-express markers of both states inside the same tumour.
 

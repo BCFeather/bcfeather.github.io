@@ -12,7 +12,7 @@ The authors built a framework in which habitat quantity and quality are varied t
 
 At low habitat quality, hoverflies had the lowest threshold at six per cent semi-natural cover in the landscape. Wild bees needed more and honeybees more again, a pattern that follows from body size and foraging range. For a farmer, six per cent of a holding is a real cost, and a scheme that pays for the sixth per cent pays for the thing that makes the rest work.
 
-Below the threshold, improving quality did not raise abundance. A flower strip in a landscape with almost no semi-natural habitat is a strip a pollinator cannot reach, because the population that would colonise it is not there. Area is also connectivity, since six per cent in one block is not the same as six per cent scattered in strips along every field.
+Below the threshold, improving quality did not raise abundance. A flower strip in a landscape with almost no semi-natural habitat is a strip a pollinator cannot reach, because the population that would colonize it is not there. Area is also connectivity, since six per cent in one block is not the same as six per cent scattered in strips along every field.
 
 Thresholds are a policy instrument, and a number is easier to legislate than a principle. Six per cent is a number a planning authority can put in a local plan, and a defensible number is one a developer will challenge. An interval around a threshold is a nuisance for a legislator and a necessity for a scientist, and the paper reports both the number and the uncertainty that comes with it.
 

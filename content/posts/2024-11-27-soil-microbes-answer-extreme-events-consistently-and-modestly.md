@@ -18,4 +18,4 @@ The response was phylogenetically conserved, which means that related taxa behav
 
 Heat had the largest effect, raising dormancy and sporulation genes and lowering metabolic versatility, and a shift towards dormancy is a sensible strategy for a stress. Dormancy and sporulation are survival strategies, and a shift towards them is a withdrawal rather than an adaptation. Extreme events are defined by rarity, and a laboratory shock is a proxy for rarity rather than a copy of it.
 
-Predictability is the practical result, since a model can use taxonomy and climate to forecast a response. Metabolic versatility fell, which suggests that the community specialised under stress. A predictable response can be included in a biogeochemical model, and a model is how a microbial result reaches a climate projection.
+Predictability is the practical result, since a model can use taxonomy and climate to forecast a response. Metabolic versatility fell, which suggests that the community specialized under stress. A predictable response can be included in a biogeochemical model, and a model is how a microbial result reaches a climate projection.

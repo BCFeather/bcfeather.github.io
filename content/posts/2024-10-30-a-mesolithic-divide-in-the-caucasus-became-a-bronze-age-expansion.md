@@ -6,7 +6,7 @@ categories: [science]
 description: "Genome-wide data from 131 individuals across 38 sites showed a strong Mesolithic difference between the north and south of the Caucasus, the formation of steppe ancestry in the Eneolithic, and a mobile pastoral society in the Bronze Age."
 ---
 
-A mountain range between two seas, the Caucasus records some of the earliest metalworking and the earliest steppe pastoralists in its archaeology. A paper in *Nature* adds genomes from a six thousand year span. A mountain range of this height separates climates as well as peoples, and a pass is the only route between the two slopes. Mobile pastoralism requires animals, pasture and a social organisation that can move, and a genome can say little about the last of those.
+A mountain range between two seas, the Caucasus records some of the earliest metalworking and the earliest steppe pastoralists in its archaeology. A paper in *Nature* adds genomes from a six thousand year span. A mountain range of this height separates climates as well as peoples, and a pass is the only route between the two slopes. Mobile pastoralism requires animals, pasture and a social organization that can move, and a genome can say little about the last of those.
 
 One hundred and thirty one individuals from thirty eight sites is a dataset large enough to resolve structure, and structure is what a mountainous region produces. Geography that fragments populations leaves a genetic signature. Genome-wide data from ancient bone is now routine, and routine data collection is what allows a regional synthesis. Burial context carries the archaeology, and a genome with a burial is a genome with a social position.
 

@@ -12,7 +12,7 @@ Lipopolysaccharide from feed was found in the gut in quantities large enough to 
 
 The endotoxin reached the immune system in a packaged form, carried on lipid particles rather than dissolved in the lumen, and the packaging decided which cells saw it. A bolus of free endotoxin produced inflammation; the packaged form produced antibody. A lipid particle that carries endotoxin into the lymph is a delivery system that a bacterium does not build, and the host builds it from what it absorbed.
 
-Germ-free mice colonised with a defined community reproduced the effect only when the diet contained the endotoxin, which separates the bacterial signal from the dietary one. The defined community gave the same result in two different mouse facilities, which is the sort of replication that husbandry differences usually destroy. An antibody repertoire is also a memory, and a mouse that never met the signal has no memory of the bacteria it covers.
+Germ-free mice colonized with a defined community reproduced the effect only when the diet contained the endotoxin, which separates the bacterial signal from the dietary one. The defined community gave the same result in two different mouse facilities, which is the sort of replication that husbandry differences usually destroy. An antibody repertoire is also a memory, and a mouse that never met the signal has no memory of the bacteria it covers.
 
 Diet therefore has a role in immune development that is not about nutrition. What an animal eats carries a signal about the microbial world, and the gut uses that signal to decide which bacteria to cover. Diet therefore has a role in immune development that is not about nutrition, and it works by carrying a message about the microbial world.
 

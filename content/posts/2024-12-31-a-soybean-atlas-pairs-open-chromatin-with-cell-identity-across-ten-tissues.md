@@ -16,6 +16,6 @@ Accessible chromatin was measured in the same cells, and pairing expression with
 
 Nearly 40 per cent of the accessible regions were specific to a cell type, and specificity is what makes a region informative. Soybean is the world's largest source of plant protein, and a regulatory map is a route to improving it. Cell type specific enhancers are the raw material of synthetic promoters, and a promoter is a tool for engineering. Stress responses were not the focus, and field conditions would add another layer.
 
-New transcription factor motifs were enriched de novo, and a motif found from the data is a prediction rather than an assumption. Legume nitrogen fixation saves fertiliser, and the genetics of the symbiosis is a target for breeding. Expression and accessibility measured in the same nucleus raise the confidence of a link between them. Gene regulatory networks in plants are less mapped than in animals, and a crop atlas narrows that gap.
+New transcription factor motifs were enriched de novo, and a motif found from the data is a prediction rather than an assumption. Legume nitrogen fixation saves fertilizer, and the genetics of the symbiosis is a target for breeding. Expression and accessibility measured in the same nucleus raise the confidence of a link between them. Gene regulatory networks in plants are less mapped than in animals, and a crop atlas narrows that gap.
 
 Regulatory networks for symbiotic nitrogen fixation were compared with other legumes, and conservation of a network is evidence that it matters.

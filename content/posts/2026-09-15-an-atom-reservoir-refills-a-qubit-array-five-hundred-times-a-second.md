@@ -3,7 +3,7 @@ slug: "an-atom-reservoir-refills-a-qubit-array-five-hundred-times-a-second"
 title: "An atom reservoir refills a qubit array five hundred times a second"
 date: "2026-09-15T11:20:00+08:00"
 categories: [technology]
-description: "A continuously loaded reservoir beside the computing zone lets optical tweezers replace lost ytterbium atoms at up to 500 per second, and a randomized array initialises 30 qubits per second without disturbing the atoms already computing."
+description: "A continuously loaded reservoir beside the computing zone lets optical tweezers replace lost ytterbium atoms at up to 500 per second, and a randomized array initializes 30 qubits per second without disturbing the atoms already computing."
 ---
 
 Arrays of neutral atoms are among the most promising platforms for a large quantum processor, and their weakness is loss. Atoms escape from their traps, and every escape removes a qubit in the middle of a circuit. Replacing one atom in existing designs takes far longer than the gate or measurement that the circuit needs, which caps how deep a calculation can run. A circuit a thousand gates deep loses atoms steadily, and a processor that cannot replace them has a hard ceiling on depth.

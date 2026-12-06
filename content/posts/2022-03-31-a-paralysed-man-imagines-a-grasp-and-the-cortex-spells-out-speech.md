@@ -10,7 +10,7 @@ Brain-machine interfaces for paralysis have concentrated on the motor cortex, wh
 
 Over several months of sessions with a chronic array, the authors recorded from the supramarginal gyrus, the ventral premotor cortex and the somatosensory cortex of a tetraplegic participant while he imagined grasping and while he attempted to speak. The grasp network is active during both, because the language system recruits it for the semantic and motor aspects of words. The recordings therefore contained information about both behaviours.
 
-Decoding worked for both. A classifier trained on the grasp trials predicted the intended grasp type, and a decoder trained on the speech trials predicted words from the attempted vocalisation. The accuracy was lower than the best dedicated interfaces, and it was high enough to control a cursor and to produce a small vocabulary, which is the range that a communication device needs.
+Decoding worked for both. A classifier trained on the grasp trials predicted the intended grasp type, and a decoder trained on the speech trials predicted words from the attempted vocalization. The accuracy was lower than the best dedicated interfaces, and it was high enough to control a cursor and to produce a small vocabulary, which is the range that a communication device needs.
 
 When the two decoders were compared channel by channel, the information is separable. The two decoders used overlapping but distinct sets of channels, and a combined decoder performed better than either alone. That means the same implant can serve both functions without one interfering with the other, which is the practical claim that the paper makes.
 

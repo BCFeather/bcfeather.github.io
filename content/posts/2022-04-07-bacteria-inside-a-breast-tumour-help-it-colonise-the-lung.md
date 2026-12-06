@@ -1,9 +1,9 @@
 ---
-slug: "bacteria-inside-a-breast-tumour-help-it-colonise-the-lung"
-title: "Bacteria inside a breast tumour help it colonise the lung"
+slug: "bacteria-inside-a-breast-tumour-help-it-colonize-the-lung"
+title: "Bacteria inside a breast tumour help it colonize the lung"
 date: "2022-04-07T10:02:00+08:00"
 categories: [science]
-description: "Bacteria that live inside breast cancer cells reorganise the cytoskeleton so that the cells survive the shear stress of the bloodstream, which raises the number of metastases that form in the lung."
+description: "Bacteria that live inside breast cancer cells reorganize the cytoskeleton so that the cells survive the shear stress of the bloodstream, which raises the number of metastases that form in the lung."
 ---
 
 A tumour is not sterile, and bacteria have been found inside tumour cells in several cancer types. The finding was a curiosity until sequencing became cheap enough to survey cohorts, and the surveys showed that the bacterial load differs between tumour types and between patients. What the bacteria do inside a tumour cell has been an open question. A tumour that is not sterile is a tumour whose behaviour may depend on an organism that nobody was culturing.

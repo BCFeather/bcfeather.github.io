@@ -16,6 +16,6 @@ Paired with a hydrogel-based clearing method and read in virtual reality, the pi
 
 Off-target binding is the reason covalent drugs fail in the clinic, and a map that shows every tissue where a drug sits turns a biochemistry problem into an anatomy problem. Liver and kidney concentrations are expected, and binding in a tissue nobody suspected is the finding that changes a safety assessment. Cellular resolution across a whole animal is a claim about the microscope and about the labelling, and both have to be honest.
 
-The method can be applied to any compound with a clickable handle, which is most of the current covalent inhibitor class. A platform that generalises is a platform that a pharmaceutical company can put in the pipeline. Kinases are the largest druggable family, and a map of their occupancy is a map of side effects before a trial finds them.
+The method can be applied to any compound with a clickable handle, which is most of the current covalent inhibitor class. A platform that generalizes is a platform that a pharmaceutical company can put in the pipeline. Kinases are the largest druggable family, and a map of their occupancy is a map of side effects before a trial finds them.
 
 The resolution is cellular and the throughput is one animal per run, and a mouse is not a human in the distribution of a drug. The method is a preclinical tool, and the class it serves is growing. Tissue clearing works on fixed tissue, so the drug has to be bound covalently, which is why the method suits this class so well.

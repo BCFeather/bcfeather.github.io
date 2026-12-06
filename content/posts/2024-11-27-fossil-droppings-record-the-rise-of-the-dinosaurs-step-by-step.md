@@ -16,6 +16,6 @@ Bromalites increased in size and diversity across the interval, and an increase 
 
 The pattern is stepwise and not gradual, with an early replacement of non-dinosaur guild members by opportunistic and omnivorous precursors. A two-stage replacement is a different story from a single competitive sweep. Predator-prey links reconstructed from content are direct evidence, and a direct link is stronger than an inference from tooth shape. A food web is a network, and a network reconstructed from fossils is rare enough to be worth the effort.
 
-Insect and fish eating forms appear later, which suggests that the new faunas partitioned resources as they diversified. Partitioning is what an expanding ecospace looks like. Early dinosaurs were small and opportunistic, and an opportunistic diet is what a colonising guild member would have.
+Insect and fish eating forms appear later, which suggests that the new faunas partitioned resources as they diversified. Partitioning is what an expanding ecospace looks like. Early dinosaurs were small and opportunistic, and an opportunistic diet is what a colonizing guild member would have.
 
 Climate and plant data were integrated with the feeding evidence, and three lines of evidence together support a scenario that one alone would not. Plant data show a change in vegetation across the interval, and a change in the base of the food web changes what is available above it.

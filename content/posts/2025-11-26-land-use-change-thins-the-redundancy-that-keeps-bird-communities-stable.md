@@ -12,7 +12,7 @@ One answer is that the sensitive species are the fragile ones, so removing them 
 
 Morphological measurements of 3,696 bird species were used to estimate functional diversity, and the analysis covered 1,281 sites with differing histories of anthropogenic land-use change. Extinction simulations then asked what further species loss would do to the functions those communities provide. The simulation removes species at random or by sensitivity, and both orders produce the same acceleration, which strengthens the conclusion.
 
-The answer is the pessimistic one. The proportion of disturbance-tolerant species rises after land-use change, and this rise does not stabilise the community, because the tolerant species duplicate one another rather than spreading across the functional space. Land-use change here means the conversion of forest to agriculture and to settlement, and the sites span several continents.
+The answer is the pessimistic one. The proportion of disturbance-tolerant species rises after land-use change, and this rise does not stabilize the community, because the tolerant species duplicate one another rather than spreading across the functional space. Land-use change here means the conversion of forest to agriculture and to settlement, and the sites span several continents.
 
 Redundancy is the quantity that matters, and it falls because a few generalists replace many specialists. A community with little redundancy loses a function when it loses the last species that performs it, and the simulations show accelerated functional loss for relatively few additional extinctions. A community that has lost redundancy looks intact in a birdwatcher's list and fragile in a nutrient budget, and the divergence is the warning.
 

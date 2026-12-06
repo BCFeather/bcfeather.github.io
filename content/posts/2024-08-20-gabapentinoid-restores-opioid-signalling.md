@@ -3,7 +3,7 @@ slug: "gabapentinoid-restores-opioid-signalling"
 title: "Gabapentinoid restores opioid signalling in injured sensory neurons"
 date: "2024-08-20T09:55:00+08:00"
 categories: [science]
-description: "A study in *PNAS* traces the synergy between gabapentinoids and opioids to a calcium-channel subunit that reorganises signalling in pain-sensing neurons."
+description: "A study in *PNAS* traces the synergy between gabapentinoids and opioids to a calcium-channel subunit that reorganizes signalling in pain-sensing neurons."
 ---
 
 Gabapentin and pregabalin are prescribed for nerve pain, and their benefit is modest when they are used alone. Combined with an opioid they do better, and the combination has been used clinically for years without a mechanism. The drugs bind a calcium-channel subunit, which should reduce transmitter release and not potentiate a receptor. The apparent contradiction is what a study in *PNAS* on 20 August 2024 resolves. A modest benefit alone and a larger one together is a pattern that the field has described and not explained.

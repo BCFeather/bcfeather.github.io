@@ -16,6 +16,6 @@ The assembly is designed to disassemble. A polycation that binds mRNA tightly pr
 
 Safety is addressed at the level of a first pass. The particles are cleared within days, and liver uptake is the dominant route, as it is for most systemic carriers. Repeated dosing produced an antibody response against the carrier, which is the limitation that any repeated-administration programme would face. Repeated dosing is where most carriers fail, and the antibody response is the evidence.
 
-What the study cannot show is that a human monocyte takes up the same particle at the same rate. Blood is a different medium from the mouse's, and the complement proteins that opsonise a particle differ between species. A human whole-blood assay would be the first translational test, and it is straightforward. Whole blood is the assay that would settle the species question, and it is cheap.
+What the study cannot show is that a human monocyte takes up the same particle at the same rate. Blood is a different medium from the mouse's, and the complement proteins that opsonize a particle differ between species. A human whole-blood assay would be the first translational test, and it is straightforward. Whole blood is the assay that would settle the species question, and it is cheap.
 
 The appeal of the approach is that it uses a cell the body already sends to the site. That is a delivery strategy rather than a drug, and the payload is what would change between applications. A delivery strategy without a payload is a platform, and platforms are judged on their second application.

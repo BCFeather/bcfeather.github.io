@@ -3,7 +3,7 @@ slug: "the-liver-senses-leucine-in-zones-and-sets-the-response-to-a-meal"
 title: "The liver senses leucine in zones and sets the response to a meal"
 date: "2022-06-30T09:58:00+08:00"
 categories: [science]
-description: "Sestrin proteins bind leucine in the periportal zone of the liver and hold mTORC1 down there, which organises the organ's response to dietary protein."
+description: "Sestrin proteins bind leucine in the periportal zone of the liver and hold mTORC1 down there, which organizes the organ's response to dietary protein."
 ---
 
 A meal delivers amino acids to the liver, and the organ decides whether to build protein or to burn fuel. The decision is made by a kinase called mTORC1, which is active when amino acids are plentiful. The kinase is present in every cell of the liver and its activity is not uniform. A pattern of activity across the lobule would explain how one organ does several jobs. A liver that treats every cell the same cannot do two jobs at once, and the zonation is how the organ solves the problem.

@@ -18,4 +18,4 @@ Calculations of the electronic and nuclear structure then estimate the sensitivi
 
 One of a family, and the framework for producing and cooling radioactive molecules is the general result. A search that fails to find a dipole moment sets a limit, and a limit is a contribution whether or not a signal appears. The measurement would set a limit, and a limit that is ten times tighter constrains theories of new physics at scales no collider can reach.
 
-Background from the radioactivity itself is the challenge, since decays ionise and heat the sample. The group reports the transition and the sensitivity, and a measurement is the next paper. The apparatus is a beam source and a laser, and a beam line for radioactive material is a facility rather than a tabletop experiment.
+Background from the radioactivity itself is the challenge, since decays ionize and heat the sample. The group reports the transition and the sensitivity, and a measurement is the next paper. The apparatus is a beam source and a laser, and a beam line for radioactive material is a facility rather than a tabletop experiment.

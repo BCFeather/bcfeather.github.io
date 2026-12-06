@@ -3,14 +3,14 @@ slug: "language-models-simulate-altruism-without-being-taught-the-game"
 title: "Language models simulate altruism without being taught the game"
 date: "2025-07-28T11:15:00+08:00"
 categories: [science]
-description: "Asked to split a sum as a dictator would, text-davinci-003 gave money away while maximising its own payoff in a task without a partner, and GPT-4 behaved the same way."
+description: "Asked to split a sum as a dictator would, text-davinci-003 gave money away while maximizing its own payoff in a task without a partner, and GPT-4 behaved the same way."
 ---
 
 Altruism is measured in people with games that cost the giver something. In a dictator game one player divides an endowment and the other can only accept, and the share given away is read as a preference for another person's payoff over one's own. The design has been run for decades, and its results are in the training data of every large language model.
 
 In late 2022 and early 2023, several models then in wide use were prompted with text inputs modelled on those experiments, and their completions were scored as allocations. The work appeared in *Nature Human Behaviour* on 28 July 2025.
 
-One model in the initial set consistently maximised payoff in a non-social decision task and gave substantially away in the dictator game. The contrast is the finding: the same model, in the same session, treats a decision with a partner differently from one without. A model trained to predict the next token has read a great many published dictator games, and the share it gives away sits inside the range those papers report, which is either evidence of learning or evidence of recall depending on the control.
+One model in the initial set consistently maximized payoff in a non-social decision task and gave substantially away in the dictator game. The contrast is the finding: the same model, in the same session, treats a decision with a partner differently from one without. A model trained to predict the next token has read a great many published dictator games, and the share it gives away sits inside the range those papers report, which is either evidence of learning or evidence of recall depending on the control.
 
 The result replicated when the prompts were rephrased, when model parameters were varied, when the currency in the prompt was changed from dollars to tokens, and when a later model, GPT-4, was substituted. Explainable artificial intelligence techniques then probed what carried the behaviour.
 

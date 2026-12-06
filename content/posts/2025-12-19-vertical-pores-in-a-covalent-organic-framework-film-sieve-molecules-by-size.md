@@ -12,7 +12,7 @@ Covalent organic frameworks are crystalline polymers with pores of a chosen size
 
 Self-templating assembly places building units at an organic and aqueous interface, where amphiphilicity confines them and aligns them. Alignment is what turns a random coating into a lattice, and the interfacial route is scalable. A crystalline framework has one pore size, and a single pore size is the definition of a molecular sieve. Reported permeances in two-dimensional membranes have been hard to compare, since the geometry of each test differs.
 
-Interlayer gaps below four angstroms reject hydrated ions and small neutral molecules, and the vertical films outperformed conventional ones on all three classes tested. A pore of that size is the size that separates water from salt. Interfacial polymerisation is the industrial route to a thin-film composite, and a self-templating variant fits the same equipment.
+Interlayer gaps below four angstroms reject hydrated ions and small neutral molecules, and the vertical films outperformed conventional ones on all three classes tested. A pore of that size is the size that separates water from salt. Interfacial polymerization is the industrial route to a thin-film composite, and a self-templating variant fits the same equipment.
 
 Desalination and solvent recovery are the markets, and both are dominated by polyamide membranes with a trade-off between permeability and selectivity. A crystalline channel with a defined size is an attempt to escape that trade-off. Forward osmosis and organic solvent filtration are the applications where a robust crystalline layer would matter most.
 

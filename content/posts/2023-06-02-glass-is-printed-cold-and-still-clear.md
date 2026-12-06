@@ -10,7 +10,7 @@ Glass is made by melting, and melting is hot. A process that prints glass theref
 
 In *Science* on 2 June 2023, the furnace is avoided. The authors print a colloidal ink of silica nanoparticles, dry it, and consolidate it at a temperature low enough that the structure survives, producing a transparent solid.
 
-Consolidation is the chemistry. A nanoparticle's surface carries silanol groups, and a catalyst promotes their condensation into siloxane bridges at a temperature far below the bulk glass transition. Formulation of the ink is the enabling detail, since a colloid stable enough to print and reactive enough to consolidate is a narrow window, and the solvent and stabiliser choices define it.
+Consolidation is the chemistry. A nanoparticle's surface carries silanol groups, and a catalyst promotes their condensation into siloxane bridges at a temperature far below the bulk glass transition. Formulation of the ink is the enabling detail, since a colloid stable enough to print and reactive enough to consolidate is a narrow window, and the solvent and stabilizer choices define it.
 
 Shrinkage poses the problem. A printed body loses volume as particles fuse, and a structure designed at the ink's scale will be smaller afterwards, so compensation has to be built into the design. Optics supply the test, because a transparent body scatters little light, and transmission across the visible range shows residual porosity below the level that would scatter.
 

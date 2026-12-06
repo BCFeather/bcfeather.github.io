@@ -16,6 +16,6 @@ Single-cell sequencing revealed clonal expansion of the infiltrating regulatory 
 
 Three days is a window a clinician can reach, unlike the first hour. A treatment that expands regulatory cells after the patient arrives is a treatment a hospital can give. A regulatory cell that persists in the cord for weeks could hold the lesion in a repair-permissive state, and the time course is reported.
 
-Human relevance is inferential, since the work is in mice and the human cord is larger and differently vascularised. Human regulatory T cells are being expanded for other indications, which gives the idea a clinical template. The clinical path would be a cell product, and a cell product for spinal injury faces a regulatory bar that a drug does not.
+Human relevance is inferential, since the work is in mice and the human cord is larger and differently vascularized. Human regulatory T cells are being expanded for other indications, which gives the idea a clinical template. The clinical path would be a cell product, and a cell product for spinal injury faces a regulatory bar that a drug does not.
 
 The partnership is the finding: a T cell that does not kill but instructs, and a microglial cell that does the clearing. Inflammation in the cord is usually described as a problem to suppress, and this describes a subset that is part of the repair. A partnership between two cell types is also a target for a small molecule, if the mediator is a lipid a drug can mimic.

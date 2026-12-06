@@ -6,7 +6,7 @@ categories: [science]
 description: "Treated as a discrete stochastic dynamical system, a language model can be pushed to almost any next token by a prompt of at most ten tokens, and very short prompts can turn the least likely continuation into the most likely one."
 ---
 
-Prompt engineering is practiced everywhere and explained almost nowhere, which is why it is usually taught as a set of tricks rather than as a consequence of how the model works. A control-theoretic account of prompting is an attempt to give the tricks a foundation. A prompt that changes the answer is evidence that the mapping from context to output is not a lookup table.
+Prompt engineering is practised everywhere and explained almost nowhere, which is why it is usually taught as a set of tricks rather than as a consequence of how the model works. A control-theoretic account of prompting is an attempt to give the tricks a foundation. A prompt that changes the answer is evidence that the mapping from context to output is not a lookup table.
 
 Framing the model as a discrete stochastic dynamical system is what makes the question well posed. A language model maps a sequence of tokens to a distribution over the next token, and a prompt moves the state of that system, so asking which outputs are reachable is a controllability question. The context is the state, the model is the transition, and the distribution is the observable.
 

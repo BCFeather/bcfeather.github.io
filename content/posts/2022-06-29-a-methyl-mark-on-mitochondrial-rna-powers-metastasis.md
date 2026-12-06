@@ -3,7 +3,7 @@ slug: "a-methyl-mark-on-mitochondrial-rna-powers-metastasis"
 title: "A methyl mark on mitochondrial RNA powers metastasis"
 date: "2022-06-29T13:05:00+08:00"
 categories: [science]
-description: "Two modifications installed by NSUN3 raise the translation of mitochondrially encoded subunits and give a cancer cell the metabolic flexibility to colonise a distant organ."
+description: "Two modifications installed by NSUN3 raise the translation of mitochondrially encoded subunits and give a cancer cell the metabolic flexibility to colonize a distant organ."
 ---
 
 A metastatic cell needs energy in a new tissue. The environment is different and the blood supply is poor, and a cell that can switch between fuels survives. Mitochondria are the organelle that does the switching. A programme that adjusts the organelle would be a programme that a metastasis requires. A cell that arrives in a tissue with a poor supply has to use whatever fuel is present, and the flexibility is a property of the organelle.

@@ -16,6 +16,6 @@ Canyon walls focus the tide, and the internal waves that break against them are 
 
 Water that rises along the boundary exchanges heat and properties with the interior, and the exchange is adiabatic in the sense that it happens without a surface flux. A pathway with an exchange is a pathway with consequences for tracers. Abyssal water returns to the surface over centuries, and a boundary route shortens the path and changes the chemistry. Direct evidence of a pathway changes a budget from an inference into a measurement, and budgets are what models are built on.
 
-One canyon is not the global ocean, and the authors are explicit that the measurement needs to be repeated elsewhere. A mechanism observed once is a hypothesis with a rate attached. Climate models resolve canyons poorly, so a boundary process at this rate is a term that is parameterised rather than computed.
+One canyon is not the global ocean, and the authors are explicit that the measurement needs to be repeated elsewhere. A mechanism observed once is a hypothesis with a rate attached. Climate models resolve canyons poorly, so a boundary process at this rate is a term that is parameterized rather than computed.
 
 Consequences for carbon and heat budgets, since a hundred metres a day at a boundary is faster than the basin-scale numbers assume. A model that misses the boundary misses the return flow. One canyon in one ocean is a case study, and the authors call for a survey rather than a global number.

@@ -12,7 +12,7 @@ Compaction raises ethylene in the root, and ethylene upregulates Auxin Response 
 
 Repressing cellulose synthase reduces the cellulose laid into the wall, and a wall with less cellulose is a wall that yields. The geometry follows, since the cortex thins while the epidermis thickens, and the root expands radially rather than lengthening. Epidermal thickening adds strength where the root meets the soil, and the two changes together are an engineering solution. Hormone signalling and wall chemistry are usually studied apart, and a paper that joins them is a paper that a breeder can use.
 
-The division of labour between the two layers is the result that a physiologist would not have guessed. A thin cortex and a thick epidermis is a pressurised tube, and a pressurised tube is what a root needs to crack a compacted horizon. Auxin and ethylene interact in root growth, and the paper separates the ethylene branch from the auxin one.
+The division of labour between the two layers is the result that a physiologist would not have guessed. A thin cortex and a thick epidermis is a pressurized tube, and a pressurized tube is what a root needs to crack a compacted horizon. Auxin and ethylene interact in root growth, and the paper separates the ethylene branch from the auxin one.
 
 Cellulose synthesis is the most energy-expensive process in a plant cell, and adjusting it dynamically is cheaper than rebuilding a wall. A hormone that tunes transcription of a synthase is a control knob on mechanics, and mechanics is what a root contends with. Cellulose synthase is a family of membrane complexes, and repressing a subset changes the microfibril orientation as well as the amount.
 

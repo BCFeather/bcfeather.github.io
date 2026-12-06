@@ -6,7 +6,7 @@ categories: [science]
 description: "A three-dimensional metal-organic framework captures ammonia by inserting it cooperatively into its metal-linker bonds, a mechanism that could separate the gas from industrial streams."
 ---
 
-Ammonia is a candidate fuel and a fertiliser feedstock, and storing it is awkward. It is a gas at room temperature, it liquefies only under pressure or at low temperature, and it attacks many of the materials that would hold it. A solid that absorbs ammonia reversibly at moderate conditions would change how the chemical is handled.
+Ammonia is a candidate fuel and a fertilizer feedstock, and storing it is awkward. It is a gas at room temperature, it liquefies only under pressure or at low temperature, and it attacks many of the materials that would hold it. A solid that absorbs ammonia reversibly at moderate conditions would change how the chemical is handled.
 
 The material reported in *Nature*, 11 January 2023 is a metal-organic framework that takes up ammonia by a mechanism the field had not used for this gas. Benjamin Snyder, Ari Turkiewicz, Jeffrey Long and colleagues find that ammonia inserts into the metal-linker bond of the framework, a cooperative reaction that converts the three-dimensional structure into a dense one-dimensional coordination polymer. Cooperative insertion is a different process from physisorption. In a porous solid, gas molecules sit in pores and the uptake is a smooth function of pressure. In an insertion reaction, the first insertion makes the next one easier, and the uptake jumps at a threshold pressure, which is the signature of a phase change rather than of filling.
 

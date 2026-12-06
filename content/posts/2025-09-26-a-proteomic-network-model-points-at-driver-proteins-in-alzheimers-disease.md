@@ -14,7 +14,7 @@ The models recover known biology and nominate drivers that were not previously i
 
 Region specificity is part of the design, since hippocampus and cortex are affected in sequence and a protein that changes in one may not change in the other. A model that averages the brain averages away the sequence. The proteome is deep but not complete, and a driver present at low abundance may be missing from the data rather than from the disease.
 
-Multiscale means modules within modules, which is how a cell is organised. A module is a candidate target in a way that a single protein in a list is not. Genetic instruments exist for a minority of proteins, so the causal argument covers a subset of the nominations.
+Multiscale means modules within modules, which is how a cell is organized. A module is a candidate target in a way that a single protein in a list is not. Genetic instruments exist for a minority of proteins, so the causal argument covers a subset of the nominations.
 
 Proteomics of post-mortem tissue captures the end of a disease as well as its cause, and a protein that rises because cells are dying is a marker rather than a driver. The authors address causality with genetic instruments where they exist. The result is a map rather than a target, and a map is what a field needs when it has more loci than hypotheses.
 

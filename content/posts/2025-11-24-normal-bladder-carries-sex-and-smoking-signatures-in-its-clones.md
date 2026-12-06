@@ -10,7 +10,7 @@ Bladder cancer is three to four times more common in men than in women, and smok
 
 Sex is one axis of the pattern. The landscape of drivers and expansions differs between men and women in ways that are not explained by smoking alone, and the difference is offered as part of the reason the incidence differs. Hormones, anatomy and the urinary environment all vary between sexes, and the clone maps are the first place where those influences can be separated from each other.
 
-Smoking is the other axis. Tissue from smokers carries a mutation spectrum that reflects the carcinogens in tobacco smoke, and the spectrum is recognisable even in people who have never had a tumour. The implication is that the exposure leaves a durable record, and that the record can be read as an individual's history rather than inferred from a questionnaire.
+Smoking is the other axis. Tissue from smokers carries a mutation spectrum that reflects the carcinogens in tobacco smoke, and the spectrum is recognizable even in people who have never had a tumour. The implication is that the exposure leaves a durable record, and that the record can be read as an individual's history rather than inferred from a questionnaire.
 
 The clinical use would be risk stratification. A bladder that already carries several expanded clones in driver genes is a bladder closer to cancer than one that does not, and surveillance could be targeted at the people who carry them. That step requires prospective data, because a clone is not a tumour and most clones never become one.
 

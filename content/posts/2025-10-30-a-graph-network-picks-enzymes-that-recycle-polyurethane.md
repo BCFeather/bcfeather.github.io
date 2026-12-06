@@ -10,7 +10,7 @@ Polyurethane is a thermoset, and a thermoset cannot be melted and remoulded. Rec
 
 Glycolysis is the industrial process that breaks a polyurethane down in a diol at temperature, and it works with a catalyst that is harsh. An enzyme that survived that condition would allow a gentler process. The authors built GRASE, a graph neural network that recommends candidate enzymes, and used it to find urethanases that work under glycolysis conditions. The study appeared in *Science* on 30 October 2025. Polyurethane foam is the largest fraction of the waste stream, and a process that handles foam handles the problem.
 
-A recommendation model trained on sequence and structure is a way to search a space that a literature review cannot cover. The candidates it returns are hypotheses, and the paper tests them. Urethanases are a young enzyme family, and the number that have been characterised is small, which is why a model that recommends is useful.
+A recommendation model trained on sequence and structure is a way to search a space that a literature review cannot cover. The candidates it returns are hypotheses, and the paper tests them. Urethanases are a young enzyme family, and the number that have been characterized is small, which is why a model that recommends is useful.
 
 Glycolysis conditions are hostile to a protein, since a diol at temperature denatures most enzymes. An enzyme that is active there is an enzyme with an unusual stability, and stability is the property that a screening campaign usually filters for last. A diol at temperature is also a solvent that dissolves the polymer, so the enzyme acts in a single phase rather than at a surface.
 

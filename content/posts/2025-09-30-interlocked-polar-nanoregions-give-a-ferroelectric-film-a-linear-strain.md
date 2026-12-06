@@ -14,7 +14,7 @@ The films are epitaxial and spin-coated, which is a process that a manufacturer 
 
 Linearity at high frequency is the property that matters for control. A nonlinear actuator needs a model to be commanded and a feedback loop to be trusted, and a linear one needs neither. Fatigue is the test that a film must pass, and a polar configuration that is metastable can relax after a million cycles.
 
-An interlocked configuration is a structural state in which the nanoregions constrain each other, so that the application of a field rotates polarisation without moving a domain wall through the film. Domain wall motion is the lossy, hysteretic process that limits the frequency response. The temperature range over which the configuration survives is the second question, and a device that works only near room temperature is a device for a laboratory bench.
+An interlocked configuration is a structural state in which the nanoregions constrain each other, so that the application of a field rotates polarization without moving a domain wall through the film. Domain wall motion is the lossy, hysteretic process that limits the frequency response. The temperature range over which the configuration survives is the second question, and a device that works only near room temperature is a device for a laboratory bench.
 
 Local structure is measured indirectly is indirect, and the assignment of an interlocked state rests on diffraction and on the macroscopic behaviour. A direct image of the configuration would strengthen the case. Printable actuators would change the design of a microfluidic valve, and a valve is the component that a lab-on-a-chip has never had cheaply.
 

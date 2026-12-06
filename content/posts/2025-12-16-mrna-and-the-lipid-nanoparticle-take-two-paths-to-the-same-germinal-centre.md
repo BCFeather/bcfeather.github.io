@@ -14,7 +14,7 @@ Carrying the RNA into cells into cells in the draining lymph node, and it also d
 
 Both arms improve the germinal centre response, and the mRNA arm favours plasma cells and memory B cells. Antibody quality is what a germinal centre produces, so a signal that improves it improves the thing a vaccine is for. CD25 is a marker of activation, and a dendritic cell that carries it is a cell in a particular state.
 
-Nucleoside modification was introduced to reduce inflammation and increase expression, and this result says the modification does not silence the RNA completely. A partial silence that leaves a useful signal is a design that could be tuned rather than maximised. Lipid nanoparticles are four lipids in a defined ratio, and changing the ratio changes the tropism as well as the tolerability.
+Nucleoside modification was introduced to reduce inflammation and increase expression, and this result says the modification does not silence the RNA completely. A partial silence that leaves a useful signal is a design that could be tuned rather than maximized. Lipid nanoparticles are four lipids in a defined ratio, and changing the ratio changes the tropism as well as the tolerability.
 
 Mice provided the separation with defined components, and a human vaccine adds the antigen and the dose. The framework is what the field can use, since an adjuvant can now be changed in one arm without changing the other. mRNA vaccines were designed around the antigen, and the adjuvant was inherited from the delivery system rather than chosen.
 

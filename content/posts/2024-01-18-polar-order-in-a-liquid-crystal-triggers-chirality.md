@@ -3,12 +3,12 @@ slug: "polar-order-in-a-liquid-crystal-triggers-chirality"
 title: "Polar order in a liquid crystal triggers chirality"
 date: "2024-01-18T09:10:00+08:00"
 categories: [science]
-description: "Ferroelectric nematic liquid crystals built from achiral molecules turn out to have a chiral ground state, with left and right handed twists of polarisation that lower the electrostatic energy at a cost in elastic energy."
+description: "Ferroelectric nematic liquid crystals built from achiral molecules turn out to have a chiral ground state, with left and right handed twists of polarization that lower the electrostatic energy at a cost in elastic energy."
 ---
 
 A ferroelectric nematic liquid crystal is made of molecules that carry a large dipole and that are not chiral, yet the phase has a polar orientational order, with the dipoles pointing the same way. The standard description of that phase is unidirectional, a single polar axis fixed through the sample. Whether the axis can twist is the question the paper addresses. A single fixed axis is an assumption about the ground state, and an assumption of that kind is what the paper tests.
 
-Work posted to arXiv on 18 January 2024 shows that the ground state of the phase, when nothing external fixes an alignment direction, is chiral. The polarisation forms left and right handed helices, and domains of opposite handedness are separated by walls. Chirality is not available to such a phase in the usual description, which is what makes the observation worth reporting. The container is not imposing a direction, so the sample itself has to select a handedness.
+Work posted to arXiv on 18 January 2024 shows that the ground state of the phase, when nothing external fixes an alignment direction, is chiral. The polarization forms left and right handed helices, and domains of opposite handedness are separated by walls. Chirality is not available to such a phase in the usual description, which is what makes the observation worth reporting. The container is not imposing a direction, so the sample itself has to select a handedness.
 
 Twisting costs elastic energy, and the authors are explicit that the helicoidal deformation and the defect walls both raise that cost. What the twist buys is a reduction in electrostatic energy, and the balance between the two is what selects a helical ground state rather than a uniform one. Both terms are bulk energies, so the argument holds for any sample large enough to ignore its boundaries. A family of allowed deformations is what the calculation minimizes over, and the result is a helicoid whose pitch follows from the two bulk energies.
 

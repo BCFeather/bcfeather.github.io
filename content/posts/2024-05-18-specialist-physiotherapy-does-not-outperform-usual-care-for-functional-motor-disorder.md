@@ -3,9 +3,9 @@ slug: "specialist-physiotherapy-does-not-outperform-usual-care-for-functional-mo
 title: "Specialist physiotherapy does not outperform usual care for functional motor disorder"
 date: "2024-05-18T11:20:00+08:00"
 categories: [science]
-description: "The Physio4FMD phase 3 trial found no significant difference in 12-month physical functioning between protocolised specialist physiotherapy and usual community care, the group reports in *The Lancet Neurology*."
+description: "The Physio4FMD phase 3 trial found no significant difference in 12-month physical functioning between protocolized specialist physiotherapy and usual community care, the group reports in *The Lancet Neurology*."
 ---
-Functional motor disorder, the motor variant of functional neurological disorder, is disabling and often poorly served by routine care, and specialist physiotherapy has been proposed as a targeted treatment. A phase 3 randomized trial in *The Lancet Neurology* on 17 May 2024 tests whether a protocolised physiotherapy programme outperforms usual community care.
+Functional motor disorder, the motor variant of functional neurological disorder, is disabling and often poorly served by routine care, and specialist physiotherapy has been proposed as a targeted treatment. A phase 3 randomized trial in *The Lancet Neurology* on 17 May 2024 tests whether a protocolized physiotherapy programme outperforms usual community care.
 
 The Physio4FMD trial ran at 11 hospitals in England and Scotland and enrolled 355 adults with a neurologist-confirmed diagnosis, randomizing 179 to specialist physiotherapy and 176 to treatment as usual. The intervention comprised nine sessions plus follow-up, while the comparator referred patients to local community neurological physiotherapy.
 

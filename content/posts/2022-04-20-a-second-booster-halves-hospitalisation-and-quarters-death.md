@@ -1,5 +1,5 @@
 ---
-slug: "a-second-booster-halves-hospitalisation-and-quarters-death"
+slug: "a-second-booster-halves-hospitalization-and-quarters-death"
 title: "A second booster cuts hospitalization and death in the over-60s"
 date: "2022-04-20T09:10:00+08:00"
 categories: [science]

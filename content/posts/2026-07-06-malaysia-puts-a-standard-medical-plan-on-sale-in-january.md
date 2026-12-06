@@ -6,7 +6,7 @@ categories: [business]
 description: "A base hospital and surgical plan, piloted from the end of July, becomes available nationwide in 2027 in two tiers with cover up to age 85."
 ---
 
-Malaysia will sell a standardised basic medical insurance plan from January 2027, with a pilot running from the end of July, under a reform the finance and health ministries have been negotiating with insurers for two years. The product, branded MediAsas, comes in two tiers: a standard plan and a standard-plus plan, both covering hospital and surgical treatment and both open to buyers up to the age of 85. It is the first attempt in the region to define a minimum benefit package by regulation, taking that definition away from competition between insurers.
+Malaysia will sell a standardized basic medical insurance plan from January 2027, with a pilot running from the end of July, under a reform the finance and health ministries have been negotiating with insurers for two years. The product, branded MediAsas, comes in two tiers: a standard plan and a standard-plus plan, both covering hospital and surgical treatment and both open to buyers up to the age of 85. It is the first attempt in the region to define a minimum benefit package by regulation, taking that definition away from competition between insurers.
 
 The point of a base plan is comparability. Malaysia's private medical insurance market grew by selling riders and annual limits that are difficult to compare across insurers, and the resulting policies varied in what they paid for a procedure by more than the difference in premium. A statutory minimum set of benefits gives a buyer a reference product, and it gives the regulator a unit against which the rest of the market can be measured.
 

@@ -14,7 +14,7 @@ Histology and high-dimensional imaging described the tissue, and transcriptomics
 
 The histopathological signature was conserved across cohorts, so the tissue damage looks the same everywhere. A conserved pathology with a different driver is the finding. Nasal swabs gave a proximal sample, and a proximal sample shows what the virus was doing before it reached the lung. Single-cell data from a small series can still separate groups when the effect is large, and a large effect is what a conserved histology with a different driver implies.
 
-Type I and III interferon responses dominated in the other cohorts, and they were less prominent here, which suggests that prior exposure or coinfection changed the response. Integration with other cohorts required harmonisation, and harmonisation is the technical work behind a comparison across studies. Antiviral treatment and oxygen availability differ between settings, and care is a confounder that no atlas can remove.
+Type I and III interferon responses dominated in the other cohorts, and they were less prominent here, which suggests that prior exposure or coinfection changed the response. Integration with other cohorts required harmonization, and harmonization is the technical work behind a comparison across studies. Antiviral treatment and oxygen availability differ between settings, and care is a confounder that no atlas can remove.
 
 HIV and malaria are prevalent in the population, and a background of immune activation is a plausible modifier. Interferon responses differ between populations for genetic and environmental reasons, and either explanation is worth pursuing. A finding that does not replicate across populations is a finding with a boundary, and a boundary is useful information for a trial.
 

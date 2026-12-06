@@ -3,12 +3,12 @@ slug: insulin-moves-hundreds-of-proteins-inside-fat-cells-and-c3orf18-holds-the-
 title: Insulin moves hundreds of proteins inside fat cells, and C3ORF18 holds the response
 date: 2026-02-28T13:20:00+08:00
 categories: [science]
-description: Subcellular proteomics after acute insulin stimulation finds hundreds of relocalised proteins in adipocytes, including C3ORF18, whose loss reduces insulin sensitivity, *Nature Communications* reports.
+description: Subcellular proteomics after acute insulin stimulation finds hundreds of relocalized proteins in adipocytes, including C3ORF18, whose loss reduces insulin sensitivity, *Nature Communications* reports.
 ---
 
 Insulin acts on fat cells to suppress lipolysis and to raise glucose uptake, and both effects depend on where proteins sit inside the cell. Signalling proteins move to the membrane, transporters move to the surface, and the trafficking is part of the response rather than a consequence of it. How much of the proteome moves had not been measured. Fat cells are the tissue where lipolysis is controlled, so a protein that sets their insulin sensitivity sets fasting free fatty acids. Trafficking is fast, reversible and controlled by the same signals that control metabolism, which makes it a plausible lever.
 
-The authors used subcellular proteomics to map protein relocalisation across adipocytes after acute insulin stimulation. Fractions from different compartments were compared before and after stimulation, and candidates were tested by depletion. One uncharacterised protein, C3ORF18, was followed to the plasma membrane. The paper appeared in *Nature Communications* on 28 February. Subcellular fractionation is old technology applied at proteome scale, and the scale is what makes the map useful.
+The authors used subcellular proteomics to map protein relocalization across adipocytes after acute insulin stimulation. Fractions from different compartments were compared before and after stimulation, and candidates were tested by depletion. One uncharacterised protein, C3ORF18, was followed to the plasma membrane. The paper appeared in *Nature Communications* on 28 February. Subcellular fractionation is old technology applied at proteome scale, and the scale is what makes the map useful.
 
 Hundreds of proteins change location in response to insulin, which is far more than the canonical signalling pathway accounts for. C3ORF18 moves to the plasma membrane on stimulation, and depleting it reduces insulin sensitivity in adipocytes. The dataset is released as a resource for further work. Hundreds of proteins is a number that changes how the pathway is drawn, from a linear cascade to a redistribution.
 

@@ -14,7 +14,7 @@ Futures positioning stood at a net long of 12 billion dollars before the move, t
 
 Triggers are domestic and the reaction is global. A court ruling on a contested reform was the occasion, and the currency fell 9 per cent over four sessions while the equity index fell 6. A trigger that is political rather than economic is the kind that a carry model does not price. A court ruling is an occasion and the position is the cause.
 
-Intervention came first and its limits are arithmetic. The central bank sold 2.5 billion dollars from reserves over the week, 4 per cent of the stock, and the currency stabilised only when the rate rose by 150 basis points. A reserve is a buffer and a rate is a price, and the price is the tool that works. Reserves buy time and the rate buys the currency.
+Intervention came first and its limits are arithmetic. The central bank sold 2.5 billion dollars from reserves over the week, 4 per cent of the stock, and the currency stabilized only when the rate rose by 150 basis points. A reserve is a buffer and a rate is a price, and the price is the tool that works. Reserves buy time and the rate buys the currency.
 
 What the episode changes is the cost of the next trade. A trader who lost 18 months of carry in a week will demand a wider spread, and a wider spread supports a smaller position at the same yield. The carry that resumes is smaller than the one that preceded it, and the difference is the risk premium arriving. A risk premium that arrives after a loss is a premium that the next trade pays.
 

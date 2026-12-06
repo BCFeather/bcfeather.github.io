@@ -5,7 +5,7 @@ date: "2024-05-08T11:35:00+08:00"
 categories: [technology]
 description: "Uber's first-quarter revenue rose 15 per cent to 10.131 billion dollars, trips grew 21 per cent to 2.6 billion and adjusted EBITDA reached a record 1.4 billion dollars, with mobility revenue up 30 per cent."
 ---
-Uber reported first-quarter 2024 results on 7 May 2024, with revenue up 15 per cent year on year to 10.131 billion dollars and trips rising 21 per cent to 2.6 billion. The company posted record adjusted earnings before interest, tax, depreciation and amortisation of 1.4 billion dollars, up 82 per cent.
+Uber reported first-quarter 2024 results on 7 May 2024, with revenue up 15 per cent year on year to 10.131 billion dollars and trips rising 21 per cent to 2.6 billion. The company posted record adjusted earnings before interest, tax, depreciation and amortization of 1.4 billion dollars, up 82 per cent.
 
 Mobility revenue grew 30 per cent to 5.6 billion dollars, while combined mobility and delivery revenue rose 19 per cent to 8.8 billion dollars. The mobility increase was driven by higher gross bookings and trip volumes, with the mobility revenue margin expanding to 30.2 per cent.
 

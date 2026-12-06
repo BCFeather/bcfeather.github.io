@@ -3,7 +3,7 @@ slug: "treasury-hits-its-borrowing-limit-at-31-4-trillion"
 title: "Treasury hits its 31.4 trillion dollar borrowing limit"
 date: "2023-01-19T09:20:00+08:00"
 categories: [economy]
-description: "The debt limit was reached on 19 January, and the Treasury began the accounting maneuvers that keep payments running for a few months."
+description: "The debt limit was reached on 19 January, and the Treasury began the accounting manoeuvres that keep payments running for a few months."
 ---
 
 Federal borrowing reached its statutory limit on 19 January at 31.381 trillion dollars. Treasury Secretary Janet Yellen wrote to the congressional leadership that afternoon to say the department had begun extraordinary measures, the set of accounting shifts that free room under the cap. Those measures buy time rather than money, and the letter put the exhaustion date somewhere in early June. The letter was copied to the four congressional leaders and published within an hour of being sent.

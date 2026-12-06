@@ -6,7 +6,7 @@ categories: [science]
 description: "The gamma-ray burst GRB 231115A coincided with the starburst galaxy M82 and showed the spectral and temporal signature of a magnetar giant flare, an event estimated at roughly three per galaxy per fifty years."
 ---
 
-Short gamma-ray bursts are usually linked to compact-object mergers, and a burst that lands on a nearby star-forming galaxy can be read as a nearby merger until the follow-up observations arrive. A paper in *Nature* on 24 April 2024 argues that GRB 231115A, coincident with the galaxy M82, was instead a giant flare from a magnetar, a highly magnetised neutron star, showing that the same prompt signature can arise from a very different engine.
+Short gamma-ray bursts are usually linked to compact-object mergers, and a burst that lands on a nearby star-forming galaxy can be read as a nearby merger until the follow-up observations arrive. A paper in *Nature* on 24 April 2024 argues that GRB 231115A, coincident with the galaxy M82, was instead a giant flare from a magnetar, a highly magnetized neutron star, showing that the same prompt signature can arise from a very different engine.
 
 The classification rests on several independent lines of evidence. The burst's spectrum and time structure match the established signature of a magnetar giant flare rather than a merger jet. Deep follow-up observations found no X-ray or optical afterglow within hours, the kind of counterpart a short gamma-ray burst would normally produce, and no gravitational-wave signal accompanied the event. The positional coincidence with M82, a nearby starburst galaxy rich in young neutron stars, supplies a plausible host population for such a flare.
 

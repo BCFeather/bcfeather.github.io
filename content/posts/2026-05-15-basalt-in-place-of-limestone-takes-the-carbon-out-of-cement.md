@@ -6,7 +6,7 @@ categories: [technology]
 description: "A Communications Sustainability analysis finds that making Portland cement from calcium-rich silicate rock instead of limestone could cut energy use below 60 per cent of current levels and emissions by more than 80 per cent, using unit processes that already exist."
 ---
 
-Cement is the awkward item in any decarbonisation plan. The industry produces about 4.4 per cent of global greenhouse gas emissions, roughly the same as all the world's passenger cars, and a large share of that carbon comes out of the rock itself and not out of a chimney.
+Cement is the awkward item in any decarbonization plan. The industry produces about 4.4 per cent of global greenhouse gas emissions, roughly the same as all the world's passenger cars, and a large share of that carbon comes out of the rock itself and not out of a chimney.
 
 Limestone is calcium carbonate, and heating it above 1,500 °C to make quicklime releases the carbon that was bound to the calcium, some 500 kg of carbon dioxide per tonne of cement before fuel is counted. Capture can deal with the flue gas, and the process chemistry remains, which is why capture plants are expensive and why they leave the quarry untouched.
 

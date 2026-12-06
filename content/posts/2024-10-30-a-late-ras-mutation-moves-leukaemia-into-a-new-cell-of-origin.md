@@ -16,6 +16,6 @@ The resulting stem cells produced monocytic disease, which is the phenotype seen
 
 Venetoclax depends on a dependence on BCL-2, and a monocytic clone is less dependent on it. A change in the cell of origin explains a change in drug sensitivity. Human leukaemogenesis models were used, which means xenografts and primary cells rather than a cell line. The result is about a sequence rather than a single mutation, and sequence is what a targeted therapy has to respect.
 
-The finding gives a reason to look for RAS at relapse rather than at diagnosis, since the mutation marks a new clone and not a subclone of the old one. Order of mutations is constrained in other cancers, and a mechanistic reason for an order is a generalisable kind of finding.
+The finding gives a reason to look for RAS at relapse rather than at diagnosis, since the mutation marks a new clone and not a subclone of the old one. Order of mutations is constrained in other cancers, and a mechanistic reason for an order is a generalizable kind of finding.
 
 Timing of a mutation is a clinical signal, and a mechanism behind the timing makes the signal interpretable. An assay for RAS in a relapsed sample would tell a clinician that the disease has changed, and a changed disease needs a changed drug.

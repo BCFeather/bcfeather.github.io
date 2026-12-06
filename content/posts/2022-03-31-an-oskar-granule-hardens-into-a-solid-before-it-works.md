@@ -3,10 +3,10 @@ slug: "an-oskar-granule-hardens-into-a-solid-before-it-works"
 title: "An oskar granule hardens into a solid before it works"
 date: "2022-03-31T21:38:00+08:00"
 categories: [science]
-description: "Ribonucleoprotein granules that localise oskar mRNA in the fly oocyte condense from a liquid into a solid, and the hardening is required for the granule to be transported and to function."
+description: "Ribonucleoprotein granules that localize oskar mRNA in the fly oocyte condense from a liquid into a solid, and the hardening is required for the granule to be transported and to function."
 ---
 
-Liquid-liquid phase separation explains how a cell can concentrate proteins and RNAs into droplets without a membrane, and the droplets have been treated as dynamic assemblies that exchange components with the cytoplasm. Many of the structures that were called condensates turn out to be less liquid than the model assumes, and the functional consequences of the difference have been unclear. A granule with a defined developmental job is the place to ask. A condensate that stays liquid is easy to regulate and hard to localise, and a condensate that solidifies is easy to localise and hard to dissolve, so the state has to change with the task.
+Liquid-liquid phase separation explains how a cell can concentrate proteins and RNAs into droplets without a membrane, and the droplets have been treated as dynamic assemblies that exchange components with the cytoplasm. Many of the structures that were called condensates turn out to be less liquid than the model assumes, and the functional consequences of the difference have been unclear. A granule with a defined developmental job is the place to ask. A condensate that stays liquid is easy to regulate and hard to localize, and a condensate that solidifies is easy to localize and hard to dissolve, so the state has to change with the task.
 
 With fluorescence and with electron microscopy in the oocyte, the authors examined the oskar ribonucleoprotein granules that form in the Drosophila oocyte and are transported to the posterior, where they pattern the embryo. In living oocytes the granules move and fuse, which is liquid behaviour, and they also resist deformation in a way that a liquid would not. The authors measured the mechanical properties and found that the granules stiffen as development proceeds.
 

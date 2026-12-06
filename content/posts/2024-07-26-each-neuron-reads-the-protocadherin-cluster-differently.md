@@ -18,4 +18,4 @@ Cohesin extrudes loops and the trajectory of extrusion sets which enhancer meets
 
 Manipulating cohesin changed the distribution, which is the causal test, and the change matched the model. A model that predicts the effect of a perturbation is a model that has content. Deleting an enhancer shifted the distribution in the predicted direction, which is a test of the model.
 
-The work explains a classical problem in neurobiology, which is how a few genes generate a combinatorial surface code. The explanation is a physical one, and physical explanations tend to generalise. The locus is a model system for a general question about how a genome encodes a combinatorial code.
+The work explains a classical problem in neurobiology, which is how a few genes generate a combinatorial surface code. The explanation is a physical one, and physical explanations tend to generalize. The locus is a model system for a general question about how a genome encodes a combinatorial code.

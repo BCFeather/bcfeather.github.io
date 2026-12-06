@@ -3,14 +3,14 @@ slug: "one-shot-at-birth-keeps-hiv-antibodies-flowing-for-three-years-in-macaque
 title: "One shot at birth keeps HIV antibodies flowing for three years in macaques"
 date: "2025-07-31T09:30:00+08:00"
 categories: [science]
-description: "An AAV vector given to newborn rhesus macaques sustained a broadly neutralising antibody for more than three years and protected them against mucosal challenge, with age at dosing deciding the outcome."
+description: "An AAV vector given to newborn rhesus macaques sustained a broadly neutralizing antibody for more than three years and protected them against mucosal challenge, with age at dosing deciding the outcome."
 ---
 
-Vertical transmission of HIV remains a stubborn problem, and the antibodies that could prevent it are proteins with a short half-life. A broadly neutralising antibody given to an infant must be repeated every few months to stay above a protective concentration, which is a schedule a clinic in a high-burden setting struggles to deliver. A vector is a different proposition: muscle cells transduced once become a factory, and the antibody is supplied continuously at a concentration the immune system does not clear.
+Vertical transmission of HIV remains a stubborn problem, and the antibodies that could prevent it are proteins with a short half-life. A broadly neutralizing antibody given to an infant must be repeated every few months to stay above a protective concentration, which is a schedule a clinic in a high-burden setting struggles to deliver. A vector is a different proposition: muscle cells transduced once become a factory, and the antibody is supplied continuously at a concentration the immune system does not clear.
 
 Infant rhesus macaques were given a single intramuscular dose of an AAV vector encoding the antibody 3BNC117 at birth, and the animals were followed for antibody expression and challenged with simian-human immunodeficiency virus at mucosal sites. The study appeared in *Nature* on 30 July 2025.
 
-Antibody expression persisted for more than three years without redosing, which spans infancy and pre-adolescence in this species. Treated animals were protected against challenge by routes that mimic breastfeeding and sexual transmission, and the protection held in animals challenged months after the dose. Serum concentrations stayed above the level that neutralisation assays had identified as protective, and the animals that were protected showed no sign of the virus establishing a reservoir.
+Antibody expression persisted for more than three years without redosing, which spans infancy and pre-adolescence in this species. Treated animals were protected against challenge by routes that mimic breastfeeding and sexual transmission, and the protection held in animals challenged months after the dose. Serum concentrations stayed above the level that neutralization assays had identified as protective, and the animals that were protected showed no sign of the virus establishing a reservoir.
 
 Age at administration was the main determinant of success, and it correlated inversely with the incidence of anti-drug antibodies that restricted expression. Newborns expressed more antibody than older infants and juveniles, a pattern consistent with the immunological tolerance of the neonatal period. Tolerance in this sense is not a general suppression of immunity. The animals still mounted antibody responses to other antigens, which is what separates a workable strategy from one that would leave an infant defenceless.
 

@@ -3,7 +3,7 @@ slug: "a-long-rna-helps-breast-cancer-settle-in-the-brain"
 title: "A long RNA helps breast cancer settle in the brain"
 date: "2022-05-26T18:55:00+08:00"
 categories: [science]
-description: "A long non-coding RNA that is enriched in the brain shields metastasising breast cancer cells from immune killing, and removing it reduces the number of brain lesions."
+description: "A long non-coding RNA that is enriched in the brain shields metastasizing breast cancer cells from immune killing, and removing it reduces the number of brain lesions."
 ---
 
 Breast cancer that reaches the brain is a metastasis with few treatments. The cells have to survive the journey, cross a barrier and grow in a tissue that is not their own. The immune system of the brain is different from the immune system of the breast, and the difference is an opportunity for the tumour. An RNA that helps a cell adapt to the new tissue would be a target. A barrier that keeps most drugs out also keeps most cells out, and a cell that crosses it has solved a problem that the tissue did not evolve to allow.

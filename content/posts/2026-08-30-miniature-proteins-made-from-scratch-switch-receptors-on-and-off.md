@@ -3,7 +3,7 @@ slug: "miniature-proteins-made-from-scratch-switch-receptors-on-and-off"
 title: "Miniature proteins made from scratch switch receptors on and off"
 date: "2026-08-30T10:40:00+08:00"
 categories: [science]
-description: "Computational design produced small proteins that bind G-protein-coupled receptors with high affinity and selectivity, including an antagonist that mobilises blood stem cells as well as a clinical drug does."
+description: "Computational design produced small proteins that bind G-protein-coupled receptors with high affinity and selectivity, including an antagonist that mobilizes blood stem cells as well as a clinical drug does."
 ---
 
 G-protein-coupled receptors are the largest family of drug targets, and the drugs that hit them are mostly small molecules that fit into the same pocket the natural ligand uses. That pocket is conserved across hundreds of receptors, which is why so many drugs blur between them. Antibodies can be selective, but they are large, expensive, and awkward against a receptor buried in a membrane. Selectivity is the reason: a small molecule that fits one aminergic pocket usually fits its neighbours, and off-target binding is what limits the dose.

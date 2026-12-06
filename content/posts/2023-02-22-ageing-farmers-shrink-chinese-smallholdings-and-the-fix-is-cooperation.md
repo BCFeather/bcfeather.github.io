@@ -12,7 +12,7 @@ More than 15,000 households with crops and no livestock were surveyed, and a lar
 
 Farm size fell four per cent against a 1990 age structure, and about four million hectares left cultivation or changed hands. Younger farmers in cooperatives average more schooling, and schooling shows up in management decisions. The model runs to 2100, and a long horizon is appropriate for a demographic process. Manure use depends on labour, and labour is the input that ageing removes first. Sustainable intensification needs precise fertilizer use, and precision lowers the loss to waterways.
 
-Inputs fell with the smaller farms, and less fertilizer, manure and machinery is the mechanism behind the output loss. Mechanisation needs contiguous fields, and consolidation is how contiguity is obtained. Food security is a national policy objective, and output per hectare is the variable that serves it. Machinery investment needs a payback period, and an older operator has a shorter horizon.
+Inputs fell with the smaller farms, and less fertilizer, manure and machinery is the mechanism behind the output loss. Mechanization needs contiguous fields, and consolidation is how contiguity is obtained. Food security is a national policy objective, and output per hectare is the variable that serves it. Machinery investment needs a payback period, and an older operator has a shorter horizon.
 
 Output dropped five per cent and labour productivity four, and a productivity loss is the part that hurts growth. Fertilizer loss to waterways is a pollution pathway, and loss rises when application is imprecise. Migration to cities removes young workers, and remittances partially offset the income loss. Income fell more than output, and the gap is where costs and prices sit.
 

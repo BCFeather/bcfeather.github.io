@@ -3,7 +3,7 @@ slug: "the-top-tenth-of-spenders-run-up-a-bill-of-up-to-5-7-trillion-a-year"
 title: "The top tenth of spenders run up a bill of up to 5.7 trillion dollars a year"
 date: "2026-06-19T17:35:00+08:00"
 categories: [economy]
-description: "A monetised footprint of household consumption in 168 countries puts the environmental damage caused by the highest-spending tenth of people at 1.7 to 5.7 trillion dollars a year."
+description: "A monetized footprint of household consumption in 168 countries puts the environmental damage caused by the highest-spending tenth of people at 1.7 to 5.7 trillion dollars a year."
 ---
 
 Rich households have been shown for years to be responsible for a disproportionate share of emissions. A paper in *Communications Sustainability* on 18 June puts a price on the rest of the damage as well, and the figure is between 1.7 and 5.7 trillion dollars a year, or 2,300 to 7,500 dollars for each person in that group. That is one seventh of world output, charged to the consumption of 800 million people.

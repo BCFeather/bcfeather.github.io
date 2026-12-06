@@ -12,7 +12,7 @@ The reconstruction treats the passage as a set of surfaces and each echo as a di
 
 Flight tests in a disused tunnel mapped 300 metres of passage with an error of 4 centimetres across the width, and the drone flew at 1.5 metres per second with 30 centimetres of clearance. The error grows with range, reaching 9 centimetres at 8 metres, and the growth is the resolution of the array rather than of the timing.
 
-Rotor noise is the obvious obstacle and the paper turns it into an asset. The propellers emit broadband noise that covers the pulse, and the solution is to fly with the pulses synchronised to the blade passage frequency, so that the rotor tone falls at a known bin and the pulse sits between the harmonics. The technique is a form of gating rather than of filtering.
+Rotor noise is the obvious obstacle and the paper turns it into an asset. The propellers emit broadband noise that covers the pulse, and the solution is to fly with the pulses synchronized to the blade passage frequency, so that the rotor tone falls at a known bin and the pulse sits between the harmonics. The technique is a form of gating rather than of filtering.
 
 Weight is what makes the system practical. The array adds 180 grams to a 900-gram airframe, and the computation runs on a companion computer that draws 5 watts. A heavier payload would have shortened the flight time below the 12 minutes that a survey needs, so the design pushed the processing to the ground and kept only the recording on board. The power budget is what sets the survey length, and a survey of 300 metres uses 4 of the 12 minutes the battery allows.
 

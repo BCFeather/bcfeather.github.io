@@ -1,6 +1,6 @@
 ---
-slug: "gas-development-added-cardiovascular-hospitalisations"
-title: "Gas development near Pennsylvania homes added cardiovascular hospitalisations in 2015"
+slug: "gas-development-added-cardiovascular-hospitalizations"
+title: "Gas development near Pennsylvania homes added cardiovascular hospitalizations in 2015"
 date: "2023-03-25T10:40:00+08:00"
 categories: [science]
 description: "A difference-in-differences analysis of Medicare claims found Pennsylvania ZIP codes that began unconventional gas development in 2008 to 2010 had an estimated 11.8 extra heart attacks, 21.6 extra heart-failure admissions and 20.4 extra ischaemic-heart-disease admissions per 1,000 beneficiaries in 2015, the authors report in *The Lancet Planetary Health*."

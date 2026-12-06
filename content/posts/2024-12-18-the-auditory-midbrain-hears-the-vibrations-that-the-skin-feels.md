@@ -14,7 +14,7 @@ Neurons in the lateral cortex of the inferior colliculus carried the vibration s
 
 Most of those neurons also received sound, and convergence in one cell is what makes integration possible. Multisensory neurons are known in the cortex, and subcortical convergence is less explored. Genetic tools allowed the nucleus to be silenced in mice, and a mouse circuit is a start. Two modalities in one nucleus reduce the wiring needed for integration, and economy is a design argument.
 
-Coincident touch and sound produced a stronger response than either alone, and a supralinear response is the signature of integration. Tactile input to the auditory system could sharpen sound localisation, and a hypothesis of that kind follows from the anatomy. Anatomically the pathway was known, and the paper supplies the function. The claim about necessity rests on one behaviour, and other behaviours should be tested.
+Coincident touch and sound produced a stronger response than either alone, and a supralinear response is the signature of integration. Tactile input to the auditory system could sharpen sound localization, and a hypothesis of that kind follows from the anatomy. Anatomically the pathway was known, and the paper supplies the function. The claim about necessity rests on one behaviour, and other behaviours should be tested.
 
 Silencing the nucleus removed the behavioural response to high frequency vibration, and necessity is the strongest form of the claim. Vibration sensitivity matters for tools and for driving, and a behavioural role has practical weight. Deafness changes the auditory midbrain, and plasticity of the convergence is an open question. Vibration sensing in insects uses different organs with a similar logic, and convergence is a theme.
 

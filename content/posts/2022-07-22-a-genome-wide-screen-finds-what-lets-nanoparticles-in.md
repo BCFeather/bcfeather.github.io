@@ -10,7 +10,7 @@ A nanoparticle that delivers a drug has to enter a cell, escape a vesicle and re
 
 The readout is a fluorescent cargo, and cells are sorted by brightness before sequencing, so each gene is scored by the shift it produces. A screen of this design has been run for small molecules and for viruses, and applying it to a particle requires that the cargo be attached firmly enough to report on the particle. The authors validate the attachment first.
 
-The hits cluster into pathways that the field recognises, including the machinery for taking up material from the surface and the machinery for sending it onwards. Several hits were not expected, and the authors follow two of them with imaging to see where the particle stalls in their absence. A stall in a vesicle is a failure of escape, which is the step that most delivery systems lose.
+The hits cluster into pathways that the field recognizes, including the machinery for taking up material from the surface and the machinery for sending it onwards. Several hits were not expected, and the authors follow two of them with imaging to see where the particle stalls in their absence. A stall in a vesicle is a failure of escape, which is the step that most delivery systems lose.
 
 Uptake and delivery turn out to be separable, because a gene that raises the amount inside the cell can lower the amount that reaches the cytosol. The authors make this point with a comparison of two hits that move the two readouts in opposite directions. A screen that measured only total fluorescence would have missed it. A separation of the two steps is what an engineer needs, because a carrier can be tuned for one without disturbing the other.
 
