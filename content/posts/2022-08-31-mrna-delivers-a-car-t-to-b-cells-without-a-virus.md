@@ -8,9 +8,9 @@ description: "Transient expression of a chimeric receptor from injected mRNA gav
 
 A CAR T cell is made by inserting a receptor gene into a patient's lymphocytes, and the usual vector is a virus that integrates into the genome. Integration is durable and it is also a risk, because a vector that lands in the wrong place can switch on an oncogene. The new trial avoids integration altogether by delivering the gene as mRNA. Integration is durable and it carries a risk that a transient product does not, and that difference is what the trial was designed to test.
 
-Inside a lipid nanoparticle the mRNA is introduced in a lipid nanoparticle and introduced into T cells outside the body, which are then returned to the patient. Expression lasts for days and then fades as the mRNA is degraded, so the receptor is present while the cells kill and absent afterwards. A receptor that disappears is a receptor that cannot drive a late complication.
+Inside a lipid nanoparticle the mRNA is introduced into T cells outside the body, which are then returned to the patient. Expression lasts for days and then fades as the mRNA is degraded, so the receptor is present while the cells kill and absent afterwards. A receptor that disappears is a receptor that cannot drive a late complication.
 
-A small group of patients was treated of patients with relapsed B-cell lymphoma and report responses that compare with the ones obtained from virus-made cells. The comparison is historical and the numbers are small, which the authors state before presenting any efficacy figure. A small trial establishes feasibility and it cannot establish equivalence.
+A small group of patients with relapsed B-cell lymphoma was treated, and the authors report responses that compare with the ones obtained from virus-made cells. The comparison is historical and the numbers are small, which the authors state before presenting any efficacy figure. A small trial establishes feasibility and it cannot establish equivalence.
 
 Repeated dosing is possible in principle because each infusion is a fresh batch, and the authors treat one patient more than once. A second dose produced a second response, which is the observation that distinguishes a transient product from a permanent one. A permanent product cannot be redosed without adding more cells that persist.
 
