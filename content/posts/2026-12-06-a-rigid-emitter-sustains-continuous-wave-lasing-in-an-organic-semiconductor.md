@@ -1,0 +1,21 @@
+---
+slug: "a-rigid-emitter-sustains-continuous-wave-lasing-in-an-organic-semiconductor"
+title: "A rigid emitter sustains continuous-wave lasing in an organic semiconductor"
+date: "2026-12-06T09:10:00+08:00"
+categories: [science]
+description: "Triplet states absorb where the gain sits, which is why organic lasers have needed femtosecond pulses; stiffening the spirofluorene skeleton decouples those triplets from molecular vibrations and lets a device lase for more than ten minutes at room temperature."
+---
+
+Organic lasers have run on femtosecond pulses for three decades, and the obstacle is a loss channel sitting directly under the gain. Triplet excitations absorb in the same spectral window as singlet emission, so steady pumping fills the triplet manifold until it swallows the light the cavity is trying to build. A team at the Institute of Chemistry of the Chinese Academy of Sciences has now traced the loss to the strength of triplet-phonon coupling and shown that a molecule designed to suppress it will lase continuously at room temperature.
+
+The argument starts from a competition. For population inversion to survive continuous excitation, the singlet must emit faster than triplets can accumulate and absorb, and the intersystem crossing that feeds the triplet is only half of the problem. The other half is how much each triplet costs optically, and that cost depends on coupling between the triplet excitation and the vibrational modes of the surrounding lattice. At cryogenic temperatures the vibrations are frozen out and the penalty is small, which is why continuous operation has been reported in frozen matrices and dilute glasses. At room temperature the modes are populated, the absorption broadens, and the overlap with the gain band becomes fatal.
+
+Rigidifying and planarizing the conjugated skeleton weakens that coupling. A flatter, stiffer framework restricts the low-frequency distortions that mix triplet and vibrational character, so the triplet absorption narrows and shifts away from the emission maximum. The authors combined transient spectroscopy with electronic-structure calculations to establish the correlation, then applied it to a spirofluorene derivative chosen because the spiro linkage locks the two orthogonal halves of the molecule and keeps the triplet absorption spectrally separated from stimulated emission.
+
+Devices built from the material lased for over ten minutes under continuous optical pumping, with a clear threshold, linewidth narrowing, and temporal and spatial coherence that held steady over the run. Ten minutes is not a lifetime record, and the pump was still an external laser, so the result does not deliver the electrically injected organic laser that the field has pursued since the 1990s. What it supplies is a design rule for the gain medium, one that predicts which structures will keep their inversion under steady excitation.
+
+The measurements also explain earlier failures. Materials that lased well under pulsed excitation but died within microseconds under continuous pumping tend to show strong low-frequency vibrational coupling and a triplet absorption tail reaching into the gain band, and the correlation held across the series the authors examined. Molecular stiffness, in this picture, is not a secondary engineering detail but the variable that decides whether continuous operation is possible at all.
+
+Remaining questions concern the other loss routes. Singlet-triplet annihilation and polaron absorption both grow with pump intensity, and a device that runs for ten minutes at moderate fluence may still fail at the current densities electrical injection would require. The authors report no evidence of material degradation over the run, though they do not claim the experiment separates thermal from photochemical damage.
+
+For the longer project of an electrically driven organic laser, the result narrows the search. Charge injection brings its own triplet population, generated directly by recombination rather than by intersystem crossing, so a material with suppressed triplet-phonon coupling will still have to keep that population below the threshold for gain clamping. The spirofluorene framework offers a starting point for that chemistry, and the coupling metric offers a way to screen candidates before a device is built.
