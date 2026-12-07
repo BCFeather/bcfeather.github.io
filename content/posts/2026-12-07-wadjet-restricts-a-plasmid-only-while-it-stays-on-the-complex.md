@@ -3,7 +3,7 @@ slug: "wadjet-restricts-a-plasmid-only-while-it-stays-on-the-complex"
 title: "Wadjet restricts a plasmid only while it stays on the complex long enough"
 date: "2026-12-07T12:45:00+08:00"
 categories: [science]
-description: "An $E. coli$ Wadjet complex cuts small plasmids once loop extrusion has threaded them completely, and hyperactive variants show that a finite residence time on the DNA, not a size sensor, sets the upper limit of what it can destroy."
+description: "An *E. coli* Wadjet complex cuts small plasmids once loop extrusion has threaded them completely, and hyperactive variants show that a finite residence time on the DNA, not a size sensor, sets the upper limit of what it can destroy."
 ---
 
 Bacterial defence systems that restrict plasmids have to distinguish a small foreign circle from the chromosome of the cell that owns them, and one family does it by measuring length. Wadjet complexes are SMC machines that extrude DNA loops and cleave only circles they have threaded entirely, which makes a plasmid's size its sentence. A study from the University of Lausanne and the Max Planck Institute of Biophysics has found what sets the upper limit of that sentence.
