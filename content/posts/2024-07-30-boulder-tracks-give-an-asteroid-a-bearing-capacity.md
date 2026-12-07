@@ -1,7 +1,7 @@
 ---
 slug: "boulder-tracks-give-an-asteroid-a-bearing-capacity"
 title: "Boulder tracks give an asteroid a bearing capacity"
-date: "2024-07-30T18:20:00+08:00"
+date: "2024-07-30T21:40:00+08:00"
 categories: [science]
 description: "Images from the DART mission show nine boulder tracks on Didymos, with an average width of 8.9 metres and length of 51.6 metres, and the tracks constrain how much load the rubble surface can carry."
 ---

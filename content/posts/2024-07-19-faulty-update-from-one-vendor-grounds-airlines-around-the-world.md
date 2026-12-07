@@ -1,7 +1,7 @@
 ---
 slug: "faulty-update-from-one-vendor-grounds-airlines-around-the-world"
 title: "Faulty update from one vendor grounds airlines around the world"
-date: "2024-07-19T09:20:00+08:00"
+date: "2024-07-19T08:20:00+08:00"
 categories: [technology]
 description: "A configuration file pushed by a security firm disabled about eight and a half million Windows machines, and the recovery took days because the fix required a person at each machine."
 ---

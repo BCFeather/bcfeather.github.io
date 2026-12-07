@@ -1,7 +1,7 @@
 ---
 slug: "the-intern-who-is-paid-in-experience"
 title: "The intern who is paid in experience"
-date: "2024-07-18T20:40:00+08:00"
+date: "2024-07-18T12:35:00+08:00"
 categories: [society]
 description: "Summer internships begin in July. A placement that pays nothing still costs the student a room for two months, which is the part of the arrangement that the advertisements leave out."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-grid-in-the-hottest-week"
 title: "The grid in the hottest week"
-date: "2024-06-23T21:20:00+08:00"
+date: "2024-06-24T08:20:00+08:00"
 categories: [science]
 description: "A heat wave pushes the national power load past a record. The peak is set in the late afternoon, and the reserve that covers it is thinner than the annual report suggests."
 ---

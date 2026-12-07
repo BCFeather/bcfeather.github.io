@@ -1,7 +1,7 @@
 ---
 slug: "the-summer-that-needs-somewhere-to-go"
 title: "The summer that needs somewhere to go"
-date: "2024-06-29T20:50:00+08:00"
+date: "2024-06-05T17:50:00+08:00"
 categories: [society]
 description: "The school holidays begin and the households with two working parents have a gap to fill. The holiday services that fill it are cheap, oversubscribed and unevenly distributed."
 ---

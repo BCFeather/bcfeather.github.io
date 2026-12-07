@@ -1,7 +1,7 @@
 ---
 slug: "the-mountain-that-now-needs-a-booking"
 title: "The mountain that now needs a booking"
-date: "2024-07-13T20:50:00+08:00"
+date: "2024-07-18T08:20:00+08:00"
 categories: [society]
 description: "A scenic area that used to admit anyone now sells a fixed number of slots per day. The queue moved from the gate to an app, and the local guesthouses read the booking curve like a weather chart."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "biden-ends-his-campaign-and-endorses-his-vice-president"
 title: "Biden ends his campaign and endorses his vice president"
-date: "2024-07-21T09:20:00+08:00"
+date: "2024-07-21T12:35:00+08:00"
 categories: [news]
 description: "The president withdrew four months before the election after a debate that raised questions about his age, and the party had minutes to reorganize around a new candidate."
 ---

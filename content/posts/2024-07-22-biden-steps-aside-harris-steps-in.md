@@ -1,7 +1,7 @@
 ---
 slug: "biden-steps-aside-harris-steps-in"
 title: "Biden steps aside, Harris steps in"
-date: "2024-07-22T09:48:00+08:00"
+date: "2024-07-22T12:35:00+08:00"
 categories: [news]
 description: "On 21 July Joe Biden withdrew from the 2024 race, ending his re-election bid three months before polling day and immediately endorsing Kamala Harris, after a disastrous June debate turned Democratic opinion firmly against him."
 ---

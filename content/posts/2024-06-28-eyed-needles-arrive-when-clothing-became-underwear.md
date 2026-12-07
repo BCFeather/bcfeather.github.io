@@ -1,7 +1,7 @@
 ---
 slug: "eyed-needles-arrive-when-clothing-became-underwear"
 title: "Eyed needles arrive when clothing became underwear"
-date: "2024-06-28T11:20:00+08:00"
+date: "2024-06-11T17:50:00+08:00"
 categories: [science]
 description: "An analysis of Palaeolithic eyed needles argues that the tool marks a shift towards fitted layered garments and decorated clothing, rather than the first appearance of clothes as such."
 ---

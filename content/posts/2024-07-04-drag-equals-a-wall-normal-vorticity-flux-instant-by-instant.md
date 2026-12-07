@@ -1,7 +1,7 @@
 ---
 slug: "drag-equals-a-wall-normal-vorticity-flux-instant-by-instant"
 title: "Drag equals a wall-normal vorticity flux instant by instant"
-date: "2024-07-04T09:55:00+08:00"
+date: "2024-07-06T08:20:00+08:00"
 categories: [science]
 description: "The Josephson-Anderson relation, derived for superfluids, is extended to streamwise periodic channels, where the work done by the pressure drop equals the wall-normal flux of spanwise vorticity at every instant."
 ---

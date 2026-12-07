@@ -1,7 +1,7 @@
 ---
 slug: "the-olympics-open-on-the-seine-in-a-city-that-had-banned-swimming-in-it"
 title: "Olympics open on the Seine in a city that had banned swimming in it"
-date: "2024-07-25T09:20:00+08:00"
+date: "2024-07-25T12:35:00+08:00"
 categories: [sport]
 description: "The opening ceremony put athletes on boats instead of in a stadium, and the river is also the venue for the events that will test whether the cleanup worked."
 ---

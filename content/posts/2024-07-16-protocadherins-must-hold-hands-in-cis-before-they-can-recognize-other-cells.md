@@ -1,7 +1,7 @@
 ---
 slug: "protocadherins-must-hold-hands-in-cis-before-they-can-recognize-other-cells"
 title: "Protocadherins must touch on the same membrane before they can recognize another cell"
-date: "2024-07-16T18:20:00+08:00"
+date: "2024-07-16T12:35:00+08:00"
 categories: [science]
 description: "Cell aggregation experiments and simulations show that clustered protocadherin cis interactions are required for combinatorial trans binding, which is how 53 isoforms let neighbouring neurites tell self from non-self."
 ---

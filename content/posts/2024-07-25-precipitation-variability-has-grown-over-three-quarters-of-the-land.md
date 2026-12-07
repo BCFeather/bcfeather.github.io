@@ -1,7 +1,7 @@
 ---
 slug: "precipitation-variability-has-grown-over-three-quarters-of-the-land"
 title: "Precipitation variability has grown over three quarters of the land"
-date: "2024-07-25T15:30:00+08:00"
+date: "2024-07-07T12:35:00+08:00"
 categories: [science]
 description: "Observations show that precipitation variability increased across more than 75 per cent of the land area over the past century, with daily variability rising by 1.2 per cent per decade, and attribute the trend to accumulated anthropogenic warming."
 ---

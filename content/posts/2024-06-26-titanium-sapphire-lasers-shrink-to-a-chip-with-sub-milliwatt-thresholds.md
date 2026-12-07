@@ -1,7 +1,7 @@
 ---
 slug: "titanium-sapphire-lasers-shrink-to-a-chip-with-sub-milliwatt-thresholds"
 title: "Titanium sapphire lasers shrink to a chip with sub-milliwatt thresholds"
-date: "2024-06-26T14:20:00+08:00"
+date: "2024-06-17T17:50:00+08:00"
 categories: [science]
 description: "A monocrystalline titanium:sapphire-on-insulator platform produced lasers with sub-milliwatt lasing thresholds and amplifiers with hundreds of milliwatts of output, moving a tabletop laser technology onto a photonic chip."
 ---

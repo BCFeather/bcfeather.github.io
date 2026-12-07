@@ -1,7 +1,7 @@
 ---
 slug: "boeing-agrees-to-plead-guilty-and-accept-an-independent-monitor"
 title: "Boeing agrees to plead guilty and accept an independent monitor"
-date: "2024-07-24T09:20:00+08:00"
+date: "2024-07-25T08:20:00+08:00"
 categories: [business]
 description: "The deal with the Justice Department settles a criminal charge over two crashes and imposes oversight that the company had resisted for years."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "starmer-forms-a-government-with-five-promises-and-a-thin-margin"
 title: "Starmer forms a government with five promises and a thin margin"
-date: "2024-07-07T09:20:00+08:00"
+date: "2024-07-07T08:20:00+08:00"
 categories: [news]
 description: "The new prime minister appointed a cabinet of familiar names and set out priorities that will be judged against a budget forecast rather than a manifesto."
 ---

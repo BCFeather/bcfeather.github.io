@@ -1,7 +1,7 @@
 ---
 slug: "the-night-shift-that-saves-the-afternoon"
 title: "The night shift that saves the afternoon"
-date: "2024-07-10T21:00:00+08:00"
+date: "2024-07-13T08:20:00+08:00"
 categories: [business]
 description: "A factory that moves its furnaces to the night pays less for the power and leaves the afternoon capacity to the air conditioners. The saving is shared between the plant and the grid."
 ---

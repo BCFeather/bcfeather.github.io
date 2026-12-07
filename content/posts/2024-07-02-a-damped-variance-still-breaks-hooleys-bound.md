@@ -1,7 +1,7 @@
 ---
 slug: "a-damped-variance-still-breaks-hooleys-bound"
 title: "A damped variance still breaks Hooley's bound"
-date: "2024-07-02T10:20:00+08:00"
+date: "2024-07-02T12:35:00+08:00"
 categories: [science]
 description: "Weighting the variance of primes in arithmetic progressions by a dampening factor does not restore the bound Hooley conjectured, and the preprint proves failure in the same range of moduli where the conjecture was already refuted."
 ---

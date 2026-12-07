@@ -1,7 +1,7 @@
 ---
 slug: "venezuelas-election-authority-declares-a-winner-without-tallies"
 title: "Venezuela's election authority declares a winner without tallies"
-date: "2024-07-28T09:20:00+08:00"
+date: "2024-07-28T17:50:00+08:00"
 categories: [news]
 description: "The government claimed a narrow victory while the opposition produced receipts from the voting machines that pointed to a large one, and the region has split over which to believe."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-tournament-opens-in-munich"
 title: "The tournament opens in Munich"
-date: "2024-06-14T22:40:00+08:00"
+date: "2024-06-15T12:35:00+08:00"
 categories: [sport]
 description: "The European championship opened in Munich with twenty-four teams, ten host cities and a fixture list that runs for a month."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "dopamine-decides-how-long-a-fly-keeps-considering"
 title: "Dopamine decides how long a fly keeps considering"
-date: "2024-07-31T13:30:00+08:00"
+date: "2024-07-16T17:50:00+08:00"
 categories: [science]
 description: "Copulation decision neurons in Drosophila accumulate evidence over a window that dopamine shortens early in mating, so that a competing drive biases a decision by limiting how long the evidence is integrated."
 ---

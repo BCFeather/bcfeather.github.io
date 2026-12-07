@@ -1,7 +1,7 @@
 ---
 slug: "an-inorganic-gel-turns-heat-into-current-and-changes-colour"
 title: "An inorganic gel turns heat into current and changes colour while it does it"
-date: "2024-07-26T18:20:00+08:00"
+date: "2024-07-26T12:35:00+08:00"
 categories: [science]
 description: "A thermogalvanic cell built from two inorganic salt solutions holds its output through 60 pulverize-gel cycles and reports temperature through a reversible colour change tied to the iron couple."
 ---

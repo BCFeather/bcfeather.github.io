@@ -1,7 +1,7 @@
 ---
 slug: "mobius-sums-vanish-for-beurling-primes-close-to-the-classical-ones"
 title: "Mobius sums vanish for Beurling primes close to the classical ones"
-date: "2024-06-02T09:50:00+08:00"
+date: "2024-06-02T08:20:00+08:00"
 categories: [science]
 description: "In a Beurling number system whose primes are a monotone perturbation of the ordinary primes or of the logarithmic integral, the prime number theorem forces the Mobius sum function to satisfy M of x equals o of x."
 ---

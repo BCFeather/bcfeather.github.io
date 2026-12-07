@@ -1,7 +1,7 @@
 ---
 slug: "the-longest-day-arrives-early"
 title: "The longest day arrives early"
-date: "2024-06-19T21:00:00+08:00"
+date: "2024-06-17T12:35:00+08:00"
 categories: [science]
 description: "The solstice falls on the twenty-first of June this year. The extra daylight is distributed unevenly across the country, and the buildings that face south were designed around it."
 ---

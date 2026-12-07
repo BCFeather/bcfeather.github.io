@@ -1,7 +1,7 @@
 ---
 slug: "an-antidepressant-builds-muscle-in-male-mice"
 title: "An antidepressant builds muscle in male mice"
-date: "2024-07-31T18:20:00+08:00"
+date: "2024-07-31T17:50:00+08:00"
 categories: [science]
 description: "Prolonged fluoxetine treatment raised muscle stem cell numbers and vessel density in male mice, improved skeletal muscle function, and speeded regeneration after single and repeated injuries."
 ---

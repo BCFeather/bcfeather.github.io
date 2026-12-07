@@ -1,7 +1,7 @@
 ---
 slug: "triangle-free-graphs-of-diameter-two-resist-infinite-families"
 title: "Triangle-free graphs of diameter two resist infinite families"
-date: "2024-06-01T09:30:00+08:00"
+date: "2024-06-01T12:35:00+08:00"
 categories: [science]
 description: "Whether there are infinitely many twin-free triangle-free graphs of diameter two and bounded co-degree is a question about strongly regular graphs, and a preprint settles parts of it with enumeration and with Cayley and probabilistic constructions."
 ---

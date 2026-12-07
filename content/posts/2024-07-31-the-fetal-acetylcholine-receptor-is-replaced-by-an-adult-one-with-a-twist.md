@@ -1,7 +1,7 @@
 ---
 slug: "the-fetal-acetylcholine-receptor-is-replaced-by-an-adult-one-with-a-twist"
 title: "The fetal acetylcholine receptor is replaced by one that opens differently"
-date: "2024-07-31T11:50:00+08:00"
+date: "2024-07-08T17:50:00+08:00"
 categories: [science]
 description: "High-resolution structures of fetal and adult muscle nicotinic acetylcholine receptors from bovine tissue revealed the subunit substitution and the conformational switch that matures a neuromuscular junction."
 ---

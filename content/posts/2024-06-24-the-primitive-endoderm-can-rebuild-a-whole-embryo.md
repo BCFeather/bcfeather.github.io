@@ -1,7 +1,7 @@
 ---
 slug: "the-primitive-endoderm-can-rebuild-a-whole-embryo"
 title: "The primitive endoderm can rebuild a whole embryo"
-date: "2024-06-24T13:20:00+08:00"
+date: "2024-06-28T08:20:00+08:00"
 categories: [science]
 description: "Isolated primitive endoderm regenerated a complete blastocyst in experiments reported in *Cell*, and a corresponding in vitro population showed the same embryonic and extra-embryonic potency, evidence for a wider window of plasticity than assumed."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-reservoir-that-is-watched-all-summer"
 title: "The reservoir that is watched all summer"
-date: "2024-07-09T21:00:00+08:00"
+date: "2024-07-11T08:20:00+08:00"
 categories: [science]
 description: "A reservoir above a flood plain holds water back in July and releases it in September. The level is set by a rule that trades a small flood now against a larger one later."
 ---

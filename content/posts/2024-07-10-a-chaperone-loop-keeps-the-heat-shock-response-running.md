@@ -1,7 +1,7 @@
 ---
 slug: "a-chaperone-loop-keeps-the-heat-shock-response-running"
 title: "A methylation step keeps the heat-shock response from switching itself off"
-date: "2024-07-10T18:40:00+08:00"
+date: "2024-07-10T17:50:00+08:00"
 categories: [science]
 description: "JMJD6 removes a methyl mark from HSP70 and breaks the repressive complex that HSP70 forms with HSF1, closing a positive feedback loop that sustains proteostasis under stress."
 ---

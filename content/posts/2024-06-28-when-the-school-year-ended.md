@@ -1,7 +1,7 @@
 ---
 slug: "when-the-school-year-ended"
 title: "When the school year ended"
-date: "2024-06-28T16:53:00+08:00"
+date: "2024-06-07T17:50:00+08:00"
 categories: [essay]
 description: "A quiet essay about the last days of the first year of high school in Chizhou: the final exams in the damp, the emptied classroom, the report card, and the first slow afternoon of summer."
 ---

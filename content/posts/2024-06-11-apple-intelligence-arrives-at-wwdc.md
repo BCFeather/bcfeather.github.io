@@ -1,7 +1,7 @@
 ---
 slug: "apple-intelligence-arrives-at-wwdc"
 title: "Apple Intelligence arrives at WWDC"
-date: "2024-06-11T19:26:00+08:00"
+date: "2024-06-11T12:35:00+08:00"
 categories: [news]
 description: "At the WWDC keynote on 10 June, Apple introduced Apple Intelligence, a personal intelligence layer across iPhone, iPad and Mac, built on on-device processing and a Private Cloud Compute, with ChatGPT and GPT-4o integrated by way of a partnership with OpenAI."
 ---

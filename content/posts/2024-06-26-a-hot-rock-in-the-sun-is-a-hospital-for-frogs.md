@@ -1,7 +1,7 @@
 ---
 slug: "a-hot-rock-in-the-sun-is-a-hospital-for-frogs"
 title: "A hot rock in the sun is a hospital for frogs"
-date: "2024-06-26T10:15:00+08:00"
+date: "2024-06-04T12:35:00+08:00"
 categories: [science]
 description: "Sunlight-heated refugia raise frog body temperature high enough to clear chytrid infection, and recovered animals resist reinfection even under cool conditions, a cheap intervention for a disease that has driven ninety species extinct."
 ---

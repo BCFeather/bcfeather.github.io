@@ -1,7 +1,7 @@
 ---
 slug: "the-first-weekend-sets-records-and-leaves-the-seine-question-open"
 title: "First weekend sets records and leaves the Seine question open"
-date: "2024-07-27T09:20:00+08:00"
+date: "2024-07-28T12:35:00+08:00"
 categories: [sport]
 description: "Swimming events were postponed after rain raised the bacteria counts, and the ticket sales and the television audience were the largest the games have recorded."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-vapour-treatment-gives-perovskite-modules-a-forty-three-thousand-hour-life"
 title: "A vapour treatment gives perovskite modules a long life"
-date: "2024-07-25T13:00:00+08:00"
+date: "2024-07-13T12:35:00+08:00"
 categories: [science]
 description: "A vapour-phase fluoride treatment passivated large-area perovskite films and produced 18.1 per cent efficient modules of 228 square centimetres with a projected T80 lifetime of about 43,000 hours under one sun."
 ---

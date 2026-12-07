@@ -1,7 +1,7 @@
 ---
 slug: "starship-flight-4-a-soft-landing-in-the-indian-ocean"
 title: "Starship flight 4: a soft landing in the Indian Ocean"
-date: "2024-06-06T22:14:00+08:00"
+date: "2024-06-06T17:50:00+08:00"
 categories: [news]
 description: "On 6 June, SpaceX's Starship flew its fourth test and, for the first time, came home intact: the Super Heavy booster soft-splashed in the Gulf of Mexico, and the ship survived reentry to splash down in the Indian Ocean. The flight proved that the largest rocket ever built can be brought back, which is the hard half of making it reusable."
 ---

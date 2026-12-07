@@ -1,7 +1,7 @@
 ---
 slug: "secondary-inorganic-aerosol-formation-shifts-as-sulfur-emissions-fall"
 title: "Secondary inorganic aerosol formation shifts as sulfur emissions fall"
-date: "2024-06-20T18:20:00+08:00"
+date: "2024-06-20T12:35:00+08:00"
 categories: [science]
 description: "Cutting sulfur emissions changed which secondary aerosol dominates in some regions, and a synthesis identifies the regime shift."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "gamma-ray-burst-221009a-showed-an-emission-line-at-ten-mega-electron-volts"
 title: "A gamma-ray burst showed an emission line at ten mega-electron volts"
-date: "2024-07-25T11:30:00+08:00"
+date: "2024-07-11T12:35:00+08:00"
 categories: [science]
 description: "The spectrum of GRB 221009A contained a narrow feature near ten mega-electron volts that evolved in energy and faded over eighty seconds, which the authors interpret as a blueshifted annihilation line from electron-positron pairs."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-bank-of-japan-raises-rates-and-the-yen-still-falls"
 title: "Bank of Japan raises rates and the yen still falls"
-date: "2024-07-31T09:20:00+08:00"
+date: "2024-07-31T12:35:00+08:00"
 categories: [economy]
 description: "A quarter-point increase to 0.25 per cent was the second this year, and the currency weakened anyway because the carry trade still paid."
 ---

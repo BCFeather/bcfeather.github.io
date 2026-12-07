@@ -1,7 +1,7 @@
 ---
 slug: "a-pyroptotic-cell-leaves-behind-molecules-that-help-the-wound-close"
 title: "A pyroptotic cell leaves behind molecules that help the wound close"
-date: "2024-06-26T11:45:00+08:00"
+date: "2024-06-24T17:50:00+08:00"
 categories: [science]
 description: "Macrophages induced to die by pyroptosis without releasing interleukin-1 produced a secretome that promoted migration, proliferation and wound healing, with oxylipins among the active components."
 ---

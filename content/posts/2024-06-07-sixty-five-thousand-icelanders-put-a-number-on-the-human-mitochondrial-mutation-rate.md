@@ -1,7 +1,7 @@
 ---
 slug: "sixty-five-thousand-icelanders-put-a-number-on-the-human-mitochondrial-mutation-rate"
 title: "Sixty-five thousand Icelanders put a number on the human mitochondrial mutation rate"
-date: "2024-06-07T10:20:00+08:00"
+date: "2024-06-07T12:35:00+08:00"
 categories: [science]
 description: "Sequencing 64,806 Icelanders across 2,548 matrilines and 116,663 mother-child transmissions found 8,199 mitochondrial mutations, quantified the hypermutable control region and showed that a germline bottleneck leaves about three units to inherit."
 ---

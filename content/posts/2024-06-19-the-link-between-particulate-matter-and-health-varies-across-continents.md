@@ -1,7 +1,7 @@
 ---
 slug: "the-link-between-particulate-matter-and-health-varies-across-continents"
 title: "The link between particulate matter and health varies across continents"
-date: "2024-06-19T18:20:00+08:00"
+date: "2024-06-19T12:35:00+08:00"
 categories: [science]
 description: "Global air quality models assume one relationship between particles and harm, and a multi-continent comparison shows the relationship changes with geography."
 ---

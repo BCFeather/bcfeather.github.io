@@ -1,7 +1,7 @@
 ---
 slug: "wildfire-burns-a-third-of-jasper-as-the-town-is-emptied"
 title: "Wildfire burns a third of Jasper as the town is emptied"
-date: "2024-07-30T09:20:00+08:00"
+date: "2024-07-30T17:50:00+08:00"
 categories: [society]
 description: "The fire entered the townsite within hours of being reported, and about a third of the buildings were destroyed in a national park that is built on the timber that burned."
 ---

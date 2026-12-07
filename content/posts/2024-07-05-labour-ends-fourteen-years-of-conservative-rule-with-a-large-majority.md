@@ -1,7 +1,7 @@
 ---
 slug: "labour-ends-fourteen-years-of-conservative-rule-with-a-large-majority"
 title: "Labour ends fourteen years of Conservative rule with a large majority"
-date: "2024-07-05T09:20:00+08:00"
+date: "2024-07-05T12:35:00+08:00"
 categories: [news]
 description: "The party took about 410 seats on a share of the vote near thirty-four per cent, a result that the electoral system converted into a majority of more than 170."
 ---

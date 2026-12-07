@@ -1,7 +1,7 @@
 ---
 slug: "labours-landslide-at-westminster"
 title: "Labour's landslide at Westminster"
-date: "2024-07-05T07:42:00+08:00"
+date: "2024-07-05T08:20:00+08:00"
 categories: [news]
 description: "On 4 July Labour won 411 seats and ended fourteen years of Conservative rule, Keir Starmer became prime minister, and Rishi Sunak conceded in the small hours of the morning."
 ---

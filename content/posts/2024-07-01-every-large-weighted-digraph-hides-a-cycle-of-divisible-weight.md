@@ -1,7 +1,7 @@
 ---
 slug: "every-large-weighted-digraph-hides-a-cycle-of-divisible-weight"
 title: "Every large weighted digraph hides a cycle of divisible weight"
-date: "2024-07-01T13:10:00+08:00"
+date: "2024-07-01T12:35:00+08:00"
 categories: [science]
 description: "A weighted complete directed graph of order just above *k* must contain a directed cycle whose total weight is divisible by *k*, which closes most of the gap left by the Alon-Krivelevich bounds."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-smoke-vortex-lifted-wildfire-aerosol-to-thirty-five-kilometres"
 title: "A smoke vortex carried Australian wildfire aerosol to 35 kilometres"
-date: "2024-07-12T18:20:00+08:00"
+date: "2024-07-12T08:20:00+08:00"
 categories: [science]
 description: "Modelling the 2019-20 Australian smoke plume reproduces its rise to the middle stratosphere and shows the vortex nearly doubling southern hemispheric aerosol there while ozone production offset up to 70 per cent of the loss below."
 ---

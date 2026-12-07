@@ -1,7 +1,7 @@
 ---
 slug: "hidden-markov-mixtures-separate-interleaved-signals-without-search"
 title: "Hidden Markov mixtures separate interleaved signals without search"
-date: "2024-06-01T15:20:00+08:00"
+date: "2024-06-01T21:40:00+08:00"
 categories: [science]
 description: "A generative model turns de-interleaving of mixed hidden Markov processes into posterior inference, and the resulting algorithms approach a likelihood-ratio lower bound while tolerating noise and missing observations."
 ---

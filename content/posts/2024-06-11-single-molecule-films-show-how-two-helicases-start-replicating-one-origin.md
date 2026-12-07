@@ -1,7 +1,7 @@
 ---
 slug: "single-molecule-films-show-how-two-helicases-start-replicating-one-origin"
 title: "Single-molecule films show how two helicases start replicating one origin"
-date: "2024-06-11T15:00:00+08:00"
+date: "2024-06-09T12:35:00+08:00"
 categories: [science]
 description: "Real-time imaging of GINS, Cdc45, TopBP1, RecQL4 and DONSON at replication origins showed that initiation is dynamic, with transient factor binding and the assembly of two helicases that fire bidirectionally."
 ---

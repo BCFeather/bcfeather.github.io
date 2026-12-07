@@ -1,7 +1,7 @@
 ---
 slug: "the-quiet-that-is-imposed-around-an-exam-centre"
 title: "The quiet that is imposed around an exam centre"
-date: "2024-06-03T21:05:00+08:00"
+date: "2024-06-03T17:50:00+08:00"
 categories: [society]
 description: "Before the university entrance exam a city suspends construction, diverts traffic and asks shops to lower their speakers. The rules describe what a city is willing to stop for."
 ---

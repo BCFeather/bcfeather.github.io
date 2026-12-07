@@ -1,7 +1,7 @@
 ---
 slug: "a-blood-pressure-target-below-120-beat-below-140-in-eleven-thousand-chinese-patients"
 title: "A blood pressure target below 120 beat below 140 in eleven thousand patients"
-date: "2024-06-27T10:30:00+08:00"
+date: "2024-06-16T17:50:00+08:00"
 categories: [science]
 description: "The ESPRIT trial randomized 11,255 high-risk patients in China to systolic targets below 120 or below 140 mm Hg and found fewer cardiovascular events with intensive treatment, at the cost of more syncope."
 ---

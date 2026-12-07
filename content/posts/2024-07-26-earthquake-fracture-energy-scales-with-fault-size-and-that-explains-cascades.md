@@ -1,7 +1,7 @@
 ---
 slug: "earthquake-fracture-energy-scales-with-fault-size-and-that-explains-cascades"
 title: "Earthquake fracture energy scales with fault size"
-date: "2024-07-26T14:20:00+08:00"
+date: "2024-07-24T17:50:00+08:00"
 categories: [science]
 description: "Combining seismological observations with physics-based models, the authors argue that fracture energy grows linearly with fault size, which explains why small and large earthquakes dissipate energy differently and why ruptures cascade."
 ---

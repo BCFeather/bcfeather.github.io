@@ -1,7 +1,7 @@
 ---
 slug: "a-ceremony-on-six-kilometres-of-water"
 title: "A ceremony on six kilometres of water"
-date: "2024-07-26T23:20:00+08:00"
+date: "2024-07-04T12:35:00+08:00"
 categories: [sport]
 description: "The opening ceremony was staged on the river rather than in a stadium. Eighty boats carried the delegations downstream. The audience stood on the embankments above them."
 ---

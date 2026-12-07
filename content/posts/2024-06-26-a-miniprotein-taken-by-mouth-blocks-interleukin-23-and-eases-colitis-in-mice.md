@@ -1,7 +1,7 @@
 ---
 slug: "a-miniprotein-taken-by-mouth-blocks-interleukin-23-and-eases-colitis-in-mice"
 title: "A miniprotein taken by mouth blocks interleukin-23 and eases colitis in mice"
-date: "2024-06-26T17:50:00+08:00"
+date: "2024-06-25T17:50:00+08:00"
 categories: [science]
 description: "Designed miniproteins bind interleukin-23 receptor and interleukin-17 with picomolar affinity, survive the gut and, given orally, outperformed a clinical anti-interleukin-23 antibody in mouse colitis."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "natos-summit-pledges-arms-for-ukraine-and-hedges-on-membership"
 title: "NATO's summit pledges arms for Ukraine and hedges on membership"
-date: "2024-07-10T09:20:00+08:00"
+date: "2024-07-10T08:20:00+08:00"
 categories: [news]
 description: "Alliance leaders met in Washington in the alliance's seventy-fifth year and promised a year of aid while describing membership as irreversible but undated."
 ---

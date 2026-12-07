@@ -1,7 +1,7 @@
 ---
 slug: "thinning-myelin-costs-more-than-conduction-speed"
 title: "Thinning myelin costs a working memory network more than it costs conduction speed"
-date: "2024-07-19T18:40:00+08:00"
+date: "2024-07-19T17:50:00+08:00"
 categories: [science]
 description: "A multiscale model of the ageing monkey prefrontal cortex traces myelin loss from a single axon to a spiking network, and finds that partial remyelination restores transmission without restoring working memory."
 ---

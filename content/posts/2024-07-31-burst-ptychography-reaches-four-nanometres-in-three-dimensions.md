@@ -1,7 +1,7 @@
 ---
 slug: "burst-ptychography-reaches-four-nanometres-in-three-dimensions"
 title: "Burst ptychography reaches four nanometres in three dimensions"
-date: "2024-07-31T11:30:00+08:00"
+date: "2024-07-17T17:50:00+08:00"
 categories: [science]
 description: "A ptychographic X-ray tomography method using bursts of pulses achieved four-nanometre resolution non-destructively, imaging integrated circuits and brain tissue in three dimensions."
 ---

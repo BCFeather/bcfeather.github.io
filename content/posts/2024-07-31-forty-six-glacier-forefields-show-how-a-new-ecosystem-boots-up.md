@@ -1,7 +1,7 @@
 ---
 slug: "forty-six-glacier-forefields-show-how-a-new-ecosystem-boots-up"
 title: "Forty-six glacier forefields show how a new ecosystem boots up"
-date: "2024-07-31T09:40:00+08:00"
+date: "2024-07-15T17:50:00+08:00"
 categories: [science]
 description: "A survey of 46 proglacial landscapes worldwide found that soil, microclimate, productivity and biodiversity develop together along a single trajectory, so that a new ecosystem assembles as one system rather than in stages."
 ---

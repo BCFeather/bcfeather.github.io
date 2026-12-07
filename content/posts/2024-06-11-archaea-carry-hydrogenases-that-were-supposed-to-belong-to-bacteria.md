@@ -1,7 +1,7 @@
 ---
 slug: "archaea-carry-hydrogenases-that-were-supposed-to-belong-to-bacteria"
 title: "Archaea carry hydrogenases that were supposed to belong to bacteria"
-date: "2024-06-11T11:05:00+08:00"
+date: "2024-06-12T08:20:00+08:00"
 categories: [science]
 description: "Genomes from nine archaeal phyla encode active [FeFe] hydrogenases, including an ultraminimal version in DPANN archaea and hybrid [FeFe]-[NiFe] complexes in ten orders, which rewrites the ancestry of a key hydrogen enzyme."
 ---

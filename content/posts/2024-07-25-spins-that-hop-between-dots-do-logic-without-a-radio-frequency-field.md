@@ -1,7 +1,7 @@
 ---
 slug: "spins-that-hop-between-dots-do-logic-without-a-radio-frequency-field"
 title: "Spins that hop between dots do logic without a radio field"
-date: "2024-07-25T12:40:00+08:00"
+date: "2024-07-06T12:35:00+08:00"
 categories: [science]
 description: "Engineering a site-dependent spin quantization axis let spins hop between quantum dots, and the hopping produced single-qubit gates with high fidelity using discrete signals instead of resonant drive."
 ---

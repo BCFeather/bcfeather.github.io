@@ -1,7 +1,7 @@
 ---
 slug: "the-structure-of-the-noradrenaline-transporter-explains-old-antidepressants"
 title: "The structure of the noradrenaline transporter explains old antidepressants"
-date: "2024-07-31T19:20:00+08:00"
+date: "2024-07-07T17:50:00+08:00"
 categories: [science]
 description: "High-resolution structures of the human noradrenaline transporter in several states showed how sodium and chloride gradients drive uptake and how non-competitive inhibitors lock the protein."
 ---

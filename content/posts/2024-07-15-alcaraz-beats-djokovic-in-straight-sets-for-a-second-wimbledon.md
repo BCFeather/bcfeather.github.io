@@ -1,7 +1,7 @@
 ---
 slug: "alcaraz-beats-djokovic-in-straight-sets-for-a-second-wimbledon"
 title: "Alcaraz beats Djokovic in straight sets for a second Wimbledon"
-date: "2024-07-15T09:20:00+08:00"
+date: "2024-07-15T12:35:00+08:00"
 categories: [sport]
 description: "The final was decided in two hours and a quarter, and the twenty-one-year-old became the youngest man to defend the title since the Open era began."
 ---

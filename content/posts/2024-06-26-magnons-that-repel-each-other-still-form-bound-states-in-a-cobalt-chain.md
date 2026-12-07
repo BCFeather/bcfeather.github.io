@@ -1,7 +1,7 @@
 ---
 slug: "magnons-that-repel-each-other-still-form-bound-states-in-a-cobalt-chain"
 title: "Magnons that repel each other still form bound states in a cobalt chain"
-date: "2024-06-26T10:50:00+08:00"
+date: "2024-06-20T17:50:00+08:00"
 categories: [science]
 description: "Spectroscopy of the Ising-like antiferromagnet BaCo2V2O8 found repulsively bound magnon pairs and three-magnon states below the quantum critical field, an analogue in a solid of pairs held together by repulsion."
 ---

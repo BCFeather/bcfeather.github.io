@@ -1,7 +1,7 @@
 ---
 slug: "perceptual-error-drives-implicit-motor-adaptation"
 title: "Implicit motor learning follows a perceptual error, not a sensory one"
-date: "2024-07-04T18:30:00+08:00"
+date: "2024-07-04T08:20:00+08:00"
 categories: [science]
 description: "Four experiments support a model in which implicit adaptation is driven by the error perceived after visual and proprioceptive cues are combined, with visual uncertainty growing as the perturbation does."
 ---

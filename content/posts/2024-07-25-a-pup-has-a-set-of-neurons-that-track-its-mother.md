@@ -1,7 +1,7 @@
 ---
 slug: "a-pup-has-a-set-of-neurons-that-track-its-mother"
 title: "A pup has a set of neurons that track its mother"
-date: "2024-07-25T17:50:00+08:00"
+date: "2024-07-30T08:20:00+08:00"
 categories: [science]
 description: "Somatostatin-expressing neurons in the zona incerta of preweaning mice responded to social contact, especially with the mother, and their manipulation altered both the pup's distress calls and its learning."
 ---

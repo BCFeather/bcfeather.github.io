@@ -1,7 +1,7 @@
 ---
 slug: "the-first-morning-of-the-exam"
 title: "The first morning of the exam"
-date: "2024-06-07T21:10:00+08:00"
+date: "2024-06-07T21:40:00+08:00"
 categories: [society]
 description: "Thirteen million candidates sat the first paper of the university entrance exam this morning. The day is run like a transport operation, on a timetable that has not changed in decades."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "loose-hamilton-paths-survive-the-parity-check-in-cube-hypergraphs"
 title: "Loose Hamilton paths survive the parity check in cube hypergraphs"
-date: "2024-06-01T11:15:00+08:00"
+date: "2024-06-01T17:50:00+08:00"
 categories: [science]
 description: "The three-uniform cube hypergraph cannot carry a loose Hamilton cycle in any dimension for a parity reason, so a preprint asks the weaker question and determines exactly which dimensions admit a loose Hamilton path."
 ---

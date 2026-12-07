@@ -1,7 +1,7 @@
 ---
 slug: "tesla-narrows-its-delivery-decline-in-the-second-quarter"
 title: "Tesla narrows its delivery decline in the second quarter"
-date: "2024-07-02T09:20:00+08:00"
+date: "2024-07-02T08:20:00+08:00"
 categories: [business]
 description: "The company reported about 444,000 vehicles for the quarter, a fall of nearly five per cent, while the wider market for electric cars kept growing."
 ---

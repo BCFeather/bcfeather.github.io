@@ -1,7 +1,7 @@
 ---
 slug: "sulfur-chemistry-marks-a-carbon-poor-outer-disk-at-dr-tau"
 title: "Sulfur chemistry marks a carbon-poor outer disk at DR Tau"
-date: "2024-07-03T14:25:00+08:00"
+date: "2024-07-03T12:35:00+08:00"
 categories: [science]
 description: "New millimetre observations of the DR Tau disk find the lowest carbon-to-sulfur contrast reported for a T Tauri disk, and thermochemical models read it as a gas-phase carbon-to-oxygen ratio below one."
 ---

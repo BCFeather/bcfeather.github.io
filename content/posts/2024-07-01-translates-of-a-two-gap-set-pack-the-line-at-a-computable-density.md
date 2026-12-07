@@ -1,7 +1,7 @@
 ---
 slug: "translates-of-a-two-gap-set-pack-the-line-at-a-computable-density"
 title: "Translates of a two-gap set pack the line at a computable density"
-date: "2024-07-01T09:40:00+08:00"
+date: "2024-07-01T08:20:00+08:00"
 categories: [science]
 description: "For a set of integers whose consecutive gaps take only two values, a preprint derives an explicit lower bound on the density of a packing by translates, and connects the question to a Motzkin problem about independence ratios."
 ---

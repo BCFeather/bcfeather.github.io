@@ -1,7 +1,7 @@
 ---
 slug: "two-luminous-galaxies-are-confirmed-at-redshift-fourteen"
 title: "Two luminous galaxies are confirmed at redshift fourteen"
-date: "2024-07-29T10:00:00+08:00"
+date: "2024-07-30T12:35:00+08:00"
 categories: [science]
 description: "Near-infrared spectroscopy confirmed two luminous galaxies at redshifts of 14.3 and 13.9, with ultraviolet continua and emission lines that put massive bright systems in place within three hundred million years of the Big Bang."
 ---

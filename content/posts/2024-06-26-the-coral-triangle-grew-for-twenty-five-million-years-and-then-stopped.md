@@ -1,7 +1,7 @@
 ---
 slug: "the-coral-triangle-grew-for-twenty-five-million-years-and-then-stopped"
 title: "The Coral Triangle grew for twenty-five million years and then stopped"
-date: "2024-06-26T11:30:00+08:00"
+date: "2024-06-18T17:50:00+08:00"
 categories: [science]
 description: "A fossil-based reconstruction of Indo-Australian marine diversity shows a unidirectional rise from about twenty-five million years ago, logistic until a plateau 2.6 million years ago, driven by diversity dependence and habitat area."
 ---

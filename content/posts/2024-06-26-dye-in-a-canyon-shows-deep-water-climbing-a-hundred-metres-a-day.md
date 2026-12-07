@@ -1,7 +1,7 @@
 ---
 slug: "dye-in-a-canyon-shows-deep-water-climbing-a-hundred-metres-a-day"
 title: "Dye in a canyon shows deep water climbing a hundred metres a day"
-date: "2024-06-26T09:55:00+08:00"
+date: "2024-06-21T17:50:00+08:00"
 categories: [science]
 description: "Observations with a dye released near the floor of a sloping submarine canyon recorded upwelling across density surfaces at roughly a hundred metres per day, direct evidence that the abyssal overturning uses the seafloor."
 ---

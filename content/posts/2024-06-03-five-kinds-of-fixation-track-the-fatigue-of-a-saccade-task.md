@@ -1,7 +1,7 @@
 ---
 slug: "five-kinds-of-fixation-track-the-fatigue-of-a-saccade-task"
 title: "Five kinds of fixation track the fatigue of a saccade task"
-date: "2024-06-03T11:30:00+08:00"
+date: "2024-06-03T08:20:00+08:00"
 categories: [science]
 description: "A Gaussian mixture fitted to fixation durations in a public eye-tracking dataset resolves five types, and the mix of types shifts towards shorter fixations as the hundred-second task goes on."
 ---

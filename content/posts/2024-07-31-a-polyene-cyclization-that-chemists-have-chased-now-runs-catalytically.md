@@ -1,7 +1,7 @@
 ---
 slug: "a-polyene-cyclization-that-chemists-have-chased-now-runs-catalytically"
 title: "A polyene cyclization that chemists have chased now runs catalytically"
-date: "2024-07-31T18:00:00+08:00"
+date: "2024-07-20T17:50:00+08:00"
 categories: [science]
 description: "A catalytic asymmetric polyene cyclization converts homofarnesol into the ambergris odorant ambrox in one step, a transformation that biology performs and that synthesis had struggled to control."
 ---

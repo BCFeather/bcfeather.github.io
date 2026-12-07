@@ -1,7 +1,7 @@
 ---
 slug: "hurricane-beryl-cuts-power-to-millions-in-texas"
 title: "Hurricane Beryl cuts power to millions in Texas"
-date: "2024-07-08T09:20:00+08:00"
+date: "2024-07-08T08:20:00+08:00"
 categories: [society]
 description: "The storm came ashore near Matagorda as a hurricane, weakened inland, and knocked out a grid that has been rebuilt twice in a decade."
 ---

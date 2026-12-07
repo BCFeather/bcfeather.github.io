@@ -1,7 +1,7 @@
 ---
 slug: "a-ceramic-borrows-dislocations-from-its-interfaces-and-bends"
 title: "A ceramic borrows dislocations from its interfaces and bends"
-date: "2024-07-25T16:40:00+08:00"
+date: "2024-07-28T08:20:00+08:00"
 categories: [science]
 description: "A layered ceramic with well-ordered interfaces borrowed dislocations from those boundaries, which let the material deform plastically instead of fracturing, a route to ductile ceramics."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-summer-rush-begins-at-the-station"
 title: "The summer rush begins at the station"
-date: "2024-07-01T21:10:00+08:00"
+date: "2024-07-01T17:50:00+08:00"
 categories: [society]
 description: "The sixty-two day summer travel season opens on the first of July. The railways add trains, the stations add staff, and the peak falls in the third week of the month."
 ---

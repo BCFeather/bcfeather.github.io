@@ -1,7 +1,7 @@
 ---
 slug: "nasal-vaccines-send-antibody-factories-into-the-turbinates"
 title: "Nasal vaccines send antibody factories into the turbinates"
-date: "2024-07-31T10:10:00+08:00"
+date: "2024-07-13T17:50:00+08:00"
 categories: [science]
 description: "Organ imaging showed that nasal vaccination expands B cells in the nasal-associated lymphoid tissue, from which IgA-secreting plasma cells migrate into glandular acini and turbinates that act as immunological niches."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-sale-that-starts-in-may"
 title: "The sale that starts in May"
-date: "2024-06-18T21:30:00+08:00"
+date: "2024-06-18T12:35:00+08:00"
 categories: [business]
 description: "The mid-year sale reaches its loudest day in the middle of June. The discount is planned in April, the parcels are sorted in June, and the returns arrive in July."
 ---

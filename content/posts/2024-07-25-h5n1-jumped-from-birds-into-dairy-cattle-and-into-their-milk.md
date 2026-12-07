@@ -1,7 +1,7 @@
 ---
 slug: "h5n1-jumped-from-birds-into-dairy-cattle-and-into-their-milk"
 title: "H5N1 jumped from birds into dairy cattle and into their milk"
-date: "2024-07-25T09:20:00+08:00"
+date: "2024-07-09T12:35:00+08:00"
 categories: [science]
 description: "Highly pathogenic H5N1 clade 2.3.4.4b infected dairy herds across several American states, with infectious virus and viral RNA recovered from milk and a tissue distribution that points to the mammary gland."
 ---

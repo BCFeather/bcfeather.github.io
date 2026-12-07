@@ -1,7 +1,7 @@
 ---
 slug: "sparse-environments-give-a-random-walk-a-new-kind-of-favourite-site"
 title: "Sparse environments give a random walk a new kind of favourite site"
-date: "2024-07-02T14:15:00+08:00"
+date: "2024-07-02T17:50:00+08:00"
 categories: [science]
 description: "Annealed limit theorems for the time a random walk spends at its favourite sites split into two regimes, and the second one is produced by the sparsity of the environment rather than by the distribution of the drifts."
 ---

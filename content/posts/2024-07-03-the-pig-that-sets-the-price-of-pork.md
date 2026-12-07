@@ -1,7 +1,7 @@
 ---
 slug: "the-pig-that-sets-the-price-of-pork"
 title: "The pig that sets the price of pork"
-date: "2024-07-03T20:40:00+08:00"
+date: "2024-07-03T17:50:00+08:00"
 categories: [business]
 description: "The price of pork rose through the early summer. The cause sits three quarters earlier, in the number of breeding sows that a farmer decided to keep."
 ---

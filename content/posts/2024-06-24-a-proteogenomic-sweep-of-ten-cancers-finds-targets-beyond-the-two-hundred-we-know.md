@@ -1,7 +1,7 @@
 ---
 slug: "a-proteogenomic-sweep-of-ten-cancers-finds-targets-beyond-the-two-hundred-we-know"
 title: "A proteogenomic sweep of ten cancers finds targets beyond the two hundred we know"
-date: "2024-06-24T12:30:00+08:00"
+date: "2024-06-25T08:20:00+08:00"
 categories: [science]
 description: "Integrating proteomics and genomics from 1,043 patients across ten cancer types ranked 2,863 druggable proteins, identified dependencies driven by protein abundance, and proposed synthetic lethal pairs for treatment."
 ---

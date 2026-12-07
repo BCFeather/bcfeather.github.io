@@ -1,7 +1,7 @@
 ---
 slug: "shots-at-a-rally-in-butler-pennsylvania"
 title: "Shots at a rally in Butler, Pennsylvania"
-date: "2024-07-14T09:18:00+08:00"
+date: "2024-07-14T08:20:00+08:00"
 categories: [news]
 description: "On 13 July a gunman opened fire on a Donald Trump rally in Butler, Pennsylvania, wounding the former president on the ear, killing one spectator and wounding two others before he was shot dead by a Secret Service counter-sniper."
 ---

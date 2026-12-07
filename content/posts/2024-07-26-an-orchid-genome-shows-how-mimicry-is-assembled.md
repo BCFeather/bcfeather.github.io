@@ -1,7 +1,7 @@
 ---
 slug: "an-orchid-genome-shows-how-mimicry-is-assembled"
 title: "An orchid genome shows how mimicry is assembled from duplicated genes"
-date: "2024-07-26T18:40:00+08:00"
+date: "2024-07-26T17:50:00+08:00"
 categories: [science]
 description: "The 5.2-gigabase genome of Ophrys sphegodes carries a transposable-element expansion that preceded the group's radiation, duplicated scent genes, and a differentiated region on chromosome 2 tied to pollinator shifts."
 ---

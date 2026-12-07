@@ -1,7 +1,7 @@
 ---
 slug: "frog-glue-evolved-twice-from-the-same-protein-kit"
 title: "Frog glue evolved twice from the same protein kit"
-date: "2024-07-10T18:20:00+08:00"
+date: "2024-07-10T12:35:00+08:00"
 categories: [science]
 description: "The adhesive skin secretion of Dyscophus guineti depends on a derived glycoprotein and a galectin, and the same pair was recruited independently in a second frog lineage through raised expression and a more disordered glycoprotein."
 ---

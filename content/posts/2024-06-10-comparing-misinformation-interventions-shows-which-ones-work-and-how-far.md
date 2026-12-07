@@ -1,7 +1,7 @@
 ---
 slug: "comparing-misinformation-interventions-shows-which-ones-work-and-how-far"
 title: "Comparing misinformation interventions shows which ones work and how far"
-date: "2024-06-10T18:20:00+08:00"
+date: "2024-06-10T12:35:00+08:00"
 categories: [science]
 description: "Fact-checking and media literacy are tested side by side, and the comparison ranks them by the misperceptions each one removes."
 ---

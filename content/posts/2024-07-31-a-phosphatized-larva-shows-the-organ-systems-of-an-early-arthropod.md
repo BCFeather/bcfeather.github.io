@@ -1,7 +1,7 @@
 ---
 slug: "a-phosphatized-larva-shows-the-organ-systems-of-an-early-arthropod"
 title: "A phosphatized larva shows the organ systems of an early arthropod"
-date: "2024-07-31T10:50:00+08:00"
+date: "2024-07-21T17:50:00+08:00"
 categories: [science]
 description: "Phosphatized microfossils preserve the internal anatomy of a Cambrian euarthropod larva, including a brain, a digestive tract and limb musculature, which documents the body plan at a stage that shale fossils flatten."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "gut-bacteria-turn-a-pollutant-into-a-carcinogen-that-travels"
 title: "Gut bacteria turn a pollutant into a carcinogen that travels"
-date: "2024-07-31T10:40:00+08:00"
+date: "2024-07-14T17:50:00+08:00"
 categories: [science]
 description: "Depleting the gut microbiome protected mice from tumours caused by a common environmental pollutant, because bacterial metabolism converted the compound into a DNA-damaging metabolite that reached distant tissue."
 ---

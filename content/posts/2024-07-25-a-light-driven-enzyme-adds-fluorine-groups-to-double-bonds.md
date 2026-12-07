@@ -1,7 +1,7 @@
 ---
 slug: "a-light-driven-enzyme-adds-fluorine-groups-to-double-bonds"
 title: "A light-driven enzyme adds fluorine groups to double bonds"
-date: "2024-07-25T18:30:00+08:00"
+date: "2024-07-29T12:35:00+08:00"
 categories: [science]
 description: "Flavin-dependent ene-reductases under illumination generated carbon radicals from iodinated fluoroalkanes and added them enantioselectively to olefins, a photoenzymatic route to fluorinated building blocks."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-cancer-microbiome-paper-is-retracted"
 title: "A cancer-microbiome paper loses its conclusions four years on"
-date: "2024-06-26T19:10:00+08:00"
+date: "2024-06-26T21:40:00+08:00"
 categories: [science]
 description: "*Nature* has retracted a 2020 study that claimed microbial signatures could identify tumour types, after post-publication review found that some findings and the corresponding conclusions no longer stand."
 ---

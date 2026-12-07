@@ -1,7 +1,7 @@
 ---
 slug: "a-five-equation-oscillator-matches-the-best-forecast-models-for-el-nino"
 title: "A five-equation oscillator matches the best forecast models for El Nino"
-date: "2024-06-26T13:00:00+08:00"
+date: "2024-06-05T12:35:00+08:00"
 categories: [science]
 description: "An extended nonlinear recharge oscillator reproduces El Nino forecasts sixteen to eighteen months ahead, matching the best machine-learning models while keeping each source of skill physically interpretable."
 ---

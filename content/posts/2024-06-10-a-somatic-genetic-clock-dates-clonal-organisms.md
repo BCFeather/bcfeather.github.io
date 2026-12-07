@@ -1,7 +1,7 @@
 ---
 slug: "a-somatic-genetic-clock-dates-clonal-organisms"
 title: "A somatic genetic clock dates clonal organisms"
-date: "2024-06-10T18:20:00+08:00"
+date: "2024-06-10T08:20:00+08:00"
 categories: [science]
 description: "Clonal species hide their age in their genomes, and a clock built on somatic mutations gives demographers a way to read it."
 ---

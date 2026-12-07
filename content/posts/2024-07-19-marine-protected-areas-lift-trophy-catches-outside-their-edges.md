@@ -1,7 +1,7 @@
 ---
 slug: "marine-protected-areas-lift-trophy-catches-outside-their-edges"
 title: "Trophy catches accumulate faster just outside marine protected areas"
-date: "2024-07-19T18:20:00+08:00"
+date: "2024-07-19T12:35:00+08:00"
 categories: [science]
 description: "A global analysis of recreational angling records finds that trophy-size catches accumulate faster near fully protected marine areas than in reference waters, and that the effect strengthens with time."
 ---

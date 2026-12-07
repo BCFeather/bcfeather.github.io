@@ -1,7 +1,7 @@
 ---
 slug: "the-first-rent-in-a-new-city"
 title: "The first rent in a new city"
-date: "2024-06-27T21:10:00+08:00"
+date: "2024-06-27T17:50:00+08:00"
 categories: [business]
 description: "Nearly twelve million graduates left university this summer. The ones who took a job in another city had one week to find a flat, and the arithmetic of that week decides how the next year is lived."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "phage-predation-spreads-plasmid-borne-resistance-faster"
 title: "Phage predation spreads plasmid-borne resistance faster"
-date: "2024-06-26T18:20:00+08:00"
+date: "2024-06-26T17:50:00+08:00"
 categories: [science]
 description: "Phages are used as an alternative to antibiotics, and an experiment shows that predation can accelerate the transfer of resistance plasmids between bacteria."
 ---

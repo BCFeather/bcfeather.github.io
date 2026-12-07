@@ -1,7 +1,7 @@
 ---
 slug: "each-neuron-reads-the-protocadherin-cluster-differently"
 title: "Each neuron reads the protocadherin cluster differently"
-date: "2024-07-26T16:10:00+08:00"
+date: "2024-07-27T17:50:00+08:00"
 categories: [science]
 description: "Interactions among enhancers, chromatin state and genome folding produced different readouts of the Pcdhα cluster across neurons, from stochastic to deterministic expression, giving each cell a distinct identity."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-plastic-that-the-world-agreed-to-talk-about"
 title: "The plastic that the world agreed to talk about"
-date: "2024-06-05T20:50:00+08:00"
+date: "2024-06-15T08:20:00+08:00"
 categories: [science]
 description: "The environment day is given to plastic this year. The treaty meant to control it is stuck on the question of what counts as production."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "an-eight-thousand-year-old-genome-dates-a-livestock-plague"
 title: "An 8,000-year-old genome dates the origin of a livestock plague"
-date: "2024-07-20T18:20:00+08:00"
+date: "2024-07-20T12:35:00+08:00"
 categories: [science]
 description: "A 3.45-fold genome of Brucella melitensis recovered from a Neolithic sheep in north-west Türkiye is basal to all known strains and calibrates when the pathogen split from its cattle-associated relatives."
 ---

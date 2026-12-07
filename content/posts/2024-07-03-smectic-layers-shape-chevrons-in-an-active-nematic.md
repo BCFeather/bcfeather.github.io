@@ -1,7 +1,7 @@
 ---
 slug: "smectic-layers-shape-chevrons-in-an-active-nematic"
 title: "Smectic layers shape chevrons in an active nematic"
-date: "2024-07-03T10:10:00+08:00"
+date: "2024-07-03T08:20:00+08:00"
 categories: [science]
 description: "A thin film of microtubules driven by ATP, pressed against a passive smectic liquid crystal, develops chevron patterns, and a model of the contact flow explains their shape through asymptotic and nonlinear stability analyses."
 ---

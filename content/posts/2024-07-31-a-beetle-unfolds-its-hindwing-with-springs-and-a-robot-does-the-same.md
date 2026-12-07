@@ -1,7 +1,7 @@
 ---
 slug: "a-beetle-unfolds-its-hindwing-with-springs-and-a-robot-does-the-same"
 title: "A beetle unfolds its hindwing with springs, and a robot does the same"
-date: "2024-07-31T13:10:00+08:00"
+date: "2024-07-23T17:50:00+08:00"
 categories: [science]
 description: "Rhinoceros beetles deploy their hindwings passively, using the release of the elytra and the flapping motion to unfold an origami-like wing, and a microrobot built on the same principle flew."
 ---

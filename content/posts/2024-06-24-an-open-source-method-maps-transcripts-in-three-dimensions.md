@@ -1,7 +1,7 @@
 ---
 slug: "an-open-source-method-maps-transcripts-in-three-dimensions"
 title: "An open-source method maps transcripts in three dimensions"
-date: "2024-06-24T11:00:00+08:00"
+date: "2024-06-27T08:20:00+08:00"
 categories: [science]
 description: "Open-ST is a sequencing-based spatial transcriptomics resource, open in experiment and in code, that reaches subcellular resolution in mouse brain and reconstructs three-dimensional organization in human tumours and lymph nodes."
 ---

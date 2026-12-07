@@ -1,7 +1,7 @@
 ---
 slug: "alphabets-cloud-business-grows-faster-than-its-advertising"
 title: "Alphabet's cloud business grows faster than its advertising"
-date: "2024-07-23T09:20:00+08:00"
+date: "2024-07-23T08:20:00+08:00"
 categories: [business]
 description: "Quarterly revenue reached about 85 billion dollars, and the segment that sells computing to other companies grew by nearly thirty per cent while search advertising grew more slowly."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-perturbation-screen-sorts-the-proteins-that-choose-where-a-transcript-ends"
 title: "A perturbation screen sorts the proteins that choose where a transcript ends"
-date: "2024-06-25T15:40:00+08:00"
+date: "2024-06-29T08:20:00+08:00"
 categories: [science]
 description: "CPA-Perturb-seq perturbed 42 cleavage and polyadenylation regulators with a single-cell readout, mapped polyA site usage across the transcriptome and identified modules of co-regulated sites including intronic ones."
 ---

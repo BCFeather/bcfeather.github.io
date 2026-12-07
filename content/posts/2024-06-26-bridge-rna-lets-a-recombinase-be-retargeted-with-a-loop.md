@@ -1,7 +1,7 @@
 ---
 slug: "bridge-rna-lets-a-recombinase-be-retargeted-with-a-loop"
 title: "Bridge RNA lets a recombinase be retargeted with a loop"
-date: "2024-06-26T10:35:00+08:00"
+date: "2024-06-30T17:50:00+08:00"
 categories: [science]
 description: "A non-coding RNA from IS110 elements pairs its two internal loops with donor and target DNA and directs sequence-specific recombination, and both loops can be reprogrammed independently, a general route to programmable genome rearrangements."
 ---

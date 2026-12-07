@@ -1,7 +1,7 @@
 ---
 slug: "the-half-year-that-closed-at-five-per-cent"
 title: "The half year that closed at five per cent"
-date: "2024-06-30T21:30:00+08:00"
+date: "2024-06-04T17:50:00+08:00"
 categories: [business]
 description: "The first half of the year grew by five per cent, on a mix of exports, consumption and a shrinking property sector. The number is the target and the composition is the question."
 ---

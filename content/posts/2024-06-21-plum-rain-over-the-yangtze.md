@@ -1,7 +1,7 @@
 ---
 slug: "plum-rain-over-the-yangtze"
 title: "Plum rain over the Yangtze"
-date: "2024-06-21T17:36:00+08:00"
+date: "2024-06-22T12:35:00+08:00"
 categories: [essay]
 description: "A quiet essay about the plum rain in Chizhou, a small city on the Yangtze, where the late-June drizzle turns the streets grey, the river rises, and a school year ends."
 ---

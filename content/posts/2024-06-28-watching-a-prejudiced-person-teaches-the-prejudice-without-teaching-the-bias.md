@@ -1,7 +1,7 @@
 ---
 slug: "watching-a-prejudiced-person-teaches-the-prejudice-without-teaching-the-bias"
 title: "Watching a prejudiced person teaches the prejudice, not the bias"
-date: "2024-06-28T16:20:00+08:00"
+date: "2024-06-08T17:50:00+08:00"
 categories: [science]
 description: "Six experiments with 1,550 participants found that observers who watched a biased actor interact with group members acquired the actor's preferences while remaining unaware of the bias, and attributed the preference to the group's behaviour."
 ---

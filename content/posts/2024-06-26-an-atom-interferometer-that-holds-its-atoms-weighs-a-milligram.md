@@ -1,7 +1,7 @@
 ---
 slug: "an-atom-interferometer-that-holds-its-atoms-weighs-a-milligram"
 title: "An atom interferometer that holds its atoms weighs a milligram"
-date: "2024-06-26T09:10:00+08:00"
+date: "2024-06-23T17:50:00+08:00"
 categories: [science]
 description: "Atoms suspended in an optical lattice for twenty-two seconds, with the lattice filtered by an optical cavity, measured the gravitational attraction of a milligram source, a sensitivity that free-fall interferometers cannot reach."
 ---

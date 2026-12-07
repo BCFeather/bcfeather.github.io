@@ -1,7 +1,7 @@
 ---
 slug: "what-the-first-of-june-sells"
 title: "What the first of June sells"
-date: "2024-06-02T20:40:00+08:00"
+date: "2024-06-02T17:50:00+08:00"
 categories: [business]
 description: "The first of June is a retail date as much as a school one. The spending around it splits into a gift, an outing and a treat, and each of the three follows its own logic."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-medals-that-nobody-practises-for"
 title: "The medals that nobody practises for"
-date: "2024-07-30T22:10:00+08:00"
+date: "2024-07-31T08:20:00+08:00"
 categories: [sport]
 description: "The programme has grown to three hundred and twenty-nine events. A handful of them are contested by a few dozen athletes in sports that have no professional circuit and no television money."
 ---

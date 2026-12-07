@@ -1,7 +1,7 @@
 ---
 slug: "the-exam-that-sorts-fourteen-year-olds"
 title: "The exam that sorts fourteen year-olds"
-date: "2024-06-25T20:40:00+08:00"
+date: "2024-06-30T12:35:00+08:00"
 categories: [society]
 description: "The school entrance exam for lower secondary pupils decides who goes to an academic high school. The share that does is set by the province, and the argument about it never quite ends."
 ---

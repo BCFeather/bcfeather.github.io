@@ -1,7 +1,7 @@
 ---
 slug: "osmium-isotopes-show-that-icelandic-lava-melted-the-crust-on-its-way-up"
 title: "Osmium isotopes show that Icelandic lava melted the crust on its way up"
-date: "2024-07-31T12:00:00+08:00"
+date: "2024-07-12T17:50:00+08:00"
 categories: [science]
 description: "Osmium isotopes in lavas from the 2021 Fagradalsfjall fires show that the magma was fractionally crystallized and strongly contaminated by crust, revising the reading that the eruption sampled a deeper mantle source."
 ---

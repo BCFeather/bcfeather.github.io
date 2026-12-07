@@ -1,7 +1,7 @@
 ---
 slug: "an-editing-tool-duplicates-any-stretch-of-dna-from-twenty-bases-to-a-hundred-megabases"
 title: "An editing tool duplicates any stretch of DNA, up to a hundred megabases"
-date: "2024-06-26T17:20:00+08:00"
+date: "2024-06-22T17:50:00+08:00"
 categories: [science]
 description: "Amplification editing duplicates chosen genomic segments in human cells with up to 73 per cent efficiency at one megabase and 3.4 per cent at a hundred megabases, creating a way to model microduplication disease."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-transposon-nuclease-that-lost-its-scissors-became-a-transcription-factor"
 title: "A transposon nuclease that lost its scissors became a transcription factor"
-date: "2024-06-26T15:05:00+08:00"
+date: "2024-06-28T12:35:00+08:00"
 categories: [science]
 description: "Phylogenetics, structure prediction and functional assays identified TnpB-like nuclease-dead repressors, RNA-guided transcription factors that arose repeatedly from transposon-encoded nucleases."
 ---

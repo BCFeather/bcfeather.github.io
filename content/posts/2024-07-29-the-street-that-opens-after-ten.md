@@ -1,7 +1,7 @@
 ---
 slug: "the-street-that-opens-after-ten"
 title: "The street that opens after ten"
-date: "2024-07-29T21:40:00+08:00"
+date: "2024-07-29T17:50:00+08:00"
 categories: [society]
 description: "A night market in summer begins when the heat leaves the pavement. The stalls pay a fee to a management company, the neighbours complain about the noise. The street earns more after dark than it does by day."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-hung-parliament-in-paris"
 title: "A hung parliament in Paris"
-date: "2024-07-08T21:42:00+08:00"
+date: "2024-07-08T12:35:00+08:00"
 categories: [news]
 description: "On 7 July the second round of France's snap election returned a hung parliament: the left's Nouveau Front Populaire won the most seats, Macron's centrists came second, and the far-right National Rally, ahead after round one, finished third, leaving no one able to govern alone."
 ---

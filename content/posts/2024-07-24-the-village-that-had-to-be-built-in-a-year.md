@@ -1,7 +1,7 @@
 ---
 slug: "the-village-that-had-to-be-built-in-a-year"
 title: "The village that had to be built in a year"
-date: "2024-07-24T21:30:00+08:00"
+date: "2024-07-27T12:35:00+08:00"
 categories: [sport]
 description: "The athletes' village north of Paris opened two days before the ceremony. It was built on a former industrial site. The flats inside it will be sold as housing after the Games."
 ---

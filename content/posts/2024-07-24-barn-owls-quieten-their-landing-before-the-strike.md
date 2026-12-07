@@ -1,7 +1,7 @@
 ---
 slug: "barn-owls-quieten-their-landing-before-the-strike"
 title: "Barn owls quieten their landing before the strike"
-date: "2024-07-24T18:20:00+08:00"
+date: "2024-07-24T12:35:00+08:00"
 categories: [science]
 description: "Accelerometer and GPS records from 163 wild barn owls show that landing force falls as the bird approaches prey, that the force predicts the next hunting attempt's success, and that perches in field boundaries allow the quietest landings."
 ---

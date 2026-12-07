@@ -1,7 +1,7 @@
 ---
 slug: "a-human-pangenome-drafted-from-forty-seven-genomes"
 title: "A human pangenome, drafted from forty-seven genomes"
-date: "2024-06-06T09:14:00+08:00"
+date: "2024-06-22T08:20:00+08:00"
 categories: [science]
 description: "The Human Pangenome Reference Consortium released its first draft on 10 May 2023, built from 47 phased diploid genomes. The linear reference genome, biased towards a handful of people, finally gains a map of human variation."
 ---

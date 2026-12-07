@@ -1,7 +1,7 @@
 ---
 slug: "small-structures-decide-the-climate-of-a-hot-jupiter"
 title: "Small structures decide the climate of a hot Jupiter"
-date: "2024-06-04T10:05:00+08:00"
+date: "2024-06-04T08:20:00+08:00"
 categories: [science]
 description: "Simulations of a hot Jupiter started from rest develop fronts, vortices and waves within hours, and suppressing those early structures changes the later temperature field even after spatial averaging."
 ---

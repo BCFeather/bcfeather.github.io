@@ -1,7 +1,7 @@
 ---
 slug: "signalling-pathways-decide-how-fast-a-protac-works"
 title: "Signalling pathways decide how fast a PROTAC degrades its target"
-date: "2024-07-02T18:20:00+08:00"
+date: "2024-07-02T21:40:00+08:00"
 categories: [science]
 description: "A chemical screen shows that inhibitors of poly-ADP ribosylation, of the unfolded-protein response and of HSP90 each accelerate PROTAC-driven degradation, with TRIP12 and K29-linked chains carrying the effect."
 ---

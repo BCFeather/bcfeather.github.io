@@ -1,7 +1,7 @@
 ---
 slug: "a-neurotransmitter-modification-of-histones-drives-a-childhood-brain-tumour"
 title: "A neurotransmitter mark on histones drives a childhood brain tumour"
-date: "2024-07-31T17:10:00+08:00"
+date: "2024-07-22T17:50:00+08:00"
 categories: [science]
 description: "Serotonylation of histone H3 in ependymoma cells, stimulated by neuronal signals in the tumour microenvironment, promoted the transcriptional programme that sustains the tumour."
 ---

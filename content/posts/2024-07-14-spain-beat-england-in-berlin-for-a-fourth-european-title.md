@@ -1,7 +1,7 @@
 ---
 slug: "spain-beat-england-in-berlin-for-a-fourth-european-title"
 title: "Spain beat England in Berlin for a fourth European title"
-date: "2024-07-14T09:20:00+08:00"
+date: "2024-07-14T12:35:00+08:00"
 categories: [sport]
 description: "A late goal from a substitute settled a final that England had equalized in, and a young Spanish side won the tournament without losing a match."
 ---

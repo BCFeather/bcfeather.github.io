@@ -1,7 +1,7 @@
 ---
 slug: "a-repair-complex-slides-along-dna-and-stops-at-a-junction"
 title: "A repair complex slides along DNA and stops at a junction"
-date: "2024-07-31T14:00:00+08:00"
+date: "2024-07-18T17:50:00+08:00"
 categories: [science]
 description: "Single-molecule imaging showed that FANCD2-FANCI binds double-stranded DNA as a sliding clamp, diffuses along it and stalls at a single-stranded junction, which is how the Fanconi anaemia pathway finds a crosslink."
 ---

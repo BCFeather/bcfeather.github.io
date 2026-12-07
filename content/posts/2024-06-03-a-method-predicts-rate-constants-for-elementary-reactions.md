@@ -1,7 +1,7 @@
 ---
 slug: "a-method-predicts-rate-constants-for-elementary-reactions"
 title: "A method predicts rate constants for elementary reactions"
-date: "2024-06-03T18:20:00+08:00"
+date: "2024-06-03T12:35:00+08:00"
 categories: [science]
 description: "Rate constants decide how fast a mechanism runs, and a scheme that predicts them for elementary steps is tested against measured kinetics."
 ---

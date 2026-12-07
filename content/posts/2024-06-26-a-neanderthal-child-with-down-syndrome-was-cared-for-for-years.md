@@ -1,7 +1,7 @@
 ---
 slug: "a-neanderthal-child-with-down-syndrome-was-cared-for-for-years"
 title: "A Neanderthal child with Down syndrome was cared for for years"
-date: "2024-06-26T12:10:00+08:00"
+date: "2024-06-27T12:35:00+08:00"
 categories: [science]
 description: "A Neanderthal child with a congenital inner-ear pathology consistent with Down syndrome survived to around six years, which implies sustained caregiving by a group that expected no return."
 ---

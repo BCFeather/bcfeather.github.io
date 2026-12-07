@@ -1,7 +1,7 @@
 ---
 slug: "g7-leaders-meet-in-puglia"
 title: "G7 leaders meet in Puglia"
-date: "2024-06-16T19:53:00+08:00"
+date: "2024-06-16T12:35:00+08:00"
 categories: [news]
 description: "From 13 to 15 June the leaders of the Group of Seven gathered at Borgo Egnazia in Puglia under Giorgia Meloni, and agreed a fifty-billion-dollar loan to Ukraine backed by the profits from frozen Russian assets, with migration and artificial intelligence on the agenda."
 ---

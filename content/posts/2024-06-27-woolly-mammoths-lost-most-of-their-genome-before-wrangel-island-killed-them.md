@@ -1,7 +1,7 @@
 ---
 slug: "woolly-mammoths-lost-most-of-their-genome-before-wrangel-island-killed-them"
 title: "Woolly mammoths lost diversity while their numbers held"
-date: "2024-06-27T09:30:00+08:00"
+date: "2024-06-14T17:50:00+08:00"
 categories: [science]
 description: "Twenty-one Siberian mammoth genomes show a rapid demographic recovery after isolation on Wrangel Island, a stable population for most of two hundred generations, and a final collapse of genetic diversity immediately before extinction."
 ---

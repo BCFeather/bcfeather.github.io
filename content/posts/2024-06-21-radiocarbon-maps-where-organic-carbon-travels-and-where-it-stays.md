@@ -1,7 +1,7 @@
 ---
 slug: "radiocarbon-maps-where-organic-carbon-travels-and-where-it-stays"
 title: "Radiocarbon maps where organic carbon travels and where it stays"
-date: "2024-06-21T18:20:00+08:00"
+date: "2024-06-21T12:35:00+08:00"
 categories: [science]
 description: "Carbon moves between rivers, shelves and the deep sea, and radiocarbon dates each reservoir so that the transfer can be mapped."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "propofol-turns-down-an-ion-channel-that-causes-epilepsy"
 title: "Propofol turns down an ion channel that causes epilepsy"
-date: "2024-07-31T16:00:00+08:00"
+date: "2024-07-11T17:50:00+08:00"
 categories: [science]
 description: "Cryogenic electron microscopy showed that propofol binds HCN1 in a groove between two helices and restores voltage-dependent gating in epilepsy mutants, which explains an old observation and suggests a route to better drugs."
 ---

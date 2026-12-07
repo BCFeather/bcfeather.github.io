@@ -1,7 +1,7 @@
 ---
 slug: "mars-is-being-hit-more-often-than-the-craters-suggest"
 title: "Mars is being hit more often than the craters suggest"
-date: "2024-06-28T13:40:00+08:00"
+date: "2024-06-09T17:50:00+08:00"
 categories: [science]
 description: "Seismic detections of six impacts near the InSight lander and two distant large events imply a current impact rate on Mars two to ten times higher than orbital crater counts indicate."
 ---

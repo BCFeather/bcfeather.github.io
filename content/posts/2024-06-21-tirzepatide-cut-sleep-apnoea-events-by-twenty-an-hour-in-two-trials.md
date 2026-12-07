@@ -1,7 +1,7 @@
 ---
 slug: "tirzepatide-cut-sleep-apnoea-events-by-twenty-an-hour-in-two-trials"
 title: "Tirzepatide cut sleep apnoea events by twenty an hour in two trials"
-date: "2024-06-21T08:40:00+08:00"
+date: "2024-06-23T12:35:00+08:00"
 categories: [science]
 description: "Two phase 3 trials in adults with obesity and moderate-to-severe obstructive sleep apnoea found that tirzepatide reduced the apnoea-hypopnoea index by twenty to twenty-four events per hour more than placebo, alongside weight loss."
 ---

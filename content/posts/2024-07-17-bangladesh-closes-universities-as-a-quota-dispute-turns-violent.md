@@ -1,7 +1,7 @@
 ---
 slug: "bangladesh-closes-universities-as-a-quota-dispute-turns-violent"
 title: "Bangladesh closes universities as a quota dispute turns violent"
-date: "2024-07-17T09:20:00+08:00"
+date: "2024-07-29T08:20:00+08:00"
 categories: [news]
 description: "Students demanding an end to reserved government jobs were met with tear gas and live fire, and the campuses were shut for an indefinite period."
 ---

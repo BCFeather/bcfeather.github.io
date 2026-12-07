@@ -1,7 +1,7 @@
 ---
 slug: "the-summer-that-the-cinema-hoped-for"
 title: "The summer that the cinema hoped for"
-date: "2024-07-06T21:20:00+08:00"
+date: "2024-07-09T08:20:00+08:00"
 categories: [culture]
 description: "The summer season is the year's biggest box office window. This year the tickets were cheaper, the screens were fuller, and the total fell short of the record set last summer."
 ---

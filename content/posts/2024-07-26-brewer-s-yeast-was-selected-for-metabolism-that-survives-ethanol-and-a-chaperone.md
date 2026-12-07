@@ -1,7 +1,7 @@
 ---
 slug: "brewer-s-yeast-was-selected-for-metabolism-that-survives-ethanol-and-a-chaperone"
 title: "Brewer's yeast was selected for metabolism that survives ethanol"
-date: "2024-07-26T15:20:00+08:00"
+date: "2024-07-25T17:50:00+08:00"
 categories: [science]
 description: "Ethanol disrupts Hsp90-dependent metabolic pathways, and domestication selected for duplicated genes that buffer the chaperone's clients, producing the genomic signatures of beer and bread strains."
 ---

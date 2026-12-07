@@ -1,7 +1,7 @@
 ---
 slug: "an-inner-membrane-protein-decides-which-mitochondria-fuse-and-how-much-dna-they-keep"
 title: "An inner membrane protein decides which mitochondria fuse"
-date: "2024-06-07T14:40:00+08:00"
+date: "2024-06-23T08:20:00+08:00"
 categories: [science]
 description: "MTFP1 restrains fusion of the inner mitochondrial membrane, segregating damaged subdomains for removal and thereby setting mitochondrial DNA copy number, a link between dynamics and quality control."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "printing-ice-gives-a-mould-that-melts-away"
 title: "Printing ice gives a mould that melts away"
-date: "2024-07-23T18:20:00+08:00"
+date: "2024-07-23T12:35:00+08:00"
 categories: [science]
 description: "Thermo-fluidic models of freeform ice printing explain when deposition becomes continuous, how droplet frequency sets the diameter of a printed filament, and how oblique writing produces overhangs."
 ---

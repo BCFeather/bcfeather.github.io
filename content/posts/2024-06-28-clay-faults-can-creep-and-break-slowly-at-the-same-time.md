@@ -1,7 +1,7 @@
 ---
 slug: "clay-faults-can-creep-and-break-slowly-at-the-same-time"
 title: "Clay faults can creep and break slowly at the same time"
-date: "2024-06-28T14:00:00+08:00"
+date: "2024-06-12T17:50:00+08:00"
 categories: [science]
 description: "Laboratory experiments on clay-rich faults show that a material which creeps aseismically can also nucleate slow-slip events and slow ruptures, offering a mechanism for shallow subduction hazards."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "trump-names-a-first-term-critic-as-his-running-mate"
 title: "Trump names a first-term critic as his running mate"
-date: "2024-07-16T09:20:00+08:00"
+date: "2024-07-16T08:20:00+08:00"
 categories: [news]
 description: "The senator chosen at the convention had called the nominee unfit eight years earlier, and the selection tells the party which part of its coalition it is prioritizing."
 ---

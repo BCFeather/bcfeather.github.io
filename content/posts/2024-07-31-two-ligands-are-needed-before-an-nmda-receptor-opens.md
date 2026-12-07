@@ -1,7 +1,7 @@
 ---
 slug: "two-ligands-are-needed-before-an-nmda-receptor-opens"
 title: "Two ligands are needed before an NMDA receptor opens"
-date: "2024-07-31T20:00:00+08:00"
+date: "2024-07-06T17:50:00+08:00"
 categories: [science]
 description: "Structures of the NMDA receptor in ligand-bound states showed how the binding of glycine and glutamate is transmitted through the ligand-binding domains to open the pore only when both are present."
 ---

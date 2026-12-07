@@ -1,7 +1,7 @@
 ---
 slug: "a-neuron-is-recruited-into-a-memory-because-of-its-chromatin"
 title: "A neuron is recruited into a memory because of its chromatin"
-date: "2024-07-26T14:00:00+08:00"
+date: "2024-07-26T08:20:00+08:00"
 categories: [science]
 description: "Principal neurons in the mouse lateral amygdala differed in chromatin accessibility before learning, and neurons with more plastic chromatin were more likely to join the memory trace and showed higher excitability."
 ---

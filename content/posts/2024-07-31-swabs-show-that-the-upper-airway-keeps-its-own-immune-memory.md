@@ -1,7 +1,7 @@
 ---
 slug: "swabs-show-that-the-upper-airway-keeps-its-own-immune-memory"
 title: "Swabs show that the upper airway keeps its own immune memory"
-date: "2024-07-31T15:20:00+08:00"
+date: "2024-07-09T17:50:00+08:00"
 categories: [science]
 description: "Monthly nasal and nasopharyngeal swabs from healthy adults defined distinct immune populations, including tissue-resident memory T and B cells and antigen-specific cells, and showed that the populations were stable for over a year."
 ---

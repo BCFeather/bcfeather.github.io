@@ -1,7 +1,7 @@
 ---
 slug: "singular-affine-forms-are-exactly-the-infinitely-badly-approximable-ones"
 title: "Singular affine forms are exactly the infinitely badly approximable ones"
-date: "2024-06-02T14:40:00+08:00"
+date: "2024-06-02T12:35:00+08:00"
 categories: [science]
 description: "A new notion of singularity for a matrix and a shift vector characterizes infinitely badly approximable affine forms, and the characterization yields the Hausdorff dimension of the exceptional set."
 ---
