@@ -1,7 +1,7 @@
 ---
 slug: "reranking-feeds-changes-partisan-animosity-in-ten-days"
 title: "Reranking feeds changes partisan animosity in ten days"
-date: "2025-11-27T0900:00+08:00"
+date: "2025-11-27T09:00:00+08:00"
 categories: [society]
 description: "A preregistered field experiment with 1,256 participants on X reranked posts expressing partisan animosity in real time and shifted out-party feeling by more than two points on a 100-point thermometer."
 ---

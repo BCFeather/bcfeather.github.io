@@ -1,7 +1,7 @@
 ---
 slug: "swapping-a-carbon-for-a-nitrogen-turns-an-indole-into-a-benzimidazole"
 title: "A single atom swap turns drug-like indoles into benzimidazoles"
-date: "2025-09-02T0900:00+08:00"
+date: "2025-09-02T09:00:00+08:00"
 categories: [science]
 description: "An oxidative sequence replaces one ring carbon with nitrogen in fifteen drug-like molecules, opening a route between two scaffolds that medicinal chemists usually reach by separate syntheses."
 ---

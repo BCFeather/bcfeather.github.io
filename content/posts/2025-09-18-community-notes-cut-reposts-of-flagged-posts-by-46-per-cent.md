@@ -1,7 +1,7 @@
 ---
 slug: "community-notes-cut-reposts-of-flagged-posts-by-46-per-cent"
 title: "Community Notes cut reposts of flagged posts by 46 per cent"
-date: "2025-09-18T0900:00+08:00"
+date: "2025-09-18T09:00:00+08:00"
 categories: [society]
 description: "An analysis of 40,078 posts with proposed community notes finds that attaching a note cut reposts by 46 per cent and likes by 44 per cent in the period after the note appeared."
 ---

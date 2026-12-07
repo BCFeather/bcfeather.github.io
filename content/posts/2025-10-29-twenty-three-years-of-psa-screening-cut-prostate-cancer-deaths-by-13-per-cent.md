@@ -1,7 +1,7 @@
 ---
 slug: "twenty-three-years-of-psa-screening-cut-prostate-cancer-deaths-by-13-per-cent"
 title: "Twenty-three years of PSA screening cut prostate cancer deaths by 13 per cent"
-date: "2025-10-29T0900:00+08:00"
+date: "2025-10-29T09:00:00+08:00"
 categories: [science]
 description: "The European randomised trial reports a 13 per cent relative reduction in prostate cancer mortality after a median of 23 years, with one death prevented for every 456 men invited and one for every 12 men diagnosed."
 ---

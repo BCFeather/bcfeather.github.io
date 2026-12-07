@@ -1,7 +1,7 @@
 ---
 slug: "xenonnt-finds-no-wimps-in-three-tonne-years"
 title: "XENONnT finds no WIMPs in three tonne-years"
-date: "2025-11-24T0900:00+08:00"
+date: "2025-11-24T09:00:00+08:00"
 categories: [science]
 description: "A blind analysis of 3.1 tonne-years of XENONnT data found no excess of nuclear recoils and set a spin-independent limit of 1.7 times 10 to the minus 47 square centimetres at a WIMP mass of 30 gigaelectronvolts."
 ---

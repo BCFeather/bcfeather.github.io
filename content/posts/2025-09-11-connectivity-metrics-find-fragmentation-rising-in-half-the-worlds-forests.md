@@ -1,7 +1,7 @@
 ---
 slug: "connectivity-metrics-find-fragmentation-rising-in-half-the-worlds-forests"
 title: "Half the world's forests became more fragmented once connectivity was counted"
-date: "2025-09-11T0900:00+08:00"
+date: "2025-09-11T09:00:00+08:00"
 categories: [science]
 description: "Metrics that measure how well forest patches connect to one another show fragmentation rising in 51 to 67 per cent of forests between 2000 and 2020, nearly twice the rate that structure-based measures reported."
 ---

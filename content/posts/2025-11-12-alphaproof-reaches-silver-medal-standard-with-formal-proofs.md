@@ -1,7 +1,7 @@
 ---
 slug: "alphaproof-reaches-silver-medal-standard-with-formal-proofs"
 title: "AlphaProof reaches silver-medal standard with formal proofs"
-date: "2025-11-12T0900:00+08:00"
+date: "2025-11-12T09:00:00+08:00"
 categories: [science]
 description: "An AlphaZero-style agent trained by reinforcement learning inside Lean solved three of the five non-geometry problems at the 2024 International Mathematical Olympiad, reaching silver-medal level."
 ---

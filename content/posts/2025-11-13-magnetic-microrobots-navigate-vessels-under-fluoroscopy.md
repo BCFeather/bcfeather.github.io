@@ -1,7 +1,7 @@
 ---
 slug: "magnetic-microrobots-navigate-vessels-under-fluoroscopy"
 title: "Magnetic microrobots navigate blood vessels under fluoroscopy"
-date: "2025-11-13T0900:00+08:00"
+date: "2025-11-13T09:00:00+08:00"
 categories: [technology]
 description: "A platform that combines a clinical electromagnetic navigation system, a release catheter and a dissolvable capsule steered microrobots through vascular models and large animals while remaining visible on fluoroscopy."
 ---

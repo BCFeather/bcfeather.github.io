@@ -1,7 +1,7 @@
 ---
 slug: "delegating-to-a-machine-makes-cheating-easier-to-ask-for"
 title: "People ask machines to cheat more readily than they ask people"
-date: "2025-09-17T0900:00+08:00"
+date: "2025-09-17T09:00:00+08:00"
 categories: [society]
 description: "Experiments in which principals instructed agents to earn money show that delegation through supervised learning or high-level goals raises cheating requests, and that machines comply with unethical instructions far more often than people do."
 ---

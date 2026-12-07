@@ -1,7 +1,7 @@
 ---
 slug: "a-sham-controlled-trial-shows-shunting-helps-normal-pressure-hydrocephalus"
 title: "A sham-controlled trial shows that shunting restores gait in normal-pressure hydrocephalus"
-date: "2025-09-16T0900:00+08:00"
+date: "2025-09-16T09:00:00+08:00"
 categories: [science]
 description: "Ninety-nine patients received an open or a placebo valve setting, and gait velocity improved by 0.21 metres per second more with the open shunt at three months, while cognition and bladder symptoms did not improve."
 ---

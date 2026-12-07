@@ -1,7 +1,7 @@
 ---
 slug: "a-neutral-atom-array-runs-logical-circuits-below-threshold"
 title: "A neutral-atom array runs logical circuits below threshold"
-date: "2025-11-10T0900:00+08:00"
+date: "2025-11-10T09:00:00+08:00"
 categories: [science]
 description: "Using up to 448 atoms, the experiment demonstrates surface-code error suppression 2.14 times below threshold, transversal logic, teleportation with a [[15,1,3]] code and mid-circuit qubit reuse."
 ---

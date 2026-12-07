@@ -1,7 +1,7 @@
 ---
 slug: "a-whole-slide-model-aligns-pathology-images-with-their-reports"
 title: "A whole-slide model aligns pathology images with their reports"
-date: "2025-11-01T0900:00+08:00"
+date: "2025-11-01T09:00:00+08:00"
 categories: [technology]
 description: "TITAN was pretrained on 335,645 whole-slide images and their reports plus 423,122 synthetic captions, and it retrieves rare cancers and writes reports without fine-tuning."
 ---

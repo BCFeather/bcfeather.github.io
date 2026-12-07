@@ -1,7 +1,7 @@
 ---
 slug: "noise-lets-a-classical-machine-simulate-a-quantum-circuit-in-polynomial-time"
 title: "Noise lets a classical machine simulate a quantum circuit in polynomial time"
-date: "2025-11-03T0900:00+08:00"
+date: "2025-11-03T09:00:00+08:00"
 categories: [science]
 description: "A classical algorithm computes expectation values of noisy quantum circuits in polynomial time, which implies a limit on the circuits that error mitigation can rescue."
 ---

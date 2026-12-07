@@ -1,7 +1,7 @@
 ---
 slug: "tavr-and-surgery-still-match-after-seven-years-in-low-risk-patients"
 title: "TAVR and surgery still match after seven years in low-risk patients"
-date: "2025-10-27T0900:00+08:00"
+date: "2025-10-27T09:00:00+08:00"
 categories: [science]
 description: "In the PARTNER 3 trial of 1,000 low-risk patients, the composite of death, stroke or rehospitalisation was 34.6 per cent with TAVR and 37.2 per cent with surgery, with similar valve durability at seven years."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "an-air-core-fibre-holds-loss-below-0-1-decibel-per-kilometre"
 title: "An air-core fibre keeps loss under 0.1 decibel per kilometre across 66 terahertz"
-date: "2025-09-01T0900:00+08:00"
+date: "2025-09-01T09:00:00+08:00"
 categories: [science]
 description: "A microstructured fibre with a hollow core reaches 0.091 decibels of loss per kilometre and stays under 0.2 decibels across a window four times wider than any silica fibre manages."
 ---

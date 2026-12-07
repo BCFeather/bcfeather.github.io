@@ -1,7 +1,7 @@
 ---
 slug: "a-protein-language-model-mines-and-designs-antibiotic-peptides"
 title: "A protein language model mines and designs peptides that kill resistant bacteria"
-date: "2025-10-03T0900:00+08:00"
+date: "2025-10-03T09:00:00+08:00"
 categories: [science]
 description: "A pipeline built on a pretrained protein language model screened hundreds of millions of peptide sequences and produced antimicrobial peptides that worked against carbapenem-resistant Acinetobacter and MRSA in mice."
 ---

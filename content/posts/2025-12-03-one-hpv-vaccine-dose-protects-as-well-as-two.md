@@ -1,7 +1,7 @@
 ---
 slug: "one-hpv-vaccine-dose-protects-as-well-as-two"
 title: "One HPV vaccine dose protects as well as two"
-date: "2025-12-03T1000:00+08:00"
+date: "2025-12-03T10:00:00+08:00"
 categories: [science]
 description: "Twenty thousand girls were randomised to one or two doses of bivalent or nonavalent vaccine, and a single dose was non-inferior for preventing persistent HPV16 or HPV18 infection."
 ---

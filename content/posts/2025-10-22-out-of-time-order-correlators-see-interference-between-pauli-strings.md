@@ -1,7 +1,7 @@
 ---
 slug: "out-of-time-order-correlators-see-interference-between-pauli-strings"
 title: "Out-of-time-order correlators see interference between large Pauli loops"
-date: "2025-10-22T1000:00+08:00"
+date: "2025-10-22T10:00:00+08:00"
 categories: [science]
 description: "Second-order out-of-time-order correlators measured on a superconducting processor stay sensitive to the underlying dynamics at long times, revealing constructive interference between Pauli strings that form large loops."
 ---

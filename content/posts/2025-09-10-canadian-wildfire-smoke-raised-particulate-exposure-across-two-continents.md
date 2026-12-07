@@ -1,7 +1,7 @@
 ---
 slug: "canadian-wildfire-smoke-raised-particulate-exposure-across-two-continents"
 title: "Smoke from Canada's 2023 fires raised particulate exposure across two continents"
-date: "2025-09-10T0900:00+08:00"
+date: "2025-09-10T09:00:00+08:00"
 categories: [science]
 description: "Satellite data and a chemical transport model attribute a global rise in PM2.5 to Canada's 2023 fires, with about 64,300 chronic deaths in North America and Europe and 5,400 acute deaths in North America."
 ---

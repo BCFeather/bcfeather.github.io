@@ -1,7 +1,7 @@
 ---
 slug: "a-single-scalar-of-arousal-reconstructs-cortex-wide-dynamics"
 title: "Pupil diameter alone reconstructs cortex-wide dynamics on a seconds timescale"
-date: "2025-09-24T0900:00+08:00"
+date: "2025-09-24T09:00:00+08:00"
 categories: [science]
 description: "Recordings from awake mice show that a low-dimensional manifold built from pupil diameter predicts the spatiotemporal pattern of neuronal calcium, metabolism and blood oxygen across the cortex."
 ---

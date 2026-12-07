@@ -1,7 +1,7 @@
 ---
 slug: "mmseqs2-on-a-gpu-searches-proteins-six-times-faster"
 title: "MMseqs2 on a GPU searches proteins six times faster and folds 31.8 times faster"
-date: "2025-09-18T1000:00+08:00"
+date: "2025-09-18T10:00:00+08:00"
 categories: [technology]
 description: "A GPU build of the MMseqs2 homology search runs single-protein queries six times faster than a large CPU cluster and accelerates ColabFold structure prediction by a factor of 31.8."
 ---

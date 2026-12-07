@@ -1,7 +1,7 @@
 ---
 slug: "gene-synthesis-screening-can-be-evaded-by-designed-proteins"
 title: "Screening at gene synthesis firms could be evaded by AI-designed proteins"
-date: "2025-10-02T0900:00+08:00"
+date: "2025-10-02T09:00:00+08:00"
 categories: [science]
 description: "Redesigned variants of proteins of concern passed the homology screens used by DNA suppliers, and the authors deployed patches that improved detection of synthetic homologs."
 ---

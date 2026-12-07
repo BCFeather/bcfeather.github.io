@@ -1,7 +1,7 @@
 ---
 slug: "a-mixed-anion-oxyhalide-conducts-lithium-at-13-7-millisiemens-per-centimetre"
 title: "A mixed-anion oxyhalide conducts lithium at 13.7 millisiemens per centimetre"
-date: "2025-10-09T0900:00+08:00"
+date: "2025-10-09T09:00:00+08:00"
 categories: [science]
 description: "Crystalline Li3Ta3O4Cl10 and its derivatives reach ionic conductivities of up to 13.7 millisiemens per centimetre at 25 degrees Celsius and operate at 4.9 volts and at minus 50 degrees."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-brain-wide-map-records-621-733-neurons-across-279-areas"
 title: "A brain-wide map records 621,733 neurons across 279 areas during one decision"
-date: "2025-09-03T1000:00+08:00"
+date: "2025-09-03T10:00:00+08:00"
 categories: [science]
 description: "Twelve laboratories recorded from 621,733 neurons in 139 mice performing a single decision task, producing one coordinate system across 279 brain areas."
 ---

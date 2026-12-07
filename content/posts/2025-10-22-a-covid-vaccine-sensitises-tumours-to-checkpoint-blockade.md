@@ -1,7 +1,7 @@
 ---
 slug: "a-covid-vaccine-sensitises-tumours-to-checkpoint-blockade"
 title: "A COVID vaccine sensitises tumours to checkpoint blockade"
-date: "2025-10-22T0900:00+08:00"
+date: "2025-10-22T09:00:00+08:00"
 categories: [science]
 description: "SARS-CoV-2 mRNA vaccines raised type I interferon, primed CD8 T cells against tumour antigens and improved survival when given near the start of checkpoint inhibitor therapy in retrospective cohorts."
 ---
