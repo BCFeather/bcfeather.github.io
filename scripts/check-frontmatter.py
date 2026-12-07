@@ -54,11 +54,13 @@ def main():
     problems = []
     seen = {}
 
-    paths = sorted(glob.glob(os.path.join(POSTS, "*.md")))
+    paths = [
+        path
+        for path in sorted(glob.glob(os.path.join(POSTS, "*.md")))
+        if not os.path.basename(path).startswith("_index")
+    ]
     for path in paths:
         name = os.path.basename(path)
-        if name.startswith("_index"):
-            continue
         with open(path, encoding="utf-8") as handle:
             text = handle.read()
 
