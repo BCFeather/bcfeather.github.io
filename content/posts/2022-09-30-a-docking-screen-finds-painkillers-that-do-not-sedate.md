@@ -12,7 +12,7 @@ The library holds 301 million virtual molecules, and each is docked against a st
 
 Signalling is where the new molecules differ from the old ones, since the receptor couples to several G proteins. Many of the hits are partial agonists, and they prefer Gi and Go over the pathways that lead to sedation. The bias is what the authors select for. A molecule that leans towards one coupling is a molecule that might separate the two effects. The hypothesis is that the sedative effect comes from a particular branch.
 
-Structures of the receptor bound to two of the agonists confirm the docking poses, and the confirmation matters because a docked pose is a guess. The authors use the structures to guide the next round of chemistry. Potency improves by an order of magnitude, to about 4 nanomolar. Optimisation guided by a structure is the standard route from a hit to a lead, and the paper walks it.
+Structures of the receptor bound to two of the agonists confirm the docking poses, and the confirmation matters because a docked pose is a guess. The authors use the structures to guide the next round of chemistry. Potency improves by an order of magnitude, to about 4 nanomolar. Optimization guided by a structure is the standard route from a hit to a lead, and the paper walks it.
 
 Pain models in animals are the test, and several compounds reduce responses in more than one of them. The animals do not lose the righting reflex, which is the sign of sedation. A drug that relieves pain without that sign is the goal the paper set. The authors report the effective doses and the plasma levels. The gap between analgesia and sedation is the result they emphasize.
 

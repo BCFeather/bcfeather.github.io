@@ -10,7 +10,7 @@ Huntington's disease appears in midlife, and the mutation is present from concep
 
 The authors record from layer 2/3 pyramidal cells during the first postnatal week. Excitatory synaptic activity is lower than in wild-type animals, and the cells express fewer glutamate receptors. The animals also show a sensorimotor deficit at that age. A defect that shows in a newborn is not a late effect. The measurement is the first evidence of a developmental component.
 
-Normalisation follows, since the circuit recovers by the second week. The recovery is why the defect was missed, and the authors emphasize it. A circuit that compensates can look healthy while carrying a hidden change. The mice still develop the disease. Compensation is not repair, and the paper distinguishes the two.
+Normalization follows, since the circuit recovers by the second week. The recovery is why the defect was missed, and the authors emphasize it. A circuit that compensates can look healthy while carrying a hidden change. The mice still develop the disease. Compensation is not repair, and the paper distinguishes the two.
 
 The intervention is pharmacological, and the authors boost glutamatergic transmission during the neonatal window. A drug that prolongs the action of glutamate is enough. The treated animals keep their sensorimotor function and their cognition into adulthood. Spine density and synapse density stay near normal, and the volume of brain regions is preserved. A transient treatment with a lasting effect is the striking result. The drug is given systemically and it reaches the cortex, which the authors verify by measuring its concentration.
 

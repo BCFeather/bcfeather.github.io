@@ -18,5 +18,5 @@ Falling sea level near the coast is the feature that the measurement resolves, a
 
 Consequences for the coast of Greenland are the practical reading, since a falling sea level changes the shoreline and the fisheries. A global rise of a few millimetres a year is compatible with a local fall. The authors note that the effect is largest where the ice is closest. A port would need a local projection. Global numbers are not useful for that purpose.
 
-Generalising to other ice sheets is what the method allows, and the authors suggest the same comparison for Antarctica. Antarctic fingerprints are larger in spatial scale and harder to measure. A detection there would test the mass estimates that the models use. The paper establishes the technique on the easier case, and the harder one is the next target.
+Generalizing to other ice sheets is what the method allows, and the authors suggest the same comparison for Antarctica. Antarctic fingerprints are larger in spatial scale and harder to measure. A detection there would test the mass estimates that the models use. The paper establishes the technique on the easier case, and the harder one is the next target.
 

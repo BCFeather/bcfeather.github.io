@@ -10,7 +10,7 @@ Automation in chemistry has proceeded one instrument at a time. A robot that pip
 
 A system described in *Nature* on 20 December supplies the planner. A large language model reads the request, searches the literature for procedures, writes the code that drives the instruments, and then interprets the results before deciding the next step. The loop is a prompt, a tool call, an observation and a revised prompt. Documentation of the instrument is itself an input, so the agent can adapt to hardware it has not seen.
 
-Four case studies were reported: a Suzuki coupling optimized over a range of conditions, a hydrogenation that required a catalyst screen, a photochemical reaction, and a synthesis of an insect repellent. The agent chose the reagents and the conditions without a human specifying them. The case studies were chosen to require different kinds of reasoning. Optimisation needs a search, and a synthesis needs a route.
+Four case studies were reported: a Suzuki coupling optimized over a range of conditions, a hydrogenation that required a catalyst screen, a photochemical reaction, and a synthesis of an insect repellent. The agent chose the reagents and the conditions without a human specifying them. The case studies were chosen to require different kinds of reasoning. Optimization needs a search, and a synthesis needs a route.
 
 Demonstrations include a route that the literature did not contain. The agent searched for structural analogues, proposed a pathway, and executed it, which is the behaviour that distinguishes planning from replaying a protocol. Analogue reasoning of that kind is what medicinal chemists do by hand. The agent found a patent example, adjusted the leaving group, and ran the reaction.
 
