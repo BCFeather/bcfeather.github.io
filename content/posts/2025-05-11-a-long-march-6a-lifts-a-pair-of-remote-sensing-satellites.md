@@ -6,7 +6,7 @@ categories: [science]
 description: "At 21:27 on 11 May a Long March 6A lifted off from Taiyuan carrying the second group of Yaogan-40 satellites. The rocket is China's first medium-lift vehicle to bundle solid boosters with liquid core stages, and its cadence is becoming the quiet measure of a programme."
 ---
 
-At 21:27 on the evening of 11 May, a Long March 6A rose from the Taiyuan Satellite Launch Centre in Shanxi and placed the second group of Yaogan-40 satellites into orbit. The launch was routine in the way that Chinese launches have become routine, which is the point: it was the latest in a series that has turned a rare event into a schedule.
+At 21:27 on the evening of 11 May, a Long March 6A rose from the Taiyuan Satellite Launch Center in Shanxi and placed the second group of Yaogan-40 satellites into orbit. The launch was routine in the way that Chinese launches have become routine, which is the point: it was the latest in a series that has turned a rare event into a schedule.
 
 The vehicle itself is the interesting part. The Long March 6A is the first Chinese medium-lift rocket to combine solid strap-on boosters with liquid-fuelled core stages, a hybrid configuration that engineers spent years arguing over. Liquid engines give the core throttle control and a higher specific impulse; solid boosters give the first stage a large, cheap, instantly available thrust at liftoff. Bundling the two is a compromise, and the compromise is what makes the vehicle flexible enough to serve a wide band of payload masses without a dedicated design for each. It also makes the vehicle cheaper to fly than a purely liquid design of the same class, which is the arithmetic that matters when a customer is launching satellites by the dozen.
 
