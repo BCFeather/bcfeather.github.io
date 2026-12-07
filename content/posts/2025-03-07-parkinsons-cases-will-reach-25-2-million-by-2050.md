@@ -1,0 +1,21 @@
+---
+slug: "parkinsons-cases-will-reach-25-2-million-by-2050"
+title: "Parkinson's cases will reach 25.2 million by 2050 as populations age"
+date: "2025-03-07T10:15:00+08:00"
+categories: [science]
+description: "A modelling study of the Global Burden of Disease data projects a 112 per cent rise in Parkinson's disease from 2021 to 2050, with population ageing accounting for 89 per cent of the increase."
+---
+
+Parkinson's disease has no cure and no disease-modifying treatment, so the number of people living with it is set by how long they live Prevalence rises steeply with age, and the countries adding the most person-years in the oldest brackets are the ones whose populations are growing fastest in absolute terms. and how many enter the ages at which it appears. Those two quantities are predictable decades ahead, which makes a forecast of the burden unusually tractable for a neurodegenerative condition.
+
+A modelling study in *The BMJ* on 5 March projects prevalence to 2050 from the Global Burden of Disease 2021 estimates, broken down by age, sex, country and the socio-demographic index. It reports 25.2 million people living with the disease in 2050, with an uncertainty interval from 21.7 to 30.1 million, a rise of 112 per cent over 2021. The interval is wide enough to matter for planning, spanning a doubling at the low end and a two-and-a-half-fold increase at the high end, and the width reflects uncertainty in the underlying prevalence inputs rather than in the demography.
+
+Decomposition is what makes the projection useful. Population ageing accounts for 89 per cent of the growth, population growth for 20 per cent and changes in prevalence for 3 per cent, which means the increase is a consequence of demography rather than of anything happening to the risk of the disease itself. That decomposition matters for policy because it means the increase arrives even if every current risk factor stays where it is, and no prevention programme can offset it within the forecast horizon.
+
+Age-standardised prevalence still rises, by 55 per cent, from 216 cases per 100,000 to a projected figure with an interval from 168 to 281. That rise cannot be explained by demography alone, and the authors attribute part of it to longer survival and to better ascertainment in countries whose health systems now diagnose what was previously invisible. Both mechanisms point the same way, and separating them would need incidence data that most countries do not collect, which is why the authors report the combined figure.
+
+Geography shapes the picture. East Asia is projected to hold the largest absolute number, at 10.9 million cases, and countries in the middle fifth of the socio-demographic index face the largest proportional increase, at 144 per cent in all-age prevalence. Those systems are also the ones where a diagnosis often arrives late and where levodopa is the only affordable option, so the same projection implies a growing population without access to advanced therapy. Those are the health systems with the least capacity to absorb a long-term neurological caseload.
+
+The limits are those of any projection built on modelled inputs. Prevalence estimates for countries without neurologists rest on covariates rather than on counted cases, diagnostic criteria changed during the observation period, and the forecast assumes no new treatment arrives. A therapy that slows progression would change the numbers in both directions, by extending survival and by reducing severity. The forecast also assumes that smoking patterns and industrial exposures continue their current trends, and a change in either would move the prevalence component that the model treats as small.
+
+The policy implication is staffing rather than pharmacy. Twenty-five million patients need movement disorder specialists, physiotherapists and caregivers, and the countries facing the steepest growth are the ones training the fewest. A projection that names them gives health ministries a number to plan against, which is more than a prevalence estimate usually achieves. The number is also a reminder that Parkinson's is no longer a disease of wealthy countries, and the burden is shifting to places that have the fewest neurologists per head of population.
