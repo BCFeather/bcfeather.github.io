@@ -7,6 +7,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 jobs:
   build:
@@ -33,6 +35,14 @@ jobs:
       - name: Generate the JSON indexes
         run: python3 scripts/gen-json.py public
 
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload the built site as a Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
       - name: Publish to the gh-pages branch
         run: |
           touch public/.nojekyll
@@ -45,3 +55,17 @@ jobs:
           git commit -q -m "Publish site $(date -u +%Y-%m-%dT%H:%M:%SZ)"
           git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           git push -q --force origin gh-pages
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
