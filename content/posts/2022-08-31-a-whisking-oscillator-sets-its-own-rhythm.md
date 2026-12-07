@@ -3,7 +3,7 @@ slug: "a-whisking-oscillator-sets-its-own-rhythm"
 title: "A whisking oscillator sets its own rhythm"
 date: "2022-08-31T09:10:00+08:00"
 categories: [science]
-description: "The circuit that drives a rodent’s whisking contains an oscillator that keeps a rhythm without feedback, and feedback adjusts the amplitude rather than the timing."
+description: "The circuit that drives a rodent's whisking contains an oscillator that keeps a rhythm without feedback, and feedback adjusts the amplitude rather than the timing."
 ---
 
 A rodent sweeps its whiskers back and forth several times a second, and the movement is used to explore surfaces in the dark. The rhythm could come from a central oscillator, from sensory feedback, or from both, and the new work separates the contributions. The answer assigns timing to the centre and amplitude to the periphery. A movement that an animal makes in order to sense is a movement that its brain has to account for, and the whisker system is the cleanest example of the problem.

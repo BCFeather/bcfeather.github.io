@@ -3,7 +3,7 @@ slug: "a-crispr-guide-switches-on-a-protease"
 title: "A CRISPR guide switches on a protease"
 date: "2022-08-25T09:20:00+08:00"
 categories: [science]
-description: "A bacterial defence system couples guide RNA recognition to the activation of a protease that then cuts the cell’s own proteins."
+description: "A bacterial defence system couples guide RNA recognition to the activation of a protease that then cuts the cell's own proteins."
 ---
 
 Bacteria carry many defences against viruses, and the ones that have been studied closely are nucleases that cut DNA or RNA. A defence that instead destroys proteins would be useful against a virus that has already translated its genes. The new work describes such a system and shows that the guide RNA is what activates the enzyme.
