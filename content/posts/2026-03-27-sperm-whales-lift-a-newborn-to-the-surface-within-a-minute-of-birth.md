@@ -1,5 +1,5 @@
 ---
-slug: "2026-03-27-sperm-whales-lift-a-newborn-to-the-surface-within-a-minute-of-birth"
+slug: "sperm-whales-lift-a-newborn-to-the-surface-within-a-minute-of-birth"
 title: "Sperm whales lift a newborn to the surface within a minute of birth"
 date: 2026-03-27T10:00:00+08:00
 categories: [science]

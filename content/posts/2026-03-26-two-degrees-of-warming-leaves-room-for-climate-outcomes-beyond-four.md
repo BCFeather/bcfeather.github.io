@@ -1,5 +1,5 @@
 ---
-slug: "2026-03-26-two-degrees-of-warming-leaves-room-for-climate-outcomes-beyond-four"
+slug: "two-degrees-of-warming-leaves-room-for-climate-outcomes-beyond-four"
 title: "Two degrees of warming leaves room for climate outcomes beyond four"
 date: 2026-03-26T10:00:00+08:00
 categories: [science]

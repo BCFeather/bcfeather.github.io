@@ -1,5 +1,5 @@
 ---
-slug: "2026-03-25-grape-seeds-recover-four-thousand-years-of-french-vineyard-history"
+slug: "grape-seeds-recover-four-thousand-years-of-french-vineyard-history"
 title: "Grape seeds recover four thousand years of French vineyard history"
 date: 2026-03-25T10:00:00+08:00
 categories: [culture]

@@ -1,5 +1,5 @@
 ---
-slug: "2026-03-27-simulated-microgravity-blunts-sperm-navigation-and-cuts-mouse-fertilisation-by-30-per-cent"
+slug: "simulated-microgravity-blunts-sperm-navigation-and-cuts-mouse-fertilisation-by-30-per-cent"
 title: "Simulated microgravity blunts sperm navigation and cuts mouse fertilisation by 30 per cent"
 date: 2026-03-27T10:00:00+08:00
 categories: [science]

@@ -1,5 +1,5 @@
 ---
-slug: "2026-03-20-a-spray-on-coating-turns-laundry-into-a-water-only-wash"
+slug: "a-spray-on-coating-turns-laundry-into-a-water-only-wash"
 title: "Spray-on coating turns laundry into a water-only wash"
 date: 2026-03-20T10:00:00+08:00
 categories: [technology]

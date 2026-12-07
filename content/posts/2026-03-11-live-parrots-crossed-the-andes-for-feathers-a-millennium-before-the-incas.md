@@ -1,5 +1,5 @@
 ---
-slug: "2026-03-11-live-parrots-crossed-the-andes-for-feathers-a-millennium-before-the-incas"
+slug: "live-parrots-crossed-the-andes-for-feathers-a-millennium-before-the-incas"
 title: "Live parrots crossed the Andes for feathers a millennium before the Incas"
 date: 2026-03-11T10:00:00+08:00
 categories: [culture]
