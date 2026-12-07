@@ -14,7 +14,7 @@ The measure reported in *Nature* on 29 November captures the encounters. Mobile 
 
 Results invert the expectation. Exposure segregation is 67 per cent higher in the ten largest metropolitan areas than in smaller ones, which means that dense cities offer less mixing in daily life than their reputations suggest. Scale brings people together geographically and separates them socially at the same time. Scale brings people together geographically and separates them socially at the same time, which is the paradox that the index makes visible.
 
-Sorting by activity. Workplaces, leisure venues and commuting routes are chosen by income and by occupation, and a large city contains enough specialised places for each group to have its own. A small city has fewer venues, so the same person is more likely to encounter someone from a different background at the same grocery store, and that is where the mixing actually happens.
+Sorting by activity. Workplaces, leisure venues and commuting routes are chosen by income and by occupation, and a large city contains enough specialized places for each group to have its own. A small city has fewer venues, so the same person is more likely to encounter someone from a different background at the same grocery store, and that is where the mixing actually happens.
 
 Phone data are not a census. The index also depends on how socioeconomic status is inferred for each device, which is a modelled quantity with its own error. Coverage varies by age and by income, devices are shared within households, and an exposure is defined by co-location in time and space and not by interaction.
 

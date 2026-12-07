@@ -6,7 +6,7 @@ categories: [science]
 description: "Pairing a nitrogen-fixing molecular complex with a co-catalyst that handles proton-coupled electron transfer raises the selectivity for ammonia at a potential where hydrogen evolution would otherwise dominate."
 ---
 
-Ammonia is made industrially at high temperature and pressure, and an electrochemical route would let a farm or a village produce fertiliser from air and electricity. The reaction that turns nitrogen into ammonia competes with the reaction that turns protons into hydrogen. At the potentials where nitrogen reduction works, hydrogen evolution usually wins. Selectivity is the obstacle that has kept the field small.
+Ammonia is made industrially at high temperature and pressure, and an electrochemical route would let a farm or a village produce fertilizer from air and electricity. The reaction that turns nitrogen into ammonia competes with the reaction that turns protons into hydrogen. At the potentials where nitrogen reduction works, hydrogen evolution usually wins. Selectivity is the obstacle that has kept the field small.
 
 A molecular catalyst can be tuned in ways that a metal surface cannot, and a tungsten complex that mediates nitrogen reduction is the starting point here. On its own it is slow at a useful potential. The authors pair it with a co-catalyst that interfaces the electrode and supplies protons. The pair carries out the steps in sequence, which is why the approach is called tandem.
 

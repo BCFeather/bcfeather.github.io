@@ -6,7 +6,7 @@ categories: [science]
 description: "Hydrogels that absorb almost no visible light still evaporate faster under illumination than the thermal limit allows, with a peak at 520 nanometres, a cooler vapour phase and shifts in the vapour spectrum that the authors attribute to photons cleaving water clusters from the surface."
 ---
 
-Evaporation has a ceiling. The thermal limit is the rate at which heat supplied to a surface can vaporise water, and no arrangement of wicks or pores can exceed it without adding energy by another route. A set of experiments on hydrogels, reported in the *Proceedings of the National Academy of Sciences* on 30 October, reports rates above that ceiling under visible light.
+Evaporation has a ceiling. The thermal limit is the rate at which heat supplied to a surface can vaporize water, and no arrangement of wicks or pores can exceed it without adding energy by another route. A set of experiments on hydrogels, reported in the *Proceedings of the National Academy of Sciences* on 30 October, reports rates above that ceiling under visible light.
 
 Observations are stated as five anomalies. Partially wetted hydrogels become absorbing in the visible range, where neither water nor the polymer absorbs. Illumination with sunlight or a visible light-emitting diode drives evaporation faster than the thermal limit, even in gels with no added absorber. The rate depends on wavelength and peaks at 520 nanometres. The gels were chosen for their inertness, so that any absorption had to come from the water they held or from the interface itself.
 

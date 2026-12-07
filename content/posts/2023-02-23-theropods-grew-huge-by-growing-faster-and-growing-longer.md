@@ -18,4 +18,4 @@ Duration becomes evolvable when maturity is delayed. A dinosaur that postpones m
 
 A sample of this kind carries the usual limits of a comparative study. Growth curves exist for a minority of species, the largest animals are known from a few specimens, and a reconstruction depends on the tree. The authors resample the tree and the data, and the near equality of the two contributions holds across the resampling.
 
-The finding generalises to amniotes if it survives a wider test, and the authors suggest that it will. Rate and duration are two dials on one programme, and evolution turns whichever is cheaper for the lineage. For the theropods, both were cheap, which is how a group that began at the size of a dog produced animals that weighed as much as a whale.
+The finding generalizes to amniotes if it survives a wider test, and the authors suggest that it will. Rate and duration are two dials on one programme, and evolution turns whichever is cheaper for the lineage. For the theropods, both were cheap, which is how a group that began at the size of a dog produced animals that weighed as much as a whale.

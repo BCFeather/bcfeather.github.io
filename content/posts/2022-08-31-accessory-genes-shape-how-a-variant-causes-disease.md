@@ -6,7 +6,7 @@ categories: [science]
 description: "Chimeric viruses that carry a standard backbone with each variant spike, and viruses with accessory gene deletions, show that nonspike mutations contribute to replication and to disease in animals."
 ---
 
-A variant of SARS-CoV-2 is defined by its spike, and the spike is what antibodies see and what vaccines target. The rest of the genome also carries mutations, and their contribution to disease is harder to measure because they are not what the immune system recognises. The authors separate the two by building viruses that mix a standard backbone with a variant spike. The design isolates the effect of each part.
+A variant of SARS-CoV-2 is defined by its spike, and the spike is what antibodies see and what vaccines target. The rest of the genome also carries mutations, and their contribution to disease is harder to measure because they are not what the immune system recognizes. The authors separate the two by building viruses that mix a standard backbone with a variant spike. The design isolates the effect of each part.
 
 The backbone is the WA-1 strain from the first wave, and each variant contributes its spike or its other genes. A panel of such viruses is compared with the original and with the full variant. Replication is measured in cells and in animals. A difference between the chimera and the full variant is the contribution of the genes that were not transferred.
 

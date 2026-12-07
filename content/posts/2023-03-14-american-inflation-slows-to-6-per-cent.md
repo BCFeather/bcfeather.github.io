@@ -6,7 +6,7 @@ categories: [economy]
 description: "The February reading was the eighth consecutive decline, and shelter and services kept the core measure above 5 per cent."
 ---
 
-Food at home rose 10.2 per cent over the year, the first double-digit reading since 1979. The Labour Department said on 14 March that consumer prices rose 6.0 per cent in the year to February. The figure was in line with the forecast and down from 6.4 per cent in January. The monthly increase was 0.4 per cent, slower than the 0.5 of the previous month. It was the eighth consecutive decline from the peak of 9.1 per cent in June. The index is based on a basket of goods and services that is revised every two years.
+Food at home rose 10.2 per cent over the year, the first double-digit reading since 1979. The Labor Department said on 14 March that consumer prices rose 6.0 per cent in the year to February. The figure was in line with the forecast and down from 6.4 per cent in January. The monthly increase was 0.4 per cent, slower than the 0.5 of the previous month. It was the eighth consecutive decline from the peak of 9.1 per cent in June. The index is based on a basket of goods and services that is revised every two years.
 
 Shelter remained the largest contributor, rising 0.8 per cent on the month and 8.1 per cent over the year. Rent and owners' equivalent rent both rose, and the annual rate for that category is now higher than at any point since 1982. Because leases turn over slowly, the shelter index lags market rents by about nine months, and the market rents had been falling since the summer. New leases had been falling since the autumn, according to the private rent indices.
 

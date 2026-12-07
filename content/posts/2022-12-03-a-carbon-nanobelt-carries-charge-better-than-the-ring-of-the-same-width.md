@@ -3,7 +3,7 @@ slug: "a-carbon-nanobelt-carries-charge-better-than-the-ring-of-the-same-width"
 title: "A carbon nanobelt carries charge better than the ring of the same width"
 date: "2022-12-03T11:00:00+08:00"
 categories: [science]
-description: "Single-molecule junctions through a series of carbon nanobelts reach a conductance near a tenth of the quantum unit, almost ten times that of the cycloparaphenylene ring of the same width, and a calculation attributes the gain to a radial delocalisation that the distortion enables."
+description: "Single-molecule junctions through a series of carbon nanobelts reach a conductance near a tenth of the quantum unit, almost ten times that of the cycloparaphenylene ring of the same width, and a calculation attributes the gain to a radial delocalization that the distortion enables."
 ---
 
 A carbon nanotube is a rolled sheet and a carbon nanobelt is a short segment of one, closed into a loop of fused benzene rings. A belt is a molecule with a defined structure, and its electronic properties can be measured one molecule at a time. Authors wire a series of belts into a junction and they measure the conductance. A belt that is a closed loop has no end, and an end is where a molecule usually breaks a conjugation.

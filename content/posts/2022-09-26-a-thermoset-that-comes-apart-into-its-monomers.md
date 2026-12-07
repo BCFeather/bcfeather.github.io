@@ -3,7 +3,7 @@ slug: "a-thermoset-that-comes-apart-into-its-monomers"
 title: "A thermoset that comes apart into its monomers"
 date: "2022-09-26T13:00:00+08:00"
 categories: [science]
-description: "Replacing the irreversible cyanate trimerisation with a reversible nucleophilic aromatic substitution yields polycyanurate networks that keep the properties of the commercial resin and can be depolymerised to the original monomers."
+description: "Replacing the irreversible cyanate trimerization with a reversible nucleophilic aromatic substitution yields polycyanurate networks that keep the properties of the commercial resin and can be depolymerized to the original monomers."
 ---
 
 A thermoset is a polymer that is crosslinked permanently, and that permanence is why it is used and why it is hard to recycle. A cyanurate resin is one example, and it is made by joining three cyanate groups into a ring. The bond that forms is not reversible. The authors redesign the chemistry so that the same network can be taken apart. The monomers come back and they can be used again.

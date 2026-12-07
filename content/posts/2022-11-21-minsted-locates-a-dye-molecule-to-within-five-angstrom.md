@@ -14,7 +14,7 @@ A blue shift of the depletion beam makes the trap sharper for the dye that they 
 
 Room temperature is what separates the method from one that needs a cryostat, and the demonstration uses fixed cells. A fixed cell is the easier case and it is the one that a biologist would use first.
 
-Imaging the nuclear pore complex and the lamin layer that lines the nucleus is the demonstration, and both are labelled by a short DNA handle that carries the dye. A handle that hybridises to a target is a general labelling scheme, and it can be applied to many proteins. The images resolve features that a conventional microscope blurs. A pore that is thirty nanometres across sits well inside the field of a high-aperture objective.
+Imaging the nuclear pore complex and the lamin layer that lines the nucleus is the demonstration, and both are labelled by a short DNA handle that carries the dye. A handle that hybridizes to a target is a general labelling scheme, and it can be applied to many proteins. The images resolve features that a conventional microscope blurs. A pore that is thirty nanometres across sits well inside the field of a high-aperture objective.
 
 A precision of a few ångström is smaller than the distance between two bases of DNA, and a label that is that precise still sits on a handle of a nanometre or more. A measured position is therefore the position of the dye and not of the protein. The authors are explicit about the distinction.
 

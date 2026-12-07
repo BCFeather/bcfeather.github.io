@@ -14,7 +14,7 @@ Template switching is a mutation mechanism associated with DNA replication. The 
 
 The analysis reported in *Proceedings of the National Academy of Sciences* on 29 November finds that such events have participated in the emergence of a large share of the young microRNA genes examined. The signature is a hairpin whose two arms are near-perfect complements, which is what a switch between similar templates produces and what gradual mutation rarely builds.
 
-Speed is what the mechanism explains. A single replication error can create a foldable structure, and once a hairpin exists, the processing machinery supplies the rest, since the Drosha and Dicer pathway recognises the shape and not the sequence. Selection then acts on the mature strand, which has to find a target worth repressing. Selection then acts on the mature strand, which has to find a target worth repressing, and most new hairpins fail at that step.
+Speed is what the mechanism explains. A single replication error can create a foldable structure, and once a hairpin exists, the processing machinery supplies the rest, since the Drosha and Dicer pathway recognizes the shape and not the sequence. Selection then acts on the mature strand, which has to find a target worth repressing. Selection then acts on the mature strand, which has to find a target worth repressing, and most new hairpins fail at that step.
 
 Inference is computational. The signature is statistical, and a perfect hairpin can also arise by duplication and by other rearrangements, so the assignment of a specific gene to a template-switching event is a probability and not a demonstration. Experimental reproduction of the event in a controlled system would be the direct test.
 

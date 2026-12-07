@@ -12,7 +12,7 @@ Starting from a two-phase alloy, the authors etch one phase away and they leave 
 
 A copper and gold pair is the demonstration, and the two phases share a lattice with a cube-on-cube orientation across a semicoherent interface. A density of misfit dislocations sits at the boundary, and the density is what the authors measure. A boundary that is smooth and semicoherent is the structural claim. A skeleton that is made by etching has a surface that is rough on an atomic scale, and the refill must wet it completely.
 
-A compression test reaches a strength that is close to the theoretical value, and the sample deforms without the localisation that a coarse two-phase alloy shows. A single-phase-like behaviour is the property that the authors emphasize. A strength near the ideal is rare in a bulk metal. A strength that is measured on a pillar is not the same as one measured on a bulk sample, and the authors report both.
+A compression test reaches a strength that is close to the theoretical value, and the sample deforms without the localization that a coarse two-phase alloy shows. A single-phase-like behaviour is the property that the authors emphasize. A strength near the ideal is rare in a bulk metal. A strength that is measured on a pillar is not the same as one measured on a bulk sample, and the authors report both.
 
 Scale is the reason, since the spacing is smaller than the distance over which a dislocation can bow between obstacles. A phase that is a few nanometres wide cannot host a source. A microstructure that is fine enough changes the mechanism of deformation.
 

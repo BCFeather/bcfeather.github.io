@@ -12,7 +12,7 @@ Synaptophysin is one of them. It binds the vesicle SNARE VAMP, and mice lacking 
 
 The finding is numerical. Synaptophysin determines how many SNAREpins assemble between a ready-release vesicle and the target bilayer, and the number it imposes is twelve, give or take one. That hold persists even when SNARE proteins are supplied in excess, which is the property that distinguishes a chaperone from a passive scaffold.
 
-Assembly happens in waves. A first group of six, with a spread of about one, forms and then a second group of five, with a wider spread, follows. The two waves are tightly linked to the oligomerisation of synaptotagmin, the calcium sensor on the vesicle, and to its binding at the interface, so the count and the trigger are coupled. The count was obtained by photobleaching steps and by titration, two methods that measure the same quantity through different observables.
+Assembly happens in waves. A first group of six, with a spread of about one, forms and then a second group of five, with a wider spread, follows. The two waves are tightly linked to the oligomerization of synaptotagmin, the calcium sensor on the vesicle, and to its binding at the interface, so the count and the trigger are coupled. The count was obtained by photobleaching steps and by titration, two methods that measure the same quantity through different observables.
 
 How the number is templated follows from the structures. Synaptophysin is a hexamer, and each of its subunits binds a VAMP2 dimer, which arithmetically yields twelve SNAREpins per vesicle. The hexamer therefore acts as a jig that holds the substrates in a defined arrangement and prevents them from assembling randomly across the membrane patch.
 

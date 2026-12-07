@@ -14,7 +14,7 @@ Molecule in the new trial is designed to last. A conventional siRNA effect decay
 
 Trial gave a single 400 milligram dose to participants with elevated lipoprotein(a) and followed them for six months. The time-averaged reduction, measured against placebo over days 60 to 180, was 93.9 percentage points, which is close to the maximum that a silencing approach can achieve. The concentration fell within weeks and stayed low, and the effect had not fully worn off at the end of the follow-up.
 
-A phase 2 trial measures a marker, and the outcome trial is the one that decides whether lowering lipoprotein(a) prevents events. The company has started one, and the design enrolls patients with established cardiovascular disease and a high level, which is the population in which the epidemiology predicts a benefit. The trial will take years, because events accumulate slowly in a population that is already treated with statins.
+A phase 2 trial measures a marker, and the outcome trial is the one that decides whether lowering lipoprotein(a) prevents events. The company has started one, and the design enrols patients with established cardiovascular disease and a high level, which is the population in which the epidemiology predicts a benefit. The trial will take years, because events accumulate slowly in a population that is already treated with statins.
 
 Safety profile was that of the class. Injection site reactions occurred more often than with placebo, liver enzymes did not rise, and there was no signal in platelet count or in the immune response. A drug that is given twice a year has an advantage in adherence and a disadvantage in reversibility, because a side effect that appears after an injection cannot be undone quickly.
 

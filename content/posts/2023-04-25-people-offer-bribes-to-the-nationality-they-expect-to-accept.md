@@ -3,12 +3,12 @@ slug: "people-offer-bribes-to-the-nationality-they-expect-to-accept"
 title: "People offer bribes to the nationality they expect to accept"
 date: "2023-04-25T13:05:00+08:00"
 categories: [economy]
-description: "An incentivised bribery game played in eighteen countries shows that people offer more money to partners from nations with a reputation for corruption, and that their expectations about acceptance are largely wrong."
+description: "An incentivized bribery game played in eighteen countries shows that people offer more money to partners from nations with a reputation for corruption, and that their expectations about acceptance are largely wrong."
 ---
 
 Bribery is a transaction, A transaction needs two parties who can find each other. The gap between a study of one country and a study of a border is the difference between a norm a community holds and a norm that two communities negotiate. Behavioural work on corruption has mostly studied one country at a time, which leaves the cross-border case unexamined. A customs officer and a shipping agent may come from different countries, and each brings an expectation about the other.
 
-An experiment reported in *Proceedings of the National Academy of Sciences* on 25 April ran in eighteen nations with 5,582 participants. Each participant played a bribery game against a partner identified by nationality, and the decisions were paid, so a choice cost real money. The design produced 346,084 incentivised decisions.
+An experiment reported in *Proceedings of the National Academy of Sciences* on 25 April ran in eighteen nations with 5,582 participants. Each participant played a bribery game against a partner identified by nationality, and the decisions were paid, so a choice cost real money. The design produced 346,084 incentivized decisions.
 
 Reputation moves offers, which is the first result. Participants offered larger bribes to partners from countries with high scores on indices of foreign bribery. Reputation was measured at the national level, so the participants were responding to a label and not to a person. A label is cheap to transmit and hard to check, which is exactly the condition under which a stereotype survives.
 

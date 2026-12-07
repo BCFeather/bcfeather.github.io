@@ -6,7 +6,7 @@ categories: [economy]
 description: "The January reading was the seventh consecutive decline and above the forecast, with shelter the largest single contributor."
 ---
 
-Consumer prices rose 6.4 per cent in the year to January, the Labour Department said on 14 February. Economists had expected 6.2, and the monthly increase was 0.5 per cent after a revised 0.1 per cent in December. The index has fallen for seven months from the 9.1 per cent peak of June, but the pace of the decline slowed. The index is calculated from a survey of 23,000 businesses and 80,000 rental units each month.
+Consumer prices rose 6.4 per cent in the year to January, the Labor Department said on 14 February. Economists had expected 6.2, and the monthly increase was 0.5 per cent after a revised 0.1 per cent in December. The index has fallen for seven months from the 9.1 per cent peak of June, but the pace of the decline slowed. The index is calculated from a survey of 23,000 businesses and 80,000 rental units each month.
 
 Shelter was the largest contributor. Rent and owners' equivalent rent rose 0.7 per cent on the month and 7.9 per cent over the year, and those categories lag actual rents by about a year. Energy fell 1.9 per cent over the month and 5 per cent over the year, and gasoline was 2.4 per cent cheaper than in December. Rent rose 8.6 per cent over the year in the largest cities, and new leases were falling by the spring.
 

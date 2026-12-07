@@ -6,7 +6,7 @@ categories: [science]
 description: "DNA from the famous 1925 serum-run dog, compared with 682 modern dogs and wolves and with the Zoonomia alignment of 240 mammals, shows that his population was more diverse and less inbred than the breeds that replaced it."
 ---
 
-Balto ran antitoxin to Nome in 1925 and spent the rest of his life as a celebrity, which is why his skin and skeleton survive in a museum. A museum specimen yields DNA, and a genome from a working dog of the 1920s is a window on a population that no longer exists. Sled dogs of that era were bred for distance and for cold, and the breeds that carry the name today were standardised afterwards.
+Balto ran antitoxin to Nome in 1925 and spent the rest of his life as a celebrity, which is why his skin and skeleton survive in a museum. A museum specimen yields DNA, and a genome from a working dog of the 1920s is a window on a population that no longer exists. Sled dogs of that era were bred for distance and for cold, and the breeds that carry the name today were standardized afterwards.
 
 A comparison published in *Science* on 28 April set Balto's genome against 682 genomes from modern dogs and wolves. It also used the Zoonomia alignment of 240 placental mammals, which identifies positions in the genome that evolution has conserved and positions where it has tolerated change. A conserved position is a place where a mutation is likely to matter.
 

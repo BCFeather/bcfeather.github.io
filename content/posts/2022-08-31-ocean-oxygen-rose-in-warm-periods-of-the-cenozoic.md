@@ -10,7 +10,7 @@ Warm water holds less oxygen than cold water, so a warmer ocean should be less o
 
 Authors measure a tracer of oxygen exposure in sediments from several ocean basins, and they reconstruct the extent of oxygenated water through time. The reconstruction uses a metal that is preserved differently depending on whether the sediment was oxygenated. A tracer with a known chemistry is what makes a reconstruction possible.
 
-Several warm intervals show more oxygenated water at depth, and the intervals coincide with a change in the pattern of circulation. Authors argue that a warmer climate altered the winds and the density structure in a way that increased the ventilation of the deep ocean. Ventilation is a supply term and it can outweigh the solubility term. A change in winds is a change in the stress that the surface feels, and the authors argue that the stress was what reorganised the circulation.
+Several warm intervals show more oxygenated water at depth, and the intervals coincide with a change in the pattern of circulation. Authors argue that a warmer climate altered the winds and the density structure in a way that increased the ventilation of the deep ocean. Ventilation is a supply term and it can outweigh the solubility term. A change in winds is a change in the stress that the surface feels, and the authors argue that the stress was what reorganized the circulation.
 
 Burial of organic carbon also changed in the burial of organic carbon, which affects oxygen demand. Authors measure the carbon content of the same sediments and find that demand fell where supply rose. Both terms moving in the same direction is what makes the signal large enough to detect.
 

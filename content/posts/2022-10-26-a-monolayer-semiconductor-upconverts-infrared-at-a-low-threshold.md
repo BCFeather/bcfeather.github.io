@@ -3,10 +3,10 @@ slug: "a-monolayer-semiconductor-upconverts-infrared-at-a-low-threshold"
 title: "A monolayer semiconductor upconverts infrared at a low threshold"
 date: "2022-10-26T15:00:00+08:00"
 categories: [science]
-description: "A bilayer of an atomically thin semiconductor and an organic annihilator converts near-infrared light to visible emission with a low threshold intensity and without the toxic elements of earlier inorganic sensitisers."
+description: "A bilayer of an atomically thin semiconductor and an organic annihilator converts near-infrared light to visible emission with a low threshold intensity and without the toxic elements of earlier inorganic sensitizers."
 ---
 
-Upconversion turns two infrared photons into one visible photon, and a solar cell could use the extra energy. A molecular sensitiser absorbs weakly and it loses energy in the transfer. The authors use a monolayer semiconductor as the sensitiser. The layer absorbs strongly and it is atomically flat. A silicon cell absorbs poorly below its gap, and a layer that converts that light would add current. A molecular system needs a high concentration of chromophores, and the film is thick.
+Upconversion turns two infrared photons into one visible photon, and a solar cell could use the extra energy. A molecular sensitizer absorbs weakly and it loses energy in the transfer. The authors use a monolayer semiconductor as the sensitizer. The layer absorbs strongly and it is atomically flat. A silicon cell absorbs poorly below its gap, and a layer that converts that light would add current. A molecular system needs a high concentration of chromophores, and the film is thick.
 
 The device is a bilayer, with the monolayer and an annihilator layer stacked. A flat interface allows a fast transfer. A rough interface would trap the exciton. The authors measure the transfer time and it is short. The time is the evidence. A monolayer is a single crystal flake, and the authors transfer it without tearing. A transfer that leaves a wrinkle would quench the exciton at the defect.
 

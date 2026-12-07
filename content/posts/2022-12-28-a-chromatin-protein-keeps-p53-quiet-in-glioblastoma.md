@@ -12,7 +12,7 @@ BRD8 sits in a complex with EP400, and the complex deposits the histone variant 
 
 Removing BRD8 or blocking its bromodomain displaces H2AZ from the target loci and opens the chromatin. A cell that is treated this way arrests in the cycle, and the arrest depends on p53. A dependence that runs through the tumour suppressor is the evidence that the mechanism is the relevant one. A bromodomain reads an acetylated lysine and a small molecule that competes with the reader is a standard design, and the authors use one.
 
-A bromodomain inhibitor is a small molecule and it can be given to an animal, and the authors test one in a model. A tumour that shrinks when the inhibitor is delivered is the proof of principle. A compound that is not yet optimised can still show the direction. A tumour that is grown under the skin of a mouse is not the same as one in a brain, and the authors note that the model is a first test.
+A bromodomain inhibitor is a small molecule and it can be given to an animal, and the authors test one in a model. A tumour that shrinks when the inhibitor is delivered is the proof of principle. A compound that is not yet optimized can still show the direction. A tumour that is grown under the skin of a mouse is not the same as one in a brain, and the authors note that the model is a first test.
 
 In patient-derived tissue the amount of BRD8 follows the proliferation, and it rises with H2AZ in the cells that divide. A correlation with p21 in the same cells runs the other way, which fits a model in which BRD8 keeps p21 low. A pattern across samples is consistent with the mechanism.
 

@@ -6,7 +6,7 @@ categories: [economy]
 description: "The payrolls figure was nearly double the forecast, and the unemployment rate fell to 3.4 per cent, its lowest since 1969."
 ---
 
-Payrolls rose by 517,000 in January, the Labour Department reported on 3 February. Economists had expected about 187,000, and the range of forecasts ran from 100,000 to 260,000. The unemployment rate fell to 3.4 per cent, the lowest reading since May 1969, and it has now been under 4 per cent for eleven months. The participation rate for workers aged 25 to 54 rose to 83.1 per cent, the highest since 2002.
+Payrolls rose by 517,000 in January, the Labor Department reported on 3 February. Economists had expected about 187,000, and the range of forecasts ran from 100,000 to 260,000. The unemployment rate fell to 3.4 per cent, the lowest reading since May 1969, and it has now been under 4 per cent for eleven months. The participation rate for workers aged 25 to 54 rose to 83.1 per cent, the highest since 2002.
 
 Gains were concentrated in services. Leisure and hospitality added 128,000 jobs, health care added 79,000, and retail added 30,000. Manufacturing added 19,000, fewer than in the previous months, and construction added 25,000 despite the mortgage market. Government payrolls rose by 74,000, mostly at local level. Temporary help services shed 3,000 jobs, which is usually an early warning of slower hiring ahead. Construction hiring held up because of infrastructure projects funded by the previous year's legislation.
 

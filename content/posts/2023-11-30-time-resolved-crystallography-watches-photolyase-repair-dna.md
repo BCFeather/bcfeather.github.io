@@ -10,7 +10,7 @@ Sunlight damages DNA by joining two adjacent thymines into a cyclobutane ring, a
 
 The reaction is fast and the intermediates are short lived, so the mechanism has been assembled from spectroscopy and from structures of the resting and product states. A time-resolved crystallography experiment, reported in *Science* on 30 November, fills in the interval between them by triggering the reaction inside a crystal and probing it at a series of delays. Pump-probe crystallography uses an optical pulse to start the reaction and an X-ray pulse to read the structure, with a delay that sets the time point.
 
-A first observation concerns the cofactor. The excited flavin is trapped in a highly bent geometry, a distortion that stores energy and positions the isoalloxazine ring for electron transfer. The bend is not a passive consequence of excitation, and the structure shows it as a distinct conformational state that the protein stabilises.
+A first observation concerns the cofactor. The excited flavin is trapped in a highly bent geometry, a distortion that stores energy and positions the isoalloxazine ring for electron transfer. The bend is not a passive consequence of excitation, and the structure shows it as a distinct conformational state that the protein stabilizes.
 
 The repair itself passes through a single-bond intermediate. Breaking the cyclobutane ring requires the cleavage of two carbon-carbon bonds, and the data show one bond broken before the other, with a species in which the dimer is half open. A stepwise path avoids the high-energy state that a concerted break would require. A half-open dimer is a strained species, and its lifetime sets the rate at which the second bond can break.
 

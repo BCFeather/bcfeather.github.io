@@ -10,7 +10,7 @@ A migrating cell pulls on its surroundings or it pushes itself forward, and the 
 
 The clusters come from patient tumours and from cell lines, and the authors put them in narrow channels whose walls repel cells. Adhesion has nothing to grip. The cluster still moves, and it moves in one direction. A group of cells that behaves as a single object is the observation. The authors record the motion and the deformation of the cells inside it.
 
-The mechanism is contractility at the rear, and the cortex there is polarised. A polarised cortex could drive a flow of actin, and the authors look for one. They find fluctuations instead, with cells jiggling against each other. A model shows that jiggling in a confined space produces a gradient of friction. A gradient of friction is enough to move an object.
+The mechanism is contractility at the rear, and the cortex there is polarized. A polarized cortex could drive a flow of actin, and the authors look for one. They find fluctuations instead, with cells jiggling against each other. A model shows that jiggling in a confined space produces a gradient of friction. A gradient of friction is enough to move an object.
 
 Modelling is the argument, since no motor at the front is needed. A cluster that contracts at the back and fluctuates everywhere will drift forward. The authors compute the drift speed from the measured fluctuations. The prediction matches the observation. A mechanism that predicts a speed from a noise spectrum is a mechanism with a quantitative claim. A model that needs only a noise spectrum is one that a biologist can test with a microscope.
 

@@ -6,7 +6,7 @@ categories: [economy]
 description: "Shelter and services keep the index up while petrol falls, and the Federal Reserve is expected to raise rates again."
 ---
 
-The Labour Department reported on Thursday that consumer prices rose 0.4 per cent in September and 8.2 per cent over the year, and that the index excluding food and energy rose 0.6 per cent in the month. Core inflation at 6.6 per cent is the highest since 1982. The monthly figure was a tenth above what the forecasters had expected, and the details were worse than the headline. The annual rate has now been above eight per cent for seven months.
+The Labor Department reported on Thursday that consumer prices rose 0.4 per cent in September and 8.2 per cent over the year, and that the index excluding food and energy rose 0.6 per cent in the month. Core inflation at 6.6 per cent is the highest since 1982. The monthly figure was a tenth above what the forecasters had expected, and the details were worse than the headline. The annual rate has now been above eight per cent for seven months.
 
 The composition explains the disappointment. Energy prices fell, with petrol down 4.2 per cent in the month, and used cars fell as well. The increases came from shelter, which rose 0.7 per cent and carries the largest single weight in the index, and from services such as medical care and transport. Food rose 11.2 per cent over the year, the fastest since 1979, and the price of eggs rose 39 per cent. Airfares rose sharply again after falling through the summer, and the index for car insurance reached its highest level in two decades.
 

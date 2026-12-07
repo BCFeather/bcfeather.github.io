@@ -6,7 +6,7 @@ categories: [economy]
 description: "The August report came in above forecast, core prices rose 6.3 per cent, and the stock market fell 4 per cent in a day."
 ---
 
-On the month, prices rose 0.1 per cent, and core prices rose 0.6. The Labour Department published the report on 13 September, and consumer prices rose 8.3 per cent in the year to August. The forecast had been 8.1, and the reading was down only two tenths from July.
+On the month, prices rose 0.1 per cent, and core prices rose 0.6. The Labor Department published the report on 13 September, and consumer prices rose 8.3 per cent in the year to August. The forecast had been 8.1, and the reading was down only two tenths from July.
 
 Core inflation, which excludes food and energy, rose 6.3 per cent over the year, up from 5.9 in July and the highest since March. Shelter rose 0.7 per cent on the month and 6.2 over the year, and rents were accelerating rather than slowing. Medical care services rose 0.8 per cent, and new vehicles rose 0.8 per cent as dealer markups persisted.
 

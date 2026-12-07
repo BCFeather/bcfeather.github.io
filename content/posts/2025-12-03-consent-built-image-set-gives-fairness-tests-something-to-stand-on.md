@@ -12,7 +12,7 @@ The design decisions are the contribution. Consent is documented per image rathe
 
 Privacy is handled at the level of what the image shows. A photograph of a face carries identity, and a benchmark that wants to test a model's behaviour across people does not need the identities to be recoverable. The paper describes the measures taken to limit what can be inferred, and those measures are part of what makes the set usable by groups that would otherwise refuse it.
 
-The utility claim is that models evaluated on this set behave as they do on the conventional ones, so the ethical version is also a valid instrument. That equivalence is the point: fairness research has been asked to choose between rigor and consent, and the paper argues the choice was an artefact of how the old sets were built.
+The utility claim is that models evaluated on this set behave as they do on the conventional ones, so the ethical version is also a valid instrument. That equivalence is the point: fairness research has been asked to choose between rigour and consent, and the paper argues the choice was an artefact of how the old sets were built.
 
 Scale is the limitation. A consented set is expensive per image, and the benchmark is small next to the training corpora that produce the biases being measured. A small set can detect a disparity and cannot characterize it across every intersection, which means the tool is better suited to auditing than to training.
 

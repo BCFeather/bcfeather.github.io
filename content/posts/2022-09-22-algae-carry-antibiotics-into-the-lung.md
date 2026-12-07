@@ -14,7 +14,7 @@ Speed in simulated lung fluid exceeds a hundred micrometres per second, which is
 
 Acute pneumonia from Pseudomonas aeruginosa is the infection model, and the treated animals carry a smaller bacterial burden. Mortality falls substantially. Toxicity is negligible in the assays reported. A live organism in the lung is a safety question, and the authors address it. The alga is non-pathogenic and it is cleared with time. A bacterium that is killed by the drug would not be a reservoir, and the authors check the sterility of the preparation. A model with a defined inoculum is what makes the comparison possible.
 
-Delivery is intratracheal, which is an invasive procedure in a mouse. A person would need an inhaler or a nebuliser, and an alga may not survive the shear. The authors discuss the formulation and they do not solve it. A dried preparation would be the practical form. The paper is a demonstration in an animal and not a device.
+Delivery is intratracheal, which is an invasive procedure in a mouse. A person would need an inhaler or a nebulizer, and an alga may not survive the shear. The authors discuss the formulation and they do not solve it. A dried preparation would be the practical form. The paper is a demonstration in an animal and not a device.
 
 A dose that reaches the lung in this form is larger than a free drug would deliver, and that is the pharmacokinetic argument. A drug that is cleared in hours cannot hold a concentration. A depot that stays for days changes the dosing schedule. The authors measure the concentration over time. The curve is the evidence for the depot. A depot in the airways is different from a depot in the alveoli, and the authors distinguish the two with imaging.
 

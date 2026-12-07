@@ -14,7 +14,7 @@ Trial-by-trial activity of the nucleus predicts whether a rat will improve on th
 
 Stimulating the nucleus during training raises the maximum performance, and suppressing it lowers the rate. A manipulation in both directions is the strongest form of the argument. The effect is specific to the auditory task and it does not change a visual one. A stimulation that is delivered at the wrong moment could disrupt the learning, and the authors vary the timing and they find a window.
 
-The auditory cortex of a deaf animal reorganises when the implant is switched on, and the reorganisation is faster when the nucleus is active. A map that changes quickly is a map that has been allowed to change. The noradrenaline is the permission and the sound is the content.
+The auditory cortex of a deaf animal reorganizes when the implant is switched on, and the reorganization is faster when the nucleus is active. A map that changes quickly is a map that has been allowed to change. The noradrenaline is the permission and the sound is the content.
 
 A rat is not a child with an implant, and the timing of the surgery matters in a human. A nucleus that is engaged by a game or by attention could be engaged by a training programme. The authors suggest that a clinician could use arousal as a lever.
 

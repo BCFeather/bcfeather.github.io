@@ -6,7 +6,7 @@ categories: [business]
 description: "The December report ended a year in which inflation moved from a supply-chain story to a broad one, with shelter and services joining used cars and energy in the index."
 ---
 
-Figures published by the Labour Department on 12 January put the consumer price index 7.0 per cent above its level a year earlier, the fastest annual pace since 1982 and the seventh consecutive month above five. The monthly increase was 0.5 per cent, and the index for all items less food and energy rose 5.5 per cent, the highest in thirty years.
+Figures published by the Labor Department on 12 January put the consumer price index 7.0 per cent above its level a year earlier, the fastest annual pace since 1982 and the seventh consecutive month above five. The monthly increase was 0.5 per cent, and the index for all items less food and energy rose 5.5 per cent, the highest in thirty years.
 
 Composition had changed through the year. In the spring the increases had come from a narrow set of goods whose supply had been disrupted, especially used cars, which had risen by more than a third over the year. By the winter the pressure had broadened: shelter costs, which carry a third of the index, were rising at the fastest rate since the 1980s, and prices for services that require workers were climbing as wages rose. The index for shelter rose 0.4 per cent in the month and 4.1 per cent over the year, a pace that lags the rents written into new leases and therefore had further to run.
 

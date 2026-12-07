@@ -12,7 +12,7 @@ A team working with ultracold erbium atoms reports in *Nature* on 25 October tha
 
 Sweeping that ratio produces a transition out of the superfluid into a solid whose order is set by the dipoles. The solid is a density wave with a period fixed by the interaction, distinct from the Mott insulator that repulsion alone produces, and quantum gas microscopy resolves it site by site. Accordion lattices allow the spacing to be changed during the experiment, which is what makes the transition accessible.
 
-Rotating the dipoles changes the anisotropy, and different orientations stabilise different stripe patterns, with the stripes running along or across the lattice axes. The result is a family of solids whose ordering wavevector can be selected by an experimental knob, which is the kind of control that makes a simulator useful for testing theory. Microscopy images show the stripes directly, and the period matches the prediction from the dipole length.
+Rotating the dipoles changes the anisotropy, and different orientations stabilize different stripe patterns, with the stripes running along or across the lattice axes. The result is a family of solids whose ordering wavevector can be selected by an experimental knob, which is the kind of control that makes a simulator useful for testing theory. Microscopy images show the stripes directly, and the period matches the prediction from the dipole length.
 
 A quench through the transition, performed faster than the system can equilibrate, leaves a set of metastable stripe states that persist. These are the domains and defects that a Kibble-Zurek argument predicts for a symmetry-breaking transition, and their survival in a clean system is a signature of the long-range interaction rather than of disorder.
 
