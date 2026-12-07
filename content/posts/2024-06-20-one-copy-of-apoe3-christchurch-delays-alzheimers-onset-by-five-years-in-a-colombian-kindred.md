@@ -8,7 +8,7 @@ description: "Among 1,077 carriers of the PSEN1 E280A mutation in Antioquia, the
 
 A single protective variant in a family that carries a dominant Alzheimer's mutation has been the clearest window into resilience biology. The previously described case was a woman homozygous for the APOE3 Christchurch variant, who remained cognitively intact for decades despite heavy amyloid. One extreme case invites a question that a cohort can answer: does a single copy of the variant shift the age of onset across a whole kindred?
 
-A study published in *The New England Journal of Medicine* on 19 June, led from Universidad de Antioquia with collaborators at Massachusetts General Hospital and Brigham and Women's Hospital, analysed 1,077 carriers of the *PSEN1* E280A mutation in the Antioquia kindred. Twenty-seven of them carried one copy of APOE3 Christchurch, and the comparison is between those 27 and the carriers without the variant.
+A study published in *The New England Journal of Medicine* on 19 June, led from the University of Antioquia with collaborators at Massachusetts General Hospital and Brigham and Women's Hospital, analysed 1,077 carriers of the *PSEN1* E280A mutation in the Antioquia kindred. Twenty-seven of them carried one copy of APOE3 Christchurch, and the comparison is between those 27 and the carriers without the variant.
 
 The median age at the onset of cognitive impairment was 52 years (95 per cent confidence interval 51 to 58) among the heterozygous carriers, against 47 years (47 to 49) in a matched group without the variant. Five years is a large shift for a disease in which families measure onset by the calendar, and it establishes that heterozygosity, not only homozygosity, carries protection.
 

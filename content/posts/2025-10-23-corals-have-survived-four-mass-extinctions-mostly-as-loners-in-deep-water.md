@@ -8,7 +8,7 @@ description: "A time-calibrated phylogeny of hundreds of coral taxa dates the gr
 
 Reefs built by stony corals support more than a quarter of marine species and sustain close to a billion people, and the symbiosis between coral and photosynthetic algae is what makes the shallow reef possible. Whether that symbiosis is the source of the group's durability or a specialisation that narrows its options is a question only the fossil and phylogenetic record can answer.
 
-A time-calibrated molecular phylogeny published in *Nature* on 22 October, from the Universidade de São Paulo with the Smithsonian Institution, adds hundreds of newly sequenced taxa to the existing tree and places divergence dates across the whole of Scleractinia. The analysis is built to ask how the group responded to environmental disruptions that killed most of what lived in shallow seas.
+A time-calibrated molecular phylogeny published in *Nature* on 22 October, from the University of São Paulo with the Smithsonian Institution, adds hundreds of newly sequenced taxa to the existing tree and places divergence dates across the whole of Scleractinia. The analysis is built to ask how the group responded to environmental disruptions that killed most of what lived in shallow seas.
 
 The most recent common ancestor of stony corals dates to about 460 million years ago. The reconstruction describes it as a solitary, heterotrophic, free-living organism, or one that could divide transversely, living in both shallow and deep water. Colonial reef building and photosymbiosis came later, which means the architecture that defines modern reefs is a late innovation in a much older lineage.
 
