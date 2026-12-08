@@ -18,4 +18,4 @@ Drivers have been reached personally by the war. The two who live in Monaco have
 
 Precedent comes from the 2020 season. The pandemic cancelled the Australian round on the morning of the first practice, the championship ran the 17 races in the Europe and the Middle East, and the model of the replacement calendar has been in the regulations since. A cancellation before the event is one the sport has learned to absorb. The replacement rounds are under discussion in the summer.
 
-What the decision shows is the exposure of a global calendar. The races have been placed in the countries that pay and the routes that connect them, and the war has taken the two that sit inside the closure. A championship of 24 rounds is one that the map can shrink in a week.
+What the decision shows is the exposure of a global calendar. The races have been placed in the countries that pay and the routes that connect them, and the war has taken the two that sit inside the closure. A championship of 24 rounds is one that the map can shrink in a week. The promoters in the two countries have asked for the dates in 2027.
