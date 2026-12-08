@@ -14,7 +14,7 @@ Data collection was the point of the distance. The MERTIS instrument, a spectrom
 
 Other instruments were switched on for the pass, including the magnetometers on both spacecraft, the gamma-ray and neutron spectrometer, the X-ray spectrometer, the Mercury dust monitor and the plasma wave instrument. Most of them will not operate at full capability until the two orbiters separate, because the mission's main spacecraft shields the sensors during cruise. The magnetometers, for example, sit on booms that cannot be deployed while the stack is still assembled.
 
-Mercury is the planet the mid-infrared was made for. Its surface reaches about 430 degrees Celsius in daylight and falls below minus 170 at night, and the mineralogy that produces those extremes, chiefly iron-poor silicates and sulphur-bearing compounds, is readable in the thermal infrared. The measurement also calibrates the thermal model that the orbiter will use when it arrives.
+Mercury is the planet the mid-infrared was made for. Its surface reaches about 430 degrees Celsius in daylight and falls below minus 170 at night, and the mineralogy that produces those extremes, chiefly iron-poor silicates and sulfur-bearing compounds, is readable in the thermal infrared. The measurement also calibrates the thermal model that the orbiter will use when it arrives.
 
 The limitation of a single pass is resolution. At 37,626 kilometres, MERTIS saw features of several hundred kilometres, which is enough to characterise regions and not enough to characterise outcrops. The close passes in the approach sequence produced different measurements at finer scale, and the orbital phase will produce better ones still.
 

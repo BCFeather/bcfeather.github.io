@@ -8,7 +8,7 @@ description: "Circulating taurine declined with age in mice, monkeys and people,
 
 Blood carries hundreds of small molecules whose concentrations drift with age, and most of the drift has no known consequence. A screen of those molecules in three species has picked out one whose decline appears to matter. Metabolomics makes such screens cheap enough to run across species, and the difficulty has been separating the molecules that drive ageing from the ones that merely accompany it.
 
-Taurine, a sulphonic acid that the body makes and also takes in from shellfish and energy drinks, fell with age in mice, in monkeys and in people. Supplementing it back to youthful levels extended health span, the period of healthy living, in mice and monkeys, and life span in mice. The paper is in *Science* on 9 June.
+Taurine, a sulfonic acid that the body makes and also takes in from shellfish and energy drinks, fell with age in mice, in monkeys and in people. Supplementing it back to youthful levels extended health span, the period of healthy living, in mice and monkeys, and life span in mice. The paper is in *Science* on 9 June.
 
 The mechanism was measured at several levels. Taurine reduced cellular senescence, protected cells against telomerase deficiency, suppressed mitochondrial dysfunction, reduced DNA damage and attenuated the chronic low-grade inflammation that accompanies old age. Those are not independent readings of one pathway; they overlap, which is what a metabolite acting on mitochondrial and DNA integrity would produce. Mitochondrial dysfunction and DNA damage are upstream of senescence and inflammation, so a single metabolite acting on the first two would produce the rest of the pattern without any additional mechanism.
 

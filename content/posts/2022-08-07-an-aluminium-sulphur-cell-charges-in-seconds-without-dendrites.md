@@ -14,7 +14,7 @@ An elemental chalcogen sits at the positive electrode rather than a low-capacity
 
 Cell-level cost is projected below one sixth of current lithium-ion technology, which is the number that decides whether a chemistry reaches a grid. The elements are abundant and can be sourced ethically, and the cell operates just above the boiling point of water. A battery that is cheap, fire-resistant and recyclable is a rare combination. A cost projection is a model, and a model of a cell is not a model of a factory.
 
-Energy density is the trade, since a molten-salt cell needs a heater and insulation and an aluminium-sulphur couple has a lower voltage than a lithium-ion one. The projection is about cost and rate rather than about weight, and a grid installation cares about the first two. A vehicle cares about the third, which is why the application is stationary storage.
+Energy density is the trade, since a molten-salt cell needs a heater and insulation and an aluminium-sulfur couple has a lower voltage than a lithium-ion one. The projection is about cost and rate rather than about weight, and a grid installation cares about the first two. A vehicle cares about the third, which is why the application is stationary storage.
 
 A cell that runs above 100 degrees must keep its heat in and its moisture out, and a seal that survives thermal cycling for a decade is an engineering problem. Self-discharge at temperature is the parasitic loss that a molten system must control. The chemistry is promising and the packaging is unproven. A cell that runs hot also loses heat, and the loss is a cost that a grid operator counts.
 

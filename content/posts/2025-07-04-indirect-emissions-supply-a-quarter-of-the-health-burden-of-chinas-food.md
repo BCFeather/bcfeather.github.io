@@ -12,7 +12,7 @@ An input-output model of the economy was joined to an air-quality model, so that
 
 Attributable deaths from the indirect side of the food system rose sixfold across those 37 years. They now account for one quarter of all air-pollution mortality tied to food consumption in the country, and the share is rising as processing, packaging and cold distribution take a larger part of what a household spends on what it eats.
 
-The geography explains the trend. A coal boiler serving a cold store, a diesel fleet moving produce overnight, a plant rendering feed into concentrate: each sits inside a city or upwind of one, and each releases sulphur dioxide or nitrogen oxides where the people who breathe the resulting particles live. Ammonia from a field disperses across countryside that is thinly settled by comparison, which is why farm-gate accounting looked reassuring for so long.
+The geography explains the trend. A coal boiler serving a cold store, a diesel fleet moving produce overnight, a plant rendering feed into concentrate: each sits inside a city or upwind of one, and each releases sulfur dioxide or nitrogen oxides where the people who breathe the resulting particles live. Ammonia from a field disperses across countryside that is thinly settled by comparison, which is why farm-gate accounting looked reassuring for so long.
 
 The incidence also falls unevenly. Low-income groups carried 58 per cent more attributable deaths than their own consumption would predict, because the processing and haulage that serve affluent diets are sited near poorer communities that buy little of the output. The exchange is regressive in a way no national average can show, and it runs in the opposite direction to the usual assumption that a rich diet harms mainly the rich.
 

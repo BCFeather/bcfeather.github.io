@@ -12,7 +12,7 @@ Extent is the finding. A river's sediment carries metals for hundreds of kilomet
 
 Remediation is the cost, because floodplain soil cannot be removed cheaply and the legacy of a closed mine outlasts the company that worked it. Data set the limitation, since a global compilation mixes methods and standards and normalization is what makes comparison possible. Human exposure is the measurement missing, because the effect on people using a contaminated river is a separate study.
 
-Environmental science gains a boundary drawn wider, since a mine's footprint exceeds its lease and the assessment is evidence for a permit that matches. Sediment is the archive, because metal settling in mud is stored there and a core gives the history of contamination. Acid drainage amplifies, because an oxidizing sulphide produces acid and acid dissolves more metal than neutral water would.
+Environmental science gains a boundary drawn wider, since a mine's footprint exceeds its lease and the assessment is evidence for a permit that matches. Sediment is the archive, because metal settling in mud is stored there and a core gives the history of contamination. Acid drainage amplifies, because an oxidizing sulfide produces acid and acid dissolves more metal than neutral water would.
 
 Floodplain is the exposure, since a flooding river deposits metal on a field and that field grows a community's food. Closure is the policy issue, because a bond is meant to cover remediation and downstream contamination is a cost it may not meet.
 

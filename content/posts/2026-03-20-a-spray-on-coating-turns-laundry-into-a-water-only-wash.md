@@ -1,14 +1,14 @@
 ---
 slug: "spray-on-coating-turns-laundry-into-a-water-only-wash"
 title: "Spray-on coating turns laundry into a water-only wash"
-date: 2026-03-20T10:00:00+08:00
+date: "2026-03-20T10:00:00+08:00"
 categories: [technology]
-description: "A spray-on coating turns laundry into a water-only wash"
+description: "Five bilayers of two charged polymers, built up on cotton and polyester, let a garment come clean in water alone, so the wash needs no detergent."
 ---
 
 Two polymers sprayed onto fabric in alternating layers produce a coating that lets stains lift in water alone. The work appears in *Communications Chemistry* and reports tests on cotton, polyester and silk. Modern laundry consumes large volumes of water and heats it, while detergent adds a chemical load that reaches rivers.
 
-The team applied poly(diallyldimethylammonium chloride) and poly(vinylsulfonic acid) in alternating cycles to build five bilayers. The result is a surface dense in sulphonate groups, which hold a layer of water molecules and keep stains from adhering to the fibre. The bilayers are thin, and performance rests on sulphonate density, with thickness doing little work.
+The team applied poly(diallyldimethylammonium chloride) and poly(vinylsulfonic acid) in alternating cycles to build five bilayers. The result is a surface dense in sulfonate groups, which hold a layer of water molecules and keep stains from adhering to the fibre. The bilayers are thin, and performance rests on sulfonate density, with thickness doing little work.
 
 Tests covered a range of stains including engine oil and soy sauce. Coated fabrics matched or beat a conventional detergent wash on every combination of material and stain tested, which covered both fresh and set-in marks, and they also outperformed it on antibacterial and antifungal performance. Silk was included because it is the most delicate of the three and the least tolerant of detergents.
 
