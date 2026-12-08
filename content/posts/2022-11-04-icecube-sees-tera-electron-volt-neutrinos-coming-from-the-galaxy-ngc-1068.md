@@ -6,7 +6,7 @@ categories: [science]
 description: "A search over 110 known gamma-ray sources finds a 4.2 sigma excess at NGC 1068, with a neutrino flux far above the gamma-ray limit for that source."
 ---
 
-A supermassive black hole wrapped in dust powers the core of NGC 1068, and the dust hides the region where acceleration happens. Photons struggle to leave that region, which makes it a natural target for a messenger that passes through matter. A dusty core is opaque to the photons that would reveal it, and the opacity is why the source is a candidate for a neutrino telescope. A neutrino crosses the dust that stops the light, and that asymmetry makes the two messengers complementary.
+A supermassive black hole wrapped in dust powers the core of NGC 1068 (M77), and the dust hides the region where acceleration happens. Photons struggle to leave that region, which makes it a natural target for a messenger that passes through matter. A dusty core is opaque to the photons that would reveal it, and the opacity is why the source is a candidate for a neutrino telescope. A neutrino crosses the dust that stops the light, and that asymmetry makes the two messengers complementary.
 
 IceCube records the Cherenkov light a neutrino produces when it interacts in the ice, and the direction of the light gives a direction of arrival good to a few degrees at these energies. Ten years of data between 2011 and 2020 were searched source by source. A direction good to a few degrees suffices to associate a neutrino with a source and fails to resolve the core, and the association is the claim.
 
