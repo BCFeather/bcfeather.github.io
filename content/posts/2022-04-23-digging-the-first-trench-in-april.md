@@ -1,5 +1,5 @@
 ---
-slug: digging-the-first-trench-in-april
+slug: "digging-the-first-trench-in-april"
 title: "Digging the first trench in April"
 date: "2022-04-23T09:20:00+08:00"
 categories: [essay]

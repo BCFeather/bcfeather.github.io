@@ -1,5 +1,5 @@
 ---
-slug: chinas-factories-and-shops-grew-in-january-and-february
+slug: "chinas-factories-and-shops-grew-in-january-and-february"
 title: "China's factories and shops grew in January and February"
 date: "2022-03-15T09:20:00+08:00"
 categories: [economy]

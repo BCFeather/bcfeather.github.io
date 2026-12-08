@@ -1,5 +1,5 @@
 ---
-slug: eurozone-prices-rise-7-5-per-cent-in-march
+slug: "eurozone-prices-rise-7-5-per-cent-in-march"
 title: "Eurozone prices rise 7.5 per cent in March"
 date: "2022-03-31T09:20:00+08:00"
 categories: [economy]

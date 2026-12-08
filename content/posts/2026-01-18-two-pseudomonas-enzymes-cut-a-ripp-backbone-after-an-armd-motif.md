@@ -1,9 +1,9 @@
 ---
-slug: two-pseudomonas-enzymes-cut-a-ripp-backbone-after-an-armd-motif
-title: Two Pseudomonas enzymes cut a RiPP backbone after an ARMD motif
-date: 2026-01-18T14:05:00+08:00
+slug: "two-pseudomonas-enzymes-cut-a-ripp-backbone-after-an-armd-motif"
+title: "Two Pseudomonas enzymes cut a RiPP backbone after an ARMD motif"
+date: "2026-01-18T14:05:00+08:00"
 categories: [science]
-description: Two α-ketoglutarate-dependent HEXXH enzymes hydroxylate consecutive glutamines and cleave the peptide backbone after a C-terminal ARMD motif, *JACS* reports.
+description: "Two α-ketoglutarate-dependent HEXXH enzymes hydroxylate consecutive glutamines and cleave the peptide backbone after a C-terminal ARMD motif, *JACS* reports."
 ---
 
 Ribosomally synthesized and post-translationally modified peptides are built from ordinary amino acids and then reshaped by enzymes encoded beside them. The tailoring is what gives the family its chemical range, and most of it happens on side chains. Cleaving the backbone itself is a rarer transformation, and how an enzyme chooses one position to cut has been unclear. Backbone cleavage makes a linear product from a ribosomal precursor, and it costs the cluster one enzyme instead of a whole synthesis.

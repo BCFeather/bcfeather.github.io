@@ -1,6 +1,6 @@
 ---
-slug: sensory-neurons-borrow-mitochondria-from-glia-through-nanotubes
-title: Sensory neurons borrow mitochondria from glia through nanotubes
+slug: "sensory-neurons-borrow-mitochondria-from-glia-through-nanotubes"
+title: "Sensory neurons borrow mitochondria from glia through nanotubes"
 date: "2026-01-07T11:05:00+08:00"
 categories: [science]
 description: "Satellite glial cells pass mitochondria into dorsal root ganglion neurons through nanotubes built on a myosin motor, and the transfer fails in diabetes, the group reports in *Nature*."

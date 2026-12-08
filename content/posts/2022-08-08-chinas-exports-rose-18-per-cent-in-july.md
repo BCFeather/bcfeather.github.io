@@ -1,5 +1,5 @@
 ---
-slug: chinas-exports-rose-18-per-cent-in-july
+slug: "chinas-exports-rose-18-per-cent-in-july"
 title: "China's exports rose 18 per cent in July"
 date: "2022-08-08T09:20:00+08:00"
 categories: [economy]

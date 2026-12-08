@@ -1,5 +1,5 @@
 ---
-slug: american-retail-sales-fell-0-6-per-cent-in-november
+slug: "american-retail-sales-fell-0-6-per-cent-in-november"
 title: "American retail sales fell 0.6 per cent in November"
 date: "2022-12-15T09:20:00+08:00"
 categories: [economy]

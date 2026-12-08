@@ -1,9 +1,9 @@
 ---
-slug: a-36-ring-silicate-zeolite-keeps-2-6-nanometre-pores-open-at-1-173-kelvin
-title: A 36-ring silicate zeolite keeps 2.6-nanometre pores open at 1,173 kelvin
-date: 2026-02-19T14:50:00+08:00
+slug: "a-36-ring-silicate-zeolite-keeps-2-6-nanometre-pores-open-at-1-173-kelvin"
+title: "A 36-ring silicate zeolite keeps 2.6-nanometre pores open at 1,173 kelvin"
+date: "2026-02-19T14:50:00+08:00"
 categories: [science]
-description: The silicate zeolite NJU120-6 has 36-ring windows, 25.7 by 19.1 angstrom free diameter, a framework density of 9.39 silicon atoms per cubic nanometre and stability to 1,173 kelvin, *Science* reports.
+description: "The silicate zeolite NJU120-6 has 36-ring windows, 25.7 by 19.1 angstrom free diameter, a framework density of 9.39 silicon atoms per cubic nanometre and stability to 1,173 kelvin, *Science* reports."
 ---
 
 Zeolites are molecular sieves, and their usefulness depends on the size of the aperture a molecule must pass through. Most stable zeolites are microporous, which excludes bulky substrates and limits them to small molecules. The few extra-large-pore materials that reach the mesoporous range tend to have elongated, non-circular openings. A zeolite with a 36-ring window is at the limit of what a crystalline framework can hold open, and the window is the achievement.

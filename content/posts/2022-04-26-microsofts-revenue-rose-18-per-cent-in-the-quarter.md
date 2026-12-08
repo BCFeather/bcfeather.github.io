@@ -1,5 +1,5 @@
 ---
-slug: microsofts-revenue-rose-18-per-cent-in-the-quarter
+slug: "microsofts-revenue-rose-18-per-cent-in-the-quarter"
 title: "Microsoft's revenue rose 18 per cent in the quarter"
 date: "2022-04-26T09:20:00+08:00"
 categories: [technology]

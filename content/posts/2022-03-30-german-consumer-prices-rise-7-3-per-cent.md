@@ -1,5 +1,5 @@
 ---
-slug: german-consumer-prices-rise-7-3-per-cent
+slug: "german-consumer-prices-rise-7-3-per-cent"
 title: "German consumer prices rise 7.3 per cent"
 date: "2022-03-30T09:20:00+08:00"
 categories: [economy]

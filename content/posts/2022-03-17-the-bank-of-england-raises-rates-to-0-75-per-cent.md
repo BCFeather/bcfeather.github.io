@@ -1,5 +1,5 @@
 ---
-slug: the-bank-of-england-raises-rates-to-0-75-per-cent
+slug: "the-bank-of-england-raises-rates-to-0-75-per-cent"
 title: "Bank of England raises rates to 0.75 per cent"
 date: "2022-03-17T09:20:00+08:00"
 categories: [economy]

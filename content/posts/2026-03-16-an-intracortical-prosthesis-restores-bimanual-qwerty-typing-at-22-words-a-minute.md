@@ -1,9 +1,9 @@
 ---
-slug: an-intracortical-prosthesis-restores-bimanual-qwerty-typing-at-22-words-a-minute
-title: An intracortical prosthesis restores bimanual QWERTY typing at 22 words a minute
-date: 2026-03-16T14:50:00+08:00
+slug: "an-intracortical-prosthesis-restores-bimanual-qwerty-typing-at-22-words-a-minute"
+title: "An intracortical prosthesis restores bimanual QWERTY typing at 22 words a minute"
+date: "2026-03-16T14:50:00+08:00"
 categories: [science]
-description: An intracortical brain-computer interface decodes attempted finger movements into bimanual QWERTY typing, reaching 110 characters a minute, or 22 words a minute, in two participants with tetraplegia after calibration on as few as 30 sentences, *Nature Neuroscience* reports.
+description: "An intracortical brain-computer interface decodes attempted finger movements into bimanual QWERTY typing, reaching 110 characters a minute, or 22 words a minute, in two participants with tetraplegia after calibration on as few as 30 sentences, *Nature Neuroscience* reports."
 ---
 
 Communication is the function most patients rank highest after paralysis, and typing is the interface most people already know. Decoding keystrokes from cortex has been demonstrated, and the rates have stayed below what a familiar keyboard allows. Bimanual typing adds a second hand and a second stream of intended movements. Ranking communication first is what patients report, and it is why typing has been the target for decades. Cursor-based spellers are slow and tiring, and a keyboard is faster because the plan is already learned.

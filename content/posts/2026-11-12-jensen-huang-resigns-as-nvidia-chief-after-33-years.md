@@ -1,5 +1,5 @@
 ---
-slug: jensen-huang-resigns-as-nvidia-chief-after-33-years
+slug: "jensen-huang-resigns-as-nvidia-chief-after-33-years"
 title: "Jensen Huang resigns as NVIDIA chief after 33 years"
 date: "2026-11-12T22:20:00+08:00"
 categories: [business]

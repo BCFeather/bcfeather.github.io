@@ -1,9 +1,9 @@
 ---
-slug: confined-e-coli-spin-symmetric-discs-by-the-torque-dipole-that-force-dipole-models-ignore
-title: Confined E. coli spin symmetric discs by the torque dipole that force-dipole models ignore
-date: 2026-03-27T16:40:00+08:00
+slug: "confined-e-coli-spin-symmetric-discs-by-the-torque-dipole-that-force-dipole-models-ignore"
+title: "Confined E. coli spin symmetric discs by the torque dipole that force-dipole models ignore"
+date: "2026-03-27T16:40:00+08:00"
 categories: [science]
-description: Swimming E. coli confined near a symmetric disc drive its persistent rotation, an effect that the standard pusher and puller description of bacteria cannot capture because it omits the hydrodynamic torque dipole, *Nature Physics* reports.
+description: "Swimming E. coli confined near a symmetric disc drive its persistent rotation, an effect that the standard pusher and puller description of bacteria cannot capture because it omits the hydrodynamic torque dipole, *Nature Physics* reports."
 ---
 
 Active matter treats a swimming bacterium as a force dipole, a pusher or a puller, and that description has predicted superfluid behaviour and turbulent flows in active nematics. The model keeps the translational motion and discards the rotation of the body. Bacteria with rotary motor-driven flagella, such as E. coli, also exert a torque on the fluid. Whether that missing term matters for objects the bacteria encounter is the question. A force dipole has two equal and opposite forces and no net torque, so it cannot explain why an object with rotational symmetry turns.

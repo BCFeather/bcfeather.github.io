@@ -3,7 +3,7 @@ slug: "the-red-line-takaichi-crossed-a-year-of-fallout-from-her-taiwan-remarks"
 title: "The red line Takaichi crossed: a year of fallout from her Taiwan remarks"
 date: "2026-10-29T09:47:00+08:00"
 categories: [news]
-description: In November 2025 the Japanese prime minister tied a possible Taiwan contingency to Japan's 'survival-threatening situation' trigger and floated military intervention in the strait. A year on, the damage to Sino-Japanese relations is still accumulating.
+description: "In November 2025 the Japanese prime minister tied a possible Taiwan contingency to Japan's 'survival-threatening situation' trigger and floated military intervention in the strait. A year on, the damage to Sino-Japanese relations is still accumulating."
 ---
 
 In the autumn of 2025, barely a month into her premiership, Japan's new prime minister stood before the Diet and answered a question about Taiwan by invoking the one phrase in Japan's security legislation that no prior incumbent had attached to the strait: the 'survival-threatening situation' that the law treats as a trigger for the use of armed force. A conflict in the Taiwan Strait, Takaichi Sanae suggested, might constitute such a situation for Japan. The remark was never merely a remark; it has shaped a year of Sino-Japanese relations, and almost none of it for the better.

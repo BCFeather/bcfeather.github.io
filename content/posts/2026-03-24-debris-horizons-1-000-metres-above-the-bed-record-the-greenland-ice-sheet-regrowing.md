@@ -1,9 +1,9 @@
 ---
-slug: debris-horizons-1-000-metres-above-the-bed-record-the-greenland-ice-sheet-regrowing
-title: Debris horizons 1,000 metres above the bed record the Greenland Ice Sheet regrowing
-date: 2026-03-24T11:35:00+08:00
+slug: "debris-horizons-1-000-metres-above-the-bed-record-the-greenland-ice-sheet-regrowing"
+title: "Debris horizons 1,000 metres above the bed record the Greenland Ice Sheet regrowing"
+date: "2026-03-24T11:35:00+08:00"
 categories: [science]
-description: Radar swath imaging of northern Greenland shows diffuse backscattering from subglacial debris horizons lifted more than 1,000 metres above the bed, structures that record the ice sheet regrowing after the last interglacial, *Nature Geoscience* reports.
+description: "Radar swath imaging of northern Greenland shows diffuse backscattering from subglacial debris horizons lifted more than 1,000 metres above the bed, structures that record the ice sheet regrowing after the last interglacial, *Nature Geoscience* reports."
 ---
 
 Ice sheets are not uniform slabs, and the structures inside them record how they grew and shrank. Radio echo sounding has mapped intensely deformed layers deep in the northern Greenland Ice Sheet for decades. Their geometry is well described and their physical composition is not, which leaves models without a way to represent them. Scattering holds the missing information, since a layer's radar return depends on what it contains. A layer that scatters diffusely returns energy from many facets rather than from a single interface, which is why the texture matters as much as the geometry. Models that treat the interior as clean ice have no term for an internal boundary that changes the stress field.

@@ -1,5 +1,5 @@
 ---
-slug: the-ecb-ends-its-bond-buying-and-holds-rates
+slug: "the-ecb-ends-its-bond-buying-and-holds-rates"
 title: "ECB ends its bond buying and holds rates"
 date: "2022-04-14T09:20:00+08:00"
 categories: [economy]

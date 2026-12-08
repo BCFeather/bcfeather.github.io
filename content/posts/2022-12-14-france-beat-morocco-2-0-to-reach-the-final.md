@@ -1,5 +1,5 @@
 ---
-slug: france-beat-morocco-2-0-to-reach-the-final
+slug: "france-beat-morocco-2-0-to-reach-the-final"
 title: "France beat Morocco 2-0 to reach the final"
 date: "2022-12-14T09:20:00+08:00"
 categories: [sport]

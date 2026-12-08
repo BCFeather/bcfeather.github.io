@@ -1,5 +1,5 @@
 ---
-slug: a-phylogeny-of-2300-butterflies-places-their-origin-in-the-americas
+slug: "a-phylogeny-of-2300-butterflies-places-their-origin-in-the-americas"
 title: "A phylogeny of 2300 butterflies places their origin in the Americas"
 date: "2023-05-15T09:40:00+08:00"
 categories: [science]

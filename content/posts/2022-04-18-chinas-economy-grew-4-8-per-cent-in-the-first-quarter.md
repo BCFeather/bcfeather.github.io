@@ -1,5 +1,5 @@
 ---
-slug: chinas-economy-grew-4-8-per-cent-in-the-first-quarter
+slug: "chinas-economy-grew-4-8-per-cent-in-the-first-quarter"
 title: "China's economy grew 4.8 per cent in the first quarter"
 date: "2022-04-18T09:20:00+08:00"
 categories: [economy]

@@ -1,9 +1,9 @@
 ---
-slug: monolayer-nickel-thiophosphate-crosses-from-a-vortex-state-to-a-pinned-six-state-clock
-title: Monolayer nickel thiophosphate crosses from a vortex state to a pinned six-state clock
-date: 2026-02-23T15:35:00+08:00
+slug: "monolayer-nickel-thiophosphate-crosses-from-a-vortex-state-to-a-pinned-six-state-clock"
+title: "Monolayer nickel thiophosphate crosses from a vortex state to a pinned six-state clock"
+date: "2026-02-23T15:35:00+08:00"
 categories: [science]
-description: Nonlinear optical micropolarimetry on nickel thiophosphate shows the magnetic response switching from three-dimensional behaviour to a two-dimensional vortex state that pins into long-range clock order on further cooling, *Nature Materials* reports.
+description: "Nonlinear optical micropolarimetry on nickel thiophosphate shows the magnetic response switching from three-dimensional behaviour to a two-dimensional vortex state that pins into long-range clock order on further cooling, *Nature Materials* reports."
 ---
 
 The two-dimensional XY model is the textbook case of a phase transition without symmetry breaking: vortices bind in pairs and the order decays algebraically. Adding a six-fold anisotropy turns that state unstable, and the system should settle into one of six directions at low temperature. Testing the sequence requires a material that is genuinely two-dimensional and magnetically anisotropic. Six easy directions come from the crystal field, and the number six is what makes the clock model different from the XY model. Whether a two-dimensional magnet follows that sequence depends on anisotropy, and anisotropy is a property of the crystal rather than of the model.

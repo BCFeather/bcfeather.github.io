@@ -1,9 +1,9 @@
 ---
-slug: ferroptosis-releases-gpx4-which-binds-zp3-on-dendritic-cells-and-blunts-t-cell-priming
-title: Ferroptosis releases GPX4, which binds ZP3 on dendritic cells and blunts T cell priming
-date: 2026-01-05T11:50:00+08:00
+slug: "ferroptosis-releases-gpx4-which-binds-zp3-on-dendritic-cells-and-blunts-t-cell-priming"
+title: "Ferroptosis releases GPX4, which binds ZP3 on dendritic cells and blunts T cell priming"
+date: "2026-01-05T11:50:00+08:00"
 categories: [science]
-description: Cancer cells dying by ferroptosis release the enzyme GPX4, which binds ZP3 on dendritic cells and switches off their metabolism, *Cell* reports.
+description: "Cancer cells dying by ferroptosis release the enzyme GPX4, which binds ZP3 on dendritic cells and switches off their metabolism, *Cell* reports."
 ---
 
 Cell death is not one event with one immunological meaning. Apoptosis is largely silent, and the field has assumed that ferroptosis, a lipid-peroxidation death, is loud. If that assumption were wrong, then therapies designed to kill tumour cells by ferroptosis would be removing their own adjuvant. A death that releases an enzyme which then quiets the immune response is a design problem for any therapy that relies on that death.

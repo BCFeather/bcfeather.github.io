@@ -1,5 +1,5 @@
 ---
-slug: american-services-grow-at-58-3-in-march
+slug: "american-services-grow-at-58-3-in-march"
 title: "American services grow at 58.3 in March"
 date: "2022-04-05T09:20:00+08:00"
 categories: [economy]

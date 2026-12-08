@@ -1,9 +1,9 @@
 ---
-slug: rfdiffusion-builds-picomolar-binders-against-flat-beta-strand-edges
-title: RFdiffusion builds picomolar binders against flat beta-strand edges
-date: 2026-01-10T09:40:00+08:00
+slug: "rfdiffusion-builds-picomolar-binders-against-flat-beta-strand-edges"
+title: "RFdiffusion builds picomolar binders against flat beta-strand edges"
+date: "2026-01-10T09:40:00+08:00"
 categories: [science]
-description: Conditioning RFdiffusion on beta-strand pairing yields picomolar to nanomolar binders against seven cell-surface targets, with a co-crystal structure matching the design model, *Nature Communications* reports.
+description: "Conditioning RFdiffusion on beta-strand pairing yields picomolar to nanomolar binders against seven cell-surface targets, with a co-crystal structure matching the design model, *Nature Communications* reports."
 ---
 
 Computational binder design has become good at targets with a pocket, where a hydrophobic surface can be matched by a complementary one. Many of the interesting sites on a cell surface are flat, polar and exposed, and a flat polar surface offers little to grab. Beta strands are the extreme case, since their edge presents hydrogen-bond donors and acceptors in a line and nothing to bury. A pocket can be filled, and a flat face has to be extended, which is a different geometric problem. Mini-binders are small enough to reach a dense tumour and cheap enough to make, which is the format these designs fit.

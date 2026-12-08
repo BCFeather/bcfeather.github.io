@@ -1,10 +1,10 @@
 ---
 slug: "september-closes-with-a-storm-on-the-coast"
-aliases: ["/posts/september-keeps-its-own-ledger/"]
 title: "September closes with a storm on the coast and a warm spell in the north"
 date: "2025-09-30T20:10:00+08:00"
 categories: [essay]
 description: "The month closes with a storm on the coast, a warm spell in the north, and a term that has stopped being new. September is the month that measures itself in what was finished rather than what was started."
+aliases: ["/posts/september-keeps-its-own-ledger/"]
 ---
 
 Rain on the coast and a warm spell inland close the month, with the typhoon season still running and the heating season not yet begun. September is the month that measures itself in completions. The harvest is in across most of the north, the school term has stopped being new, and the shops have moved from mooncakes to the next festival's stock without a pause.

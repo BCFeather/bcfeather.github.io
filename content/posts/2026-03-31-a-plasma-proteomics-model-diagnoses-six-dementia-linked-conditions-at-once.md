@@ -1,9 +1,9 @@
 ---
-slug: a-plasma-proteomics-model-diagnoses-six-dementia-linked-conditions-at-once
-title: A plasma proteomics model diagnoses six dementia-linked conditions at once
-date: 2026-03-31T16:30:00+08:00
+slug: "a-plasma-proteomics-model-diagnoses-six-dementia-linked-conditions-at-once"
+title: "A plasma proteomics model diagnoses six dementia-linked conditions at once"
+date: "2026-03-31T16:30:00+08:00"
 categories: [science]
-description: A deep joint-learning model trained on plasma proteomics from 17,187 people returns simultaneous probabilities for six conditions associated with dementia, with cross-validated balanced accuracy of 70 to 95 per cent, *Nature Medicine* reports.
+description: "A deep joint-learning model trained on plasma proteomics from 17,187 people returns simultaneous probabilities for six conditions associated with dementia, with cross-validated balanced accuracy of 70 to 95 per cent, *Nature Medicine* reports."
 ---
 
 Dementia is rarely one pathology, and a patient often carries a mixture of vascular, amyloid, tau and other changes. A diagnosis that names a single cause therefore misses part of the picture, and clinical management suffers for it. Sensitive and scalable biomarkers exist for a few neuropathologies and not for most. Plasma is the sample that a scalable test would use. A mixture of pathologies is the normal case, and a single-cause test is the wrong instrument for it. A test that names one condition hides the others, which is the diagnostic failure the model is built to avoid.

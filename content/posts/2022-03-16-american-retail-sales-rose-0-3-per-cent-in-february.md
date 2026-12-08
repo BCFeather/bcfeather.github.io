@@ -1,5 +1,5 @@
 ---
-slug: american-retail-sales-rose-0-3-per-cent-in-february
+slug: "american-retail-sales-rose-0-3-per-cent-in-february"
 title: "American retail sales rose 0.3 per cent in February"
 date: "2022-03-16T09:20:00+08:00"
 categories: [economy]

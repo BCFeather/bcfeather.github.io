@@ -3,7 +3,7 @@ slug: "a-first-in-140-years-takaichi-sanae-becomes-japans-prime-minister"
 title: "Takaichi Sanae becomes Japan's first female prime minister in 140 years"
 date: "2025-10-22T09:15:00+08:00"
 categories: [news]
-description: On 21 October 2025 Takaichi Sanae was elected Japan's 104th prime minister, the first woman to hold the office in the country's 140-year cabinet system. What her victory means, and what it does not.
+description: "On 21 October 2025 Takaichi Sanae was elected Japan's 104th prime minister, the first woman to hold the office in the country's 140-year cabinet system. What her victory means, and what it does not."
 ---
 
 Japan has a female prime minister for the first time. On 21 October, Takaichi Sanae, the leader of the Liberal Democratic Party, was chosen by both houses of the Diet and became the country's 104th prime minister, the first woman to hold the office in the 140 years since the cabinet system was established. In the lower house she won in the first round with 237 of 465 valid votes; in the upper house she fell one vote short of a majority and prevailed in a second round. A few hours later her cabinet was sworn in at the imperial palace.

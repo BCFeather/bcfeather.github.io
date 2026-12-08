@@ -1,5 +1,5 @@
 ---
-slug: the-eurozones-economy-grew-0-2-per-cent-in-the-first-quarter
+slug: "the-eurozones-economy-grew-0-2-per-cent-in-the-first-quarter"
 title: "Eurozone economy grew 0.2 per cent in the first quarter"
 date: "2022-04-29T09:20:00+08:00"
 categories: [economy]

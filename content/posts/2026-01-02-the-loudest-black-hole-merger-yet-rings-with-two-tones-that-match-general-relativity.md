@@ -1,9 +1,9 @@
 ---
-slug: the-loudest-black-hole-merger-yet-rings-with-two-tones-that-match-general-relativity
-title: The loudest black hole merger yet rings with two tones that match general relativity
-date: 2026-01-02T09:25:00+08:00
+slug: "the-loudest-black-hole-merger-yet-rings-with-two-tones-that-match-general-relativity"
+title: "The loudest black hole merger yet rings with two tones that match general relativity"
+date: "2026-01-02T09:25:00+08:00"
 categories: [science]
-description: The postmerger signal of GW250114 requires at least two quasinormal modes, and their pattern matches the Kerr prediction to tens of per cent, *Physical Review Letters* reports.
+description: "The postmerger signal of GW250114 requires at least two quasinormal modes, and their pattern matches the Kerr prediction to tens of per cent, *Physical Review Letters* reports."
 ---
 
 A black hole formed in a merger rings like a struck bell, and general relativity fixes every tone of that ring from two numbers alone, the mass and the spin. Measuring more than one tone and checking that the pattern matches the prediction is the cleanest test of the theory in the strong-field regime. The test has been limited by signal strength, because the ringdown is brief and the overtones decay within a few cycles. GW250114, the loudest merger detected so far, gives the first comfortable opportunity to run it.

@@ -1,5 +1,5 @@
 ---
-slug: cgas-has-thousands-of-relatives-and-they-synthesise-different-signals
+slug: "cgas-has-thousands-of-relatives-and-they-synthesise-different-signals"
 title: "cGAS has thousands of relatives and they synthesise different signals"
 date: "2023-06-27T10:15:00+08:00"
 categories: [science]

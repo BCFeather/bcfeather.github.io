@@ -1,9 +1,9 @@
 ---
-slug: protein-condensates-hold-ph-gradients-without-a-membrane-or-a-pump
-title: Protein condensates hold pH gradients without a membrane or a pump
-date: 2026-01-29T14:20:00+08:00
+slug: "protein-condensates-hold-ph-gradients-without-a-membrane-or-a-pump"
+title: "Protein condensates hold pH gradients without a membrane or a pump"
+date: "2026-01-29T14:20:00+08:00"
 categories: [science]
-description: Protein condensates sustain alkaline and acidic pH gradients at equilibrium through charge neutralization, with the shift set by composition, *Nature Chemistry* reports.
+description: "Protein condensates sustain alkaline and acidic pH gradients at equilibrium through charge neutralization, with the shift set by composition, *Nature Chemistry* reports."
 ---
 
 Cells maintain electrochemical gradients across membranes with pumps that consume energy, and that arrangement is the textbook picture of how a pH difference is made. Biomolecular condensates have no membrane and no pump, and they have been treated as well-mixed droplets in which a gradient could not survive. Whether a condensed phase can hold a pH difference on its own is a question about the physics of the dense phase. A membrane-free organelle that holds its own pH would give a cell a way to tune reactions locally without building a transporter.

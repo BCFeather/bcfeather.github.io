@@ -1,9 +1,9 @@
 ---
-slug: engineered-iduronate-2-sulfatase-crosses-into-the-brain-and-cuts-heparan-sulfate-by-91-in-mps-ii
-title: Engineered iduronate-2-sulfatase crosses into the brain and cuts heparan sulfate by 91% in MPS II
-date: 2026-01-08T10:05:00+08:00
+slug: "engineered-iduronate-2-sulfatase-crosses-into-the-brain-and-cuts-heparan-sulfate-by-91-in-mps-ii"
+title: "Engineered iduronate-2-sulfatase crosses into the brain and cuts heparan sulfate by 91% in MPS II"
+date: "2026-01-08T10:05:00+08:00"
 categories: [science]
-description: Weekly intravenous tividenofusp alfa reduced cerebrospinal fluid heparan sulfate by 91% in boys with MPS II and stabilized adaptive behaviour, *NEJM* reports.
+description: "Weekly intravenous tividenofusp alfa reduced cerebrospinal fluid heparan sulfate by 91% in boys with MPS II and stabilized adaptive behaviour, *NEJM* reports."
 ---
 
 Mucopolysaccharidosis type II is caused by a missing iduronate-2-sulfatase, and the heparan sulfate that accumulates damages joints, heart valves and, in the severe form, the brain. Enzyme replacement given intravenously corrects the peripheral disease and leaves the central nervous system untreated, because the enzyme cannot cross the blood-brain barrier. Families have therefore faced a choice between treating the body and watching the child decline. The blood-brain barrier is a layer with tight junctions, and an enzyme of this size does not cross it on its own.

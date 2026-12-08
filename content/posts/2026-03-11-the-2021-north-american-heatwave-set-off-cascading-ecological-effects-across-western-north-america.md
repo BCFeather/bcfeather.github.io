@@ -1,9 +1,9 @@
 ---
-slug: the-2021-north-american-heatwave-set-off-cascading-ecological-effects-across-western-north-america
-title: The 2021 North American heatwave set off cascading ecological effects across western North America
-date: 2026-03-11T16:25:00+08:00
+slug: "the-2021-north-american-heatwave-set-off-cascading-ecological-effects-across-western-north-america"
+title: "The 2021 North American heatwave set off cascading ecological effects across western North America"
+date: "2026-03-11T16:25:00+08:00"
 categories: [science]
-description: Meteorological, ecological, hydrological and wildfire data combined with process-based modelling quantify the 2021 western North American heatwave and trace its cascading consequences across the region, *Nature Ecology and Evolution* reports.
+description: "Meteorological, ecological, hydrological and wildfire data combined with process-based modelling quantify the 2021 western North American heatwave and trace its cascading consequences across the region, *Nature Ecology and Evolution* reports."
 ---
 
 Extreme events are increasing in frequency, and their ecological effects are less understood than those of gradual warming. An unpredictable, short-lived event is hard to study, because the measurement must be in place before it happens. The 2021 heatwave in western North America was among the most extreme on record. A short event is hard to catch, which is why synthesis rather than a field campaign is the method. Being among the most extreme on record makes the event a test case for what extremes do. Gradual warming and a short extreme are different perturbations, and the second is harder to study.

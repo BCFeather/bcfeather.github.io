@@ -1,5 +1,5 @@
 ---
-slug: boeing-posts-a-loss-as-787-deliveries-stall
+slug: "boeing-posts-a-loss-as-787-deliveries-stall"
 title: "Boeing posts a loss as 787 deliveries stall"
 date: "2022-04-27T09:20:00+08:00"
 categories: [business]

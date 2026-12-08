@@ -1,9 +1,9 @@
 ---
-slug: congo-basin-lakes-vent-peat-carbon-that-is-2-170-to-3-515-years-old
-title: Congo Basin lakes vent peat carbon that is 2,170 to 3,515 years old
-date: 2026-02-23T14:05:00+08:00
+slug: "congo-basin-lakes-vent-peat-carbon-that-is-2-170-to-3-515-years-old"
+title: "Congo Basin lakes vent peat carbon that is 2,170 to 3,515 years old"
+date: "2026-02-23T14:05:00+08:00"
 categories: [science]
-description: Dissolved inorganic carbon in Lakes Mai Ndombe and Tumba is 2,170 to 3,515 radiocarbon years old, and 39 to 40 per cent of it comes from surrounding peatlands, *Nature Geoscience* reports.
+description: "Dissolved inorganic carbon in Lakes Mai Ndombe and Tumba is 2,170 to 3,515 radiocarbon years old, and 39 to 40 per cent of it comes from surrounding peatlands, *Nature Geoscience* reports."
 ---
 
 Tropical peatlands hold a large stock of carbon in waterlogged, slowly decomposing plant material. Whether that stock is stable or leaking is a question for the global carbon budget, and lakes are where the leakage becomes visible as carbon dioxide. Old carbon in lake water is evidence that the peat, rather than the modern landscape, is the source. A radiocarbon age is a clock that starts when carbon leaves the atmosphere, so an old age means an old source. Peat is carbon that has not decayed, and its age measures how long the waterlogging has held. Old carbon also carries an isotope signature that modern carbon cannot mimic.

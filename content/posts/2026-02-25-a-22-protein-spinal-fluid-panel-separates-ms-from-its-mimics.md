@@ -1,9 +1,9 @@
 ---
-slug: a-22-protein-spinal-fluid-panel-separates-ms-from-its-mimics
-title: A 22-protein spinal fluid panel separates MS from its mimics
-date: 2026-02-25T18:05:00+08:00
+slug: "a-22-protein-spinal-fluid-panel-separates-ms-from-its-mimics"
+title: "A 22-protein spinal fluid panel separates MS from its mimics"
+date: "2026-02-25T18:05:00+08:00"
 categories: [science]
-description: Proteomics of about 1,500 proteins per cerebrospinal fluid sample across 5,000 people yields a 22-protein panel that distinguishes multiple sclerosis from related inflammatory diseases, *Cell* reports.
+description: "Proteomics of about 1,500 proteins per cerebrospinal fluid sample across 5,000 people yields a 22-protein panel that distinguishes multiple sclerosis from related inflammatory diseases, *Cell* reports."
 ---
 
 Cerebrospinal fluid is the fluid that bathes the brain, and it carries proteins released by inflammation, by barrier leakage and by tissue damage. Diagnosing neurological disease from it has relied on a small number of markers, and most of them are not specific. Proteomics promised more and was limited by throughput, since each sample required a long measurement. A lumbar puncture is invasive, and a panel that answers a question a blood test cannot is worth the procedure.

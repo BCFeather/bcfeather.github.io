@@ -1,9 +1,9 @@
 ---
-slug: a-45-nucleotide-ribozyme-copies-itself-and-its-complement-in-ice
-title: A 45-nucleotide ribozyme copies itself and its complement in ice
-date: 2026-02-12T11:25:00+08:00
+slug: "a-45-nucleotide-ribozyme-copies-itself-and-its-complement-in-ice"
+title: "A 45-nucleotide ribozyme copies itself and its complement in ice"
+date: "2026-02-12T11:25:00+08:00"
 categories: [science]
-description: QT45, a 45-nucleotide polymerase ribozyme found in random sequence pools, synthesizes its complement at 94.1% fidelity and a copy of itself in eutectic ice, *Science* reports.
+description: "QT45, a 45-nucleotide polymerase ribozyme found in random sequence pools, synthesizes its complement at 94.1% fidelity and a copy of itself in eutectic ice, *Science* reports."
 ---
 
 Self-replication is the step that turns a chemical system into a Darwinian one, and RNA is the molecule most often proposed to have taken it. Polymerase ribozymes can copy RNA, but the ones that work are hundreds of nucleotides long and structurally intricate. A molecule that size is unlikely to assemble itself from a random pool, which is the paradox at the centre of the RNA world. A 45-nucleotide molecule is within reach of chemical synthesis, which removes the need for a long template to have existed first. A polymerase small enough to arise by chance changes the odds of the whole scenario.

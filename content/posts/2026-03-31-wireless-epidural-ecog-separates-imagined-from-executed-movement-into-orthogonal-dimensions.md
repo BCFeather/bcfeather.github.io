@@ -1,9 +1,9 @@
 ---
-slug: wireless-epidural-ecog-separates-imagined-from-executed-movement-into-orthogonal-dimensions
-title: Wireless epidural ECoG separates imagined from executed movement into orthogonal dimensions
-date: 2026-03-31T10:40:00+08:00
+slug: "wireless-epidural-ecog-separates-imagined-from-executed-movement-into-orthogonal-dimensions"
+title: "Wireless epidural ECoG separates imagined from executed movement into orthogonal dimensions"
+date: "2026-03-31T10:40:00+08:00"
 categories: [science]
-description: Neural signals from a tetraplegic participant with a wireless epidural electrocorticography implant show that executed and imagined movements occupy partially overlapping subspaces, and orthogonal condition-specific dimensions decode both even when they occur together, *Nature Communications* reports.
+description: "Neural signals from a tetraplegic participant with a wireless epidural electrocorticography implant show that executed and imagined movements occupy partially overlapping subspaces, and orthogonal condition-specific dimensions decode both even when they occur together, *Nature Communications* reports."
 ---
 
 The brain runs several motor programmes at once, and a brain-machine interface must read one without mistaking it for another. Performance degrades when a user performs a concurrent task or keeps moving while issuing a command. Latent representations are the proposed solution, since a decoder can work in a subspace rather than in the raw signal. A decoder that reads raw signal cannot separate two programmes that overlap in the same cells. Epidural placement is less invasive than intracortical arrays, and it trades resolution for safety.

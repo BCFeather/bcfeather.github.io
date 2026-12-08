@@ -1,9 +1,9 @@
 ---
-slug: an-afterglow-probe-stays-lit-for-40-days-and-marks-a-liver-tumour-that-lost-its-biomarker
-title: An afterglow probe stays lit for 40 days and marks a liver tumour that lost its biomarker
-date: 2026-02-19T17:10:00+08:00
+slug: "an-afterglow-probe-stays-lit-for-40-days-and-marks-a-liver-tumour-that-lost-its-biomarker"
+title: "An afterglow probe stays lit for 40 days and marks a liver tumour that lost its biomarker"
+date: "2026-02-19T17:10:00+08:00"
 categories: [science]
-description: A probe that recycles photoenergy sustains afterglow for more than 40 days and images a downregulated liver tumour biomarker for 8 hours after a single induction, *Nature Materials* reports.
+description: "A probe that recycles photoenergy sustains afterglow for more than 40 days and images a downregulated liver tumour biomarker for 8 hours after a single induction, *Nature Materials* reports."
 ---
 
 Afterglow imaging uses a material that stores excitation and emits it slowly, which removes the autofluorescence that limits fluorescence imaging. Existing afterglow agents fade within hours, so longitudinal studies require repeated induction at the animal. A probe that stays lit for weeks would behave more like a radioisotope. Radioisotopes work because their decay is slow and steady, and a long afterglow imitates that stability. A probe that fades in hours forces the experiment to be planned around the light source, and a probe that lasts weeks does not.

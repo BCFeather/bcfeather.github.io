@@ -1,5 +1,5 @@
 ---
-slug: american-existing-home-sales-fell-2-7-per-cent-in-march
+slug: "american-existing-home-sales-fell-2-7-per-cent-in-march"
 title: "American existing home sales fell 2.7 per cent in March"
 date: "2022-04-20T09:20:00+08:00"
 categories: [economy]

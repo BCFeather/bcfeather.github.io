@@ -1,9 +1,9 @@
 ---
-slug: a-discrete-time-crystal-in-diamond-senses-magnetic-fields-from-0-5-to-50-kilohertz
-title: A discrete time crystal in diamond senses magnetic fields from 0.5 to 50 kilohertz
-date: 2026-02-23T14:15:00+08:00
+slug: "a-discrete-time-crystal-in-diamond-senses-magnetic-fields-from-0-5-to-50-kilohertz"
+title: "A discrete time crystal in diamond senses magnetic fields from 0.5 to 50 kilohertz"
+date: "2026-02-23T14:15:00+08:00"
 categories: [science]
-description: Prethermal discrete time-crystalline order in dipolar-coupled carbon-13 nuclear spins in diamond gives a resonant magnetic-field sensor whose linewidth is set by the time crystal lifetime, *Nature Physics* reports.
+description: "Prethermal discrete time-crystalline order in dipolar-coupled carbon-13 nuclear spins in diamond gives a resonant magnetic-field sensor whose linewidth is set by the time crystal lifetime, *Nature Physics* reports."
 ---
 
 A time crystal is a driven system that responds at a fraction of the drive frequency, and its order persists because many-body interactions stabilize it. Prethermal versions survive for a finite but long time, and their robustness to perturbations is what makes them interesting. Robustness is also what makes them useful as sensors, since a sensor needs a stable reference. Sensing with an ordered state uses the order itself as the reference, which is why perturbations show up as a change in lifetime.

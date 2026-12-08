@@ -1,5 +1,5 @@
 ---
-slug: manchester-city-beats-real-madrid-4-3
+slug: "manchester-city-beats-real-madrid-4-3"
 title: "Manchester City beats Real Madrid 4-3"
 date: "2022-04-27T09:20:00+08:00"
 categories: [sport]

@@ -1,5 +1,5 @@
 ---
-slug: small-business-confidence-falls-to-93-2
+slug: "small-business-confidence-falls-to-93-2"
 title: "Small business confidence falls to 93.2"
 date: "2022-04-12T09:20:00+08:00"
 categories: [economy]

@@ -1,9 +1,9 @@
 ---
-slug: cysteine-splits-between-glutathione-and-iron-sulfur-clusters-to-set-t-cell-fate
-title: Cysteine splits between glutathione and iron-sulfur clusters to set T cell fate
-date: 2026-03-31T16:05:00+08:00
+slug: "cysteine-splits-between-glutathione-and-iron-sulfur-clusters-to-set-t-cell-fate"
+title: "Cysteine splits between glutathione and iron-sulfur clusters to set T cell fate"
+date: "2026-03-31T16:05:00+08:00"
 categories: [science]
-description: Activated CD8 T cells use cysteine both as a substrate for glutathione and as a sulfur source for NFS1-dependent iron-sulfur clusters, and deleting NFS1 pushes them towards exhaustion and weakens anti-cancer immunity, *Cell* reports.
+description: "Activated CD8 T cells use cysteine both as a substrate for glutathione and as a sulfur source for NFS1-dependent iron-sulfur clusters, and deleting NFS1 pushes them towards exhaustion and weakens anti-cancer immunity, *Cell* reports."
 ---
 
 Nutrients are partitioned between pathways, and the partition is a decision about what a cell will do next. For T cells the decision falls between effector function and proliferation, which are the two fates an activated clone must balance. How a single amino acid supplies both had not been resolved. A cell cannot spend the same molecule twice, so the partition is a real constraint rather than a preference. Effector function and proliferation place different demands on a clone, and the nutrient split decides which is met. The partition is a state variable, which makes it a candidate biomarker for T cell fitness.

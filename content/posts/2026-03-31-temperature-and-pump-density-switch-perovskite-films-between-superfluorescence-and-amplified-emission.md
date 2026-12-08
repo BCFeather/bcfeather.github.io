@@ -1,9 +1,9 @@
 ---
-slug: temperature-and-pump-density-switch-perovskite-films-between-superfluorescence-and-amplified-emission
-title: Temperature and pump density switch perovskite films between superfluorescence and amplified emission
-date: 2026-03-31T15:55:00+08:00
+slug: "temperature-and-pump-density-switch-perovskite-films-between-superfluorescence-and-amplified-emission"
+title: "Temperature and pump density switch perovskite films between superfluorescence and amplified emission"
+date: "2026-03-31T15:55:00+08:00"
 categories: [science]
-description: A thin film of giant caesium lead bromide perovskite nanocrystals moves between superfluorescence and amplified spontaneous emission as temperature and excitation density change, a transition between two cooperative regimes that had been studied separately, *Nature Materials* reports.
+description: "A thin film of giant caesium lead bromide perovskite nanocrystals moves between superfluorescence and amplified spontaneous emission as temperature and excitation density change, a transition between two cooperative regimes that had been studied separately, *Nature Materials* reports."
 ---
 
 Cooperative emission is what happens when many excited dipoles act together and the light they produce is more than the sum of their individual emissions. Superfluorescence requires the dipoles to couple coherently, which demands low energetic disorder and strong temporal coherence. Amplified spontaneous emission comes from stimulated amplification, needs optical gain and propagation, and does not require coherence. Caesium lead halide perovskites show the first in ordered assemblies and the second in disordered films, and the connection between the regimes was unclear. The two regimes differ in what they require of the dipoles, and a material that supports both makes the difference measurable. Disorder is the variable that decides whether coherence can build at all.

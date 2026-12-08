@@ -1,9 +1,9 @@
 ---
-slug: nickel-catalysis-moves-magnesium-onto-an-alkene-to-build-quaternary-centres
-title: Nickel catalysis moves magnesium onto an alkene to build quaternary centres
-date: 2026-02-11T16:20:00+08:00
+slug: "nickel-catalysis-moves-magnesium-onto-an-alkene-to-build-quaternary-centres"
+title: "Nickel catalysis moves magnesium onto an alkene to build quaternary centres"
+date: "2026-02-11T16:20:00+08:00"
 categories: [science]
-description: A nickel-catalysed carbomagnesiation uses a contra-electronegativity transmetallation from nickel to magnesium to make beta-quaternary Grignard reagents in one pot, *Nature Chemistry* reports.
+description: "A nickel-catalysed carbomagnesiation uses a contra-electronegativity transmetallation from nickel to magnesium to make beta-quaternary Grignard reagents in one pot, *Nature Chemistry* reports."
 ---
 
 Grignard reagents are the workhorses of carbon-carbon bond formation, and their preparation is limited to what magnesium will react with. Quaternary carbon centres, which carry four carbon substituents, are common in bioactive molecules and hard to make with those reagents. A method that builds a quaternary centre and leaves a reactive Grignard in the same molecule would solve both problems. A quaternary centre has no hydrogen to functionalize later, so building it early is the only route.

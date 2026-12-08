@@ -1,5 +1,5 @@
 ---
-slug: scheffler-wins-the-masters-by-three-shots
+slug: "scheffler-wins-the-masters-by-three-shots"
 title: "Scheffler wins the Masters by three shots"
 date: "2022-04-10T09:20:00+08:00"
 categories: [sport]

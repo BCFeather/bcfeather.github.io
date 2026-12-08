@@ -1,9 +1,9 @@
 ---
-slug: ano2-reactive-cd4-t-cells-cross-react-with-ebna1-and-worsen-mouse-encephalomyelitis
-title: ANO2-reactive CD4 T cells cross-react with EBNA1 and worsen mouse encephalomyelitis
-date: 2026-01-13T18:40:00+08:00
+slug: "ano2-reactive-cd4-t-cells-cross-react-with-ebna1-and-worsen-mouse-encephalomyelitis"
+title: "ANO2-reactive CD4 T cells cross-react with EBNA1 and worsen mouse encephalomyelitis"
+date: "2026-01-13T18:40:00+08:00"
 categories: [science]
-description: CD4 T cells specific for the astrocytic chloride channel ANO2 are more frequent in multiple sclerosis, and cross-react with an Epstein-Barr virus antigen, according to *Cell*.
+description: "CD4 T cells specific for the astrocytic chloride channel ANO2 are more frequent in multiple sclerosis, and cross-react with an Epstein-Barr virus antigen, according to *Cell*."
 ---
 
 Epstein-Barr virus is a prerequisite for multiple sclerosis in the epidemiological sense: almost everyone is infected, and the small fraction who are not essentially never develop the disease. A prerequisite is not an explanation, and the mechanism connecting a common herpesvirus to a demyelinating disease has been the hard part. Molecular mimicry is the oldest candidate, and it needs a pair of antigens that a single T cell receptor can recognize. Mimicry needs a pair of peptides that one receptor reads as the same shape, and candidates have been proposed for years without a functional test.

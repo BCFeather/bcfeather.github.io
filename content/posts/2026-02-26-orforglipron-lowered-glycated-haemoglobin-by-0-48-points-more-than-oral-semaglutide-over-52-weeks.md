@@ -1,9 +1,9 @@
 ---
-slug: orforglipron-lowered-glycated-haemoglobin-by-0-48-points-more-than-oral-semaglutide-over-52-weeks
-title: Orforglipron lowered glycated haemoglobin by 0.48 points more than oral semaglutide over 52 weeks
-date: 2026-02-26T09:40:00+08:00
+slug: "orforglipron-lowered-glycated-haemoglobin-by-0-48-points-more-than-oral-semaglutide-over-52-weeks"
+title: "Orforglipron lowered glycated haemoglobin by 0.48 points more than oral semaglutide over 52 weeks"
+date: "2026-02-26T09:40:00+08:00"
 categories: [science]
-description: In the ACHIEVE-3 trial of 1,698 adults with type 2 diabetes, oral orforglipron at 12 and 36 mg was non-inferior and superior to oral semaglutide at 7 and 14 mg, with glycated haemoglobin falling 1.71 and 1.91 points against 1.23 and 1.47, *The Lancet* reports.
+description: "In the ACHIEVE-3 trial of 1,698 adults with type 2 diabetes, oral orforglipron at 12 and 36 mg was non-inferior and superior to oral semaglutide at 7 and 14 mg, with glycated haemoglobin falling 1.71 and 1.91 points against 1.23 and 1.47, *The Lancet* reports."
 ---
 
 Oral GLP-1 drugs have required formulation work to survive stomach acid and to be absorbed, and semaglutide's oral version must be taken fasting with restricted water. A non-peptide agonist avoids that chemistry, because a small molecule can be designed for absorption. Whether the convenience costs efficacy is the trial question. A peptide is degraded by pepsin and cannot cross the stomach lining without help. A small molecule can be absorbed from a tablet, which is the point of the non-peptide design.

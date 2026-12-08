@@ -1,9 +1,9 @@
 ---
-slug: apple-watch-data-predict-peak-oxygen-uptake-in-a-free-living-heart-failure-cohort
-title: Apple Watch data predict peak oxygen uptake in a free-living heart failure cohort
-date: 2026-03-20T11:20:00+08:00
+slug: "apple-watch-data-predict-peak-oxygen-uptake-in-a-free-living-heart-failure-cohort"
+title: "Apple Watch data predict peak oxygen uptake in a free-living heart failure cohort"
+date: "2026-03-20T11:20:00+08:00"
 categories: [science]
-description: A deep learning model trained on Apple Watch data from 154 free-living heart failure patients, and validated on 63 others over a median of 94.5 days, estimates peak oxygen uptake measured by cardiopulmonary exercise testing, *Nature Medicine* reports.
+description: "A deep learning model trained on Apple Watch data from 154 free-living heart failure patients, and validated on 63 others over a median of 94.5 days, estimates peak oxygen uptake measured by cardiopulmonary exercise testing, *Nature Medicine* reports."
 ---
 
 Heart failure cycles between remission and exacerbation, and a clinic visit captures one point of that cycle. Static measures such as ejection fraction describe the heart and not the patient's capacity on a given day. Consumer wearables record continuously, and their use for heart failure has been little studied. A visit every few months cannot describe a cycle that turns in days. Remission and exacerbation are the two states, and a wearable is the only instrument that sees both.

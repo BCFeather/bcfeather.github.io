@@ -1,9 +1,9 @@
 ---
-slug: skin-regenerates-whole-organs-before-birth-and-loses-the-ability-when-nerves-overgrow-the-wound
-title: Skin regenerates whole organs before birth and loses the ability when nerves overgrow the wound
-date: 2026-03-20T11:45:00+08:00
+slug: "skin-regenerates-whole-organs-before-birth-and-loses-the-ability-when-nerves-overgrow-the-wound"
+title: "Skin regenerates whole organs before birth and loses the ability when nerves overgrow the wound"
+date: "2026-03-20T11:45:00+08:00"
 categories: [science]
-description: Late embryonic full-thickness skin injuries regenerate epithelium, mesenchyme, neurons and vasculature with proper connectivity, an ability lost soon after birth as hyperinnervation fills the wound bed and a postnatal fibroblast population appears, *Cell* reports.
+description: "Late embryonic full-thickness skin injuries regenerate epithelium, mesenchyme, neurons and vasculature with proper connectivity, an ability lost soon after birth as hyperinnervation fills the wound bed and a postnatal fibroblast population appears, *Cell* reports."
 ---
 
 Regeneration of a whole organ requires several lineages to be rebuilt with the right connections, and mammals do this rarely. Skin is the accessible case, since a full-thickness wound removes every layer. Whether the ability exists at any stage of development had not been tested directly. Several lineages have to be rebuilt together, which is why organ-level repair is harder than healing a cut. Skin is the accessible organ, since a full-thickness injury removes every layer at once.

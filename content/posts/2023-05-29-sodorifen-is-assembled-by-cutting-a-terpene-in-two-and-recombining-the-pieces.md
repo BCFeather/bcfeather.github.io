@@ -1,5 +1,5 @@
 ---
-slug: sodorifen-is-assembled-by-cutting-a-terpene-in-two-and-recombining-the-pieces
+slug: "sodorifen-is-assembled-by-cutting-a-terpene-in-two-and-recombining-the-pieces"
 title: "Sodorifen is assembled by cutting a terpene in two and recombining the pieces"
 date: "2023-05-29T10:30:00+08:00"
 categories: [science]

@@ -1,9 +1,9 @@
 ---
-slug: lithium-metal-strips-94-of-the-fluorine-from-perfluorooctanoic-acid
-title: Lithium metal strips 94% of the fluorine from perfluorooctanoic acid
-date: 2026-01-20T08:55:00+08:00
+slug: "lithium-metal-strips-94-of-the-fluorine-from-perfluorooctanoic-acid"
+title: "Lithium metal strips 94% of the fluorine from perfluorooctanoic acid"
+date: "2026-01-20T08:55:00+08:00"
 categories: [science]
-description: Electrodeposited lithium metal degrades 95% of perfluorooctanoic acid and removes 94% of its fluorine as lithium fluoride, with no shorter PFAS left behind, *Nature Chemistry* reports.
+description: "Electrodeposited lithium metal degrades 95% of perfluorooctanoic acid and removes 94% of its fluorine as lithium fluoride, with no shorter PFAS left behind, *Nature Chemistry* reports."
 ---
 
 Per- and polyfluoroalkyl substances are useful precisely because their carbon-fluorine bonds do not break, and that property is why they persist in water, soil and blood. Destruction needs a reagent violent enough to cleave those bonds, and the current routes use high temperature, corrosive media or both. Partial treatment is worse than none in one respect, because it leaves shorter chains that are still PFAS and are harder to capture. Fluorine makes a molecule stable against enzymes, and that stability is the property that makes it a contaminant.

@@ -1,9 +1,9 @@
 ---
-slug: type-i-interferon-autoantibodies-mark-the-three-encephalitis-cases-after-live-chikungunya-vaccine
-title: Type I interferon autoantibodies mark the three encephalitis cases after live chikungunya vaccine
-date: 2026-01-22T16:05:00+08:00
+slug: "type-i-interferon-autoantibodies-mark-the-three-encephalitis-cases-after-live-chikungunya-vaccine"
+title: "Type I interferon autoantibodies mark the three encephalitis cases after live chikungunya vaccine"
+date: "2026-01-22T16:05:00+08:00"
 categories: [science]
-description: Three encephalitis cases after the live chikungunya vaccine VLA1553 all carried autoantibodies that neutralize type I interferon, *PNAS* reports.
+description: "Three encephalitis cases after the live chikungunya vaccine VLA1553 all carried autoantibodies that neutralize type I interferon, *PNAS* reports."
 ---
 
 Live attenuated vaccines work by reproducing a mild infection, which means they need an intact innate immune response to stay mild. In most people that response arrives within hours. In a few, it does not arrive at all, and the vaccine strain then behaves like the wild virus. Chikungunya has spread into new regions over two decades, and a vaccine that is safe only in the immunocompetent arrives with an exclusion list.

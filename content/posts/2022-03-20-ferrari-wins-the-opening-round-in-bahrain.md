@@ -1,5 +1,5 @@
 ---
-slug: ferrari-wins-the-opening-round-in-bahrain
+slug: "ferrari-wins-the-opening-round-in-bahrain"
 title: "Ferrari wins the opening round in Bahrain"
 date: "2022-03-20T09:20:00+08:00"
 categories: [sport]

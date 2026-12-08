@@ -1,7 +1,7 @@
 ---
 slug: "serial-cloning-in-mice-runs-out-after-57-generations"
 title: "Serial cloning in mice runs out after 57 generations"
-date: 2026-03-25T10:00:00+08:00
+date: "2026-03-25T10:00:00+08:00"
 categories: [science]
 description: "Serial cloning in mice runs out after 57 generations"
 ---

@@ -1,5 +1,5 @@
 ---
-slug: american-factories-grow-at-57-1-in-march
+slug: "american-factories-grow-at-57-1-in-march"
 title: "American factories grow at 57.1 in March"
 date: "2022-04-01T09:20:00+08:00"
 categories: [economy]

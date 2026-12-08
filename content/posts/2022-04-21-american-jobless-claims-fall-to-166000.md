@@ -1,5 +1,5 @@
 ---
-slug: american-jobless-claims-fall-to-166000
+slug: "american-jobless-claims-fall-to-166000"
 title: "American jobless claims fall to 166,000"
 date: "2022-04-21T09:20:00+08:00"
 categories: [economy]

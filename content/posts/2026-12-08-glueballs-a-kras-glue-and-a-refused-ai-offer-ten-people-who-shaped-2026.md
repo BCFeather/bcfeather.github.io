@@ -1,5 +1,5 @@
 ---
-slug: glueballs-a-kras-glue-and-a-refused-ai-offer-ten-people-who-shaped-2026
+slug: "glueballs-a-kras-glue-and-a-refused-ai-offer-ten-people-who-shaped-2026"
 title: "Glueballs, a KRAS glue and a refused AI offer: ten people who shaped 2026"
 date: "2026-12-08T09:40:00+08:00"
 categories: [news]

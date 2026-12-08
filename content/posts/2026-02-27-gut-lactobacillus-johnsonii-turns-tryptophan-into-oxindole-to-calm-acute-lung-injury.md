@@ -1,9 +1,9 @@
 ---
-slug: gut-lactobacillus-johnsonii-turns-tryptophan-into-oxindole-to-calm-acute-lung-injury
-title: Gut Lactobacillus johnsonii turns tryptophan into oxindole to calm acute lung injury
-date: 2026-02-27T11:40:00+08:00
+slug: "gut-lactobacillus-johnsonii-turns-tryptophan-into-oxindole-to-calm-acute-lung-injury"
+title: "Gut Lactobacillus johnsonii turns tryptophan into oxindole to calm acute lung injury"
+date: "2026-02-27T11:40:00+08:00"
 categories: [science]
-description: Tryptophan fed to mice is converted by *Lactobacillus johnsonii* into oxindole, which enters lung macrophages and suppresses CXCL13, *PNAS* reports.
+description: "Tryptophan fed to mice is converted by *Lactobacillus johnsonii* into oxindole, which enters lung macrophages and suppresses CXCL13, *PNAS* reports."
 ---
 
 Acute lung injury and its sequel, acute respiratory distress syndrome, are driven by an inflammatory cascade in the alveoli. The gut has been implicated in that cascade, and the mechanism has remained vague. A microbial metabolite that reaches the lung and dials down a chemokine would be a concrete link. The gut-lung axis has been invoked for sepsis and for ventilation-associated injury, and a specific metabolite makes it testable. A metabolite that crosses from gut to lung would explain why the two organs fail together in sepsis.

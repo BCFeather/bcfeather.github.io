@@ -1,5 +1,5 @@
 ---
-slug: the-oldest-rocks-show-no-recycling-of-surface-crust-four-billion-years-ago
+slug: "the-oldest-rocks-show-no-recycling-of-surface-crust-four-billion-years-ago"
 title: "The oldest rocks show no recycling of surface crust four billion years ago"
 date: "2023-06-30T10:55:00+08:00"
 categories: [science]

@@ -1,9 +1,9 @@
 ---
-slug: mass-azithromycin-raised-macrolide-resistance-in-the-gut-but-not-in-the-nasopharynx
-title: Mass azithromycin raised macrolide resistance in the gut but not in the nasopharynx
-date: 2026-03-17T10:30:00+08:00
+slug: "mass-azithromycin-raised-macrolide-resistance-in-the-gut-but-not-in-the-nasopharynx"
+title: "Mass azithromycin raised macrolide resistance in the gut but not in the nasopharynx"
+date: "2026-03-17T10:30:00+08:00"
 categories: [science]
-description: In the AVENIR cluster-randomized trial in Niger, 2 years of semiannual azithromycin distribution across 3,000 communities met its co-primary resistance endpoint for the gut but not for the nasopharynx, *Nature Medicine* reports.
+description: "In the AVENIR cluster-randomized trial in Niger, 2 years of semiannual azithromycin distribution across 3,000 communities met its co-primary resistance endpoint for the gut but not for the nasopharynx, *Nature Medicine* reports."
 ---
 
 Mass drug administration of azithromycin to children reduces all-cause mortality, and the programme is being implemented in sub-Saharan Africa. Antibiotic use on that scale carries a resistance cost, and the cost had been measured less rigorously than the benefit. A cluster-randomized design is what separates the drug's effect from the trend in the same region. Mortality is the benefit and resistance is the cost, and a trial that measures both is what a policy decision needs. Three arms separate the effect of treating children from the effect of treating infants.

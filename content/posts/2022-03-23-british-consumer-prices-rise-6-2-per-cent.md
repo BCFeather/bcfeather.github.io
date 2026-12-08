@@ -1,5 +1,5 @@
 ---
-slug: british-consumer-prices-rise-6-2-per-cent
+slug: "british-consumer-prices-rise-6-2-per-cent"
 title: "British consumer prices rise 6.2 per cent"
 date: "2022-03-23T09:20:00+08:00"
 categories: [economy]

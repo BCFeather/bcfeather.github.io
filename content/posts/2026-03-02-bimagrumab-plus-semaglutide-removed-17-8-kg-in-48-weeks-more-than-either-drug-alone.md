@@ -1,9 +1,9 @@
 ---
-slug: bimagrumab-plus-semaglutide-removed-17-8-kg-in-48-weeks-more-than-either-drug-alone
-title: Bimagrumab plus semaglutide removed 17.8 kg in 48 weeks, more than either drug alone
-date: 2026-03-02T09:20:00+08:00
+slug: "bimagrumab-plus-semaglutide-removed-17-8-kg-in-48-weeks-more-than-either-drug-alone"
+title: "Bimagrumab plus semaglutide removed 17.8 kg in 48 weeks, more than either drug alone"
+date: "2026-03-02T09:20:00+08:00"
 categories: [science]
-description: In a phase 2 trial of 507 adults with obesity, bimagrumab at 30 mg per kilogram plus semaglutide at 2.4 mg lowered body weight by 17.8 kg at 48 weeks, against 14.2 kg for semaglutide alone, 9.3 kg for bimagrumab alone and 3.3 kg for placebo, *Nature Medicine* reports.
+description: "In a phase 2 trial of 507 adults with obesity, bimagrumab at 30 mg per kilogram plus semaglutide at 2.4 mg lowered body weight by 17.8 kg at 48 weeks, against 14.2 kg for semaglutide alone, 9.3 kg for bimagrumab alone and 3.3 kg for placebo, *Nature Medicine* reports."
 ---
 
 Weight loss removes fat and muscle together, and a drug that preserves muscle would change the composition of what is lost. Bimagrumab is an antibody against type II activin receptors that reduces total and visceral fat and promotes muscle growth. Semaglutide lowers weight through appetite and gastric emptying. Whether the two act additively was untested. Fat and muscle are lost together in ordinary weight loss, which is why a muscle-sparing drug is interesting. Two mechanisms on two tissues is the rationale for a combination rather than for a higher dose.

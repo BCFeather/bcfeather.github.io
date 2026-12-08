@@ -1,5 +1,5 @@
 ---
-slug: apple-unveils-a-mac-studio-and-a-cheaper-display
+slug: "apple-unveils-a-mac-studio-and-a-cheaper-display"
 title: "Apple unveils a Mac Studio and a cheaper display"
 date: "2022-03-08T09:20:00+08:00"
 categories: [technology]

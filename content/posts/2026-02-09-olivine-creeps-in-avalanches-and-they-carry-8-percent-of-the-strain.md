@@ -1,9 +1,9 @@
 ---
-slug: olivine-creeps-in-avalanches-and-they-carry-8-percent-of-the-strain
-title: Olivine creeps in avalanches, and they carry 8 per cent of the strain
-date: 2026-02-09T09:15:00+08:00
+slug: "olivine-creeps-in-avalanches-and-they-carry-8-percent-of-the-strain"
+title: "Olivine creeps in avalanches, and they carry 8 per cent of the strain"
+date: "2026-02-09T09:15:00+08:00"
 categories: [science]
-description: Nanoindentation of olivine single crystals at room temperature shows plastic flow punctuated by displacement bursts with log-normal magnitudes, avalanches that account for about 8 per cent of the plastic strain, *Nature Geoscience* reports.
+description: "Nanoindentation of olivine single crystals at room temperature shows plastic flow punctuated by displacement bursts with log-normal magnitudes, avalanches that account for about 8 per cent of the plastic strain, *Nature Geoscience* reports."
 ---
 
 Mantle convection is modelled as slow, steady creep, and the models rest on deformation experiments that show smooth flow at high temperature. A newer generation of high-resolution experiments has found that many materials flow in fits and starts, a behaviour described as mild-to-wild plasticity. Whether olivine, the main mineral of the upper mantle, behaves that way is the question. A log-normal distribution of burst sizes is what avalanche models predict, and it is what the data show. A model that assumes steady flow predicts a viscosity, and a material that flows in bursts has an effective viscosity that depends on the observation window.

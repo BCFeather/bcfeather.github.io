@@ -1,9 +1,9 @@
 ---
-slug: hifiasm-assembles-near-telomere-to-telomere-genomes-from-standard-nanopore-reads
-title: hifiasm assembles near-telomere-to-telomere genomes from standard nanopore reads
-date: 2026-02-04T10:15:00+08:00
+slug: "hifiasm-assembles-near-telomere-to-telomere-genomes-from-standard-nanopore-reads"
+title: "hifiasm assembles near-telomere-to-telomere genomes from standard nanopore reads"
+date: "2026-02-04T10:15:00+08:00"
 categories: [science]
-description: A new hifiasm mode builds near-complete genomes from ordinary nanopore simplex reads, cutting computation by an order of magnitude and removing the need for ultra-long DNA, *Nature* reports.
+description: "A new hifiasm mode builds near-complete genomes from ordinary nanopore simplex reads, cutting computation by an order of magnitude and removing the need for ultra-long DNA, *Nature* reports."
 ---
 
 A finished genome has no gaps, and the last gaps are the hardest because they sit in repeats longer than any single sequencing read. Closing them has required ultra-long reads of hundreds of kilobases, which are expensive, fragile and often impossible to obtain from samples without a cell line. Most species therefore remain draft assemblies. Sample preparation is the remaining bottleneck, since a good assembly still needs high-molecular-weight DNA that degrades in the field. The gap count in a draft assembly is a rough index of this problem, and the gap is usually a repeat.

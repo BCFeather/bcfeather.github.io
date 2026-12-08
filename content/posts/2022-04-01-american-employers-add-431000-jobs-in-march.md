@@ -1,5 +1,5 @@
 ---
-slug: american-employers-add-431000-jobs-in-march
+slug: "american-employers-add-431000-jobs-in-march"
 title: "American employers add 431,000 jobs in March"
 date: "2022-04-01T09:20:00+08:00"
 categories: [economy]

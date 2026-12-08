@@ -1,5 +1,5 @@
 ---
-slug: american-productivity-fell-4-6-per-cent-in-the-second-quarter
+slug: "american-productivity-fell-4-6-per-cent-in-the-second-quarter"
 title: "American productivity fell 4.6 per cent in the second quarter"
 date: "2022-08-09T09:20:00+08:00"
 categories: [economy]

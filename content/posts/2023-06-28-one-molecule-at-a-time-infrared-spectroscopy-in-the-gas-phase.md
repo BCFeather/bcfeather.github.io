@@ -1,5 +1,5 @@
 ---
-slug: one-molecule-at-a-time-infrared-spectroscopy-in-the-gas-phase
+slug: "one-molecule-at-a-time-infrared-spectroscopy-in-the-gas-phase"
 title: "One molecule at a time: infrared spectroscopy in the gas phase"
 date: "2023-06-28T11:20:00+08:00"
 categories: [science]

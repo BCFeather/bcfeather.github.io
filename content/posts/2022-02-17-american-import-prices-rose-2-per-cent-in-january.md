@@ -1,5 +1,5 @@
 ---
-slug: american-import-prices-rose-2-per-cent-in-january
+slug: "american-import-prices-rose-2-per-cent-in-january"
 title: "American import prices rose 2 per cent in January"
 date: "2022-02-17T09:20:00+08:00"
 categories: [economy]

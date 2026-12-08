@@ -1,9 +1,9 @@
 ---
-slug: insulin-moves-hundreds-of-proteins-inside-fat-cells-and-c3orf18-holds-the-response
-title: Insulin moves hundreds of proteins inside fat cells, and C3ORF18 holds the response
-date: 2026-02-28T13:20:00+08:00
+slug: "insulin-moves-hundreds-of-proteins-inside-fat-cells-and-c3orf18-holds-the-response"
+title: "Insulin moves hundreds of proteins inside fat cells, and C3ORF18 holds the response"
+date: "2026-02-28T13:20:00+08:00"
 categories: [science]
-description: Subcellular proteomics after acute insulin stimulation finds hundreds of relocalized proteins in adipocytes, including C3ORF18, whose loss reduces insulin sensitivity, *Nature Communications* reports.
+description: "Subcellular proteomics after acute insulin stimulation finds hundreds of relocalized proteins in adipocytes, including C3ORF18, whose loss reduces insulin sensitivity, *Nature Communications* reports."
 ---
 
 Insulin acts on fat cells to suppress lipolysis and to raise glucose uptake, and both effects depend on where proteins sit inside the cell. Signalling proteins move to the membrane, transporters move to the surface, and the trafficking is part of the response rather than a consequence of it. How much of the proteome moves had not been measured. Fat cells are the tissue where lipolysis is controlled, so a protein that sets their insulin sensitivity sets fasting free fatty acids. Trafficking is fast, reversible and controlled by the same signals that control metabolism, which makes it a plausible lever.

@@ -1,5 +1,5 @@
 ---
-slug: opec-and-its-allies-agree-to-raise-output-by-400000-barrels
+slug: "opec-and-its-allies-agree-to-raise-output-by-400000-barrels"
 title: "OPEC and its allies agree to raise output by 400,000 barrels"
 date: "2022-02-02T09:20:00+08:00"
 categories: [economy]

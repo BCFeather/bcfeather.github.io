@@ -1,9 +1,9 @@
 ---
-slug: plant-mixtures-suppress-pests-across-609-studies-in-three-biomes
-title: Plant mixtures suppress pests across 609 studies in three biomes
-date: 2026-01-20T15:20:00+08:00
+slug: "plant-mixtures-suppress-pests-across-609-studies-in-three-biomes"
+title: "Plant mixtures suppress pests across 609 studies in three biomes"
+date: "2026-01-20T15:20:00+08:00"
 categories: [science]
-description: A synthesis of 609 studies finds that increasing plant species richness raises plant performance and suppresses herbivores and pathogens across grasslands, forests and farms, *Nature Ecology and Evolution* reports.
+description: "A synthesis of 609 studies finds that increasing plant species richness raises plant performance and suppresses herbivores and pathogens across grasslands, forests and farms, *Nature Ecology and Evolution* reports."
 ---
 
 The diversity-productivity relationship has been studied for decades, and the usual explanation is that mixtures use resources more completely. A second explanation has been less examined: mixtures may support fewer pests, and the reduction in pest pressure is what raises production. If that were true, diversification would be a pest-management strategy as well as a yield strategy. Resource complementarity explains why mixtures produce more, and it says nothing about what eats the plants. Extension services would need locally validated mixtures, since a combination that works in one region may host a different pest elsewhere.

@@ -1,5 +1,5 @@
 ---
-slug: a-glass-foam-membrane-separates-methane-from-nitrogen-two-orders-of-magnitude-faster
+slug: "a-glass-foam-membrane-separates-methane-from-nitrogen-two-orders-of-magnitude-faster"
 title: "A glass foam membrane separates methane from nitrogen two orders of magnitude faster"
 date: "2023-05-11T11:30:00+08:00"
 categories: [science]

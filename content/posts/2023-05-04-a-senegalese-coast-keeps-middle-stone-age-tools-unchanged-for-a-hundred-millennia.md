@@ -1,5 +1,5 @@
 ---
-slug: a-senegalese-coast-keeps-middle-stone-age-tools-unchanged-for-a-hundred-millennia
+slug: "a-senegalese-coast-keeps-middle-stone-age-tools-unchanged-for-a-hundred-millennia"
 title: "Stone tools on the Senegalese coast stayed unchanged for a hundred millennia"
 date: "2023-05-04T10:05:00+08:00"
 categories: [science]

@@ -1,9 +1,9 @@
 ---
-slug: breast-cancer-builds-metastases-as-a-three-dimensional-lattice-of-epithelial-cords
-title: Breast cancer builds metastases as a three-dimensional lattice of epithelial cords
-date: 2026-03-31T14:30:00+08:00
+slug: "breast-cancer-builds-metastases-as-a-three-dimensional-lattice-of-epithelial-cords"
+title: "Breast cancer builds metastases as a three-dimensional lattice of epithelial cords"
+date: "2026-03-31T14:30:00+08:00"
 categories: [science]
-description: Single-cell RNA sequencing, spatial transcriptomics and three-dimensional imaging show that breast cancer macrometastases assemble a trabecular lattice of epithelial cords through a programme the authors call metastatic trabecular morphogenesis, *Cell* reports.
+description: "Single-cell RNA sequencing, spatial transcriptomics and three-dimensional imaging show that breast cancer macrometastases assemble a trabecular lattice of epithelial cords through a programme the authors call metastatic trabecular morphogenesis, *Cell* reports."
 ---
 
 A micrometastasis that grows into a macrometastasis must build tissue, and tissue has architecture. Most models of metastatic outgrowth describe cells proliferating in a mass, which leaves the geometry unexplained. Branching morphogenesis is a developmental programme that builds exactly this kind of structure in glands. A mass of cells and a tissue differ in architecture, and architecture decides how a lesion grows. Branching morphogenesis is a developmental solution to building a large surface in a small volume. A mass model leaves the geometry unexplained, and geometry is what a three-dimensional image supplies.

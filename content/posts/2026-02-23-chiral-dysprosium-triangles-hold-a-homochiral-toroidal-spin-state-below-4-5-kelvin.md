@@ -1,9 +1,9 @@
 ---
-slug: chiral-dysprosium-triangles-hold-a-homochiral-toroidal-spin-state-below-4-5-kelvin
-title: Chiral dysprosium triangles hold a homochiral toroidal spin state below 4.5 kelvin
-date: 2026-02-23T11:05:00+08:00
+slug: "chiral-dysprosium-triangles-hold-a-homochiral-toroidal-spin-state-below-4-5-kelvin"
+title: "Chiral dysprosium triangles hold a homochiral toroidal spin state below 4.5 kelvin"
+date: "2026-02-23T11:05:00+08:00"
 categories: [science]
-description: Enantiopure chiral dysprosium triangles convert structural chirality into spin homochirality, with a toroidal ground state and magneto-chiral dichroism below 4.5 kelvin, *Nature Chemistry* reports.
+description: "Enantiopure chiral dysprosium triangles convert structural chirality into spin homochirality, with a toroidal ground state and magneto-chiral dichroism below 4.5 kelvin, *Nature Chemistry* reports."
 ---
 
 A toroidal moment is the magnetic analogue of a vortex: spins curl head to tail so that the net magnetization vanishes and a circulating moment remains. Molecules that hold such a state are candidates for dense data storage and for magnetoelectric coupling. Making the vortex homochiral across a sample has been the obstacle, because a uniform field tends to cant the spins rather than curl them. A vortex of spins with no net moment is a state that a magnetic field cannot easily write, which is why chirality is the tool.

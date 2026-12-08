@@ -1,9 +1,9 @@
 ---
-slug: aluminium-gallium-arsenide-mirrors-take-a-silicon-cavity-past-the-dielectric-noise-floor
-title: Aluminium gallium arsenide mirrors take a silicon cavity past the dielectric noise floor
-date: 2026-01-05T15:40:00+08:00
+slug: "aluminium-gallium-arsenide-mirrors-take-a-silicon-cavity-past-the-dielectric-noise-floor"
+title: "Aluminium gallium arsenide mirrors take a silicon cavity past the dielectric noise floor"
+date: "2026-01-05T15:40:00+08:00"
 categories: [science]
-description: AlGaAs crystalline mirrors in a 6-cm cryogenic silicon cavity give a fractional frequency stability of 2.5 times 10 to the minus 17 at 10 s, four times better than dielectric coatings allow, according to *Physical Review Letters*.
+description: "AlGaAs crystalline mirrors in a 6-cm cryogenic silicon cavity give a fractional frequency stability of 2.5 times 10 to the minus 17 at 10 s, four times better than dielectric coatings allow, according to *Physical Review Letters*."
 ---
 
 An ultrastable laser is a cavity plus a lock, and its stability is set by how much the cavity length drifts. Optical clocks, gravitational-wave detectors and searches for drifting constants all inherit that stability, so every factor in the noise budget is fought over. Mirror thermal noise has been the stubborn term, because amorphous dielectric coatings dissipate mechanical energy even when the light is quiet. Every optical clock compares frequencies, so the laser that interrogates the atoms sets the floor for the whole instrument.

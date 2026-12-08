@@ -1,9 +1,9 @@
 ---
-slug: resonant-light-opens-a-floquet-hybridization-gap-at-the-dirac-crossing-in-monolayer-graphene
-title: Resonant light opens a Floquet hybridization gap at the Dirac crossing in monolayer graphene
-date: 2026-03-23T10:15:00+08:00
+slug: "resonant-light-opens-a-floquet-hybridization-gap-at-the-dirac-crossing-in-monolayer-graphene"
+title: "Resonant light opens a Floquet hybridization gap at the Dirac crossing in monolayer graphene"
+date: "2026-03-23T10:15:00+08:00"
 categories: [science]
-description: Time- and angle-resolved photoemission spectroscopy shows a hybridization gap opening at Floquet band crossings in monolayer graphene under resonant strong-field driving, the spectroscopic signature that Floquet engineering in graphene had lacked, *Nature Materials* reports.
+description: "Time- and angle-resolved photoemission spectroscopy shows a hybridization gap opening at Floquet band crossings in monolayer graphene under resonant strong-field driving, the spectroscopic signature that Floquet engineering in graphene had lacked, *Nature Materials* reports."
 ---
 
 Floquet engineering drives a material with periodic light and creates electronic states that no static crystal possesses. Graphene was the original theoretical example, and the proposal of a light-induced anomalous Hall effect made it the test case for the field. The defining signature would be an avoided crossing, a hybridization gap where Floquet bands meet. That gap had not been observed. A signature is what a proposal needs, and the avoided crossing is the one theory named in advance. Graphene was chosen because its Dirac cones place the Floquet replicas where photoemission can reach them.

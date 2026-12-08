@@ -1,9 +1,9 @@
 ---
-slug: a-potassium-base-turns-hydrofluorocarbon-refrigerants-back-into-fluoride-for-one-pot-fluorination
-title: A potassium base turns hydrofluorocarbon refrigerants back into fluoride for one-pot fluorination
-date: 2026-03-13T16:15:00+08:00
+slug: "a-potassium-base-turns-hydrofluorocarbon-refrigerants-back-into-fluoride-for-one-pot-fluorination"
+title: "A potassium base turns hydrofluorocarbon refrigerants back into fluoride for one-pot fluorination"
+date: "2026-03-13T16:15:00+08:00"
 categories: [science]
-description: Treating hydrofluorocarbons with potassium hexamethyldisilazide or potassium tert-butoxide defluorinates them to anhydrous potassium fluoride, which then serves as the fluorinating agent for sulfonyl, aryl, alkyl and p-block fluorides in a one-pot process, *Nature Chemistry* reports.
+description: "Treating hydrofluorocarbons with potassium hexamethyldisilazide or potassium tert-butoxide defluorinates them to anhydrous potassium fluoride, which then serves as the fluorinating agent for sulfonyl, aryl, alkyl and p-block fluorides in a one-pot process, *Nature Chemistry* reports."
 ---
 
 Fluorochemicals are useful and persistent, and the fluorine in them comes from a mineral supply that is finite and geographically concentrated. Hydrofluorocarbons used as refrigerants are being phased down because of their global warming potential, which leaves a large stock of material with no good disposal route. Recovering the fluorine instead of destroying it would turn a waste stream into a feedstock. Refrigerant banks are large, and the gas is recovered at end of life rather than emitted, which makes it a collected stream. Fluorite is the mineral source of nearly all industrial fluorine, and its supply is concentrated in a few countries.

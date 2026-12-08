@@ -1,9 +1,9 @@
 ---
-slug: crispri-in-human-ipsc-neurons-finds-ufmylation-and-crl5socs4-controlling-tau-oligomers
-title: CRISPRi in human iPSC neurons finds UFMylation and CRL5SOCS4 controlling tau oligomers
-date: 2026-01-28T09:10:00+08:00
+slug: "crispri-in-human-ipsc-neurons-finds-ufmylation-and-crl5socs4-controlling-tau-oligomers"
+title: "CRISPRi in human iPSC neurons finds UFMylation and CRL5SOCS4 controlling tau oligomers"
+date: "2026-01-28T09:10:00+08:00"
 categories: [science]
-description: A genome-wide CRISPRi screen in iPSC-derived neurons identifies UFMylation, GPI anchor biosynthesis and the ligase CRL5SOCS4 as controls of tau oligomer levels, reported in *Cell*.
+description: "A genome-wide CRISPRi screen in iPSC-derived neurons identifies UFMylation, GPI anchor biosynthesis and the ligase CRL5SOCS4 as controls of tau oligomer levels, reported in *Cell*."
 ---
 
 Tauopathies are the commonest age-related neurodegenerative diseases, and Alzheimer's disease is the largest of them. In each, the protein tau aggregates inside neurons, and the clinical picture is drawn by which neurons fail first. Entorhinal cortex, hippocampus and parts of frontal cortex go early, while cerebellar and peripheral neurons often tolerate the same protein for decades. The reason for that selectivity has been open since the aggregates were described, and it is a question about the cell as much as about the protein. Aggregates spread from cell to cell in a prion-like way, so the identity of the first vulnerable population decides where a therapy has to act.

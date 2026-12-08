@@ -1,5 +1,5 @@
 ---
-slug: american-job-openings-rose-to-10-7-million
+slug: "american-job-openings-rose-to-10-7-million"
 title: "American job openings rose to 10.7 million"
 date: "2022-10-04T09:20:00+08:00"
 categories: [economy]

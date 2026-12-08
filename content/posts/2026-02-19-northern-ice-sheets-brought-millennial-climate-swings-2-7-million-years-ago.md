@@ -1,9 +1,9 @@
 ---
-slug: northern-ice-sheets-brought-millennial-climate-swings-2-7-million-years-ago
-title: Northern ice sheets brought millennial climate swings 2.7 million years ago
-date: 2026-02-19T17:35:00+08:00
+slug: "northern-ice-sheets-brought-millennial-climate-swings-2-7-million-years-ago"
+title: "Northern ice sheets brought millennial climate swings 2.7 million years ago"
+date: "2026-02-19T17:35:00+08:00"
 categories: [science]
-description: Sediments from the Iberian Margin show millennial climate variability appearing with the expansion of Northern Hemisphere ice sheets around 2.7 million years ago, *Science* reports.
+description: "Sediments from the Iberian Margin show millennial climate variability appearing with the expansion of Northern Hemisphere ice sheets around 2.7 million years ago, *Science* reports."
 ---
 
 Ice sheets grew across the Northern Hemisphere in the late Pliocene, and with them the climate began to oscillate on timescales far shorter than the orbital cycles that pace glaciation. Millennial variability is the signature of the Quaternary, and when it began is a question about how ice sheets and ocean circulation became coupled. Millennial oscillations require a memory, and an ice sheet that takes centuries to grow supplies one. The rhythm appears in ice cores and marine sediments as abrupt warmings followed by slower coolings.

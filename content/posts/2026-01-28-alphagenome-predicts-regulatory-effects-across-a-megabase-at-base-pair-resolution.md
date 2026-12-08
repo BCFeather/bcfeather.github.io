@@ -1,6 +1,6 @@
 ---
-slug: alphagenome-predicts-regulatory-effects-across-a-megabase-at-base-pair-resolution
-title: AlphaGenome predicts regulatory effects across a megabase at base-pair resolution
+slug: "alphagenome-predicts-regulatory-effects-across-a-megabase-at-base-pair-resolution"
+title: "AlphaGenome predicts regulatory effects across a megabase at base-pair resolution"
 date: "2026-01-28T20:10:00+08:00"
 categories: [science]
 description: "A single sequence model takes a megabase of DNA as input and predicts transcription, accessibility, contacts and splicing at base-pair resolution, matching or beating the best external models in twenty-five of twenty-six variant evaluations, the group reports in *Nature*."

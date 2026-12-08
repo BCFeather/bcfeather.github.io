@@ -1,9 +1,9 @@
 ---
-slug: pb2-m631l-and-pa-k497r-adapt-h5n1-polymerase-to-cattle-and-human-airway-cells
-title: PB2 M631L and PA K497R adapt H5N1 polymerase to cattle and human airway cells
-date: 2026-01-16T07:45:00+08:00
+slug: "pb2-m631l-and-pa-k497r-adapt-h5n1-polymerase-to-cattle-and-human-airway-cells"
+title: "PB2 M631L and PA K497R adapt H5N1 polymerase to cattle and human airway cells"
+date: "2026-01-16T07:45:00+08:00"
 categories: [science]
-description: The cattle H5N1 strain carries two polymerase substitutions that adapt it to bovine ANP32A and raise replication in mammary and human airway cells, according to *Nature Communications*.
+description: "The cattle H5N1 strain carries two polymerase substitutions that adapt it to bovine ANP32A and raise replication in mammary and human airway cells, according to *Nature Communications*."
 ---
 
 An avian influenza virus in a dairy herd is an unusual event, because birds and cattle differ in receptor use, body temperature and the cells a virus meets first. When the B3.13 genotype of H5N1 appeared in American cattle in 2024, it spread back into poultry, into wild birds and into other mammals, people among them. Cattle are a new host for a virus that had been confined to birds and to the mammals that eat them or live beside them.

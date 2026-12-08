@@ -1,5 +1,5 @@
 ---
-slug: jon-batiste-takes-five-grammys
+slug: "jon-batiste-takes-five-grammys"
 title: "Jon Batiste takes five Grammys"
 date: "2022-04-03T09:20:00+08:00"
 categories: [culture]

@@ -1,7 +1,7 @@
 ---
 slug: "recirculating-water-lets-carbon-be-stored-as-minerals-in-arid-rock"
 title: "Recirculating water lets carbon be stored as minerals in arid rock"
-date: 2026-03-26T10:00:00+08:00
+date: "2026-03-26T10:00:00+08:00"
 categories: [technology]
 description: "Recirculating water lets carbon be stored as minerals in arid rock"
 ---

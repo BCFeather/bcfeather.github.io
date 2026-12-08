@@ -1,10 +1,10 @@
 ---
 slug: "soil-carbon-accounting-meets-a-three-country-field-trial"
-aliases: ["/posts/the-soil-carbon-ledger-gets-an-audit/"]
 title: "Soil carbon accounting meets a three-country field trial"
 date: "2026-10-18T08:55:00+08:00"
 categories: [science]
 description: "A field trial in three countries has tested whether the soil carbon credits sold to companies actually correspond to carbon that stayed in the ground. The measured gain was smaller than the modelled gain, and the difference says something about how the credits are accounted for rather than about the farmers."
+aliases: ["/posts/the-soil-carbon-ledger-gets-an-audit/"]
 ---
 
 Soil carbon credits are sold on a simple promise: a farm changes how it manages the land, the soil holds more carbon, and a company buys the difference. The promise is attractive because it is cheap, it does not require a factory, and it is hard to check. A trial reported this month by a consortium of soil scientists and an independent auditor tested the checking part in three countries, with paired plots and repeated sampling over four years.

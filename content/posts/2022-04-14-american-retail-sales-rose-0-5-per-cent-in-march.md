@@ -1,5 +1,5 @@
 ---
-slug: american-retail-sales-rose-0-5-per-cent-in-march
+slug: "american-retail-sales-rose-0-5-per-cent-in-march"
 title: "American retail sales rose 0.5 per cent in March"
 date: "2022-04-14T09:20:00+08:00"
 categories: [economy]

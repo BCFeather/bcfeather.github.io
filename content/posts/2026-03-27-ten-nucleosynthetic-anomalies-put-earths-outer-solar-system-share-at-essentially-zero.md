@@ -1,9 +1,9 @@
 ---
-slug: ten-nucleosynthetic-anomalies-put-earths-outer-solar-system-share-at-essentially-zero
-title: Ten nucleosynthetic anomalies put Earth's outer Solar System share at essentially zero
-date: 2026-03-27T15:10:00+08:00
+slug: "ten-nucleosynthetic-anomalies-put-earths-outer-solar-system-share-at-essentially-zero"
+title: "Ten nucleosynthetic anomalies put Earth's outer Solar System share at essentially zero"
+date: "2026-03-27T15:10:00+08:00"
 categories: [science]
-description: Mixing lines defined by non-carbonaceous meteorites pass through the isotopic composition of bulk silicate Earth within one standard error in every pair of ten nucleosynthetic anomalies, *Nature Astronomy* reports.
+description: "Mixing lines defined by non-carbonaceous meteorites pass through the isotopic composition of bulk silicate Earth within one standard error in every pair of ten nucleosynthetic anomalies, *Nature Astronomy* reports."
 ---
 
 Meteorites fall into two clans, non-carbonaceous and carbonaceous, and the split is thought to mark where each parent body formed. Non-carbonaceous bodies assembled in the inner Solar System, carbonaceous bodies further out. Earth sits in the inner region, and how much outer material it accreted is disputed. One reading allows about 6 per cent, another about 40 per cent, and neither rests on several isotope systems at once. Nucleosynthetic anomalies are the fingerprint that separates the two reservoirs, since each parent body inherited a slightly different mix of presolar material. Ten such anomalies are measured here across planets and meteorite parent bodies. The question is whether Earth's mix matches the inner reservoir alone or a blend of both. A blend would show as a position off the inner array.

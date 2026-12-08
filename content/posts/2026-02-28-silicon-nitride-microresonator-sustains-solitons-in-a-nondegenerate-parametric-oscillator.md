@@ -1,9 +1,9 @@
 ---
-slug: silicon-nitride-microresonator-sustains-solitons-in-a-nondegenerate-parametric-oscillator
-title: Silicon nitride microresonator sustains solitons in a nondegenerate parametric oscillator
-date: 2026-02-28T10:40:00+08:00
+slug: "silicon-nitride-microresonator-sustains-solitons-in-a-nondegenerate-parametric-oscillator"
+title: "Silicon nitride microresonator sustains solitons in a nondegenerate parametric oscillator"
+date: "2026-02-28T10:40:00+08:00"
 categories: [science]
-description: Pumping a low-Q C-band resonance of a silicon nitride ring excites a soliton comb in the O band, plus repetition-rate-locked combs at the pump and at an idler beyond 2 micrometres, *Nature Communications* reports.
+description: "Pumping a low-Q C-band resonance of a silicon nitride ring excites a soliton comb in the O band, plus repetition-rate-locked combs at the pump and at an idler beyond 2 micrometres, *Nature Communications* reports."
 ---
 
 Frequency combs from microresonators have become compact sources of many wavelengths, and dissipative solitons are the state that makes them stable. Most work pumps in the telecom C band, which fixes where the comb sits. Moving the comb to another band has required second-harmonic generation or degenerate parametric oscillation, both of which constrain tuning. A pump that is deliberately lossy is a design choice, since efficient coupling needs a resonance that is not too narrow. Pump wavelength is the constraint that has kept soliton combs in the C band, and every scheme that moves the comb pays for it elsewhere.

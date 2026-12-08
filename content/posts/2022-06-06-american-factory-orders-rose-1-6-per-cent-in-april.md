@@ -1,5 +1,5 @@
 ---
-slug: american-factory-orders-rose-1-6-per-cent-in-april
+slug: "american-factory-orders-rose-1-6-per-cent-in-april"
 title: "American factory orders rose 1.6 per cent in April"
 date: "2022-06-06T09:20:00+08:00"
 categories: [economy]

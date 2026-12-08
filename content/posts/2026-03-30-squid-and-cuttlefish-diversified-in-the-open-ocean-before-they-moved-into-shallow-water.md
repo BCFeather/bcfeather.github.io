@@ -1,9 +1,9 @@
 ---
-slug: squid-and-cuttlefish-diversified-in-the-open-ocean-before-they-moved-into-shallow-water
-title: Squid and cuttlefish diversified in the open ocean before they moved into shallow water
-date: 2026-03-30T16:50:00+08:00
+slug: "squid-and-cuttlefish-diversified-in-the-open-ocean-before-they-moved-into-shallow-water"
+title: "Squid and cuttlefish diversified in the open ocean before they moved into shallow water"
+date: "2026-03-30T16:50:00+08:00"
 categories: [science]
-description: A phylogenomic analysis that adds three high-quality genomes resolves decapodiform squid into open-ocean and coastal clades, dates their rapid mid-Cretaceous cladogenesis in the deep ocean, and shows a long fuse before their radiation into shallow water after the Cretaceous-Palaeogene extinction, *Nature Ecology and Evolution* reports.
+description: "A phylogenomic analysis that adds three high-quality genomes resolves decapodiform squid into open-ocean and coastal clades, dates their rapid mid-Cretaceous cladogenesis in the deep ocean, and shows a long fuse before their radiation into shallow water after the Cretaceous-Palaeogene extinction, *Nature Ecology and Evolution* reports."
 ---
 
 Squid and cuttlefish are diverse in coastal water and in the open ocean, and the order in which those habitats were occupied is a question for phylogeny. Fossil evidence for soft-bodied animals is thin, so the timing has to come from genomes. A tree with the wrong topology cannot answer a question about habitat. A soft-bodied group leaves few fossils, which is why the timing has to come from genomes. Topology comes first, since a habitat history read from a wrong tree is not interpretable.

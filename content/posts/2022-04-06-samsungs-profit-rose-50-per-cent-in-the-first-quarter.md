@@ -1,5 +1,5 @@
 ---
-slug: samsungs-profit-rose-50-per-cent-in-the-first-quarter
+slug: "samsungs-profit-rose-50-per-cent-in-the-first-quarter"
 title: "Samsung's profit rose 50 per cent in the first quarter"
 date: "2022-04-06T09:20:00+08:00"
 categories: [technology]

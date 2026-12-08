@@ -1,9 +1,9 @@
 ---
-slug: ten-by-ten-memristor-taste-buds-on-a-wafer-sort-salty-from-plain
-title: Ten-by-ten memristor taste buds on a wafer sort salty from plain
-date: 2026-01-06T11:20:00+08:00
+slug: "ten-by-ten-memristor-taste-buds-on-a-wafer-sort-salty-from-plain"
+title: "Ten-by-ten memristor taste buds on a wafer sort salty from plain"
+date: "2026-01-06T11:20:00+08:00"
 categories: [science]
-description: A monolithic cell-on-memristor array of 10×10 oscillatory chemoreceptors, fabricated with CMOS-compatible processes at 51 pixels per inch, classifies salty taste, *Nature Materials* reports.
+description: "A monolithic cell-on-memristor array of 10×10 oscillatory chemoreceptors, fabricated with CMOS-compatible processes at 51 pixels per inch, classifies salty taste, *Nature Materials* reports."
 ---
 
 Electronic tongues have existed for years, and most of them work by measuring impedance across an electrode array. The measurement is accurate and the fabrication is not scalable, because each sensor needs its own conditioning and its own wiring. Biological taste solves the problem differently, by encoding concentration as spikes and sending those spikes down a small number of nerves. A scalable sensor array is the missing piece in most electronic tongues, and the missing piece is usually the wiring rather than the chemistry.

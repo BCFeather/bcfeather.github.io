@@ -1,5 +1,5 @@
 ---
-slug: north-america-largest-no-take-marine-park-left-industrial-catches-unchanged
+slug: "north-america-largest-no-take-marine-park-left-industrial-catches-unchanged"
 title: "North America largest no-take marine park left industrial catches unchanged"
 date: "2023-05-31T09:25:00+08:00"
 categories: [science]

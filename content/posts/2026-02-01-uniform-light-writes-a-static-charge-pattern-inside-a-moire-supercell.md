@@ -1,9 +1,9 @@
 ---
-slug: uniform-light-writes-a-static-charge-pattern-inside-a-moire-supercell
-title: Uniform light writes a static charge pattern inside a moiré supercell
-date: 2026-02-01T17:45:00+08:00
+slug: "uniform-light-writes-a-static-charge-pattern-inside-a-moire-supercell"
+title: "Uniform light writes a static charge pattern inside a moiré supercell"
+date: "2026-02-01T17:45:00+08:00"
 categories: [science]
-description: A second-order response theory shows that uniform illumination drives a static, spatially nonuniform charge redistribution within a moiré supercell, demonstrated for twisted bilayer MoTe2, *Physical Review Letters* reports.
+description: "A second-order response theory shows that uniform illumination drives a static, spatially nonuniform charge redistribution within a moiré supercell, demonstrated for twisted bilayer MoTe2, *Physical Review Letters* reports."
 ---
 
 Nonlinear optics in an ordinary crystal is described by unit-cell averages, because the lattice is too small to resolve. A moiré superlattice has a period of tens of nanometres, which is large enough that the response can vary across a single supercell. That variation is a degree of freedom the usual theory averages away. A large supercell turns a spatial average into a map, and a map is where new physics usually appears.

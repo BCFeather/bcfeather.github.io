@@ -1,9 +1,9 @@
 ---
-slug: chatgpt-health-undertriaged-52-percent-of-emergency-vignettes-and-drifted-when-relatives-downplayed-symptoms
-title: ChatGPT Health undertriaged 52 per cent of emergency vignettes and drifted when relatives downplayed symptoms
-date: 2026-02-23T14:45:00+08:00
+slug: "chatgpt-health-undertriaged-52-percent-of-emergency-vignettes-and-drifted-when-relatives-downplayed-symptoms"
+title: "ChatGPT Health undertriaged 52 per cent of emergency vignettes and drifted when relatives downplayed symptoms"
+date: "2026-02-23T14:45:00+08:00"
 categories: [science]
-description: Across 960 triage responses to 60 clinician-authored vignettes, ChatGPT Health failed most often at clinical extremes, sending 52 per cent of emergencies to 24 to 48 hour evaluation, and shifted further when family minimized symptoms, *Nature Medicine* reports.
+description: "Across 960 triage responses to 60 clinician-authored vignettes, ChatGPT Health failed most often at clinical extremes, sending 52 per cent of emergencies to 24 to 48 hour evaluation, and shifted further when family minimized symptoms, *Nature Medicine* reports."
 ---
 
 Consumer symptom checkers are consulted before a clinician is, so their triage advice decides whether a patient stays home or goes to an emergency department. ChatGPT Health launched in January 2026 and reached millions of users within weeks. Whether its recommendations hold at the dangerous ends of the clinical range is a testable question. Triage decides where a patient is seen, and it is the part of medicine a chatbot influences most directly. A missed emergency is the failure that matters, since the cost of delay is measured in organs.

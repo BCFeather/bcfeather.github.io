@@ -1,9 +1,9 @@
 ---
-slug: a-rewired-maize-e3-ligase-buys-cold-tolerance-without-losing-phosphate-uptake
-title: A rewired maize E3 ligase buys cold tolerance without losing phosphate uptake
-date: 2026-02-25T16:40:00+08:00
+slug: "a-rewired-maize-e3-ligase-buys-cold-tolerance-without-losing-phosphate-uptake"
+title: "A rewired maize E3 ligase buys cold tolerance without losing phosphate uptake"
+date: "2026-02-25T16:40:00+08:00"
 categories: [science]
-description: Editing the ubiquitin ligase NLA so it still targets JAZ11 but no longer blocks the phosphate transporter PT4 gives maize cold tolerance and higher phosphorus uptake, *Nature* reports.
+description: "Editing the ubiquitin ligase NLA so it still targets JAZ11 but no longer blocks the phosphate transporter PT4 gives maize cold tolerance and higher phosphorus uptake, *Nature* reports."
 ---
 
 Cold soil slows root growth and, with it, the uptake of phosphate, so a cold spring costs both yield and fertilizer efficiency. Breeding for cold tolerance has therefore tended to increase the phosphorus that farmers must apply. A single regulator that controls both traits would be a way out of the trade-off, if the two functions could be separated. Phosphate rock is a finite resource concentrated in a few countries, so efficiency in the plant is a strategic question as well as an agronomic one.

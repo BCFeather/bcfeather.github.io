@@ -1,9 +1,9 @@
 ---
-slug: diamond-deepclust-sorts-19-billion-proteins-into-544-million-clusters-and-improves-alphafold2
-title: DIAMOND DeepClust sorts 19 billion proteins into 544 million clusters and improves AlphaFold2
-date: 2026-03-24T09:25:00+08:00
+slug: "diamond-deepclust-sorts-19-billion-proteins-into-544-million-clusters-and-improves-alphafold2"
+title: "DIAMOND DeepClust sorts 19 billion proteins into 544 million clusters and improves AlphaFold2"
+date: "2026-03-24T09:25:00+08:00"
 categories: [science]
-description: A cascaded clustering method scales to trillions of sequences, aggregates 19 billion biosphere proteins into 544 million nonsingleton clusters, and the resulting database improves structure prediction with AlphaFold2, *Nature Methods* reports.
+description: "A cascaded clustering method scales to trillions of sequences, aggregates 19 billion biosphere proteins into 544 million nonsingleton clusters, and the resulting database improves structure prediction with AlphaFold2, *Nature Methods* reports."
 ---
 
 Comparative genomics now compares billions of proteins, and a multiple sequence alignment needs a set of homologues to be useful. Clustering is how that set is defined, and clustering at planetary scale must stay sensitive at low identity, where homologues are faint. Structure prediction depends on the depth of the alignment, so a missed homologue is a worse model. Deep alignments improve a model because covariation between positions is the signal a structure predictor learns from. Clustering is also how a protein family is counted, and the count changes with the identity threshold.

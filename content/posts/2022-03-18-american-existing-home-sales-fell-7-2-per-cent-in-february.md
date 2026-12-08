@@ -1,5 +1,5 @@
 ---
-slug: american-existing-home-sales-fell-7-2-per-cent-in-february
+slug: "american-existing-home-sales-fell-7-2-per-cent-in-february"
 title: "American existing home sales fell 7.2 per cent in February"
 date: "2022-03-18T09:20:00+08:00"
 categories: [economy]

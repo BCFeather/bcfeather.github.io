@@ -1,9 +1,9 @@
 ---
-slug: andes-virus-glycoprotein-tetramers-resolved-at-2-35-angstroms-in-a-virus-like-particle
-title: Andes virus glycoprotein tetramers resolved at 2.35 angstroms in a virus-like particle
-date: 2026-02-27T09:55:00+08:00
+slug: "andes-virus-glycoprotein-tetramers-resolved-at-2-35-angstroms-in-a-virus-like-particle"
+title: "Andes virus glycoprotein tetramers resolved at 2.35 angstroms in a virus-like particle"
+date: "2026-02-27T09:55:00+08:00"
 categories: [science]
-description: A cryo-electron microscopy workflow on virus-like particles yields the 2.35 angstrom structure of the Andes virus glycoprotein tetramer, its lattice and an antibody complex, *Cell* reports.
+description: "A cryo-electron microscopy workflow on virus-like particles yields the 2.35 angstrom structure of the Andes virus glycoprotein tetramer, its lattice and an antibody complex, *Cell* reports."
 ---
 
 Hantaviruses cause haemorrhagic fever with renal syndrome in Eurasia and a cardiopulmonary syndrome in the Americas, and both are driven by the viral glycoprotein. The protein assembles into tetramers that tile the virion surface, and that lattice is what engages receptors and what a vaccine must reproduce. Structures of the tetramer at high resolution had been missing, so assembly and entry could only be modelled. A tetramer that tiles a surface is a repetitive antigen, and repetition is what B cells respond to efficiently. The virion surface is a lattice of these tetramers, so the structure of one is the structure of the coat.

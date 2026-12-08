@@ -1,5 +1,5 @@
 ---
-slug: tnpb-nucleases-give-genome-editing-a-smaller-toolbox
+slug: "tnpb-nucleases-give-genome-editing-a-smaller-toolbox"
 title: "TnpB nucleases give genome editing a smaller toolbox"
 date: "2023-06-29T09:45:00+08:00"
 categories: [science]

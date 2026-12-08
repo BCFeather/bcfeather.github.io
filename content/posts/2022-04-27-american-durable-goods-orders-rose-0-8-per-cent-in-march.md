@@ -1,5 +1,5 @@
 ---
-slug: american-durable-goods-orders-rose-0-8-per-cent-in-march
+slug: "american-durable-goods-orders-rose-0-8-per-cent-in-march"
 title: "American durable goods orders rose 0.8 per cent in March"
 date: "2022-04-27T09:20:00+08:00"
 categories: [economy]

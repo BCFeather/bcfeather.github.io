@@ -1,9 +1,9 @@
 ---
-slug: g4-ligand-chimeras-drag-g-quadruplex-proteins-out-of-chromatin-for-degradation
-title: G4-ligand chimeras drag G-quadruplex proteins out of chromatin for degradation
-date: 2026-03-19T10:05:00+08:00
+slug: "g4-ligand-chimeras-drag-g-quadruplex-proteins-out-of-chromatin-for-degradation"
+title: "G4-ligand chimeras drag G-quadruplex proteins out of chromatin for degradation"
+date: "2026-03-19T10:05:00+08:00"
 categories: [science]
-description: Bifunctional molecules that combine a G-quadruplex ligand with an E3 ligase recruiter degrade G4-binding proteins in their native chromatin context, a route that avoids the need for a direct ligand to the target protein, *Nature Chemistry* reports.
+description: "Bifunctional molecules that combine a G-quadruplex ligand with an E3 ligase recruiter degrade G4-binding proteins in their native chromatin context, a route that avoids the need for a direct ligand to the target protein, *Nature Chemistry* reports."
 ---
 
 Targeted protein degradation has widened the druggable proteome because it removes a protein rather than inhibiting it. Most degraders still begin with a ligand that binds the target directly, and proteins without such a ligand remain out of reach. G-quadruplex structures form at regulatory regions of transcriptionally active genes in open chromatin and are abundant in cancer. Many proteins recognize or remodel them, and none of those proteins is easy to bind selectively. A degrader needs a binding site on the target or a surrogate that stands in for one, and the surrogate is what this work supplies. Cancer cells form more G4 structures than normal cells because their transcription is more active.

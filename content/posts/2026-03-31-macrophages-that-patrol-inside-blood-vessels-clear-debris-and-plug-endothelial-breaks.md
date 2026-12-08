@@ -1,9 +1,9 @@
 ---
-slug: macrophages-that-patrol-inside-blood-vessels-clear-debris-and-plug-endothelial-breaks
-title: Macrophages that patrol inside blood vessels clear debris and plug endothelial breaks
-date: 2026-03-31T13:40:00+08:00
+slug: "macrophages-that-patrol-inside-blood-vessels-clear-debris-and-plug-endothelial-breaks"
+title: "Macrophages that patrol inside blood vessels clear debris and plug endothelial breaks"
+date: "2026-03-31T13:40:00+08:00"
 categories: [science]
-description: Live imaging of zebrafish embryos identifies a macrophage population that resides within blood vessels, patrols the bloodstream, clears foreign particles and unfit cells, and acts as a first responder to endothelial damage, with conserved features in mice, *Nature Immunology* reports.
+description: "Live imaging of zebrafish embryos identifies a macrophage population that resides within blood vessels, patrols the bloodstream, clears foreign particles and unfit cells, and acts as a first responder to endothelial damage, with conserved features in mice, *Nature Immunology* reports."
 ---
 
 Tissue-resident macrophages occupy nearly every organ and take on roles that match the tissue. The vascular network is one of the largest and most widely distributed tissues in the body, and whether it hosts a dedicated macrophage population was unknown. Macrophages in the blood have been treated as monocytes in transit rather than as residents. A resident population is defined by staying in place, and intravascular residence needed live imaging to establish. Monocytes circulate and then leave, and the line between transit and residence is a matter of dwell time.

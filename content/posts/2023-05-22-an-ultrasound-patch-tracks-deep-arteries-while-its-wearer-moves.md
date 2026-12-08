@@ -1,5 +1,5 @@
 ---
-slug: an-ultrasound-patch-tracks-deep-arteries-while-its-wearer-moves
+slug: "an-ultrasound-patch-tracks-deep-arteries-while-its-wearer-moves"
 title: "An ultrasound patch tracks deep arteries while its wearer moves"
 date: "2023-05-22T09:05:00+08:00"
 categories: [science]

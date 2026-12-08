@@ -1,5 +1,5 @@
 ---
-slug: cryo-electron-microscopy-shows-how-the-two-ends-of-an-actin-filament-differ
+slug: "cryo-electron-microscopy-shows-how-the-two-ends-of-an-actin-filament-differ"
 title: "Cryo-electron microscopy shows how the two ends of an actin filament differ"
 date: "2023-05-25T11:15:00+08:00"
 categories: [science]

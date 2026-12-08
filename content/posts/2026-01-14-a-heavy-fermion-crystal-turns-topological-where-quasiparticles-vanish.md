@@ -1,9 +1,9 @@
 ---
-slug: a-heavy-fermion-crystal-turns-topological-where-quasiparticles-vanish
-title: A heavy-fermion crystal turns topological where quasiparticles vanish
-date: 2026-01-14T16:55:00+08:00
+slug: "a-heavy-fermion-crystal-turns-topological-where-quasiparticles-vanish"
+title: "A heavy-fermion crystal turns topological where quasiparticles vanish"
+date: "2026-01-14T16:55:00+08:00"
 categories: [science]
-description: The heavy-fermion compound CeRu4Sn6 becomes a topological semimetal at a Kondo-destruction quantum critical point, where quasiparticles are absent, *Nature Physics* reports.
+description: "The heavy-fermion compound CeRu4Sn6 becomes a topological semimetal at a Kondo-destruction quantum critical point, where quasiparticles are absent, *Nature Physics* reports."
 ---
 
 Electronic topology is usually read off the band structure, which assumes that electrons travel as quasiparticles with a well-defined momentum and mass. Interactions are then added as corrections to that picture. In a quantum critical metal the corrections are not small, and quasiparticles can disappear entirely, which raises the question of what happens to topology when the object that carries it is gone. Heavy fermions are the natural place to look, because their effective mass and their interaction scale are both tunable with pressure.

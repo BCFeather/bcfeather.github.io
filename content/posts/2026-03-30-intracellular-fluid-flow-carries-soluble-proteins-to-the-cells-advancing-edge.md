@@ -1,9 +1,9 @@
 ---
-slug: intracellular-fluid-flow-carries-soluble-proteins-to-the-cells-advancing-edge
-title: Intracellular fluid flow carries soluble proteins to the cell's advancing edge
-date: 2026-03-30T11:10:00+08:00
+slug: "intracellular-fluid-flow-carries-soluble-proteins-to-the-cells-advancing-edge"
+title: "Intracellular fluid flow carries soluble proteins to the cell's advancing edge"
+date: "2026-03-30T11:10:00+08:00"
 categories: [science]
-description: Soluble proteins reach the leading edge of a migrating cell through advection and diffusion inside a specialized cytoplasmic compartment, a directed transport mechanism that vesicular trafficking and microtubules do not explain, *Nature Communications* reports.
+description: "Soluble proteins reach the leading edge of a migrating cell through advection and diffusion inside a specialized cytoplasmic compartment, a directed transport mechanism that vesicular trafficking and microtubules do not explain, *Nature Communications* reports."
 ---
 
 A migrating cell must deliver signalling proteins to its leading edge, and the cytoplasm is crowded. Vesicular trafficking and microtubule transport carry cargo that has a receptor, and soluble proteins have neither. Diffusion alone would spread a protein in every direction. A crowded cytoplasm slows diffusion, which is why a directed mechanism is needed at all. Vesicular trafficking needs a receptor, and a soluble protein has none. A receptor-free cargo has no motor to ride, so the cell needs a bulk mechanism.

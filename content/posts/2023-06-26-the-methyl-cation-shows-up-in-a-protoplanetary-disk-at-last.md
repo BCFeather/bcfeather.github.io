@@ -1,5 +1,5 @@
 ---
-slug: the-methyl-cation-shows-up-in-a-protoplanetary-disk-at-last
+slug: "the-methyl-cation-shows-up-in-a-protoplanetary-disk-at-last"
 title: "The methyl cation shows up in a protoplanetary disk at last"
 date: "2023-06-26T09:30:00+08:00"
 categories: [science]

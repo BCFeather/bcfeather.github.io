@@ -1,6 +1,6 @@
 ---
-slug: fluorooxoborate-crystal-generates-158-nanometre-light-by-phase-matched-doubling
-title: Fluorooxoborate crystal generates 158-nanometre light by phase-matched doubling
+slug: "fluorooxoborate-crystal-generates-158-nanometre-light-by-phase-matched-doubling"
+title: "Fluorooxoborate crystal generates 158-nanometre light by phase-matched doubling"
 date: "2026-01-28T16:40:00+08:00"
 categories: [science]
 description: "A crystal of NH4B4O6F phase-matches second-harmonic generation down to 158.9 nanometres and delivers 4.8 millijoule pulses at 177.3 nanometres with 5.9 per cent conversion, the group reports in *Nature*."

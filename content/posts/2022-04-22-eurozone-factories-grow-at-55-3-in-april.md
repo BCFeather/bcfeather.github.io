@@ -1,5 +1,5 @@
 ---
-slug: eurozone-factories-grow-at-55-3-in-april
+slug: "eurozone-factories-grow-at-55-3-in-april"
 title: "Eurozone factories grow at 55.3 in April"
 date: "2022-04-22T09:20:00+08:00"
 categories: [economy]

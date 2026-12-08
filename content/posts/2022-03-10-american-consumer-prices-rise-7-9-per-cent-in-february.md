@@ -1,5 +1,5 @@
 ---
-slug: american-consumer-prices-rise-7-9-per-cent-in-february
+slug: "american-consumer-prices-rise-7-9-per-cent-in-february"
 title: "American consumer prices rise 7.9 per cent in February"
 date: "2022-03-10T09:20:00+08:00"
 categories: [economy]

@@ -1,5 +1,5 @@
 ---
-slug: desert-foxes-borrowed-the-genes-they-needed-from-older-residents
+slug: "desert-foxes-borrowed-the-genes-they-needed-from-older-residents"
 title: "Desert foxes borrowed the genes they needed from older residents"
 date: "2023-06-12T10:20:00+08:00"
 categories: [science]

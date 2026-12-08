@@ -1,10 +1,10 @@
 ---
 slug: "what-2025-settled-and-what-it-left-open"
-aliases: ["/posts/the-years-ledger-the-accounts-of-2025/"]
 title: "What 2025 settled and what it left open"
 date: "2025-12-27T19:44:00+08:00"
 categories: [culture]
 description: "The year's final days ask for a reading of it, and the reading has to be finished, because a year can be closed only once. The conflicts and the settlements, the decisions and the deferrals, the records and the rituals that the year produced are what the next one starts from."
+aliases: ["/posts/the-years-ledger-the-accounts-of-2025/"]
 ---
 
 Final days of the year ask for a reading of it, and the reading has to be finished, because a year can be closed only once. The conflicts and the settlements, the decisions and the deferrals, the records and the rituals that the year produced now sit behind a date. The temptation at this distance is to arrange the whole of it into a story with a verdict at the end, and the arrangement would leave out most of what happened. What follows is the reading, and its shape will set the shape of the next year.

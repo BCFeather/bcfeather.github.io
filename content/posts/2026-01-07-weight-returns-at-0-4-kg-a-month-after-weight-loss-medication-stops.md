@@ -1,9 +1,9 @@
 ---
-slug: weight-returns-at-0-4-kg-a-month-after-weight-loss-medication-stops
-title: Weight returns at 0.4 kg a month after weight-loss medication stops
-date: 2026-01-07T18:25:00+08:00
+slug: "weight-returns-at-0-4-kg-a-month-after-weight-loss-medication-stops"
+title: "Weight returns at 0.4 kg a month after weight-loss medication stops"
+date: "2026-01-07T18:25:00+08:00"
 categories: [science]
-description: After weight-management medication ends, weight returns at about 0.4 kg a month and cardiometabolic markers are projected back to baseline within 1.4 years, a *BMJ* review finds.
+description: "After weight-management medication ends, weight returns at about 0.4 kg a month and cardiometabolic markers are projected back to baseline within 1.4 years, a *BMJ* review finds."
 ---
 
 Weight-management medications now produce losses that were previously achievable only with surgery, and they are prescribed as long-term therapy for a chronic condition. Prescriptions end, however, for reasons of cost, supply, side effects or a patient's own decision. What happens in the months afterwards is a question that individual trials were not designed to answer. Adipose tissue that has shrunk also reduces its own energy expenditure, and that adaptation outlasts the drug.

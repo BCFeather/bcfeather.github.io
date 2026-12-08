@@ -1,9 +1,9 @@
 ---
-slug: nearly-one-in-ten-cancer-papers-carries-the-marks-of-a-paper-mill
-title: Nearly one in ten cancer papers carries the marks of a paper mill
-date: 2026-01-29T16:50:00+08:00
+slug: "nearly-one-in-ten-cancer-papers-carries-the-marks-of-a-paper-mill"
+title: "Nearly one in ten cancer papers carries the marks of a paper mill"
+date: "2026-01-29T16:50:00+08:00"
 categories: [science]
-description: A classifier trained on retracted paper mill articles flags 9.87% of 2.6 million cancer research papers, including many in high-impact journals, according to a *BMJ* study.
+description: "A classifier trained on retracted paper mill articles flags 9.87% of 2.6 million cancer research papers, including many in high-impact journals, according to a *BMJ* study."
 ---
 
 Paper mills sell authorship on manuscripts that are generated to order, and their output has been visible mainly through retractions. Retraction is slow, incomplete and concentrated in journals that watch for it, so the published literature contains papers that no one has yet marked. Estimating how many requires a signal that can be applied at corpus scale. Retraction is the visible end of a process that begins with a manuscript written to a template and sold to a list of authors. Publishers can screen at submission, and the model is cheap enough to run on every manuscript.

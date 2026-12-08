@@ -1,5 +1,5 @@
 ---
-slug: turkish-inflation-reaches-61-per-cent
+slug: "turkish-inflation-reaches-61-per-cent"
 title: "Turkish inflation reaches 61 per cent"
 date: "2022-04-04T09:20:00+08:00"
 categories: [economy]

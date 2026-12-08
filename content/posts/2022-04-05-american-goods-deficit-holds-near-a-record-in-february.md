@@ -1,5 +1,5 @@
 ---
-slug: american-goods-deficit-holds-near-a-record-in-february
+slug: "american-goods-deficit-holds-near-a-record-in-february"
 title: "American goods deficit holds near a record in February"
 date: "2022-04-05T09:20:00+08:00"
 categories: [economy]

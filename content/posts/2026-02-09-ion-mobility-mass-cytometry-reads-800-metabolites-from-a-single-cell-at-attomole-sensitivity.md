@@ -1,9 +1,9 @@
 ---
-slug: ion-mobility-mass-cytometry-reads-800-metabolites-from-a-single-cell-at-attomole-sensitivity
-title: Ion mobility mass cytometry reads 800 metabolites from a single cell at attomole sensitivity
-date: 2026-02-09T13:30:00+08:00
+slug: "ion-mobility-mass-cytometry-reads-800-metabolites-from-a-single-cell-at-attomole-sensitivity"
+title: "Ion mobility mass cytometry reads 800 metabolites from a single cell at attomole sensitivity"
+date: "2026-02-09T13:30:00+08:00"
 categories: [science]
-description: Ion mobility-resolved mass cytometry with selective ion accumulation detects over 5,000 metabolic peaks and annotates about 800 metabolites per cell at attomole sensitivity, resolving cell types across 45,603 liver cells from ageing mice, *Nature Methods* reports.
+description: "Ion mobility-resolved mass cytometry with selective ion accumulation detects over 5,000 metabolic peaks and annotates about 800 metabolites per cell at attomole sensitivity, resolving cell types across 45,603 liver cells from ageing mice, *Nature Methods* reports."
 ---
 
 Single-cell metabolomics lags behind single-cell transcriptomics because metabolites are small, numerous and chemically diverse. A mass spectrometer must measure thousands of ions from a volume of femtolitres, and the signal is close to the noise. Sensitivity, robustness and coverage have all limited what a single cell can report. Transcriptomics amplifies nucleic acid, and metabolites cannot be amplified, which is the asymmetry behind the gap. A cell holds metabolites across many orders of magnitude in concentration.

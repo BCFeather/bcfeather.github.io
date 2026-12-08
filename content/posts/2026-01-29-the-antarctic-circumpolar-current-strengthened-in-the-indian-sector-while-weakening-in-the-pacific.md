@@ -1,9 +1,9 @@
 ---
-slug: the-antarctic-circumpolar-current-strengthened-in-the-indian-sector-while-weakening-in-the-pacific
-title: The Antarctic Circumpolar Current strengthened in the Indian sector while weakening in the Pacific
-date: 2026-01-29T16:30:00+08:00
+slug: "the-antarctic-circumpolar-current-strengthened-in-the-indian-sector-while-weakening-in-the-pacific"
+title: "The Antarctic Circumpolar Current strengthened in the Indian sector while weakening in the Pacific"
+date: "2026-01-29T16:30:00+08:00"
 categories: [science]
-description: Sediment cores from the Indian sector show the Antarctic Circumpolar Current strengthening in the South Indian Ocean while weakening in the South Pacific over the past million years, *Nature Geoscience* reports.
+description: "Sediment cores from the Indian sector show the Antarctic Circumpolar Current strengthening in the South Indian Ocean while weakening in the South Pacific over the past million years, *Nature Geoscience* reports."
 ---
 
 The Antarctic Circumpolar Current moves more water than any other current and connects the Atlantic, Indian and Pacific basins. Its strength sets how much heat and carbon the Southern Ocean takes up, and it governs the stability of the Antarctic ice sheet. How the current varied before people were measuring it is a question that sediment cores can answer and climate models cannot. A current that circles the globe has no coasts to steer it, and its path is set by the shape of the sea floor and by the winds above.

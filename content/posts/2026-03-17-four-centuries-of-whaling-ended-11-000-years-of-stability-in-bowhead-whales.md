@@ -1,9 +1,9 @@
 ---
-slug: four-centuries-of-whaling-ended-11-000-years-of-stability-in-bowhead-whales
-title: Four centuries of whaling ended 11,000 years of stability in bowhead whales
-date: 2026-03-17T09:55:00+08:00
+slug: "four-centuries-of-whaling-ended-11-000-years-of-stability-in-bowhead-whales"
+title: "Four centuries of whaling ended 11,000 years of stability in bowhead whales"
+date: "2026-03-17T09:55:00+08:00"
 categories: [science]
-description: Paleogenomics and stable isotopes from 206 bowhead fossils, set against 823 radiocarbon-dated specimens, show that populations were stable for 11,000 years before commercial whaling removed that stability, *Cell* reports.
+description: "Paleogenomics and stable isotopes from 206 bowhead fossils, set against 823 radiocarbon-dated specimens, show that populations were stable for 11,000 years before commercial whaling removed that stability, *Cell* reports."
 ---
 
 Bowhead whales live for two centuries and inhabit Arctic waters that have changed repeatedly since the last glaciation. Commercial whaling removed a large share of them between the sixteenth and twentieth centuries. Whether the populations had been stable before that, and how they responded to earlier warm periods, is the baseline that a vulnerability assessment needs. A long-lived whale is a recorder, since its tissues integrate conditions over decades. Whaling is the perturbation with a known date, which makes it a natural experiment.

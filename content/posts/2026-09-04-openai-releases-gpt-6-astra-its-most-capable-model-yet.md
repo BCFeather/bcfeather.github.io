@@ -3,7 +3,7 @@ slug: "openai-releases-gpt-6-astra-its-most-capable-model-yet"
 title: "OpenAI releases GPT-6 Astra, its most capable model yet"
 date: "2026-09-04T09:15:00+08:00"
 categories: [technology]
-description: On 3 September 2026 OpenAI introduced GPT-6 Astra, describing it as its strongest model, with a larger context window, stronger tool use and, for the first time, capabilities at the company's highest level of cybersecurity.
+description: "On 3 September 2026 OpenAI introduced GPT-6 Astra, describing it as its strongest model, with a larger context window, stronger tool use and, for the first time, capabilities at the company's highest level of cybersecurity."
 ---
 
 On 3 September 2026, OpenAI released GPT-6 Astra, a model it describes as the most capable it has built. The launch was a staged one. The model went first to business customers in OpenAI's Trusted Access Program, with access through the API and for subscribers to ChatGPT Plus, Pro, Business and Enterprise expected to follow in the coming days.

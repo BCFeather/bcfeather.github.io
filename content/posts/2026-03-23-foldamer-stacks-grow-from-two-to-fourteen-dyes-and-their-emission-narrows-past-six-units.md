@@ -1,9 +1,9 @@
 ---
-slug: foldamer-stacks-grow-from-two-to-fourteen-dyes-and-their-emission-narrows-past-six-units
-title: Foldamer stacks grow from two to fourteen dyes and their emission narrows past six units
-date: 2026-03-23T14:20:00+08:00
+slug: "foldamer-stacks-grow-from-two-to-fourteen-dyes-and-their-emission-narrows-past-six-units"
+title: "Foldamer stacks grow from two to fourteen dyes and their emission narrows past six units"
+date: "2026-03-23T14:20:00+08:00"
 categories: [science]
-description: An iterative coupling protocol builds a foldamer series of closely stacked dyes from dimer to 14-mer, and spectroscopy shows fluorescence bands narrowing and quantum yield rising once four to six units are present, *Nature Chemistry* reports.
+description: "An iterative coupling protocol builds a foldamer series of closely stacked dyes from dimer to 14-mer, and spectroscopy shows fluorescence bands narrowing and quantum yield rising once four to six units are present, *Nature Chemistry* reports."
 ---
 
 Synthetic models of dye aggregates are usually dimers, because a dimer is easy to make and easy to interpret. Solid-state photophysics depends on how many chromophores interact, and a dimer cannot report the length at which delocalization changes character. Biomacromolecules need dozens of units before a defined secondary structure appears, which suggests that small oligomers are the wrong scale for the question. A series that spans the gap between dimer and polymer is what the field lacks. A dimer has one coupling constant and one geometry, so it cannot separate a change in delocalization from a change in conformation. The series is the experiment that turns that ambiguity into a measurable variable.

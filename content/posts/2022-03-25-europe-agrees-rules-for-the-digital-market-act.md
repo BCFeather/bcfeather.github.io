@@ -1,5 +1,5 @@
 ---
-slug: europe-agrees-rules-for-the-digital-market-act
+slug: "europe-agrees-rules-for-the-digital-market-act"
 title: "Europe agrees rules for the Digital Markets Act"
 date: "2022-03-25T09:20:00+08:00"
 categories: [technology]

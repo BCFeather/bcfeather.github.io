@@ -3,7 +3,7 @@ slug: "from-martial-law-to-the-dock-a-presidents-year-on-trial"
 title: "From martial law to the dock: a president's year on trial"
 date: "2025-11-28T18:20:00+08:00"
 categories: [news]
-description: Six hours of martial law in December 2024 led to impeachment, arrest, removal and a criminal trial that is still running. How South Korea has handled the accusation against Yoon Suk Yeol, and why the slow part matters.
+description: "Six hours of martial law in December 2024 led to impeachment, arrest, removal and a criminal trial that is still running. How South Korea has handled the accusation against Yoon Suk Yeol, and why the slow part matters."
 ---
 
 Shortly after ten on the night of 3 December 2024, the president of South Korea, Yoon Suk Yeol, appeared on television and declared emergency martial law, citing what he called anti-state forces threatening to paralyse the country. The decree banned the National Assembly, political parties and public gatherings, and placed the media under the control of the martial law command. For a few hours, soldiers and police moved towards the Assembly building, and helicopters set down on its grounds. Then the Assembly defied the order. Lawmakers climbed and slipped past the cordon to reach the chamber, and voted 190 to zero to lift the decree. Yoon's government accepted the vote within hours, and by early morning the crisis was over, six hours after it began. It was the first martial law in South Korea in forty-five years.

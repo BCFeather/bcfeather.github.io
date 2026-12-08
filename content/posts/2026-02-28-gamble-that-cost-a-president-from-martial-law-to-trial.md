@@ -3,7 +3,7 @@ slug: "gamble-that-cost-a-president-from-martial-law-to-trial"
 title: "Gamble that cost a president: from martial law to trial in South Korea"
 date: "2026-02-28T19:42:00+08:00"
 categories: [news]
-description: On the night of 3 December 2024 South Korea's president declared martial law; within eighteen months he had been removed by impeachment and was on trial for insurrection. A commentary on how the system absorbed the shock.
+description: "On the night of 3 December 2024 South Korea's president declared martial law; within eighteen months he had been removed by impeachment and was on trial for insurrection. A commentary on how the system absorbed the shock."
 ---
 
 On the night of 3 December 2024, South Korea's president Yoon Suk-yeol declared emergency martial law. He cited the need to root out what he called anti-state forces, and he sent soldiers towards the National Assembly and the election commission. Within hours the legislature voted to lift the decree, and by the next morning Yoon had backed down. What followed was one of the fastest and most consequential falls of a head of state in modern Asia.

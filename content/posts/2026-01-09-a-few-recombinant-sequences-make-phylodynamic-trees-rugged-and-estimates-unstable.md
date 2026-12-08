@@ -1,9 +1,9 @@
 ---
-slug: a-few-recombinant-sequences-make-phylodynamic-trees-rugged-and-estimates-unstable
-title: A few recombinant sequences make phylodynamic trees rugged and estimates unstable
-date: 2026-01-09T13:35:00+08:00
+slug: "a-few-recombinant-sequences-make-phylodynamic-trees-rugged-and-estimates-unstable"
+title: "A few recombinant sequences make phylodynamic trees rugged and estimates unstable"
+date: "2026-01-09T13:35:00+08:00"
 categories: [science]
-description: Fifteen large phylodynamic datasets show a posterior tree landscape that is diffuse and rugged, with a handful of recombinants and recurrent mutants driving the sampling problem, *PNAS* reports.
+description: "Fifteen large phylodynamic datasets show a posterior tree landscape that is diffuse and rugged, with a handful of recombinants and recurrent mutants driving the sampling problem, *PNAS* reports."
 ---
 
 Bayesian phylodynamics estimates epidemic and evolutionary parameters while integrating over the uncertainty of the tree. When a dataset holds little genetic diversity, that uncertainty is large, and the tree is the object that has to be sampled rather than assumed. Sampling a tree space badly produces confident numbers with no support behind them. When the tree is uncertain, every parameter estimated from it inherits that uncertainty, and a wrong tree gives a wrong epidemic curve.

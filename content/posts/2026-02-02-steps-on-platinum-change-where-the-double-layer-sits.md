@@ -1,9 +1,9 @@
 ---
-slug: steps-on-platinum-change-where-the-double-layer-sits
-title: Steps on platinum change where the double layer sits
-date: 2026-02-02T09:20:00+08:00
+slug: "steps-on-platinum-change-where-the-double-layer-sits"
+title: "Steps on platinum change where the double layer sits"
+date: "2026-02-02T09:20:00+08:00"
 categories: [science]
-description: Differential capacitance on platinum surfaces with (110)- or (100)-type steps shows a structure-sensitive minimum, which a continuum model links to the potential of zero free charge, *Nature Chemistry* reports.
+description: "Differential capacitance on platinum surfaces with (110)- or (100)-type steps shows a structure-sensitive minimum, which a continuum model links to the potential of zero free charge, *Nature Chemistry* reports."
 ---
 
 Platinum is the electrode that electrocatalysis is built around, and its surface is never a single facet. Real catalysts expose terraces, steps and defects in a mixture, and the electric double layer that forms on them sets the environment in which reactions run. Understanding that layer on a stepped surface is a prerequisite for understanding the reactions. A capacitance minimum is a convenient landmark because it can be located without a thermodynamic reference.

@@ -1,9 +1,9 @@
 ---
-slug: a-piezoelectric-crystal-could-source-a-qcd-axion-force-strong-enough-to-detect
-title: A piezoelectric crystal could source a QCD axion force strong enough to detect
-date: 2026-02-01T10:30:00+08:00
+slug: "a-piezoelectric-crystal-could-source-a-qcd-axion-force-strong-enough-to-detect"
+title: "A piezoelectric crystal could source a QCD axion force strong enough to detect"
+date: "2026-02-01T10:30:00+08:00"
 categories: [science]
-description: Parity violation in a piezoelectric crystal and aligned nuclear spins would generate an axion-mediated force up to seven orders of magnitude stronger than in vacuum, with a resonant spin-precession readout, *Physical Review Letters* proposes.
+description: "Parity violation in a piezoelectric crystal and aligned nuclear spins would generate an axion-mediated force up to seven orders of magnitude stronger than in vacuum, with a resonant spin-precession readout, *Physical Review Letters* proposes."
 ---
 
 The QCD axion is the standard solution to the strong charge-parity problem, and it is also a dark matter candidate. Its couplings to ordinary matter are small, which is why decades of experiments have covered only part of its mass range. A medium that amplifies the coupling would change what a table-top experiment can reach. A source that amplifies a coupling is worth more than a detector that improves by a factor of two, because the reach scales with the product.

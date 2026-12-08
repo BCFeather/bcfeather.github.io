@@ -1,9 +1,9 @@
 ---
-slug: two-footpoints-in-one-solar-flare-heated-the-chromosphere-by-different-means
-title: Two footpoints in one solar flare heated the chromosphere by different means
-date: 2026-01-06T11:15:00+08:00
+slug: "two-footpoints-in-one-solar-flare-heated-the-chromosphere-by-different-means"
+title: "Two footpoints in one solar flare heated the chromosphere by different means"
+date: "2026-01-06T11:15:00+08:00"
 categories: [science]
-description: Footpoints of two flare ribbons in the same event show different Lyman line ratios, matching simulations driven by particle precipitation in one and thermal conduction in the other, *Nature Astronomy* reports.
+description: "Footpoints of two flare ribbons in the same event show different Lyman line ratios, matching simulations driven by particle precipitation in one and thermal conduction in the other, *Nature Astronomy* reports."
 ---
 
 A solar flare releases magnetic energy in a burst, and most of that energy ends up in the chromosphere, where it heats plasma to millions of kelvin. Hard X-ray observations have pointed to accelerated electrons as the main carrier of that energy. Other carriers exist, and a flare that uses one mechanism at one footpoint and another elsewhere would settle how they share the work. The chromosphere is where the flare's energy becomes light, and the partition between carriers decides the spectrum that follows.

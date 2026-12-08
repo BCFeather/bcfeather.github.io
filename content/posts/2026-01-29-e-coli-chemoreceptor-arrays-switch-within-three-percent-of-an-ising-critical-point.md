@@ -1,9 +1,9 @@
 ---
-slug: e-coli-chemoreceptor-arrays-switch-within-three-percent-of-an-ising-critical-point
-title: E. coli chemoreceptor arrays switch within three per cent of an Ising critical point
-date: 2026-01-29T19:15:00+08:00
+slug: "e-coli-chemoreceptor-arrays-switch-within-three-percent-of-an-ising-critical-point"
+title: "E. coli chemoreceptor arrays switch within three per cent of an Ising critical point"
+date: "2026-01-29T19:15:00+08:00"
 categories: [science]
-description: In vivo FRET of the *E. coli* chemosensory array shows cooperative switching within 3% of the Ising critical point, and adaptation tempers the slowing that criticality brings, *Nature Physics* reports.
+description: "In vivo FRET of the *E. coli* chemosensory array shows cooperative switching within 3% of the Ising critical point, and adaptation tempers the slowing that criticality brings, *Nature Physics* reports."
 ---
 
 A chemotaxis receptor cluster in *Escherichia coli* contains thousands of molecules that switch together, and the switch is what turns a small change in attractant concentration into a usable signal. Cooperative assemblies of this kind have been studied in compact molecular machines, where the states can be counted. An extended membrane-bound array has too many units for that approach, and its collective behaviour has been inferred from response curves instead of observed directly. Receptor clusters are the sensory front end, and the gain of that front end sets how many ligand molecules a cell must sample per decision.

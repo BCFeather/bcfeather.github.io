@@ -1,5 +1,5 @@
 ---
-slug: mass-photometry-catches-synuclein-clustering-before-droplets-form
+slug: "mass-photometry-catches-synuclein-clustering-before-droplets-form"
 title: "Mass photometry catches synuclein clustering before droplets form"
 date: "2023-06-19T09:50:00+08:00"
 categories: [science]

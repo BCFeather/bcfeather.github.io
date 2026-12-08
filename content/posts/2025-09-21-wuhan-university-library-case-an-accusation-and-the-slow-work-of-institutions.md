@@ -3,7 +3,7 @@ slug: "wuhan-university-library-case-an-accusation-and-the-slow-work-of-institut
 title: "Wuhan University library case: an accusation and the slow work of institutions"
 date: "2025-09-21T19:05:00+08:00"
 categories: [society]
-description: The dispute between two students at Wuhan University became one of the most argued-about stories of the summer. After the courts and the university finished their work, the record turned out to be more complicated than anything that went viral.
+description: "The dispute between two students at Wuhan University became one of the most argued-about stories of the summer. After the courts and the university finished their work, the record turned out to be more complicated than anything that went viral."
 ---
 
 For much of this summer, one of the loudest stories on the Chinese internet was a dispute between two students at Wuhan University. It began in 2023, when a female student, Yang, posted online that a male student, Xiao, had sexually harassed her while she studied in a campus library. The university gave Xiao a disciplinary sanction. He denied the allegation, and for a while the story faded. This summer it returned, retold so often that almost everyone had an opinion and almost no one had read the record.

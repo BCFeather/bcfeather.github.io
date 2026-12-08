@@ -1,9 +1,9 @@
 ---
-slug: brown-algae-evolved-a-chromatin-landscape-that-animals-and-plants-do-not-share
-title: Brown algae evolved a chromatin landscape that animals and plants do not share
-date: 2026-03-27T15:45:00+08:00
+slug: "brown-algae-evolved-a-chromatin-landscape-that-animals-and-plants-do-not-share"
+title: "Brown algae evolved a chromatin landscape that animals and plants do not share"
+date: "2026-03-27T15:45:00+08:00"
 categories: [science]
-description: Brown algae, which arose multicellularity independently, carry a chromatin regulatory landscape whose histone modifications and architecture differ from the animal and plant models that define the field, *Nature Ecology and Evolution* reports.
+description: "Brown algae, which arose multicellularity independently, carry a chromatin regulatory landscape whose histone modifications and architecture differ from the animal and plant models that define the field, *Nature Ecology and Evolution* reports."
 ---
 
 Chromatin structure regulates transcription, genome stability and epigenetic inheritance, and almost everything known about it comes from a few animal and plant models. Lineages that became multicellular independently are the test of whether the canonical picture is general. Brown algae are one of those lineages. A field built on a few models has a generality problem, and an independent lineage is the test. Multicellularity arose more than once, and each origin is a separate experiment in regulation. The canonical picture rests on a narrow base, and a narrow base is what an independent lineage tests.

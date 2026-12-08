@@ -1,9 +1,9 @@
 ---
-slug: profiling-maps-4-606-arginine-sites-where-a-drug-could-bind-in-the-human-proteome
-title: Profiling maps 4,606 arginine sites where a drug could bind in the human proteome
-date: 2026-01-02T17:15:00+08:00
+slug: "profiling-maps-4-606-arginine-sites-where-a-drug-could-bind-in-the-human-proteome"
+title: "Profiling maps 4,606 arginine sites where a drug could bind in the human proteome"
+date: "2026-01-02T17:15:00+08:00"
 categories: [science]
-description: Activity-based profiling with phenylglyoxal probes quantifies 4,606 arginine sites in human cells and produces a ligandability map across 60 dicarbonyl compounds, *Nature Chemistry* reports.
+description: "Activity-based profiling with phenylglyoxal probes quantifies 4,606 arginine sites in human cells and produces a ligandability map across 60 dicarbonyl compounds, *Nature Chemistry* reports."
 ---
 
 Arginine carries a positive charge, forms hydrogen bonds and sits at interfaces where proteins meet, which makes it a residue that matters in regulation. It also participates in liquid-liquid phase separation, where its charge balance sets how a condensate forms. Covalent drug discovery has concentrated on cysteine because its thiol is easy to target, and arginine has been left aside as too reactive to control. A proteome-wide map would say whether that assumption is right. A residue that is charged at physiological pH is also one that binds phosphates and carboxylates, which is why interfaces are where it concentrates.

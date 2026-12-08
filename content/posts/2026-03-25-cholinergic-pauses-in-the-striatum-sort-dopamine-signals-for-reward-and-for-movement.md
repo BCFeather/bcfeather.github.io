@@ -1,9 +1,9 @@
 ---
-slug: cholinergic-pauses-in-the-striatum-sort-dopamine-signals-for-reward-and-for-movement
-title: Cholinergic pauses in the striatum sort dopamine signals for reward and for movement
-date: 2026-03-25T09:35:00+08:00
+slug: "cholinergic-pauses-in-the-striatum-sort-dopamine-signals-for-reward-and-for-movement"
+title: "Cholinergic pauses in the striatum sort dopamine signals for reward and for movement"
+date: "2026-03-25T09:35:00+08:00"
 categories: [science]
-description: Simultaneous optical recording of dopamine and acetylcholine in the rat dorsomedial striatum shows that reward cues evoke cholinergic dips at different phases relative to dopamine, and the phase decides what the dopamine signal predicts, *Nature Neuroscience* reports.
+description: "Simultaneous optical recording of dopamine and acetylcholine in the rat dorsomedial striatum shows that reward cues evoke cholinergic dips at different phases relative to dopamine, and the phase decides what the dopamine signal predicts, *Nature Neuroscience* reports."
 ---
 
 Midbrain dopamine neurons carry two messages at once, one about reward and one about movement vigour. A neuron that fires for both produces a stream that a downstream cell must interpret. Cholinergic interneurons in the striatum were proposed to gate dopamine-dependent plasticity, and the proposal had not been tested in a behaving animal. A dopamine signal alone is ambiguous, and the ambiguity is a wiring problem that a circuit must solve. The two messages reach the same cells, so the discrimination has to happen locally.

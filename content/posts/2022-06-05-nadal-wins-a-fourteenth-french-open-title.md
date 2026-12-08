@@ -1,5 +1,5 @@
 ---
-slug: nadal-wins-a-fourteenth-french-open-title
+slug: "nadal-wins-a-fourteenth-french-open-title"
 title: "Nadal wins a fourteenth French Open title"
 date: "2022-06-05T09:20:00+08:00"
 categories: [sport]

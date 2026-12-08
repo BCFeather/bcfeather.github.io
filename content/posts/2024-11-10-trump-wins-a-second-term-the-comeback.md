@@ -3,7 +3,7 @@ slug: "trump-wins-a-second-term-the-comeback"
 title: "Trump wins a second term: the comeback that defied the polls"
 date: "2024-11-10T08:47:00+08:00"
 categories: [news]
-description: On 5 November 2024 Donald Trump defeated Kamala Harris to return to the White House, winning the popular vote for the first time for a Republican since 2004. Here is what the result meant and why it happened.
+description: "On 5 November 2024 Donald Trump defeated Kamala Harris to return to the White House, winning the popular vote for the first time for a Republican since 2004. Here is what the result meant and why it happened."
 ---
 
 On 5 November 2024, Donald Trump won a second term in the White House, beating Vice-President Kamala Harris to become the first president since Grover Cleveland in 1892 to serve two non-consecutive terms. The result became clear in the early hours of the following morning, when Trump swept the seven states that mattered most and crossed the 270 electoral votes he needed.

@@ -1,5 +1,5 @@
 ---
-slug: satellites-cut-the-model-spread-for-stratospheric-water-vapour
+slug: "satellites-cut-the-model-spread-for-stratospheric-water-vapour"
 title: "Satellites cut the model spread for stratospheric water vapour"
 date: "2023-06-15T11:05:00+08:00"
 categories: [science]

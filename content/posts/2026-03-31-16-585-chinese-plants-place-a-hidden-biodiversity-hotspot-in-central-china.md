@@ -1,9 +1,9 @@
 ---
-slug: 16-585-chinese-plants-place-a-hidden-biodiversity-hotspot-in-central-china
-title: 16,585 Chinese plants place a hidden biodiversity hotspot in Central China
-date: 2026-03-31T10:50:00+08:00
+slug: "16-585-chinese-plants-place-a-hidden-biodiversity-hotspot-in-central-china"
+title: "16,585 Chinese plants place a hidden biodiversity hotspot in Central China"
+date: "2026-03-31T10:50:00+08:00"
 categories: [science]
-description: A dated phylogeny of 16,585 native Chinese vascular plants shows genera arriving in the Oligocene and Miocene, speciation concentrated in the Pleistocene, and a conservation gap in Central China, *Nature Ecology and Evolution* reports.
+description: "A dated phylogeny of 16,585 native Chinese vascular plants shows genera arriving in the Oligocene and Miocene, speciation concentrated in the Pleistocene, and a conservation gap in Central China, *Nature Ecology and Evolution* reports."
 ---
 
 Conservation priority depends on knowing where endemic species sit and how long they have been there. Neo-endemism and palaeo-endemism are different targets, since one marks recent speciation and the other the survival of old lineages. Megadiverse regions lack the phylogenies that would separate them, and China is the largest of those gaps. A phylogeny is the only record that separates a lineage's age from a species' age, and conservation needs both. China holds roughly a tenth of the world's vascular plant species, which makes its gaps consequential.

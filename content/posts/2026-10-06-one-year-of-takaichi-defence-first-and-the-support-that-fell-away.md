@@ -3,7 +3,7 @@ slug: "one-year-of-takaichi-defence-first-and-the-support-that-fell-away"
 title: "One year of Takaichi: defence first, and the support that fell away"
 date: "2026-10-06T21:08:00+08:00"
 categories: [news]
-description: A year after Takaichi Sanae became Japan's first female prime minister, her defence agenda is unmistakable and her approval rating is sliding. A review of what the year has shown.
+description: "A year after Takaichi Sanae became Japan's first female prime minister, her defence agenda is unmistakable and her approval rating is sliding. A review of what the year has shown."
 ---
 
 A year after Takaichi Sanae became Japan's first female prime minister, the anniversary is being marked less with celebration than with opinion polls. A Kyodo survey published on 18 October put cabinet support at 49.1 per cent, the first time it has fallen below half under her government; a Jiji Press survey this month had it lower still, at 42.4 per cent, after five consecutive months of decline. The approval wave that carried her into office in October 2025 has receded.

@@ -1,9 +1,9 @@
 ---
-slug: pyruvate-attaches-to-stat1-and-switches-off-interferon-signalling
-title: Pyruvate attaches to STAT1 and switches off interferon signalling
-date: 2026-02-27T15:10:00+08:00
+slug: "pyruvate-attaches-to-stat1-and-switches-off-interferon-signalling"
+title: "Pyruvate attaches to STAT1 and switches off interferon signalling"
+date: "2026-02-27T15:10:00+08:00"
 categories: [science]
-description: High glucose drives pyruvylation of STAT1 at lysine 201, which blocks STAT1-STAT2 association and suppresses type I interferon immunity in mice and human cells, *Cell* reports.
+description: "High glucose drives pyruvylation of STAT1 at lysine 201, which blocks STAT1-STAT2 association and suppresses type I interferon immunity in mice and human cells, *Cell* reports."
 ---
 
 Glycolysis ends at pyruvate, and the molecule has been understood as a fuel and a building block. Whether it also modifies proteins was not a question the field asked, because the chemistry of a keto acid attaching to a lysine had not been described as a regulatory event. Interferon signalling, meanwhile, is known to be sensitive to the metabolic state of the cell. A keto acid is a plausible modifying group because it is electrophilic and abundant, and abundance is what a regulatory modification needs.

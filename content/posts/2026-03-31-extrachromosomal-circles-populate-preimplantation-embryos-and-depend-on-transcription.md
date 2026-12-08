@@ -1,9 +1,9 @@
 ---
-slug: extrachromosomal-circles-populate-preimplantation-embryos-and-depend-on-transcription
-title: Extrachromosomal circles populate preimplantation embryos and depend on transcription
-date: 2026-03-31T13:15:00+08:00
+slug: "extrachromosomal-circles-populate-preimplantation-embryos-and-depend-on-transcription"
+title: "Extrachromosomal circles populate preimplantation embryos and depend on transcription"
+date: "2026-03-31T13:15:00+08:00"
 categories: [science]
-description: Extrachromosomal circular DNA is widespread in mammalian preimplantation embryos, carries homologous junctions, arises from regions marked by active histones and RNA polymerase II, and rises when the Fanconi anaemia pathway is disrupted, *Nature Communications* reports.
+description: "Extrachromosomal circular DNA is widespread in mammalian preimplantation embryos, carries homologous junctions, arises from regions marked by active histones and RNA polymerase II, and rises when the Fanconi anaemia pathway is disrupted, *Nature Communications* reports."
 ---
 
 Extrachromosomal circular DNA is a class of element that carries genes outside the chromosomes and is implicated in genomic stability and in gene regulation. Its role in early development had not been examined, because the material is scarce and the embryo is small. Preimplantation development is the window in which the genome is reprogrammed, which makes it the place to look. A small embryo is a hard sample, and scarcity is why the element went unstudied for so long. Reprogramming is the process that makes the window interesting, since the genome is being reorganized.

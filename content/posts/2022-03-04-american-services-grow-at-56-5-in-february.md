@@ -1,5 +1,5 @@
 ---
-slug: american-services-grow-at-56-5-in-february
+slug: "american-services-grow-at-56-5-in-february"
 title: "American services grow at 56.5 in February"
 date: "2022-03-04T09:20:00+08:00"
 categories: [economy]

@@ -1,7 +1,7 @@
 ---
 slug: "sperm-whales-lift-a-newborn-to-the-surface-within-a-minute-of-birth"
 title: "Sperm whales lift a newborn to the surface within a minute of birth"
-date: 2026-03-27T10:00:00+08:00
+date: "2026-03-27T10:00:00+08:00"
 categories: [science]
 description: "Sperm whales lift a newborn to the surface within a minute of birth"
 ---

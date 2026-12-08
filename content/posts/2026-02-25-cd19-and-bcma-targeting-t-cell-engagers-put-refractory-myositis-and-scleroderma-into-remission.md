@@ -1,9 +1,9 @@
 ---
-slug: cd19-and-bcma-targeting-t-cell-engagers-put-refractory-myositis-and-scleroderma-into-remission
-title: CD19- and BCMA-targeting T cell engagers put refractory myositis and scleroderma into remission
-date: 2026-02-25T10:25:00+08:00
+slug: "cd19-and-bcma-targeting-t-cell-engagers-put-refractory-myositis-and-scleroderma-into-remission"
+title: "CD19- and BCMA-targeting T cell engagers put refractory myositis and scleroderma into remission"
+date: "2026-02-25T10:25:00+08:00"
 categories: [science]
-description: Compassionate-use blinatumomab and teclistamab depleted B cells in muscle and skin, lowered autoantibody titres and improved refractory antisynthetase syndrome and systemic sclerosis, with rituximab maintenance holding the response, *Nature Medicine* reports.
+description: "Compassionate-use blinatumomab and teclistamab depleted B cells in muscle and skin, lowered autoantibody titres and improved refractory antisynthetase syndrome and systemic sclerosis, with rituximab maintenance holding the response, *Nature Medicine* reports."
 ---
 
 Connective tissue diseases such as antisynthetase syndrome and systemic sclerosis have no approved therapy for the refractory cases, and patients who fail conventional immunosuppression accumulate organ damage. B cells are central to both, which is why depletion strategies have been tried. Engineered T cell engagers are a more aggressive form of depletion than antibody therapy. Cytopenias and infections are the visible cost of depletion, and the report includes them. Compassionate use means these patients had no trial option, which sets the risk tolerance.

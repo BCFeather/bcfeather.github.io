@@ -1,5 +1,5 @@
 ---
-slug: rabbit-and-mouse-embryos-converge-on-one-body-plan-at-the-same-hour
+slug: "rabbit-and-mouse-embryos-converge-on-one-body-plan-at-the-same-hour"
 title: "Rabbit and mouse embryos converge on one body plan at the same hour"
 date: "2023-05-19T10:50:00+08:00"
 categories: [science]

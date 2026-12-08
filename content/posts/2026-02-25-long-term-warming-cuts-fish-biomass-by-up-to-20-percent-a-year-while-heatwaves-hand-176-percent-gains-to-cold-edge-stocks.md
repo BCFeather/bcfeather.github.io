@@ -1,9 +1,9 @@
 ---
-slug: long-term-warming-cuts-fish-biomass-by-up-to-20-percent-a-year-while-heatwaves-hand-176-percent-gains-to-cold-edge-stocks
-title: Long-term warming cuts fish biomass by up to 20 per cent a year while heatwaves hand 176 per cent gains to cold-edge stocks
-date: 2026-02-25T16:20:00+08:00
+slug: "long-term-warming-cuts-fish-biomass-by-up-to-20-percent-a-year-while-heatwaves-hand-176-percent-gains-to-cold-edge-stocks"
+title: "Long-term warming cuts fish biomass by up to 20 per cent a year while heatwaves hand 176 per cent gains to cold-edge stocks"
+date: "2026-02-25T16:20:00+08:00"
 categories: [science]
-description: Across 702,037 biomass estimates from 33,990 fish populations, chronic warming reduced biomass by as much as 19.8 per cent annually, while short heatwaves cost warm-edge stocks 43.4 per cent and gave cold-edge stocks gains of up to 176 per cent, *Nature Ecology and Evolution* reports.
+description: "Across 702,037 biomass estimates from 33,990 fish populations, chronic warming reduced biomass by as much as 19.8 per cent annually, while short heatwaves cost warm-edge stocks 43.4 per cent and gave cold-edge stocks gains of up to 176 per cent, *Nature Ecology and Evolution* reports."
 ---
 
 Marine fish stocks face three temperature pressures at once: a slow trend, year-to-year variability and discrete heatwaves. Studies usually estimate one of them, because separating the three requires a dataset long enough to hold all three signals. Without separation, a management plan cannot tell a transient gain from a durable loss. The three terms differ in timescale by orders of magnitude, and a dataset spanning three decades is the minimum needed to separate them. Survey programmes vary in gear and season, which is why the authors modelled change in biomass rather than absolute biomass.

@@ -3,7 +3,7 @@ slug: "the-united-states-seizes-venezuelas-president"
 title: "Arrest of Venezuela's president tests head-of-state immunity"
 date: "2026-01-04T11:20:00+08:00"
 categories: [news]
-description: In the early hours of 3 January 2026, US forces raided Caracas and flew President Nicolás Maduro and his wife to the United States. The arrest of a sitting head of state has no modern precedent.
+description: "In the early hours of 3 January 2026, US forces raided Caracas and flew President Nicolás Maduro and his wife to the United States. The arrest of a sitting head of state has no modern precedent."
 ---
 
 In the early hours of 3 January 2026, United States special operations forces carried out a raid on Caracas and took Nicolás Maduro, Venezuela's president, along with his wife Cilia Flores, out of the country. Hours later they appeared in federal court in New York, facing charges of drug trafficking and related offences. Maduro said he was innocent.

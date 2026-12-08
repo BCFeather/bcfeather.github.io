@@ -1,9 +1,9 @@
 ---
-slug: a-two-stage-electrochemical-loop-releases-pure-carbon-dioxide-at-4-5-gigajoules-per-tonne
-title: A two-stage electrochemical loop releases pure carbon dioxide at 4.5 gigajoules per tonne
-date: 2026-02-27T16:05:00+08:00
+slug: "a-two-stage-electrochemical-loop-releases-pure-carbon-dioxide-at-4-5-gigajoules-per-tonne"
+title: "A two-stage electrochemical loop releases pure carbon dioxide at 4.5 gigajoules per tonne"
+date: "2026-02-27T16:05:00+08:00"
 categories: [science]
-description: A hydrogen loop shifts a capture liquid from pH 13.5 to 9 and a manganese oxide redox couple then releases pure carbon dioxide, for a measured 4.5 gigajoules per tonne, *PNAS* reports.
+description: "A hydrogen loop shifts a capture liquid from pH 13.5 to 9 and a manganese oxide redox couple then releases pure carbon dioxide, for a measured 4.5 gigajoules per tonne, *PNAS* reports."
 ---
 
 Direct air capture removes carbon dioxide from the atmosphere, and the energy is spent twice: once to capture and again to release the gas in a form that can be stored. Release is the step that has kept electrochemical routes from being practical, because the gas often comes out mixed with something else. Capture liquids differ in pH, and a release system that works at 13.5 is a different device from one that works at 9.

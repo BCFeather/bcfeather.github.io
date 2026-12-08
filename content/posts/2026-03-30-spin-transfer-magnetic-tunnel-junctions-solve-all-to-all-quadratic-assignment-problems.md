@@ -1,9 +1,9 @@
 ---
-slug: spin-transfer-magnetic-tunnel-junctions-solve-all-to-all-quadratic-assignment-problems
-title: Spin-transfer magnetic tunnel junctions solve all-to-all quadratic assignment problems
-date: 2026-03-30T13:05:00+08:00
+slug: "spin-transfer-magnetic-tunnel-junctions-solve-all-to-all-quadratic-assignment-problems"
+title: "Spin-transfer magnetic tunnel junctions solve all-to-all quadratic assignment problems"
+date: "2026-03-30T13:05:00+08:00"
 categories: [science]
-description: A scalable probabilistic processor built from spin-transfer-torque magnetic tunnel junctions solves all-to-all connected quadratic assignment problems, an optimization route that avoids the energy cost of conventional search, *Nature Communications* reports.
+description: "A scalable probabilistic processor built from spin-transfer-torque magnetic tunnel junctions solves all-to-all connected quadratic assignment problems, an optimization route that avoids the energy cost of conventional search, *Nature Communications* reports."
 ---
 
 Combinatorial optimization is slow and energy-hungry on a conventional processor, because the search is sequential and the state space grows factorially. Quantum annealers offer a different route and are still early. Probabilistic computing sits between them, using stochastic devices to explore a landscape in parallel. A conventional processor explores a landscape one step at a time, which is why the search is slow. Stochastic devices explore in parallel, and parallel exploration is the whole point of the approach. A factorial state space is the reason a sequential search cannot be rescued by a faster clock.

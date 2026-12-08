@@ -1,9 +1,9 @@
 ---
-slug: a-lead-chloride-co-source-orients-perovskite-grains-face-up-in-all-vacuum-solar-cells-at-18-35-percent
-title: A lead chloride co-source orients perovskite grains face-up in all-vacuum solar cells at 18.35 per cent
-date: 2026-02-23T11:50:00+08:00
+slug: "a-lead-chloride-co-source-orients-perovskite-grains-face-up-in-all-vacuum-solar-cells-at-18-35-percent"
+title: "A lead chloride co-source orients perovskite grains face-up in all-vacuum solar cells at 18.35 per cent"
+date: "2026-02-23T11:50:00+08:00"
 categories: [science]
-description: Co-evaporating a lead chloride source alongside the perovskite precursors produces (100)-oriented films and a certified 18.35 per cent all-vacuum solar cell that keeps 80 per cent of its efficiency for 1,080 hours, *Nature Materials* reports.
+description: "Co-evaporating a lead chloride source alongside the perovskite precursors produces (100)-oriented films and a certified 18.35 per cent all-vacuum solar cell that keeps 80 per cent of its efficiency for 1,080 hours, *Nature Materials* reports."
 ---
 
 Vacuum deposition is the industrial route for coatings: it is solvent-free, uniform over large areas and compatible with textured substrates. All-vacuum perovskite solar cells have trailed solution-processed ones in efficiency and stability, because the evaporated films crystallize poorly. Improving film quality is therefore the gate on the whole approach. A wide-bandgap absorber is designed to sit on silicon, where it absorbs the blue part of the spectrum.

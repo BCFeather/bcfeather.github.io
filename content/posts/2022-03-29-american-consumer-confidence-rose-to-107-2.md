@@ -1,5 +1,5 @@
 ---
-slug: american-consumer-confidence-rose-to-107-2
+slug: "american-consumer-confidence-rose-to-107-2"
 title: "American consumer confidence rose to 107.2"
 date: "2022-03-29T09:20:00+08:00"
 categories: [economy]

@@ -1,9 +1,9 @@
 ---
-slug: a-nearly-isotropic-cobalt-iron-boron-film-holds-its-magnetization-upside-down-like-a-kapitza-pendulum
-title: A nearly isotropic cobalt iron boron film holds its magnetization upside down like a Kapitza pendulum
-date: 2026-03-04T14:05:00+08:00
+slug: "a-nearly-isotropic-cobalt-iron-boron-film-holds-its-magnetization-upside-down-like-a-kapitza-pendulum"
+title: "A nearly isotropic cobalt iron boron film holds its magnetization upside down like a Kapitza pendulum"
+date: "2026-03-04T14:05:00+08:00"
 categories: [science]
-description: A growth and annealing protocol that cancels interface and shape anisotropy in cobalt iron boron films lets a spin-transfer torque stabilize magnetization against an applied field at low current, realizing a spintronic analogue of the Kapitza pendulum, *Nature Materials* reports.
+description: "A growth and annealing protocol that cancels interface and shape anisotropy in cobalt iron boron films lets a spin-transfer torque stabilize magnetization against an applied field at low current, realizing a spintronic analogue of the Kapitza pendulum, *Nature Materials* reports."
 ---
 
 Spin-transfer torque controls magnetization with a current, and it usually works against magnetic relaxation. A torque that opposes relaxation can destabilize a state, which is the basis of switching. Stabilizing a state that a field would otherwise flip is the harder direction, and it needs the torque to dominate relaxation at low current. Anisotropy is what usually pins a magnet, and removing it lets the torque set the state. Stabilizing against a field is the inverse of switching, and the two need different current ranges.

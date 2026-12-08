@@ -1,5 +1,5 @@
 ---
-slug: air-travel-carried-omicron-to-eighty-countries-in-a-hundred-days
+slug: "air-travel-carried-omicron-to-eighty-countries-in-a-hundred-days"
 title: "Air travel carried Omicron to more than eighty countries in a hundred days"
 date: "2023-06-07T09:15:00+08:00"
 categories: [science]

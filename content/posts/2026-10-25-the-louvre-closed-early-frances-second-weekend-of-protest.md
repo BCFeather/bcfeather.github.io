@@ -3,7 +3,7 @@ slug: "the-louvre-closed-early-frances-second-weekend-of-protest"
 title: "France's second weekend of protest closes the Louvre early"
 date: "2026-10-25T16:32:00+08:00"
 categories: [news]
-description: On Saturday 24 October the interior ministry counted 410,000 marchers and the unions 800,000. The Louvre, the Opéra and much of Paris's cultural life stayed shut, the shops boarded up, and a week after the worst rioting in years the government's answer was to ban a march it could not stop.
+description: "On Saturday 24 October the interior ministry counted 410,000 marchers and the unions 800,000. The Louvre, the Opéra and much of Paris's cultural life stayed shut, the shops boarded up, and a week after the worst rioting in years the government's answer was to ban a march it could not stop."
 ---
 
 On Saturday morning the Louvre's glass pyramid sat empty. The museum, with the Orsay, the Orangerie, the Grand Palais, the Picasso and the Petit Palais, had said the day before that it would not open; the Paris Opera closed both of its houses, the art fair in the capital cancelled its weekend programme, and the shops along the Champs-Élysées and around the Place Vendôme put plywood over their windows for the second time in a week. Twenty metro stations stayed shut. The city spent 24 October behind a security cordon, waiting for the second act of a protest movement the government had tried to ban and could not stop.

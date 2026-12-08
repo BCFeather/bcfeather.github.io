@@ -1,5 +1,5 @@
 ---
-slug: british-output-rose-0-8-per-cent-in-january
+slug: "british-output-rose-0-8-per-cent-in-january"
 title: "British output rose 0.8 per cent in January"
 date: "2022-03-11T09:20:00+08:00"
 categories: [economy]

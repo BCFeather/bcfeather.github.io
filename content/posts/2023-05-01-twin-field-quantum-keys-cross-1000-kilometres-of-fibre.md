@@ -1,5 +1,5 @@
 ---
-slug: twin-field-quantum-keys-cross-1000-kilometres-of-fibre
+slug: "twin-field-quantum-keys-cross-1000-kilometres-of-fibre"
 title: "Twin-field quantum key distribution reaches 1002 kilometres of fibre"
 date: "2023-05-01T09:12:00+08:00"
 categories: [science]

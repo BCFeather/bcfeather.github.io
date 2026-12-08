@@ -1,9 +1,9 @@
 ---
-slug: snipe-cleaves-phage-dna-while-it-is-still-being-injected
-title: SNIPE cleaves phage DNA while it is still being injected
-date: 2026-02-25T08:30:00+08:00
+slug: "snipe-cleaves-phage-dna-while-it-is-still-being-injected"
+title: "SNIPE cleaves phage DNA while it is still being injected"
+date: "2026-02-25T08:30:00+08:00"
 categories: [science]
-description: A membrane-bound bacterial nuclease called SNIPE cuts phage lambda DNA as it enters the cell, defending against siphoviruses without recognizing any sequence, *Nature* reports.
+description: "A membrane-bound bacterial nuclease called SNIPE cuts phage lambda DNA as it enters the cell, defending against siphoviruses without recognizing any sequence, *Nature* reports."
 ---
 
 Bacteria defend against phages with systems that recognize the invader, and CRISPR and restriction-modification are the two best studied. Both read a signature, either a sequence or a methylation pattern, and both act after the DNA is inside. A defence that acts earlier would have to intercept the genome at the surface. Entry is the point at which a phage commits, so a defence that acts there has a smaller window and a larger consequence.

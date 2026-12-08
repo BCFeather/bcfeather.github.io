@@ -1,9 +1,9 @@
 ---
-slug: lattice-surgery-entangles-two-distance-three-repetition-codes-on-superconducting-qubits
-title: Lattice surgery entangles two distance-three repetition codes on superconducting qubits
-date: 2026-01-30T11:10:00+08:00
+slug: "lattice-surgery-entangles-two-distance-three-repetition-codes-on-superconducting-qubits"
+title: "Lattice surgery entangles two distance-three repetition codes on superconducting qubits"
+date: "2026-01-30T11:10:00+08:00"
 categories: [science]
-description: Lattice surgery between two distance-three repetition-code qubits, made by splitting one surface-code qubit, improves a decoded two-qubit observable over an unencoded circuit, *Nature Physics* reports.
+description: "Lattice surgery between two distance-three repetition-code qubits, made by splitting one surface-code qubit, improves a decoded two-qubit observable over an unencoded circuit, *Nature Physics* reports."
 ---
 
 A quantum computer large enough to run useful algorithms needs logical qubits whose errors are suppressed below the physical rate. State preservation of a single logical qubit has been demonstrated on several platforms, which shows that a code can hold a memory. Algorithms need more: logical qubits have to be entangled, and gates have to act between them inside the code. The physical error rate has to sit below a threshold for any of this to work, and superconducting chips crossed that line for memories before they crossed it for gates.

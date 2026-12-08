@@ -1,5 +1,5 @@
 ---
-slug: nike-sales-rise-as-north-america-grows
+slug: "nike-sales-rise-as-north-america-grows"
 title: "Nike sales rise as North America grows"
 date: "2022-03-21T09:20:00+08:00"
 categories: [business]

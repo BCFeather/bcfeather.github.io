@@ -1,5 +1,5 @@
 ---
-slug: chinas-exports-rose-14-per-cent-in-march
+slug: "chinas-exports-rose-14-per-cent-in-march"
 title: "China's exports rose 14 per cent in March"
 date: "2022-04-13T09:20:00+08:00"
 categories: [economy]

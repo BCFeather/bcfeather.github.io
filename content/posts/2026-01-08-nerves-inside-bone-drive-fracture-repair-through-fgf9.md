@@ -1,6 +1,6 @@
 ---
-slug: nerves-inside-bone-drive-fracture-repair-through-fgf9
-title: Nerves inside bone drive fracture repair through FGF9
+slug: "nerves-inside-bone-drive-fracture-repair-through-fgf9"
+title: "Nerves inside bone drive fracture repair through FGF9"
 date: "2026-01-08T09:35:00+08:00"
 categories: [science]
 description: "Sensory neurons that supply bone change their gene expression through the phases of healing, and their loss impairs repair while one of the signals they release, FGF9, restores it, the group reports in *Science*."

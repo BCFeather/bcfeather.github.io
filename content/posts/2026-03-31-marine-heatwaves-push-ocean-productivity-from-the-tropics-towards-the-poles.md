@@ -1,9 +1,9 @@
 ---
-slug: marine-heatwaves-push-ocean-productivity-from-the-tropics-towards-the-poles
-title: Marine heatwaves push ocean productivity from the tropics towards the poles
-date: 2026-03-31T14:10:00+08:00
+slug: "marine-heatwaves-push-ocean-productivity-from-the-tropics-towards-the-poles"
+title: "Marine heatwaves push ocean productivity from the tropics towards the poles"
+date: "2026-03-31T14:10:00+08:00"
 categories: [science]
-description: A global regression framework separates linear thermal effects from nonlinear feedback and shows that marine heatwaves suppress net primary production in nutrient-poor low latitudes while raising it at high latitudes, shifting productivity polewards, *Nature Communications* reports.
+description: "A global regression framework separates linear thermal effects from nonlinear feedback and shows that marine heatwaves suppress net primary production in nutrient-poor low latitudes while raising it at high latitudes, shifting productivity polewards, *Nature Communications* reports."
 ---
 
 Marine heatwaves are prolonged thermal extremes, and they are becoming more frequent. Their effect on productivity had been studied event by event and not at the scale of the global ocean. A gradual warming trend and a short extreme are different perturbations, and a framework that separates them is what the question needs. An event and a trend are different perturbations, and a framework that separates them is what the question needs. Event-by-event studies cannot say whether a response is global. Extremes arrive on top of a trend, and a framework that separates them is what the question needs.

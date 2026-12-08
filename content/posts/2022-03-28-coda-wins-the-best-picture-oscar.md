@@ -1,5 +1,5 @@
 ---
-slug: coda-wins-the-best-picture-oscar
+slug: "coda-wins-the-best-picture-oscar"
 title: "CODA wins the best picture Oscar"
 date: "2022-03-28T09:20:00+08:00"
 categories: [culture]

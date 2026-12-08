@@ -1,5 +1,5 @@
 ---
-slug: a-wearable-probe-reads-adrenal-hormones-in-tissue-around-the-clock
+slug: "a-wearable-probe-reads-adrenal-hormones-in-tissue-around-the-clock"
 title: "A wearable probe reads adrenal hormones in tissue around the clock"
 date: "2023-06-21T10:40:00+08:00"
 categories: [science]

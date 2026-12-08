@@ -1,5 +1,5 @@
 ---
-slug: el-nino-leaves-a-permanent-dent-in-national-income
+slug: "el-nino-leaves-a-permanent-dent-in-national-income"
 title: "El Niño leaves a permanent dent in national income"
 date: "2023-05-18T08:20:00+08:00"
 categories: [science]
