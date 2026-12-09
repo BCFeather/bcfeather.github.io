@@ -1,6 +1,6 @@
 ---
 slug: "a-woman-dies-after-the-morality-police-stop-her-and-the-streets-fill"
-title: "A woman dies after the morality police stop her and the streets fill in the west"
+title: "Mahsa Amini dies three days after the morality police take her in Tehran"
 date: "2022-09-17T01:20:00+08:00"
 categories: [world]
 description: "Mahsa Amini, 22, died three days after being detained over her headscarf, and protests began in her Kurdish home town and spread to Tehran by the weekend."

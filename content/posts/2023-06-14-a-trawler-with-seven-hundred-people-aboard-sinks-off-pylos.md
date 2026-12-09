@@ -1,6 +1,6 @@
 ---
 slug: "a-trawler-with-seven-hundred-people-aboard-sinks-off-pylos"
-title: "A trawler with about 750 people aboard sinks off Pylos and 104 are rescued"
+title: "Adriana sinks off Pylos with about 750 aboard and only 104 are rescued"
 date: "2023-06-14T23:50:00+08:00"
 categories: [world]
 description: "The Adriana went down in the Ionian Sea on 14 June with people below deck and no life jackets, and the coast guard's account of the hours before it sank is disputed by survivors."

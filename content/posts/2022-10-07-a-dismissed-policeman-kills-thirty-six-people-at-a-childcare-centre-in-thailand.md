@@ -1,6 +1,6 @@
 ---
 slug: "a-dismissed-policeman-kills-thirty-six-people-at-a-childcare-centre-in-thailand"
-title: "A dismissed policeman kills thirty-six people at a childcare centre in Thailand"
+title: "Panya Kamrab, a dismissed policeman, kills 36 at a Thai nursery, 24 of them children"
 date: "2022-10-07T02:40:00+08:00"
 categories: [world]
 description: "Twenty-four of the dead were children at a state nursery in Nong Bua Lamphu province, and the attacker then killed his family and himself."

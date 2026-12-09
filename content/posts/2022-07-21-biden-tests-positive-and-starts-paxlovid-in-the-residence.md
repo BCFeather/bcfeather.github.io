@@ -1,6 +1,6 @@
 ---
 slug: "biden-tests-positive-and-starts-paxlovid-in-the-residence"
-title: "Biden tests positive for the coronavirus and starts Paxlovid in the residence"
+title: "Biden tests positive for covid and starts Paxlovid in the White House residence"
 date: "2022-07-21T23:30:00+08:00"
 categories: [world]
 description: "The president, who is 79 and has been vaccinated and twice boosted, had mild symptoms and will work from the residence while isolating for five days."

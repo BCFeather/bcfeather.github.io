@@ -1,6 +1,6 @@
 ---
 slug: "forty-one-miners-die-in-an-explosion-under-the-black-sea-coast"
-title: "Forty-one miners die in an explosion under the Black Sea coast"
+title: "Forty-one miners die at Amasra after a gas warning was logged and not acted on"
 date: "2022-10-15T02:30:00+08:00"
 categories: [world]
 description: "An explosion at the state-owned Amasra pit in Bartin province killed 41 of the 110 men underground, the worst mining disaster in Turkey since Soma in 2014."

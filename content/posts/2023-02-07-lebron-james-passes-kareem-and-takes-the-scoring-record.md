@@ -1,6 +1,6 @@
 ---
 slug: "lebron-james-passes-kareem-and-takes-the-scoring-record"
-title: "LeBron James passes Kareem Abdul-Jabbar and takes the scoring record"
+title: "LeBron James passes Kareem Abdul-Jabbar with 38,388 points in his twentieth season"
 date: "2023-02-07T13:30:00+08:00"
 categories: [sport]
 description: "A fadeaway jumper in the third quarter against Oklahoma City made James the leading scorer in regular season history, with 38,388 points."

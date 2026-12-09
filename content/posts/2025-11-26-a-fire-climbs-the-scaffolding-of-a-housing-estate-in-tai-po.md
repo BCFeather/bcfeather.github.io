@@ -1,6 +1,6 @@
 ---
 slug: "a-fire-climbs-the-scaffolding-of-a-housing-estate-in-tai-po"
-title: "A fire climbs the scaffolding of a housing estate in Tai Po"
+title: "Wang Fuk Court fire kills 65 as netting and foam board carry flames across seven towers"
 date: "2025-11-26T23:30:00+08:00"
 categories: [world]
 description: "A blaze that began in the netting around one block of Wang Fuk Court spread to seven of the eight towers and killed at least 65 people, including a firefighter."

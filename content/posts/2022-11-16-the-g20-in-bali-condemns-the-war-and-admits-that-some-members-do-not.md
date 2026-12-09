@@ -1,6 +1,6 @@
 ---
 slug: "the-g20-in-bali-condemns-the-war-and-admits-that-some-members-do-not"
-title: "The G20 in Bali condemns the war and admits that some members do not"
+title: "G20 in Bali condemns the war in Ukraine and concedes that some members disagree"
 date: "2022-11-16T01:40:00+08:00"
 categories: [world]
 description: "A declaration drafted to keep Russia inside the group said most members strongly condemned the war in Ukraine and noted that others saw it differently."

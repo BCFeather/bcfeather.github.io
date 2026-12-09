@@ -1,6 +1,6 @@
 ---
 slug: "europe-agrees-to-stop-buying-russian-oil-by-sea"
-title: "Europe agrees to stop buying Russian oil by sea and leaves the pipeline open"
+title: "Europe bans seaborne Russian oil and takes Sberbank off the SWIFT system"
 date: "2022-05-31T09:20:00+08:00"
 categories: [world]
 description: "A sixth sanctions package bans seaborne Russian crude within six months and removes Sberbank from SWIFT, with a pipeline exemption bought by Hungary."

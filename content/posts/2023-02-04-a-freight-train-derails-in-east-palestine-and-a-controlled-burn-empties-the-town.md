@@ -1,6 +1,6 @@
 ---
 slug: "a-freight-train-derails-in-east-palestine-and-a-controlled-burn-empties-the-town"
-title: "A freight train derails in East Palestine and a controlled burn empties the town"
+title: "East Palestine derailment ends with five tank cars of vinyl chloride burned on purpose"
 date: "2023-02-04T09:20:00+08:00"
 categories: [news]
 description: "Thirty-eight cars of a Norfolk Southern freight train left the track in Ohio on 3 February, and five tank cars of vinyl chloride were burned on purpose four days later."

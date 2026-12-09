@@ -1,6 +1,6 @@
 ---
 slug: "a-bill-signs-on-the-fourth-of-july-and-ten-million-people-lose-coverage"
-title: "A bill signs on the Fourth of July and ten million people lose coverage"
+title: "One Big Beautiful Bill becomes law with 911 billion dollars cut from Medicaid"
 date: "2025-07-05T00:20:00+08:00"
 categories: [world]
 description: "The One Big Beautiful Bill Act made the 2017 tax cuts permanent, cut Medicaid by about 911 billion dollars and added 3.3 trillion to the debt."

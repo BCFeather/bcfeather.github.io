@@ -1,6 +1,6 @@
 ---
 slug: "the-hague-issues-arrest-warrants-for-putin-and-a-childrens-commissioner"
-title: "The Hague issues arrest warrants for Putin and a children's commissioner"
+title: "ICC issues arrest warrants for Putin and Lvova-Belova over deported Ukrainian children"
 date: "2023-03-17T23:10:00+08:00"
 categories: [world]
 description: "The International Criminal Court accused the Russian president and Maria Lvova-Belova of deporting Ukrainian children, the first warrant against a sitting head of state of a permanent member of the Security Council."

@@ -1,6 +1,6 @@
 ---
 slug: "a-nobel-for-the-dots-that-colour-screens-and-label-cells"
-title: "A Nobel for the quantum dots that colour screens and label cells"
+title: "Bawendi, Brus and Ekimov take the chemistry Nobel for quantum dots"
 date: "2023-10-04T19:45:00+08:00"
 categories: [science]
 description: "Moungi Bawendi, Louis Brus and Alexei Ekimov shared the chemistry prize for crystals a few nanometres wide whose colour depends on their size."

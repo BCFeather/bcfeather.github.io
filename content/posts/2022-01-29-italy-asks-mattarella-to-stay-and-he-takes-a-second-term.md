@@ -1,6 +1,6 @@
 ---
 slug: "italy-asks-mattarella-to-stay-and-he-takes-a-second-term"
-title: "Italy asks Sergio Mattarella to stay and he takes a second term with 759 votes"
+title: "Mattarella accepts a second term after Italy's parties fail to agree on anyone else"
 date: "2022-01-29T23:10:00+08:00"
 categories: [world]
 description: "After eight ballots and a week of deadlock, Italy's parliament re-elected the 80-year-old president for a second seven-year term, and Mario Draghi stays prime minister."

@@ -1,6 +1,6 @@
 ---
 slug: "the-supreme-court-ends-race-conscious-admissions-at-harvard-and-unc"
-title: "The Supreme Court ends race-conscious admissions at Harvard and UNC"
+title: "Supreme Court bars race in admissions at Harvard and UNC by six votes to three"
 date: "2023-06-29T23:40:00+08:00"
 categories: [news]
 description: "A six to three ruling written by the chief justice struck down the use of race in admissions, left legacy preferences intact and exempted the military academies."

@@ -1,6 +1,6 @@
 ---
 slug: "the-fed-raises-by-three-quarters-for-a-second-meeting-and-refuses-to-stop"
-title: "The Fed raises by three quarters for a second meeting and refuses to say it is done"
+title: "Fed raises rates by three quarters for a second meeting and declines to say when it stops"
 date: "2022-07-27T22:50:00+08:00"
 categories: [business]
 description: "The fourth increase of the year took the policy rate to 2.25 per cent, and Powell said another unusually large rise could come in September."

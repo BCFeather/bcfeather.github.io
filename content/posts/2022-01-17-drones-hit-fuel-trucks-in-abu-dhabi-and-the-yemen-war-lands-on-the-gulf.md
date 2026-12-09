@@ -1,6 +1,6 @@
 ---
 slug: "drones-hit-fuel-trucks-in-abu-dhabi-and-the-yemen-war-lands-on-the-gulf"
-title: "Drones hit fuel trucks in Abu Dhabi and the Yemen war reaches the Gulf coast"
+title: "Houthi drones hit Abu Dhabi fuel trucks and kill three workers in Mussafah"
 date: "2022-01-17T19:40:00+08:00"
 categories: [world]
 description: "Three people were killed when drones struck two fuel tankers and an airport construction site in Abu Dhabi, an attack the Houthi movement in Yemen claimed within hours."

@@ -1,6 +1,6 @@
 ---
 slug: "a-thirty-three-year-old-assemblyman-wins-the-new-york-primary"
-title: "A thirty-three-year-old assemblyman wins the New York primary"
+title: "Mamdani beats Cuomo in the New York primary on frozen rents and free buses"
 date: "2025-06-24T23:15:00+08:00"
 categories: [world]
 description: "Zohran Mamdani beat Andrew Cuomo in the Democratic primary for mayor of New York, on a platform of frozen rents and free buses."
