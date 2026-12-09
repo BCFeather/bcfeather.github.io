@@ -1,7 +1,7 @@
 ---
 slug: "people-carried-wallabies-across-100-km-of-open-sea-42000-years-ago"
 title: "People carried wallabies across 100 km of open sea 42,000 years ago"
-date: "2026-12-03T11:35:00+08:00"
+date: "2026-12-04T09:25:00+08:00"
 categories: [science]
 description: "Two wallaby species whose remains fill a rock shelter on Fordata Island could only have reached an island that never joined the mainland if people took them there."
 ---

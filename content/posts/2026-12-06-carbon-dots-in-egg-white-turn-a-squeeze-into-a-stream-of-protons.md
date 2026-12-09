@@ -1,7 +1,7 @@
 ---
 slug: "carbon-dots-in-egg-white-turn-a-squeeze-into-a-stream-of-protons"
 title: "Carbon dots in egg white turn a squeeze into a stream of protons"
-date: "2026-12-06T15:45:00+08:00"
+date: "2026-12-06T14:30:00+08:00"
 categories: [science]
 description: "A hydrogel of egg white crosslinked with carbon dots generates protons where it is pressed and moves them long distances by hydrogen-bond hopping, a generate-and-hop scheme that avoids the signal decay of devices relying on preloaded ions."
 ---

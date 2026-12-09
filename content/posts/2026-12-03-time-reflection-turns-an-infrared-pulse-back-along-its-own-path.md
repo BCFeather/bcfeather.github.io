@@ -1,7 +1,7 @@
 ---
 slug: "time-reflection-turns-an-infrared-pulse-back-along-its-own-path"
 title: "Time reflection turns an infrared pulse back along its own path"
-date: "2026-12-03T09:24:00+08:00"
+date: "2026-12-03T19:30:00+08:00"
 categories: [science]
 description: "A cadmium oxide film whose refractive index drops by more than 0.6 inside seven femtoseconds sends part of an infrared pulse back along the path it came, the first time reflection of light at optical frequencies, the group reports in *Science*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "splitting-the-loss-around-an-amplifier-lifts-entanglement-rates-past-the-direct-bound"
 title: "Splitting the loss around an amplifier lifts entanglement rates past the direct bound"
-date: "2026-12-09T11:20:00+08:00"
+date: "2026-12-09T09:55:00+08:00"
 categories: [science]
 description: "Noiseless linear amplification is probabilistic, so its success rate sets the cost of entanglement distillation; distributing loss symmetrically before and after the amplifier improves the scaling enough to beat the repeaterless transmission bound."
 ---

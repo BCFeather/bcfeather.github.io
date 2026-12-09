@@ -1,7 +1,7 @@
 ---
 slug: "a-surface-code-carries-logical-gates-across-107-qubits"
 title: "Logical gates run on a 107-qubit surface code"
-date: "2026-12-04T10:30:00+08:00"
+date: "2026-12-04T10:40:00+08:00"
 categories: [technology]
 description: "A superconducting processor of 107 qubits runs logical routing and a Clifford set on distance-three surface-code patches, with every shot decoded and none discarded."
 ---

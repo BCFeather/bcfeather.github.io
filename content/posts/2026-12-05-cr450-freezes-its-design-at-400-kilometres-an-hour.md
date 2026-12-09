@@ -1,7 +1,7 @@
 ---
 slug: "cr450-freezes-its-design-at-400-kilometres-an-hour"
 title: "CR450 freezes its design at 400 kilometres an hour"
-date: "2026-12-05T11:15:00+08:00"
+date: "2026-12-05T19:20:00+08:00"
 categories: [technology]
 description: "China Railway closed the design review of its CR450 train on 5 December 2026, after seventy whole-train type tests and 600,000 kilometres of trial running that ended with a single unit at 453 kilometres an hour."
 ---

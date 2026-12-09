@@ -1,7 +1,7 @@
 ---
 slug: "disputed-figures-drift-towards-one-as-both-accounts-predict"
 title: "Disputed figures drift towards one, as both accounts predict"
-date: "2026-12-04T15:20:00+08:00"
+date: "2026-12-04T13:50:00+08:00"
 categories: [science]
 description: "Six anonymous comments on a sodium-channel paper, two replies from its authors and no correction registered yet, in a dispute that the published tables cannot resolve on their own."
 ---

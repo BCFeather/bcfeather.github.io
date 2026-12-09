@@ -1,7 +1,7 @@
 ---
 slug: "tyre-fire-600-metres-from-the-exit-leaves-26-dead-in-jikeng-tunnel"
 title: "Tyre fire 600 metres from the exit leaves 26 dead in Jikeng tunnel"
-date: "2026-12-05T14:40:00+08:00"
+date: "2026-12-05T08:40:00+08:00"
 categories: [news]
 description: "A trailer burned inside a twin-bore tunnel on the Shenhai expressway in Fujian, and smoke drawn from its plastic cargo is the initial explanation for most of the 26 deaths."
 ---

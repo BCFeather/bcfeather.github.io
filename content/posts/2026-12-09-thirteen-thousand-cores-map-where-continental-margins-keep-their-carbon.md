@@ -1,7 +1,7 @@
 ---
 slug: "thirteen-thousand-cores-map-where-continental-margins-keep-their-carbon"
 title: "Thirteen thousand cores map where continental margins keep their carbon"
-date: "2026-12-09T09:55:00+08:00"
+date: "2026-12-09T08:45:00+08:00"
 categories: [science]
 description: "A global compilation of 13,000 surficial sediment cores shows that organic carbon on continental margins follows source, bottom-water oxygen and temperature, and how readily the mud is resuspended, with rich margins along upwelling coasts and Arctic shelves."
 ---

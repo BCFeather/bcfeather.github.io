@@ -1,7 +1,7 @@
 ---
 slug: "tianwen-2-touches-a-57-metre-asteroid-spinning-every-28-minutes-and-collects-a-sample"
 title: "Tianwen-2 samples a 57-metre asteroid that turns once every 28 minutes"
-date: "2026-12-05T21:16:00+08:00"
+date: "2026-12-05T14:20:00+08:00"
 categories: [science]
 description: "China's Tianwen-2 descended to thirty metres above the asteroid 2016 HO3, matched its twenty-eight-minute spin, touched the surface and lifted off with material to be returned in 2027."
 ---
