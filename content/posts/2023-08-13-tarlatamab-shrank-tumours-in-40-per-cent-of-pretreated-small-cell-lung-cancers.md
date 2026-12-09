@@ -1,7 +1,7 @@
 ---
 slug: "tarlatamab-shrank-tumours-in-40-per-cent-of-pretreated-small-cell-lung-cancers"
 title: "Tarlatamab shrank tumours in 40 per cent of pretreated small cell lung cancers"
-date: "2023-11-07T14:10:00+08:00"
+date: "2023-08-13T14:10:00+08:00"
 categories: [science]
 description: "The DLL3-directed T-cell engager produced objective responses in 40 per cent of previously treated small cell lung cancers at the lower dose, with cytokine release syndrome in half."
 ---

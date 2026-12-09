@@ -1,7 +1,7 @@
 ---
 slug: "chroma-sampled-proteins-that-folded-and-matched-their-crystal-structures"
 title: "Chroma sampled proteins that folded and matched their crystal structures"
-date: "2023-11-18T10:10:00+08:00"
+date: "2023-09-09T10:10:00+08:00"
 categories: [science]
 description: "A diffusion model generative over protein backbone geometry produced 310 designs that expressed and folded, two of which matched their crystal structures to about one angstrom."
 ---
