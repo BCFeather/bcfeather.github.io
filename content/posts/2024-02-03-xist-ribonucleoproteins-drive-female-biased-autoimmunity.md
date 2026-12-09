@@ -1,0 +1,19 @@
+---
+slug: "xist-ribonucleoproteins-drive-female-biased-autoimmunity"
+title: "Xist ribonucleoproteins pull female immunity towards autoantibodies"
+date: "2024-02-03T09:20:00+08:00"
+categories: [science]
+description: "A female-specific long non-coding RNA assembles a protein complex that is itself a set of autoantigens, and expressing it in male mice was enough to raise autoantibodies and worsen lupus-like disease, the group reports in *Cell*."
+---
+
+About nine in ten people with lupus are women, and the excess holds across most autoimmune diseases, yet the explanation has stayed split between hormones and the sex chromosomes. The XX complement carries the strongest genetic association with susceptibility, which has kept attention on genes that escape X inactivation. A second candidate sits in the inactivation machinery itself, since the RNA that silences one X chromosome in every female cell binds a large set of proteins, and many of those proteins are known autoantigens. Neither account has produced a target that can be blocked in patients.
+
+Work published in *Cell* on 1 February 2024 tests that candidate by putting the RNA into male mice. The authors built an inducible transgene carrying a form of Xist that assembles its protein partners without silencing the chromosome, then expressed it in male SJL/J mice, where induction raised the RNA and its associated proteins to female-like levels. The same animals were crossed into a pristane-induced model of lupus, and serum from people with autoimmune disease was screened for antibodies against the complex. Keeping the RNA inducible let the dose of the complex be varied without changing the chromosome count.
+
+Autoantibodies appeared in the males that carried the transgene, and the pristane-treated animals developed more severe multi-organ pathology than wild-type males, with worse kidney and liver involvement. Serum from patients with autoimmune disease carried antibodies against several components of the XIST ribonucleoprotein, which places the human immune response against the same complex that the mouse experiment raised. Antibodies against the complex therefore appear in patients as well as in the manipulated mice.
+
+Silencing turned out to be dispensable. Because the construct assembles the ribonucleoprotein without inactivating the X, the antibody response follows from the RNA scaffold and the proteins it collects, with no loss of dosage compensation involved. Expression in males also shifted T and B cell populations and chromatin states towards the female pattern, which suggests the complex tunes immune cell states as well as offering a target for existing antibodies. That reading places a structural RNA among the molecules that set immune tone, beside the nucleic acid sensors already studied for the same effect.
+
+What the study does not show is whether the same mechanism operates at natural expression levels in women. The transgene is inducible and strong, the lupus arm relies on pristane, and the human evidence is a correlation between disease and antibody titres against the complex. Which protein in the complex carries the dominant epitope, and whether anti-XIST antibodies precede flares or follow them, both remain open. The animal also carries its own Xist, so the transgene adds a second copy of the complex rather than a function the mouse lacks.
+
+A prospective cohort with repeated anti-XIST titres would settle the ordering, and a strain that removes the scaffold from female cells would test necessity. For patients, the practical question is whether the complex can be tolerated or edited away without disturbing X inactivation, since the same RNA carries out dosage compensation in every female cell. Either answer would change how the female excess is modelled, and the present data settle neither.
