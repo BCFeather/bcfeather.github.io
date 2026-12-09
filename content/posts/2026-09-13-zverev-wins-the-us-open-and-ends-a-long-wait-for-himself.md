@@ -1,6 +1,6 @@
 ---
 slug: "zverev-wins-the-us-open-and-ends-a-long-wait-for-himself"
-title: "Zverev wins the US Open and ends a long wait for himself"
+title: "Zverev closes a five-year argument with a second major in one season"
 date: "2026-09-13T20:40:00+08:00"
 categories: [sport]
 description: "Alexander Zverev beat Ben Shelton 6-3, 7-6(2), 5-7, 6-2 to take a second Grand Slam title in the same season, while the American men's drought reached twenty-three years."

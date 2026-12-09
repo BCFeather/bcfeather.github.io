@@ -1,6 +1,6 @@
 ---
 slug: "2026-10-07-one-gut-species-tracks-with-grip-strength-and-raises-it-in-mice"
-title: "One gut species tracks with grip strength and raises it in mice"
+title: "A gut species linked to grip strength strengthens mice that are fed it"
 date: "2026-10-07T09:50:00+08:00"
 categories: [science]
 description: "Metagenomics in *Gut* links *Roseburia inulinivorans* to handgrip, leg press and bench press, and supplementation in mice raised forelimb strength."

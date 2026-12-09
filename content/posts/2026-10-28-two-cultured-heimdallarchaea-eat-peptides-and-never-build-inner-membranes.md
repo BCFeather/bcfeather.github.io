@@ -1,6 +1,6 @@
 ---
 slug: "2026-10-28-two-cultured-heimdallarchaea-eat-peptides-and-never-build-inner-membranes"
-title: "Two cultured Heimdallarchaea eat peptides and never build inner membranes"
+title: "Lab-grown Heimdallarchaea live on peptides without an inner membrane"
 date: "2026-10-28T08:20:00+08:00"
 categories: [science]
 description: "Two new archaeal isolates in *Nature*, among the closest known relatives of eukaryotes, live on peptides in co-culture and keep no internal membrane system."

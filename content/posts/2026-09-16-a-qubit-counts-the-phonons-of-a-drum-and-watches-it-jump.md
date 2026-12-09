@@ -1,6 +1,6 @@
 ---
 slug: "a-qubit-counts-the-phonons-of-a-drum-and-watches-it-jump"
-title: "A qubit counts the phonons of a drum and watches it jump"
+title: "A qubit counts the phonons of a nanomechanical drum without absorbing them"
 date: "2026-09-16T09:35:00+08:00"
 categories: [science]
 description: "Dispersive coupling between a superconducting qubit and a nanomechanical resonator allows repeated non-destructive phonon counting, resolves the jump between the ground and first excited states at 85 per cent fidelity and measures a 2.1 millisecond mechanical lifetime."

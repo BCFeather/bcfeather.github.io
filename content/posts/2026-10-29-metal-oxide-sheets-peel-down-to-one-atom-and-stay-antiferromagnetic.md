@@ -1,6 +1,6 @@
 ---
 slug: "2026-10-29-metal-oxide-sheets-peel-down-to-one-atom-and-stay-antiferromagnetic"
-title: "Metal oxide sheets peel down to one atom and stay antiferromagnetic"
+title: "Free-standing oxide monolayers one atom thick keep an antiferromagnetic order"
 date: "2026-10-29T19:35:00+08:00"
 categories: [science]
 description: "Electron-beam dehalogenation in *Nature Materials* produced free-standing CrO, ErO and BiO monolayers, with predicted Néel order in CrO below 230 kelvin."

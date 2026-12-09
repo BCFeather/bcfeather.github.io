@@ -1,6 +1,6 @@
 ---
 slug: "2026-09-25-trapped-ions-stage-a-lattice-gauge-theory-and-see-aharonov-bohm-interference"
-title: "Trapped ions stage a lattice gauge theory and see Aharonov-Bohm interference"
+title: "A single trapped-ion chain supplies both sectors of a lattice gauge theory"
 date: "2026-09-25T15:10:00+08:00"
 categories: [science]
 description: "Qubits played the gauge fields and ion vibrations played the matter in a trapped-ion simulation that reproduced Gauss's law and, on a two-plaquette loop, Aharonov-Bohm interference, as *Nature Physics* reports."

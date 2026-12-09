@@ -1,6 +1,6 @@
 ---
 slug: "2026-10-16-european-geothermal-heat-can-pay-today-and-power-needs-cheaper-drilling"
-title: "European geothermal heat can pay today, and power needs cheaper drilling"
+title: "Enhanced geothermal heat pays in Europe today while electricity waits on drilling costs"
 date: "2026-10-16T13:35:00+08:00"
 categories: [economy]
 description: "Energy-system modelling in *Nature Communications* puts 20 to 30 gigawatts of thermal capacity within reach at current costs, with electricity waiting on drilling."

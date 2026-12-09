@@ -1,6 +1,6 @@
 ---
 slug: "2026-10-15-two-receptor-proteins-let-wheat-see-chitosan-and-hold-off-fungi"
-title: "Two receptor proteins let wheat see chitosan and hold off fungi"
+title: "Wheat recognises chitosan through two receptor proteins that trigger its defences"
 date: "2026-10-15T08:40:00+08:00"
 categories: [science]
 description: "Work in *Science* identifies a rice receptor pair that binds fungal chitosan, and expressing one subunit in wheat and maize improved resistance without a yield penalty."

@@ -1,6 +1,6 @@
 ---
 slug: "2026-10-08-dog-methylomes-show-larger-dogs-age-faster-and-transposons-carry-the-signal"
-title: "Dog methylomes show larger dogs age faster, and transposons carry the signal"
+title: "Transposons carry the ageing signal in an epigenetic clock built from 894 dogs"
 date: "2026-10-08T09:15:00+08:00"
 categories: [science]
 description: "An epigenetic clock built from 1,640 methylomes in 894 dogs predicts mortality, ties faster ageing to body size and puts the size signal in repetitive DNA."

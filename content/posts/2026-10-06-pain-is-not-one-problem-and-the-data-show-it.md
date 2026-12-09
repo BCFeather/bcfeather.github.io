@@ -1,6 +1,6 @@
 ---
 slug: "pain-is-not-one-problem-and-the-data-show-it"
-title: "Pain is not one problem and the data show it"
+title: "Six million self-reports spread pain prevalence from 2 per cent to 40"
 date: "2026-10-06T18:20:00+08:00"
 categories: [science]
 description: "A *Nature Medicine* analysis of 6.1 million people in 118 countries maps pain by body area, age and country income, and the patterns differ sharply."
