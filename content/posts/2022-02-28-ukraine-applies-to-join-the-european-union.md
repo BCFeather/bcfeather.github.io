@@ -6,7 +6,7 @@ categories: [news]
 description: "The president signs an application from a shelter in Kyiv, and the commission's president says the country belongs in the union without promising a date."
 ---
 
-President Zelensky signed an application for Ukraine to join the European Union on 28 February, four days into the invasion, and he recorded the announcement in a video that was posted from a government building in Kyiv. He said the decision had been taken under the constitution and that the country was fighting for its survival, and he asked the union to admit it under a special procedure that would not take years. The document was registered in Brussels the same afternoon.
+President Zelenskyy signed an application for Ukraine to join the European Union on 28 February, four days into the invasion, and he recorded the announcement in a video that was posted from a government building in Kyiv. He said the decision had been taken under the constitution and that the country was fighting for its survival, and he asked the union to admit it under a special procedure that would not take years. The document was registered in Brussels the same afternoon.
 
 The response from Brussels was friendly and cautious at once. Ursula von der Leyen, the president of the commission, said that Ukraine was one of us and that the union wanted it in, and she spoke of a people who had shown what European values meant. She did not give a timetable, and she noted that the process of accession involves 35 chapters of law, from competition policy to the independence of the judiciary, and that no applicant had ever completed it in less than several years.
 

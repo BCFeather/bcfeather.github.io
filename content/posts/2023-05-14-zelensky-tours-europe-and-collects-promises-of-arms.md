@@ -1,12 +1,12 @@
 ---
 slug: "zelensky-tours-europe-and-collects-promises-of-arms"
-title: "Zelensky tours three European capitals and collects promises of arms"
+title: "Zelenskyy tours three European capitals and collects promises of arms"
 date: "2023-05-14T23:30:00+08:00"
 categories: [world]
-description: "Volodymyr Zelensky went to Rome, Berlin and Paris in mid-May and returned with a German package worth 2.7 billion euros, French air defence promises and an Italian welcome that had been uncertain."
+description: "Volodymyr Zelenskyy went to Rome, Berlin and Paris in mid-May and returned with a German package worth 2.7 billion euros, French air defence promises and an Italian welcome that had been uncertain."
 ---
 
-Volodymyr Zelensky spent three days in Rome, Berlin and Paris in mid-May, and he left with a set of promises that were larger than the ones he had carried into the trip. The tour came weeks before the counteroffensive that his government had been preparing, and the requests were ammunition and air defence rather than declarations of solidarity. He travelled by train and by plane, and the itinerary was arranged so that each stop would produce an announcement that the previous one had prepared.
+Volodymyr Zelenskyy spent three days in Rome, Berlin and Paris in mid-May, and he left with a set of promises that were larger than the ones he had carried into the trip. The tour came weeks before the counteroffensive that his government had been preparing, and the requests were ammunition and air defence rather than declarations of solidarity. He travelled by train and by plane, and the itinerary was arranged so that each stop would produce an announcement that the previous one had prepared.
 
 Rome was the stop that had been in doubt. The government of Giorgia Meloni had supplied weapons in secret at the start of the war, and the coalition included partners who had spoken warmly of Moscow. The visit produced a bilateral meeting, a joint statement and a promise of continued military support, and the prime minister said Italy would not waver. The pope received the president in the Vatican, and the two discussed the children deported to Russia.
 

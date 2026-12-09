@@ -3,7 +3,7 @@ slug: "ninety-per-cent-agreed-and-the-last-ten-left-for-another-year"
 title: "Ninety per cent agreed and the last ten left for another year"
 date: "2025-12-28T23:00:00+08:00"
 categories: [World]
-description: "Zelensky met the president at Mar-a-Lago and said the framework was nearly complete, that the security guarantees run fifteen years, and that the territory and the sanctions are the questions that remain."
+description: "Zelenskyy met the president at Mar-a-Lago and said the framework was nearly complete, that the security guarantees run fifteen years, and that the territory and the sanctions are the questions that remain."
 ---
 
 The Ukrainian president met the American one at Mar-a-Lago on 28 December and told the press afterwards that about 90 per cent of the framework was agreed. The meeting ran for more than an hour, the two men sat in the library rather than the ballroom, and the parts that were left were the parts that have been left in every round since the plan was published in November.

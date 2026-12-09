@@ -1,6 +1,6 @@
 ---
 slug: "the-g7-meets-in-hiroshima-and-zelensky-arrives-on-a-french-plane"
-title: "G7 in Hiroshima offers F-16 training to Zelensky and bans Russian diamonds from January"
+title: "G7 in Hiroshima offers F-16 training to Zelenskyy and bans Russian diamonds from January"
 date: "2023-05-19T22:30:00+08:00"
 categories: [world]
 description: "Seven leaders met at the Peace Memorial Park, promised F-16 training rather than aircraft, and wrote forty pages about a world they do not control."
@@ -8,7 +8,7 @@ description: "Seven leaders met at the Peace Memorial Park, promised F-16 traini
 
 Seven leaders came to Hiroshima on 19 May and laid wreaths at the cenotaph in the Peace Memorial Park, the one place in the world where the argument about nuclear weapons is made beside a ruined dome. The choice of city was Kishida Fumio's, and he used it. The communique, issued on the last day, ran to more than forty pages and opened with a sentence about the unprecedented dangers of the era.
 
-Volodymyr Zelensky arrived on 20 May on a French government aircraft, having flown from a summit in Jeddah where he had tried to win over the Arab League. He had refused to leave Ukraine for most of the war and had made only a handful of trips abroad, and the decision to come to Japan was read in Kyiv as an answer to the doubters at home and in Europe. He stood beside the other leaders in the park on the Sunday morning and was given the last seat at the table.
+Volodymyr Zelenskyy arrived on 20 May on a French government aircraft, having flown from a summit in Jeddah where he had tried to win over the Arab League. He had refused to leave Ukraine for most of the war and had made only a handful of trips abroad, and the decision to come to Japan was read in Kyiv as an answer to the doubters at home and in Europe. He stood beside the other leaders in the park on the Sunday morning and was given the last seat at the table.
 
 Ukraine got promises before aircraft. Biden told the leaders on the Friday that the United States would support a joint program to train Ukrainian pilots on F-16 fighters, a step that had been resisted for a year, and he said the planes themselves would follow. The Netherlands and Denmark said they would lead the training. The Russian foreign ministry called the decision an escalation, and the spokesman for the Kremlin said it would not change the outcome of the war.
 
