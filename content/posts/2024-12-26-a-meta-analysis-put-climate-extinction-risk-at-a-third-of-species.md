@@ -1,0 +1,19 @@
+---
+slug: "a-meta-analysis-put-climate-extinction-risk-at-a-third-of-species"
+title: "A meta-analysis put climate extinction risk at a third of species"
+date: "2024-12-26T09:50:00+08:00"
+categories: [science]
+description: "Synthesising 485 studies and more than five million projections, the assessment finds extinctions accelerating above 1.5 degrees Celsius and a third of species at risk under the highest emissions."
+---
+
+Extinction risk from climate change has been estimated many times, and the estimates disagree by an order of magnitude. The disagreement comes from method: a correlative model that maps where a species could live gives one answer, a mechanistic model of physiology and dispersal gives another, and a policy debate has been conducted on numbers that are not comparable. Correlative models and mechanistic models disagree because they answer different questions: where a species could persist, and whether it can get there.
+
+A synthesis in *Science* on 5 December pooled 485 studies and more than five million projections to produce a single quantitative assessment. The pooling is the contribution, since it converts a scattered literature into a distribution of risk with an uncertainty attached. Five million projections is a large number and a heterogeneous one, and the analysis weights studies by their design rather than counting them equally. A single assessment inherits the assumptions of the studies it pools, and the paper separates projections by method so a reader can see which conclusion depends on which model.
+
+The headline is a threshold. Extinctions accelerate rapidly once global temperature exceeds 1.5 degrees Celsius above the pre-industrial baseline, and under the highest emissions scenario about a third of species are threatened. Below the threshold the curve is flatter, which is the argument for treating the Paris limit as a biodiversity target as well as a temperature one. Amphibians combine small ranges with poor dispersal and a dependence on water, and each of those traits raises sensitivity to a changed climate. Mountain species can move uphill and run out of mountain, which makes altitude a trap rather than an escape route.
+
+Risk is not spread evenly. Amphibians face the most, because they are ectotherms with permeable skin and specialized breeding sites, and species in mountains, on islands and in fresh water are more exposed than species in continuous lowland forest. South America, Australia and New Zealand carry the largest concentrations. The observed record is short, and a signal that has appeared in a few decades is consistent with a process that will dominate later this century. Freshwater species are confined to a network that dries from the edges, and a drought that fragments a river can eliminate a population that a temperature rise alone would not.
+
+The observed record corroborates the projections. Climate change's share of documented global extinctions has risen since 1970, which is a small number of cases and a consistent direction. Protected areas were designed for a stable climate, and a species whose suitable range moves faster than it can disperse needs corridors rather than reserves. Two degrees is the number the projections turn on, and the acceleration above 1.5 is the reason the difference between the scenarios is larger than the difference between the models.
+
+Protection has a sequence to it. Beyond cutting emissions, the practical question is which species and places to prioritise, and a meta-analysis at this resolution can rank them by exposure and by the feasibility of intervention, which is more useful to a conservation agency than a global percentage. Restoration is the intervention that buys time, since a wetland or a forest fragment buffers a species against a run of bad years.

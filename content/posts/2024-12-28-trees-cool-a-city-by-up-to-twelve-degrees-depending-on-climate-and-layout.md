@@ -1,0 +1,19 @@
+---
+slug: "trees-cool-a-city-by-up-to-twelve-degrees-depending-on-climate-and-layout"
+title: "Trees cool a city by up to twelve degrees depending on climate and layout"
+date: "2024-12-28T15:10:00+08:00"
+categories: [society]
+description: "Across 182 studies and 110 cities, tree cooling reached 12 degrees Celsius at pedestrian level, and the best species mix depended on climate and on how the streets were built."
+---
+
+Urban trees are sold to city governments as a universal cooling measure, and the evidence behind the claim comes from individual case studies in individual climates. A council in a dry city and a council in a humid one are given the same advice, and the advice is wrong for at least one of them. Heat exposure is a health outcome, and the difference between a shaded street and an unshaded one shows up in ambulance calls during a heatwave.
+
+A review in *Communications Earth and Environment* in December analysed 182 studies of tree cooling across 17 climates and 110 cities or regions. Cooling was measured at pedestrian level, which is the height at which the effect on heat exposure actually matters. Radiation blocking works immediately and transpiration works while water is available, so the two mechanisms fail in different weather. Species with small leaves and high stomatal conductance transpire more, and a planting list that ignores the trait is a list that will underperform in a heatwave.
+
+The range is wider than the promotional literature suggests. Trees lowered pedestrian-level temperatures by up to 12 degrees Celsius where radiation blocking and transpiration combined, and tree cover brought peak monthly temperatures below 26 degrees Celsius in 83 per cent of the cities studied. Urban morphology sets how much sky a street sees, and a canyon that traps longwave radiation at night behaves differently from an open square.
+
+Species choice interacted with urban form. In tropical, temperate and continental climates, mixing deciduous and evergreen trees in an open layout gave about half a degree more cooling than a single species, because leaf area persists across seasons while the canopy stays ventilated. In arid climates, evergreen species performed better inside compact morphology, where shade matters more than airflow. Deciduous trees drop their leaves in winter and admit sunlight, which is why the mix performs better in temperate cities than a single evergreen species. Compact morphology traps heat at night through the sky view factor, and the trees that help most there are the ones that shade the walls rather than the ground.
+
+Water is the constraint that the arid result encodes. Transpiration cools only while a tree can supply water, and a street tree in a dry city with restricted root volume becomes a radiator rather than an air conditioner, which is why the species and the irrigation regime have to be planned together. Root volume and irrigation are design decisions, and a tree planted in a sealed pit is a landscape feature rather than a cooling installation. Night-time cooling is the component that matters for sleep and for mortality, and it depends on the canopy above the street rather than the planting beside it.
+
+Planting targets are the usual policy instrument, and a count of trees is the wrong metric. Canopy volume, leaf area index and the fraction of the pedestrian zone in shade are measurable, and the review's context-specific guidance is a way to spend a planting budget where it lowers exposure rather than where it photographs well. Shade is measurable from a satellite and canopy volume from a lidar survey, so a city can audit what it has planted rather than what it promised. A city that measures canopy cover instead of tree count will plant fewer, larger trees, which is the change the review's numbers support.
