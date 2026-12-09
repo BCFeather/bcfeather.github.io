@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://bcfeather.github.io/</id>
+  <title>BlogFeather</title>
+  <subtitle>Your view also matters.</subtitle>
+  <updated>2026-12-09T04:18:49&#43;00:00</updated>
+  <author>
+    <name>Caozhe Bao</name>
+    <uri>https://bcfeather.github.io/</uri>
+  </author>
+  <link rel="self" type="application/atom+xml" href="https://bcfeather.github.io/feed.xml"/>
+  <link rel="alternate" type="text/html" hreflang="en" href="https://bcfeather.github.io/"/>
+  <generator uri="https://gohugo.io/">Hugo</generator>
+  <rights>© 2026 Caozhe Bao</rights>
+  <icon>/assets/img/favicons/favicon.ico</icon>
+  <logo>/assets/img/favicons/favicon-96x96.png</logo>
+  <entry>
+    <title>Wadjet restricts a plasmid only while it stays on the complex long enough</title>
+    <link href="https://bcfeather.github.io/posts/wadjet-restricts-a-plasmid-only-while-it-stays-on-the-complex/" rel="alternate" type="text/html" title="Wadjet restricts a plasmid only while it stays on the complex long enough"/>
+    <published>2026-12-09T11:20:00&#43;08:00</published>
+    <updated>2026-12-09T11:20:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/wadjet-restricts-a-plasmid-only-while-it-stays-on-the-complex/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="science"/>
+    <summary>An E. coli Wadjet complex cuts small plasmids once loop extrusion has threaded them completely, and hyperactive variants show that a finite residence time on the DNA, not a size sensor, sets the upper limit of what it can destroy.</summary>
+  </entry>
+  <entry>
+    <title>Splitting the loss around an amplifier lifts entanglement rates past the direct bound</title>
+    <link href="https://bcfeather.github.io/posts/splitting-the-loss-around-an-amplifier-lifts-entanglement-rates-past-the-direct-bound/" rel="alternate" type="text/html" title="Splitting the loss around an amplifier lifts entanglement rates past the direct bound"/>
+    <published>2026-12-09T09:55:00&#43;08:00</published>
+    <updated>2026-12-09T09:55:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/splitting-the-loss-around-an-amplifier-lifts-entanglement-rates-past-the-direct-bound/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="science"/>
+    <summary>Noiseless linear amplification is probabilistic, so its success rate sets the cost of entanglement distillation; distributing loss symmetrically before and after the amplifier improves the scaling enough to beat the repeaterless transmission bound.</summary>
+  </entry>
+  <entry>
+    <title>Thirteen thousand cores map where continental margins keep their carbon</title>
+    <link href="https://bcfeather.github.io/posts/thirteen-thousand-cores-map-where-continental-margins-keep-their-carbon/" rel="alternate" type="text/html" title="Thirteen thousand cores map where continental margins keep their carbon"/>
+    <published>2026-12-09T08:45:00&#43;08:00</published>
+    <updated>2026-12-09T08:45:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/thirteen-thousand-cores-map-where-continental-margins-keep-their-carbon/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="science"/>
+    <summary>A global compilation of 13,000 surficial sediment cores shows that organic carbon on continental margins follows source, bottom-water oxygen and temperature, and how readily the mud is resuspended, with rich margins along upwelling coasts and Arctic shelves.</summary>
+  </entry>
+  <entry>
+    <title>Continuous measurement cools a 70-micrometre cantilever to its quantum ground state</title>
+    <link href="https://bcfeather.github.io/posts/a-cantilever-seventy-micrometres-long-reaches-the-edge-of-its-quantum-ground-state/" rel="alternate" type="text/html" title="Continuous measurement cools a 70-micrometre cantilever to its quantum ground state"/>
+    <published>2026-12-08T11:40:00&#43;08:00</published>
+    <updated>2026-12-08T11:40:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/a-cantilever-seventy-micrometres-long-reaches-the-edge-of-its-quantum-ground-state/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="science"/>
+    <summary>Measurement alone pushed a micrometre-scale mechanical beam from thousands of quanta of vibration down to its last few, the largest object yet prepared this close to a quantum state and a step towards testing gravity on quantum mass.</summary>
+  </entry>
+  <entry>
+    <title>Glueballs, a KRAS glue and a refused AI offer: ten people who shaped 2026</title>
+    <link href="https://bcfeather.github.io/posts/glueballs-a-kras-glue-and-a-refused-ai-offer-ten-people-who-shaped-2026/" rel="alternate" type="text/html" title="Glueballs, a KRAS glue and a refused AI offer: ten people who shaped 2026"/>
+    <published>2026-12-08T09:40:00&#43;08:00</published>
+    <updated>2026-12-08T09:40:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/glueballs-a-kras-glue-and-a-refused-ai-offer-ten-people-who-shaped-2026/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="news"/>
+    <summary>The annual list from Nature mixes a seventeen-year particle hunt, a pancreatic cancer drug that doubled median survival, and a mathematician who turned down an AI company's terms.</summary>
+  </entry>
+  <entry>
+    <title>Suppressing triplet-phonon coupling lets an organic laser run continuously</title>
+    <link href="https://bcfeather.github.io/posts/a-rigid-emitter-sustains-continuous-wave-lasing-in-an-organic-semiconductor/" rel="alternate" type="text/html" title="Suppressing triplet-phonon coupling lets an organic laser run continuously"/>
+    <published>2026-12-08T09:10:00&#43;08:00</published>
+    <updated>2026-12-08T09:10:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/a-rigid-emitter-sustains-continuous-wave-lasing-in-an-organic-semiconductor/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="science"/>
+    <summary>Triplet states absorb where the gain sits, which is why organic lasers have needed femtosecond pulses; stiffening the spirofluorene skeleton decouples those triplets from molecular vibrations and lets a device lase for more than ten minutes at room temperature.</summary>
+  </entry>
+  <entry>
+    <title>Two-inch metal-organic framework films carry an ammonia sensor without wires</title>
+    <link href="https://bcfeather.github.io/posts/a-two-inch-metal-organic-framework-film-carries-an-ammonia-sensor-without-wires/" rel="alternate" type="text/html" title="Two-inch metal-organic framework films carry an ammonia sensor without wires"/>
+    <published>2026-12-08T08:40:00&#43;08:00</published>
+    <updated>2026-12-08T08:40:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/a-two-inch-metal-organic-framework-film-carries-an-ammonia-sensor-without-wires/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="science"/>
+    <summary>Bimetallic two-dimensional metal-organic framework films are grown at two-inch scale without organic solvents and keep their conductivity through repeated bending, which lets a skin-conformal patch report 140 parts per billion of $NH_3$ over a near-field link.</summary>
+  </entry>
+  <entry>
+    <title>Rao Yi&#39;s demand for 24 raw values meets a WeChat account closed to new followers</title>
+    <link href="https://bcfeather.github.io/posts/rao-yi-demands-an-accounting-from-nieng-yan-and-his-own-account-is-restricted/" rel="alternate" type="text/html" title="Rao Yi&#39;s demand for 24 raw values meets a WeChat account closed to new followers"/>
+    <published>2026-12-07T21:40:00&#43;08:00</published>
+    <updated>2026-12-07T21:40:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/rao-yi-demands-an-accounting-from-nieng-yan-and-his-own-account-is-restricted/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="science"/>
+    <summary>A week after the disputed sodium-channel tables were defended, a second Chinese scientist asked for a public concession, the publisher registered no correction, and the critic's social account was flagged for violating platform rules.</summary>
+  </entry>
+  <entry>
+    <title>One chiral loading step gives a rotaxane the handedness its later chemistry keeps</title>
+    <link href="https://bcfeather.github.io/posts/a-molecular-pump-sets-the-handedness-of-a-rotaxane-and-then-swaps-in-cargo/" rel="alternate" type="text/html" title="One chiral loading step gives a rotaxane the handedness its later chemistry keeps"/>
+    <published>2026-12-07T16:30:00&#43;08:00</published>
+    <updated>2026-12-07T16:30:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/a-molecular-pump-sets-the-handedness-of-a-rotaxane-and-then-swaps-in-cargo/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="science"/>
+    <summary>A chiral auxiliary at the terminus of a transamidation-driven pump biases which way an unsymmetric macrocycle threads, and the resulting mechanically planar chiral rotaxanes keep their handedness while the pump site is regenerated for a second loading step or for cargo.</summary>
+  </entry>
+  <entry>
+    <title>Mid-infrared helicity drives a half-terahertz magnon in strontium iridate</title>
+    <link href="https://bcfeather.github.io/posts/mid-infrared-helicity-drives-a-half-terahertz-magnon-in-strontium-iridate/" rel="alternate" type="text/html" title="Mid-infrared helicity drives a half-terahertz magnon in strontium iridate"/>
+    <published>2026-12-07T10:40:00&#43;08:00</published>
+    <updated>2026-12-07T10:40:00&#43;08:00</updated>
+    <id>https://bcfeather.github.io/posts/mid-infrared-helicity-drives-a-half-terahertz-magnon-in-strontium-iridate/</id>
+    <author>
+      <name>Caozhe Bao</name>
+    </author>
+    <category term="science"/>
+    <summary>Two pump colours excite the same spin oscillation in $Sr_2IrO_4$, but only the below-gap one cares about circular polarization and turns photons into magnons two orders of magnitude more efficiently, consistent with a one-photon, two-magnon coupling route.</summary>
+  </entry>
+</feed>
