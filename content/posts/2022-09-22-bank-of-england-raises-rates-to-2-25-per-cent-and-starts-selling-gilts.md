@@ -1,6 +1,6 @@
 ---
-slug: "the-bank-of-england-raises-rates-to-2-25-per-cent-and-starts-selling-gilts"
-title: "The Bank of England raises rates to 2.25 per cent and starts selling its gilts"
+slug: "bank-of-england-raises-rates-to-2-25-per-cent-and-starts-selling-gilts"
+title: "Bank of England raises rates to 2.25 per cent and starts selling its gilts"
 date: "2022-09-22T20:10:00+08:00"
 categories: [economy]
 description: "The committee voted eight to one for a half-point rise and confirmed that it will begin shrinking its balance sheet by about 80 billion pounds over the next year."
