@@ -1,7 +1,7 @@
 ---
 slug: "a-rigid-emitter-sustains-continuous-wave-lasing-in-an-organic-semiconductor"
 title: "Suppressing triplet-phonon coupling lets an organic laser run continuously"
-date: "2026-12-06T09:10:00+08:00"
+date: "2026-12-08T09:10:00+08:00"
 categories: [science]
 description: "Triplet states absorb where the gain sits, which is why organic lasers have needed femtosecond pulses; stiffening the spirofluorene skeleton decouples those triplets from molecular vibrations and lets a device lase for more than ten minutes at room temperature."
 ---

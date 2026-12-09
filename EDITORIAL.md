@@ -24,7 +24,7 @@
 
 Each month is planned as a set. Day-by-day accumulation produces a pile with no shape, and the shape is what makes an archive readable later.
 
-**3.1 Volume.** A month carries between **93 and 99** posts. The figure is chosen once for that month and then held. Adjacent months take different figures, because a run of identical totals reads as a quota. Batches are dated across the month, so that no month opens with a crowd and closes with a pair, and new material never stacks on the last three days.
+**3.1 Volume.** A month carries between **113 and 119** posts. The figure is chosen once for that month and then held. Adjacent months take different figures, because a run of identical totals reads as a quota. Batches are dated across the month, so that no month opens with a crowd and closes with a pair, and new material never stacks on the last three days.
 
 **3.2 Kinds.** A month leans away from political news and towards science, technology and the paper digest.
 
@@ -38,7 +38,7 @@ Each month is planned as a set. Day-by-day accumulation produces a pile with no 
 | Essays | 2 to 5 |
 | News, politics included, written as case notes | 3 to 4 |
 
-Every row but the digest is a floor for the mix: it guarantees that the kind appears in proportion without capping it, and the digest row absorbs the remainder, so a month of 93 carries about 60 digests. Read as ceilings, the bands would allow at most about 44 posts in a month, which is under half the volume 3.1 requires, and the archive has never been read that way: every month of 2026 carries 26 to 37 science posts and 4 to 6 essays, which is why the essay band runs from 2 to 5 here rather than from 1 to 3.
+Every row but the digest is a floor for the mix: it guarantees that the kind appears in proportion without capping it, and the digest row absorbs the remainder, so a month of 113 carries about 80 digests. Read as ceilings, the bands would allow at most about 44 posts in a month, which is under half the volume 3.1 requires, and the archive has never been read that way: every month of 2026 carries 26 to 37 science posts and 4 to 6 essays, which is why the essay band runs from 2 to 5 here rather than from 1 to 3.
 
 A digest states what was done, how it was measured, what the authors claim and what they leave open. It is the highest-value form here, it ages better than news, it can be sourced in bulk and dated honestly, and it therefore carries the largest share; a month that needs volume is met with digests rather than with commentary.
 
@@ -292,7 +292,7 @@ Typography, per file: journal titles italic with their article inside the italic
 
 Substance, per file: every figure traced to the primary record; borrowed facts marked as reported and borrowed wording short, with no outlet named anywhere in the body and no agent phrase crediting one; the subject either unreported or told from an angle the coverage did not take, with the opening saying what the post adds; a limitations movement present; no reproduced figure or screenshot. Per batch: venues placed in at least three different positions across four posts.
 
-Colons and semicolons fall under §12.4, which is advice and never grounds for rejection. Per batch: the month's total within 93 and 99 and different from its neighbours; dates spread; the mix of §3 holding with digests carrying the largest share; index counts moving by exactly the number added; every new URL answering 200 on the live site.
+Colons and semicolons fall under §12.4, which is advice and never grounds for rejection. Per batch: the month's total within 113 and 119 and different from its neighbours; dates spread; the mix of §3 holding with digests carrying the largest share; index counts moving by exactly the number added; every new URL answering 200 on the live site.
 
 **14.3 The backlog.** The older archive carries standing defects: posts of four or fewer or eight or more paragraphs, posts below 480 words, titles opening on `A`, `An` or `The`, and paragraphs opening on `The` more than twice. They are a separate project, cleared in batches, with titles rewritten and slugs revised where the address misnames the post. New work must not add to the count.
 

@@ -1,7 +1,7 @@
 ---
 slug: "a-thorium-nuclear-clock-runs-on-two-lines-that-drift-apart-with-temperature"
 title: "Thorium's nuclear clock runs on two lines that drift apart with temperature"
-date: "2026-12-07T11:35:00+08:00"
+date: "2026-12-01T11:35:00+08:00"
 categories: [science]
 description: "A locked laser holds a thorium-doped crystal for 30 hours on two spectral lines, and their opposite responses to temperature give the clock a way to read the crystal's warmth."
 ---

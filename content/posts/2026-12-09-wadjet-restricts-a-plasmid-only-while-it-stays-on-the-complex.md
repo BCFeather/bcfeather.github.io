@@ -1,7 +1,7 @@
 ---
 slug: "wadjet-restricts-a-plasmid-only-while-it-stays-on-the-complex"
 title: "Wadjet restricts a plasmid only while it stays on the complex long enough"
-date: "2026-12-07T12:45:00+08:00"
+date: "2026-12-09T12:45:00+08:00"
 categories: [science]
 description: "An *E. coli* Wadjet complex cuts small plasmids once loop extrusion has threaded them completely, and hyperactive variants show that a finite residence time on the DNA, not a size sensor, sets the upper limit of what it can destroy."
 ---

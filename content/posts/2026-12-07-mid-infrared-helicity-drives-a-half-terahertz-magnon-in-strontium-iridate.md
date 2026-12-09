@@ -1,7 +1,7 @@
 ---
 slug: "mid-infrared-helicity-drives-a-half-terahertz-magnon-in-strontium-iridate"
 title: "Mid-infrared helicity drives a half-terahertz magnon in strontium iridate"
-date: "2026-12-06T10:40:00+08:00"
+date: "2026-12-07T10:40:00+08:00"
 categories: [science]
 description: "Two pump colours excite the same spin oscillation in $Sr_2IrO_4$, but only the below-gap one cares about circular polarization and turns photons into magnons two orders of magnitude more efficiently, consistent with a one-photon, two-magnon coupling route."
 ---

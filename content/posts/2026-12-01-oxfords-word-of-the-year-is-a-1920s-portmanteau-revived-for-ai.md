@@ -1,7 +1,7 @@
 ---
 slug: "oxfords-word-of-the-year-is-a-1920s-portmanteau-revived-for-ai"
 title: "Oxford's word of the year is a 1920s portmanteau revived for AI"
-date: "2026-12-03T21:40:00+08:00"
+date: "2026-12-01T21:40:00+08:00"
 categories: [culture]
 description: "Oxford Languages gave its annual title to a word coined in the 1920s for badly made work and now applied to propaganda generated and distributed by artificial intelligence, after a corpus analysis and a public vote."
 ---

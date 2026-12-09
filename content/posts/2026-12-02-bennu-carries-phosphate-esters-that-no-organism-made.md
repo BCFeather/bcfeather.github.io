@@ -1,7 +1,7 @@
 ---
 slug: "bennu-carries-phosphate-esters-that-no-organism-made"
 title: "Bennu carries phosphate esters that no organism made"
-date: "2026-12-03T09:40:00+08:00"
+date: "2026-12-02T09:40:00+08:00"
 categories: [science]
 description: "Methyl and ethyl phosphate turn up in samples returned from the asteroid Bennu at tens to hundreds of picomoles per gram, the first natural phosphoesters found without a cell to make them."
 ---

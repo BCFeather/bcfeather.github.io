@@ -1,7 +1,7 @@
 ---
 slug: "a-squid-builds-its-brain-in-an-organ-beside-the-eye"
 title: "Squid hatchlings grow a 200-fold brain from an organ beside the eye"
-date: "2026-12-04T09:20:00+08:00"
+date: "2026-12-01T09:55:00+08:00"
 categories: [science]
 description: "In the hummingbird bobtail squid, almost no neurons divide inside the brain at all; the cells are made in a tissue between the eye and the optic lobe and then stream in along two routes, a mechanism the authors name the neural fountains."
 ---

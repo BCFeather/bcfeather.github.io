@@ -1,7 +1,7 @@
 ---
 slug: "iii-v-gain-and-silicon-nitride-waveguides-now-share-a-wafer"
 title: "III-V gain and silicon nitride waveguides now share a wafer"
-date: "2026-12-05T02:33:00+08:00"
+date: "2026-12-03T21:10:00+08:00"
 categories: [technology]
 description: "Direct bonding of III-V material onto foundry-made silicon nitride circuits puts lasers, amplifiers, nonlinear conversion and entangled light on one wafer, with interlayer coupling losses below 25 mdB."
 ---

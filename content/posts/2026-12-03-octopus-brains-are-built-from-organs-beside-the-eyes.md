@@ -1,7 +1,7 @@
 ---
 slug: "octopus-brains-are-built-from-organs-beside-the-eyes"
 title: "Octopus brains are built from organs beside the eyes"
-date: "2026-12-04T08:50:00+08:00"
+date: "2026-12-03T08:50:00+08:00"
 categories: [science]
 description: "The neural progenitors that let a squid or octopus brain grow more than a thousandfold after hatching sit outside the brain altogether, in tissues next to the eyes, and cells migrate from there into the lobes."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "zhang-yuxuan-chose-a-platform-without-doors-then-pushed-a-student-into-a-train"
 title: "Zhang Yuxuan chose a Tokyo platform without doors, then pushed a student into a train"
-date: "2026-12-03T19:52:00+08:00"
+date: "2026-12-02T19:52:00+08:00"
 categories: [news]
 description: "A 19-year-old student was pushed into an arriving train at a Tokyo station with no platform doors, and the doors there were not due until 2028."
 ---

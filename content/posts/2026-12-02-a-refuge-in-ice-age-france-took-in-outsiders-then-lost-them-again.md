@@ -1,7 +1,7 @@
 ---
 slug: "a-refuge-in-ice-age-france-took-in-outsiders-then-lost-them-again"
 title: "Franco-Iberian genomes record arrivals that never took root in the ice-age refuge"
-date: "2026-12-03T17:05:00+08:00"
+date: "2026-12-02T17:05:00+08:00"
 categories: [science]
 description: "A genomic transect across ten thousand years of the last ice age finds southwestern France keeping its own ancestry while admitting Siberian and Italian lineages that later vanish from the record."
 ---
