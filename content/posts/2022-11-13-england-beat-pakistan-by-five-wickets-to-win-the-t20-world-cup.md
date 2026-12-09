@@ -6,7 +6,7 @@ categories: [sport]
 description: "Sam Curran took three for twelve and Ben Stokes made an unbeaten fifty as England chased 138 with an over to spare in front of 80,000 people at the MCG."
 ---
 
-England won the Twenty20 World Cup on Sunday at the Melbourne Cricket Ground, beating Pakistan by five wickets with an over to spare, and it was the second title for a team that had lost three of its first five matches in the tournament. Pakistan made 137 for 8 in twenty overs, and England finished on 138 for 5, in front of a crowd of about 80,000 that was mostly Pakistani and that stayed to the end. It was England's second T20 title, after 2010, and Pakistan's third final.
+England won the Twenty20 World Cup on Sunday at the Melbourne Cricket Ground, beating Pakistan by five wickets with an over to spare, and it was the second title for a team that had lost three of its first five matches in the tournament. Pakistan made 137 for 8 in twenty overs, and its last five brought 37, and England finished on 138 for 5, in front of a crowd of about 80,000 that was mostly Pakistani and that stayed to the end. It was England's second T20 title, after 2010, and Pakistan's third final.
 
 Sam Curran was the player of the match and of the tournament. He took three for 12 in four overs, including the wickets of Mohammad Rizwan and Shan Masood in the same over, and he bowled the eighteenth over when Pakistan needed boundaries. He finished the tournament with 13 wickets at an average of 11.4. The pitch was slow and the ball did not come on, and the bowlers on both sides used the surface rather than the air.
 
