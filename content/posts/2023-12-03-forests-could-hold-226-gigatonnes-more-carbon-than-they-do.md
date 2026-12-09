@@ -1,7 +1,7 @@
 ---
 slug: "forests-could-hold-226-gigatonnes-more-carbon-than-they-do"
 title: "Forests could hold 226 gigatonnes more carbon than they do"
-date: "2023-09-17T13:20:00+08:00"
+date: "2023-12-03T09:50:00+08:00"
 categories: [science]
 description: "Ground and satellite estimates converged within 12 per cent on a global forest carbon deficit of 226 gigatonnes, with 61 per cent of the potential inside existing forests."
 ---

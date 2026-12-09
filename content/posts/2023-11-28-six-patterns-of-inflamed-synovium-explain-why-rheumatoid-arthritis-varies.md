@@ -1,7 +1,7 @@
 ---
 slug: "six-patterns-of-inflamed-synovium-explain-why-rheumatoid-arthritis-varies"
 title: "Six patterns of inflamed synovium explain why rheumatoid arthritis varies"
-date: "2023-08-20T11:30:00+08:00"
+date: "2023-11-28T11:20:00+08:00"
 categories: [science]
 description: "A single-cell atlas of 79 synovial samples sorted inflammation into six cell-type abundance phenotypes that predict which treatment a patient will respond to."
 ---

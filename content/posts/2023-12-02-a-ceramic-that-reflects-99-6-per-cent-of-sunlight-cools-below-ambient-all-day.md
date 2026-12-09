@@ -1,7 +1,7 @@
 ---
 slug: "a-ceramic-that-reflects-99-6-per-cent-of-sunlight-cools-below-ambient-all-day"
 title: "A ceramic that reflects 99.6 per cent of sunlight cools below ambient all day"
-date: "2023-09-11T09:40:00+08:00"
+date: "2023-12-02T10:40:00+08:00"
 categories: [science]
 description: "A porous ceramic with a hierarchical pore structure reflected nearly all incoming sunlight and radiated heat away, delivering more than 130 watts per square metre of cooling at noon."
 ---

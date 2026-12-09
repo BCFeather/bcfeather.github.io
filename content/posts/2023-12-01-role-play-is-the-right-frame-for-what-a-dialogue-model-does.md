@@ -1,7 +1,7 @@
 ---
 slug: "role-play-is-the-right-frame-for-what-a-dialogue-model-does"
 title: "Role play is the right frame for what a dialogue model does"
-date: "2023-09-03T15:00:00+08:00"
+date: "2023-12-01T09:15:00+08:00"
 categories: [science]
 description: "Treating a dialogue agent's apparent deception and self-awareness as role play avoids anthropomorphism without denying the behaviour that users actually observe."
 ---

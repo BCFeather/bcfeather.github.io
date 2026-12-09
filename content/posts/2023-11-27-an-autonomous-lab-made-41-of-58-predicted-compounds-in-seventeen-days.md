@@ -1,7 +1,7 @@
 ---
 slug: "an-autonomous-lab-made-41-of-58-predicted-compounds-in-seventeen-days"
 title: "An autonomous lab made 41 of 58 predicted compounds in seventeen days"
-date: "2023-08-12T10:40:00+08:00"
+date: "2023-11-27T10:15:00+08:00"
 categories: [science]
 description: "A robotic platform planned its own solid-state syntheses from literature and thermodynamics, and realised 41 of 58 targets in continuous operation without a human in the loop."
 ---

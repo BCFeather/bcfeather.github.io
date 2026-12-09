@@ -1,7 +1,7 @@
 ---
 slug: "clustering-the-alignment-let-alphafold2-find-a-proteins-second-shape"
 title: "Clustering the alignment let AlphaFold2 find a protein's second shape"
-date: "2023-09-24T16:00:00+08:00"
+date: "2023-12-03T15:20:00+08:00"
 categories: [science]
 description: "Splitting a multiple sequence alignment into clusters made AlphaFold2 predict alternative conformational states, confirmed by NMR and by designed mutations that flipped KaiB."
 ---

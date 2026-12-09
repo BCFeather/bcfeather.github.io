@@ -1,7 +1,7 @@
 ---
 slug: "graph-networks-found-2-2-million-stable-crystals-beyond-the-known-hull"
 title: "Graph networks found 2.2 million stable crystals beyond the known hull"
-date: "2023-08-05T09:20:00+08:00"
+date: "2023-11-27T08:40:00+08:00"
 categories: [science]
 description: "Scaling a graph network over 48,000 known crystals produced 2.2 million predicted stable structures, and 736 of them have already been made in a laboratory."
 ---

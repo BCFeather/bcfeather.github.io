@@ -1,7 +1,7 @@
 ---
 slug: "tavr-and-surgery-drew-level-on-death-stroke-and-rehospitalisation-at-five-years"
 title: "TAVR and surgery drew level on death, stroke and rehospitalisation at five years"
-date: "2023-08-26T09:00:00+08:00"
+date: "2023-11-29T09:30:00+08:00"
 categories: [science]
 description: "In low-risk patients followed for five years, transcatheter and surgical aortic valve replacement showed no significant difference in either primary composite outcome."
 ---
