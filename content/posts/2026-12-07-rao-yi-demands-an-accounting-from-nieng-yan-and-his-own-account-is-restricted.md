@@ -1,6 +1,6 @@
 ---
 slug: "rao-yi-demands-an-accounting-from-nieng-yan-and-his-own-account-is-restricted"
-title: "Rao Yi demands an accounting from Nieng Yan, and his own account is restricted"
+title: "Rao Yi's demand for 24 raw values meets a WeChat account closed to new followers"
 date: "2026-12-07T21:40:00+08:00"
 categories: [science]
 description: "A week after the disputed sodium-channel tables were defended, a second Chinese scientist asked for a public concession, the publisher registered no correction, and the critic's social account was flagged for violating platform rules."

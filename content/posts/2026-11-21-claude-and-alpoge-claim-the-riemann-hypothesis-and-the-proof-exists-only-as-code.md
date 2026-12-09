@@ -1,6 +1,6 @@
 ---
 slug: "claude-and-alpoge-claim-the-riemann-hypothesis-and-the-proof-exists-only-as-code"
-title: "Claude and Alpöge claim the Riemann Hypothesis, and the proof exists only as code"
+title: "Alpöge claims the Riemann Hypothesis on fourteen gzip volumes of Lean"
 date: "2026-11-21T02:40:00+08:00"
 categories: [science]
 description: "A four-page note from an Anthropic mathematician says he and Claude settled the Riemann Hypothesis and its general form in six weeks, and offers 17 million lines of Lean in place of a paper that no reader, including its author, has yet worked through."

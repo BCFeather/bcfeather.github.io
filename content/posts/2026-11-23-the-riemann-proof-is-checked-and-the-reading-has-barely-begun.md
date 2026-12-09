@@ -1,6 +1,6 @@
 ---
 slug: "the-riemann-proof-is-checked-and-the-reading-has-barely-begun"
-title: "The Riemann proof is checked, and the reading has barely begun"
+title: "The Lean kernel accepts a Riemann proof that nobody has yet explained"
 date: "2026-11-23T09:30:00+08:00"
 categories: [science]
 description: "Mathematicians spent the weekend confirming that the Lean library is sound and that nobody can yet say how the argument works, which leaves the field with a settled theorem and an unread proof of it."

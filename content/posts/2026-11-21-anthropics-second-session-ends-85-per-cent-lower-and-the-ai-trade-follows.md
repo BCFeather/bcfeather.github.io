@@ -1,6 +1,6 @@
 ---
 slug: "anthropics-second-session-ends-85-per-cent-lower-and-the-ai-trade-follows"
-title: "Anthropic's second session ends 8.5 per cent lower and the AI trade follows"
+title: "Anthropic's 8.5 per cent slide pulls the chip index down nearly 11"
 date: "2026-11-21T09:20:00+08:00"
 categories: [business]
 description: "The record listing lost 8.5 per cent on its first full trading day, with the shares touching 83.05 dollars, five cents above the offer, and the sell-off spread through semiconductors and the wider Nasdaq."

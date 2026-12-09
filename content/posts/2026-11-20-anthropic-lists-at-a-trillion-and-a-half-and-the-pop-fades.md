@@ -1,6 +1,6 @@
 ---
 slug: "anthropic-lists-at-a-trillion-and-a-half-and-the-pop-fades"
-title: "Anthropic lists at $1.5 trillion, and the first-day gain halves by the close"
+title: "Anthropic raises 81.3 billion dollars as its debut gain halves by the close"
 date: "2026-11-20T09:40:00+08:00"
 categories: [business]
 description: "The Claude maker sold 980 million shares at 83 dollars, raised 107.3 billion dollars once the chipmakers' side deal is counted, and closed its first session 17 per cent above the offer."

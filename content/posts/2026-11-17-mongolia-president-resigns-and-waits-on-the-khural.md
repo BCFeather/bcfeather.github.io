@@ -1,6 +1,6 @@
 ---
 slug: "mongolia-president-resigns-and-waits-on-the-khural"
-title: "Mongolia's president resigns and waits on the Khural to vote"
+title: "Mongolia's president stays in office while the Khural weighs his resignation"
 date: "2026-11-17T16:15:00+08:00"
 categories: [news]
 description: "Ukhnaagiin Khürelsükh has offered to resign over allegations of abuse of power and bribery, and the 126-member State Great Khural must now decide whether to accept the offer."

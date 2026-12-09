@@ -1,6 +1,6 @@
 ---
 slug: "the-jalisco-cartel-chief-is-killed-and-the-state-burns"
-title: "The Jalisco cartel chief is killed and the state burns"
+title: "The killing of Jalisco's cartel chief draws 70 reprisal deaths in four days"
 date: "2026-02-22T20:00:00+08:00"
 categories: [World]
 description: "Nemesio Oseguera Cervantes, the head of the Jalisco New Generation cartel, was killed in a military operation near Tapalpa on 22 February, and the retaliation that followed left more than 70 dead across the country."

@@ -1,6 +1,6 @@
 ---
 slug: "algorithm-support-lifts-accuracy-and-widens-the-skin-tone-gap"
-title: "Algorithm support lifts accuracy and widens the skin-tone gap"
+title: "Algorithm support raises accuracy while widening the skin-tone gap"
 date: "2024-02-20T19:10:00+08:00"
 categories: [science]
 description: "In a teledermatology simulation with 848 physicians from 39 countries, fair decision support raised diagnostic accuracy by more than a third while widening the gap between light and dark skin for generalists, the authors report in *Nature Medicine*."

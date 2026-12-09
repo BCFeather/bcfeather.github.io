@@ -1,6 +1,6 @@
 ---
 slug: "voyager-1-passes-a-light-day-from-earth"
-title: "Voyager 1 is a light-day out, and every reply now takes a day"
+title: "Voyager 1 passes 173 astronomical units, a light-day from Earth"
 date: "2026-11-18T16:45:00+08:00"
 categories: [science]
 description: "At 10:16 UTC the probe crossed 173 astronomical units, the first human-made object one light-day from Earth, and a command sent today will not be answered until tomorrow."

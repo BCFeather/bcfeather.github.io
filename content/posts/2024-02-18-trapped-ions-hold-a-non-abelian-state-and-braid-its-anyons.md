@@ -1,6 +1,6 @@
 ---
 slug: "trapped-ions-hold-a-non-abelian-state-and-braid-its-anyons"
-title: "Trapped ions hold a non-Abelian state and braid its anyons"
+title: "Trapped ions hold a non-Abelian state whose anyons can be braided"
 date: "2024-02-18T16:50:00+08:00"
 categories: [science]
 description: "A 27-qubit trapped-ion processor prepared the ground state of a non-Abelian topological order on a kagome lattice and read the braiding of its anyons out by interferometry, the group reports in *Nature*."
