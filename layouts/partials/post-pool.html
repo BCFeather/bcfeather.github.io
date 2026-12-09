@@ -1,0 +1,2 @@
+{{- $posts := where site.RegularPages "Type" "posts" -}}
+{{- return $posts.ByDate.Reverse -}}

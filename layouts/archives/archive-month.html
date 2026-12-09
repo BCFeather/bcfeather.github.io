@@ -1,10 +1,11 @@
 {{ define "main" }}
 {{ $month := printf "%v" .Params.month }}
 {{ $year := substr $month 0 4 }}
+{{ $pool := partialCached "post-pool.html" . "all" }}
 <div id="archives" class="pl-xl-3">
   <div class="mb-3"><a class="small text-muted" href="/archives/{{ $year }}/">Back to Archive {{ $year }}</a></div>
   <ul class="list-unstyled" id="month-archive-list">
-    {{ range where site.RegularPages "Type" "posts" }}
+    {{ range $pool }}
       {{ if eq (.Date.Format "2006-01") $month }}
       <li>
         <span class="date day" data-ts="{{ .Date.Unix }}" data-df="DD">{{ .Date.Format "02" }}</span>

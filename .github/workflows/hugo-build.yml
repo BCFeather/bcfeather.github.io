@@ -6,9 +6,13 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -42,19 +46,6 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: public
-
-      - name: Publish to the gh-pages branch
-        run: |
-          touch public/.nojekyll
-          cd public
-          git init -q
-          git checkout -q -b gh-pages
-          git config user.name "BCFeather"
-          git config user.email "baoczhe@users.noreply.github.com"
-          git add -A
-          git commit -q -m "Publish site $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
-          git push -q --force origin gh-pages
 
   deploy:
     needs: build

@@ -1,20 +1,22 @@
-{{ $current := . }}
-{{ $pool := where site.RegularPages "Type" "posts" }}
-{{ $sameCat := slice }}
-{{ with .Params.categories }}
-  {{ $cat := index . 0 }}
-  {{ $sameCat = where $pool "Params.categories" "intersect" (slice $cat) }}
-{{ end }}
-{{ $related := slice }}
-{{ range $sameCat }}
-  {{ if and (ne .RelPermalink $current.RelPermalink) (lt (len $related) 8) }}{{ $related = $related | append . }}{{ end }}
-{{ end }}
-{{ if lt (len $related) 8 }}
-  {{ range ($pool.ByDate.Reverse) }}
-    {{ if and (ne .RelPermalink $current.RelPermalink) (lt (len $related) 8) (not (in $related .)) }}{{ $related = $related | append . }}{{ end }}
-  {{ end }}
-{{ end }}
-{{ if $related }}
+{{- $current := . -}}
+{{- $pool := partialCached "post-pool.html" . "all" -}}
+{{- $related := slice -}}
+{{- with .Params.categories -}}
+  {{- $cat := index . 0 -}}
+  {{- range first 8 (partialCached "posts-by-category.html" $cat $cat) -}}
+    {{- if ne .RelPermalink $current.RelPermalink -}}
+      {{- $related = $related | append . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if lt (len $related) 8 -}}
+  {{- range first 9 $pool -}}
+    {{- if and (lt (len $related) 8) (ne .RelPermalink $current.RelPermalink) (not (in $related .)) -}}
+      {{- $related = $related | append . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if $related }}
 <aside id="related-posts" aria-labelledby="related-label">
   <h3 class="mb-4" id="related-label">Further Reading</h3>
   <nav class="related-scroll mb-4" style="display: flex; flex-wrap: nowrap; gap: 1rem; overflow-x: auto; overflow-y: hidden; padding-bottom: 0.5rem;" aria-label="Related Posts">
@@ -39,4 +41,4 @@
   .related-scroll .related-card { flex: 0 0 300px; scroll-snap-align: start; }
   @media (max-width: 576px) { .related-scroll .related-card { flex-basis: 84%; } }
 </style>
-{{ end }}
+{{ end -}}
