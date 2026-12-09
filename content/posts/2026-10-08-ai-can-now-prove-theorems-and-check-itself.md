@@ -1,6 +1,6 @@
 ---
 slug: "ai-can-now-prove-theorems-and-check-itself"
-title: "A proof checker answers the objection that AI mathematics cannot be verified"
+title: "Proof checkers answer the objection that AI mathematics cannot be verified"
 date: "2026-10-08T09:50:00+08:00"
 categories: [technology]
 description: "A *Science* perspective argues that machine mathematics has crossed from assistance to research contribution, and that formal proof search is what makes the results verifiable."

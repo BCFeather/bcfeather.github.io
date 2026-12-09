@@ -1,6 +1,6 @@
 ---
 slug: "2026-10-21-cold-raises-a-biopterin-that-travels-from-muscle-and-slows-ageing"
-title: "A biopterin carries the lifespan gain of cold between tissues in a worm"
+title: "Biopterin carries the lifespan gain of cold between tissues in a worm"
 date: "2026-10-21T14:15:00+08:00"
 categories: [science]
 description: "In *Nature*, cold-induced dihydrobiopterin made in muscle travels to other tissues, becomes a cofactor for tyrosine synthesis and extends lifespan in worms."

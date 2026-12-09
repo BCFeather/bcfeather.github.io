@@ -1,6 +1,6 @@
 ---
 slug: "391-death-reports-520-payouts-and-no-finding-of-cause"
-title: "The beni-koji ledger records 391 deaths against 520 payouts"
+title: "Beni-koji's ledger records 391 deaths against 520 payouts"
 date: "2026-12-05T16:25:00+08:00"
 categories: [society]
 description: "Japan counted 391 deaths among people who took the recalled beni-koji tablets, Kobayashi Pharmaceutical has paid 520 claims for kidney injury, and the two figures answer different questions."

@@ -1,6 +1,6 @@
 ---
 slug: "a-cytotoxin-is-made-usable-by-confining-it-and-shipping-an-antidote"
-title: "A cytotoxin is made usable by confining it and shipping an antidote"
+title: "Confinement turns a cytotoxin into an antibiotic with an antidote alongside"
 date: "2026-11-27T16:15:00+08:00"
 categories: [science]
 description: "Calicheamicin kills bacteria well and patients badly, so a Koch Institute team built a conjugate that only switches on at a protease in infected tissue and paired it with a long-circulating bacterial self-resistance enzyme that neutralizes whatever escapes."

@@ -1,6 +1,6 @@
 ---
 slug: "a-draft-programme-shows-huaweis-memory-plan-a-year-before-the-paper"
-title: "A draft programme shows Huawei's memory plan a year before the paper"
+title: "Huawei's memory plan surfaces in a conference draft a year early"
 date: "2026-11-26T00:55:00+08:00"
 categories: [technology]
 description: "IEEE's draft programme for ISSCC 2027 lists four Huawei papers, among them a custom memory design with 4,096 data lanes and five layers joined by wafer-to-wafer hybrid bonding."

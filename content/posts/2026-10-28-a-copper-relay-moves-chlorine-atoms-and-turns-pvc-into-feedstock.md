@@ -1,6 +1,6 @@
 ---
 slug: "a-copper-relay-moves-chlorine-atoms-and-turns-pvc-into-feedstock"
-title: "A switchable copper catalyst moves chlorine atoms off polyvinyl chloride"
+title: "Switchable copper catalysis moves chlorine atoms off polyvinyl chloride"
 date: "2026-10-28T20:10:00+08:00"
 categories: [science]
 description: "Xie Jin's group at Nanjing University reports switchable chlorine atom transfer catalysis in *Nature*, with applications from small chlorinated molecules to polyvinyl chloride."

@@ -1,6 +1,6 @@
 ---
 slug: "the-vagus-carries-an-inflammation-report-and-the-brain-answers-it"
-title: "A vagal circuit carries an inflammation report the brain can act on"
+title: "Vagal neurons send the brain an inflammation report it can act on"
 date: "2024-05-05T14:50:00+08:00"
 categories: [science]
 description: "Pro-inflammatory and anti-inflammatory cytokines talk to distinct populations of vagal neurons, and silencing that circuit let inflammation run unchecked while activating it suppressed the response, the authors report in *Nature*."

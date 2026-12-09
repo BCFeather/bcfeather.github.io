@@ -1,6 +1,6 @@
 ---
 slug: "ten-men-for-eighty-five-minutes-and-como-took-the-evening"
-title: "A fifth-minute dismissal leaves Juventus ten for eighty-five minutes at Como"
+title: "Juventus plays eighty-five minutes at Como with ten men after a fifth-minute red card"
 date: "2026-11-29T20:30:00+08:00"
 categories: [sport]
 description: "Juventus lost a forward to a red card in the fifth minute at Como and conceded three without reply, a result that lifted the hosts to fourth and left the visitors seventh."

@@ -1,6 +1,6 @@
 ---
 slug: "a-hydrogel-suction-cup-reproduces-the-shoulders-frictionless-hold"
-title: "A hydrogel suction cup reproduces the shoulder's frictionless hold"
+title: "Hydrogel suction cups reproduce the shoulder's frictionless hold"
 date: "2026-12-06T15:05:00+08:00"
 categories: [science]
 description: "The human shoulder keeps its head centred with a lubricated suction seal rather than with muscle alone, and a robotic joint built from a slippery entangled hydrogel reaches a friction coefficient of 0.0042 against 0.003 in the tissue it copies."

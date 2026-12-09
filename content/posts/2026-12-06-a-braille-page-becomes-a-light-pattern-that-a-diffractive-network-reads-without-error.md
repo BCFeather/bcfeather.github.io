@@ -1,6 +1,6 @@
 ---
 slug: "a-braille-page-becomes-a-light-pattern-that-a-diffractive-network-reads-without-error"
-title: "A Braille page becomes a light pattern that a diffractive network reads without error"
+title: "Braille pages become light patterns a diffractive network reads without error"
 date: "2026-12-06T13:25:00+08:00"
 categories: [science]
 description: "A pressure-sensing array presses Braille into an electrochromic layer, turning each cell into a binary image that a diffractive optical network classifies at 100 per cent across 44 patterns, with a CMOS version reaching 99.9 per cent in hardware."

@@ -1,6 +1,6 @@
 ---
 slug: "an-older-eruption-left-a-septum-between-tobas-two-magma-bodies"
-title: "An older eruption left a septum between Toba's two magma bodies"
+title: "Seismic imaging finds Toba's two magma bodies divided by an older septum"
 date: "2026-12-03T14:20:00+08:00"
 categories: [science]
 description: "A joint seismic and petrological inversion puts a 180-cubic-kilometre sill of meltable magma under the northern rim of Toba, walled off from a smaller chamber by the frozen residue of the eruption that came before it."

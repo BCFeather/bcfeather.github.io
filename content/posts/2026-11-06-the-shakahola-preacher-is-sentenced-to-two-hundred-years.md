@@ -1,6 +1,6 @@
 ---
 slug: "the-shakahola-preacher-is-sentenced-to-two-hundred-years"
-title: "The Shakahola preacher is sentenced to two hundred years"
+title: "Shakahola's cult leader draws 200 years in a Mombasa court"
 date: "2026-11-06T22:00:00+08:00"
 categories: [World]
 description: "Paul Mackenzie, the leader of the cult whose followers starved to death in the Shakahola forest, was sentenced to 200 years in prison on 6 November, and the court called the deaths the product of a doctrine he preached."

@@ -1,6 +1,6 @@
 ---
 slug: "a-cantilever-seventy-micrometres-long-reaches-the-edge-of-its-quantum-ground-state"
-title: "A cantilever 70 micrometres long reaches the edge of its quantum ground state"
+title: "Continuous measurement cools a 70-micrometre cantilever to its quantum ground state"
 date: "2026-12-07T11:40:00+08:00"
 categories: [science]
 description: "Measurement alone pushed a micrometre-scale mechanical beam from thousands of quanta of vibration down to its last few, the largest object yet prepared this close to a quantum state and a step towards testing gravity on quantum mass."

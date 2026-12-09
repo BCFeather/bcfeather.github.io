@@ -1,6 +1,6 @@
 ---
 slug: "a-clock-gene-deletion-helps-an-invading-mosquito-take-the-heat"
-title: "A clock-gene deletion helps an invading mosquito take the heat"
+title: "One clock-gene deletion lets an invading mosquito take the heat"
 date: "2026-11-19T18:05:00+08:00"
 categories: [science]
 description: "A deletion in the clock gene *timeless* gives *Anopheles stephensi* a mating advantage at high temperature and raises its susceptibility to malaria parasites, the study in *Cell* finds."

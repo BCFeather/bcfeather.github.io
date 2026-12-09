@@ -1,6 +1,6 @@
 ---
 slug: "a-two-inch-metal-organic-framework-film-carries-an-ammonia-sensor-without-wires"
-title: "A two-inch metal-organic framework film carries an ammonia sensor without wires"
+title: "Two-inch metal-organic framework films carry an ammonia sensor without wires"
 date: "2026-12-07T08:40:00+08:00"
 categories: [science]
 description: "Bimetallic two-dimensional metal-organic framework films are grown at two-inch scale without organic solvents and keep their conductivity through repeated bending, which lets a skin-conformal patch report 140 parts per billion of $NH_3$ over a near-field link."

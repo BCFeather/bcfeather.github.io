@@ -1,6 +1,6 @@
 ---
 slug: "an-iguana-immune-gene-cuts-dengue-replication-ten-thousandfold-in-human-cells"
-title: "An iguana immune gene cuts dengue replication 10,000-fold in human cells"
+title: "One iguana immune gene cuts dengue replication 10,000-fold in human cells"
 date: "2026-12-05T10:15:00+08:00"
 categories: [science]
 description: "A green iguana gene of the TRIM family, found next to a jumping-gene remnant, blocks dengue and yellow fever in human cells by attacking the viral capsid, and the family of related reptile genes looks like an untapped source of antiviral proteins."

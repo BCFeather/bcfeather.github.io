@@ -1,6 +1,6 @@
 ---
 slug: "riemann-proof-cut-to-76000-lines-and-an-apology-for-the-page-count"
-title: "A Riemann proof cut to 76,000 lines, and Alpöge's apology for the page count"
+title: "Riemann proof shrinks 228-fold to 76,000 lines that every checker accepts"
 date: "2026-11-28T21:10:00+08:00"
 categories: [science]
 description: "A 76,000-line rewrite of Alpöge's Lean proof of the Riemann hypothesis passes independent kernel checks, days after he apologized for the 250,000-page figure that was a joke."

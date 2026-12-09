@@ -1,6 +1,6 @@
 ---
 slug: "a-payload-specialist-and-four-experiments-built-in-pakistan"
-title: "A payload specialist, and four experiments built in Pakistan"
+title: "Pakistan's four experiments ride Shenzhou 24 to the station"
 date: "2026-11-25T13:40:00+08:00"
 categories: [science]
 description: "Shenzhou 24 docked at the station three and a half hours after launch with a crew that includes the station's first foreign astronaut, and 90 experiments that include four designed in Pakistan."

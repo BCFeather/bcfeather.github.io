@@ -1,6 +1,6 @@
 ---
 slug: "a-lichen-gene-lifts-wheat-yields-under-drought-by-up-to-a-third"
-title: "A lichen gene lifts wheat yields under drought by up to a third"
+title: "One lichen transgene lifts wheat yields under drought by up to a third"
 date: "2026-11-25T11:30:00+08:00"
 categories: [science]
 description: "A transcription-factor gene from an extremophile lichen raises wheat plot yields under water deficit by up to a third, with gains in rice and maize too, the authors report in *Nature*."

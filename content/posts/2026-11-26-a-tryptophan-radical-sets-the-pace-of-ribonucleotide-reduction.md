@@ -1,6 +1,6 @@
 ---
 slug: "a-tryptophan-radical-sets-the-pace-of-ribonucleotide-reduction"
-title: "A tryptophan radical sets the pace of ribonucleotide reduction"
+title: "Tryptophan radicals set the pace of ribonucleotide reduction"
 date: "2026-11-26T10:20:00+08:00"
 categories: [science]
 description: "Unnatural amino acids that shift the reduction potentials of pathway tyrosines show that radical transfer, not chemistry at the active site, limits turnover in $E.\\ coli$ class Ia ribonucleotide reductase, and that $W_{48}^{+\\bullet}$ is a real intermediate on the route."

@@ -1,6 +1,6 @@
 ---
 slug: "a-molecule-that-changes-during-fabrication-carries-a-tandem-cell-past-30-per-cent"
-title: "A molecule that changes during fabrication carries a tandem cell past 30 per cent"
+title: "One molecule that changes during fabrication carries a tandem cell past 30 per cent"
 date: "2026-11-30T08:20:00+08:00"
 categories: [science]
 description: "An additive that neutralizes acid and then converts into a dipole layer lifts an all-perovskite tandem cell to a certified 30.8 per cent and keeps 85 per cent of its output through 1,000 hours of light, the group reports in *Nature*."

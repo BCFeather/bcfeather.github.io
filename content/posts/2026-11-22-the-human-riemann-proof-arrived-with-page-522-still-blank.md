@@ -1,6 +1,6 @@
 ---
 slug: "the-human-riemann-proof-arrived-with-page-522-still-blank"
-title: "The human Riemann proof arrived with page 522 still blank"
+title: "Masullo's 940-page Riemann draft arrived with page 522 blank"
 date: "2026-11-22T18:20:00+08:00"
 categories: [science]
 description: "Five hours after the machine proof appeared, the president of the American Mathematical Society posted a 940-page draft of the same theorem, twelve years in the making and entirely without AI, and software found holes in it before the night was out."
