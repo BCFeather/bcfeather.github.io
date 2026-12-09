@@ -6,7 +6,7 @@ categories: [science]
 description: "Chronic social stress thins pericyte coverage of capillaries in the prefrontal cortex of female mice and women with depression, and removing $Pdgfrb$-positive pericytes in females alone produces anxiety and depression-like behaviour that boosting the signalling reverses."
 ---
 
-Mood disorders have a vascular side that has been documented for decades and explained poorly. Chronic social stress, the main risk factor for major depression, is associated with neurovascular pathology in regions that regulate mood, and the cells that wrap capillaries are the obvious candidates for a mechanism. A group at Université Laval has now shown that pericytes in the prefrontal cortex respond to stress in a sex-specific way.
+Mood disorders have a vascular side that has been documented for decades and explained poorly. Chronic social stress, the main risk factor for major depression, is associated with neurovascular pathology in regions that regulate mood, and the cells that wrap capillaries are the obvious candidates for a mechanism. A group at Laval University has now shown that pericytes in the prefrontal cortex respond to stress in a sex-specific way.
 
 The evidence starts with transcriptomics. Pericytes isolated from the prefrontal cortex of stressed female mice show altered expression of extracellular matrix genes and of genes encoding cell-to-cell communication, and the changes are accompanied by changes in morphology and in the coverage of the capillary wall. The affected transcripts include basement membrane components and the ligands and receptors that endothelium and pericyte exchange. Male mice exposed to the same stress do not show the same profile.
 

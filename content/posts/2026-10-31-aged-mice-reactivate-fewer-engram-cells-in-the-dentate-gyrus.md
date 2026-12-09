@@ -6,7 +6,7 @@ categories: [science]
 description: "Nuclear tagging and single-nucleus RNA sequencing show that memory traces in old mice are distributed differently, are less likely to be reactivated at recall, and sit under stronger inhibition from somatostatin-expressing interneurons in the dentate gyrus."
 ---
 
-Ageing blunts the precision of memory without erasing it, and the cellular explanation has been difficult to pin down because a memory trace is a population of cells rather than a structure. A group at the Instituto de Neurociencias de Alicante has followed those populations in young and aged mice through encoding and recall, combining a genetic tag with activity mapping.
+Ageing blunts the precision of memory without erasing it, and the cellular explanation has been difficult to pin down because a memory trace is a population of cells rather than a structure. A group at the Institute of Neuroscience in Alicante has followed those populations in young and aged mice through encoding and recall, combining a genetic tag with activity mapping.
 
 The method labels neurons active during a contextual fear task and later asks which of them are active again when the animal is returned to the context. Nuclear tagging makes the label heritable, so a cell identified at encoding can be found at recall even if its activity has changed. Brain-wide quantification then yields the distribution of the trace, its overlap between sessions, and the functional connectivity between the regions that carry it. Comparing those maps between ages is what turns a behavioural deficit into a circuit description.
 
