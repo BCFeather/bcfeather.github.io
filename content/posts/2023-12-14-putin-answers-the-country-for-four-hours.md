@@ -2,7 +2,7 @@
 slug: "putin-answers-the-country-for-four-hours"
 title: "Putin answers the country for four hours"
 date: "2023-12-14T23:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The president combines his call-in with the press conference and takes the questions on the war, the prices and the mobilisation, and he tells the country that the goals have not changed."
 ---
 

@@ -2,7 +2,7 @@
 slug: "missiles-hit-a-training-base-near-lviv-thirty-kilometres-from-nato"
 title: "Missiles kill 35 at the Yavoriv base, thirty kilometres from the Polish border"
 date: "2022-03-13T22:05:00+08:00"
-categories: [world]
+categories: [news]
 description: "A Russian strike on the Yavoriv military centre killed 35 people and wounded 134, hitting the base where foreign instructors had trained Ukrainian soldiers since 2015."
 ---
 

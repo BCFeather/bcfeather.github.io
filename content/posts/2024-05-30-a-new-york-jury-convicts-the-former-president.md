@@ -2,7 +2,7 @@
 slug: "a-new-york-jury-convicts-the-former-president"
 title: "A New York jury convicts the former president"
 date: "2024-05-30T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A Manhattan jury convicted Donald Trump on 30 May of all thirty-four felony counts in the hush-money case, the first former American president found guilty by a jury and the first to face a sentence."
 ---
 

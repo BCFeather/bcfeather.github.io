@@ -2,7 +2,7 @@
 slug: "an-art-school-full-of-sheltering-families-is-hit-in-mariupol"
 title: "Mariupol art school is destroyed with about 400 people sheltering inside it"
 date: "2022-03-20T23:40:00+08:00"
-categories: [world]
+categories: [news]
 description: "The city council said about four hundred people were inside the art school when it was struck, and by nightfall nobody could say how many had survived."
 ---
 

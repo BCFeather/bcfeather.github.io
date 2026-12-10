@@ -2,7 +2,7 @@
 slug: "the-experts-name-mojtaba-khamenei-as-supreme-leader"
 title: "The experts name Mojtaba Khamenei as supreme leader"
 date: "2026-03-08T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Assembly of Experts chose Mojtaba Khamenei, the son of the killed leader, as the third Supreme Leader of Iran on 8 March with 59 votes of the 88 members."
 ---
 

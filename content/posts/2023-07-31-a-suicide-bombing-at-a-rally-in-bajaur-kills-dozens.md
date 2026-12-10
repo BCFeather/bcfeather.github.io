@@ -2,7 +2,7 @@
 slug: "a-suicide-bombing-at-a-rally-in-bajaur-kills-dozens"
 title: "A suicide bombing at a rally in Bajaur kills dozens"
 date: "2023-07-31T00:10:00+08:00"
-categories: [world]
+categories: [news]
 description: "The blast at a political gathering of a religious party in the Khar tehsil of Bajaur on 30 July killed more than fifty people and wounded about a hundred, in a district that the Pakistani army has fought over for two decades."
 ---
 

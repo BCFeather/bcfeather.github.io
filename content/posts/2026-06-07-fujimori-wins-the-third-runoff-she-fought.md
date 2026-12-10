@@ -2,7 +2,7 @@
 slug: "fujimori-wins-the-third-runoff-she-fought"
 title: "Fujimori wins the third runoff she fought"
 date: "2026-06-07T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Keiko Fujimori took the Peruvian presidency on her third attempt, beating Roberto Sánchez Palomino in a runoff decided by the districts that the capital does not control and by a campaign about crime."
 ---
 

@@ -2,7 +2,7 @@
 slug: "a-volcano-on-flores-buries-the-night-in-ash"
 title: "A volcano on Flores buries the night in ash"
 date: "2024-11-04T21:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Lewotobi Laki-Laki throws ash over the villages of eastern Flores, and the nine dead and the evacuated thousands force the government to raise the alert to the highest level."
 ---
 

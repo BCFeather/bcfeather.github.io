@@ -2,7 +2,7 @@
 slug: "venezuelas-opposition-crowns-a-candidate-the-state-has-barred"
 title: "Venezuela's opposition crowns a candidate the state has barred"
 date: "2023-10-22T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Maria Corina Machado wins the primary by a margin that no rival can question, and the government that disqualified her in June now has to decide whether the election of next year can include her."
 ---
 

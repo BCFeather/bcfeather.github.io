@@ -2,7 +2,7 @@
 slug: "ten-minutes-of-bombing-kills-more-than-three-hundred-in-lebanon"
 title: "Ten minutes of bombing kills more than three hundred in Lebanon"
 date: "2026-04-08T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Israeli aircraft struck Hezbollah positions across the south and the Bekaa in a single wave, the deadliest day in Lebanon since 2006, and the ceasefire that followed was negotiated while the rubble was still being searched."
 ---
 

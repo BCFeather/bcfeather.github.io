@@ -2,7 +2,7 @@
 slug: "the-commission-recommends-talks-with-ukraine-and-moldova"
 title: "The commission recommends talks with Ukraine and Moldova"
 date: "2023-11-08T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The report of the European executive gives the two countries the green light for the accession negotiations and Georgia the candidate status, and the leaders will decide in December."
 ---
 

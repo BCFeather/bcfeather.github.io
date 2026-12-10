@@ -2,7 +2,7 @@
 slug: "zelensky-returns-to-washington-for-the-last-money-of-the-year"
 title: "Zelenskyy returns to Washington for the last money of the year"
 date: "2023-12-12T23:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The Ukrainian president meets the American one and the senators, and two hundred million dollars of the drawdown come out of the store, while the Congress argues over the package that would last the year."
 ---
 

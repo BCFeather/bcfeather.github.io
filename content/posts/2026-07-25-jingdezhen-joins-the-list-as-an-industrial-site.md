@@ -2,7 +2,7 @@
 slug: "jingdezhen-joins-the-list-as-an-industrial-site"
 title: "Jingdezhen joins the list as an industrial site"
 date: "2026-07-25T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The kilns and workshops of Jingdezhen were inscribed on the World Heritage list at the session in Busan on 25 July, the first Chinese entry of the industrial kind and the country's 61st site."
 ---
 

@@ -2,7 +2,7 @@
 slug: "ukraine-fires-long-range-missiles-at-the-airfields-of-the-south"
 title: "Ukraine fires long-range missiles at the airfields of the south"
 date: "2023-10-17T23:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "The American missiles that were sent in secret arrive in the war and destroy helicopters at two airfields, and the range that the supply had kept off the table is now part of the campaign."
 ---
 

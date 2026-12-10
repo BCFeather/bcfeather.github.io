@@ -2,7 +2,7 @@
 slug: "three-european-states-recognise-a-palestinian-state"
 title: "Three European states recognise a Palestinian state"
 date: "2024-05-22T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Ireland, Spain and Norway announced on 22 May that they would recognise a Palestinian state, and the recognition took effect on the 28th with the three governments calling it a step towards the two-state settlement."
 ---
 

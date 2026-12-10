@@ -2,7 +2,7 @@
 slug: "israel-votes-for-a-parliament-for-the-first-time-since-2023"
 title: "Israel votes for a parliament for the first time since 2023"
 date: "2026-10-27T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Israel held its first parliamentary election since the war began on 27 October, with 120 seats in the Knesset to be filled and the parties of the right competing over the record of the campaign in Gaza."
 ---
 

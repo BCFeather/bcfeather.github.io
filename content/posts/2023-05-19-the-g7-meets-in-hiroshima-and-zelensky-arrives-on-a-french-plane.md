@@ -2,7 +2,7 @@
 slug: "the-g7-meets-in-hiroshima-and-zelensky-arrives-on-a-french-plane"
 title: "G7 in Hiroshima offers F-16 training to Zelenskyy and bans Russian diamonds from January"
 date: "2023-05-19T22:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "Seven leaders met at the Peace Memorial Park, promised F-16 training rather than aircraft, and wrote forty pages about a world they do not control."
 ---
 

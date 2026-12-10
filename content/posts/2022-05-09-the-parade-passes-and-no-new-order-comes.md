@@ -2,7 +2,7 @@
 slug: "the-parade-passes-and-no-new-order-comes"
 title: "The parade passes and no new order comes"
 date: "2022-05-09T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Red Square holds the annual Victory Day march under a sky that had been expected to bring a declaration, and the speech blames the West and says nothing about the general mobilisation."
 ---
 

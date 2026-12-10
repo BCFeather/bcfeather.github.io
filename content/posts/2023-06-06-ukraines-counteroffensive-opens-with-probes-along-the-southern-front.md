@@ -2,7 +2,7 @@
 slug: "ukraines-counteroffensive-opens-with-probes-along-the-southern-front"
 title: "Ukraine's counteroffensive opens with probes along the southern front"
 date: "2023-06-06T23:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Ukrainian brigades attacked at several points in Zaporizhzhia and Donetsk in the first week of June, and the first Leopard losses appeared within days of the opening."
 ---
 

@@ -2,7 +2,7 @@
 slug: "putin-spends-a-day-in-abu-dhabi-and-riyadh"
 title: "Putin spends a day in Abu Dhabi and Riyadh"
 date: "2023-12-06T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The Russian president tours the two Gulf capitals in the space of a day, and the oil prices and the war in Gaza are the subjects that the hosts and the guest put on the table."
 ---
 

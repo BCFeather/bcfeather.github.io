@@ -2,7 +2,7 @@
 slug: "a-blockade-replaces-the-ceasefire-in-the-strait"
 title: "A blockade replaces the ceasefire in the strait"
 date: "2026-04-13T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "American warships began turning tankers away from the Gulf on 13 April, five days after the Islamabad talks collapsed, and the traffic through Hormuz fell to a fraction of its January volume."
 ---
 

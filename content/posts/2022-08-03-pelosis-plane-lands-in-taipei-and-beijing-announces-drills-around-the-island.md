@@ -2,7 +2,7 @@
 slug: "pelosis-plane-lands-in-taipei-and-beijing-announces-drills-around-the-island"
 title: "Pelosi lands in Taipei at 22:43 and Beijing orders six days of live fire drills"
 date: "2022-08-03T01:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "The Speaker of the House became the first to visit Taiwan in twenty-five years, and the Chinese military said it would hold live-fire exercises in six areas from Thursday."
 ---
 

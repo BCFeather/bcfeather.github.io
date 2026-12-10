@@ -2,7 +2,7 @@
 slug: "greece-votes-again-and-new-democracy-wins-a-majority"
 title: "Greece votes again and New Democracy wins a majority"
 date: "2023-06-26T00:10:00+08:00"
-categories: [world]
+categories: [news]
 description: "The second election in five weeks gave Kyriakos Mitsotakis 158 seats in a parliament of three hundred, and Syriza fell to less than eighteen per cent and lost its leader."
 ---
 

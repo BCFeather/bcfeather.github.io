@@ -2,7 +2,7 @@
 slug: "japan-raises-the-age-of-consent-from-thirteen-to-sixteen"
 title: "Japan raises the age of consent from thirteen to sixteen"
 date: "2023-06-16T23:20:00+08:00"
-categories: [world]
+categories: [news]
 description: "A package of reforms to the sex crimes law passed in June raised an age that had stood since 1907, added offences for abuse of authority and rewrote the test that the courts had used to find consent."
 ---
 

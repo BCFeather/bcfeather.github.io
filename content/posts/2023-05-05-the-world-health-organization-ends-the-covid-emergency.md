@@ -2,7 +2,7 @@
 slug: "the-world-health-organization-ends-the-covid-emergency"
 title: "The World Health Organization ends the COVID-19 emergency"
 date: "2023-05-05T22:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "The emergency committee met on 4 May and advised that the pandemic no longer met the test of a public health emergency of international concern, and the director general accepted the advice the next day."
 ---
 

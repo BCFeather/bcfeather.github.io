@@ -2,7 +2,7 @@
 slug: "a-sentence-in-warsaw-that-the-white-house-had-to-explain"
 title: "A sentence in Warsaw that the White House had to explain"
 date: "2022-03-26T23:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The president ends a trip to Europe with a speech in front of the palace, and the nine words about the Russian leader set off the correction that the officials issued before the night was over."
 ---
 

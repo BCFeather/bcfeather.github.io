@@ -2,7 +2,7 @@
 slug: "britain-suspends-some-arms-licences-to-israel"
 title: "Britain suspends some arms licences to Israel"
 date: "2024-09-02T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The foreign secretary cuts about thirty of the three hundred and fifty permissions and keeps the parts for the fighter jets, and the lawyers call the step the smallest that the law would allow."
 ---
 

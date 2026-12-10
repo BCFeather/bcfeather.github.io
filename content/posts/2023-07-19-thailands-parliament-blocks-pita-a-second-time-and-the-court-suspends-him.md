@@ -2,7 +2,7 @@
 slug: "thailands-parliament-blocks-pita-a-second-time-and-the-court-suspends-him"
 title: "Pita is suspended by the Constitutional Court and refused the premiership by the senate"
 date: "2023-07-19T21:10:00+08:00"
-categories: [world]
+categories: [news]
 description: "The leader of the party that won the May election was suspended by the Constitutional Court in the morning and refused the premiership by the senate in the afternoon."
 ---
 

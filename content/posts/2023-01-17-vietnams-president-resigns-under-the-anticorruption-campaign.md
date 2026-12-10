@@ -2,7 +2,7 @@
 slug: "vietnams-president-resigns-under-the-anticorruption-campaign"
 title: "Vietnam's president resigns under the campaign against corruption"
 date: "2023-01-17T20:20:00+08:00"
-categories: [world]
+categories: [news]
 description: "Nguyen Xuan Phuc left office on 17 January after the party found violations in the charter flights that carried citizens home during the pandemic, a case that had already removed two deputy prime ministers."
 ---
 

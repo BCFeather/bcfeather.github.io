@@ -2,7 +2,7 @@
 slug: "belarus-votes-to-give-up-its-nuclear-free-clause"
 title: "Belarus amends its constitution to drop the nuclear-free clause and keep Russian troops"
 date: "2022-02-27T23:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "A referendum approved a new constitution that removes the country's neutral and nuclear-free status, grants the president immunity and gives Russian forces a permanent legal home."
 ---
 

@@ -2,7 +2,7 @@
 slug: "an-explosion-in-a-crans-montana-bar-kills-forty"
 title: "An explosion in a Crans-Montana bar kills forty"
 date: "2026-01-01T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "An explosion in a bar at the Swiss ski resort of Crans-Montana on New Year's Day killed at least forty people and injured a hundred more, and the canton opened an inquiry into the cause."
 ---
 

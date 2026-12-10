@@ -2,7 +2,7 @@
 slug: "an-attack-on-villages-and-markets-kills-one-hundred-and-seventy"
 title: "An attack on villages and markets kills 170"
 date: "2026-03-02T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "An armed attack on homes and markets in South Sudan killed at least 170 people and wounded about 50 on 2 March, one of the deadliest single incidents since the civil war ended in 2018."
 ---
 

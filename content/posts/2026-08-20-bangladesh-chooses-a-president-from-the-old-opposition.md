@@ -2,7 +2,7 @@
 slug: "bangladesh-chooses-a-president-from-the-old-opposition"
 title: "Bangladesh chooses a president from the old opposition"
 date: "2026-08-20T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Bangladesh's parliament elected Mirza Fakhrul Islam Alamgir as president on 20 August, which puts the secretary general of the party that spent fifteen years in opposition into the ceremonial office."
 ---
 

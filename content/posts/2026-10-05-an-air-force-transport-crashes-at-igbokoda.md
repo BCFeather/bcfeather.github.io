@@ -2,7 +2,7 @@
 slug: "an-air-force-transport-crashes-at-igbokoda"
 title: "An air force transport crashes at Igbokoda"
 date: "2026-10-05T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A Nigerian Air Force ATR 42 crashed at Igbokoda in Ondo State on 5 October and killed 25 people, most of them on the ground, in one of the deadliest accidents involving a military aircraft in the country."
 ---
 

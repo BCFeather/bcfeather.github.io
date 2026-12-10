@@ -2,7 +2,7 @@
 slug: "germany-switches-off-its-last-three-reactors"
 title: "Germany switches off its last three reactors"
 date: "2023-04-15T21:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "The Isar 2, Neckarwestheim 2 and Emsland plants were disconnected from the grid on 15 April, ending sixty years of commercial nuclear power in a country that had planned the exit for two decades."
 ---
 

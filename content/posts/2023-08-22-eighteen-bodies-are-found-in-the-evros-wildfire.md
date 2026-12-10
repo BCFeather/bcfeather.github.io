@@ -2,7 +2,7 @@
 slug: "eighteen-bodies-are-found-in-the-evros-wildfire"
 title: "Eighteen bodies are found in the Evros wildfire"
 date: "2023-08-22T23:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "The victims were found near the village of Alexandroupoli on 22 August, in a region where the fire had burned for days, and the identification was slow because the remains had been in the open."
 ---
 

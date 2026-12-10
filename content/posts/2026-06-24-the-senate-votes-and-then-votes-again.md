@@ -2,7 +2,7 @@
 slug: "the-senate-votes-and-then-votes-again"
 title: "The Senate votes and then votes again"
 date: "2026-06-24T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Senate passed a resolution to end the war with Iran by 50 to 48 on 23 June, the first such measure from both chambers since 1973, and reversed it by 50 to 47 the next day after the White House pressed its allies."
 ---
 

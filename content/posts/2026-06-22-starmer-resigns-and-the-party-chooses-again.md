@@ -2,7 +2,7 @@
 slug: "starmer-resigns-and-the-party-chooses-again"
 title: "Starmer resigns and the party chooses again"
 date: "2026-06-22T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The British prime minister resigned on 22 June after the local results and a confidence vote in his own party, leaving a government of two years to be replaced by a contest that will run through the summer."
 ---
 

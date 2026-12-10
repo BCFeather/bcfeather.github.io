@@ -2,7 +2,7 @@
 slug: "angola-gives-its-ruling-party-a-sixth-term-and-the-opposition-will-not-accept-it"
 title: "Angola's MPLA takes a sixth term with 51 per cent and UNITA refuses the count"
 date: "2022-08-25T02:10:00+08:00"
-categories: [world]
+categories: [news]
 description: "The MPLA took about 51 per cent and 124 of 220 seats, its narrowest win since 1992, and UNITA asked the constitutional court to review the tally."
 ---
 

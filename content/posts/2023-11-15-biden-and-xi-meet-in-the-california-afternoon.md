@@ -2,7 +2,7 @@
 slug: "biden-and-xi-meet-in-the-california-afternoon"
 title: "Biden and Xi meet in the California afternoon"
 date: "2023-11-15T20:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The two presidents spend four hours at a country estate near San Francisco and agree to restore the military talks, to curb the fentanyl trade and to keep the competition from becoming a conflict."
 ---
 

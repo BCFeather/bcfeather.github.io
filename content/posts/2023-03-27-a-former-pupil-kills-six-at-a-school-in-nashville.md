@@ -2,7 +2,7 @@
 slug: "a-former-pupil-kills-six-at-a-school-in-nashville"
 title: "A former pupil kills six at a school in Nashville"
 date: "2023-03-27T23:50:00+08:00"
-categories: [world]
+categories: [news]
 description: "The Covenant School was attacked on the morning of 27 March, and the three children and three adults who died were shot by a twenty-eight-year-old who had once been a student there."
 ---
 

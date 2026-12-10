@@ -2,7 +2,7 @@
 slug: "a-centre-left-outsider-wins-the-guatemalan-presidency"
 title: "A centre-left outsider wins the Guatemalan presidency"
 date: "2023-08-20T23:20:00+08:00"
-categories: [world]
+categories: [news]
 description: "Bernardo Arévalo took about fifty-eight per cent in the runoff of 20 August, and the party that carried him had been suspended by the prosecutors who are now the obstacle to his taking office."
 ---
 

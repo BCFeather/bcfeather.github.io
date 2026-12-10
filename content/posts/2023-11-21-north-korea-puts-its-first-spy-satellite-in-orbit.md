@@ -2,7 +2,7 @@
 slug: "north-korea-puts-its-first-spy-satellite-in-orbit"
 title: "North Korea puts its first spy satellite in orbit"
 date: "2023-11-21T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The third attempt of the year succeeds, and the launch after the failures of May and August gives the country the eye that Kim promised, and the neighbours answer by suspending the military pact."
 ---
 

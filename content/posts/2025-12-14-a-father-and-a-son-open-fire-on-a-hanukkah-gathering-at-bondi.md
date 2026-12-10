@@ -2,7 +2,7 @@
 slug: "a-father-and-a-son-open-fire-on-a-hanukkah-gathering-at-bondi"
 title: "Father and son kill 16 at a Hanukkah gathering on Bondi Beach"
 date: "2025-12-14T22:50:00+08:00"
-categories: [world]
+categories: [news]
 description: "Sixteen people died at a Jewish festival on Bondi Beach, among them a ten year old girl and one of the attackers, and the police called it terrorism."
 ---
 

@@ -2,7 +2,7 @@
 slug: "a-bomber-walks-into-a-peace-committee-rally"
 title: "A bomber walks into a peace committee rally"
 date: "2026-08-02T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A suicide attack at a gathering of an anti-militant committee in Kabal in Swat killed 14 people and wounded 24 on 2 August, the deadliest strike in the valley since the campaign against the committees resumed."
 ---
 

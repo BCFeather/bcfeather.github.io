@@ -2,7 +2,7 @@
 slug: "south-korea-offers-a-foundation-in-place-of-japanese-payments"
 title: "South Korea offers a foundation in place of Japanese payments"
 date: "2023-03-06T22:40:00+08:00"
-categories: [world]
+categories: [news]
 description: "The government announced on 6 March that a fund would compensate the victims of forced labour, with the money raised in Korea rather than paid by the Japanese companies that the court had ordered to pay."
 ---
 

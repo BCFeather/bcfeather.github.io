@@ -2,7 +2,7 @@
 slug: "a-tapped-pipeline-kills-thirty-seven-in-rivers-state"
 title: "A tapped pipeline kills thirty-seven in Rivers State"
 date: "2026-09-03T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "At least 37 people died on 3 September after breathing petrol vapour while siphoning fuel from an illegally tapped pipeline in Rivers State, Nigeria, the latest of the accidents that the Delta's theft has produced."
 ---
 

@@ -2,7 +2,7 @@
 slug: "the-hong-kong-47-learn-the-years-the-court-has-given-them"
 title: "The Hong Kong 47 learn the years the court has given them"
 date: "2024-11-19T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The first case tried under the security law ends with the sentences of up to ten years for the organisers of the unofficial primary, and the courtroom empties into the appeals that the lawyers have promised."
 ---
 

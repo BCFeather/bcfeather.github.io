@@ -2,7 +2,7 @@
 slug: "a-syrian-president-visits-the-white-house-for-the-first-time"
 title: "A Syrian president visits the White House for the first time"
 date: "2025-11-10T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Ahmed al-Sharaa met the American president in the Oval Office, the first Syrian head of state to do so since the two countries broke relations in 2012, and he left with sanctions gone and a coalition to join."
 ---
 

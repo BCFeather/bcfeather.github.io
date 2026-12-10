@@ -2,7 +2,7 @@
 slug: "israel-recognises-somaliland-and-somalia-calls-it-a-breach"
 title: "Israel recognises Somaliland and Somalia calls it a breach"
 date: "2025-12-26T23:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The announcement makes Israel the first country to recognise the republic that declared independence in 1991, and it lands in a region where the Red Sea routes and the Emirati bases have made the coast valuable."
 ---
 

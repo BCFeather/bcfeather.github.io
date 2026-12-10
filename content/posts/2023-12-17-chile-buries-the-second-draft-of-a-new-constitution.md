@@ -2,7 +2,7 @@
 slug: "chile-buries-the-second-draft-of-a-new-constitution"
 title: "Chile buries the second draft of a new constitution"
 date: "2023-12-17T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Fifty-five per cent vote against the text that the council of the right had written, and the country closes the four years of the process that began with the protests and ends with the old charter."
 ---
 

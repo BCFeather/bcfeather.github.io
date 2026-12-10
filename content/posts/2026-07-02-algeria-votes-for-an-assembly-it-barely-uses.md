@@ -2,7 +2,7 @@
 slug: "algeria-votes-for-an-assembly-it-barely-uses"
 title: "Algeria votes for an assembly it barely uses"
 date: "2026-07-02T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Algerians elected a new national assembly on 2 July, in a contest that the opposition parties fought separately and that the presidency has treated as an administrative exercise since the last parliament was cut down to a rubber stamp."
 ---
 

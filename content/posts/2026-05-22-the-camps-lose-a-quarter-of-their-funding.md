@@ -2,7 +2,7 @@
 slug: "the-camps-lose-a-quarter-of-their-funding"
 title: "The camps lose a quarter of their funding"
 date: "2026-05-22T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The United Nations cut its appeal for the Rohingya camps by 26 per cent, and the same month brought three attacks inside the camps that the security committee has been unable to stop."
 ---
 

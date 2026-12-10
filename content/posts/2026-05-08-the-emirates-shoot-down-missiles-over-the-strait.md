@@ -2,7 +2,7 @@
 slug: "the-emirates-shoot-down-missiles-over-the-strait"
 title: "The Emirates shoot down missiles over the strait"
 date: "2026-05-08T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Iranian missiles aimed at the Gulf states were intercepted over Emirati territory in the second week of May, and the exchange of fire that followed was the first since the pause was extended without a date."
 ---
 

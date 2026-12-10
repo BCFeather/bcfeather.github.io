@@ -2,7 +2,7 @@
 slug: "a-two-week-ceasefire-buys-time-in-a-war-nobody-has-named"
 title: "A two-week ceasefire buys time in a war nobody has named"
 date: "2026-04-07T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The United States and Iran agreed to a fortnight of quiet under Pakistani mediation, the first pause since the strikes began, and the talks that were meant to follow it opened in Islamabad and produced nothing."
 ---
 

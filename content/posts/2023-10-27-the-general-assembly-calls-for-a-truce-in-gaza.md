@@ -2,7 +2,7 @@
 slug: "the-general-assembly-calls-for-a-truce-in-gaza"
 title: "The General Assembly calls for a truce in Gaza"
 date: "2023-10-27T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "A Jordanian resolution wins a hundred and twenty votes and the chamber that the veto cannot silence asks for the humanitarian truce, while the amendment that would have named Hamas fails."
 ---
 

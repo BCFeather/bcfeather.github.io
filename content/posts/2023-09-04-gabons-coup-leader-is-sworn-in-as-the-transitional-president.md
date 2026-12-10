@@ -2,7 +2,7 @@
 slug: "gabons-coup-leader-is-sworn-in-as-the-transitional-president"
 title: "Gabon's coup leader is sworn in as the transitional president"
 date: "2023-09-04T20:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "General Brice Oligui Nguema takes the oath five days after the coup that removed Ali Bongo, and the region suspends the country while the junta promises a return to the barracks without a date."
 ---
 

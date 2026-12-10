@@ -2,7 +2,7 @@
 slug: "a-security-strategy-that-puts-the-hemisphere-first"
 title: "A security strategy that puts the hemisphere first"
 date: "2025-12-05T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The document published this week restates the doctrine of spheres of influence, tells the European allies that they must carry their own continent, and puts the Americas and the border at the centre of American policy."
 ---
 

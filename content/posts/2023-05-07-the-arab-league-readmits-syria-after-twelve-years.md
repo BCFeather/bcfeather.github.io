@@ -2,7 +2,7 @@
 slug: "the-arab-league-readmits-syria-after-twelve-years"
 title: "Arab League readmits Syria after twelve years of suspension"
 date: "2023-05-07T23:40:00+08:00"
-categories: [world]
+categories: [news]
 description: "Foreign ministers meeting in Cairo on 7 May restored Syria's seat, with a committee to negotiate a step-by-step return and a condition that the refugees and the drug trade be addressed."
 ---
 

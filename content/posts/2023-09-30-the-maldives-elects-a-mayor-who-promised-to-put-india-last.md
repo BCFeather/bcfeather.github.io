@@ -2,7 +2,7 @@
 slug: "the-maldives-elects-a-mayor-who-promised-to-put-india-last"
 title: "The Maldives elects a mayor who promised to put India last"
 date: "2023-09-30T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Mohamed Muizzu beats the incumbent in the second round on a campaign against the Indian troops and the influence, and the archipelago turns towards Beijing in the contest for the Indian Ocean."
 ---
 

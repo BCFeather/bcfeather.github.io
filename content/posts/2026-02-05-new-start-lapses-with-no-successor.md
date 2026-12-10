@@ -2,7 +2,7 @@
 slug: "new-start-lapses-with-no-successor"
 title: "New START lapses with no successor"
 date: "2026-02-05T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The New START treaty expired on 5 February and left the two largest nuclear arsenals without a agreed limit on deployed warheads for the first time since 1972, and neither capital has offered a replacement framework."
 ---
 

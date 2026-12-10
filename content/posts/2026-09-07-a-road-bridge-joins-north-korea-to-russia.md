@@ -2,7 +2,7 @@
 slug: "a-road-bridge-joins-north-korea-to-russia"
 title: "A road bridge joins North Korea to Russia"
 date: "2026-09-07T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Yakov Novichenko bridge opened on 7 September as the first road crossing between North Korea and Russia, giving the two states a link for lorries and military traffic that the railway alone could not carry."
 ---
 

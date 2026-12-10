@@ -2,7 +2,7 @@
 slug: "a-corruption-case-reaches-the-presidents-office"
 title: "A corruption case reaches the president's office"
 date: "2025-11-28T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Anti-corruption detectives searched the office of Andriy Yermak, the president's chief of staff, and he resigned the same day, in a case that has already removed two ministers and a business partner of the president."
 ---
 

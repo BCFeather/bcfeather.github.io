@@ -2,7 +2,7 @@
 slug: "drills-around-taiwan-begin-with-a-name-and-a-map"
 title: "Drills around Taiwan begin with a name and a map"
 date: "2025-12-29T23:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The eastern theatre command announced live-fire exercises in five zones around the island, the first large exercise since the election season, and the Taiwan authorities said 40 aircraft crossed the median line."
 ---
 

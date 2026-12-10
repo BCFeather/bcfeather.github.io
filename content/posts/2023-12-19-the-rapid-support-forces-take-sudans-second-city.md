@@ -2,7 +2,7 @@
 slug: "the-rapid-support-forces-take-sudans-second-city"
 title: "The Rapid Support Forces take Sudan's second city"
 date: "2023-12-19T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Wad Madani falls after the weeks of the fighting, and the flight of the army opens the road to the south and pushes the families who had found the refuge in Gezira into another displacement."
 ---
 

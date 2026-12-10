@@ -2,7 +2,7 @@
 slug: "nicola-sturgeon-resigns-as-scotlands-first-minister"
 title: "Nicola Sturgeon resigns as Scotland's first minister after eight years"
 date: "2023-02-15T23:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "She told a press conference at Bute House on 15 February that she no longer had the energy to lead the campaign for independence, and the party chose a successor in the following month."
 ---
 

@@ -2,7 +2,7 @@
 slug: "a-vice-presidential-debate-that-kept-the-temperature-down"
 title: "A vice presidential debate that kept the temperature down"
 date: "2024-10-01T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Vance and Walz argue about the tariffs and the records and the attack on the Capitol, and the evening ends with the two men agreeing about the price of the housing and disagreeing about almost everything else."
 ---
 

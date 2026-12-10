@@ -2,7 +2,7 @@
 slug: "eight-die-in-a-school-in-nonthaburi"
 title: "Eight die in a school in Nonthaburi"
 date: "2026-08-07T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A gunman killed seven people at a school in Nonthaburi province on 7 August before being shot dead, and 23 were wounded, in the third mass shooting at a Thai school in four years."
 ---
 

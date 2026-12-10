@@ -2,7 +2,7 @@
 slug: "two-explosions-in-transnistria-raise-a-frozen-conflict-from-the-dead"
 title: "Two explosions in Transnistria revive a frozen conflict on Ukraine's western border"
 date: "2022-04-26T20:15:00+08:00"
-categories: [world]
+categories: [news]
 description: "Grenades at the state security ministry and blasts that silenced a Russian radio relay in Maiac put a strip of Moldova back on the war map within three days."
 ---
 

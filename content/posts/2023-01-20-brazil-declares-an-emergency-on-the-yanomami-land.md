@@ -2,7 +2,7 @@
 slug: "brazil-declares-an-emergency-on-the-yanomami-land"
 title: "Brazil declares an emergency on the Yanomami land as the miners stay"
 date: "2023-01-20T23:10:00+08:00"
-categories: [world]
+categories: [news]
 description: "A public health emergency was declared on 20 January over malnutrition and malaria among the Yanomami, and the new government blamed four years of neglect and thousands of illegal miners."
 ---
 

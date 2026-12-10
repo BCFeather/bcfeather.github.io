@@ -2,7 +2,7 @@
 slug: "spains-local-elections-return-the-right-and-prompt-a-snap-election"
 title: "Spain's local elections return the right, and Sánchez calls a snap election"
 date: "2023-05-29T22:20:00+08:00"
-categories: [world]
+categories: [news]
 description: "The People's Party took the largest share of the vote on 28 May and recovered the cities and regions it had lost, and the prime minister responded on the Monday by dissolving the parliament for a July vote."
 ---
 

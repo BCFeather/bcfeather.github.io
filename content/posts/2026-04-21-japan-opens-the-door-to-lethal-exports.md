@@ -2,7 +2,7 @@
 slug: "japan-opens-the-door-to-lethal-exports"
 title: "Japan opens the door to lethal exports"
 date: "2026-04-21T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A cabinet decision revised the three principles that have governed Japanese arms exports since 1967, and it will now allow the sale of weapons that can kill, with a review after each contract."
 ---
 

@@ -2,7 +2,7 @@
 slug: "kuwaits-emir-dies-and-his-brother-takes-the-throne"
 title: "Kuwait's emir dies and his brother takes the throne"
 date: "2023-12-16T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Sheikh Nawaf al-Ahmad al-Jaber al-Sabah dies at eighty-six after three years on the throne, and Sheikh Meshal inherits a country where the parliament and the cabinet have been at odds for years."
 ---
 

@@ -2,7 +2,7 @@
 slug: "a-group-that-changed-its-name-is-banned-anyway"
 title: "A group that changed its name is banned anyway"
 date: "2026-05-15T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The organisation that disbanded in January as the National Socialist Network was listed as a prohibited hate group on 15 May, making membership a crime punishable by 15 years, and the minister said the renaming had changed nothing."
 ---
 

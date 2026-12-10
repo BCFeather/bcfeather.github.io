@@ -2,7 +2,7 @@
 slug: "a-hundred-and-twelve-states-back-the-hormuz-draft"
 title: "A hundred and twelve states back the Hormuz draft"
 date: "2026-05-13T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Bahrain and the United States tabled a second resolution on the strait and collected two thirds of the General Assembly as co-sponsors, while the two vetoes that killed the first draft signal what they will do again."
 ---
 

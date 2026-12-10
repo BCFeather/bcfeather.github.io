@@ -2,7 +2,7 @@
 slug: "fifty-five-die-at-a-school-where-aid-was-being-handed-out"
 title: "Fifty-five die at a school where aid was being handed out"
 date: "2026-11-05T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Guided bombs struck a school in Komyshuvase in the Zaporizhzhia region on 5 November while aid was being distributed, killing 55 people, and 59 more were still missing when the rescue ended."
 ---
 

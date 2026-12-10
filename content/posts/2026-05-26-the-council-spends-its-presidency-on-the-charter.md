@@ -2,7 +2,7 @@
 slug: "the-council-spends-its-presidency-on-the-charter"
 title: "The Council spends its presidency on the charter"
 date: "2026-05-26T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "China held the rotating presidency for May and used it to convene a high-level session on the United Nations Charter, with the foreign minister chairing and the secretary general briefing a room of foreign ministers."
 ---
 

@@ -2,7 +2,7 @@
 slug: "kyiv-offers-a-deal-that-the-kremlin-calls-unacceptable"
 title: "Kyiv offers a deal that the Kremlin calls unacceptable"
 date: "2026-08-23T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Ukrainian president sent a joint ceasefire proposal to Washington and the European capitals on 23 August that contained unusual concessions, and the Kremlin rejected the core of it while launching 127 drones at Ukrainian cities the same night."
 ---
 

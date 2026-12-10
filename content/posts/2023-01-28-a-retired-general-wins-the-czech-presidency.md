@@ -2,7 +2,7 @@
 slug: "a-retired-general-wins-the-czech-presidency"
 title: "A retired general wins the Czech presidency on a reform platform"
 date: "2023-01-28T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Petr Pavel, a former chairman of the NATO military committee, beat the former prime minister Andrej Babis by 58 per cent to 42 in the runoff on 28 January, with the highest turnout in twenty years."
 ---
 

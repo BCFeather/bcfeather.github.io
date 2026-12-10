@@ -2,7 +2,7 @@
 slug: "a-serb-commando-attack-in-kosovo-kills-a-policeman"
 title: "A Serb commando attack in Kosovo kills a policeman"
 date: "2023-09-24T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Heavily armed men enter the monastery village of Banjska in the north of Kosovo and kill a police officer, and the government in Pristina accuses Belgrade of sponsoring the raid."
 ---
 

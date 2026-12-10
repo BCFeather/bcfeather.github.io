@@ -2,7 +2,7 @@
 slug: "a-thirty-four-year-old-socialist-wins-the-new-york-mayoralty"
 title: "A thirty-four-year-old socialist wins the New York mayoralty"
 date: "2025-11-04T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Zohran Mamdani beat Andrew Cuomo with about half the vote and becomes the city's first Muslim mayor, on a platform of frozen rents, free buses and city-run grocers."
 ---
 

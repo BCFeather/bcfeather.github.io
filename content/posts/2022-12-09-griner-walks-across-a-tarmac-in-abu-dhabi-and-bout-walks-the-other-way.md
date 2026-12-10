@@ -2,7 +2,7 @@
 slug: "griner-walks-across-a-tarmac-in-abu-dhabi-and-bout-walks-the-other-way"
 title: "Griner and Bout swap places on an Abu Dhabi tarmac after ten months of talks"
 date: "2022-12-09T03:10:00+08:00"
-categories: [world]
+categories: [news]
 description: "The basketball player, sentenced to nine years in Russia, was exchanged for an arms dealer who had served eleven years, and Paul Whelan was left behind."
 ---
 

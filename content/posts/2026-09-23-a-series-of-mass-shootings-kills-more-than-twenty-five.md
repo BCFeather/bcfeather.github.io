@@ -2,7 +2,7 @@
 slug: "a-series-of-mass-shootings-kills-more-than-twenty-five"
 title: "A series of mass shootings kills more than twenty-five"
 date: "2026-09-23T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Two shootings in South Africa within a week killed at least 27 people, one of them at a house in the Eastern Cape where eleven were killed, and the police said the cases were being investigated as organised crime."
 ---
 

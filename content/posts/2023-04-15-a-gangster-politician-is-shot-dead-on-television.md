@@ -2,7 +2,7 @@
 slug: "a-gangster-politician-is-shot-dead-on-television"
 title: "A gangster politician is shot dead on television in Prayagraj"
 date: "2023-04-15T23:20:00+08:00"
-categories: [world]
+categories: [news]
 description: "Atiq Ahmed and his brother were killed by men posing as journalists on 15 April while police escorted them to a hospital, and the killing was carried live on Indian television."
 ---
 

@@ -2,7 +2,7 @@
 slug: "hamas-releases-two-american-hostages-through-the-rafah-crossing"
 title: "Hamas releases two American hostages through the Rafah crossing"
 date: "2023-10-20T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "A mother and her daughter from Illinois leave Gaza after two weeks in captivity, and the release that Qatar and Egypt brokered shows the channel that the negotiations will use for the rest."
 ---
 

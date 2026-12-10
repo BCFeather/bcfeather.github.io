@@ -2,7 +2,7 @@
 slug: "kurti-wins-kosovo-with-a-narrower-mandate"
 title: "Kurti wins Kosovo with a narrower mandate"
 date: "2026-06-08T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The prime minister's party won 42.91 per cent in the snap election of 7 June, a majority of seats and a loss of six points on December, which is the price of a year spent on the Serbian file."
 ---
 

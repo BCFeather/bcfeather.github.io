@@ -2,7 +2,7 @@
 slug: "the-congo-votes-with-the-delays-and-the-doubts"
 title: "The Congo votes with the delays and the doubts"
 date: "2023-12-20T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Forty-four million people are registered for the general election, and the polling stations open late and close late, and the opposition says that the irregularities have spoiled the count."
 ---
 

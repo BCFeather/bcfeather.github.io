@@ -2,7 +2,7 @@
 slug: "sri-lankas-voters-give-the-new-president-the-parliament-he-lacked"
 title: "Sri Lanka's voters give the new president the parliament he lacked"
 date: "2024-11-14T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The party of the president elected in September wins a landslide in the snap general election, and the coalition that had blocked his programme loses the seats it had used."
 ---
 

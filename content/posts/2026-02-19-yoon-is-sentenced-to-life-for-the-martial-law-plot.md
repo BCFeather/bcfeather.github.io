@@ -2,7 +2,7 @@
 slug: "yoon-is-sentenced-to-life-for-the-martial-law-plot"
 title: "Yoon is sentenced to life for the martial law plot"
 date: "2026-02-19T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A Seoul court sentenced former president Yoon Suk Yeol to life imprisonment on 19 February for organising the martial law decree of December 2024, and the ruling party has called the judgment political."
 ---
 

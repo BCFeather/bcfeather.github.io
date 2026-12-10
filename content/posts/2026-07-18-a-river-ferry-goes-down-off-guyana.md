@@ -2,7 +2,7 @@
 slug: "a-river-ferry-goes-down-off-guyana"
 title: "A river ferry goes down off Guyana"
 date: "2026-07-18T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The passenger ferry Barima sank on its river crossing in Guyana on 18 July with dozens of people aboard and dozens dead, and the coast guard and the army searched the water for the rest of the week."
 ---
 

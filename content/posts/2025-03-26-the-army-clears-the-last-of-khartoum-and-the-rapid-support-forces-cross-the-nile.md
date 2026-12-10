@@ -2,7 +2,7 @@
 slug: "the-army-clears-the-last-of-khartoum-and-the-rapid-support-forces-cross-the-nile"
 title: "Sudan's army retakes Khartoum and the Rapid Support Forces withdraw across the Nile"
 date: "2025-03-26T22:20:00+08:00"
-categories: [world]
+categories: [news]
 description: "Two years after the war began, the Sudanese army said on 26 March that it had retaken the capital, and the paramilitary force withdrew to Omdurman."
 ---
 

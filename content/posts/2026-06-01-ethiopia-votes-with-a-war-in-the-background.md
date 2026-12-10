@@ -2,7 +2,7 @@
 slug: "ethiopia-votes-with-a-war-in-the-background"
 title: "Ethiopia votes with a war in the background"
 date: "2026-06-01T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Ethiopians voted in the parliamentary elections on 1 June, the second under the prosperity party, in a contest that the opposition contested in some regions and boycotted in others and that the observers could only partly cover."
 ---
 

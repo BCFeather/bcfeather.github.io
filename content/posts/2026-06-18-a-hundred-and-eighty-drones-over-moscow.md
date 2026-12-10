@@ -2,7 +2,7 @@
 slug: "a-hundred-and-eighty-drones-over-moscow"
 title: "A hundred and eighty drones over Moscow"
 date: "2026-06-18T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Russian air defences brought down 180 drones over the Moscow region in a single night, the largest raid on the capital in two years, and the Ukrainian side said it had struck a refinery in the same region."
 ---
 

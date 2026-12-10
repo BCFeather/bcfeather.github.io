@@ -2,7 +2,7 @@
 slug: "gunmen-kill-one-hundred-and-forty-five-at-a-concert-hall"
 title: "Gunmen kill 145 at a concert hall near Moscow"
 date: "2024-03-22T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Four gunmen attacked the Crocus City Hall in Krasnogorsk on 22 March and killed at least 145 people before setting the building on fire, and the Islamic State claimed the attack within hours."
 ---
 

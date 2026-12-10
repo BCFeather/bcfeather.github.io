@@ -2,7 +2,7 @@
 slug: "a-quran-is-burned-in-stockholm-and-turkey-stops-the-talks"
 title: "A Quran is burned in Stockholm and Turkey suspends the NATO talks"
 date: "2023-01-21T23:50:00+08:00"
-categories: [world]
+categories: [news]
 description: "A far-right activist burned a copy of the Quran outside the Turkish embassy on 21 January, and Ankara cancelled a planned visit by Sweden's defence minister, putting the alliance bid back months."
 ---
 

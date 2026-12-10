@@ -2,7 +2,7 @@
 slug: "the-anc-loses-its-majority-for-the-first-time"
 title: "The ANC loses its majority for the first time"
 date: "2024-05-29T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "South Africa's African National Congress won 40.2 per cent at the election of 29 May and lost the majority it had held since 1994, and the party opened the talks on a government of national unity."
 ---
 

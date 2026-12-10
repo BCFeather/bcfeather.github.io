@@ -2,7 +2,7 @@
 slug: "a-drone-kills-three-american-soldiers-in-jordan"
 title: "A drone kills three American soldiers in Jordan"
 date: "2024-01-28T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A drone struck an American base at Tower 22 in north-eastern Jordan on 28 January and killed three soldiers and wounded more than thirty, the first American deaths by enemy fire since the war in Gaza began."
 ---
 

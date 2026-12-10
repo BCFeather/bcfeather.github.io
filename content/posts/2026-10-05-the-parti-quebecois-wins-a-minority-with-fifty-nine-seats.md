@@ -2,7 +2,7 @@
 slug: "the-parti-quebecois-wins-a-minority-with-fifty-nine-seats"
 title: "The Parti québécois wins a minority with fifty-nine seats"
 date: "2026-10-05T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Parti québécois won 59 of the 127 seats in the Quebec election on 5 October with 28 per cent of the vote, enough to form a minority government and to put the sovereignty question back on the province's agenda."
 ---
 

@@ -2,7 +2,7 @@
 slug: "lula-wins-a-second-runoff-and-a-fourth-term"
 title: "Lula wins a second runoff and a fourth term"
 date: "2026-10-25T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Luiz Inácio Lula da Silva won the second round of Brazil's presidential election on 25 October against Flávio Bolsonaro, and the victory returns him to an office he has held twice before."
 ---
 

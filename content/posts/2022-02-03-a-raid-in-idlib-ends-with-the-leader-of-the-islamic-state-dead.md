@@ -2,7 +2,7 @@
 slug: "a-raid-in-idlib-ends-with-the-leader-of-the-islamic-state-dead"
 title: "A raid in Idlib ends with the leader of the Islamic state dead"
 date: "2022-02-03T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "American helicopters fly low over a village in the northwest of Syria before dawn, and the man who had run the organisation for three years blows up the house with his family inside."
 ---
 

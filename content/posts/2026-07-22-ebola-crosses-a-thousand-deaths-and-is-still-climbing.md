@@ -2,7 +2,7 @@
 slug: "ebola-crosses-a-thousand-deaths-and-is-still-climbing"
 title: "Ebola crosses a thousand deaths and is still climbing"
 date: "2026-07-22T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The outbreak of Ebola in the eastern Congo and in Uganda passed a thousand deaths in July, the third largest on record, and the agencies said the past month had spread faster than any previous outbreak."
 ---
 

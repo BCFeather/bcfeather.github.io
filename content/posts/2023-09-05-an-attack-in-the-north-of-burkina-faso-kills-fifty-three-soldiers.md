@@ -2,7 +2,7 @@
 slug: "an-attack-in-the-north-of-burkina-faso-kills-fifty-three-soldiers"
 title: "An attack in the north of Burkina Faso kills fifty-three soldiers"
 date: "2023-09-05T20:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "A jihadist assault on an army detachment in Yatenga province leaves fifty-three dead, the heaviest loss since the junta took power, and it comes as the army prepares a new offensive in the Sahel."
 ---
 

@@ -2,7 +2,7 @@
 slug: "a-migrant-boat-breaks-up-off-calabria-and-kills-dozens"
 title: "A migrant boat breaks up off Calabria and kills dozens"
 date: "2023-02-26T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "A wooden boat that left Turkey with about 180 people aboard struck rocks near Cutro on 26 February, and the toll passed ninety in one of the deadliest crossings recorded in the central Mediterranean."
 ---
 

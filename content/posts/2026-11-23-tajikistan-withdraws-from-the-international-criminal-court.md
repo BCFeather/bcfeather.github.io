@@ -2,7 +2,7 @@
 slug: "tajikistan-withdraws-from-the-international-criminal-court"
 title: "Tajikistan withdraws from the International Criminal Court"
 date: "2026-11-23T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Tajikistan notified the United Nations on 23 November that it is leaving the International Criminal Court, in a step announced during a state visit from Russia and one that takes effect within a year."
 ---
 

@@ -2,7 +2,7 @@
 slug: "shells-fall-along-a-border-that-had-held-for-two-years"
 title: "Shells fall along a border that had held for two years"
 date: "2022-09-13T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Artillery opens along the frontier between Armenia and Azerbaijan at night, and the hundred dead and the appeals to the treaty organisation make the worst week since the war of 2020."
 ---
 

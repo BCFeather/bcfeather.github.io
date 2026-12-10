@@ -2,7 +2,7 @@
 slug: "a-president-visits-angola-and-talks-about-a-railway"
 title: "A president visits Angola and talks about a railway"
 date: "2024-12-03T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The first visit of an American president to Angola puts the corridor from the copper belt to the Atlantic at the centre of the trip, and the slavery memorial gets the pledge that the years had asked for."
 ---
 

@@ -2,7 +2,7 @@
 slug: "taiwans-president-meets-the-speaker-in-california"
 title: "Taiwan's president meets the speaker in California"
 date: "2023-04-05T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Tsai Ing-wen met Kevin McCarthy at the Reagan library on 5 April, the first meeting of a Taiwanese president and an American speaker on American soil, and Beijing answered with exercises around the island."
 ---
 

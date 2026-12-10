@@ -2,7 +2,7 @@
 slug: "vucic-resigns-the-presidency-to-fight-an-election"
 title: "Vučić resigns the presidency to fight an election"
 date: "2026-09-27T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Aleksandar Vučić resigned the Serbian presidency on 27 September in order to stand in the snap parliamentary election of 25 October, and the speaker of the assembly took over the office the next day."
 ---
 

@@ -2,7 +2,7 @@
 slug: "a-bluefin-sells-for-five-hundred-and-ten-million-yen"
 title: "A bluefin sells for 510 million yen"
 date: "2026-01-05T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A 243-kilogram bluefin tuna sold for 510 million yen at the first auction of the year at Toyosu, the second highest price on record for the market's New Year sale."
 ---
 

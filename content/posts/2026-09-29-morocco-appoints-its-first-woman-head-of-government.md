@@ -2,7 +2,7 @@
 slug: "morocco-appoints-its-first-woman-head-of-government"
 title: "Morocco appoints its first woman head of government"
 date: "2026-09-29T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Fatima Ezzahra El Mansouri was named head of government of Morocco on 29 September, the first woman to hold the office, and she takes over a cabinet that has to carry the water and the fiscal files of the drought."
 ---
 

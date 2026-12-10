@@ -2,7 +2,7 @@
 slug: "a-drone-strike-kills-dozens-at-a-religious-gathering-in-kaduna"
 title: "A drone strike kills dozens at a religious gathering in Kaduna"
 date: "2023-12-06T21:05:00+08:00"
-categories: [world]
+categories: [news]
 description: "The army admits that its aircraft hit a village in Igabi as the families gathered for the Maulud, and the villagers count the dead while the president orders the inquiry into the mistake."
 ---
 

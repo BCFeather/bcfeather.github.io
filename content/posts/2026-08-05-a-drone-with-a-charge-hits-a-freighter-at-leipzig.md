@@ -2,7 +2,7 @@
 slug: "a-drone-with-a-charge-hits-a-freighter-at-leipzig"
 title: "A drone with a charge hits a freighter at Leipzig"
 date: "2026-08-05T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "An explosive drone struck a cargo aircraft at Leipzig/Halle airport on 4 August, damaging it and closing the field for two hours, at a base that carries the German army's and NATO's logistics."
 ---
 

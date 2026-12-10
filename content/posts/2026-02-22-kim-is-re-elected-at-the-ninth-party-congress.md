@@ -2,7 +2,7 @@
 slug: "kim-is-re-elected-at-the-ninth-party-congress"
 title: "Kim is re-elected at the ninth party congress"
 date: "2026-02-22T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Kim Jong Un was re-elected general secretary of the Workers' Party at its ninth congress on 22 February, and the gathering set out a five-year plan that puts the nuclear programme and the regional economy at the centre."
 ---
 

@@ -2,7 +2,7 @@
 slug: "eight-amazon-countries-meet-in-belem-and-promise-an-alliance"
 title: "Eight Amazon countries meet in Belém and promise an alliance"
 date: "2023-08-08T23:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "The presidents of the Amazon states signed a declaration on 8 August that creates a cooperative alliance against deforestation, and they declined to adopt the common target that the host had proposed."
 ---
 

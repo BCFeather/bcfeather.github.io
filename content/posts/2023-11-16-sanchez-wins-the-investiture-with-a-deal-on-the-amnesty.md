@@ -2,7 +2,7 @@
 slug: "sanchez-wins-the-investiture-with-a-deal-on-the-amnesty"
 title: "Sanchez wins the investiture with a deal on the amnesty"
 date: "2023-11-16T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The socialist leader is confirmed with a hundred and seventy-nine votes after the agreement with the Catalan parties, and the amnesty that the deal carries brings the protests to the streets of Madrid."
 ---
 

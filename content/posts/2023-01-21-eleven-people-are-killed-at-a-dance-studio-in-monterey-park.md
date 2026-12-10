@@ -2,7 +2,7 @@
 slug: "eleven-people-are-killed-at-a-dance-studio-in-monterey-park"
 title: "Eleven people are killed at a dance studio in Monterey Park"
 date: "2023-01-21T23:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "A gunman opened fire at a ballroom in a Chinese-American suburb on the eve of the lunar new year, and the search for him ended the next day when he was found dead in a car."
 ---
 

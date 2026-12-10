@@ -2,7 +2,7 @@
 slug: "a-chinese-state-visit-arrives-in-washington"
 title: "A Chinese state visit arrives in Washington"
 date: "2026-09-23T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Xi Jinping arrived in Washington on 23 September for the first Chinese state visit in a decade, and both governments described the talks as a chance for the two countries to act as responsible powers on trade and on the wars."
 ---
 

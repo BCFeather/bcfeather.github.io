@@ -2,7 +2,7 @@
 slug: "a-campaigner-is-shot-on-a-campus-in-utah-and-the-country-argues-about-words"
 title: "Charlie Kirk is killed at a Utah campus event and the country argues about the word"
 date: "2025-09-11T08:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "Charlie Kirk, the founder of Turning Point USA, was killed at an outdoor event at Utah Valley University, and the reaction divided along the lines he had spent a decade drawing."
 ---
 

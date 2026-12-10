@@ -2,7 +2,7 @@
 slug: "a-freight-train-derails-with-vinyl-chloride-in-ohio"
 title: "A freight train derails with vinyl chloride aboard in Ohio"
 date: "2023-02-03T23:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Thirty-eight cars of a Norfolk Southern train left the track in East Palestine on 3 February, and the burning of the vinyl chloride that followed emptied the town for two days."
 ---
 

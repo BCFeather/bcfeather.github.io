@@ -2,7 +2,7 @@
 slug: "norway-buries-a-king-and-salutes-the-next"
 title: "Norway buries a king and salutes the next"
 date: "2026-08-28T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "King Harald V of Norway died on 28 August at the age of 89, and his son acceded as Haakon VIII, ending a reign of 35 years and beginning one that the country has been preparing for since the king's illness of 2025."
 ---
 

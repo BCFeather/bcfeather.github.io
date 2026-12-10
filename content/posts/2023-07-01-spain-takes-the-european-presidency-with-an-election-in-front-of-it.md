@@ -2,7 +2,7 @@
 slug: "spain-takes-the-european-presidency-with-an-election-in-front-of-it"
 title: "Spain takes the European presidency with an election in front of it"
 date: "2023-07-01T23:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "Madrid began the rotating presidency of the European Union on 1 July, five weeks before a general election that could replace the government that is meant to run the council's agenda."
 ---
 

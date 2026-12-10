@@ -2,7 +2,7 @@
 slug: "a-new-offensive-opens-in-yemen"
 title: "A new offensive opens in Yemen"
 date: "2026-09-03T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Fighting resumed across Yemen on 3 September as the Houthi forces opened an offensive that within weeks had brought the approaches to the Bab al-Mandab under their guns and drawn the Gulf states into urgent consultations."
 ---
 

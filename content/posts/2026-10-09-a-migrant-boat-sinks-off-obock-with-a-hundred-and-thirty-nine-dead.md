@@ -2,7 +2,7 @@
 slug: "a-migrant-boat-sinks-off-obock-with-a-hundred-and-thirty-nine-dead"
 title: "A migrant boat sinks off Obock with a hundred and thirty-nine dead"
 date: "2026-10-09T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "At least 139 migrants died and 84 were missing after their boat capsized off Obock in Djibouti on 9 October, on the crossing to Yemen that the Ethiopian and Somali migrants have been making for a decade."
 ---
 

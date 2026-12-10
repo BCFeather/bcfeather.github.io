@@ -2,7 +2,7 @@
 slug: "a-new-year-strike-on-a-barracks-kills-at-least-eighty-nine-soldiers"
 title: "A New Year strike on a barracks kills at least 89 Russian soldiers"
 date: "2023-01-01T10:40:00+08:00"
-categories: [world]
+categories: [news]
 description: "Ukrainian rockets hit a vocational school in Makiivka just after midnight on 1 January, and the Russian defence ministry put the death toll at 89 four days later, the largest single loss it has admitted in the war."
 ---
 

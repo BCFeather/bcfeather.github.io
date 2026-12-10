@@ -2,7 +2,7 @@
 slug: "tunisias-president-dismisses-the-prime-minister-he-appointed"
 title: "Tunisia's president dismisses the prime minister he appointed"
 date: "2023-08-01T22:40:00+08:00"
-categories: [world]
+categories: [news]
 description: "Kais Saied removed Najla Bouden without explanation on 1 August and named Ahmed Hachani, a little-known official, in a move that tightened a power grab the president began in 2021."
 ---
 

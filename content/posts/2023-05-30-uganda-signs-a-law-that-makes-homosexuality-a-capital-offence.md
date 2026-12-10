@@ -2,7 +2,7 @@
 slug: "uganda-signs-a-law-that-makes-homosexuality-a-capital-offence"
 title: "Uganda signs a law that makes aggravated homosexuality a capital offence"
 date: "2023-05-30T00:20:00+08:00"
-categories: [world]
+categories: [news]
 description: "The president signed the anti-homosexuality act on 29 May, and the law provides life imprisonment for consensual same-sex conduct, the death penalty for a category of aggravated cases and twenty years for promotion."
 ---
 

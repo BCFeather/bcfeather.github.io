@@ -2,7 +2,7 @@
 slug: "seven-leaders-meet-and-publish-nothing"
 title: "Seven leaders meet and publish nothing"
 date: "2026-06-16T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The G7 summit at Evian-les-Bains ended without a joint communiqué for the second year running, and the French host attributed the gap to American positions on climate and on the United Nations."
 ---
 

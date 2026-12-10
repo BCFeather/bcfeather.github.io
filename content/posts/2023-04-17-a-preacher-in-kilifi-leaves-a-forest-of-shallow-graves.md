@@ -2,7 +2,7 @@
 slug: "a-preacher-in-kilifi-leaves-a-forest-of-shallow-graves"
 title: "A preacher in Kilifi leaves a forest of shallow graves"
 date: "2023-04-17T22:40:00+08:00"
-categories: [world]
+categories: [news]
 description: "Police searching the Shakahola forest in Kenya exhumed more than ninety bodies in April, most of them followers of a preacher who told them to fast until they met Jesus."
 ---
 

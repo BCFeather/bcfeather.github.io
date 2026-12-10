@@ -2,7 +2,7 @@
 slug: "one-hundred-and-thirteen-projectiles-in-a-day"
 title: "One hundred and thirteen projectiles in a day"
 date: "2026-08-06T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The UN mission in Lebanon recorded 113 projectiles fired by the Israeli army on 5 August, the highest daily figure since the June framework, along with 49 airspace violations and airstrikes near its own positions."
 ---
 

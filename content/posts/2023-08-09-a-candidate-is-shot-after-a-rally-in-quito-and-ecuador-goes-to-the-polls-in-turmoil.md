@@ -2,7 +2,7 @@
 slug: "a-candidate-is-shot-after-a-rally-in-quito-and-ecuador-goes-to-the-polls-in-turmoil"
 title: "Villavicencio is shot after a Quito rally eleven days before the presidential vote"
 date: "2023-08-09T23:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "Fernando Villavicencio, a journalist who had spent fifteen years publishing corruption cases, was killed eleven days before the election."
 ---
 

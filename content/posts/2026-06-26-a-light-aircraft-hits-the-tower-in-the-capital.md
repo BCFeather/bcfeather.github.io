@@ -2,7 +2,7 @@
 slug: "a-light-aircraft-hits-the-tower-in-the-capital"
 title: "A light aircraft hits the tower in the capital"
 date: "2026-06-26T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A small aircraft collided with the China Zun skyscraper in Beijing on 26 June, killing the pilot and injuring 13 people, and the aviation regulator opened an investigation into a flight that had no business in that airspace."
 ---
 

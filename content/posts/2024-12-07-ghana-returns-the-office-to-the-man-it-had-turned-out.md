@@ -2,7 +2,7 @@
 slug: "ghana-returns-the-office-to-the-man-it-had-turned-out"
 title: "Ghana returns the office to the man it had turned out"
 date: "2024-12-07T23:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "John Mahama wins the presidential vote eight years after he lost it, and the party of the government concedes within the night as the debt crisis and the prices decide the count."
 ---
 

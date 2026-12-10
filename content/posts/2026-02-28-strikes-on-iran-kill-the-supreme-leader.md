@@ -2,7 +2,7 @@
 slug: "strikes-on-iran-kill-the-supreme-leader"
 title: "Strikes on Iran kill the supreme leader"
 date: "2026-02-28T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The United States and Israel struck Iran on 28 February and killed Ayatollah Ali Khamenei, and Iran answered with the missiles on Israel and the American bases and declared the closure of the Strait of Hormuz."
 ---
 

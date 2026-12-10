@@ -2,7 +2,7 @@
 slug: "canada-and-india-expel-diplomats-over-the-killing-of-a-sikh-separatist"
 title: "Canada expels an Indian diplomat over Nijjar's killing and India answers in kind"
 date: "2023-09-19T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Trudeau accused Indian agents of involvement in the shooting of Hardeep Singh Nijjar in Surrey, and both countries sent a senior diplomat home."
 ---
 

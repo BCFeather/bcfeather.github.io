@@ -2,7 +2,7 @@
 slug: "bolivia-sends-two-outsiders-to-a-runoff-and-ends-twenty-years-of-mas-rule"
 title: "Bolivia's MAS misses the runoff for the first time as Paz and Quiroga advance"
 date: "2025-08-17T23:55:00+08:00"
-categories: [world]
+categories: [news]
 description: "Rodrigo Paz took 32 per cent and Jorge Quiroga 27 per cent in the first round, and the party that had governed since 2006 finished far behind."
 ---
 

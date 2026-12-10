@@ -2,7 +2,7 @@
 slug: "a-chinese-balloon-is-shot-down-off-the-carolina-coast"
 title: "A Chinese balloon is shot down off the Carolina coast"
 date: "2023-02-04T22:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "A fighter brought down the high-altitude craft on 4 February after it crossed the country, and the episode cancelled a diplomatic trip and set off a week of objects over North America."
 ---
 

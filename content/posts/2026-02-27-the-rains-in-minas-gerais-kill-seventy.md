@@ -2,7 +2,7 @@
 slug: "the-rains-in-minas-gerais-kill-seventy"
 title: "The rains in Minas Gerais kill seventy"
 date: "2026-02-27T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Storms over the Zona da Mata of Minas Gerais on 23 and 24 February buried the hillside towns, and the death toll reached seventy by the 27th with the rescue still working through the mud in Juiz de Fora."
 ---
 

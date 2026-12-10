@@ -2,7 +2,7 @@
 slug: "kyiv-changes-its-prime-minister-in-the-middle-of-a-war"
 title: "Kyiv changes its prime minister in the middle of a war"
 date: "2026-07-16T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Ukrainian parliament accepted the resignation of Prime Minister Yulia Svyrydenko on 14 July and approved Serhii Koretsky as her successor two days later, in a reshuffle that the presidency described as a change of economic management."
 ---
 

@@ -2,7 +2,7 @@
 slug: "francis-has-abdominal-surgery-and-the-vatican-calendar-pauses"
 title: "Francis has abdominal surgery and the Vatican calendar pauses"
 date: "2023-06-07T22:40:00+08:00"
-categories: [world]
+categories: [news]
 description: "The pope, eighty-six, was operated on at the Gemelli hospital in Rome on 7 June for a hernia of the abdominal wall, and the Vatican cancelled his audiences for the following week."
 ---
 

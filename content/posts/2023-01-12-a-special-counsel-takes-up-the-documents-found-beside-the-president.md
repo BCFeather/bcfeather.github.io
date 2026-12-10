@@ -2,7 +2,7 @@
 slug: "a-special-counsel-takes-up-the-documents-found-beside-the-president"
 title: "A special counsel takes up the documents found in the president's offices"
 date: "2023-01-12T23:40:00+08:00"
-categories: [world]
+categories: [news]
 description: "The attorney general appointed Robert Hur on 12 January to examine how classified papers reached a private office and a garage, a case that mirrors the one the other party is fighting in court."
 ---
 

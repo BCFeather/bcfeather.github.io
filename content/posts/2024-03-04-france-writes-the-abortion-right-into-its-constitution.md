@@ -2,7 +2,7 @@
 slug: "france-writes-the-abortion-right-into-its-constitution"
 title: "France writes the abortion right into its constitution"
 date: "2024-03-04T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The two chambers of the French parliament met at Versailles on 4 March and voted by 780 to 72 to enshrine the freedom to resort to abortion in the constitution, the first country to do so."
 ---
 

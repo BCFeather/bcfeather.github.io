@@ -2,7 +2,7 @@
 slug: "the-european-union-lists-fifteen-hundred-and-sixty-nine"
 title: "The European Union lists fifteen hundred and sixty-nine"
 date: "2026-10-12T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Council of the European Union added 1,569 individuals and entities to its Russia sanctions on 12 October, including 826 companies and 743 of their chief executives, the largest single listing of the war."
 ---
 

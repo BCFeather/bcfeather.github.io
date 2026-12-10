@@ -2,7 +2,7 @@
 slug: "an-el-nino-that-has-just-started"
 title: "An El Niño that has just started"
 date: "2026-07-31T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: The meteorological organization's outlook at the end of July put Pacific sea-surface temperatures nearly three degrees above normal and forecast heat across almost every land area through October, with 45 million people at risk of acute hunger.
 ---
 

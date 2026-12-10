@@ -2,7 +2,7 @@
 slug: "a-small-transport-crashes-at-kenge-with-two-generals-aboard"
 title: "A small transport crashes at Kenge with two generals aboard"
 date: "2026-09-25T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A Let L-410 of Tracep Congo Aviation crashed at Kenge in the Democratic Republic of the Congo on 25 September, killing 17 people including the army's chief military prosecutor and the former president of its high military court."
 ---
 

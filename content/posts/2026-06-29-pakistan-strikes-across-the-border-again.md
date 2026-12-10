@@ -2,7 +2,7 @@
 slug: "pakistan-strikes-across-the-border-again"
 title: "Pakistan strikes across the border again"
 date: "2026-06-29T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Pakistani aircraft and troops attacked positions of the Jamaat-ul-Ahrar in eastern Afghanistan on 29 June, killing at least 36 people and wounding 163, and the government in Kabul called it a violation of its sovereignty."
 ---
 

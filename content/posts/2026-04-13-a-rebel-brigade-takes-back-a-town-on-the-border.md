@@ -2,7 +2,7 @@
 slug: "a-rebel-brigade-takes-back-a-town-on-the-border"
 title: "A rebel brigade takes back a town on the border"
 date: "2026-04-13T23:30:00+08:00"
-categories: [World]
+categories: [news]
 description: "Forces loyal to the detained vice president recaptured Akobo in Jonglei, and a peace agreement that has held since 2018 is now being dismantled by the government's rush towards a December election."
 ---
 

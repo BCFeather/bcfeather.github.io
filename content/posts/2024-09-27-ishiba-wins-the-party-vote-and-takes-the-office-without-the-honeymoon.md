@@ -2,7 +2,7 @@
 slug: "ishiba-wins-the-party-vote-and-takes-the-office-without-the-honeymoon"
 title: "Ishiba wins the party vote and takes the office without the honeymoon"
 date: "2024-09-27T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The veteran beats the minister who had the momentum in a run-off, and he calls the snap election that the party would lose within the month."
 ---
 

@@ -2,7 +2,7 @@
 slug: "senegal-gets-a-new-programme-after-the-old-one-lapsed"
 title: "Senegal gets a new programme after the old one lapsed"
 date: "2026-09-01T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The IMF reached a staff-level agreement with Senegal on 1 September for a 2.2 billion dollar programme over 36 months, after the previous arrangement was suspended over public debt that the government had not reported."
 ---
 

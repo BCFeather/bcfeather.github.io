@@ -2,7 +2,7 @@
 slug: "a-strike-lands-on-a-church-compound-in-papua"
 title: "A strike lands on a church compound in Papua"
 date: "2026-05-17T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "An aerial attack hit the grounds of a Catholic church in Intan Jaya during a gathering after Mass, killing at least two civilians, and the army denied it while the separatist wing claimed an ambush elsewhere."
 ---
 

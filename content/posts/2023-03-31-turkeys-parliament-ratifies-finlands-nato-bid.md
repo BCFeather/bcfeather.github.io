@@ -2,7 +2,7 @@
 slug: "turkeys-parliament-ratifies-finlands-nato-bid"
 title: "Turkey's parliament ratifies Finland's NATO bid and leaves Sweden waiting"
 date: "2023-03-31T20:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The assembly in Ankara voted on 30 March to admit Finland, and the president signed the protocol the next day, which made the country the thirty-first member while its neighbour stayed outside."
 ---
 

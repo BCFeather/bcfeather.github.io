@@ -2,7 +2,7 @@
 slug: "the-supreme-court-rejects-the-independent-state-legislature-theory"
 title: "The Supreme Court rejects the independent state legislature theory"
 date: "2023-06-27T23:50:00+08:00"
-categories: [world]
+categories: [news]
 description: "In Moore v. Harper the court held on 27 June that the elections clause does not free a state legislature from the review of its own courts, and the theory that would have done so lost six votes to three."
 ---
 

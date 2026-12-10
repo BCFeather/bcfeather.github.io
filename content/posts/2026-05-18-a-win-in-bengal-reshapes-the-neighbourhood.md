@@ -2,7 +2,7 @@
 slug: "a-win-in-bengal-reshapes-the-neighbourhood"
 title: "A win in Bengal reshapes the neighbourhood"
 date: "2026-05-18T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Bharatiya Janata Party took West Bengal on a campaign about borders and citizenship, and the government in Dhaka spent the following week working out what the result means for a fence, a river and forty dormant committees."
 ---
 

@@ -2,7 +2,7 @@
 slug: "an-ambush-in-tillaberi-kills-seventeen-nigerien-soldiers"
 title: "An ambush in Tillabéri kills seventeen Nigerien soldiers"
 date: "2023-08-16T23:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "The attack on 16 August near Koutougou came two weeks after the coup, and it exposed the security force that the junta had promised to restore while the regional bloc was still threatening an intervention."
 ---
 

@@ -2,7 +2,7 @@
 slug: "britains-supreme-court-rules-the-rwanda-plan-unlawful"
 title: "Britain's Supreme Court rules the Rwanda plan unlawful"
 date: "2023-11-15T23:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "The judges find that the deportations would return the asylum seekers to the risk of the refoulement, and the government answers with the promise of the emergency law and the new treaty."
 ---
 

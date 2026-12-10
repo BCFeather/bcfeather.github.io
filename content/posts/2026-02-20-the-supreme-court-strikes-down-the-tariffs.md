@@ -2,7 +2,7 @@
 slug: "the-supreme-court-strikes-down-the-tariffs"
 title: "The Supreme Court strikes down the tariffs"
 date: "2026-02-20T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Supreme Court ruled on 20 February that the emergency powers act does not authorise the global tariffs, and the White House answered the same afternoon with a 10 per cent levy on a different statute."
 ---
 

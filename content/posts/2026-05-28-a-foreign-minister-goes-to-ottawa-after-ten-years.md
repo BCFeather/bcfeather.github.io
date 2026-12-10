@@ -2,7 +2,7 @@
 slug: "a-foreign-minister-goes-to-ottawa-after-ten-years"
 title: "A foreign minister goes to Ottawa after ten years"
 date: "2026-05-28T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Chinese foreign minister began a three-day visit to Canada on 28 May, the first by a holder of that office in a decade, and the agenda was the canola, the electric vehicles and the tariff that each side imposed in 2024."
 ---
 

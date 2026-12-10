@@ -2,7 +2,7 @@
 slug: "a-chip-is-released-to-china-with-a-fee-attached"
 title: "A chip is released to China with a fee attached"
 date: "2025-12-09T22:00:00+08:00"
-categories: [Business]
+categories: [business]
 description: "The administration said it would allow the export of the H200 accelerator to approved Chinese buyers and take a quarter of the sale, a formula it first tried on an older part in the summer."
 ---
 

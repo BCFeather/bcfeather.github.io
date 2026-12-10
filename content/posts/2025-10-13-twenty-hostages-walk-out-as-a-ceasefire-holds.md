@@ -2,7 +2,7 @@
 slug: "twenty-hostages-walk-out-as-a-ceasefire-holds"
 title: "Twenty hostages walk out as a ceasefire holds"
 date: "2025-10-13T08:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The first phase of the American plan took effect on 10 October, and the exchange on the 13th returned twenty living Israelis for 1,968 prisoners, with the dead and the second phase still to be settled."
 ---
 

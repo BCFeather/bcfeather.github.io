@@ -2,7 +2,7 @@
 slug: "washington-signs-a-security-deal-for-greenland"
 title: "Washington signs a security deal for Greenland"
 date: "2026-09-20T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The United States signed a security agreement with Greenland and Denmark on 22 September that provides for two American bases on the island, and the Danish government described the terms as a framework for the Arctic rather than a sale."
 ---
 

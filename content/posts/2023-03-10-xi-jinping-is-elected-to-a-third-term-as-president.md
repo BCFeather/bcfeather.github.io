@@ -2,7 +2,7 @@
 slug: "xi-jinping-is-elected-to-a-third-term-as-president"
 title: "Xi Jinping is elected to a third term as president"
 date: "2023-03-10T23:40:00+08:00"
-categories: [world]
+categories: [news]
 description: "The national people's congress confirmed him on 10 March for a term that the constitution had allowed only after the 2018 amendment, and the premier who followed him was a man he had worked with in Shanghai."
 ---
 

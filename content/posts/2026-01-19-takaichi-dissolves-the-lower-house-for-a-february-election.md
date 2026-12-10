@@ -2,7 +2,7 @@
 slug: "takaichi-dissolves-the-lower-house-for-a-february-election"
 title: "Takaichi dissolves the lower house for a February election"
 date: "2026-01-19T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Prime Minister Sanae Takaichi dissolved the lower house on 23 January and set the general election for 8 February, the shortest campaign in the postwar record."
 ---
 

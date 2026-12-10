@@ -2,7 +2,7 @@
 slug: "floods-in-mozambique-displace-six-hundred-thousand"
 title: "Floods in Mozambique displace 600,000"
 date: "2026-01-21T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Flooding across the central provinces of Mozambique displaced about 600,000 people and destroyed nearly 80,000 houses by the third week of January, and the Limpopo remained above the alert level."
 ---
 

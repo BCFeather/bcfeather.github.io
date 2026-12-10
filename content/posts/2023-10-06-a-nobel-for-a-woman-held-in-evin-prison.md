@@ -2,7 +2,7 @@
 slug: "a-nobel-for-a-woman-held-in-evin-prison"
 title: "Narges Mohammadi takes the peace Nobel from a cell in Evin prison"
 date: "2023-10-06T18:20:00+08:00"
-categories: [world]
+categories: [news]
 description: "Narges Mohammadi, serving a sentence in Tehran, won the peace prize for her reporting on women in Iranian prisons and for a movement that the state calls a foreign plot."
 ---
 

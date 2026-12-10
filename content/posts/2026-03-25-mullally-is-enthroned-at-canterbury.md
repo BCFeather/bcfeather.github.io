@@ -2,7 +2,7 @@
 slug: "mullally-is-enthroned-at-canterbury"
 title: "Mullally is enthroned at Canterbury"
 date: "2026-03-25T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Sarah Mullally was enthroned as the 106th Archbishop of Canterbury on 25 March and became the first woman to hold the office in the history of the Church of England."
 ---
 

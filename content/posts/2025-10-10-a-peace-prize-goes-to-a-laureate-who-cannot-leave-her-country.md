@@ -2,7 +2,7 @@
 slug: "a-peace-prize-goes-to-a-laureate-who-cannot-leave-her-country"
 title: "A peace prize goes to a laureate who cannot leave her country"
 date: "2025-10-10T08:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Norwegian committee honoured María Corina Machado for a decade of organising against a government that has barred her from the ballot, and she accepted the award from a house in Caracas that her staff would not name."
 ---
 

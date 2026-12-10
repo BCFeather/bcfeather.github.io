@@ -2,7 +2,7 @@
 slug: "the-faa-stops-every-flight-in-the-country-for-four-hours"
 title: "Four hours of ground stop halt every departure in the country"
 date: "2026-11-13T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Federal Aviation Administration ordered a nationwide ground stop on 13 November that lasted four hours, the second since the attacks of 2001, and blamed ageing equipment and an overloaded system for the disruption."
 ---
 

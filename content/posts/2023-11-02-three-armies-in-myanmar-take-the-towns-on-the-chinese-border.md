@@ -2,7 +2,7 @@
 slug: "three-armies-in-myanmar-take-the-towns-on-the-chinese-border"
 title: "Three armies in Myanmar take the towns on the Chinese border"
 date: "2023-11-02T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "A coalition of the ethnic forces overruns the outposts of the junta along the trade routes to Yunnan, and the offensive that began in the last week of October becomes the largest challenge to the army since the coup."
 ---
 

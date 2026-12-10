@@ -2,7 +2,7 @@
 slug: "two-high-speed-trains-collide-in-toledo-province"
 title: "Two high-speed trains collide in Toledo province"
 date: "2026-10-28T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Two high-speed trains collided in Toledo province on 28 October and the death toll reached 69 by the next day, the worst rail accident in Spain since 2013 and one that has put the single-track works under review."
 ---
 

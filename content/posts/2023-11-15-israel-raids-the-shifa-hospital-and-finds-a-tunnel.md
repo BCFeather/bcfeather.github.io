@@ -2,7 +2,7 @@
 slug: "israel-raids-the-shifa-hospital-and-finds-a-tunnel"
 title: "Israel raids the Shifa hospital and finds a tunnel"
 date: "2023-11-15T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The army enters the largest medical complex in Gaza and shows the weapons and the shaft that it says the organisation used, while the patients and the staff are moved out and the incubators go dark."
 ---
 

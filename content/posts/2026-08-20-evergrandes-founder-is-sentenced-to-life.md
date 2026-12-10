@@ -2,7 +2,7 @@
 slug: "evergrandes-founder-is-sentenced-to-life"
 title: "Evergrande's founder is sentenced to life"
 date: "2026-08-20T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Shenzhen court sentenced Xu Jiayin to life imprisonment on 20 August and fined the Evergrande group and its property arm 15.8 billion yuan, closing the case of the developer whose default shook the property market."
 ---
 

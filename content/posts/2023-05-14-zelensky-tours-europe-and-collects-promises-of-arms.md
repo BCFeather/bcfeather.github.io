@@ -2,7 +2,7 @@
 slug: "zelensky-tours-europe-and-collects-promises-of-arms"
 title: "Zelenskyy tours three European capitals and collects promises of arms"
 date: "2023-05-14T23:30:00+08:00"
-categories: [world]
+categories: [news]
 description: "Volodymyr Zelenskyy went to Rome, Berlin and Paris in mid-May and returned with a German package worth 2.7 billion euros, French air defence promises and an Italian welcome that had been uncertain."
 ---
 

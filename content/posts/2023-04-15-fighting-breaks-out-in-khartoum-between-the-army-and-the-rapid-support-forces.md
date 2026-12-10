@@ -2,7 +2,7 @@
 slug: "fighting-breaks-out-in-khartoum-between-the-army-and-the-rapid-support-forces"
 title: "Khartoum becomes a battlefield as the army and the Rapid Support Forces fight for the airport"
 date: "2023-04-15T20:40:00+08:00"
-categories: [world]
+categories: [news]
 description: "The two forces that shared power in Sudan turned their guns on each other on 15 April, and the capital became a battlefield within an hour."
 ---
 

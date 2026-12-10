@@ -2,7 +2,7 @@
 slug: "zelensky-returns-to-the-un-general-assembly-in-person"
 title: "Zelenskyy returns to the UN General Assembly in person"
 date: "2023-09-20T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The Ukrainian president speaks in the hall for the first time since the invasion and finds a chamber divided over the grain and the arms, with the partners of Kyiv in the front rows and the sceptics at the back."
 ---
 

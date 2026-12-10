@@ -2,7 +2,7 @@
 slug: "a-hantavirus-outbreak-turns-a-cruise-ship-into-a-ward"
 title: "A hantavirus outbreak turns a cruise ship into a ward"
 date: "2026-04-01T22:00:00+08:00"
-categories: [health]
+categories: [news]
 description: "Twelve confirmed cases and one suspected were counted aboard the expedition vessel MV Hondius, three patients died, and the tracing reached passengers who had already flown home to nine countries."
 ---
 

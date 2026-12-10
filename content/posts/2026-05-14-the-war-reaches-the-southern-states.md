@@ -2,7 +2,7 @@
 slug: "the-war-reaches-the-southern-states"
 title: "The war reaches the southern states"
 date: "2026-05-14T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Clashes between the army and its former ally in the south of Sudan killed dozens over several weeks, the medics' committee reported, and the hospitals that had been treating the displaced came under fire themselves."
 ---
 

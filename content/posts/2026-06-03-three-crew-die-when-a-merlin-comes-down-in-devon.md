@@ -2,7 +2,7 @@
 slug: "three-crew-die-when-a-merlin-comes-down-in-devon"
 title: "Three crew die when a Merlin comes down in Devon"
 date: "2026-06-03T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A Merlin HC4 of the Fleet Air Arm crashed during an exercise at Sourton Down in Devon on 3 June and killed the three people aboard, which is the second loss of the type in four years."
 ---
 

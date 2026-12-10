@@ -2,7 +2,7 @@
 slug: "a-car-drives-into-the-crowd-at-berlin-pride"
 title: "A car drives into the crowd at Berlin Pride"
 date: "2026-07-25T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A car drove into the crowd at the Berlin Pride march on 25 July, killing one person and injuring 29, and the police detained a suspect while the city's mayor spoke of an attack on the city's openness."
 ---
 

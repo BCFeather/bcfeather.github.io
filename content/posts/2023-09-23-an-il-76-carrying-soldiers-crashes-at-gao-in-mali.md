@@ -2,7 +2,7 @@
 slug: "an-il-76-carrying-soldiers-crashes-at-gao-in-mali"
 title: "An Il-76 carrying soldiers crashes at Gao in Mali"
 date: "2023-09-23T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "A transport plane given to the Malian army by Russia overruns the runway at Gao, and the junta keeps silent while the estimates of the dead rise into the hundreds."
 ---
 

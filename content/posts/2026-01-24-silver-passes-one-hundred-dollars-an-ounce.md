@@ -2,7 +2,7 @@
 slug: "silver-passes-one-hundred-dollars-an-ounce"
 title: "Silver passes 100 dollars an ounce"
 date: "2026-01-24T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Silver traded above 100 dollars an ounce for the first time in January, a level it had approached in 1980 and never held, and the industrial demand from the solar and the electronics buyers has been the difference."
 ---
 

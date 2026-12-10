@@ -2,7 +2,7 @@
 slug: "lebanon-and-israel-sit-at-the-same-table"
 title: "Lebanon and Israel sit at the same table"
 date: "2026-05-15T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The two governments began direct talks in the third week of May under American chairmanship, with the withdrawal of the Israeli forces, the disarmament of Hezbollah and the return of the prisoners as the three items in the room."
 ---
 

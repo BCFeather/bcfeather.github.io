@@ -2,7 +2,7 @@
 slug: "a-passenger-train-derails-in-sindh-and-kills-about-thirty"
 title: "A passenger train derails in Sindh and kills about thirty"
 date: "2023-08-06T23:20:00+08:00"
-categories: [world]
+categories: [news]
 description: "Ten coaches of the Hazara Express left the track near Nawabshah on 6 August, and the rescue took hours because the cranes had to come from Karachi and the tracks were built in the last century."
 ---
 

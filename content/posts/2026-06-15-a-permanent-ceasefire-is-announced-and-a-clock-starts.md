@@ -2,7 +2,7 @@
 slug: "a-permanent-ceasefire-is-announced-and-a-clock-starts"
 title: "A permanent ceasefire is announced and a clock starts"
 date: "2026-06-15T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The mediating governments announced that Washington and Tehran had agreed a permanent ceasefire, the reopening of the strait and a framework for talks, and the sixty days that follow will decide whether the war is over."
 ---
 

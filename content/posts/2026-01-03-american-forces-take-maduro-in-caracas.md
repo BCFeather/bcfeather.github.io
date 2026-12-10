@@ -2,7 +2,7 @@
 slug: "american-forces-take-maduro-in-caracas"
 title: "American forces take Maduro in Caracas"
 date: "2026-01-03T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "American forces struck Caracas on 3 January and captured President Nicolás Maduro and his wife, and the captured leader was flown to New York to face the drug trafficking charges filed in 2020."
 ---
 

@@ -2,7 +2,7 @@
 slug: "indias-court-upholds-the-end-of-kashmirs-special-status"
 title: "India's court upholds the end of Kashmir's special status"
 date: "2023-12-11T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The five judges agree that the government had the power to revoke the article in 2019, and the court sets the elections for the state and leaves the question of the statehood to the future."
 ---
 

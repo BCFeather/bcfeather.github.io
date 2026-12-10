@@ -2,7 +2,7 @@
 slug: "formula-one-cancels-the-gulf-rounds"
 title: "Formula One cancels the Gulf rounds"
 date: "2026-03-14T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The sport's governing body cancelled the Bahrain and Saudi Arabian rounds of the 2026 season on 14 March because of the war with Iran, and the calendar will run without a race in the Gulf for the first time since 2004."
 ---
 

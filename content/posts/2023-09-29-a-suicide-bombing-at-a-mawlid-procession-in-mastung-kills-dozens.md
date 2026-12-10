@@ -2,7 +2,7 @@
 slug: "a-suicide-bombing-at-a-mawlid-procession-in-mastung-kills-dozens"
 title: "A suicide bombing at a Mawlid procession in Mastung kills dozens"
 date: "2023-09-29T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "A blast among the pilgrims who gather for the birthday of the prophet in Balochistan kills more than sixty people, and a second bomb at a mosque the same day adds to the toll."
 ---
 

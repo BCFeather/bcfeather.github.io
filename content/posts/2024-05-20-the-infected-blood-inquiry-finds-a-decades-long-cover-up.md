@@ -2,7 +2,7 @@
 slug: "the-infected-blood-inquiry-finds-a-decades-long-cover-up"
 title: "The infected blood inquiry finds a decades-long cover-up"
 date: "2024-05-20T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The public inquiry into the infected blood scandal published its report on 20 May and found that the deaths of about 2,400 people came from a cover-up that the state and the health service sustained for decades."
 ---
 

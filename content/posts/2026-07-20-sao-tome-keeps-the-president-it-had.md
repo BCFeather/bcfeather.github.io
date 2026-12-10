@@ -2,7 +2,7 @@
 slug: "sao-tome-keeps-the-president-it-had"
 title: "São Tomé keeps the president it had"
 date: "2026-07-20T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Carlos Vila Nova won the presidential election of São Tomé and Príncipe on 19 July with 55.94 per cent of the vote, a second term for a president whose first one was spent arguing with the assembly."
 ---
 

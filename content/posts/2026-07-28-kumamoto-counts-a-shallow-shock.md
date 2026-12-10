@@ -2,7 +2,7 @@
 slug: "kumamoto-counts-a-shallow-shock"
 title: "Kumamoto counts a shallow shock"
 date: "2026-07-28T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A magnitude 7.1 earthquake struck Kumamoto prefecture on 28 July, killing 34 people and injuring several hundred, in a region that has been rebuilding since the shocks of 2016."
 ---
 

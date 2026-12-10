@@ -2,7 +2,7 @@
 slug: "ethiopia-declares-a-state-of-emergency-in-amhara"
 title: "Ethiopia declares a state of emergency in Amhara"
 date: "2023-08-04T23:40:00+08:00"
-categories: [world]
+categories: [news]
 description: "The federal government imposed emergency rule on 4 August after weeks of fighting with the Fano militias, and the region that had supplied the army in Tigray became the second front of the war."
 ---
 

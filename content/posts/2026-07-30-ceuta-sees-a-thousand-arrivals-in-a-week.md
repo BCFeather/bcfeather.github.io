@@ -2,7 +2,7 @@
 slug: "ceuta-sees-a-thousand-arrivals-in-a-week"
 title: "Ceuta sees more than a thousand arrivals in a week"
 date: "2026-07-30T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "More than 1,500 people crossed from Morocco into the Spanish enclave of Ceuta in the last days of July, the army was deployed and the government blamed the networks that have been pushing the groups across the breakwater."
 ---
 

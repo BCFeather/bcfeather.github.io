@@ -2,7 +2,7 @@
 slug: "two-shocks-forty-seconds-apart-on-the-bocon-fault"
 title: "Two shocks forty seconds apart on the Boconó fault"
 date: "2026-06-25T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A magnitude 7.2 and a magnitude 7.5 struck northern Venezuela within a minute of each other on the evening of 24 June, and the government put the toll at 188 dead with La Guaira described as a tragedy."
 ---
 

@@ -2,7 +2,7 @@
 slug: "a-submarine-sinks-an-iranian-warship-in-the-indian-ocean"
 title: "A submarine sinks an Iranian warship"
 date: "2026-03-04T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A submarine of the United States Navy torpedoed the Iranian frigate IRIS Dena in the Indian Ocean on 4 March, and at least 87 of the crew died with dozens still missing."
 ---
 

@@ -2,7 +2,7 @@
 slug: "bombs-in-damascus-on-the-day-of-a-state-visit"
 title: "Bombs in Damascus on the day of a state visit"
 date: "2026-07-07T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A series of attacks in Damascus killed one person and wounded 36 during the French president's state visit on 7 July, the first by a western head of state since the fall of the old government, and the trip continued after a short pause."
 ---
 

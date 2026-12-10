@@ -2,7 +2,7 @@
 slug: "the-phlegraean-fields-move-again"
 title: "The Phlegraean Fields move again"
 date: "2026-07-31T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A magnitude 4.7 earthquake struck the Phlegraean Fields west of Naples on 31 July, injuring at least 26 people and damaging the older buildings of Pozzuoli, in the strongest shock of the current episode of uplift."
 ---
 

@@ -2,7 +2,7 @@
 slug: "nine-minutes-in-the-oval-office-and-a-deal-that-went-unsigned"
 title: "Zelenskyy leaves the White House without the minerals deal after ten minutes of shouting"
 date: "2025-02-28T23:40:00+08:00"
-categories: [world]
+categories: [news]
 description: "Zelenskyy came to Washington to sign a minerals agreement and left early, after the vice president accused him of ingratitude in front of the cameras."
 ---
 

@@ -2,7 +2,7 @@
 slug: "a-prime-air-jet-leaves-the-runway-in-miami"
 title: "A Prime Air jet leaves the runway in Miami"
 date: "2026-09-06T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A Boeing 767 operated for Prime Air left the runway at Miami International Airport on 6 September, killing five people and injuring five, and closing one of the airport's runways for the day."
 ---
 

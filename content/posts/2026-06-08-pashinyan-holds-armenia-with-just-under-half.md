@@ -2,7 +2,7 @@
 slug: "pashinyan-holds-armenia-with-just-under-half"
 title: "Pashinyan holds Armenia with just under half"
 date: "2026-06-08T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The prime minister's party took 49.8 per cent in the parliamentary election of 7 June, enough for a majority of the seats and not enough to claim that the peace agreement with Baku has settled the country."
 ---
 

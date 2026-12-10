@@ -2,7 +2,7 @@
 slug: "the-afd-wins-saxony-anhalt-with-forty-three-point-eight"
 title: "The AfD wins Saxony-Anhalt with forty-three point eight"
 date: "2026-09-06T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Alternative für Deutschland took 43.8 per cent in the Saxony-Anhalt state election on 6 September and 39 of the 83 seats in the Landtag, the best result for a far-right party in a German election since 1945."
 ---
 

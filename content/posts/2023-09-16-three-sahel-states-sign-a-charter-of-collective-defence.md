@@ -2,7 +2,7 @@
 slug: "three-sahel-states-sign-a-charter-of-collective-defence"
 title: "Three Sahel states sign a charter of collective defence"
 date: "2023-09-16T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Niger, Mali and Burkina Faso create the Alliance of Sahel States and promise to defend each other, a pact among the juntas that pushes the three countries further from the regional bloc."
 ---
 

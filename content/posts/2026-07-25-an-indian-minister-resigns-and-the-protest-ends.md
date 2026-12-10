@@ -2,7 +2,7 @@
 slug: "an-indian-minister-resigns-and-the-protest-ends"
 title: "An Indian minister resigns and the protest ends"
 date: "2026-07-25T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "India's education minister resigned on 25 July after weeks of protests at Jantar Mantar over examination irregularities, and the students who had camped in the capital began to disperse the same evening."
 ---
 

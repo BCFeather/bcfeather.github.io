@@ -2,7 +2,7 @@
 slug: "an-armoured-column-rolls-into-la-paz-and-fails"
 title: "An armoured column rolls into La Paz and fails"
 date: "2024-06-26T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A general led armoured vehicles into the square of La Paz on 26 June in an attempt to take the government, and the president confronted him in the street and the units withdrew within hours."
 ---
 

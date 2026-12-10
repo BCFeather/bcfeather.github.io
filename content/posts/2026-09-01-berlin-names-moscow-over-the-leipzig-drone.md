@@ -2,7 +2,7 @@
 slug: "berlin-names-moscow-over-the-leipzig-drone"
 title: "Berlin names Moscow over the Leipzig drone"
 date: "2026-09-01T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The German government accused Russia on 1 September of the explosive drone attack at Leipzig/Halle airport and closed the Russian consulate in Bonn and the cultural centre in Berlin, the first formal attribution of the sabotage campaign."
 ---
 

@@ -2,7 +2,7 @@
 slug: "ukraine-retakes-staromaiorske-and-counts-the-ground-in-villages"
 title: "Ukraine retakes Staromaiorske and counts the ground in villages"
 date: "2023-07-28T23:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The village in the south of Donetsk was the second that the counteroffensive had recovered, and its recapture on 27 July came after weeks of assault against a line that the Russians had fortified since the autumn."
 ---
 

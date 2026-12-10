@@ -2,7 +2,7 @@
 slug: "faltings-wins-the-abel-prize"
 title: "Faltings wins the Abel Prize"
 date: "2026-03-19T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Gerd Faltings received the Abel Prize on 19 March for his work in arithmetic geometry, including the proof of the Mordell conjecture that reshaped the study of the rational points on the curves."
 ---
 

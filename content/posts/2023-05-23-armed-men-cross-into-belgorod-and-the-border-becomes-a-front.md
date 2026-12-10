@@ -2,7 +2,7 @@
 slug: "armed-men-cross-into-belgorod-and-the-border-becomes-a-front"
 title: "Armed men cross into Belgorod and the border becomes a front"
 date: "2023-05-23T00:10:00+08:00"
-categories: [world]
+categories: [news]
 description: "Two groups of Russian volunteers fighting with Ukraine entered the Belgorod region on 22 May, held a village for a day and forced the evacuation of several thousand residents before they withdrew."
 ---
 

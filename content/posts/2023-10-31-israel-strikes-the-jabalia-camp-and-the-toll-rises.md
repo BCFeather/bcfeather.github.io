@@ -2,7 +2,7 @@
 slug: "israel-strikes-the-jabalia-camp-and-the-toll-rises"
 title: "Israel strikes the Jabalia camp and the toll rises"
 date: "2023-10-31T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "A strike on the densest camp of the strip kills a Hamas commander and dozens of the civilians, and the crater becomes the image that the argument about the proportionality of the war turns on."
 ---
 

@@ -2,7 +2,7 @@
 slug: "four-visitors-in-beijing-and-one-subject"
 title: "Four visitors in Beijing and one subject"
 date: "2026-04-15T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Spain's prime minister, Abu Dhabi's crown prince, Vietnam's party chief and Russia's foreign minister all sat with the Chinese president within 48 hours, and each conversation came back to the strait."
 ---
 

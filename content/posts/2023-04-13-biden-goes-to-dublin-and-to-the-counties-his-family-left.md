@@ -2,7 +2,7 @@
 slug: "biden-goes-to-dublin-and-to-the-counties-his-family-left"
 title: "Biden goes to Dublin and to the counties his family left"
 date: "2023-04-13T23:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "After the Belfast speech the president spent three days in Ireland on 12 to 14 April, addressing the parliament and tracing the parishes of Louth and Mayo where his ancestors lived before the famine."
 ---
 

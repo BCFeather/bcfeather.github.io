@@ -2,7 +2,7 @@
 slug: "a-world-youth-day-opens-in-lisbon-with-a-church-in-trouble"
 title: "A World Youth Day opens in Lisbon with a church in trouble"
 date: "2023-08-01T23:20:00+08:00"
-categories: [world]
+categories: [news]
 description: "The Catholic gathering opened on 1 August with about a million registered pilgrims, and the pope arrived to a country where the abuse crisis and the decline of the parishes are the subjects the organisers had to manage."
 ---
 

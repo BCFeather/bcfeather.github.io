@@ -2,7 +2,7 @@
 slug: "ouagadougou-cuts-the-last-western-thread"
 title: "Ouagadougou cuts the last western thread"
 date: "2026-06-26T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Burkinabe military government broke diplomatic relations with France on 26 June, closing an embassy that had been open since 1960 and finishing a withdrawal that began with the expulsion of the French troops last year."
 ---
 

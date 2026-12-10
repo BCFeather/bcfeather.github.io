@@ -2,7 +2,7 @@
 slug: "the-louvre-reopens-a-gallery-without-its-jewels"
 title: "The Louvre reopens a gallery without its jewels"
 date: "2026-07-22T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Louvre reopened the Apollo gallery on 22 July, nine months after the jewel heist that closed it, with a new display that puts the decorative arts of the room itself at the centre and leaves the cases of the crown jewels empty."
 ---
 

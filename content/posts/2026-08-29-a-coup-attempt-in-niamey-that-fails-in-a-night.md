@@ -2,7 +2,7 @@
 slug: "a-coup-attempt-in-niamey-that-fails-in-a-night"
 title: "A coup attempt in Niamey that fails in a night"
 date: "2026-08-29T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A group of officers in Niger tried to seize power on 29 August and the government said the attempt had been put down within the night, three years after the coup that brought the current junta to office."
 ---
 

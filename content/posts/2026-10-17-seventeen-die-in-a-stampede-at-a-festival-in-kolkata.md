@@ -2,7 +2,7 @@
 slug: "seventeen-die-in-a-stampede-at-a-festival-in-kolkata"
 title: "Seventeen die in a stampede at a festival in Kolkata"
 date: "2026-10-17T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Seventeen people died and twenty-five were injured in a stampede at the exit of a temporary festival ground in north Kolkata on 17 October, and the state government ordered an inquiry into the permits."
 ---
 

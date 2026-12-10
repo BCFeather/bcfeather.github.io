@@ -2,7 +2,7 @@
 slug: "cyclone-freddy-returns-and-buries-blantyre"
 title: "Cyclone Freddy returns to land and buries whole streets in Blantyre"
 date: "2023-03-14T23:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The storm that had already crossed Madagascar and Mozambique came back over Malawi on 11 March, and the mudslides it set off killed hundreds in the hills above the commercial capital."
 ---
 

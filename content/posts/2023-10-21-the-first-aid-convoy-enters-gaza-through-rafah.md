@@ -2,7 +2,7 @@
 slug: "the-first-aid-convoy-enters-gaza-through-rafah"
 title: "The first aid convoy enters Gaza through Rafah"
 date: "2023-10-21T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Twenty trucks cross the border after two weeks of the siege, and the agencies say that the load is the fraction of what the strip needs while the fuel is still barred."
 ---
 

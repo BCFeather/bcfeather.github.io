@@ -2,7 +2,7 @@
 slug: "french-troops-begin-to-leave-niger"
 title: "French troops begin to leave Niger"
 date: "2023-10-10T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The first convoy of the French mission leaves its base in the west of Niger for Chad, and the junta calls the departure a step towards sovereignty while the region watches the vacuum that it leaves."
 ---
 

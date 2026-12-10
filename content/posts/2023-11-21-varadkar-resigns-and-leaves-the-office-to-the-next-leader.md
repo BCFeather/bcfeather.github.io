@@ -2,7 +2,7 @@
 slug: "varadkar-resigns-and-leaves-the-office-to-the-next-leader"
 title: "Varadkar resigns and leaves the office to the next leader"
 date: "2023-11-21T20:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The prime minister of Ireland steps down after seven years in the leadership, and his party opens the contest that the successor will take into the election that is due within a year."
 ---
 

@@ -2,7 +2,7 @@
 slug: "obstacles-on-the-road-that-lead-nowhere"
 title: "Obstacles on the road that lead nowhere"
 date: "2026-04-24T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The barriers that Israeli troops have put across the West Bank roads have doubled in number this spring, and the villages behind them are cut off from clinics, from work and from the olive groves that pay for both."
 ---
 

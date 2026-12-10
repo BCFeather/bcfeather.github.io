@@ -2,7 +2,7 @@
 slug: "two-anniversaries-and-a-treaty-extended"
 title: "Two anniversaries and a treaty extended"
 date: "2026-05-20T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Russian president spent two days in Beijing, signed a joint statement that covers nearly every field of cooperation, and agreed to extend the friendship treaty that both sides date to 2001."
 ---
 

@@ -2,7 +2,7 @@
 slug: "a-new-york-judge-sets-a-date-for-maduro"
 title: "A New York judge sets a date for Maduro"
 date: "2026-07-22T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The federal court in Manhattan set 1 June 2027 for the trial of the Venezuelan president on 22 July, a date that the prosecution and the defence proposed jointly and that keeps him in custody for another year."
 ---
 

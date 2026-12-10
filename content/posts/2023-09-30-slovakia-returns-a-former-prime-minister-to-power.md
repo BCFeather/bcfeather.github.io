@@ -2,7 +2,7 @@
 slug: "slovakia-returns-a-former-prime-minister-to-power"
 title: "Slovakia returns a former prime minister to power"
 date: "2023-09-30T20:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Robert Fico wins the election with a promise to stop the arms to Ukraine, and the result puts a government in Bratislava that the partners in Brussels had hoped not to see."
 ---
 

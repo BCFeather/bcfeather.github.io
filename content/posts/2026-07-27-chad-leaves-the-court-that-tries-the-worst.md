@@ -2,7 +2,7 @@
 slug: "chad-leaves-the-court-that-tries-the-worst"
 title: "Chad leaves the court that tries the worst"
 date: "2026-07-27T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Chad notified its withdrawal from the Rome Statute on 27 July, with the departure taking effect in July 2027, which removes from the International Criminal Court a state whose army has been fighting in three theatres."
 ---
 

@@ -2,7 +2,7 @@
 slug: "the-heaviest-rain-in-the-gulf-paralyses-dubai"
 title: "The heaviest rain in the Gulf paralyses Dubai"
 date: "2024-04-16T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Dubai received the heaviest rainfall in its records on 16 April, the airport closed the runways and the roads disappeared under the water, and the storm killed at least twenty people across the peninsula."
 ---
 

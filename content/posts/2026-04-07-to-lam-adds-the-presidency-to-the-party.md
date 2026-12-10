@@ -2,7 +2,7 @@
 slug: "to-lam-adds-the-presidency-to-the-party"
 title: "Tô Lâm adds the presidency to the party"
 date: "2026-04-07T23:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The National Assembly elected the general secretary as state president for a term to 2031, which restores the arrangement of two offices in one hand that Vietnam had abandoned in 2024."
 ---
 

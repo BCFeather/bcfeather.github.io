@@ -2,7 +2,7 @@
 slug: "anefis-changes-hands-after-five-days"
 title: "Anéfis changes hands after five days"
 date: "2026-07-09T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The Malian army and the Russian Africa Corps retook the town of Anéfis on 9 July after a five-day battle with the Islamist coalition and the separatist front, in a campaign that has been reversing the losses of the past two years."
 ---
 

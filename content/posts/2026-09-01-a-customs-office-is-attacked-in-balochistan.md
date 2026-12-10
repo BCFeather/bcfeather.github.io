@@ -2,7 +2,7 @@
 slug: "a-customs-office-is-attacked-in-balochistan"
 title: "A customs office is attacked in Balochistan"
 date: "2026-09-01T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A coordinated attack on a customs post in Balochistan on 1 September killed five members of the security forces and a customs officer, and the forces killed ten of the assailants in the exchange that followed."
 ---
 

@@ -2,7 +2,7 @@
 slug: "ukraines-top-general-writes-that-the-war-has-stalled"
 title: "Ukraine's top general writes that the war has stalled"
 date: "2023-11-01T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Valerii Zaluzhny says in an essay that the campaign has reached the positional stage, and the admission from the commander in chief sets the argument about the weapons and the recruits for the winter."
 ---
 

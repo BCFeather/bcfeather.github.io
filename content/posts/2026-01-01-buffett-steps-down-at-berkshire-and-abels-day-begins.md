@@ -2,7 +2,7 @@
 slug: "buffett-steps-down-at-berkshire-and-abels-day-begins"
 title: "Buffett hands Berkshire to Abel with a cash reserve above 300 billion dollars"
 date: "2026-01-01T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Warren Buffett stepped down as chairman and chief executive of Berkshire Hathaway on 1 January after sixty years, and Greg Abel took over a conglomerate whose cash pile has been the market's puzzle."
 ---
 

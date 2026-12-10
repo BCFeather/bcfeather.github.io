@@ -2,7 +2,7 @@
 slug: "london-calls-settler-violence-ethnic-cleansing"
 title: "London calls settler violence ethnic cleansing"
 date: "2026-09-08T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The British foreign secretary described the actions of Israeli settlers in the occupied West Bank as ethnic cleansing on 8 September and announced sanctions, and Israel responded by closing its consulate in Jerusalem."
 ---
 

@@ -2,7 +2,7 @@
 slug: "yellen-spends-four-days-in-beijing-looking-for-a-floor-under-the-ties"
 title: "Yellen spends four days in Beijing looking for a floor under the ties"
 date: "2023-07-09T22:50:00+08:00"
-categories: [world]
+categories: [news]
 description: "The treasury secretary met the economic leadership in Beijing from 6 July and came away with no communiqué, a promise of more talks and a Chinese decision to restrict the export of two metals used in chips."
 ---
 

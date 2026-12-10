@@ -2,7 +2,7 @@
 slug: "kosovo-police-and-nato-troops-clash-with-serbs-in-zvecan"
 title: "Kosovo's police and NATO troops clash with Serbs in Zvecan"
 date: "2023-05-30T23:10:00+08:00"
-categories: [world]
+categories: [news]
 description: "Kosovo installed Albanian mayors in three Serb-majority municipalities on 26 May, and the protests that followed injured dozens of NATO soldiers and civilians in the worst violence in the north for a decade."
 ---
 

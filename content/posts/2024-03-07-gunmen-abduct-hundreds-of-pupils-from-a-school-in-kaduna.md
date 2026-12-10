@@ -2,7 +2,7 @@
 slug: "gunmen-abduct-hundreds-of-pupils-from-a-school-in-kaduna"
 title: "Gunmen abduct hundreds of pupils from a school in Kaduna"
 date: "2024-03-07T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Gunmen took about 280 pupils from a primary and secondary school in Kuriga in Kaduna State on 7 March, the largest of the mass abductions that have marked the schooling in northern Nigeria."
 ---
 

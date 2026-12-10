@@ -2,7 +2,7 @@
 slug: "the-largest-drone-attack-of-the-war-reaches-moscow"
 title: "The largest drone attack of the war reaches Moscow"
 date: "2026-09-20T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Ukraine sent its largest drone attack of the war towards Moscow on 20 September, and the Russian defence ministry said it had destroyed most of the aircraft while the airports closed for the night."
 ---
 

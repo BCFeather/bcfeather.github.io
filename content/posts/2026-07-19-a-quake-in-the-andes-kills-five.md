@@ -2,7 +2,7 @@
 slug: "a-quake-in-the-andes-kills-five"
 title: "A quake in the Andes kills five"
 date: "2026-07-19T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A magnitude 6.1 earthquake struck the Junín region of Peru on the night of 18 July, killing at least five people, injuring more than 20 and leaving about 300 without homes, in a department that sits on the fault line of the central Andes."
 ---
 

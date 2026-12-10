@@ -2,7 +2,7 @@
 slug: "three-armies-sign-a-pact-in-the-gulf"
 title: "Three armies sign a pact in the Gulf"
 date: "2026-08-07T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Saudi Arabia, Pakistan and Turkey signed a mutual defence pact on 7 August that commits them to consult and to assist each other, an arrangement that ties the Gulf's money to two of the region's largest armies."
 ---
 

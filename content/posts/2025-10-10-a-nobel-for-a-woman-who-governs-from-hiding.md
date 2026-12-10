@@ -2,7 +2,7 @@
 slug: "a-nobel-for-a-woman-who-governs-from-hiding"
 title: "Machado wins the peace prize from hiding and dedicates it to Trump"
 date: "2025-10-10T17:40:00+08:00"
-categories: [world]
+categories: [news]
 description: "Maria Corina Machado won the peace prize for a decade of opposition to the government in Caracas, and she dedicated it to the Venezuelan people and to the president of the United States."
 ---
 

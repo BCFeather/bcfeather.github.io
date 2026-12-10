@@ -2,7 +2,7 @@
 slug: "the-last-american-soldier-leaves-iraq"
 title: "The last American soldier leaves Iraq"
 date: "2026-09-30T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The American withdrawal from Iraq was completed on 30 September, ending a military presence of twenty-three years, with a residual mission left to the NATO training command and to the contractors at the bases."
 ---
 

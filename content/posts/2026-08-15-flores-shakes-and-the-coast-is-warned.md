@@ -2,7 +2,7 @@
 slug: "flores-shakes-and-the-coast-is-warned"
 title: "Flores shakes and the coast is warned"
 date: "2026-08-15T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A magnitude 7.7 earthquake struck off the coast of Flores in Indonesia on 15 August, killing at least 51 people and damaging the towns of the island, and the tsunami warnings were issued and lifted within two hours."
 ---
 

@@ -2,7 +2,7 @@
 slug: "rojava-dissolves-itself-into-the-syrian-state"
 title: "Rojava dissolves itself into the Syrian state"
 date: "2026-08-19T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Rojava announced on 19 August that the autonomous administration of north and east Syria had completed its integration into the transitional government and would end its autonomy, a settlement that ends a decade of a separate administration."
 ---
 

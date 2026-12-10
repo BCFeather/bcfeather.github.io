@@ -2,7 +2,7 @@
 slug: "mamdani-is-sworn-in-as-mayor-of-new-york"
 title: "Mamdani is sworn in as mayor of New York"
 date: "2026-01-01T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Zohran Mamdani was sworn in as mayor of New York on 1 January, the first Muslim and the first mayor of Ugandan-Indian descent to hold the office, and he takes over a city with a budget gap and a rent crisis."
 ---
 

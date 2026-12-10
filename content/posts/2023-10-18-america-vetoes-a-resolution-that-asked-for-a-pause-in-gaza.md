@@ -2,7 +2,7 @@
 slug: "america-vetoes-a-resolution-that-asked-for-a-pause-in-gaza"
 title: "America vetoes a resolution that asked for a pause in Gaza"
 date: "2023-10-18T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "A Brazilian draft that called for a humanitarian pause wins twelve votes and fails on the single veto, and the council shows the isolation of Washington in a chamber that the war has divided."
 ---
 

@@ -2,7 +2,7 @@
 slug: "equatorial-guinea-moves-its-capital-inland"
 title: "Equatorial Guinea moves its capital inland"
 date: "2026-01-01T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Equatorial Guinea began the year with its capital at La Paz on the mainland, a move from the island city of Malabo that the government has been building towards for two decades."
 ---
 

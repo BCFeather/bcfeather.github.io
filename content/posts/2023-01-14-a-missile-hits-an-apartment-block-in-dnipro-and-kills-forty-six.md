@@ -2,7 +2,7 @@
 slug: "a-missile-hits-an-apartment-block-in-dnipro-and-kills-forty-six"
 title: "A missile hits an apartment block in Dnipro and kills 46 people"
 date: "2023-01-14T23:50:00+08:00"
-categories: [world]
+categories: [news]
 description: "A heavy anti-ship missile struck a nine-storey building on 14 January, and rescuers worked through two days of rubble to reach a toll that included six children."
 ---
 

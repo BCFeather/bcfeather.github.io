@@ -2,7 +2,7 @@
 slug: "new-zealand-elects-a-businessman-who-promised-the-tax-cuts"
 title: "New Zealand elects a businessman who promised the tax cuts"
 date: "2023-10-14T22:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The National Party wins the election after six years of the Labour government, and Christopher Luxon needs the party of the populist right to build the majority that the count did not give him."
 ---
 

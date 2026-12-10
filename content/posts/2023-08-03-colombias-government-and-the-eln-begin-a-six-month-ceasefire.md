@@ -2,7 +2,7 @@
 slug: "colombias-government-and-the-eln-begin-a-six-month-ceasefire"
 title: "Colombia's government and the ELN begin a six-month ceasefire"
 date: "2023-08-03T23:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The bilateral truce that took effect on 3 August is the first that the government of Gustavo Petro has signed with the guerrilla group, and it rests on a clause about the kidnappings that the two sides interpret differently."
 ---
 

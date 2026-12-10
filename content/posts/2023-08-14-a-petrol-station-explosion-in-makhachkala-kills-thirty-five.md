@@ -2,7 +2,7 @@
 slug: "a-petrol-station-explosion-in-makhachkala-kills-thirty-five"
 title: "A petrol station explosion in Makhachkala kills thirty-five"
 date: "2023-08-14T23:10:00+08:00"
-categories: [world]
+categories: [news]
 description: "The blast on 14 August in the capital of Dagestan followed a fire at a storage yard beside the station, and the emergency services that arrived were caught by the second explosion."
 ---
 

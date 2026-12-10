@@ -2,7 +2,7 @@
 slug: "ninety-per-cent-agreed-and-the-last-ten-left-for-another-year"
 title: "Ninety per cent agreed and the last ten left for another year"
 date: "2025-12-28T23:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Zelenskyy met the president at Mar-a-Lago and said the framework was nearly complete, that the security guarantees run fifteen years, and that the territory and the sanctions are the questions that remain."
 ---
 

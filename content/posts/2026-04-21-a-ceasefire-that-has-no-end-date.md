@@ -2,7 +2,7 @@
 slug: "a-ceasefire-that-has-no-end-date"
 title: "A ceasefire that has no end date"
 date: "2026-04-21T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Washington extended the pause with Iran past the two weeks it had agreed, put the talks on a new footing in Pakistan, and kept the blockade in place, which is the part Tehran reads as a deadline."
 ---
 

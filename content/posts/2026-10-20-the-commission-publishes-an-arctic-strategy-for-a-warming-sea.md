@@ -2,7 +2,7 @@
 slug: "the-commission-publishes-an-arctic-strategy-for-a-warming-sea"
 title: "The commission publishes an Arctic strategy for a warming sea"
 date: "2026-10-20T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The European Commission set out a new Arctic strategy on 20 October that ties the security of the northern routes to the minerals, the cables and the ports, and offers Greenland a direct fibre link to the continent."
 ---
 

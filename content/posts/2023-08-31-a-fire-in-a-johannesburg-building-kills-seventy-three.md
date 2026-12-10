@@ -2,7 +2,7 @@
 slug: "a-fire-in-a-johannesburg-building-kills-seventy-three"
 title: "A fire in a Johannesburg building kills seventy-three"
 date: "2023-08-31T23:10:00+08:00"
-categories: [world]
+categories: [news]
 description: "The blaze in a five-storey block in the inner city on 31 August trapped the residents who had made the building their home, and the count of the dead is the highest that the city has recorded."
 ---
 

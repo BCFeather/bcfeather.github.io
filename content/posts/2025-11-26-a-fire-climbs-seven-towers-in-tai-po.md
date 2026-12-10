@@ -2,7 +2,7 @@
 slug: "a-fire-climbs-seven-towers-in-tai-po"
 title: "A fire climbs seven towers in Tai Po"
 date: "2025-11-26T22:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "Flames spread along the bamboo scaffolding and the netting of a renovation project at Wang Fuk Court, killing more than 150 people in the deadliest fire in Hong Kong since the war."
 ---
 

@@ -2,7 +2,7 @@
 slug: "singapore-elects-a-president-with-a-seventy-per-cent-mandate"
 title: "Singapore elects a president with a seventy per cent mandate"
 date: "2023-09-01T20:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "Tharman Shanmugaratnam wins the presidential election with 70.4 per cent, the first contested race for the office since 2011, and the result settles a question about the independence of the post."
 ---
 

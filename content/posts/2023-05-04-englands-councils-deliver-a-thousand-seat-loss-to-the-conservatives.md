@@ -2,7 +2,7 @@
 slug: "englands-councils-deliver-a-thousand-seat-loss-to-the-conservatives"
 title: "England's councils deliver a thousand-seat loss to the Conservatives"
 date: "2023-05-04T22:50:00+08:00"
-categories: [world]
+categories: [news]
 description: "The Conservatives lost more than a thousand council seats on 4 May, Labour gained above five hundred and the Liberal Democrats took councils in the south, in the last local test before a general election."
 ---
 

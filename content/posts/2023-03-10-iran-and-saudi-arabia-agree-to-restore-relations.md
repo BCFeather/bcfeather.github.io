@@ -2,7 +2,7 @@
 slug: "iran-and-saudi-arabia-agree-to-restore-relations"
 title: "Iran and Saudi Arabia agree to restore relations after seven years"
 date: "2023-03-10T22:20:00+08:00"
-categories: [world]
+categories: [news]
 description: "The two governments announced an agreement brokered in Beijing on 10 March to reopen their embassies within two months, a step that neither the talks in Baghdad nor the ones in Oman had produced."
 ---
 

@@ -2,7 +2,7 @@
 slug: "russia-fires-its-largest-barrage-of-the-war"
 title: "Russia fires its largest barrage of the war"
 date: "2023-12-29T23:00:00+08:00"
-categories: [world]
+categories: [news]
 description: "The hundred and fifty-eight missiles and drones arrive across the country in the night, and the cities count the dead while the officials say that the store of the interceptors is the question for the winter."
 ---
 

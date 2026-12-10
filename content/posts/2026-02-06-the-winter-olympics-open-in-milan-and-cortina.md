@@ -2,7 +2,7 @@
 slug: "the-winter-olympics-open-in-milan-and-cortina"
 title: "The Winter Olympics open in Milan and Cortina"
 date: "2026-02-06T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "The 25th Winter Olympics opened at San Siro in Milan on 6 February and will run to the 22nd across a spread of venues from the Alps to the lagoon, the most dispersed edition in the history of the Games."
 ---
 

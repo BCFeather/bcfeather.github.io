@@ -2,7 +2,7 @@
 slug: "a-colombian-transport-crashes-at-puerto-leguizamo"
 title: "A Colombian transport crashes at Puerto Leguízamo"
 date: "2026-03-23T20:00:00+08:00"
-categories: [World]
+categories: [news]
 description: "A Colombian air force Hercules crashed on take-off at Puerto Leguízamo in Putumayo on 23 March and killed 70 people, most of them soldiers, in the deadliest accident of the force's history."
 ---
 
