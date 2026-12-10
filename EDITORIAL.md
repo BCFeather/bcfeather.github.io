@@ -162,6 +162,7 @@ A colon title is welcome where it carries both object and angle, and colon title
 * *Gene symbols*: *KRAS*, *TP53*, *FEM1B*, *CUL2*
 * *Substitution*: *KRAS* G12C
 * *Protein, roman, superscript in TeX*: `\(\mathrm{CUL2}^{\mathrm{FEM1B}}\)`
+* *Channel subtype, roman, lower-case subscript in TeX*: `\(\mathrm{Na}_{\mathrm{v}}1.6\)`, `\(\mathrm{Na}_{\mathrm{v}}1.8\)`, `\(\mathrm{Ca}_{\mathrm{v}}1.1\)`
 * *Protein family, roman*: mitofusin 1, p53, the BEX proteins
 
 **9.3 Organisms.** Latin binomials and trinomials are italic, genus capitalized and species lower case, abbreviated after first mention. Higher taxa, strains, serovars and author designations stay roman. Virus species follow the italics of the ICTV code; virus names in ordinary prose stay roman.
