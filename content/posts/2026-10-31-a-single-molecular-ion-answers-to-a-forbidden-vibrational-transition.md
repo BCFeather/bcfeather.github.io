@@ -8,7 +8,7 @@ description: "Quantum-logic spectroscopy drives electric-quadrupole rotational-v
 
 Forbidden transitions are the backbone of atomic clocks and trapped-ion qubits: because they couple weakly to the electromagnetic field, they are narrow, and narrow lines make precise measurement possible. Molecules offer far more transitions than atoms and far messier spectra, which is why coherent control of a forbidden molecular line had not been demonstrated. A group at the University of Basel has now done it for a single nitrogen molecular ion.
 
-The ion, \(N_2^+\), is one of the simplest molecules that supports a rich level structure, with electronic, vibrational, rotational, hyperfine and Zeeman terms all in play. The transition of interest is the electric-quadrupole component of the fundamental vibration, which is forbidden to electric dipole radiation and therefore weak enough to be useful as a reference.
+The ion, \(\mathrm{N_2^+}\), is one of the simplest molecules that supports a rich level structure, with electronic, vibrational, rotational, hyperfine and Zeeman terms all in play. The transition of interest is the electric-quadrupole component of the fundamental vibration, which is forbidden to electric dipole radiation and therefore weak enough to be useful as a reference.
 
 Detection is the hard part, because a single molecular ion scatters little light and the transition of interest is weak by design. The experiment uses quantum-logic spectroscopy, in which a co-trapped atomic ion is interrogated and its state reports on the molecular ion through their shared motion, so the molecular transition is read out without needing to detect molecular photons. The same coupling cools the molecule, which removes the Doppler broadening that dominates a gas cell.
 
