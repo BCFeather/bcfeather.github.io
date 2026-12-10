@@ -1,7 +1,7 @@
 ---
 slug: "injury-cover-for-riders-arrives-order-by-order"
 title: "Injury cover for riders arrives order by order"
-date: "2025-09-15T11:05:00+08:00"
+date: "2025-09-15T11:08:00+08:00"
 categories: [essay]
 description: "A scheme that charges platforms by the delivered order had enrolled 12.35 million riders across seven provinces by June 2025, and its expansion to seventeen provinces raises the question of whether cover attached to an order can protect a person."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "iron-on-copper-splits-ammonia-under-a-lamp"
 title: "Iron on copper splits ammonia under a lamp"
-date: "2022-11-24T11:00:00+08:00"
+date: "2022-11-24T11:03:00+08:00"
 categories: [science]
 description: "A plasmonic copper antenna with iron reaction sites releases hydrogen from ammonia as efficiently as ruthenium under pulsed light, and the efficiency survives a switch to light-emitting diodes and a thousandfold scale-up."
 ---

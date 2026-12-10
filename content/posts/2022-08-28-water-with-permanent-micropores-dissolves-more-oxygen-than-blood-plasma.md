@@ -1,7 +1,7 @@
 ---
 slug: "water-with-permanent-micropores-dissolves-more-oxygen-than-blood-plasma"
 title: "Zeolite and MOF nanocrystals give water permanent micropores that concentrate oxygen and carbon dioxide"
-date: "2022-08-28T10:00:00+08:00"
+date: "2022-08-28T10:03:00+08:00"
 categories: [science]
 description: "By tailoring the external and internal surface chemistry of nanocrystals, the authors make stable aqueous dispersions whose dry micropores hold gases at densities far above ordinary water and deliver oxygen to hypoxic cells."
 ---

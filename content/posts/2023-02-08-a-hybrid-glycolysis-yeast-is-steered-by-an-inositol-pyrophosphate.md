@@ -1,7 +1,7 @@
 ---
 slug: "a-hybrid-glycolysis-yeast-is-steered-by-an-inositol-pyrophosphate"
 title: "A hybrid glycolysis yeast is steered by an inositol pyrophosphate"
-date: "2023-02-08T09:00:00+08:00"
+date: "2023-02-08T09:03:00+08:00"
 categories: [science]
 description: "A yeast engineered to run a hybrid glycolytic route turned out to be controlled by an inositol pyrophosphatase encoded by OCA5, whose product 5-InsP7 sets the balance between glycolysis and respiration and lets the strain avoid ethanol and make 2.68 grams per litre of free fatty acids."
 ---

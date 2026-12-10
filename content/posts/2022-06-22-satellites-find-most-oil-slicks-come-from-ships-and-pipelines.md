@@ -1,7 +1,7 @@
 ---
 slug: "satellites-find-most-oil-slicks-come-from-ships-and-pipelines"
 title: "Radar over six years attributes 94 per cent of the ocean's oil slick area to people"
-date: "2022-06-22T10:00:00+08:00"
+date: "2022-06-22T10:03:00+08:00"
 categories: [society]
 description: "A survey of 563,705 Sentinel-1 images finds that slicks cluster within 160 kilometres of coast and along shipping routes, and that anthropogenic discharges cover an order of magnitude more area than natural seeps."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-pyridine-treatment-lifts-an-inverted-perovskite-cell-past-25-per-cent"
 title: "A 3-aminomethylpyridine surface treatment pushes inverted perovskite cells above 25 per cent and keeps 87 per cent after 2,400 hours"
-date: "2022-09-22T09:00:00+08:00"
+date: "2022-09-22T09:10:00+08:00"
 categories: [technology]
 description: "The molecule reacts with surface formamidinium, smoothing the film and n-doping the surface by lowering the formation energy of iodine vacancies, which improves both efficiency and stability in air."
 ---

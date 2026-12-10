@@ -1,7 +1,7 @@
 ---
 slug: "snap-grows-revenue-by-six-per-cent-and-says-advertisers-are-cutting-budgets"
 title: "Snap grows revenue by six per cent and says advertisers have cut their budgets"
-date: "2022-10-20T22:00:00+08:00"
+date: "2022-10-20T22:03:00+08:00"
 categories: [business]
 description: "Third-quarter revenue reached 1.13 billion dollars, the slowest growth since the company listed, and the shares fell by a quarter."
 ---

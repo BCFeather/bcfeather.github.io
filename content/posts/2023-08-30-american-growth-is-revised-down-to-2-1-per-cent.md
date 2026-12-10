@@ -1,7 +1,7 @@
 ---
 slug: "american-growth-is-revised-down-to-2-1-per-cent"
 title: "American growth is revised down to 2.1 per cent"
-date: "2023-08-30T09:20:00+08:00"
+date: "2023-08-30T09:23:00+08:00"
 categories: [economy]
 description: "The second estimate cut the second quarter by 0.3 points as the inventories and the business investment were smaller than first reported."
 ---

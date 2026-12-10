@@ -1,7 +1,7 @@
 ---
 slug: "learning-with-dendrites-trades-multiplication-for-order"
 title: "Learning with dendrites trades multiplication for order"
-date: "2022-11-30T14:00:00+08:00"
+date: "2022-11-30T14:03:00+08:00"
 categories: [science]
 description: "A proposal replaces weighted synaptic multiplication with ordered inputs on branching dendrites, arguing that the arrangement avoids the thermal wall that limits three-dimensional stacks of multipliers."
 ---

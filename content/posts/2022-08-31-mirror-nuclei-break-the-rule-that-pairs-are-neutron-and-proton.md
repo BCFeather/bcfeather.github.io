@@ -1,7 +1,7 @@
 ---
 slug: "mirror-nuclei-break-the-rule-that-pairs-are-neutron-and-proton"
 title: "Mirror nuclei break the rule that pairs are neutron and proton"
-date: "2022-08-31T08:00:00+08:00"
+date: "2022-08-31T08:03:00+08:00"
 categories: [science]
 description: "Inclusive electron scattering from tritium and helium-3 gives a neutron-proton to proton-proton pair ratio an order of magnitude more precise than earlier work, and the light nuclei depart from the near-total neutron-proton dominance seen in heavy ones."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "mirror-image-proteins-show-where-chirality-stops-mattering"
 title: "Mirror-image proteins show where chirality stops mattering"
-date: "2024-11-27T19:05:00+08:00"
+date: "2024-11-27T19:08:00+08:00"
 categories: [science]
 description: "Five interacting protein pairs spanning the disorder-order continuum were made in mirror image, and the disordered complexes bound their partners with the same affinity as the natural ones, while folded interfaces did not."
 ---

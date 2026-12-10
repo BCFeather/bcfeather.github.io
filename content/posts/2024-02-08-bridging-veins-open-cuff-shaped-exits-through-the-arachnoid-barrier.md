@@ -1,7 +1,7 @@
 ---
 slug: "bridging-veins-open-cuff-shaped-exits-through-the-arachnoid-barrier"
 title: "Bridging veins open cuff-shaped exits through the arachnoid barrier"
-date: "2024-02-08T10:05:00+08:00"
+date: "2024-02-08T10:08:00+08:00"
 categories: [science]
 description: "Bridging veins interrupt the arachnoid barrier where they cross it, and the cuff-shaped exits pass cerebrospinal fluid outward and immune cells inward in mice, with tracers following the same route in human volunteers, the group reports in *Nature*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "antibiotic-use-rose-16-per-cent-in-seven-years-and-is-heading-for-75-billion-doses"
 title: "Antibiotic use rose 16 per cent in seven years and is heading for 75 billion doses"
-date: "2024-11-18T09:00:00+08:00"
+date: "2024-11-18T09:03:00+08:00"
 categories: [science]
 description: "Pharmaceutical sales data from 67 countries show consumption rising from 29.5 to 34.3 billion defined daily doses between 2016 and 2023, with a projected 75.1 billion by 2030."
 ---

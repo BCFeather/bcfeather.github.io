@@ -1,7 +1,7 @@
 ---
 slug: "long-march-5b-lifts-the-eighth-batch-of-low-orbit-satellites"
 title: "Long March 5B lifts the eighth batch of low-orbit satellites"
-date: "2025-08-26T09:20:00+08:00"
+date: "2025-08-26T09:23:00+08:00"
 categories: [news]
 description: "A Long March 5B with a Yuanzheng-2 upper stage put the eighth group of low-orbit internet satellites into orbit from Wenchang on 13 August, the 588th flight of the Long March family."
 ---

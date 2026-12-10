@@ -1,7 +1,7 @@
 ---
 slug: "ketamine-and-etomidate-match-each-other-on-day-28-mortality"
 title: "Ketamine and etomidate match each other on day-28 mortality"
-date: "2025-12-25T11:20:00+08:00"
+date: "2025-12-25T11:23:00+08:00"
 categories: [science]
 description: "A randomized trial of 2,365 critically ill adults found ketamine and etomidate left day-28 in-hospital mortality within a point of each other, while cardiovascular collapse was more frequent under ketamine."
 ---

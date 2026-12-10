@@ -1,7 +1,7 @@
 ---
 slug: "a-conjecture-about-choosing-without-seeing-the-set"
 title: "A conjecture about choosing without seeing the whole set"
-date: "2026-09-13T21:00:00+08:00"
+date: "2026-09-13T21:03:00+08:00"
 categories: [science]
 description: "A nine-page paper proves the matroid secretary conjecture with an online algorithm that accepts each element of the optimum with probability one quarter."
 ---

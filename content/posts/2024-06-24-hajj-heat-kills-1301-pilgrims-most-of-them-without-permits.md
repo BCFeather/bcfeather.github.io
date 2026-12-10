@@ -1,7 +1,7 @@
 ---
 slug: "hajj-heat-kills-1301-pilgrims-most-of-them-without-permits"
 title: "Heat at the Hajj kills 1,301 pilgrims, most of them without permits"
-date: "2024-06-24T19:05:00+08:00"
+date: "2024-06-24T19:08:00+08:00"
 categories: [news]
 description: "Saudi Arabia reported 1,301 deaths during the June Hajj, 83 per cent of them among pilgrims without official permits, after temperatures at the Grand Mosque reached 51.8 degrees Celsius."
 ---

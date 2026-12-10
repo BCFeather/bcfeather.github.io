@@ -1,7 +1,7 @@
 ---
 slug: "gdp-grows-five-point-three-per-cent-in-the-first-half"
 title: "GDP grows 5.3 per cent in the first half"
-date: "2025-07-16T09:20:00+08:00"
+date: "2025-07-16T09:30:00+08:00"
 categories: [economy]
 description: "The first half produced 66 trillion yuan of output, with the second quarter slower than the first and the trade surplus doing more of the work than consumer spending."
 ---

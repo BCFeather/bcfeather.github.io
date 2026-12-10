@@ -1,7 +1,7 @@
 ---
 slug: "american-goods-deficit-holds-near-a-record-in-february"
 title: "American goods deficit holds near a record in February"
-date: "2022-04-05T09:20:00+08:00"
+date: "2022-04-05T09:23:00+08:00"
 categories: [economy]
 description: "The figures on 5 April showed the gap at 106.6 billion dollars."
 ---

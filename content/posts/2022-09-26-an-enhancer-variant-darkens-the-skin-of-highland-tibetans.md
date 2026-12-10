@@ -1,7 +1,7 @@
 ---
 slug: "an-enhancer-variant-darkens-the-skin-of-highland-tibetans"
 title: "An enhancer variant darkens the skin of highland Tibetans"
-date: "2022-09-26T12:00:00+08:00"
+date: "2022-09-26T12:03:00+08:00"
 categories: [science]
 description: "Tibetans have darker baseline skin and a stronger tanning response than lowland Han Chinese, and an enhancer variant in GNPAT, present in 58 per cent of Tibetans and rare elsewhere, raises expression under ultraviolet light."
 ---

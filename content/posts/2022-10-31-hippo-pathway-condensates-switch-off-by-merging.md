@@ -1,7 +1,7 @@
 ---
 slug: "hippo-pathway-condensates-switch-off-by-merging"
 title: "Hippo pathway condensates switch off by merging"
-date: "2022-10-31T12:00:00+08:00"
+date: "2022-10-31T12:03:00+08:00"
 categories: [science]
 description: "Antagonistic condensates of SLMAP and of AMOT and KIBRA coalesce into one phase in response to cell contact or osmotic stress, suppressing the activating droplets without dissolving them."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-fed-holds-rates-and-cuts-the-guidance-out-of-its-statement"
 title: "The Fed holds rates and cuts the guidance out of its statement"
-date: "2026-06-18T02:00:00+08:00"
+date: "2026-06-18T02:03:00+08:00"
 categories: [economy]
 description: "The Federal Open Market Committee left its target range at 3.5 to 3.75 per cent by a 12-0 vote and issued a shorter statement with no forward guidance, while its projections put PCE inflation at 3.6 per cent for the year."
 ---

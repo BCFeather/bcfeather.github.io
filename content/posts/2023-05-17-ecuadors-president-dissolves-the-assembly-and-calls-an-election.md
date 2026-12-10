@@ -1,7 +1,7 @@
 ---
 slug: "ecuadors-president-dissolves-the-assembly-and-calls-an-election"
 title: "Ecuador's president dissolves the assembly and calls an early election"
-date: "2023-05-17T23:00:00+08:00"
+date: "2023-05-17T23:03:00+08:00"
 categories: [news]
 description: "Guillermo Lasso used the constitutional clause known as mutual death on 17 May to end an impeachment trial, and Ecuador will now hold a presidential election in August."
 ---

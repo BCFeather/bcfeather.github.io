@@ -1,7 +1,7 @@
 ---
 slug: "antigenic-drift-and-subtype-interference-shape-a-flu-season"
 title: "Antigenic drift and subtype interference shape a flu season"
-date: "2024-09-25T18:20:00+08:00"
+date: "2024-09-25T18:23:00+08:00"
 categories: [science]
 description: "An analysis of A(H3N2) epidemics in the United States separates the contribution of antigenic drift in hemagglutinin from the interference that one subtype exerts on another, and finds that the two together account for the variability in season size."
 ---

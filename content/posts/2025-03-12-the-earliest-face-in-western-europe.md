@@ -1,7 +1,7 @@
 ---
 slug: "the-earliest-face-in-western-europe"
 title: "Earliest face in western Europe"
-date: "2025-03-12T14:05:00+08:00"
+date: "2025-03-12T14:08:00+08:00"
 categories: [science]
 description: "A partial hominin face from a Spanish cave, dated to between 1.4 and 1.1 million years ago, is the oldest human face found in western Europe, and it does not look like the species that came later, the paper in *Nature* argues."
 ---

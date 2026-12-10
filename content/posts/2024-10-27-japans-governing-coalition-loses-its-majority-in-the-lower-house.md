@@ -1,7 +1,7 @@
 ---
 slug: "japans-governing-coalition-loses-its-majority-in-the-lower-house"
 title: "Japan's governing coalition loses its majority in the lower house"
-date: "2024-10-27T23:00:00+08:00"
+date: "2024-10-27T23:03:00+08:00"
 categories: [news]
 description: "The Liberal Democratic Party fell to 191 seats and its coalition to 215 in the election of 27 October, below the 233 needed for a majority, leaving Prime Minister Shigeru Ishiba to govern with the support of smaller parties."
 ---

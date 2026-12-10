@@ -1,7 +1,7 @@
 ---
 slug: "a-virus-coated-in-muscle-fusion-proteins-delivers-genes-to-skeletal-muscle"
 title: "A virus coated in muscle fusion proteins delivers genes to skeletal muscle"
-date: "2023-04-18T09:00:00+08:00"
+date: "2023-04-18T09:03:00+08:00"
 categories: [science]
 description: "Pseudotyping an enveloped virus with the muscle fusion proteins Myomaker and Myomerger redirected it to skeletal muscle after local or systemic injection, giving muscle specific transduction without altering the viral genome."
 ---

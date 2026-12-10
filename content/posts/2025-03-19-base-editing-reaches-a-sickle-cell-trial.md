@@ -1,7 +1,7 @@
 ---
 slug: "base-editing-reaches-a-sickle-cell-trial"
 title: "Base editing reaches a sickle cell trial"
-date: "2025-03-19T09:20:00+08:00"
+date: "2025-03-19T09:23:00+08:00"
 categories: [science]
 description: "A therapy that changes a single DNA letter without cutting the helix has entered patients, and the difference from older editing tools is the reason it may be safer."
 ---

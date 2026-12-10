@@ -1,7 +1,7 @@
 ---
 slug: "plague-survivors-left-immune-variants-that-now-raise-the-risk-of-autoimmune-disease"
 title: "Plague survivors left immune variants that now raise the risk of autoimmune disease"
-date: "2022-10-19T16:00:00+08:00"
+date: "2022-10-19T16:03:00+08:00"
 categories: [science]
 description: "Ancient DNA from 206 people before, during and after the Black Death points to selection at immune loci, with ERAP2 the strongest candidate."
 ---

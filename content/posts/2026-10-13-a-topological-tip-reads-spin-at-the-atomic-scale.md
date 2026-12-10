@@ -1,7 +1,7 @@
 ---
 slug: "a-topological-tip-reads-spin-at-the-atomic-scale"
 title: "A topological tip reads spin at the atomic scale"
-date: "2026-10-13T21:05:00+08:00"
+date: "2026-10-13T21:08:00+08:00"
 categories: [science]
 description: "A scanning tunnelling microscope tip made from a topological material gives spin-resolved images without a magnetic coating, and its first target is a candidate altermagnet."
 ---

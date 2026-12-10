@@ -1,7 +1,7 @@
 ---
 slug: "an-archaeal-ribonuclease-drags-the-polymerase-off-the-template"
 title: "An archaeal ribonuclease drags the polymerase off the template"
-date: "2024-09-25T18:05:00+08:00"
+date: "2024-09-25T18:08:00+08:00"
 categories: [science]
 description: "A cryo-electron microscopy structure of a Thermococcus kodakarensis pre-termination complex showed how the ribonuclease FttA cleaves the transcript and then walks along it to pull the polymerase apart."
 ---

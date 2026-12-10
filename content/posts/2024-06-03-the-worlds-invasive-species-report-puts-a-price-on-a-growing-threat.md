@@ -1,7 +1,7 @@
 ---
 slug: "the-worlds-invasive-species-report-puts-a-price-on-a-growing-threat"
 title: "The world's invasive species report puts a price on a growing threat"
-date: "2024-06-03T09:00:00+08:00"
+date: "2024-06-03T09:03:00+08:00"
 categories: [society]
 description: "The IPBES assessment, built from more than 13,000 publications in 15 languages and approved by 143 governments, concludes that biological invasions are growing faster than any response and that the tools to slow them already exist."
 ---

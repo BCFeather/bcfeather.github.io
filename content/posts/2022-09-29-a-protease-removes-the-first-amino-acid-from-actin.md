@@ -1,7 +1,7 @@
 ---
 slug: "a-protease-removes-the-first-amino-acid-from-actin"
 title: "A protease removes the first amino acid from actin"
-date: "2022-09-29T12:00:00+08:00"
+date: "2022-09-29T12:03:00+08:00"
 categories: [science]
 description: "C19orf54, named ACTMAP, removes the acetylated methionine that cytoplasmic actin carries after synthesis, and mice without it build a cytoskeleton of immature subunits with short sarcomeric filaments and weak muscle."
 ---

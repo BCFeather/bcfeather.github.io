@@ -1,7 +1,7 @@
 ---
 slug: "the-congo-confirms-its-president-and-the-opposition-protests"
 title: "The Congo confirms its president and the opposition protests"
-date: "2023-12-31T22:00:00+08:00"
+date: "2023-12-31T22:03:00+08:00"
 categories: [news]
 description: "The commission puts the incumbent above the seventy per cent, and the runner-up rejects the count and calls the vote a farce while the observers say that the turnout was barely half."
 ---

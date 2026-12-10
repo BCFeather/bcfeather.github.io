@@ -1,7 +1,7 @@
 ---
 slug: "all-five-rna-letters-found-on-an-asteroid"
 title: "All five RNA letters found on an asteroid"
-date: "2026-03-17T09:20:00+08:00"
+date: "2026-03-17T09:23:00+08:00"
 categories: [science]
 description: "Samples returned from the asteroid Ryugu contain adenine, guanine, cytosine, thymine and uracil, the complete set of nucleobases used by life on Earth."
 ---

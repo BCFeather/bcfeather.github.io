@@ -1,7 +1,7 @@
 ---
 slug: "two-diamond-sensors-measure-how-noise-at-one-place-relates-to-noise-at-another"
 title: "Two diamond sensors measure how noise at one place relates to noise at another"
-date: "2022-12-10T11:00:00+08:00"
+date: "2022-12-10T11:03:00+08:00"
 categories: [science]
 description: "Reading two nitrogen-vacancy centres at once yields the covariance of their magnetic signals, and a spectral reconstruction separates noise that is local to each sensor from noise that is shared between them, at a scale of tens of nanometres."
 ---

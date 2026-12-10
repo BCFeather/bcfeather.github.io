@@ -1,7 +1,7 @@
 ---
 slug: "a-drone-learns-to-race-and-beats-the-world-champions"
 title: "Drone learns to race and beats the world champions"
-date: "2023-08-31T09:20:00+08:00"
+date: "2023-08-31T09:23:00+08:00"
 categories: [science]
 description: "A policy trained in simulation and corrected with flight data flew a physical quadrotor past champion pilots, winning most of the races on the same course."
 ---

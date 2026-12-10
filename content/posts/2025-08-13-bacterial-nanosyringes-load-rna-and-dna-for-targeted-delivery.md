@@ -1,7 +1,7 @@
 ---
 slug: "bacterial-nanosyringes-load-rna-and-dna-for-targeted-delivery"
 title: "Bacterial nanosyringes load RNA and DNA for targeted delivery"
-date: "2025-08-13T11:05:00+08:00"
+date: "2025-08-13T11:08:00+08:00"
 categories: [science]
 description: "Engineered Photorhabdus syringes accept folded ribonucleoproteins and single-stranded DNA as cargo and can be aimed at chosen cell types in the laboratory and in animals."
 ---

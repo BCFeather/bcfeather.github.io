@@ -1,7 +1,7 @@
 ---
 slug: "epidural-stimulation-of-the-neck-partly-restores-a-stroke-weakened-hand"
 title: "Epidural stimulation of the neck partly restores a stroke weakened hand"
-date: "2023-02-20T09:00:00+08:00"
+date: "2023-02-20T09:03:00+08:00"
 categories: [science]
 description: "Two participants in a first in human study had leads implanted in the dorsolateral epidural space over spinal roots C3 to T1 for 29 days, and continuous stimulation raised grip force by 40 and 108 per cent and improved reach and grasp."
 ---

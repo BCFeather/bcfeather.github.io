@@ -1,7 +1,7 @@
 ---
 slug: "a-plane-left-sanaa-with-nine-hundred-prisoners"
 title: "A plane left Sanaa with nine hundred prisoners"
-date: "2023-04-14T23:40:00+08:00"
+date: "2023-04-14T23:43:00+08:00"
 categories: [news]
 description: "Yemen's warring parties began a three-day prisoner exchange on 14 April 2023 that was expected to return about nine hundred detainees, the largest such release since the conflict began and the one piece of the war that both sides could agree to finish."
 ---

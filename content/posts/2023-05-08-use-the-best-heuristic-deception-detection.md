@@ -1,7 +1,7 @@
 ---
 slug: "use-the-best-heuristic-deception-detection"
 title: "A single best cue lets people detect lies better than intuitive judgement"
-date: "2023-05-08T16:05:00+08:00"
+date: "2023-05-08T16:08:00+08:00"
 categories: [science]
 description: "Across nine studies, participants judged lies and truths at chance when free to use any cue, but reliably discriminated them when instructed to rely only on detailedness, the most diagnostic cue, researchers report in *Nature Human Behaviour*."
 ---

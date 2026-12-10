@@ -1,7 +1,7 @@
 ---
 slug: "iceland-votes-against-the-door-it-closed"
 title: "Iceland votes against the door it closed"
-date: "2026-08-29T22:00:00+08:00"
+date: "2026-08-29T22:10:00+08:00"
 categories: [news]
 description: "A referendum in Iceland on 29 August rejected the reopening of the European accession talks, which leaves the application that was frozen in 2013 on the shelf and confirms the country's preference for the arrangement it has."
 ---

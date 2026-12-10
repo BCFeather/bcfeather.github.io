@@ -1,7 +1,7 @@
 ---
 slug: "one-in-eight-probands-has-a-family-with-dilated-cardiomyopathy"
 title: "Dilated cardiomyopathy clusters in families more often than clinics assume"
-date: "2022-02-02T11:05:00+08:00"
+date: "2022-02-02T11:08:00+08:00"
 categories: [science]
 description: "Screening 1,693 first-degree relatives of 1,220 probands found familial disease in 11.6 per cent outright and an estimated 29.7 per cent once every living relative was tested."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-rented-room-beside-the-school-where-my-mother-cooks-dinner"
 title: "The rented room beside the school where my mother cooks dinner"
-date: "2024-04-23T22:05:00+08:00"
+date: "2024-04-23T22:08:00+08:00"
 categories: [essay]
 description: "The rented apartment on Shengjinhu Road beside Chizhou No. 1 Middle School, where the evening routine of self-study, dinner and the walk home holds the family's spring term together."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "british-inflation-reaches-9-4-per-cent"
 title: "British inflation reaches 9.4 per cent"
-date: "2022-07-20T09:20:00+08:00"
+date: "2022-07-20T09:30:00+08:00"
 categories: [economy]
 description: "The June figures published on 20 July were the highest in 40 years, driven by petrol and food."
 ---

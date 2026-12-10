@@ -1,7 +1,7 @@
 ---
 slug: "regenerated-neurons-restore-walking-after-spinal-injury"
 title: "Guided axon regrowth to natural targets restores walking after spinal injury in mice"
-date: "2023-09-23T11:08:00+08:00"
+date: "2023-09-23T11:11:00+08:00"
 categories: [science]
 description: "Directing regenerating axons from specific neurons back to their natural targets restores walking in mice with complete spinal cord injury, whereas regrowth across the lesion alone does not, the team reports in *Science*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "how-a-droplet-decides-to-bounce"
 title: "How a droplet decides to bounce"
-date: "2023-02-24T11:05:00+08:00"
+date: "2023-02-24T11:08:00+08:00"
 categories: [science]
 description: "A drop that lands on a textured surface spreads, retracts and lifts off within a few milliseconds, and whether it bounces depends on the balance between inertia and the energy stored in the deformed drop."
 ---

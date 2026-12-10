@@ -1,7 +1,7 @@
 ---
 slug: "blocking-nsd2-turns-a-neuroendocrine-prostate-tumour-back"
 title: "Blocking NSD2 turns a neuroendocrine prostate tumour back"
-date: "2025-11-26T18:00:00+08:00"
+date: "2025-11-26T18:03:00+08:00"
 categories: [science]
 description: "Inhibiting the histone methyltransferase NSD2 reverted neuroendocrine prostate cancer organoids to an adenocarcinoma state and restored their sensitivity to enzalutamide, in culture and in xenografts."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "altermagnetism-in-manganese-telluride-imaged-at-a-hundred-nanometres"
 title: "Altermagnetism in manganese telluride imaged at a hundred nanometres"
-date: "2024-12-11T09:00:00+08:00"
+date: "2024-12-11T09:03:00+08:00"
 categories: [science]
 description: "Combining X-ray magnetic circular and linear dichroism with photoemission electron microscopy maps the altermagnetic order in MnTe from 100-nanometre vortices to 10-micrometre single domains."
 ---

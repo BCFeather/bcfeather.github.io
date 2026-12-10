@@ -1,7 +1,7 @@
 ---
 slug: "a-jurassic-tadpole-shows-the-frog-life-cycle-was-already-fixed"
 title: "A Jurassic tadpole shows the frog life cycle was already fixed"
-date: "2024-10-30T18:20:00+08:00"
+date: "2024-10-30T18:23:00+08:00"
 categories: [science]
 description: "A late-stage tadpole of the stem-anuran Notobatrachus degiustoi from the Middle Jurassic of Patagonia is the oldest known tadpole and shows that filter feeding larvae preceded the modern anurans."
 ---

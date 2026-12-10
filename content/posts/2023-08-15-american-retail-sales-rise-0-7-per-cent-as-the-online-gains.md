@@ -1,7 +1,7 @@
 ---
 slug: "american-retail-sales-rise-0-7-per-cent-as-the-online-gains"
 title: "American retail sales rise 0.7 per cent as the online gains"
-date: "2023-08-15T09:20:00+08:00"
+date: "2023-08-15T09:23:00+08:00"
 categories: [economy]
 description: "The July figures beat the forecast for a fourth month, with the online and the restaurants leading and the control group up 1 per cent."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "norovirus-vaccine-clears-a-phase-two-trial"
 title: "Norovirus vaccine clears a phase two trial"
-date: "2026-02-09T10:00:00+08:00"
+date: "2026-02-09T10:03:00+08:00"
 categories: [science]
 description: "A virus-like-particle vaccine against norovirus reduced symptomatic infection by 61 per cent over a winter in 4,200 adults. Efficacy varied by genotype, and the trial's design explains why the headline number is modest."
 ---

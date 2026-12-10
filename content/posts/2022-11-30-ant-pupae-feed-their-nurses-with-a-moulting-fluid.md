@@ -1,7 +1,7 @@
 ---
 slug: "ant-pupae-feed-their-nurses-with-a-moulting-fluid"
 title: "Ant pupae feed their nurses with a moulting fluid"
-date: "2022-11-30T16:00:00+08:00"
+date: "2022-11-30T16:03:00+08:00"
 categories: [science]
 description: "Ant pupae extrude a nutrient-rich secretion from their moulting fluid that adults groom away and eat, and a pupa that is left unvisited grows a fungal infection and dies."
 ---

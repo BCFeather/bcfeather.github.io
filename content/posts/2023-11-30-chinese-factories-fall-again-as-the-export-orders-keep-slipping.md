@@ -1,7 +1,7 @@
 ---
 slug: "chinese-factories-fall-again-as-the-export-orders-keep-slipping"
 title: "Chinese factories fall again as the export orders keep slipping"
-date: "2023-11-30T09:20:00+08:00"
+date: "2023-11-30T09:30:00+08:00"
 categories: [economy]
 description: "The official index fell to 49.4 in November, and the new export orders were the weakest in a year."
 ---

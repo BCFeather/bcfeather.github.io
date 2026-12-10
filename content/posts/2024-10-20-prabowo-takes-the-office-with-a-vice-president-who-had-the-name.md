@@ -1,7 +1,7 @@
 ---
 slug: "prabowo-takes-the-office-with-a-vice-president-who-had-the-name"
 title: "Prabowo takes the office with a vice president who had the name"
-date: "2024-10-20T20:00:00+08:00"
+date: "2024-10-20T20:03:00+08:00"
 categories: [news]
 description: "The general of the old order becomes the president of the largest country of Southeast Asia, and Gibran, the son of the man he had served, stands beside him and the free meal programme begins."
 ---

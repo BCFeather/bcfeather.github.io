@@ -1,7 +1,7 @@
 ---
 slug: "instrument-lending-library-ten-years-on"
 title: "Instrument lending library, ten years on"
-date: "2026-02-13T16:05:00+08:00"
+date: "2026-02-13T16:08:00+08:00"
 categories: [culture]
 description: "A public library that lends violins, guitars and brass has issued 11,000 loans in a decade, and 62 per cent of borrowers had never played before. The instrument is a different kind of object from a book, and the lending model has had to adapt."
 ---

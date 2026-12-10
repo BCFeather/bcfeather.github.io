@@ -1,7 +1,7 @@
 ---
 slug: "employers-add-199000-jobs-as-the-strike-ends"
 title: "Employers add 199,000 jobs as the strike ends"
-date: "2023-12-08T09:20:00+08:00"
+date: "2023-12-08T09:23:00+08:00"
 categories: [economy]
 description: "The November report beat the forecast as the car workers returned, and the unemployment rate fell to 3.7 per cent."
 ---

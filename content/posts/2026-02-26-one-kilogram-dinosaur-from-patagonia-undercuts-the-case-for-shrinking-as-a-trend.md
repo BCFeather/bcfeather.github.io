@@ -1,7 +1,7 @@
 ---
 slug: "one-kilogram-dinosaur-from-patagonia-undercuts-the-case-for-shrinking-as-a-trend"
 title: "One-kilogram dinosaur from Patagonia undercuts the case for shrinking as a trend"
-date: "2026-02-26T12:07:00+08:00"
+date: "2026-02-26T12:10:00+08:00"
 categories: [science]
 description: "An almost complete skeleton of *Alnashetri cerropoliciensis* points to repeated small body size rather than one evolutionary shrink in the alvarezsauroids, a paper in *Nature* reports."
 ---

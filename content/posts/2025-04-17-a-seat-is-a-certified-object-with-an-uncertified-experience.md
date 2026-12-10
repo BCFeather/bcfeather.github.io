@@ -1,7 +1,7 @@
 ---
 slug: "a-seat-is-a-certified-object-with-an-uncertified-experience"
 title: "Airline seats are certified for a crash rather than comfort"
-date: "2025-04-17T09:20:00+08:00"
+date: "2025-04-17T09:23:00+08:00"
 categories: [business]
 description: "Airlines have added rows by thinning the seat and shrinking the pitch, and the certification that governs the result tests a crash rather than the flight."
 ---

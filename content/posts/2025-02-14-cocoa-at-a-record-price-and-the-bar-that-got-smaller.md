@@ -1,7 +1,7 @@
 ---
 slug: "cocoa-at-a-record-price-and-the-bar-that-got-smaller"
 title: "Cocoa at a record price and the bar that got smaller"
-date: "2025-02-14T21:05:00+08:00"
+date: "2025-02-14T21:08:00+08:00"
 categories: [business]
 description: "The price of cocoa has more than doubled in two years, and the chocolate industry has responded by shrinking the bar rather than raising the price on the shelf."
 ---

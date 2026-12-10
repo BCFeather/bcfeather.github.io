@@ -1,7 +1,7 @@
 ---
 slug: "nobel-physics-prize-goes-to-the-two-researchers-who-made-machines-learn"
 title: "Nobel physics prize goes to the two researchers who made machines learn"
-date: "2024-10-08T09:20:00+08:00"
+date: "2024-10-08T09:23:00+08:00"
 categories: [science]
 description: "The physics prize went to work on networks that store patterns and to the algorithm that lets them improve, which is the foundation of the models now in use."
 ---

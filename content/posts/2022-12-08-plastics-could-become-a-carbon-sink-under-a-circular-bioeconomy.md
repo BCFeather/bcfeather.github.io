@@ -1,7 +1,7 @@
 ---
 slug: "plastics-could-become-a-carbon-sink-under-a-circular-bioeconomy"
 title: "Plastics could become a carbon sink under a circular bioeconomy"
-date: "2022-12-08T08:00:00+08:00"
+date: "2022-12-08T08:03:00+08:00"
 categories: [economy]
 description: "Three pathways to 2100 show that recycling with biomass use turns the sector net negative, while circularity alone cuts resource consumption by 30 per cent."
 ---

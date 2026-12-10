@@ -1,7 +1,7 @@
 ---
 slug: "microsofts-revenue-slows-to-12-per-cent"
 title: "Microsoft's revenue slows to 12 per cent"
-date: "2022-07-26T09:20:00+08:00"
+date: "2022-07-26T09:23:00+08:00"
 categories: [technology]
 description: "The company reported on 26 July that cloud growth had slowed and that the dollar had cut revenue."
 ---

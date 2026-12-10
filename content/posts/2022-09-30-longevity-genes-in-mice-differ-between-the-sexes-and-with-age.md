@@ -1,7 +1,7 @@
 ---
 slug: "longevity-genes-in-mice-differ-between-the-sexes-and-with-age"
 title: "Longevity genes in mice differ between the sexes and with age"
-date: "2022-09-30T10:00:00+08:00"
+date: "2022-09-30T10:03:00+08:00"
 categories: [science]
 description: "An analysis of the genetically heterogeneous UM-HET3 mice finds one lifespan locus shared by both sexes, several that act in one sex only, and five genes validated by extending lifespan in the nematode."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-bus-goes-over-the-edge-in-boumerdes"
 title: "A bus goes over the edge in Boumerdès"
-date: "2026-07-31T22:00:00+08:00"
+date: "2026-07-31T22:03:00+08:00"
 categories: [news]
 description: "A coach travelling from Sétif to Algiers left the road and fell into a ravine at El Karma on 31 July, killing 27 people and injuring 42, in the latest of a series of road accidents on Algeria's mountain routes."
 ---

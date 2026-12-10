@@ -1,7 +1,7 @@
 ---
 slug: "alphabet-reports-a-profit-of-15-billion-dollars-and-buys-back-70-billion"
 title: "Alphabet reports a profit of 15 billion dollars and buys back 70 billion"
-date: "2023-04-25T09:20:00+08:00"
+date: "2023-04-25T09:30:00+08:00"
 categories: [business]
 description: "The search business held the revenue while the cloud narrowed its loss, and the company announced a buyback that lifted the shares."
 ---

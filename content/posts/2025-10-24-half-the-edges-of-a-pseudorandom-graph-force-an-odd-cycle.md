@@ -1,7 +1,7 @@
 ---
 slug: "half-the-edges-of-a-pseudorandom-graph-force-an-odd-cycle"
 title: "Half the edges of a pseudorandom graph force an odd cycle"
-date: "2025-10-24T11:00:00+08:00"
+date: "2025-10-24T11:03:00+08:00"
 categories: [science]
 description: "A proof in the Proceedings of the American Mathematical Society removes the polylogarithmic loss from an odd-cycle theorem and settles a conjecture of Krivelevich, Lee and Sudakov."
 ---

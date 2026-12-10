@@ -1,7 +1,7 @@
 ---
 slug: "antarctica-gained-mass-because-the-tropics-were-warm"
 title: "Antarctica gained mass because the tropics were warm"
-date: "2026-08-19T14:05:00+08:00"
+date: "2026-08-19T14:08:00+08:00"
 categories: [science]
 description: "A tropical warm pool anomaly drove a Rossby wave train that raised snowfall over East Antarctica between 2021 and 2023, a pattern ice cores suggest recurs about once a decade."
 ---

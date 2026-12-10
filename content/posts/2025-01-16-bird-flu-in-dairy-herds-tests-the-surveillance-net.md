@@ -1,7 +1,7 @@
 ---
 slug: "bird-flu-in-dairy-herds-tests-the-surveillance-net"
 title: "Bird flu in dairy herds tests the surveillance net"
-date: "2025-01-16T09:20:00+08:00"
+date: "2025-01-16T09:23:00+08:00"
 categories: [science]
 description: "An H5N1 strain has moved through American dairy cattle for ten months, and the gaps in testing are now the most important variable in the outbreak."
 ---

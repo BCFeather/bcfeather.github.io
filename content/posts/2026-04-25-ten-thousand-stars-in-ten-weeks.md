@@ -1,7 +1,7 @@
 ---
 slug: "ten-thousand-stars-in-ten-weeks"
 title: "Ten thousand stars in ten weeks"
-date: "2026-04-25T21:00:00+08:00"
+date: "2026-04-25T21:03:00+08:00"
 categories: [technology]
 description: "A TypeScript repository with no description crosses ten thousand GitHub stars seventy days after it was created."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "closing-the-appendage-fails-against-medical-therapy"
 title: "Closing the appendage fails against medical therapy"
-date: "2026-03-18T09:20:00+08:00"
+date: "2026-03-18T09:23:00+08:00"
 categories: [science]
 description: "In 912 patients with atrial fibrillation and a high risk of both stroke and bleeding, left atrial appendage closure did not meet noninferiority against physician-directed medical care over three years."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "work-multiplication-lets-a-jumper-clear-thirty-metres"
 title: "Work multiplication lets an engineered jumper clear 30 metres"
-date: "2022-04-27T09:05:00+08:00"
+date: "2022-04-27T09:08:00+08:00"
 categories: [science]
 description: "Because a rotary or ratcheted motor can add work over repeated strokes while a muscle cannot, an engineered device jumped more than 30 metres, over an order of magnitude higher than the best biological jumpers."
 ---

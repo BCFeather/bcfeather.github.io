@@ -1,7 +1,7 @@
 ---
 slug: "a-robot-prunes-four-hectares-of-vines-a-night"
 title: "A robot prunes four hectares of vines a night"
-date: "2025-02-20T20:05:00+08:00"
+date: "2025-02-20T20:08:00+08:00"
 categories: [technology]
 description: "A vineyard robot cuts 92 per cent of the canes it aims at and covers four hectares a night, which is the labour of eight pruners at a third of the cost."
 ---

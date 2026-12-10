@@ -1,7 +1,7 @@
 ---
 slug: "an-asgard-archaeon-builds-branched-protrusions-from-actin"
 title: "An Asgard archaeon builds branched protrusions from actin"
-date: "2022-12-27T11:00:00+08:00"
+date: "2022-12-27T11:03:00+08:00"
 categories: [science]
 description: "A laboratory culture of Candidatus Lokiarchaeum ossiferum, an Asgard archaeon, carries four actin homologues and grows a network of branched, constricted protrusions that cryo-electron tomography resolves in three dimensions."
 ---

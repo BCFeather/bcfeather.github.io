@@ -1,7 +1,7 @@
 ---
 slug: "dying-cells-post-their-pores-to-neighbours-on-extracellular-vesicles"
 title: "Dying cells post their pores to neighbours on extracellular vesicles"
-date: "2024-12-31T10:00:00+08:00"
+date: "2024-12-31T10:03:00+08:00"
 categories: [science]
 description: "Extracellular vesicles released by pyroptotic cells carry gasdermin D pores and transplant them onto the membranes of healthy neighbours, spreading lytic death through a tissue."
 ---

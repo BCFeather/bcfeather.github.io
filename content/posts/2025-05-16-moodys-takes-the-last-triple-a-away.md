@@ -1,7 +1,7 @@
 ---
 slug: "moodys-takes-the-last-triple-a-away"
 title: "Moody's takes the last triple-A away"
-date: "2025-05-16T14:05:00+08:00"
+date: "2025-05-16T14:08:00+08:00"
 categories: [economy]
 description: "Moody's cut the United States to Aa1 on 16 May, leaving no major agency rating American sovereign debt at the top grade and citing deficits that reach 9 per cent of output by 2035."
 ---

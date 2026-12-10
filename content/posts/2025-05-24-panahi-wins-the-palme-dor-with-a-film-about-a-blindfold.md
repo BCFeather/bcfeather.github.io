@@ -1,7 +1,7 @@
 ---
 slug: "panahi-wins-the-palme-dor-with-a-film-about-a-blindfold"
 title: "Panahi wins the Palme d'Or with a film about a blindfold"
-date: "2025-05-24T09:20:00+08:00"
+date: "2025-05-24T09:23:00+08:00"
 categories: [culture]
 description: "Jafar Panahi won the Palme d'Or on 24 May for a film in which five former prisoners argue over whether the man they have captured is the prosecutor who tortured them."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-ecb-raises-rates-again-and-warns-about-banks"
 title: "ECB raises rates again and warns about banks"
-date: "2023-03-16T09:20:00+08:00"
+date: "2023-03-16T09:37:00+08:00"
 categories: [economy]
 description: "The governing council lifted the deposit rate to 3 per cent on 16 March, a day after a second bank failure in the United States."
 ---

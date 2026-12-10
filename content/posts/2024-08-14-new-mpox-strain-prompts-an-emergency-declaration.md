@@ -1,7 +1,7 @@
 ---
 slug: "new-mpox-strain-prompts-an-emergency-declaration"
 title: "New mpox strain prompts an emergency declaration"
-date: "2024-08-14T09:20:00+08:00"
+date: "2024-08-14T09:30:00+08:00"
 categories: [science]
 description: "The World Health Organization declared a public health emergency over a variant that spreads through households and has reached neighbours of the country where it was first identified."
 ---

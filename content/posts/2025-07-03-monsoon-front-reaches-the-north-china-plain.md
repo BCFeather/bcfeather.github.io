@@ -1,7 +1,7 @@
 ---
 slug: "monsoon-front-reaches-the-north-china-plain"
 title: "Monsoon front reaches the north China plain"
-date: "2025-07-03T09:20:00+08:00"
+date: "2025-07-03T09:23:00+08:00"
 categories: [science]
 description: "The rainy season in Beijing begins in the first week of July, and the date is set by the same high pressure that has been sitting over the Pacific since May."
 ---

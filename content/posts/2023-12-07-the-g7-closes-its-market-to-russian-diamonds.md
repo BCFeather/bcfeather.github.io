@@ -1,7 +1,7 @@
 ---
 slug: "the-g7-closes-its-market-to-russian-diamonds"
 title: "The G7 closes its market to Russian diamonds"
-date: "2023-12-07T22:00:00+08:00"
+date: "2023-12-07T22:03:00+08:00"
 categories: [business]
 description: "The group announces that the rough stones will be barred from the members from January, and Antwerp counts the trade that the ban reaches, and the cutters in India wait for the rules."
 ---

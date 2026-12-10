@@ -1,7 +1,7 @@
 ---
 slug: "a-twenty-year-lease-and-a-hundred-billion-dollar-guarantee"
 title: "Twenty-year lease and a hundred-billion-dollar guarantee"
-date: "2026-08-18T09:20:00+08:00"
+date: "2026-08-18T09:23:00+08:00"
 categories: [business]
 description: "OpenAI will lease a data centre on a former uranium enrichment site in Ohio, with NVIDIA guaranteeing 105 billion dollars of financing and the campus designed to reach eight gigawatts."
 ---

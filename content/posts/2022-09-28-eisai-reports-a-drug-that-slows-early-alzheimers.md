@@ -1,7 +1,7 @@
 ---
 slug: "eisai-reports-a-drug-that-slows-early-alzheimers"
 title: "Eisai reports a drug that slows early Alzheimer's"
-date: "2022-09-28T09:20:00+08:00"
+date: "2022-09-28T09:23:00+08:00"
 categories: [science]
 description: "The trial of lecanemab found a 27 per cent slower decline on a clinical scale, and the side effects included brain swelling."
 ---

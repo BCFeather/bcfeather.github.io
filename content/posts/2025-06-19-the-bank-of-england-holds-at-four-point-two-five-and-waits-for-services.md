@@ -1,7 +1,7 @@
 ---
 slug: "the-bank-of-england-holds-at-four-point-two-five-and-waits-for-services"
 title: "Bank of England holds at 4.25 per cent and waits for services"
-date: "2025-06-19T14:05:00+08:00"
+date: "2025-06-19T14:08:00+08:00"
 categories: [economy]
 description: "The Bank of England kept its policy rate at 4.25 per cent on 19 June, taking no action in the week in which the annual inflation rate fell but the core rate rose."
 ---

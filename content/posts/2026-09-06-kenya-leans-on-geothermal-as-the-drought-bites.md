@@ -1,7 +1,7 @@
 ---
 slug: "kenya-leans-on-geothermal-as-the-drought-bites"
 title: "Kenya leans on geothermal as the drought bites"
-date: "2026-09-06T09:05:00+08:00"
+date: "2026-09-06T09:08:00+08:00"
 categories: [news]
 description: "A fifth straight season of poor rain has cut Kenya's hydropower output and pushed up the cost of electricity, and the grid is leaning harder on the steam fields of the Rift Valley. The country's geothermal capacity now supplies more than a third of its power, a position few other African grids can claim."
 ---

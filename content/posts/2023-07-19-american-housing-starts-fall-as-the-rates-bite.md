@@ -1,7 +1,7 @@
 ---
 slug: "american-housing-starts-fall-as-the-rates-bite"
 title: "American housing starts fall as the rates bite"
-date: "2023-07-19T09:20:00+08:00"
+date: "2023-07-19T09:37:00+08:00"
 categories: [economy]
 description: "The June figures showed the new construction falling by about 8 per cent, with the single-family homes the weakest, while the permits for the future slipped more gently."
 ---

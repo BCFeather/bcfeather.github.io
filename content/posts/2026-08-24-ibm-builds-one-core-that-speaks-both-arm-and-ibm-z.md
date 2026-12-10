@@ -1,7 +1,7 @@
 ---
 slug: "ibm-builds-one-core-that-speaks-both-arm-and-ibm-z"
 title: "IBM builds one core that speaks both Arm and IBM Z"
-date: "2026-08-24T14:05:00+08:00"
+date: "2026-08-24T14:08:00+08:00"
 categories: [technology]
 description: "A dual-architecture mainframe processor, announced at Hot Chips, is designed to run Arm-native Linux beside z/OS on the same core."
 ---

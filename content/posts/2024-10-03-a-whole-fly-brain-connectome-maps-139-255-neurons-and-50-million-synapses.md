@@ -1,7 +1,7 @@
 ---
 slug: "a-whole-fly-brain-connectome-maps-139-255-neurons-and-50-million-synapses"
 title: "A whole fly brain connectome maps 139,255 neurons and 50 million synapses"
-date: "2024-10-03T09:00:00+08:00"
+date: "2024-10-03T09:03:00+08:00"
 categories: [science]
 description: "An electron-microscopy reconstruction of an adult female Drosophila brain annotates every neuron, its cell type and its neurotransmitter, and traces circuits from photoreceptors to motor output."
 ---

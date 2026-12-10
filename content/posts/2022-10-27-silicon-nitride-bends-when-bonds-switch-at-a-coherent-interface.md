@@ -1,7 +1,7 @@
 ---
 slug: "silicon-nitride-bends-when-bonds-switch-at-a-coherent-interface"
 title: "Silicon nitride bends when bonds switch at a coherent interface"
-date: "2022-10-27T12:00:00+08:00"
+date: "2022-10-27T12:03:00+08:00"
 categories: [science]
 description: "A two-phase silicon nitride with coherent interfaces deforms plastically because bonds switch at the boundary, allowing a stress-induced phase transformation instead of the brittle fracture that covalent ceramics normally suffer."
 ---

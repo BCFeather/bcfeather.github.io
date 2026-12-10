@@ -1,7 +1,7 @@
 ---
 slug: "sound-can-print-a-whole-object-at-once"
 title: "Sound can print a whole object at once"
-date: "2026-09-17T14:05:00+08:00"
+date: "2026-09-17T14:08:00+08:00"
 categories: [science]
 description: "Acoustic holograms that pattern ultrasound pressure across a plane let a printer cure an entire cross-section in one step, an order of magnitude faster than point-by-point direct sound printing."
 ---

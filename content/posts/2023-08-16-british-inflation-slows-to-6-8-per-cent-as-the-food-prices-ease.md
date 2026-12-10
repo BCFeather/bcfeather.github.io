@@ -1,7 +1,7 @@
 ---
 slug: "british-inflation-slows-to-6-8-per-cent-as-the-food-prices-ease"
 title: "British inflation slows to 6.8 per cent as the food prices ease"
-date: "2023-08-16T09:20:00+08:00"
+date: "2023-08-16T09:23:00+08:00"
 categories: [economy]
 description: "The July figure fell from 7.9 per cent, and the core held at 6.9 as the services stayed firm and the wage growth fed through."
 ---

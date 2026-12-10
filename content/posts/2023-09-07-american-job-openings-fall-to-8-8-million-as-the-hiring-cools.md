@@ -1,7 +1,7 @@
 ---
 slug: "american-job-openings-fall-to-8-8-million-as-the-hiring-cools"
 title: "American job openings fall to 8.8 million as the hiring cools"
-date: "2023-09-07T09:20:00+08:00"
+date: "2023-09-07T09:23:00+08:00"
 categories: [economy]
 description: "The survey of openings showed the fewest vacancies since March 2021, and the number of people who quit fell, in a labour market that is loosening from the top."
 ---

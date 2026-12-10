@@ -1,7 +1,7 @@
 ---
 slug: "a-485-million-year-temperature-record-puts-carbon-in-charge"
 title: "A 485-million-year temperature record puts carbon in charge"
-date: "2024-09-19T09:00:00+08:00"
+date: "2024-09-19T09:03:00+08:00"
 categories: [science]
 description: "PhanDA reconstructs global mean surface temperature from 11 to 36 degrees Celsius and finds carbon dioxide the dominant control, with apparent sensitivity near 8 degrees."
 ---

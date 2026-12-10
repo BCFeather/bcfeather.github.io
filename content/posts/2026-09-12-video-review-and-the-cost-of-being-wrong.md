@@ -1,7 +1,7 @@
 ---
 slug: "video-review-and-the-cost-of-being-wrong"
 title: "Video review and the cost of being wrong"
-date: "2026-09-12T14:07:00+08:00"
+date: "2026-09-12T14:10:00+08:00"
 categories: [sport]
 description: "Football's video assistant has been in place long enough to be studied as an institution rather than a technology. The evidence so far says it improves accuracy on the decisions it reviews, and that it changes the game in ways its designers did not model."
 ---

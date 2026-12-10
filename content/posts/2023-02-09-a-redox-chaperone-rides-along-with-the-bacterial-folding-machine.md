@@ -1,7 +1,7 @@
 ---
 slug: "a-redox-chaperone-rides-along-with-the-bacterial-folding-machine"
 title: "A redox chaperone rides along with the bacterial folding machine"
-date: "2023-02-09T09:00:00+08:00"
+date: "2023-02-09T09:03:00+08:00"
 categories: [science]
 description: "The chaperonin GroEL forms a stable complex with the chaperedoxin CnoX, which binds outside the substrate site through a conserved C terminal helix and forms mixed disulfides with substrates until GroES triggers its release."
 ---

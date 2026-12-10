@@ -1,7 +1,7 @@
 ---
 slug: "a-packed-phage-genome-melts-from-ordered-to-fluid"
 title: "A packed phage genome melts from ordered to fluid"
-date: "2023-10-30T10:00:00+08:00"
+date: "2023-10-30T10:03:00+08:00"
 categories: [science]
 description: "Contrast-matched neutron scattering separates the DNA signal from the protein shell of phage lambda and shows two coexisting intracapsid phases, a hexagonally ordered dense rim and a less ordered interior, that exchange with temperature."
 ---

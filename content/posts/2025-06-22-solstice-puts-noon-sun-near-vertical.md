@@ -1,7 +1,7 @@
 ---
 slug: "solstice-puts-noon-sun-near-vertical"
 title: "Solstice puts noon sun near vertical"
-date: "2025-06-22T09:20:00+08:00"
+date: "2025-06-22T09:30:00+08:00"
 categories: [science]
 description: "On 21 June the noon sun stands 83 degrees above the horizon in the Yangtze delta, which is why the shadows at midday are shorter than a person's foot."
 ---

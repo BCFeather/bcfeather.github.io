@@ -1,7 +1,7 @@
 ---
 slug: "a-floating-artificial-leaf-makes-hydrogen-on-a-river"
 title: "A 100 square centimetre perovskite leaf floats on a river and makes hydrogen for about a day"
-date: "2022-08-22T10:00:00+08:00"
+date: "2022-08-22T10:03:00+08:00"
 categories: [technology]
 description: "Thin perovskite photocathodes on flexible plastic, protected by carbon layers and paired with bismuth vanadate, give unassisted solar-to-fuel efficiencies of 0.58 per cent for hydrogen and 0.053 per cent for carbon monoxide."
 ---

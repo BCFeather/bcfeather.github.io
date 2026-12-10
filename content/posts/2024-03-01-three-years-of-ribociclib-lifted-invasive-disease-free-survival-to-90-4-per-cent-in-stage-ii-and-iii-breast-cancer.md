@@ -1,7 +1,7 @@
 ---
 slug: "three-years-of-ribociclib-lifted-invasive-disease-free-survival-to-90-4-per-cent-in-stage-ii-and-iii-breast-cancer"
 title: "Three years of ribociclib lifted invasive disease-free survival to 90.4 per cent in stage II and III breast cancer"
-date: "2024-03-01T14:05:00+08:00"
+date: "2024-03-01T14:08:00+08:00"
 categories: [science]
 description: "Three years of ribociclib with an aromatase inhibitor lifted three year invasive disease-free survival to 90.4 per cent against 87.1 per cent on endocrine therapy alone in stage II and III breast cancer, the NATALEE investigators report in *The New England Journal of Medicine*."
 ---

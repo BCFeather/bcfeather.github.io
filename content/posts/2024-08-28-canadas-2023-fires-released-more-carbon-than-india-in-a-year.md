@@ -1,7 +1,7 @@
 ---
 slug: "canadas-2023-fires-released-more-carbon-than-india-in-a-year"
 title: "Canada's 2023 fires released more carbon than India in a year"
-date: "2024-08-28T09:00:00+08:00"
+date: "2024-08-28T09:03:00+08:00"
 categories: [science]
 description: "Inverse modelling of satellite carbon monoxide puts the May to September 2023 emissions at 647 million tonnes of carbon, with only three nations emitting more from fossil fuel."
 ---

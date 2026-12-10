@@ -1,7 +1,7 @@
 ---
 slug: "the-black-sea-grain-deal-is-extended"
 title: "The Black Sea grain deal is extended two days before it lapses"
-date: "2022-11-17T18:00:00+08:00"
+date: "2022-11-17T18:03:00+08:00"
 categories: [economy]
 description: "The grain deal across the Black Sea is extended for a further four months, two days before it was due to lapse."
 ---

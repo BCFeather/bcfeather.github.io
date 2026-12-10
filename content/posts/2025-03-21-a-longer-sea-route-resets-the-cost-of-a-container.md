@@ -1,7 +1,7 @@
 ---
 slug: "a-longer-sea-route-resets-the-cost-of-a-container"
 title: "Longer sea route resets the cost of a container"
-date: "2025-03-21T09:20:00+08:00"
+date: "2025-03-21T09:23:00+08:00"
 categories: [business]
 description: "Diversions around the Cape of Good Hope add a fortnight and three thousand miles to an Asia-Europe voyage, and the bill is paid by whoever has the weaker contract."
 ---

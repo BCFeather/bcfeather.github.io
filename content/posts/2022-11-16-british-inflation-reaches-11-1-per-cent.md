@@ -1,7 +1,7 @@
 ---
 slug: "british-inflation-reaches-11-1-per-cent"
 title: "British inflation reaches 11.1 per cent"
-date: "2022-11-16T09:20:00+08:00"
+date: "2022-11-16T09:23:00+08:00"
 categories: [economy]
 description: "The October figure published on 16 November was the highest since 1981, and food prices rose 16.4 per cent."
 ---

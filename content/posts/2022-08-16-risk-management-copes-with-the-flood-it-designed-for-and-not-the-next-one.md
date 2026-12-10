@@ -1,7 +1,7 @@
 ---
 slug: "risk-management-copes-with-the-flood-it-designed-for-and-not-the-next-one"
 title: "Risk management lowers flood and drought losses until an event exceeds the level it was designed for"
-date: "2022-08-16T10:00:00+08:00"
+date: "2022-08-16T10:03:00+08:00"
 categories: [society]
 description: "Across 45 pairs of floods and droughts in the same place, a second event that was much more hazardous almost always caused more damage, because levees and reservoirs were designed for the first."
 ---

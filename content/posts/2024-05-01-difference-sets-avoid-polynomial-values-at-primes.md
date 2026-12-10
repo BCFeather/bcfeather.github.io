@@ -1,7 +1,7 @@
 ---
 slug: "difference-sets-avoid-polynomial-values-at-primes"
 title: "Difference sets avoid polynomial values at primes"
-date: "2024-05-01T14:05:00+08:00"
+date: "2024-05-01T14:08:00+08:00"
 categories: [science]
 description: "Upper bounds for the largest set of integers with no nonzero difference equal to a polynomial evaluated at primes match the best known results for unrestricted integer inputs."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "american-employers-add-431000-jobs-in-march"
 title: "American employers add 431,000 jobs in March"
-date: "2022-04-01T09:20:00+08:00"
+date: "2022-04-01T09:23:00+08:00"
 categories: [economy]
 description: "The report on 1 April showed hiring strong and unemployment at 3.6 per cent."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "salt-marshes-lost-an-area-twice-the-size-of-singapore-in-twenty-years"
 title: "Salt marshes lost an area twice the size of Singapore in twenty years"
-date: "2022-11-30T09:00:00+08:00"
+date: "2022-11-30T09:03:00+08:00"
 categories: [science]
 description: "Landsat analysis of 2000 to 2019 finds a global net loss of 719 square kilometres, with Russia and the United States accounting for most of it and 16.3 Tg of carbon dioxide a year released."
 ---

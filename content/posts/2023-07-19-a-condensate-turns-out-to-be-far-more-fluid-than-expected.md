@@ -1,7 +1,7 @@
 ---
 slug: "a-condensate-turns-out-to-be-far-more-fluid-than-expected"
 title: "A condensate turns out to be far more fluid than expected"
-date: "2023-07-19T09:20:00+08:00"
+date: "2023-07-19T09:23:00+08:00"
 categories: [science]
 description: "Single-molecule tracking inside a biomolecular condensate finds diffusion close to dilute solution, which replaces the mesh picture with a transient network."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-sagrada-familia-reaches-its-planned-height"
 title: "The Sagrada Família reaches its planned height"
-date: "2026-02-20T20:00:00+08:00"
+date: "2026-02-20T20:03:00+08:00"
 categories: [news]
 description: "The central tower of the Sagrada Família in Barcelona reached its planned 172.5 metres on 20 February, 144 years after the first stone was laid, and the cross that crowns it is due before the end of the year."
 ---

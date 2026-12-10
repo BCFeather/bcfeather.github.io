@@ -1,7 +1,7 @@
 ---
 slug: "words-only-one-household-uses"
 title: "Words only one household uses"
-date: "2025-04-16T21:05:00+08:00"
+date: "2025-04-16T21:08:00+08:00"
 categories: [essay]
 description: "Every household invents a handful of nouns and verbs for its own things, keeps them for decades without writing them down, and loses most of them when the person who used them unselfconsciously stops speaking."
 ---

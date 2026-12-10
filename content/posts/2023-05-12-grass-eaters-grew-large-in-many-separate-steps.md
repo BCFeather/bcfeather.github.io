@@ -1,7 +1,7 @@
 ---
 slug: "grass-eaters-grew-large-in-many-separate-steps"
 title: "Grass eaters grew large in many separate steps"
-date: "2023-05-12T09:30:00+08:00"
+date: "2023-05-12T09:33:00+08:00"
 categories: [science]
 description: "Megaherbivores evolved along a macroevolutionary pathway that opened repeatedly as grasses spread."
 ---

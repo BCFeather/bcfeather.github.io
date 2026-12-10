@@ -1,7 +1,7 @@
 ---
 slug: "growth-rules-give-irregular-lattices-programmable-stiffness"
 title: "Growth rules give irregular lattice materials programmable stiffness"
-date: "2022-08-31T17:00:00+08:00"
+date: "2022-08-31T17:03:00+08:00"
 categories: [science]
 description: "A virtual growth program applies local rules to a few building blocks and produces irregular architected materials whose stiffness and Poisson ratio can be set independently at a fixed density."
 ---

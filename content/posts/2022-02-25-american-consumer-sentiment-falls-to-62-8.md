@@ -1,7 +1,7 @@
 ---
 slug: "american-consumer-sentiment-falls-to-62-8"
 title: "American consumer sentiment falls to 62.8"
-date: "2022-02-25T09:20:00+08:00"
+date: "2022-02-25T09:30:00+08:00"
 categories: [economy]
 description: "The survey on 25 February showed the lowest reading in a decade."
 ---

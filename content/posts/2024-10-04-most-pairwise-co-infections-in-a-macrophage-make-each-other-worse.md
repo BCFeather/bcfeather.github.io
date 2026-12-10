@@ -1,7 +1,7 @@
 ---
 slug: "most-pairwise-co-infections-in-a-macrophage-make-each-other-worse"
 title: "Most pairwise co-infections in a macrophage make each other worse"
-date: "2024-10-04T18:20:00+08:00"
+date: "2024-10-04T18:23:00+08:00"
 categories: [science]
 description: "An unbiased screen of pairwise co-infections in murine macrophages finds that most pairs are antagonistic for both pathogen proliferation and host cell death, and identifies two molecular junctions at which the interaction is decided."
 ---

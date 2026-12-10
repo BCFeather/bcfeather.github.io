@@ -1,7 +1,7 @@
 ---
 slug: "a-pathway-from-the-insula-to-the-amygdala-carries-observed-pain"
 title: "A pathway from the insula to the amygdala carries observed pain"
-date: "2022-04-19T15:06:00+08:00"
+date: "2022-04-19T15:09:00+08:00"
 categories: [science]
 description: "Mice that watch another mouse in pain develop a lasting sensitivity of their own, and the change depends on glutamatergic synapses from the insular cortex to the basolateral amygdala."
 ---

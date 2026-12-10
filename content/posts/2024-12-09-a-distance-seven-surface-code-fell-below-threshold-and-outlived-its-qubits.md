@@ -1,7 +1,7 @@
 ---
 slug: "a-distance-seven-surface-code-fell-below-threshold-and-outlived-its-qubits"
 title: "A distance-seven surface code fell below threshold and outlived its qubits"
-date: "2024-12-09T09:00:00+08:00"
+date: "2024-12-09T09:03:00+08:00"
 categories: [technology]
 description: "On Google's Willow processor a 101-qubit logical memory cut its error rate by a factor of 2.14 per distance step and lived 2.4 times longer than its best physical qubit."
 ---

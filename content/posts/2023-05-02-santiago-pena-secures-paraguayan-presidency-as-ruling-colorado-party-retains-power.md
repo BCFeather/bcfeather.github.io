@@ -1,7 +1,7 @@
 ---
 slug: "santiago-pena-secures-paraguayan-presidency-as-ruling-colorado-party-retains-power"
 title: "Santiago Peña secures the Paraguayan presidency as the Colorado Party holds power"
-date: "2023-05-02T01:02:00+08:00"
+date: "2023-05-02T01:05:00+08:00"
 categories: [news]
 description: "Santiago Peña won Paraguay's presidential election on 30 April 2023 with about 43 per cent of the vote, beating Efraín Alegre on 27 per cent. The Colorado Party also took both chambers of Congress and 15 of 17 governorships, while a third-placed populist rejected the tally."
 ---

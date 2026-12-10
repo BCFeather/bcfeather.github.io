@@ -1,7 +1,7 @@
 ---
 slug: "one-shinbone-of-960-millimetres-points-to-a-4-700-kilogram-tyrannosaur"
 title: "One shinbone of 960 millimetres points to a 4,700 kilogram tyrannosaur"
-date: "2026-03-13T10:00:00+08:00"
+date: "2026-03-13T10:03:00+08:00"
 categories: [science]
 description: "One shinbone of 960 millimetres points to a 4,700 kilogram tyrannosaur"
 ---

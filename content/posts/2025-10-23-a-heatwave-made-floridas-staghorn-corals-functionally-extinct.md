@@ -1,7 +1,7 @@
 ---
 slug: "a-heatwave-made-floridas-staghorn-corals-functionally-extinct"
 title: "A heatwave made Florida's staghorn corals functionally extinct"
-date: "2025-10-23T09:00:00+08:00"
+date: "2025-10-23T09:03:00+08:00"
 categories: [science]
 description: "Sea surface temperatures above 31 degrees Celsius for an average of 40.7 days killed 97.8 to 100 per cent of Acropora colonies in the Florida Keys and Dry Tortugas, ending their ecological role on the reef."
 ---

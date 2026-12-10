@@ -1,7 +1,7 @@
 ---
 slug: "rad51-keeps-the-branches-in-neutrophil-traps-and-the-lung-quiet"
 title: "RAD51 keeps the branches in neutrophil traps and the lung quiet"
-date: "2026-08-11T14:05:00+08:00"
+date: "2026-08-11T14:08:00+08:00"
 categories: [science]
 description: "Removing RAD51 makes neutrophil extracellular traps fall apart, and the debris that travels instead of staying put drives a systemic inflammatory response in the lung."
 ---

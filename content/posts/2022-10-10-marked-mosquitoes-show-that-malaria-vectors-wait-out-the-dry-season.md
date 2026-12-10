@@ -1,7 +1,7 @@
 ---
 slug: "marked-mosquitoes-show-that-malaria-vectors-wait-out-the-dry-season"
 title: "Marked mosquitoes show that malaria vectors wait out the dry season"
-date: "2022-10-10T11:00:00+08:00"
+date: "2022-10-10T11:03:00+08:00"
 categories: [science]
 description: "Deuterium labelling of larvae in two Malian villages shows that a third of Anopheles coluzzii carry the mark into the dry season and keep it for seven months, which supports aestivation over migration."
 ---

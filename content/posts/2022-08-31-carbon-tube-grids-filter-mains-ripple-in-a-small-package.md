@@ -1,7 +1,7 @@
 ---
 slug: "carbon-tube-grids-filter-mains-ripple-in-a-small-package"
 title: "Carbon tube grids filter mains ripple in a small package"
-date: "2022-08-31T21:00:00+08:00"
+date: "2022-08-31T21:03:00+08:00"
 categories: [science]
 description: "Interconnected carbon nanotube grids give an electric double-layer capacitor the frequency response of an aluminium electrolytic part, with enough capacitance to smooth 120 hertz ripple on a small footprint."
 ---

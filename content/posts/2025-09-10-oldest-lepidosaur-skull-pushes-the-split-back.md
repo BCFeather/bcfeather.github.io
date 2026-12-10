@@ -1,7 +1,7 @@
 ---
 slug: "oldest-lepidosaur-skull-pushes-the-split-back"
 title: "Oldest lepidosaur skull pushes the lizard-tuatara split back"
-date: "2025-09-10T09:30:00+08:00"
+date: "2025-09-10T09:40:00+08:00"
 categories: [science]
 description: "A Middle Triassic skull from Devon belongs to the tuatara branch of the family tree and is older than any lepidosaur previously known."
 ---

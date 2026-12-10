@@ -1,7 +1,7 @@
 ---
 slug: "plasma-dna-shows-prostate-cancer-resistance-converging-on-one-target"
 title: "Deep whole-genome sequencing of circulating tumour DNA shows resistant prostate cancer converging on androgen receptor amplification"
-date: "2022-07-14T09:00:00+08:00"
+date: "2022-07-14T09:03:00+08:00"
 categories: [science]
 description: "Serial plasma and matched metastases reveal several dominant tumour populations whose histories include whole-genome doubling, and every resistant population reaches the same androgen receptor endpoint."
 ---

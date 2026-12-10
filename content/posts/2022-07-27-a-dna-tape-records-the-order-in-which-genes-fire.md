@@ -1,7 +1,7 @@
 ---
 slug: "a-dna-tape-records-the-order-in-which-genes-fire"
 title: "A DNA tape records the order in which genes fire"
-date: "2022-07-27T09:20:00+08:00"
+date: "2022-07-27T09:23:00+08:00"
 categories: [science]
 description: "Retrons copy a barcode of each active gene into a growing stretch of DNA, so sequencing the array recovers the sequence of events inside a cell."
 ---

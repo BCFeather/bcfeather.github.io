@@ -1,7 +1,7 @@
 ---
 slug: "anwar-ibrahim-sworn-in-as-prime-minister"
 title: "Anwar Ibrahim is sworn in twenty-five years after his dismissal"
-date: "2022-11-24T23:00:00+08:00"
+date: "2022-11-24T23:03:00+08:00"
 categories: [news]
 description: "Anwar Ibrahim is sworn in as Malaysia's tenth prime minister, twenty-five years after he was dismissed as deputy prime minister."
 ---

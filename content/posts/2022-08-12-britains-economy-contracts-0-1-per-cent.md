@@ -1,7 +1,7 @@
 ---
 slug: "britains-economy-contracts-0-1-per-cent"
 title: "Britain's economy contracts 0.1 per cent"
-date: "2022-08-12T09:20:00+08:00"
+date: "2022-08-12T09:23:00+08:00"
 categories: [economy]
 description: "The figures published on 12 August showed a second quarter fall as household spending dropped."
 ---

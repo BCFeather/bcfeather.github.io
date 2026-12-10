@@ -1,7 +1,7 @@
 ---
 slug: "chinese-factories-contract-for-a-fifth-month"
 title: "Chinese factories contract for a fifth month"
-date: "2023-08-31T09:20:00+08:00"
+date: "2023-08-31T09:37:00+08:00"
 categories: [economy]
 description: "The official index rose to 49.7 in August but stayed below 50, and the new orders improved a little while the export orders remained weak."
 ---

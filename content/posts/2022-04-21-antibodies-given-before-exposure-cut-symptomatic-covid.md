@@ -1,7 +1,7 @@
 ---
 slug: "antibodies-given-before-exposure-cut-symptomatic-covid"
 title: "A long-acting antibody pair prevents COVID before exposure"
-date: "2022-04-21T10:05:00+08:00"
+date: "2022-04-21T10:08:00+08:00"
 categories: [science]
 description: "In 5,197 adults who could not mount a good vaccine response, a single intramuscular dose of tixagevimab and cilgavimab reduced symptomatic COVID by 77 per cent over six months, with no excess of serious adverse events."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-printable-conducting-hydrogel-held-its-toughness-in-salt-water-and-carried-electrodes"
 title: "A printable conducting hydrogel held its toughness in salt water and carried electrodes"
-date: "2023-06-15T17:05:00+08:00"
+date: "2023-06-15T17:08:00+08:00"
 categories: [science]
 description: "A bi-continuous conducting polymer hydrogel combined conductivity above 11 siemens per centimetre with stretchability over 400 per cent and fracture toughness above 3,300 joules per square metre, *Nature Materials* reports."
 ---

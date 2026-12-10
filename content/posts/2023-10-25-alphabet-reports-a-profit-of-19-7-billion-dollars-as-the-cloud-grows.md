@@ -1,7 +1,7 @@
 ---
 slug: "alphabet-reports-a-profit-of-19-7-billion-dollars-as-the-cloud-grows"
 title: "Alphabet reports a profit of 19.7 billion dollars as the cloud grows"
-date: "2023-10-25T09:20:00+08:00"
+date: "2023-10-25T09:23:00+08:00"
 categories: [business]
 description: "The third quarter beat the forecasts on the advertising and the cloud, and the company said the growth in the search revenue had returned to double digits."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-bank-of-england-halves-its-growth-forecast-and-cuts-again"
 title: "The Bank of England halves its growth forecast and cuts again"
-date: "2025-02-06T22:00:00+08:00"
+date: "2025-02-06T22:03:00+08:00"
 categories: [economy]
 description: "The committee cut Bank Rate to 4.5 per cent and halved its 2025 growth forecast to 0.75 per cent, with two members voting for a larger cut and inflation still above target."
 ---

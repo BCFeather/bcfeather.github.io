@@ -1,7 +1,7 @@
 ---
 slug: "a-china-eastern-737-dives-into-a-hillside-in-guangxi"
 title: "A China Eastern 737 dives into a hillside in Guangxi"
-date: "2022-03-23T23:55:00+08:00"
+date: "2022-03-23T23:58:00+08:00"
 categories: [news]
 description: "The aircraft went down in a near-vertical descent from cruising altitude with 132 people aboard, and the recovery of the flight recorders became the investigation's first test."
 ---

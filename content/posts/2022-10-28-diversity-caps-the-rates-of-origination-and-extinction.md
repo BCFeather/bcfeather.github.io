@@ -1,7 +1,7 @@
 ---
 slug: "diversity-caps-the-rates-of-origination-and-extinction"
 title: "Diversity caps the rates of origination and extinction"
-date: "2022-10-28T14:00:00+08:00"
+date: "2022-10-28T14:03:00+08:00"
 categories: [science]
 description: "An analysis of the Phanerozoic fossil record finds that origination and extinction rates depend on standing diversity in almost every group studied, while the effect of the environment varies between taxa."
 ---

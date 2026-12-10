@@ -1,7 +1,7 @@
 ---
 slug: "the-first-week-in-belem-the-negotiations-settle-into-their-course"
 title: "Belém's first week: negotiations settle into their course"
-date: "2025-11-14T18:03:00+08:00"
+date: "2025-11-14T18:06:00+08:00"
 categories: [news]
 description: "The first week of the climate summit in Belém carried the negotiations through their opening rounds: the technical sessions on the texts, the ministerial conversations on the finance, and the coalitions' movements that the gathering's two-week course produces. The week's record is the record of the positions engaged, and the engagement's progress will be measured by the gathering's final days."
 ---

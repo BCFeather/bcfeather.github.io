@@ -1,7 +1,7 @@
 ---
 slug: "seguro-is-sworn-in-as-president-of-portugal"
 title: "Seguro is sworn in as president of Portugal"
-date: "2026-03-09T20:00:00+08:00"
+date: "2026-03-09T20:03:00+08:00"
 categories: [news]
 description: "António José Seguro was sworn in as the twenty-first president of Portugal on 9 March, after winning the election of February on a platform of the stability and the European commitment."
 ---

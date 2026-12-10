@@ -1,7 +1,7 @@
 ---
 slug: "lattice-polygons-obey-a-theorem-of-their-own"
 title: "Lattice polygons obey a theorem of their own"
-date: "2023-10-06T11:05:00+08:00"
+date: "2023-10-06T11:08:00+08:00"
 categories: [science]
 description: "The interior angles of a polygon with integer vertices satisfy a condition built from continued fractions, and the condition is now known to be complete for every number of sides, a preprint reports."
 ---

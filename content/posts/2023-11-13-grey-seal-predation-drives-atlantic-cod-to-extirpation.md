@@ -1,7 +1,7 @@
 ---
 slug: "grey-seal-predation-drives-atlantic-cod-to-extirpation"
 title: "Grey seal predation drives Atlantic cod to extirpation"
-date: "2023-11-13T09:05:00+08:00"
+date: "2023-11-13T09:08:00+08:00"
 categories: [science]
 description: "A multispecies model of the southern Gulf of St. Lawrence finds that seal predation accounts for most recent cod mortality and that the stock will disappear without a strong and rapid reduction in grey seals."
 ---

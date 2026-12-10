@@ -1,7 +1,7 @@
 ---
 slug: "employers-add-339000-jobs-as-the-unemployment-rate-rises-to-3-7-per-cent"
 title: "Employers add 339,000 jobs as the unemployment rate rises to 3.7 per cent"
-date: "2023-06-02T09:20:00+08:00"
+date: "2023-06-02T09:23:00+08:00"
 categories: [economy]
 description: "The May payrolls beat the forecast by more than 150,000, while the unemployment rate rose as more people looked for work and the wage growth slowed."
 ---

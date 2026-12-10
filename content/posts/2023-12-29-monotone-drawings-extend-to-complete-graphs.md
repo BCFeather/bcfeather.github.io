@@ -1,7 +1,7 @@
 ---
 slug: "monotone-drawings-extend-to-complete-graphs"
 title: "Monotone drawings extend to complete graphs"
-date: "2023-12-29T09:05:00+08:00"
+date: "2023-12-29T09:08:00+08:00"
 categories: [science]
 description: "A variant of Levi's enlargement lemma shows that any simple monotone drawing of a graph can be completed to a monotone drawing of the complete graph, while the same question on a cylinder turns out to be hard."
 ---

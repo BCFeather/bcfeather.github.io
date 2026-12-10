@@ -1,7 +1,7 @@
 ---
 slug: "a-sweat-patch-read-c-reactive-protein-and-tracked-with-serum-in-three-patient-groups"
 title: "A sweat patch read C-reactive protein and tracked with serum in three patient groups"
-date: "2023-06-22T14:05:00+08:00"
+date: "2023-06-22T14:08:00+08:00"
 categories: [science]
 description: "A wearable patch extracted sweat, routed reagents and measured C-reactive protein with a graphene sensor array, and its readings correlated with serum levels in patients with lung disease, infection or heart failure, *Nature Biomedical Engineering* reports."
 ---

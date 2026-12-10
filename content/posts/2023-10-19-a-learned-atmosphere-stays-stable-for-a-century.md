@@ -1,7 +1,7 @@
 ---
 slug: "a-learned-atmosphere-stays-stable-for-a-century"
 title: "A learned atmosphere stays stable for a century"
-date: "2023-10-19T09:00:00+08:00"
+date: "2023-10-19T09:03:00+08:00"
 categories: [science]
 description: "A 200-million-parameter emulator of a 100-kilometre global model ran for a century without drifting, beat its baseline on more than 90 per cent of tracked variables and used about a hundredth of the energy."
 ---

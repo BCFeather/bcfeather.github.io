@@ -1,7 +1,7 @@
 ---
 slug: "earths-core-may-hold-between-nine-and-45-oceans-of-hydrogen"
 title: "Earth's core may hold between nine and 45 oceans of hydrogen"
-date: "2026-02-11T16:04:00+08:00"
+date: "2026-02-11T16:07:00+08:00"
 categories: [science]
 description: "Laboratory experiments give a silicon to hydrogen ratio near one to one in core-forming alloys, implying the core holds 0.07 to 0.36 per cent hydrogen by weight, a paper in *Nature Communications* reports."
 ---

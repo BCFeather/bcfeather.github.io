@@ -1,7 +1,7 @@
 ---
 slug: "stiff-substrates-make-an-epithelium-tear-itself-open"
 title: "Stiff substrates make an epithelium tear itself open"
-date: "2022-11-28T12:00:00+08:00"
+date: "2022-11-28T12:03:00+08:00"
 categories: [science]
 description: "On soft hydrogels an epithelial monolayer is under tension and opens spontaneous holes through half-integer topological defects, while on stiff gels it switches to compression, and the modelling explains why a dividing cell can start a rupture."
 ---

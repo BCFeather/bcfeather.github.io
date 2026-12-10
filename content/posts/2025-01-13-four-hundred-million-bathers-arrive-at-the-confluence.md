@@ -1,7 +1,7 @@
 ---
 slug: "four-hundred-million-bathers-arrive-at-the-confluence"
 title: "Four hundred million bathers arrive at the confluence over six weeks"
-date: "2025-01-13T12:00:00+08:00"
+date: "2025-01-13T12:03:00+08:00"
 categories: [culture]
 description: "The Maha Kumbh opened at Prayagraj with a temporary city on the floodplain, 12,000 police and a projected 400 million visits before it closes on 26 February."
 ---

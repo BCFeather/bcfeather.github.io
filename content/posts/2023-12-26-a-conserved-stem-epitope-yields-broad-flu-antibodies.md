@@ -1,7 +1,7 @@
 ---
 slug: "a-conserved-stem-epitope-yields-broad-flu-antibodies"
 title: "A conserved stem epitope yields broad flu antibodies"
-date: "2023-12-26T11:05:00+08:00"
+date: "2023-12-26T11:08:00+08:00"
 categories: [science]
 description: "Antibodies cloned from vaccinated donors bind a conserved epitope in the stem of influenza hemagglutinin, neutralize group 1 and group 2 viruses, and protect mice against a lethal challenge."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-priming-step-that-lets-line-1-copy-itself"
 title: "Structures show LINE-1 building its own primer before copying"
-date: "2025-04-25T09:05:00+08:00"
+date: "2025-04-25T09:08:00+08:00"
 categories: [science]
 description: "Structures in *Science* show how a targeted primer is made before a retrotransposon reverse transcribes its own RNA, a step that constrains how the element moves."
 ---

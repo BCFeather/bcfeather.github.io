@@ -1,7 +1,7 @@
 ---
 slug: "a-gunman-shoots-three-people-in-rotterdam"
 title: "A gunman shoots three people in Rotterdam"
-date: "2023-09-28T22:00:00+08:00"
+date: "2023-09-28T22:03:00+08:00"
 categories: [news]
 description: "A student opens fire at a house and then in a teaching hospital of the Dutch city, killing a mother, her daughter and a lecturer, and the police search for the motive in his history."
 ---

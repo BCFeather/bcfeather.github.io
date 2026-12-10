@@ -1,7 +1,7 @@
 ---
 slug: "brown-fat-answers-to-two-different-nerves"
 title: "Brown fat answers to two different nerves"
-date: "2026-01-20T20:40:00+08:00"
+date: "2026-01-20T20:43:00+08:00"
 categories: [science]
 description: "Two subcircuits of the stellate ganglion innervating interscapular brown adipose tissue control thermogenesis and glucose tolerance separately, offering a mechanism for the metabolic benefits that appear without shivering."
 ---

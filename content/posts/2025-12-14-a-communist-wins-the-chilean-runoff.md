@@ -1,7 +1,7 @@
 ---
 slug: "a-communist-wins-the-chilean-runoff"
 title: "A communist wins the Chilean runoff"
-date: "2025-12-14T23:00:00+08:00"
+date: "2025-12-14T23:03:00+08:00"
 categories: [news]
 description: "Jeannette Jara beat José Antonio Kast with about 54 per cent of the vote, and the result makes Chile the second country in South America this year to turn away from the right."
 ---

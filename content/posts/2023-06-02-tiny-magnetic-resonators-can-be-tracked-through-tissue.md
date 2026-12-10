@@ -1,7 +1,7 @@
 ---
 slug: "tiny-magnetic-resonators-can-be-tracked-through-tissue"
 title: "Tiny magnetic resonators can be tracked through tissue"
-date: "2023-06-02T10:00:00+08:00"
+date: "2023-06-02T10:03:00+08:00"
 categories: [science]
 description: "Miniature magneto-mechanical resonators give wireless tracking and sensing of small devices inside the body."
 ---

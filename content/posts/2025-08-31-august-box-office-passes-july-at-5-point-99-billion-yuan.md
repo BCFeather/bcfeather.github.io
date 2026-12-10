@@ -1,7 +1,7 @@
 ---
 slug: "august-box-office-passes-july-at-5-point-99-billion-yuan"
 title: "August box office passes July at 5.99 billion yuan"
-date: "2025-08-31T09:20:00+08:00"
+date: "2025-08-31T09:23:00+08:00"
 categories: [culture]
 description: "Cinemas took 59.85 billion yuan in August, a reversal of the usual pattern in which July leads, and the summer total of 119.66 billion yuan was carried by three films that opened without much expectation."
 ---

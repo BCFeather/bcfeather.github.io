@@ -1,7 +1,7 @@
 ---
 slug: "hydroxide-and-hydronium-pull-waters-hydrogen-bond-network-in-opposite-directions"
 title: "Hydroxide and hydronium pull water's hydrogen bond network in opposite directions"
-date: "2024-10-26T11:05:00+08:00"
+date: "2024-10-26T11:08:00+08:00"
 categories: [science]
 description: "Correlated vibrational spectroscopy separates molecules that share hydrogen bonds from those that do not, showing that hydroxide donates about 8 per cent more negative charge to the network while hydronium accepts about 4 per cent less."
 ---

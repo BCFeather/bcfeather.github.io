@@ -1,7 +1,7 @@
 ---
 slug: "alphabet-posts-a-record-quarter-and-splits-its-stock"
 title: "Alphabet posts a record quarter and splits its stock"
-date: "2022-02-02T09:20:00+08:00"
+date: "2022-02-02T09:23:00+08:00"
 categories: [technology]
 description: "The company reported on 1 February its best revenue as ads rose."
 ---

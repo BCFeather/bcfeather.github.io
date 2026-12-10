@@ -1,7 +1,7 @@
 ---
 slug: "a-photonic-crystal-carries-a-chern-vector-of-six"
 title: "A photonic crystal carries a Chern vector of six"
-date: "2022-09-28T12:00:00+08:00"
+date: "2022-09-28T12:03:00+08:00"
 categories: [science]
 description: "Magnetically tunable three-dimensional photonic crystals realize a Chern vector rather than a scalar number, with a magnitude of six and surface-state contours that form torus knots and links."
 ---

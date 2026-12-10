@@ -1,7 +1,7 @@
 ---
 slug: "a-month-of-rain-floods-brisbane-and-lismore"
 title: "A month of rain floods Brisbane and Lismore in a week"
-date: "2022-03-04T09:20:00+08:00"
+date: "2022-03-04T09:23:00+08:00"
 categories: [news]
 description: "A slow low pressure system parked off the Queensland coast and dropped what a season usually brings, and the rivers that run through the cities rose faster than the warnings could follow."
 ---

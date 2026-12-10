@@ -1,7 +1,7 @@
 ---
 slug: "cop27-ends-with-a-fund-for-climate-losses"
 title: "COP27 ends with a fund for climate losses and a quarrel about the cause"
-date: "2022-11-20T20:00:00+08:00"
+date: "2022-11-20T20:03:00+08:00"
 categories: [news]
 description: "COP27 closes in Sharm el-Sheikh with a fund for climate losses, and with very little agreed on the cause of those losses."
 ---

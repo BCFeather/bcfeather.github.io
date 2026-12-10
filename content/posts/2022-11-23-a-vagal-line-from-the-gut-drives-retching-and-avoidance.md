@@ -1,7 +1,7 @@
 ---
 slug: "a-vagal-line-from-the-gut-drives-retching-and-avoidance"
 title: "A vagal line from the gut drives retching and avoidance"
-date: "2022-11-23T11:00:00+08:00"
+date: "2022-11-23T11:03:00+08:00"
 categories: [science]
 description: "Bacterial toxin in the mouse intestine activates enterochromaffin cells, which signal through Htr3a vagal neurons to Tac1 neurons in the dorsal vagal complex, and that node drives retching and learned avoidance through two separate projections."
 ---

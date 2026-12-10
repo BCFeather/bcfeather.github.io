@@ -1,7 +1,7 @@
 ---
 slug: "a-coherent-perovskite-phase-rivets-a-nickel-rich-cathode-against-lattice-strain"
 title: "A coherent perovskite phase rivets a nickel-rich cathode against lattice strain"
-date: "2022-11-02T11:00:00+08:00"
+date: "2022-11-02T11:03:00+08:00"
 categories: [technology]
 description: "Interleaving a perovskite phase into the layered oxide cuts strain per cycle by nearly 70 per cent and keeps a high-voltage cathode cycling."
 ---

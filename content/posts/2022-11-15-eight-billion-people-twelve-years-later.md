@@ -1,7 +1,7 @@
 ---
 slug: "eight-billion-people-twelve-years-later"
 title: "Eight billion people, twelve years after the seventh billion"
-date: "2022-11-15T20:00:00+08:00"
+date: "2022-11-15T20:03:00+08:00"
 categories: [news]
 description: "The United Nations puts the world's population at eight billion, a milestone reached twelve years after the seventh billion."
 ---

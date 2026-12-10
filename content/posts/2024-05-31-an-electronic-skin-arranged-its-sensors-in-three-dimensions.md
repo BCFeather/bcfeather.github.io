@@ -1,7 +1,7 @@
 ---
 slug: "an-electronic-skin-arranged-its-sensors-in-three-dimensions"
 title: "An electronic skin arranged its sensors in three dimensions"
-date: "2024-05-31T11:05:00+08:00"
+date: "2024-05-31T11:08:00+08:00"
 categories: [science]
 description: "Placing force and strain sensors in a three-dimensional layout that mimics Merkel cells and Ruffini endings let an electronic skin separate normal force, shear force and strain, and the device measured the modulus and curvature of fruit, bread and cake by touch, the authors report in *Science*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "copper-sulfide-reproduces-the-anammox-pathway-through-a-hydrazine-intermediate"
 title: "Copper sulfide reproduces the anammox pathway through a hydrazine intermediate"
-date: "2024-05-25T11:05:00+08:00"
+date: "2024-05-25T11:08:00+08:00"
 categories: [science]
 description: "A copper sulfide mineral drives non-enzymatic anaerobic ammonium oxidation through a copper-nitrosonium complex and a hydrazine intermediate, linking six oxidation states of the abiotic nitrogen cycle, as reported in *Nature Chemistry*."
 ---

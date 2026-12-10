@@ -1,7 +1,7 @@
 ---
 slug: "two-james-webb-objects-remain-consistent-with-dark-stars"
 title: "Two James Webb objects remain consistent with dark stars"
-date: "2025-09-30T11:00:00+08:00"
+date: "2025-09-30T11:03:00+08:00"
 categories: [science]
 description: "Spectra of two high-redshift candidates fit a model in which the objects are powered by dark matter annihilation rather than by fusion, though ordinary galaxies remain an alternative."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-brainstem-nucleus-predicts-how-fast-a-rat-learns-its-implant"
 title: "A brainstem nucleus predicts how fast a rat learns its implant"
-date: "2022-12-21T11:00:00+08:00"
+date: "2022-12-21T11:03:00+08:00"
 categories: [science]
 description: "Photometry of the locus coeruleus in deafened rats tracks how quickly each animal learns to use a cochlear implant, and stimulating the nucleus raises the ceiling on performance while suppressing it slows the learning."
 ---

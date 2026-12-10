@@ -1,7 +1,7 @@
 ---
 slug: "twin-prime-machinery-sharpens-the-smoothness-of-prime-gaps"
 title: "Twin-prime machinery sharpens the smoothness of prime gaps"
-date: "2024-03-23T11:05:00+08:00"
+date: "2024-03-23T11:08:00+08:00"
 categories: [science]
 description: "Sieve results built for bounded gaps between primes push the smoothness of infinitely many prime gaps from a power of the logarithm down to the fixed number 47."
 ---

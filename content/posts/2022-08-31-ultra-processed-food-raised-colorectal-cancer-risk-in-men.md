@@ -1,7 +1,7 @@
 ---
 slug: "ultra-processed-food-raised-colorectal-cancer-risk-in-men"
 title: "Ultra-processed food raised colorectal cancer risk in men"
-date: "2022-08-31T09:05:00+08:00"
+date: "2022-08-31T09:08:00+08:00"
 categories: [science]
 description: "Across three US cohorts with 3,216 colorectal cancers over up to 28 years, men in the highest fifth of ultra-processed food intake had a 29 per cent higher risk, concentrated in distal colon cancer at 72 per cent, and no overall association appeared in women."
 ---

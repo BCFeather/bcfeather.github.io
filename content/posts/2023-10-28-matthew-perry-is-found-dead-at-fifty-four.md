@@ -1,7 +1,7 @@
 ---
 slug: "matthew-perry-is-found-dead-at-fifty-four"
 title: "Matthew Perry is found dead at fifty-four"
-date: "2023-10-28T22:00:00+08:00"
+date: "2023-10-28T22:03:00+08:00"
 categories: [culture]
 description: "The actor who played Chandler Bing is found unresponsive in the water at his home in Los Angeles, and the tributes come from the cast and from the people who read his book about the addiction."
 ---

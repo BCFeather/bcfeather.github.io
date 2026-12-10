@@ -1,7 +1,7 @@
 ---
 slug: "clopidogrel-alone-is-not-worse-than-extended-dual-therapy"
 title: "Clopidogrel alone is not worse than extended dual therapy"
-date: "2026-08-29T14:05:00+08:00"
+date: "2026-08-29T14:08:00+08:00"
 categories: [science]
 description: "Among patients at high ischaemic risk a year after stenting, clopidogrel monotherapy matched extended dual antiplatelet therapy on net events, with more ischaemic events and less bleeding."
 ---

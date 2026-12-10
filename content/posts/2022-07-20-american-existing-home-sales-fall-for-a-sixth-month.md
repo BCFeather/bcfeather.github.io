@@ -1,7 +1,7 @@
 ---
 slug: "american-existing-home-sales-fall-for-a-sixth-month"
 title: "American existing home sales fall for a sixth month"
-date: "2022-07-20T09:20:00+08:00"
+date: "2022-07-20T09:23:00+08:00"
 categories: [economy]
 description: "The report published on 20 July showed sales at a two-year low as mortgage rates passed 5.5 per cent."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-membrane-free-cell-pulls-lithium-out-of-harsh-brine"
 title: "A membrane-free cell pulls lithium out of harsh brine"
-date: "2024-09-26T14:05:00+08:00"
+date: "2024-09-26T14:08:00+08:00"
 categories: [science]
 description: "A decoupled electrochemical cell moved lithium ions between iron phosphate electrodes through silver and silver halide redox couples, separating brine from fresh water without a membrane and tolerating the impurities of harsh brine."
 ---

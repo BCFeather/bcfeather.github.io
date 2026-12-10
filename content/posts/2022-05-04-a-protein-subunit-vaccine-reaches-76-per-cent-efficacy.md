@@ -1,7 +1,7 @@
 ---
 slug: "a-protein-subunit-vaccine-reaches-76-per-cent-efficacy"
 title: "A protein subunit vaccine reaches 76 per cent efficacy in adults"
-date: "2022-05-04T09:20:00+08:00"
+date: "2022-05-04T09:23:00+08:00"
 categories: [science]
 description: "ZF2001, an adjuvanted RBD-dimer given as three 25-microgram doses, prevented symptomatic COVID in 75.7 per cent of adults across four countries and severe disease in 87.6 per cent, with a reactogenicity profile close to that of placebo."
 ---

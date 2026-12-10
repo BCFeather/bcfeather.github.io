@@ -1,7 +1,7 @@
 ---
 slug: "china-ends-mass-testing-and-central-quarantine"
 title: "China ends mass testing and central quarantine and lets mild cases isolate at home"
-date: "2022-12-07T20:00:00+08:00"
+date: "2022-12-07T20:03:00+08:00"
 categories: [news]
 description: "Ten measures replaced the machinery of zero covid, and the country moved from chasing infections to managing illness without a stockpile of antivirals."
 ---

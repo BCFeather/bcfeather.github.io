@@ -1,7 +1,7 @@
 ---
 slug: "biodiversity-turns-over-faster-when-the-temperature-moves"
 title: "Biodiversity turns over faster when the temperature moves"
-date: "2025-02-27T09:20:00+08:00"
+date: "2025-02-27T09:30:00+08:00"
 categories: [science]
 description: "A global analysis of 42,225 community time series in *Nature* finds that sites which warmed or cooled quickly changed their species composition faster, with turnover in some terrestrial communities reaching 48 per cent a decade."
 ---

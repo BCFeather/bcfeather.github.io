@@ -1,7 +1,7 @@
 ---
 slug: "two-lawyers-in-the-georgia-case-plead-guilty-and-agree-to-testify"
 title: "Two lawyers in the Georgia case plead guilty and agree to testify"
-date: "2023-10-19T22:00:00+08:00"
+date: "2023-10-19T22:03:00+08:00"
 categories: [news]
 description: "Sidney Powell and Kenneth Chesebro take the deals that the prosecutors offered, and the first convictions of the racketeering case turn two of the architects of the plan into the witnesses of the state."
 ---

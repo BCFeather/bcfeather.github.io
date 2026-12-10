@@ -1,7 +1,7 @@
 ---
 slug: "navalny-dies-in-an-arctic-prison-colony"
 title: "Navalny dies in an Arctic prison colony"
-date: "2024-02-20T22:05:00+08:00"
+date: "2024-02-20T22:08:00+08:00"
 categories: [news]
 description: "Alexei Navalny died on 16 February at a penal colony above the Arctic circle, according to the Russian prison service, and his death was reported two months after he was moved there and a year after he was last seen by his family."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "one-transcription-factor-holds-exhausted-t-cells-in-a-renewable-state"
 title: "MYB builds the CD62L stem-like pool that sustains exhausted T cells and supplies the response to checkpoint blockade"
-date: "2022-08-19T09:00:00+08:00"
+date: "2022-08-19T09:03:00+08:00"
 categories: [science]
 description: "Chronic infection leaves a small CD62L-positive precursor population whose self-renewal depends on MYB, and the proliferative burst after PD-1 blockade originates exclusively from those cells."
 ---

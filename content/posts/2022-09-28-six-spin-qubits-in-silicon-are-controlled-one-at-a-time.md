@@ -1,7 +1,7 @@
 ---
 slug: "six-spin-qubits-in-silicon-are-controlled-one-at-a-time"
 title: "Six spin qubits in silicon are controlled one at a time"
-date: "2022-09-28T09:00:00+08:00"
+date: "2022-09-28T09:03:00+08:00"
 categories: [science]
 description: "A six-qubit processor built from electron spins in silicon quantum dots reaches fidelities for state preparation, single-qubit and two-qubit gates and readout at the same time, with a compiler and background calibration behind it."
 ---

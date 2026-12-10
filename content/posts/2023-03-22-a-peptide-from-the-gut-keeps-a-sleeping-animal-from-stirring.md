@@ -1,7 +1,7 @@
 ---
 slug: "a-peptide-from-the-gut-keeps-a-sleeping-animal-from-stirring"
 title: "A peptide from the gut keeps a sleeping animal from stirring"
-date: "2023-03-22T09:00:00+08:00"
+date: "2023-03-22T09:03:00+08:00"
 categories: [science]
 description: "Flies and mice slept through mechanical vibrations more readily on a protein rich diet, and in flies the signal ran from enteroendocrine cells releasing CCHa1 to a small cluster of dopamine neurons that set how much a sleeper notices."
 ---

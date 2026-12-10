@@ -1,7 +1,7 @@
 ---
 slug: "a-submarine-maps-melt-and-freeze-inside-a-ross-ice-shelf-crevasse"
 title: "A submarine maps melt and freeze inside a Ross ice-shelf crevasse"
-date: "2023-10-27T09:10:00+08:00"
+date: "2023-10-27T09:13:00+08:00"
 categories: [science]
 description: "An underwater vehicle surveyed a basal crevasse at the Ross Ice Shelf grounding zone and found melting on the lower sidewalls, freezing higher up, and an overturning circulation driven by the fresh and salty water those two processes release."
 ---

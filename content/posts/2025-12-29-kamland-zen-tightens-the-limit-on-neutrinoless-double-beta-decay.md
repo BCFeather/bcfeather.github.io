@@ -1,7 +1,7 @@
 ---
 slug: "kamland-zen-tightens-the-limit-on-neutrinoless-double-beta-decay"
 title: "KamLAND-Zen tightens the limit on neutrinoless double beta decay"
-date: "2025-12-29T09:00:00+08:00"
+date: "2025-12-29T09:03:00+08:00"
 categories: [science]
 description: "With 745 kilograms of enriched xenon and 2.1 tonne-years of exposure, the experiment sets a half-life limit of 3.8 times 10 to the 26 years, a factor of 1.7 better than its previous result."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "psyche-has-a-surface-that-varies-across-it"
 title: "Psyche's surface varies from patch to patch, and not in step"
-date: "2024-02-05T19:00:00+08:00"
+date: "2024-02-05T19:03:00+08:00"
 categories: [science]
 description: "Fitting the ALMA observations with a model that lets thermal inertia and dielectric constant vary shows a heterogeneous asteroid whose metal content and regolith cover do not vary together."
 ---

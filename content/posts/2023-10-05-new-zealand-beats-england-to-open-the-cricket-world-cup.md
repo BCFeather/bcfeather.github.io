@@ -1,7 +1,7 @@
 ---
 slug: "new-zealand-beats-england-to-open-the-cricket-world-cup"
 title: "New Zealand beats England to open the cricket World Cup"
-date: "2023-10-05T09:20:00+08:00"
+date: "2023-10-05T23:55:00+08:00"
 categories: [sport]
 description: "The Black Caps chased down 283 with nine wickets and 82 balls to spare in Ahmedabad, in a rematch of the 2019 final that ended in a boundary count."
 ---

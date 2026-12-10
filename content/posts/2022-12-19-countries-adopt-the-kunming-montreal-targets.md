@@ -1,7 +1,7 @@
 ---
 slug: "countries-adopt-the-kunming-montreal-targets"
 title: "Nearly two hundred countries adopt the Kunming-Montreal targets for 2030"
-date: "2022-12-19T20:00:00+08:00"
+date: "2022-12-19T20:03:00+08:00"
 categories: [science]
 description: "Nearly two hundred parties adopt the Kunming-Montreal framework, with twenty-three targets for 2030 and a long argument about money."
 ---

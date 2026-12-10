@@ -1,7 +1,7 @@
 ---
 slug: "foldmason-aligns-a-hundred-thousand-protein-structures-in-one-run"
 title: "FoldMason aligns a hundred thousand protein structures in one run"
-date: "2026-01-29T14:20:00+08:00"
+date: "2026-01-29T14:23:00+08:00"
 categories: [science]
 description: "A progressive aligner built on existing pairwise structural comparison aligns hundreds of thousands of protein structures at two orders of magnitude less cost than earlier methods, and recovers phylogeny where sequence alignment fails, the group reports in *Science*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-compact-cas12f-editor-is-tuned-up-to-the-power-of-cas9"
 title: "A compact Cas12f editor is tuned up to the power of Cas9"
-date: "2023-09-29T09:00:00+08:00"
+date: "2023-09-29T09:03:00+08:00"
 categories: [science]
 description: "Deep mutational scanning and structure guided design produced two enhanced variants of the 422 amino acid Cas12f that edited human cells as well as SpCas9 and AsCas12a and fitted with partner genes in a single adeno associated virus vector."
 ---

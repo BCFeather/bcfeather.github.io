@@ -1,7 +1,7 @@
 ---
 slug: "artemisinin-resistance-spread-across-uganda-from-several-local-origins"
 title: "Artemisinin resistance spread across Uganda from several local origins"
-date: "2023-08-01T15:00:00+08:00"
+date: "2023-08-01T15:03:00+08:00"
 categories: [science]
 description: "By 2021-22 more than 20 per cent of parasites carried resistance markers in 11 of 16 Ugandan districts surveyed, with mutations arising locally rather than imported, *The New England Journal of Medicine* reports."
 ---

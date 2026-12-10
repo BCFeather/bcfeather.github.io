@@ -1,7 +1,7 @@
 ---
 slug: "the-eurozones-economy-grew-0-6-per-cent-in-the-first-quarter"
 title: "Eurozone economy grew 0.6 per cent in the first quarter"
-date: "2022-06-08T09:20:00+08:00"
+date: "2022-06-08T09:30:00+08:00"
 categories: [economy]
 description: "The revision published on 8 June confirmed growth as tourism reopened."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-tight-inner-ring-and-vibrating-nuclei-carry-energy-through-lh2"
 title: "A tight inner ring and vibrating nuclei carry energy through LH2"
-date: "2022-10-26T14:00:00+08:00"
+date: "2022-10-26T14:03:00+08:00"
 categories: [science]
 description: "Quantum path integral simulations of the LH2 complex show that the tighter packing of the inner ring sets a thermodynamic gradient and that molecular vibrations make the picosecond transfer possible."
 ---

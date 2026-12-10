@@ -1,7 +1,7 @@
 ---
 slug: "a-thirty-six-year-old-economist-wins-the-montenegrin-presidency"
 title: "A thirty-six-year-old economist wins the Montenegrin presidency"
-date: "2023-04-02T23:00:00+08:00"
+date: "2023-04-02T23:03:00+08:00"
 categories: [news]
 description: "Jakov Milatovic beat the man who had governed Montenegro for three decades in the runoff on 2 April, taking about 59 per cent of a vote that turned on the economy and on the European path."
 ---

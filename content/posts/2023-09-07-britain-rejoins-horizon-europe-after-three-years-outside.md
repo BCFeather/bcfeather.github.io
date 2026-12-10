@@ -1,7 +1,7 @@
 ---
 slug: "britain-rejoins-horizon-europe-after-three-years-outside"
 title: "Britain rejoins Horizon Europe after three years outside"
-date: "2023-09-07T22:00:00+08:00"
+date: "2023-09-07T22:03:00+08:00"
 categories: [science]
 description: "The government agrees to associate with the European research programme from January 2024, ending a standoff that had cost British laboratories the grants and the partners of the continental networks."
 ---

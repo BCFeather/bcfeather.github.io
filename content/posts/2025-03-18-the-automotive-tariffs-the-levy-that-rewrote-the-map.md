@@ -1,7 +1,7 @@
 ---
 slug: "the-automotive-tariffs-the-levy-that-rewrote-the-map"
 title: "The automotive tariffs: the levy that rewrote the map"
-date: "2025-03-18T11:05:00+08:00"
+date: "2025-03-18T11:08:00+08:00"
 categories: [news]
 description: "The announcement that tariffs would be applied to imported vehicles and parts landed in the third week of March, and the announcement hit the industry that the continent's trade was built around with the force of a structural event. The automotive sector, the most integrated supply chain in the world, is the place where the tariff war's economics will be tested in their purest form."
 ---

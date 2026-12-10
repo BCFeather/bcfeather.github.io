@@ -1,7 +1,7 @@
 ---
 slug: "a-synthetic-respondent-passes-ninety-nine-per-cent-of-survey-checks"
 title: "A synthetic respondent passes 99.8 per cent of survey attention checks"
-date: "2025-11-20T09:00:00+08:00"
+date: "2025-11-20T09:03:00+08:00"
 categories: [society]
 description: "An autonomous agent that maintains a demographic persona and remembers its earlier answers produced survey data indistinguishable from human responses, passing 5,988 of 6,000 attention-check trials."
 ---

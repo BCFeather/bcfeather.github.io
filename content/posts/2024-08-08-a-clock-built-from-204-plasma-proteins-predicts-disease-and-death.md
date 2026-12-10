@@ -1,7 +1,7 @@
 ---
 slug: "a-clock-built-from-204-plasma-proteins-predicts-disease-and-death"
 title: "A clock built from 204 plasma proteins predicts disease and death"
-date: "2024-08-08T09:00:00+08:00"
+date: "2024-08-08T09:03:00+08:00"
 categories: [science]
 description: "In 45,441 UK Biobank participants a proteomic age gap tracked 18 chronic diseases, frailty and mortality, and it replicated in Chinese and Finnish biobanks."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-fifth-of-the-standard-dose-of-yellow-fever-vaccine-works"
 title: "Fraction of the yellow fever dose works as well"
-date: "2025-02-19T14:05:00+08:00"
+date: "2025-02-19T14:08:00+08:00"
 categories: [science]
 description: "A trial in *The New England Journal of Medicine* found that 500 international units of yellow fever vaccine produced the same seroconversion as the standard 13,803 units, which could stretch a fragile supply during outbreaks."
 ---

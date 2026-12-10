@@ -1,7 +1,7 @@
 ---
 slug: "two-governments-change-hands-in-one-week"
 title: "Two governments change hands in one week"
-date: "2026-06-05T22:00:00+08:00"
+date: "2026-06-05T22:03:00+08:00"
 categories: [news]
 description: "Romania installed a new prime minister from the party of the outgoing president and Slovenia returned a former premier to office, two changes that came from coalition arithmetic rather than from any ballot."
 ---

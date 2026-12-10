@@ -1,7 +1,7 @@
 ---
 slug: "a-hydrophobic-nanofilm-separates-crude-oil-with-little-energy"
 title: "A hydrophobic nanofilm separates crude oil with little energy"
-date: "2022-09-29T13:00:00+08:00"
+date: "2022-09-29T13:03:00+08:00"
 categories: [science]
 description: "Polyamide films about ten nanometres thick, made from multiblock oligomer amines at a vesicle surface, pass hydrophobic liquids a hundred times faster than hydrophilic membranes and fractionate light crude."
 ---

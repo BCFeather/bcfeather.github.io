@@ -1,7 +1,7 @@
 ---
 slug: "bulk-hexagonal-diamond-arrives-as-a-crystal-a-millimetre-wide"
 title: "Bulk hexagonal diamond arrives as a crystal a millimetre wide"
-date: "2025-07-30T10:05:00+08:00"
+date: "2025-07-30T10:08:00+08:00"
 categories: [science]
 description: "Compressing and heating a graphite single crystal produced ordered hexagonal diamond at a scale that allows its properties to be measured, and its hardness fell short of the prediction."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "steps-slow-tau-in-preclinical-alzheimer-disease-and-plateau-at-seventy-five-hundred"
 title: "Steps slow tau in preclinical Alzheimer disease, and plateau at seven thousand five hundred"
-date: "2025-11-03T10:05:00+08:00"
+date: "2025-11-03T10:08:00+08:00"
 categories: [science]
 description: "Pedometer step counts in cognitively unimpaired older adults linked higher activity to slower cognitive decline in those with raised amyloid, an effect mediated by slower inferior temporal tau accumulation rather than by lower amyloid."
 ---

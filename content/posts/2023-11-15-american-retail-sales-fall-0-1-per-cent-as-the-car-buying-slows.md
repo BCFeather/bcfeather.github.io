@@ -1,7 +1,7 @@
 ---
 slug: "american-retail-sales-fall-0-1-per-cent-as-the-car-buying-slows"
 title: "American retail sales fall 0.1 per cent as the car buying slows"
-date: "2023-11-15T09:20:00+08:00"
+date: "2023-11-15T09:23:00+08:00"
 categories: [economy]
 description: "The October figures were dragged by the dealers and the furniture, and the control group that feeds the output rose by 0.2 per cent."
 ---

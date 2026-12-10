@@ -1,7 +1,7 @@
 ---
 slug: "an-sirna-lowers-lipoprotein-a-for-months-after-one-dose"
 title: "An siRNA lowers lipoprotein(a) for months after one dose"
-date: "2022-01-13T17:05:00+08:00"
+date: "2022-01-13T17:08:00+08:00"
 categories: [science]
 description: "Olpasiran, a GalNAc-conjugated siRNA directed at the LPA message, reduced lipoprotein(a) by 71 to 97 per cent in a phase 1 trial, with the effect lasting months after a single dose of 9 milligrams or more."
 ---

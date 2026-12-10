@@ -1,7 +1,7 @@
 ---
 slug: "a-distance-three-code-corrects-errors-repeatedly"
 title: "A distance-three code corrects errors repeatedly"
-date: "2022-05-25T10:05:00+08:00"
+date: "2022-05-25T10:08:00+08:00"
 categories: [science]
 description: "Using 17 physical qubits in a superconducting circuit, a distance-three surface code preserved four logical states across repeated 1.1-microsecond cycles, with a logical error probability of 3 per cent per cycle once leakage was rejected."
 ---

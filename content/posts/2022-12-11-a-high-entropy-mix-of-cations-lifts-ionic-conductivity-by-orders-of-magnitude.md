@@ -1,7 +1,7 @@
 ---
 slug: "a-high-entropy-mix-of-cations-lifts-ionic-conductivity-by-orders-of-magnitude"
 title: "A high-entropy mix of cations lifts ionic conductivity by orders of magnitude"
-date: "2022-12-11T11:00:00+08:00"
+date: "2022-12-11T11:03:00+08:00"
 categories: [science]
 description: "Spreading several metal cations over one crystallographic site distorts the local environment, widens the distribution of site energies for the mobile alkali ion, and raises the conductivity of NASICON and garnet electrolytes by orders of magnitude at a fixed alkali content."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "two-leaders-define-a-stable-relationship-and-a-red-line"
 title: "Two leaders define a stable relationship and a red line"
-date: "2026-05-14T22:00:00+08:00"
+date: "2026-05-14T22:10:00+08:00"
 categories: [news]
 description: "The American president's state visit to Beijing produced a new name for the relationship, a list of files to cooperate on, and a warning from the Chinese side that Taiwan handled badly would push the two countries towards collision."
 ---

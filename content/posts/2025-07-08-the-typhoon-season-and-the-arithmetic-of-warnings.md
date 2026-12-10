@@ -1,7 +1,7 @@
 ---
 slug: "the-typhoon-season-and-the-arithmetic-of-warnings"
 title: "The typhoon season and the arithmetic of warnings"
-date: "2025-07-08T22:05:00+08:00"
+date: "2025-07-08T22:08:00+08:00"
 categories: [science]
 description: "July is when the western Pacific starts producing storms at a rate that the forecast offices can barely keep up with. A warning is not a prediction of damage. It is a decision about how many people to move, made under uncertainty and paid for either way."
 ---

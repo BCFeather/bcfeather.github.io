@@ -1,7 +1,7 @@
 ---
 slug: "parental-ibd-links-to-autism-in-children"
 title: "Parental inflammatory bowel disease links to autism in children"
-date: "2022-06-02T10:05:00+08:00"
+date: "2022-06-02T10:08:00+08:00"
 categories: [science]
 description: "Four designs triangulate on a causal link between parental, especially maternal, inflammatory bowel disease and autism in children: a Swedish register cohort, polygenic scores in ALSPAC, Mendelian randomization and linkage disequilibrium score regression."
 ---

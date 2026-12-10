@@ -1,7 +1,7 @@
 ---
 slug: "jack-smith-moves-to-drop-the-federal-cases-against-trump"
 title: "Jack Smith moves to drop the federal cases against Trump"
-date: "2024-11-28T21:00:00+08:00"
+date: "2024-11-28T21:03:00+08:00"
 categories: [news]
 description: "The special counsel asked courts on 25 November to dismiss both federal prosecutions of the president-elect, citing the justice department's rule that a sitting president cannot be indicted, and the judge granted the request in the election case."
 ---

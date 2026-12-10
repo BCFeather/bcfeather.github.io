@@ -1,7 +1,7 @@
 ---
 slug: "silvio-berlusconi-dies-at-eighty-six"
 title: "Silvio Berlusconi dies at eighty-six"
-date: "2023-06-12T16:00:00+08:00"
+date: "2023-06-12T16:03:00+08:00"
 categories: [news]
 description: "Silvio Berlusconi, who built a media empire and used it to win three elections and to dominate Italian public life for three decades, died in Milan on 12 June at the age of eighty-six."
 ---

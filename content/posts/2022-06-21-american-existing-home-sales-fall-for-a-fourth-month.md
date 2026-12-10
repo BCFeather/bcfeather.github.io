@@ -1,7 +1,7 @@
 ---
 slug: "american-existing-home-sales-fall-for-a-fourth-month"
 title: "American existing home sales fall for a fourth month"
-date: "2022-06-21T09:20:00+08:00"
+date: "2022-06-21T09:23:00+08:00"
 categories: [economy]
 description: "The report published on 21 June showed sales at 5.41 million as mortgage rates climbed."
 ---

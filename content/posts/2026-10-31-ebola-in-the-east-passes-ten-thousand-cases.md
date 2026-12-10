@@ -1,7 +1,7 @@
 ---
 slug: "ebola-in-the-east-passes-ten-thousand-cases"
 title: "Ebola in the east passes ten thousand cases"
-date: "2026-10-31T22:00:00+08:00"
+date: "2026-10-31T22:03:00+08:00"
 categories: [news]
 description: "The Ebola outbreak in the eastern Democratic Republic of the Congo passed 10,000 confirmed cases and 4,887 deaths by 25 October, and the health ministry said the response was short of the workers and the beds the outbreak needs."
 ---

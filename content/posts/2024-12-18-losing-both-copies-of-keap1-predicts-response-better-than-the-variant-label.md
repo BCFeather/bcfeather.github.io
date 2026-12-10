@@ -1,7 +1,7 @@
 ---
 slug: "losing-both-copies-of-keap1-predicts-response-better-than-the-variant-label"
 title: "Losing both copies of KEAP1 predicts response better than the variant label"
-date: "2024-12-18T16:00:00+08:00"
+date: "2024-12-18T16:03:00+08:00"
 categories: [science]
 description: "Allele specific analysis of 48,179 tumours sorted tumour suppressors into classes by how strongly they select for biallelic loss, and KEAP1 zygosity turned out to predict therapeutic response where variant classification did not."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "japans-economy-grows-0-2-per-cent-in-the-fourth-quarter"
 title: "Japan's economy grows 0.2 per cent in the fourth quarter"
-date: "2023-02-14T09:20:00+08:00"
+date: "2023-02-14T09:30:00+08:00"
 categories: [economy]
 description: "The preliminary figure beat the forecast, and business spending carried the quarter while household consumption stalled."
 ---

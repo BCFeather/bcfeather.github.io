@@ -1,7 +1,7 @@
 ---
 slug: "american-growth-accelerates-to-4-9-per-cent-in-the-third-quarter"
 title: "American growth accelerates to 4.9 per cent in the third quarter"
-date: "2023-10-26T09:20:00+08:00"
+date: "2023-10-26T09:23:00+08:00"
 categories: [economy]
 description: "The fastest pace in nearly two years was led by the consumers, and the economists warned that the inventory build and the government spending would fade."
 ---

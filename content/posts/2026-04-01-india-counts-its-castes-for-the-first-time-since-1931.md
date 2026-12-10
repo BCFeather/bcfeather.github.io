@@ -1,7 +1,7 @@
 ---
 slug: "india-counts-its-castes-for-the-first-time-since-1931"
 title: "India counts its castes for the first time since 1931"
-date: "2026-04-01T23:00:00+08:00"
+date: "2026-04-01T23:03:00+08:00"
 categories: [news]
 description: "The census that began on 1 April enumerates caste for the first time since the colonial count, and the question that the state has avoided for ninety years will now produce a number that every party wants."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-mesenchymal-drift-runs-through-ageing-tissues-and-can-be-reversed"
 title: "A mesenchymal drift runs through ageing tissues and can be reversed"
-date: "2025-08-16T10:15:00+08:00"
+date: "2025-08-16T10:18:00+08:00"
 categories: [science]
 description: "Across more than 40 human tissues and 20 diseases, cells drift towards mesenchymal gene programmes, and partial reprogramming pulls the drift back before pluripotency appears."
 ---

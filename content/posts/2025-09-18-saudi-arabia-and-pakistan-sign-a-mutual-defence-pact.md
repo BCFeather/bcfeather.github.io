@@ -1,7 +1,7 @@
 ---
 slug: "saudi-arabia-and-pakistan-sign-a-mutual-defence-pact"
 title: "Saudi Arabia and Pakistan sign a mutual defence pact"
-date: "2025-09-18T23:00:00+08:00"
+date: "2025-09-18T23:03:00+08:00"
 categories: [news]
 description: "The agreement signed in Riyadh on 17 September treats an attack on either state as an attack on both, a commitment that analysts read against Pakistan's nuclear arsenal."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-calendar-of-twenty-four-races-is-a-logistics-business"
 title: "Calendar of twenty-four races is a logistics business"
-date: "2025-04-26T09:20:00+08:00"
+date: "2025-04-26T09:23:00+08:00"
 categories: [sport]
 description: "Formula One's season now spans five continents and twenty-four weekends, and the cost of moving ten teams and their equipment is a cost the calendar has to justify."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-soy-compound-blocks-the-cannabinoid-receptor-and-protects-vessels"
 title: "A soy compound blocks the cannabinoid receptor and protects vessels"
-date: "2022-04-27T11:07:00+08:00"
+date: "2022-04-27T11:10:00+08:00"
 categories: [science]
 description: "Genistein, a soybean isoflavone, antagonizes cannabinoid receptor 1 and reverses the vascular inflammation that tetrahydrocannabinol produces in mice, and a human cohort supports the receptor as a risk factor."
 ---

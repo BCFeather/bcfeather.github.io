@@ -1,7 +1,7 @@
 ---
 slug: "a-neural-network-designs-protein-sequences-that-fold-into-a-given-backbone"
 title: "A neural network designs protein sequences that fold into a given backbone"
-date: "2022-10-07T12:00:00+08:00"
+date: "2022-10-07T12:03:00+08:00"
 categories: [science]
 description: "ProteinMPNN recovers native sequences at 52 per cent, more than Rosetta manages, and rescues designs that earlier methods had failed."
 ---

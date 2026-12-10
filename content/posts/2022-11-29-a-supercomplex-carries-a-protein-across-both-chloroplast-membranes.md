@@ -1,7 +1,7 @@
 ---
 slug: "a-supercomplex-carries-a-protein-across-both-chloroplast-membranes"
 title: "A supercomplex carries a protein across both chloroplast membranes"
-date: "2022-11-29T11:00:00+08:00"
+date: "2022-11-29T11:03:00+08:00"
 categories: [science]
 description: "A cryo-electron microscopy structure of the TOC and TIC translocons from a green alga resolves fourteen components and shows a hybrid beta barrel, an unexpected inner channel and a rigid scaffold that bridges the two envelope membranes."
 ---

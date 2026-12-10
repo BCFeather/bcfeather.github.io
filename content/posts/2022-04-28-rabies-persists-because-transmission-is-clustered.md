@@ -1,7 +1,7 @@
 ---
 slug: "rabies-persists-because-transmission-is-clustered"
 title: "Rabies persists at low prevalence because transmission is clustered"
-date: "2022-04-28T10:05:00+08:00"
+date: "2022-04-28T10:08:00+08:00"
 categories: [science]
 description: "In 50,000 dogs in Tanzania followed from 2002 to 2016, rabies prevalence never exceeded 0.15 per cent, and persistence depended on local depletion of susceptible animals and on the movement of a few rabid dogs."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "organs-age-at-different-rates-and-the-gap-predicts-chronic-disease"
 title: "Organs age at different rates and the gap predicts chronic disease"
-date: "2023-04-06T09:00:00+08:00"
+date: "2023-04-06T09:03:00+08:00"
 categories: [science]
 description: "Normative models built from UK Biobank imaging and physiology scored three brain and seven body systems in each participant, and the resulting organ age gaps formed a network that predicted sixteen chronic diseases with an area under the curve of 0.77."
 ---

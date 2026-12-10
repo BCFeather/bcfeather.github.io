@@ -1,7 +1,7 @@
 ---
 slug: "fish-bones-at-a-site-in-israel-show-cooking-780000-years-ago"
 title: "Fish bones at a site in Israel show cooking 780,000 years ago"
-date: "2022-11-14T11:00:00+08:00"
+date: "2022-11-14T11:03:00+08:00"
 categories: [science]
 description: "Fish remains from Gesher Benot Ya'aqov carry crystal and oxygen isotope signatures of heating, and their clustering around hearth layers pushes evidence of cooking back to about 780,000 years ago."
 ---

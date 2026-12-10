@@ -1,7 +1,7 @@
 ---
 slug: "a-futile-creatine-cycle-in-fat-cells-explains-why-timed-feeding-works"
 title: "A futile creatine cycle in fat cells explains why timed feeding works"
-date: "2022-10-20T14:00:00+08:00"
+date: "2022-10-20T14:03:00+08:00"
 categories: [science]
 description: "Restricting food to the active phase protects mice from obesity only when adipocytes run a rhythmic creatine cycle, and raising the adipocyte clock restores the protection in animals fed at the wrong time."
 ---

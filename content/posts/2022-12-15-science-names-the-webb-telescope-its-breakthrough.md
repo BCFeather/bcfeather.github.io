@@ -1,7 +1,7 @@
 ---
 slug: "science-names-the-webb-telescope-its-breakthrough"
 title: "Six and a half metres of gold: Science names the Webb telescope its breakthrough"
-date: "2022-12-15T18:00:00+08:00"
+date: "2022-12-15T18:03:00+08:00"
 categories: [science]
 description: "*Science* names the James Webb Space Telescope its breakthrough of 2022, after a first year of images and disputed atmosphere results."
 ---

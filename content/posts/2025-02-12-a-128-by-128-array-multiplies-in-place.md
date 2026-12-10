@@ -1,7 +1,7 @@
 ---
 slug: "a-128-by-128-array-multiplies-in-place"
 title: "A 128-by-128 array multiplies in place at eight bits"
-date: "2025-02-12T11:05:00+08:00"
+date: "2025-02-12T11:08:00+08:00"
 categories: [technology]
 description: "A 128-by-128 resistive array multiplies inside the memory and reaches 8.3 trillion eight-bit operations per watt, which is four times what a digital accelerator manages."
 ---

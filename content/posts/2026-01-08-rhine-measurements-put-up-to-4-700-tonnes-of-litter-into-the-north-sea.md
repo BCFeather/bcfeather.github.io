@@ -1,7 +1,7 @@
 ---
 slug: "rhine-measurements-put-up-to-4-700-tonnes-of-litter-into-the-north-sea"
 title: "Rhine measurements put up to 4,700 tonnes of litter into the North Sea each year"
-date: "2026-01-08T11:02:00+08:00"
+date: "2026-01-08T11:05:00+08:00"
 categories: [science]
 description: "A year of continuous collection in the Rhine at Cologne implies between 3,010 and 4,707 tonnes of litter reaching the North Sea annually, the authors report in *Communications Sustainability*."
 ---

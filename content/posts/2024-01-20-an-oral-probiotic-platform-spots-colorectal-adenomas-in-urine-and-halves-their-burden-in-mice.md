@@ -1,7 +1,7 @@
 ---
 slug: "an-oral-probiotic-platform-spots-colorectal-adenomas-in-urine-and-halves-their-burden-in-mice"
 title: "An oral probiotic platform spots colorectal adenomas in urine and halves their burden in mice"
-date: "2024-01-20T09:05:00+08:00"
+date: "2024-01-20T09:08:00+08:00"
 categories: [science]
 description: "Engineered *Escherichia coli* Nissle 1917 colonized colorectal adenomas in people and mice, reported their presence through urinary salicylate and released GM-CSF with checkpoint nanobodies that cut adenoma burden by about half, the authors report in *Nature Communications*."
 ---

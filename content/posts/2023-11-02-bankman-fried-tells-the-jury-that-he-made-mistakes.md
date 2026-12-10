@@ -1,7 +1,7 @@
 ---
 slug: "bankman-fried-tells-the-jury-that-he-made-mistakes"
 title: "Bankman-Fried tells the jury that he made mistakes"
-date: "2023-11-02T22:00:00+08:00"
+date: "2023-11-02T22:03:00+08:00"
 categories: [business]
 description: "The founder of the collapsed exchange takes the stand in his own defence and says that he never stole the money, and the prosecutors answer with the documents of the loans and the spending of the customer deposits."
 ---

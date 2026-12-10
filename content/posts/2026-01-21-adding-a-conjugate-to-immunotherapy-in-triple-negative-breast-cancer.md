@@ -1,7 +1,7 @@
 ---
 slug: "adding-a-conjugate-to-immunotherapy-in-triple-negative-breast-cancer"
 title: "Adding a conjugate to immunotherapy in triple-negative breast cancer"
-date: "2026-01-21T09:20:00+08:00"
+date: "2026-01-21T09:23:00+08:00"
 categories: [science]
 description: "Sacituzumab govitecan plus pembrolizumab extended progression-free survival to 11.2 months from 7.8 in previously untreated PD-L1-positive triple-negative breast cancer, with responses lasting 16.5 months."
 ---

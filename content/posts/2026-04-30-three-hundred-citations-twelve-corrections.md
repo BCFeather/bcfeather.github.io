@@ -1,7 +1,7 @@
 ---
 slug: "three-hundred-citations-twelve-corrections"
 title: "340 citations, 12 of them corrected"
-date: "2026-04-30T09:05:00+08:00"
+date: "2026-04-30T09:08:00+08:00"
 categories: [science]
 description: "A retraction notice issued on 24 April for a 2023 gene-editing paper has been cited 340 times since the original claim, and only 12 of those citations mention the retraction. A small study of citation practice, and a large problem."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "viale-a-final-analysis-keeps-venetoclax-plus-azacitidine-at-14-7-months-in-aml"
 title: "VIALE-A final analysis keeps venetoclax plus azacitidine at 14.7 months in AML"
-date: "2024-02-11T10:05:00+08:00"
+date: "2024-02-11T10:08:00+08:00"
 categories: [science]
 description: "With a median follow-up of 43.2 months in 431 patients with acute myeloid leukaemia who were ineligible for intensive chemotherapy, venetoclax with azacitidine produced median overall survival of 14.7 months against 9.6 months, hazard ratio 0.58, in the *American Journal of Hematology*."
 ---

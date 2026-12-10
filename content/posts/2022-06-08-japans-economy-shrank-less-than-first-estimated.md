@@ -1,7 +1,7 @@
 ---
 slug: "japans-economy-shrank-less-than-first-estimated"
 title: "Japan's economy shrank less than first estimated"
-date: "2022-06-08T09:20:00+08:00"
+date: "2022-06-08T09:23:00+08:00"
 categories: [economy]
 description: "The revision published on 8 June showed output falling 0.1 per cent in the first quarter."
 ---

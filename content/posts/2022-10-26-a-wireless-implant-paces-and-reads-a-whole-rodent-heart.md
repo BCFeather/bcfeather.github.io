@@ -1,7 +1,7 @@
 ---
 slug: "a-wireless-implant-paces-and-reads-a-whole-rodent-heart"
 title: "A wireless implant paces and reads a whole rodent heart"
-date: "2022-10-26T13:00:00+08:00"
+date: "2022-10-26T13:03:00+08:00"
 categories: [science]
 description: "A battery-free implant with on-board computation drives multisite optogenetic stimulation and records cardiac activity in freely moving rodents, with the array layout chosen by machine learning."
 ---

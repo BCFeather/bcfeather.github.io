@@ -1,7 +1,7 @@
 ---
 slug: "a-cavity-soaks-up-any-wavefront-that-enters-it"
 title: "A cavity soaks up any wavefront that enters it"
-date: "2022-08-31T16:00:00+08:00"
+date: "2022-08-31T16:03:00+08:00"
 categories: [science]
 description: "Time-reversing a degenerate laser cavity with a weak absorber inside gives near-perfect absorption for arbitrary and even fluctuating wavefronts, because every field images onto itself after a round trip."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "archaean-granites-came-from-wet-oxidizing-magmas-like-modern-arc-rocks"
 title: "Archaean granites came from wet oxidizing magmas like modern arc rocks"
-date: "2023-09-27T10:00:00+08:00"
+date: "2023-09-27T10:03:00+08:00"
 categories: [science]
 description: "Two zircon oxybarometers applied together showed that most Archaean granitoid magmas were at least an order of magnitude more oxidizing than the ambient mantle and carried six to ten per cent water, matching modern subduction zone magmas."
 ---

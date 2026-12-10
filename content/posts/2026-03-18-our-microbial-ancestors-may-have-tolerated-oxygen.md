@@ -1,7 +1,7 @@
 ---
 slug: "our-microbial-ancestors-may-have-tolerated-oxygen"
 title: "Our microbial ancestors may have tolerated oxygen"
-date: "2026-03-18T14:05:00+08:00"
+date: "2026-03-18T14:15:00+08:00"
 categories: [science]
 description: "Genomes of Asgard archaea show that these microbes can respire with oxygen, which implies that the ancestor shared with eukaryotic cells may have been oxygen-tolerant long before the atmosphere filled."
 ---

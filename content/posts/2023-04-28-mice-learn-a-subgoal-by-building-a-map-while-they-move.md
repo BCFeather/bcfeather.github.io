@@ -1,7 +1,7 @@
 ---
 slug: "mice-learn-a-subgoal-by-building-a-map-while-they-move"
 title: "Mice learn a subgoal by building a map while they move"
-date: "2023-04-28T09:00:00+08:00"
+date: "2023-04-28T09:10:00+08:00"
 categories: [science]
 description: "Disrupting a mouse's run towards the edge of an obstacle with closed loop neural stimulation prevented it from learning the subgoal, while stimulation that left the movement intact had no effect, which ties subgoal learning to action driven map building."
 ---

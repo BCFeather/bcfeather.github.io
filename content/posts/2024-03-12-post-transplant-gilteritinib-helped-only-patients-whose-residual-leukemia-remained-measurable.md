@@ -1,7 +1,7 @@
 ---
 slug: "post-transplant-gilteritinib-helped-only-patients-whose-residual-leukemia-remained-measurable"
 title: "Lactobacillus indole quiets intestinal inflammation and corrects the dysbiosis behind it"
-date: "2024-03-12T09:05:00+08:00"
+date: "2024-03-12T09:08:00+08:00"
 categories: [science]
 description: "Twenty-four months of gilteritinib after allogeneic transplant did not significantly improve relapse-free survival overall, and it did in the half of patients with measurable residual disease, the authors report in *Journal of Clinical Oncology*."
 ---

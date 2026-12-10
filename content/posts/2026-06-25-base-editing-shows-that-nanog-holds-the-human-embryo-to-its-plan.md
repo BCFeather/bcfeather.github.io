@@ -1,7 +1,7 @@
 ---
 slug: "base-editing-shows-that-nanog-holds-the-human-embryo-to-its-plan"
 title: "Base editing shows that NANOG holds the human embryo to its plan"
-date: "2026-06-25T19:05:00+08:00"
+date: "2026-06-25T19:08:00+08:00"
 categories: [science]
 description: "Adenine base editing knocks out NANOG in human embryos without the DNA damage that CRISPR cuts cause, and the cells abandon the epiblast for yolk sac and placental fates."
 ---

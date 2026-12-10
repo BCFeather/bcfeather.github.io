@@ -1,7 +1,7 @@
 ---
 slug: "the-american-economy-shrinks-0-6-per-cent"
 title: "American economy shrinks 0.6 per cent"
-date: "2022-08-25T09:20:00+08:00"
+date: "2022-08-25T09:37:00+08:00"
 categories: [economy]
 description: "The revision published on 25 August showed a second quarterly fall driven by inventories."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "icecube-sees-tera-electron-volt-neutrinos-coming-from-the-galaxy-ngc-1068"
 title: "IceCube sees tera-electron-volt neutrinos coming from the galaxy NGC 1068"
-date: "2022-11-04T19:00:00+08:00"
+date: "2022-11-04T19:03:00+08:00"
 categories: [science]
 description: "A search over 110 known gamma-ray sources finds a 4.2 sigma excess at NGC 1068, with a neutrino flux far above the gamma-ray limit for that source."
 ---

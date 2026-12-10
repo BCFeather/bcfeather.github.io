@@ -1,7 +1,7 @@
 ---
 slug: "american-panel-lowers-the-breast-screening-age-to-forty"
 title: "American panel lowers the breast screening age to forty"
-date: "2024-04-30T09:00:00+08:00"
+date: "2024-04-30T09:03:00+08:00"
 categories: [society]
 description: "The US Preventive Services Task Force now recommends biennial mammography from 40 to 74, a shift from 50 that reflects rising incidence in younger women and a mortality gap that falls hardest on Black women."
 ---

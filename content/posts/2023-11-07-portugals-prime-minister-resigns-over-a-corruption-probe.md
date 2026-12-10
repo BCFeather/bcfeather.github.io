@@ -1,7 +1,7 @@
 ---
 slug: "portugals-prime-minister-resigns-over-a-corruption-probe"
 title: "Portugal's prime minister resigns over a corruption probe"
-date: "2023-11-07T20:00:00+08:00"
+date: "2023-11-07T20:03:00+08:00"
 categories: [news]
 description: "Antonio Costa steps down after the prosecutors search his residence and arrest his chief of staff, and the president calls an election for March while the investigation continues."
 ---

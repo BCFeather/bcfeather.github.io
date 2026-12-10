@@ -1,7 +1,7 @@
 ---
 slug: "bank-of-japan-keeps-its-yield-curve-control-at-the-first-meeting-under-ueda"
 title: "Bank of Japan keeps its yield curve control at the first meeting under Ueda"
-date: "2023-04-28T09:20:00+08:00"
+date: "2023-04-28T09:23:00+08:00"
 categories: [economy]
 description: "The new governor kept the policy unchanged and dropped the reference to the pandemic, while the board raised the inflation forecast for the year."
 ---

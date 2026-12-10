@@ -1,7 +1,7 @@
 ---
 slug: "structured-x-ray-illumination-images-nanoscale-chemistry"
 title: "Structured X-ray illumination images nanoscale chemistry"
-date: "2023-11-30T17:00:00+08:00"
+date: "2023-11-30T17:03:00+08:00"
 categories: [science]
 description: "Structured illumination with synchrotron X-rays pushes chemical imaging below the resolution limit of the optics, resolving nanoscale composition at doses and throughputs that spectroscopy alone cannot deliver."
 ---

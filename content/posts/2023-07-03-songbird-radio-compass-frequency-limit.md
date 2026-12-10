@@ -1,7 +1,7 @@
 ---
 slug: "songbird-radio-compass-frequency-limit"
 title: "Radio noise stops disrupting a songbird compass above a narrow frequency band"
-date: "2023-07-03T18:05:00+08:00"
+date: "2023-07-03T18:08:00+08:00"
 categories: [science]
 description: "Eurasian blackcaps keep their magnetic orientation under radio noise at 140 to 150 and 235 to 245 megahertz, narrowing the frequency range that a radical-pair compass can occupy, a study in *PNAS* reports."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "chiplets-reach-a-consumer-package"
 title: "Chiplets reach a consumer package"
-date: "2026-01-12T10:05:00+08:00"
+date: "2026-01-12T10:08:00+08:00"
 categories: [technology]
 description: "A laptop processor launched this month is built from four dies on a silicon interposer rather than one monolithic chip, at a package cost that adds roughly 18 dollars to the bill of materials. The trade is yield against packaging."
 ---

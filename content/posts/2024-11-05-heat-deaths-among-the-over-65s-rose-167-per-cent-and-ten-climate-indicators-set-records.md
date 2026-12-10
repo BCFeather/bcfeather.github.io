@@ -1,7 +1,7 @@
 ---
 slug: "heat-deaths-among-the-over-65s-rose-167-per-cent-and-ten-climate-indicators-set-records"
 title: "Heat deaths among the over-65s rose 167 per cent and ten climate indicators set records"
-date: "2024-11-05T09:00:00+08:00"
+date: "2024-11-05T09:03:00+08:00"
 categories: [science]
 description: "The 2024 Lancet Countdown finds 2023 at 1.45 degrees above the pre-industrial baseline, ten of fifteen health indicators at record levels, and heat mortality in the over-65s up 167 per cent."
 ---

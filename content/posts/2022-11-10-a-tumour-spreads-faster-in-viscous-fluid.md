@@ -1,7 +1,7 @@
 ---
 slug: "a-tumour-spreads-faster-in-viscous-fluid"
 title: "A tumour spreads faster when the fluid around it turns viscous"
-date: "2022-11-10T19:00:00+08:00"
+date: "2022-11-10T19:03:00+08:00"
 categories: [science]
 description: "A paper in *Nature* reports that the viscosity of the fluid surrounding a tumour cell acts as a mechanical signal that encourages the steps by which cancers spread."
 ---

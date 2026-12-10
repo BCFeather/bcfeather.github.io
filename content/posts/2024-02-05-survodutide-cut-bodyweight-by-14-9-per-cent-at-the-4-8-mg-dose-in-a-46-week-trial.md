@@ -1,7 +1,7 @@
 ---
 slug: "survodutide-cut-bodyweight-by-14-9-per-cent-at-the-4-8-mg-dose-in-a-46-week-trial"
 title: "Survodutide cut bodyweight by 14.9 per cent at the 4.8 mg dose in a 46-week trial"
-date: "2024-02-05T11:05:00+08:00"
+date: "2024-02-05T11:08:00+08:00"
 categories: [science]
 description: "A phase 2 dose-finding trial of the glucagon and GLP-1 receptor dual agonist survodutide in 387 adults with obesity reported weight losses from 6.2 to 14.9 per cent across four doses against 2.8 per cent with placebo, with gastrointestinal events in three quarters of recipients, in *The Lancet*."
 ---

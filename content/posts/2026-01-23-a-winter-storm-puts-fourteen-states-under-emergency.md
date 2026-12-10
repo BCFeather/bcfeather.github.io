@@ -1,7 +1,7 @@
 ---
 slug: "a-winter-storm-puts-fourteen-states-under-emergency"
 title: "A winter storm puts 14 states under emergency"
-date: "2026-01-23T20:00:00+08:00"
+date: "2026-01-23T20:03:00+08:00"
 categories: [news]
 description: "A winter storm that crossed the country from the southern plains to the Atlantic put 14 states and Washington under a state of emergency in the last week of January and left millions without power."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "electric-dzyaloshinskii-moriya-coupling-twists-a-nematic-into-a-helix"
 title: "Electric Dzyaloshinskii-Moriya coupling twists a nematic into a helix"
-date: "2023-11-30T09:05:00+08:00"
+date: "2023-11-30T09:08:00+08:00"
 categories: [science]
 description: "Achiral molecules in a polar liquid crystal can form a heliconical phase whose pitch approaches the wavelength of visible light, driven by an electrical analogue of the interaction that twists magnetic spins."
 ---

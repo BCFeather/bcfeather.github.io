@@ -1,7 +1,7 @@
 ---
 slug: "a-fast-radio-burst-sits-two-parsecs-from-the-centre-of-a-globular-cluster"
 title: "A fast radio burst sits two parsecs from the centre of a globular cluster"
-date: "2022-02-25T16:02:00+08:00"
+date: "2022-02-25T16:05:00+08:00"
 categories: [science]
 description: "Localization of a repeating fast radio burst to a globular cluster in the galaxy M81 places the source among old stars, which complicates the young-magnetar explanations of the phenomenon."
 ---

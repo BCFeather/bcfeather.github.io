@@ -1,7 +1,7 @@
 ---
 slug: "ten-tokens-are-enough-to-steer-a-language-models-next-word"
 title: "Ten tokens are enough to steer a language model's next word"
-date: "2023-10-26T09:20:00+08:00"
+date: "2023-10-26T09:44:00+08:00"
 categories: [science]
 description: "Treated as a discrete stochastic dynamical system, a language model can be pushed to almost any next token by a prompt of at most ten tokens, and very short prompts can turn the least likely continuation into the most likely one."
 ---

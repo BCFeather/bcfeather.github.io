@@ -1,7 +1,7 @@
 ---
 slug: "american-retail-sales-rise-3-8-per-cent-in-january"
 title: "American retail sales rise 3.8 per cent in January"
-date: "2022-02-16T09:20:00+08:00"
+date: "2022-02-16T09:23:00+08:00"
 categories: [economy]
 description: "The report on 16 February showed a rebound after December's fall."
 ---

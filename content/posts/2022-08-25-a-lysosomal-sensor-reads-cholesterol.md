@@ -1,7 +1,7 @@
 ---
 slug: "a-lysosomal-sensor-reads-cholesterol"
 title: "A lysosomal sensor reads cholesterol"
-date: "2022-08-25T10:40:00+08:00"
+date: "2022-08-25T10:43:00+08:00"
 categories: [science]
 description: "LYCHOS, a lysosomal transmembrane protein, binds cholesterol through a permease-like region and sequesters the GATOR1 complex at high cholesterol, which permits the Rag-dependent recruitment of mTORC1 to lysosomes and couples lipid supply to anabolic growth."
 ---

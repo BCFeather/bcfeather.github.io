@@ -1,7 +1,7 @@
 ---
 slug: "an-exemption-list-arrives-without-a-reason"
 title: "Exemption list arrives without a reason"
-date: "2025-04-12T09:20:00+08:00"
+date: "2025-04-12T09:23:00+08:00"
 categories: [news]
 description: "A customs notice published late on 11 April removed smartphones, computers and semiconductors from the reciprocal tariffs, and the document offered no explanation for the change."
 ---

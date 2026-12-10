@@ -1,7 +1,7 @@
 ---
 slug: "a-carbon-nanobelt-carries-charge-better-than-the-ring-of-the-same-width"
 title: "A carbon nanobelt carries charge better than the ring of the same width"
-date: "2022-12-03T11:00:00+08:00"
+date: "2022-12-03T11:03:00+08:00"
 categories: [science]
 description: "Single-molecule junctions through a series of carbon nanobelts reach a conductance near a tenth of the quantum unit, almost ten times that of the cycloparaphenylene ring of the same width, and a calculation attributes the gain to a radial delocalization that the distortion enables."
 ---

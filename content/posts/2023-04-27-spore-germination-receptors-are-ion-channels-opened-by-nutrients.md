@@ -1,7 +1,7 @@
 ---
 slug: "spore-germination-receptors-are-ion-channels-opened-by-nutrients"
 title: "Spore germination receptors are ion channels opened by nutrients"
-date: "2023-04-27T09:00:00+08:00"
+date: "2023-04-27T09:03:00+08:00"
 categories: [science]
 description: "The conserved nutrient receptors in bacterial spore membranes assemble into oligomeric channels, and mutations that widened the pore triggered germination without nutrients while narrowing ones blocked ion release, showing that depolarization starts the exit from dormancy."
 ---

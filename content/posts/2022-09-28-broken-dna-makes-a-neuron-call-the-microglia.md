@@ -1,7 +1,7 @@
 ---
 slug: "broken-dna-makes-a-neuron-call-the-microglia"
 title: "Broken DNA makes a neuron call the microglia"
-date: "2022-09-28T13:00:00+08:00"
+date: "2022-09-28T13:03:00+08:00"
 categories: [science]
 description: "Neurons carrying double-strand breaks enter an NF kappa B-driven senescent state with an antiviral interferon signature, and that signal recruits activated microglia, which subsides when the factor is knocked down in the neurons."
 ---

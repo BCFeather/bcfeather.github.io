@@ -1,7 +1,7 @@
 ---
 slug: "human-somitoids-split-each-segment-into-a-front-and-a-back"
 title: "Human somitoids split each segment into a front and a back"
-date: "2022-12-18T11:00:00+08:00"
+date: "2022-12-18T11:03:00+08:00"
 categories: [science]
 description: "Three-dimensional cultures of human pluripotent stem cells form segmented structures with anteroposterior identity, and the authors show that the segmentation clock converts temporal rhythm into the spatial boundary between the two halves of a somite."
 ---

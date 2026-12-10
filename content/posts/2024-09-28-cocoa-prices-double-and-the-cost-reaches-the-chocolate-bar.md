@@ -1,7 +1,7 @@
 ---
 slug: "cocoa-prices-double-and-the-cost-reaches-the-chocolate-bar"
 title: "Cocoa prices double and the cost reaches the chocolate bar"
-date: "2024-09-28T09:20:00+08:00"
+date: "2024-09-28T09:23:00+08:00"
 categories: [economy]
 description: "Poor harvests in West Africa and a disease that has spread through the trees pushed the price of beans to a record, and the makers of bars are passing on part of it."
 ---

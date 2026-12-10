@@ -1,7 +1,7 @@
 ---
 slug: "human-influence-has-slowened-the-tropical-circulation"
 title: "Human influence has slowed the tropical circulation"
-date: "2023-04-20T09:20:00+08:00"
+date: "2023-04-20T09:23:00+08:00"
 categories: [science]
 description: "The Northern Hemisphere's tropical circulation has weakened over recent decades, and a detection analysis attributes the change to human influence rather than to natural variability."
 ---

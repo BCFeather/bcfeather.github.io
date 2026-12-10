@@ -1,7 +1,7 @@
 ---
 slug: "monkeypox-presented-with-a-rash-and-systemic-signs"
 title: "Monkeypox presented with a rash and systemic signs"
-date: "2022-07-21T10:05:00+08:00"
+date: "2022-07-21T10:08:00+08:00"
 categories: [science]
 description: "Among 528 polymerase-chain-reaction-confirmed infections at 43 sites in 16 countries, 95 per cent presented with a rash and 73 per cent with anogenital lesions, transmission was suspected to have occurred through sexual activity in 95 per cent, and no deaths were reported."
 ---

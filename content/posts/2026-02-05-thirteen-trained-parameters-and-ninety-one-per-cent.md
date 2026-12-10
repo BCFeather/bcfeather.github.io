@@ -1,7 +1,7 @@
 ---
 slug: "thirteen-trained-parameters-and-ninety-one-per-cent"
 title: "Thirteen trained parameters and ninety-one per cent"
-date: "2026-02-05T21:00:00+08:00"
+date: "2026-02-05T21:03:00+08:00"
 categories: [science]
 description: "A paper on arXiv trains Qwen2.5-8B to ninety-one per cent on GSM8K by updating thirteen parameters, and only with reinforcement learning."
 ---

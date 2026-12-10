@@ -1,7 +1,7 @@
 ---
 slug: "a-plant-transcription-factor-doubles-as-its-nitrate-sensor"
 title: "A plant transcription factor doubles as its nitrate sensor"
-date: "2022-09-22T09:00:00+08:00"
+date: "2022-09-22T09:03:00+08:00"
 categories: [science]
 description: "NIN-like protein 7 binds nitrate through its amino terminus, which releases a repression and lets the protein activate the genes of the primary nitrate response, and a split reporter shows the ion arriving in single cells."
 ---

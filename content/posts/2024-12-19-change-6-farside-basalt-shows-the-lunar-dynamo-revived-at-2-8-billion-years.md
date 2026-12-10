@@ -1,7 +1,7 @@
 ---
 slug: "change-6-farside-basalt-shows-the-lunar-dynamo-revived-at-2-8-billion-years"
 title: "Chang'e-6 farside basalt shows the lunar dynamo revived at 2.8 billion years"
-date: "2024-12-19T10:00:00+08:00"
+date: "2024-12-19T10:10:00+08:00"
 categories: [science]
 description: "Palaeointensities of 5 to 21 microtesla in farside basalts dated to 2.8 billion years ago fill the gap between 3 and 2 billion years and show the field rebounding after an earlier collapse."
 ---

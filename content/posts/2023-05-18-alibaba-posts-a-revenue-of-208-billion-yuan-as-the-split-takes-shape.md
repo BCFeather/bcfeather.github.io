@@ -1,7 +1,7 @@
 ---
 slug: "alibaba-posts-a-revenue-of-208-billion-yuan-as-the-split-takes-shape"
 title: "Alibaba posts a revenue of 208 billion yuan as the split takes shape"
-date: "2023-05-18T09:20:00+08:00"
+date: "2023-05-18T09:23:00+08:00"
 categories: [business]
 description: "The quarter to March grew by 2 per cent on the year, with the Chinese commerce flat and the cloud losing ground, and the company set out the six units it will separate."
 ---

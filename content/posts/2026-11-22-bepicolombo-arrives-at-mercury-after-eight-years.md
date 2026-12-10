@@ -1,7 +1,7 @@
 ---
 slug: "bepicolombo-arrives-at-mercury-after-eight-years"
 title: "BepiColombo arrives at Mercury after eight years"
-date: "2026-11-22T20:00:00+08:00"
+date: "2026-11-22T20:03:00+08:00"
 categories: [science]
 description: "The European and Japanese orbiters were captured by Mercury's gravity on 21 November and confirmed contact a day later, the third mission to orbit the planet and the first to carry two spacecraft to it."
 ---

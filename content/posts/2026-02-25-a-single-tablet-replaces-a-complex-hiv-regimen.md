@@ -1,7 +1,7 @@
 ---
 slug: "a-single-tablet-replaces-a-complex-hiv-regimen"
 title: "Single tablet replaces a complex HIV regimen"
-date: "2026-02-25T14:05:00+08:00"
+date: "2026-02-25T14:08:00+08:00"
 categories: [science]
 description: "In the ARTISTRY-1 trial, switching from a multi-tablet regimen to a single tablet of bictegravir and lenacapavir kept 0.8 per cent of participants from virological suppression at 48 weeks against 1.1 per cent on their old regimen."
 ---

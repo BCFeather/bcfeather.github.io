@@ -1,7 +1,7 @@
 ---
 slug: "the-ecb-cuts-to-two-point-two-five-and-names-the-trade-war"
 title: "ECB cuts to 2.25 per cent and names the trade war"
-date: "2025-04-17T14:05:00+08:00"
+date: "2025-04-17T14:08:00+08:00"
 categories: [economy]
 description: "The European Central Bank lowered its deposit rate by a quarter point to 2.25 per cent on 17 April, citing inflation close to target and a growth outlook damaged by trade tensions."
 ---

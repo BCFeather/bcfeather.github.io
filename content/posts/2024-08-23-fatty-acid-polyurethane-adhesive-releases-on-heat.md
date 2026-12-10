@@ -1,7 +1,7 @@
 ---
 slug: "fatty-acid-polyurethane-adhesive-releases-on-heat"
 title: "Fatty-acid polyurethane adhesive releases its bond when heated"
-date: "2024-08-23T09:05:00+08:00"
+date: "2024-08-23T09:08:00+08:00"
 categories: [science]
 description: "A polyurethane adhesive built from plant-derived fatty acids bonds strongly to metal and can be released by heating, work in *Science* reports."
 ---

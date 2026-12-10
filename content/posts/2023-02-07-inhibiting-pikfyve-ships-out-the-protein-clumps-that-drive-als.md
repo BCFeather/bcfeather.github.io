@@ -1,7 +1,7 @@
 ---
 slug: "inhibiting-pikfyve-ships-out-the-protein-clumps-that-drive-als"
 title: "Inhibiting PIKFYVE ships out the protein clumps that drive ALS"
-date: "2023-02-07T09:00:00+08:00"
+date: "2023-02-07T09:03:00+08:00"
 categories: [science]
 description: "Pharmacological inhibition of the kinase PIKFYVE activated an unconventional clearance route that moves aggregation prone proteins out of the cell by exocytosis, and the treatment eased pathology and extended survival in models carrying C9ORF72, TARDBP, FUS and sporadic ALS."
 ---

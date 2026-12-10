@@ -1,7 +1,7 @@
 ---
 slug: "a-radar-lock-over-okinawa-raises-the-temperature-with-china"
 title: "A radar lock over Okinawa raises the temperature with China"
-date: "2025-12-06T22:00:00+08:00"
+date: "2025-12-06T22:03:00+08:00"
 categories: [news]
 description: "Chinese fighters illuminated Japanese aircraft twice in one afternoon, and the incident came three weeks after the new prime minister said a Taiwan contingency could threaten Japan's survival."
 ---

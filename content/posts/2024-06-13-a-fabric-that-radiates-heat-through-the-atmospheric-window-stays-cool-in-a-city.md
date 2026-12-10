@@ -1,7 +1,7 @@
 ---
 slug: "a-fabric-that-radiates-heat-through-the-atmospheric-window-stays-cool-in-a-city"
 title: "A fabric that radiates heat through the atmospheric window stays cool in a city"
-date: "2024-06-13T09:00:00+08:00"
+date: "2024-06-13T09:03:00+08:00"
 categories: [technology]
 description: "A hierarchically structured textile with emissivity concentrated in the atmospheric transmission window reflected 97 per cent of sunlight and ran 2.3 degrees cooler than a broadband emitter in a simulated urban setting."
 ---

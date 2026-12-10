@@ -1,7 +1,7 @@
 ---
 slug: "a-gunman-opens-fire-in-a-social-centre-in-stade"
 title: "A gunman opens fire in a social centre in Stade"
-date: "2026-06-29T22:00:00+08:00"
+date: "2026-06-29T22:03:00+08:00"
 categories: [news]
 description: "Six people were killed and several wounded when a gunman opened fire at a social work centre in the Lower Saxon town of Stade on 29 June, and the police detained a suspect they described as known to the staff."
 ---

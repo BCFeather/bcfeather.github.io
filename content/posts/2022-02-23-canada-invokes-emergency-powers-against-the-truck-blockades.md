@@ -1,7 +1,7 @@
 ---
 slug: "canada-invokes-emergency-powers-against-the-truck-blockades"
 title: "Canada invokes emergency powers against the truck blockades"
-date: "2022-02-23T21:05:00+08:00"
+date: "2022-02-23T21:08:00+08:00"
 categories: [news]
 description: "The Emergencies Act was used for the first time to clear occupied streets in Ottawa and a bridge in Windsor, and the government argued that provincial police had lost control of both."
 ---

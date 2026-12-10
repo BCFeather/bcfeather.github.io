@@ -1,7 +1,7 @@
 ---
 slug: "eurozone-inflation-reaches-5-1-per-cent"
 title: "Eurozone inflation reaches 5.1 per cent"
-date: "2022-01-31T09:20:00+08:00"
+date: "2022-01-31T09:23:00+08:00"
 categories: [economy]
 description: "The flash figures on 31 January showed a record for the currency."
 ---

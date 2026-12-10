@@ -1,7 +1,7 @@
 ---
 slug: "a-three-headed-antibody-calls-cd4-cells-into-a-breast-tumour"
 title: "A three-headed antibody calls CD4 cells into a breast tumour"
-date: "2022-02-23T16:05:00+08:00"
+date: "2022-02-23T16:08:00+08:00"
 categories: [science]
 description: "A trispecific antibody that binds HER2, CD3 and CD28 drives breast cancer regression in humanized mice through CD4 T cells, which suppress tumour cell proliferation rather than killing directly."
 ---

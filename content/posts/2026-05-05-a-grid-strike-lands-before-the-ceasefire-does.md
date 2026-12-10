@@ -1,7 +1,7 @@
 ---
 slug: "a-grid-strike-lands-before-the-ceasefire-does"
 title: "A grid strike lands before the ceasefire does"
-date: "2026-05-05T22:00:00+08:00"
+date: "2026-05-05T22:10:00+08:00"
 categories: [news]
 description: "Russia hit the Ukrainian power system with drones and missiles in the first week of May, hours before the truce that the Americans had proposed was due to be discussed, and the repair crews began work under an alert."
 ---

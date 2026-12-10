@@ -1,7 +1,7 @@
 ---
 slug: "etching-and-refilling-makes-a-spinodoid-alloy-near-its-theoretical-strength"
 title: "Etching and refilling makes a spinodoid alloy near its theoretical strength"
-date: "2022-12-05T11:00:00+08:00"
+date: "2022-12-05T11:10:00+08:00"
 categories: [science]
 description: "Selective etching of one phase of a copper-gold alloy followed by electrochemical refilling leaves two interwoven nanophases with a semicoherent interface, and the composite reaches a strength close to the theoretical value for its composition."
 ---

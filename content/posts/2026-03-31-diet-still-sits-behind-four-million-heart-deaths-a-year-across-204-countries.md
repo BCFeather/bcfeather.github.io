@@ -1,7 +1,7 @@
 ---
 slug: "diet-still-sits-behind-four-million-heart-deaths-a-year-across-204-countries"
 title: "Suboptimal diet still sits behind 4.06 million heart deaths a year across 204 countries"
-date: "2026-03-31T10:00:00+08:00"
+date: "2026-03-31T10:03:00+08:00"
 categories: [science]
 description: "Suboptimal diet still sits behind 4.06 million heart deaths a year across 204 countries"
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "china-cuts-its-five-year-mortgage-rate-to-4-45-per-cent"
 title: "China cuts its five-year mortgage rate to 4.45 per cent"
-date: "2022-05-20T09:20:00+08:00"
+date: "2022-05-20T09:23:00+08:00"
 categories: [economy]
 description: "The cut announced on 20 May was the largest since the benchmark began in 2019."
 ---

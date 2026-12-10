@@ -1,7 +1,7 @@
 ---
 slug: "junctions-of-three-dislocations-carry-slip-in-bcc-metals"
 title: "Junctions of three dislocations carry slip in body-centred cubic metals"
-date: "2022-09-28T11:00:00+08:00"
+date: "2022-09-28T11:10:00+08:00"
 categories: [science]
 description: "In situ straining of tungsten inside an electron microscope shows that junctions between three dislocations glide orders of magnitude faster than single lines, which explains why these metals slip on planes where the resolved stress is not the highest."
 ---

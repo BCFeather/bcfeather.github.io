@@ -1,7 +1,7 @@
 ---
 slug: "chinese-factories-slip-back-as-the-orders-weaken"
 title: "Chinese factories slip back as the orders weaken"
-date: "2023-10-31T09:20:00+08:00"
+date: "2023-10-31T09:23:00+08:00"
 categories: [economy]
 description: "The official manufacturing index fell below the line in October after a month above it, and the new export orders were the weakest component."
 ---

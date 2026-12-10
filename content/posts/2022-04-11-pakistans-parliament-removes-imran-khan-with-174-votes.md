@@ -1,7 +1,7 @@
 ---
 slug: "pakistans-parliament-removes-imran-khan-with-174-votes"
 title: "Pakistan's parliament removes Imran Khan with 174 votes"
-date: "2022-04-11T09:05:00+08:00"
+date: "2022-04-11T09:08:00+08:00"
 categories: [news]
 description: "The National Assembly passed a no-confidence motion just after midnight, two votes above the threshold, after the Supreme Court reversed the dissolution of the house and the speaker gave up his chair."
 ---

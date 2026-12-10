@@ -1,7 +1,7 @@
 ---
 slug: "the-taliban-closes-the-universities-to-women"
 title: "The Taliban closes the universities to women, and the last door shuts"
-date: "2022-12-20T23:00:00+08:00"
+date: "2022-12-20T23:03:00+08:00"
 categories: [news]
 description: "The Taliban ministry of higher education suspends university education for women, closing the last partially open door."
 ---

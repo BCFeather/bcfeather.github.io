@@ -1,7 +1,7 @@
 ---
 slug: "a-man-with-no-party-wins-the-first-round-and-the-court-will-end-the-story"
 title: "A man with no party wins the first round and the court will end the story"
-date: "2024-11-24T22:00:00+08:00"
+date: "2024-11-24T22:03:00+08:00"
 categories: [news]
 description: "Calin Georgescu, who campaigned almost entirely on the short videos, takes the largest share and sends the country into a fortnight that ends with the annulment of the vote."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-cetp-inhibitor-lowers-ldl-by-thirty-per-cent"
 title: "CETP inhibitor lowers LDL by thirty per cent"
-date: "2025-03-07T14:05:00+08:00"
+date: "2025-03-07T14:08:00+08:00"
 categories: [science]
 description: "Obicetrapib cuts LDL cholesterol by 29.9 per cent at 84 days in patients already on maximal lipid-lowering therapy, reviving a drug class that had failed three times, according to the trial in *The New England Journal of Medicine*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-smartphone-found-more-atrial-fibrillation"
 title: "A smartphone found more atrial fibrillation"
-date: "2022-08-28T10:05:00+08:00"
+date: "2022-08-28T10:08:00+08:00"
 categories: [science]
 description: "In a siteless trial of 5,551 older adults, screening for an irregular pulse with an app on their own phones, followed by 14-day ECG recording of abnormal findings, more than doubled the detection of atrial fibrillation that was treated with anticoagulation."
 ---

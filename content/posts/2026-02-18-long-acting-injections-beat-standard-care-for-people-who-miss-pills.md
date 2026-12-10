@@ -1,7 +1,7 @@
 ---
 slug: "long-acting-injections-beat-standard-care-for-people-who-miss-pills"
 title: "Long-acting injections beat standard care for people who miss pills"
-date: "2026-02-18T14:05:00+08:00"
+date: "2026-02-18T14:08:00+08:00"
 categories: [science]
 description: "In 306 people with HIV and barriers to adherence, cabotegravir plus rilpivirine cut regimen failure at 48 weeks to 22.8 per cent from 41.2 per cent, and the trial stopped early for superiority."
 ---

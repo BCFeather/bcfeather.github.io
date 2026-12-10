@@ -1,7 +1,7 @@
 ---
 slug: "american-factories-grow-for-a-24th-month"
 title: "American factories grow for a 24th month"
-date: "2022-06-01T09:20:00+08:00"
+date: "2022-06-01T09:23:00+08:00"
 categories: [economy]
 description: "The survey published on 1 June showed the index at 56.1 as order books and hiring held up."
 ---

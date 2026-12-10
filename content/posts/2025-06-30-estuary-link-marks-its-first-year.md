@@ -1,7 +1,7 @@
 ---
 slug: "estuary-link-marks-its-first-year"
 title: "Estuary link marks its first year"
-date: "2025-06-30T09:20:00+08:00"
+date: "2025-06-30T09:30:00+08:00"
 categories: [news]
 description: "The bridge and tunnel across the Pearl River estuary opened a year ago, and the traffic has been higher than the forecast, which is both a success and a problem."
 ---

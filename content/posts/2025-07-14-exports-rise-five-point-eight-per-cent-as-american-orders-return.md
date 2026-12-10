@@ -1,7 +1,7 @@
 ---
 slug: "exports-rise-five-point-eight-per-cent-as-american-orders-return"
 title: "Exports rise 5.8 per cent as American orders return"
-date: "2025-07-14T09:20:00+08:00"
+date: "2025-07-14T09:23:00+08:00"
 categories: [economy]
 description: "Chinese exports rose 5.8 per cent in the year to June, faster than May, as shipments to the United States fell less sharply and the half-year surplus reached 586 billion dollars."
 ---

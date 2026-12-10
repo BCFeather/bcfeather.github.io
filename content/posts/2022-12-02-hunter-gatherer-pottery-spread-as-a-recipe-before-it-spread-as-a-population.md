@@ -1,7 +1,7 @@
 ---
 slug: "hunter-gatherer-pottery-spread-as-a-recipe-before-it-spread-as-a-population"
 title: "Hunter-gatherer pottery spread as a recipe before it spread as a population"
-date: "2022-12-02T12:00:00+08:00"
+date: "2022-12-02T12:03:00+08:00"
 categories: [science]
 description: "Radiocarbon dates place European hunter-gatherer pottery earlier than expected and a speed that a migration cannot explain, while organic residues link vessel form to regional cuisine, which points to cultural transmission through kinship."
 ---

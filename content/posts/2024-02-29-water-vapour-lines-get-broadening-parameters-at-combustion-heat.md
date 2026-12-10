@@ -1,7 +1,7 @@
 ---
 slug: "water-vapour-lines-get-broadening-parameters-at-combustion-heat"
 title: "Water vapour lines get broadening parameters at combustion heat"
-date: "2024-02-29T15:05:00+08:00"
+date: "2024-02-29T15:08:00+08:00"
 categories: [science]
 description: "Dual-comb spectra of water vapour in air between 300 and 1,300 kelvins supply air-broadened widths and pressure shifts for 3,366 transitions, cutting the residual error by a factor of 4.2."
 ---

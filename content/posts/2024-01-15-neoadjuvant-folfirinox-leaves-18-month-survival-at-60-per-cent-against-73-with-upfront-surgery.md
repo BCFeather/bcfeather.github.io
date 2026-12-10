@@ -1,7 +1,7 @@
 ---
 slug: "neoadjuvant-folfirinox-leaves-18-month-survival-at-60-per-cent-against-73-with-upfront-surgery"
 title: "Neoadjuvant FOLFIRINOX leaves 18-month survival at 60 per cent against 73 per cent with upfront surgery"
-date: "2024-01-15T10:05:00+08:00"
+date: "2024-01-15T10:08:00+08:00"
 categories: [science]
 description: "The NORPACT-1 phase 2 trial randomized 140 patients with resectable pancreatic head cancer to four neoadjuvant cycles of FOLFIRINOX or immediate surgery and found 18-month survival of 60 per cent against 73 per cent, in *The Lancet*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "europe-agrees-a-gas-price-cap-of-180-euros"
 title: "Europe agrees a gas price cap of 180 euros and a trigger nobody expects"
-date: "2022-12-19T21:00:00+08:00"
+date: "2022-12-19T21:03:00+08:00"
 categories: [economy]
 description: "European Union energy ministers agree a gas price cap of 180 euros per megawatt hour, with a trigger that few expect to be hit."
 ---

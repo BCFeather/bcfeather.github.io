@@ -1,7 +1,7 @@
 ---
 slug: "chiral-dysprosium-triangles-hold-a-homochiral-toroidal-spin-state-below-4-5-kelvin"
 title: "Chiral dysprosium triangles hold a homochiral toroidal spin state below 4.5 kelvin"
-date: "2026-02-23T11:05:00+08:00"
+date: "2026-02-23T11:08:00+08:00"
 categories: [science]
 description: "Enantiopure chiral dysprosium triangles convert structural chirality into spin homochirality, with a toroidal ground state and magneto-chiral dichroism below 4.5 kelvin, *Nature Chemistry* reports."
 ---

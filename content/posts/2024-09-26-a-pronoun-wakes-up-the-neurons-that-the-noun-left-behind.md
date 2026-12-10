@@ -1,7 +1,7 @@
 ---
 slug: "a-pronoun-wakes-up-the-neurons-that-the-noun-left-behind"
 title: "A pronoun wakes up the neurons that the noun left behind"
-date: "2024-09-26T13:00:00+08:00"
+date: "2024-09-26T13:03:00+08:00"
 categories: [science]
 description: "Neurons in the human hippocampus that responded to a specific noun were reactivated when a pronoun referred to it, which supports the idea that comprehension reuses the representation of the referent."
 ---

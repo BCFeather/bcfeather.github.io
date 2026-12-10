@@ -1,7 +1,7 @@
 ---
 slug: "a-facade-that-heats-and-cools-a-room-with-light"
 title: "A facade that heats and cools a room with light"
-date: "2023-02-09T09:20:00+08:00"
+date: "2023-02-09T09:23:00+08:00"
 categories: [science]
 description: "A multilayered optofluidic facade reconfigures its optical properties with pumped fluid, letting a building control heat and light without mechanical shading."
 ---

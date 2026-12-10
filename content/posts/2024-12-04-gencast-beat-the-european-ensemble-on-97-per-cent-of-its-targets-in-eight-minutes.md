@@ -1,7 +1,7 @@
 ---
 slug: "gencast-beat-the-european-ensemble-on-97-per-cent-of-its-targets-in-eight-minutes"
 title: "GenCast beat the European ensemble on 97 per cent of its targets in eight minutes"
-date: "2024-12-04T09:00:00+08:00"
+date: "2024-12-04T09:03:00+08:00"
 categories: [technology]
 description: "A diffusion model trained on reanalysis data produces 15-day global ensembles at 0.25 degrees in eight minutes and outperforms the ECMWF ensemble on 97.2 per cent of 1,320 targets."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-speech-implant-turned-attempted-speech-into-text-at-sixty-two-words-a-minute"
 title: "A speech implant turned attempted speech into text at sixty-two words a minute"
-date: "2023-08-23T17:00:00+08:00"
+date: "2023-08-23T17:03:00+08:00"
 categories: [science]
 description: "Intracortical recordings decoded attempted speech in a man with ALS at 62 words per minute and a 23.8 per cent word error rate across a 125,000-word vocabulary, *Nature* reports."
 ---

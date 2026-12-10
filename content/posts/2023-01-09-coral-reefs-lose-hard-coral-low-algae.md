@@ -1,7 +1,7 @@
 ---
 slug: "coral-reefs-lose-hard-coral-low-algae"
 title: "Global coral reefs lose hard coral while low algae take over the seabed"
-date: "2023-01-09T10:05:00+08:00"
+date: "2023-01-09T10:08:00+08:00"
 categories: [science]
 description: "A global dataset of 24,468 reef observations from 1997 to 2018 shows hard coral cover falling from 36 to 19 per cent, with low-lying algal turfs and crusts replacing it, in *Nature Ecology & Evolution*."
 ---

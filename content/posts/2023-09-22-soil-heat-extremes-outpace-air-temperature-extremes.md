@@ -1,7 +1,7 @@
 ---
 slug: "soil-heat-extremes-outpace-air-temperature-extremes"
 title: "Soil heat extremes are intensifying faster than air temperature extremes"
-date: "2023-09-22T14:05:00+08:00"
+date: "2023-09-22T14:08:00+08:00"
 categories: [science]
 description: "Across Central Europe, soil hot extremes have grown in intensity by 0.7 degrees Celsius per decade faster than air extremes, driven by a drying feedback, the authors report in *Nature Climate Change*."
 ---

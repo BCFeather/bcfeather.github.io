@@ -1,7 +1,7 @@
 ---
 slug: "an-alginate-basement-membrane-shows-which-forces-make-a-mammary-cell-invade"
 title: "An alginate basement membrane shows which forces make a mammary cell invade"
-date: "2025-09-28T15:00:00+08:00"
+date: "2025-09-28T15:03:00+08:00"
 categories: [science]
 description: "Engineered basement membranes of peptide-conjugated alginate let stiffness and stress relaxation be tuned independently, and invasion required both a stiffer matrix and slower relaxation."
 ---

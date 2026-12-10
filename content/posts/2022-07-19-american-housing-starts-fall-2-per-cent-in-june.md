@@ -1,7 +1,7 @@
 ---
 slug: "american-housing-starts-fall-2-per-cent-in-june"
 title: "American housing starts fall 2 per cent in June"
-date: "2022-07-19T09:20:00+08:00"
+date: "2022-07-19T09:23:00+08:00"
 categories: [economy]
 description: "The report published on 19 July showed builders pulling back as rates rose above 5.5 per cent."
 ---

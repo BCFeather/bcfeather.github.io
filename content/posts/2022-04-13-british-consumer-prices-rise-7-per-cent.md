@@ -1,7 +1,7 @@
 ---
 slug: "british-consumer-prices-rise-7-per-cent"
 title: "British consumer prices rise 7 per cent"
-date: "2022-04-13T09:20:00+08:00"
+date: "2022-04-13T09:23:00+08:00"
 categories: [economy]
 description: "The figures on 13 April showed the fastest inflation since 1992."
 ---

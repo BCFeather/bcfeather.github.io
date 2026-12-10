@@ -1,7 +1,7 @@
 ---
 slug: "a-hole-contact-that-stays-uniform-across-a-flexible-tandem"
 title: "A hole contact that stays uniform across a flexible tandem"
-date: "2025-10-31T16:05:00+08:00"
+date: "2025-10-31T16:08:00+08:00"
 categories: [science]
 description: "Suppressing molecular aggregation in the carbazole hole-selective layer homogenized the contact on centimetre-scale flexible perovskite/CIGS tandems, improving both efficiency and bending durability."
 ---

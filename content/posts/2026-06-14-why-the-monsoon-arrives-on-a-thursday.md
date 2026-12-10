@@ -1,7 +1,7 @@
 ---
 slug: "why-the-monsoon-arrives-on-a-thursday"
 title: "Why the monsoon arrives on a Thursday"
-date: "2026-06-14T09:05:00+08:00"
+date: "2026-06-14T09:08:00+08:00"
 categories: [science]
 description: "Forecasters can now call the onset of the South Asian monsoon a week or two ahead, and the skill comes less from better models than from understanding the trigger: a shift in the tropical circulation that a handful of observations can detect."
 ---

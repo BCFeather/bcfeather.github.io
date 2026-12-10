@@ -1,7 +1,7 @@
 ---
 slug: "the-biodiversity-summit-opens-in-cali-with-the-targets-still-on-paper"
 title: "The biodiversity summit opens in Cali with the targets still on paper"
-date: "2024-10-21T21:00:00+08:00"
+date: "2024-10-21T21:03:00+08:00"
 categories: [science]
 description: "The parties meet in Colombia to write the rules for the pledge to protect a third of the land and the sea, and the money and the monitoring are the two arguments of the fortnight."
 ---

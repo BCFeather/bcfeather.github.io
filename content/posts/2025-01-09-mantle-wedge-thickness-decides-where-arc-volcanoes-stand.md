@@ -1,7 +1,7 @@
 ---
 slug: "mantle-wedge-thickness-decides-where-arc-volcanoes-stand"
 title: "Mantle wedge thickness decides where arc volcanoes stand"
-date: "2025-01-09T11:05:00+08:00"
+date: "2025-01-09T11:08:00+08:00"
 categories: [science]
 description: "Water released from a subducting slab travels through the mantle wedge along channels that set the distance between the trench and the volcanic front, seismic imaging suggests."
 ---

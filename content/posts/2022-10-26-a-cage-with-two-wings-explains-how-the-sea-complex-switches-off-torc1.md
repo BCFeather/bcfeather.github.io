@@ -1,7 +1,7 @@
 ---
 slug: "a-cage-with-two-wings-explains-how-the-sea-complex-switches-off-torc1"
 title: "A cage with two wings explains how the SEA complex switches off TORC1"
-date: "2022-10-26T12:00:00+08:00"
+date: "2022-10-26T12:03:00+08:00"
 categories: [science]
 description: "The cryo-electron microscopy structure of the eight-subunit yeast SEA complex shows a COPII-like cage carrying two flexible catalytic wings, and the arrangement accounts for its GTPase-activating activity towards Gtr1."
 ---

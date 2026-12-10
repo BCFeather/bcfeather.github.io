@@ -1,7 +1,7 @@
 ---
 slug: "a-million-cells-per-donor-map-how-the-prefrontal-cortex-ages"
 title: "Million-cell maps show how the prefrontal cortex ages"
-date: "2026-09-24T14:05:00+08:00"
+date: "2026-09-24T14:08:00+08:00"
 categories: [science]
 description: "The PsychAD programme published atlases built from 6.3 million gene expression profiles across 1,494 donors, showing stability to about 24 years, decline afterwards and broad reprogramming after 65."
 ---

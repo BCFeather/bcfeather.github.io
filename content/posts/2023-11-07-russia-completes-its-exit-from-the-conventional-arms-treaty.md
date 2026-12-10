@@ -1,7 +1,7 @@
 ---
 slug: "russia-completes-its-exit-from-the-conventional-arms-treaty"
 title: "Russia completes its exit from the conventional arms treaty"
-date: "2023-11-07T22:00:00+08:00"
+date: "2023-11-07T22:03:00+08:00"
 categories: [news]
 description: "The foreign ministry announces the end of the participation in the treaty that limited the tanks and the troops in Europe, and the alliance suspends its own obligations in response."
 ---

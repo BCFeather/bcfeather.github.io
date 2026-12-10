@@ -1,7 +1,7 @@
 ---
 slug: "mars-dust-storms-throw-electrical-discharges-that-perseverance-heard"
 title: "Mars dust storms throw electrical discharges that Perseverance heard"
-date: "2025-11-26T13:00:00+08:00"
+date: "2025-11-26T13:03:00+08:00"
 categories: [science]
 description: "The microphone on Perseverance recorded fifty-five triboelectric discharges over two Martian years, mostly during dust devils and storm fronts, showing that Martian electric fields reach the breakdown threshold of the near-surface atmosphere."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "bennu-carried-water-salts-and-the-letters-of-life"
 title: "Bennu carried water, salts and the letters of life"
-date: "2025-01-30T14:05:00+08:00"
+date: "2025-01-30T14:15:00+08:00"
 categories: [science]
 description: "Samples returned from the asteroid Bennu contain amino acids, all five nucleobases used by DNA and RNA, and salts formed in ancient brines, according to two papers published on 30 January in *Nature* and *Nature Astronomy*."
 ---

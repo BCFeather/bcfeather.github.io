@@ -1,7 +1,7 @@
 ---
 slug: "bulgaria-joins-the-euro-as-the-twenty-first-member"
 title: "Bulgaria joins the euro as the twenty-first member"
-date: "2026-01-01T22:00:00+08:00"
+date: "2026-01-01T22:17:00+08:00"
 categories: [news]
 description: "Bulgaria adopted the euro on 1 January and became the twenty-first member of the currency union, after a convergence programme that the Commission had judged complete in the summer."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "twenty-five-per-cent-tariffs-land-on-canadian-and-mexican-goods"
 title: "Twenty-five per cent tariffs land on Canadian and Mexican goods"
-date: "2025-03-11T15:07:00+08:00"
+date: "2025-03-11T15:10:00+08:00"
 categories: [economy]
 description: "Washington imposed tariffs on its two neighbours on 4 March, and the exemption that had covered energy and potash expired with the order."
 ---

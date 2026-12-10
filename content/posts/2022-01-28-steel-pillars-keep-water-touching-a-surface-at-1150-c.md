@@ -1,7 +1,7 @@
 ---
 slug: "steel-pillars-keep-water-touching-a-surface-at-1150-c"
 title: "Steel pillars keep water touching a surface at 1,150 °C"
-date: "2022-01-28T10:05:00+08:00"
+date: "2022-01-28T10:08:00+08:00"
 categories: [science]
 description: "An armour of steel pillars, a wicking membrane and venting channels held the Leidenfrost point at 1,150 °C while preserving heat transfer."
 ---

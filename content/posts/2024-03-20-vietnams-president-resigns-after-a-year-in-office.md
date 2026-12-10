@@ -1,7 +1,7 @@
 ---
 slug: "vietnams-president-resigns-after-a-year-in-office"
 title: "Vietnam's president resigns after a year in office"
-date: "2024-03-20T20:00:00+08:00"
+date: "2024-03-20T20:03:00+08:00"
 categories: [news]
 description: "Vo Van Thuong resigned the presidency of Vietnam on 20 March after a year in the post, and the party accepted the resignation in the middle of the anti-corruption campaign that has removed the senior officials."
 ---

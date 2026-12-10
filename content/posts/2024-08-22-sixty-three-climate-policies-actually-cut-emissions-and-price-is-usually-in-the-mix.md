@@ -1,7 +1,7 @@
 ---
 slug: "sixty-three-climate-policies-actually-cut-emissions-and-price-is-usually-in-the-mix"
 title: "Sixty-three climate policies actually cut emissions, and price is usually in the mix"
-date: "2024-08-22T09:00:00+08:00"
+date: "2024-08-22T09:03:00+08:00"
 categories: [economy]
 description: "A machine-learning extension of difference-in-differences screened 1,500 policies in 41 countries and found 63 that cut emissions by 0.6 to 1.8 billion tonnes."
 ---

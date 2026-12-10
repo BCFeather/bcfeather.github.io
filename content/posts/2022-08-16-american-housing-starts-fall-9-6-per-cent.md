@@ -1,7 +1,7 @@
 ---
 slug: "american-housing-starts-fall-9-6-per-cent"
 title: "American housing starts fall 9.6 per cent"
-date: "2022-08-16T09:20:00+08:00"
+date: "2022-08-16T09:23:00+08:00"
 categories: [economy]
 description: "The report published on 16 August showed builders cutting back as mortgage rates reached 5.5 per cent."
 ---

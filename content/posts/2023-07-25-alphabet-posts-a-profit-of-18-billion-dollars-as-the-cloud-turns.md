@@ -1,7 +1,7 @@
 ---
 slug: "alphabet-posts-a-profit-of-18-billion-dollars-as-the-cloud-turns"
 title: "Alphabet posts a profit of 18 billion dollars as the cloud turns"
-date: "2023-07-25T09:20:00+08:00"
+date: "2023-07-25T09:23:00+08:00"
 categories: [business]
 description: "The quarter to June grew by 7 per cent, with the advertising steady and the cloud unit back in profit for the first time in two years."
 ---

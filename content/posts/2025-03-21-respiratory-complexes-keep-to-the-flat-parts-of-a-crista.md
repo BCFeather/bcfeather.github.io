@@ -1,7 +1,7 @@
 ---
 slug: "respiratory-complexes-keep-to-the-flat-parts-of-a-crista"
 title: "Respiratory complexes keep to the flat parts of a crista"
-date: "2025-03-21T14:05:00+08:00"
+date: "2025-03-21T14:08:00+08:00"
 categories: [science]
 description: "A study in *Science* used cryo-electron tomography to resolve the respiratory complexes as they sit inside a living algal cell, and found that the assemblies are confined to flat membrane regions while the ATP synthase rows occupy the curved tips."
 ---

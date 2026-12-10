@@ -1,7 +1,7 @@
 ---
 slug: "a-denser-sulfide-ceramic-plates-lithium-at-nine-milliamps"
 title: "Denser sulfide ceramic plates lithium at nine milliamps"
-date: "2025-09-04T10:00:00+08:00"
+date: "2025-09-04T10:03:00+08:00"
 categories: [technology]
 description: "Sintering a chloride argyrodite to 99 per cent density raises the current at which lithium plates without dendrites, and the microstructure explains why."
 ---

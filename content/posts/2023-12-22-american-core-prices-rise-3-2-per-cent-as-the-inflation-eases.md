@@ -1,7 +1,7 @@
 ---
 slug: "american-core-prices-rise-3-2-per-cent-as-the-inflation-eases"
 title: "American core prices rise 3.2 per cent as the inflation eases"
-date: "2023-12-22T09:20:00+08:00"
+date: "2023-12-22T09:23:00+08:00"
 categories: [economy]
 description: "The November measure preferred by the Fed was below the forecast on the year and flat on the month, which left the traders more confident of the spring cuts."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "microsoft-joins-the-four-trillion-club-on-a-cloud-quarter"
 title: "Microsoft joins the four trillion club on a cloud quarter"
-date: "2025-07-31T09:20:00+08:00"
+date: "2025-07-31T09:37:00+08:00"
 categories: [business]
 description: "Microsoft became the second company worth four trillion dollars on 31 July after reporting cloud revenue that grew faster than its own guidance, three weeks after NVIDIA crossed the same line."
 ---

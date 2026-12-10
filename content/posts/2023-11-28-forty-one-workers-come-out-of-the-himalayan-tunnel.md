@@ -1,7 +1,7 @@
 ---
 slug: "forty-one-workers-come-out-of-the-himalayan-tunnel"
 title: "Forty-one workers come out of the Himalayan tunnel"
-date: "2023-11-28T20:00:00+08:00"
+date: "2023-11-28T20:03:00+08:00"
 categories: [news]
 description: "The men who have been trapped behind the debris since 12 November are carried out on stretchers through a pipe that the miners dug by hand, and the country watches the last hour of the rescue."
 ---

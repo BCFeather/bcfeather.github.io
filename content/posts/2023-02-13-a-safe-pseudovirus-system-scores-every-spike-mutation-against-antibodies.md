@@ -1,7 +1,7 @@
 ---
 slug: "a-safe-pseudovirus-system-scores-every-spike-mutation-against-antibodies"
 title: "A safe pseudovirus system scores every spike mutation against antibodies"
-date: "2023-02-13T09:00:00+08:00"
+date: "2023-02-13T09:03:00+08:00"
 categories: [science]
 description: "Non replicative pseudotyped lentiviruses carrying Omicron BA.1 and Delta spike libraries of about 7,000 amino acid mutations in up to 135,000 combinations mapped which changes let the virus escape neutralizing antibodies across the receptor binding domain, the N terminal domain and S2."
 ---

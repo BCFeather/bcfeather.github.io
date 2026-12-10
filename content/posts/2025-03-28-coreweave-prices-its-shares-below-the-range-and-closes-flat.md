@@ -1,7 +1,7 @@
 ---
 slug: "coreweave-prices-its-shares-below-the-range-and-closes-flat"
 title: "CoreWeave prices its shares below the range and closes flat"
-date: "2025-03-28T14:05:00+08:00"
+date: "2025-03-28T14:08:00+08:00"
 categories: [business]
 description: "CoreWeave sold 37.5 million shares at 40 dollars on 27 March, below the range it had marketed, and the stock opened at 39 and closed at 40 on its first day of trading, the largest technology listing in the United States since 2021."
 ---

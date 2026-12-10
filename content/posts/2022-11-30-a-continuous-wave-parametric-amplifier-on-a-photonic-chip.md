@@ -1,7 +1,7 @@
 ---
 slug: "a-continuous-wave-parametric-amplifier-on-a-photonic-chip"
 title: "A continuous-wave parametric amplifier on a photonic chip"
-date: "2022-11-30T13:00:00+08:00"
+date: "2022-11-30T13:03:00+08:00"
 categories: [science]
 description: "A silicon nitride waveguide with an integrated pump filter gives twenty decibels of net gain under a continuous-wave pump, with a noise figure close to the quantum limit across the communication band."
 ---

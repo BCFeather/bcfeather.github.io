@@ -1,7 +1,7 @@
 ---
 slug: "vela-x-rays-are-polarized-close-to-the-synchrotron-limit"
 title: "Vela's X-rays are polarized close to the synchrotron limit"
-date: "2022-12-24T11:00:00+08:00"
+date: "2022-12-24T11:03:00+08:00"
 categories: [science]
 description: "An X-ray polarization measurement of the inner Vela pulsar wind nebula finds more than sixty per cent linear polarization at the leading edge, which means the electrons are accelerated in a magnetic field that is almost undisturbed by turbulence."
 ---

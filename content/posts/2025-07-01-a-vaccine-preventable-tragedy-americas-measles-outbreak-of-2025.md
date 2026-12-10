@@ -1,7 +1,7 @@
 ---
 slug: "a-vaccine-preventable-tragedy-americas-measles-outbreak-of-2025"
 title: "A vaccine-preventable tragedy: America's measles outbreak of 2025"
-date: "2025-07-01T18:05:00+08:00"
+date: "2025-07-01T18:08:00+08:00"
 categories: [science]
 description: "A preventable disease swept across American states in 2025, killing children and exposing the cost of falling vaccination rates. The outbreak was a policy failure as much as a medical one."
 ---

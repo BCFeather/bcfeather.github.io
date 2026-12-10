@@ -1,7 +1,7 @@
 ---
 slug: "heat-stress-costs-the-world-up-to-4-6-per-cent-of-output-by-2060"
 title: "Heat stress costs the world up to 4.6 per cent of output by 2060"
-date: "2024-03-13T07:00:00+08:00"
+date: "2024-03-13T07:03:00+08:00"
 categories: [economy]
 description: "A framework that couples climate, epidemiology and two trade models puts the mid-century cost of heat at 0.6 to 4.6 per cent of global output, with health the largest channel and supply chains spreading the damage far beyond the hot countries."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "loss-can-do-the-job-of-an-anharmonic-energy-ladder"
 title: "Loss can do the job of an anharmonic energy ladder"
-date: "2022-12-13T09:20:00+08:00"
+date: "2022-12-13T09:23:00+08:00"
 categories: [science]
 description: "A cavity whose losses depend on the photon number emits single photons without relying on an anharmonic spectrum, which offers high purity at high repetition rates."
 ---

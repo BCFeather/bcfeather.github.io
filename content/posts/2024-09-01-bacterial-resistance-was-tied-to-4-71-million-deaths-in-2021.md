@@ -1,7 +1,7 @@
 ---
 slug: "bacterial-resistance-was-tied-to-4-71-million-deaths-in-2021"
 title: "Bacterial resistance was tied to 4.71 million deaths in 2021"
-date: "2024-09-01T09:00:00+08:00"
+date: "2024-09-01T09:03:00+08:00"
 categories: [science]
 description: "A 204-country analysis covering 1990 to 2021 associates resistance with 4.71 million deaths in 2021 and projects 8.22 million a year by 2050."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "british-inflation-falls-to-3-9-per-cent-as-the-food-prices-ease"
 title: "British inflation falls to 3.9 per cent as the food prices ease"
-date: "2023-12-20T09:20:00+08:00"
+date: "2023-12-20T09:23:00+08:00"
 categories: [economy]
 description: "The November figure was below the forecast and the lowest in two years, and the services measure fell to 6.3 per cent."
 ---

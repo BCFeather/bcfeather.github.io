@@ -1,7 +1,7 @@
 ---
 slug: "the-supreme-court-hears-the-case-against-the-tariffs"
 title: "The Supreme Court hears the case against the tariffs"
-date: "2025-11-05T22:00:00+08:00"
+date: "2025-11-05T22:03:00+08:00"
 categories: [economy]
 description: "The justices spent two hours on the question of whether a 1977 emergency statute lets a president set tariffs, and the argument turned on the meaning of one verb and on the size of the refunds at stake."
 ---

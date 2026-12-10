@@ -1,7 +1,7 @@
 ---
 slug: "a-polymer-filled-with-zeolite-nanosheets-separates-carbon-dioxide-at-423-to-one"
 title: "A polymer filled with zeolite nanosheets separates carbon dioxide at 423 to one"
-date: "2022-12-16T15:00:00+08:00"
+date: "2022-12-16T15:03:00+08:00"
 categories: [technology]
 description: "Ultrahigh loadings of a high-aspect-ratio Na-SSZ-39 zeolite in polyimide give a carbon dioxide to methane selectivity near 423 with permeability near 8,300 Barrer."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-four-day-week-with-full-pay-improves-well-being-across-141-organizations"
 title: "A four-day week with full pay improves well-being across 141 organizations"
-date: "2025-07-21T18:05:00+08:00"
+date: "2025-07-21T18:08:00+08:00"
 categories: [science]
 description: "Almost 2,900 employees in six countries worked a day less for the same salary for six months, and burnout, sleep and fatigue all moved in the right direction."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-gunman-kills-fourteen-at-a-university-in-prague"
 title: "A gunman kills fourteen at a university in Prague"
-date: "2023-12-21T22:00:00+08:00"
+date: "2023-12-21T22:03:00+08:00"
 categories: [news]
 description: "The shots come from the fourth floor of the arts faculty on the square where the country had gathered for its revolutions, and the police count the dead of the worst day in the modern history of the state."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "malaysia-puts-a-standard-medical-plan-on-sale-in-january"
 title: "Malaysia puts a standard medical plan on sale in January"
-date: "2026-07-06T15:05:00+08:00"
+date: "2026-07-06T15:08:00+08:00"
 categories: [business]
 description: "A base hospital and surgical plan, piloted from the end of July, becomes available nationwide in 2027 in two tiers with cover up to age 85."
 ---

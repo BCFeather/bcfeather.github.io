@@ -1,7 +1,7 @@
 ---
 slug: "sodium-ion-cells-take-a-substations-evening-peak"
 title: "Sodium-ion cells take a substation's evening peak"
-date: "2025-10-07T10:05:00+08:00"
+date: "2025-10-07T10:08:00+08:00"
 categories: [technology]
 description: "A utility has put a 10-megawatt-hour sodium-ion battery into a substation yard, and its performance over a summer of evening peaks is the first field data for a chemistry that has been promised as the cheap alternative to lithium."
 ---

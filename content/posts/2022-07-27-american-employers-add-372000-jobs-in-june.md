@@ -1,7 +1,7 @@
 ---
 slug: "american-employers-add-372000-jobs-in-june"
 title: "American employers add 372,000 jobs in June"
-date: "2022-07-27T09:20:00+08:00"
+date: "2022-07-27T09:30:00+08:00"
 categories: [economy]
 description: "The report published on 8 July showed hiring holding up and unemployment at 3.6 per cent."
 ---

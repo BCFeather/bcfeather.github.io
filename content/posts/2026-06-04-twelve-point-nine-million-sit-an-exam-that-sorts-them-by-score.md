@@ -1,7 +1,7 @@
 ---
 slug: "twelve-point-nine-million-sit-an-exam-that-sorts-them-by-score"
 title: "Twelve point nine million sit an exam that sorts them by score"
-date: "2026-06-04T14:00:00+08:00"
+date: "2026-06-04T14:03:00+08:00"
 categories: [society]
 description: "China's education ministry puts this year's gaokao registration at 12.9 million, with exams on 7 and 8 June, upgraded security gates to catch smart glasses, and braille papers for blind candidates for the thirteenth year running."
 ---

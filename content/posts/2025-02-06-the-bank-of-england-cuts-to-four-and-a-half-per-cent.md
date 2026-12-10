@@ -1,7 +1,7 @@
 ---
 slug: "the-bank-of-england-cuts-to-four-and-a-half-per-cent"
 title: "Bank of England cuts to four and a half per cent"
-date: "2025-02-06T14:05:00+08:00"
+date: "2025-02-06T14:08:00+08:00"
 categories: [economy]
 description: "The Monetary Policy Committee voted 7 to 2 to reduce Bank Rate to 4.5 per cent on 6 February, its third cut in the cycle, and projected inflation to peak near 3.7 per cent this year before returning to target."
 ---

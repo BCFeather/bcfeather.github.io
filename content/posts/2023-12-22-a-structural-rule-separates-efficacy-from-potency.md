@@ -1,7 +1,7 @@
 ---
 slug: "a-structural-rule-separates-efficacy-from-potency"
 title: "A structural rule separates efficacy from potency"
-date: "2023-12-22T14:05:00+08:00"
+date: "2023-12-22T14:08:00+08:00"
 categories: [science]
 description: "Deep mutational scanning of a G-protein-coupled receptor, read against structures of the ligand-bound states, shows that efficacy and potency are set by different parts of the ligand-binding pocket."
 ---

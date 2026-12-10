@@ -1,7 +1,7 @@
 ---
 slug: "neanderthal-derived-t-cell-receptor-variants-shape-modern-immunity"
 title: "Neanderthal derived T cell receptor variants shape modern immunity"
-date: "2023-02-15T09:00:00+08:00"
+date: "2023-02-15T09:10:00+08:00"
 categories: [science]
 description: "Sequencing of expressed T cell receptor genes in 45 donors from four populations added 175 variable and junctional alleles, and three introgressed regions of Neanderthal origin included a divergent TRGV4 variant that changed reactivity to BTNL3."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "brussels-issues-its-first-fine-under-the-ai-act"
 title: "Brussels issues its first fine under the AI Act"
-date: "2026-03-15T16:02:00+08:00"
+date: "2026-03-15T16:05:00+08:00"
 categories: [technology]
 description: "On 13 March the European Commission fined a recruitment platform €1.2 million for running an unregistered high-risk hiring model, the first penalty handed down under the AI Act. The sum is small; the precedent is not, and it reveals how the world's strictest AI regime intends to enforce itself."
 ---

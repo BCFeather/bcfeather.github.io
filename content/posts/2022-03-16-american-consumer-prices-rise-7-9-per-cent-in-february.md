@@ -1,7 +1,7 @@
 ---
 slug: "american-consumer-prices-rise-7-9-per-cent-in-february"
 title: "American consumer prices rise 7.9 per cent in February"
-date: "2022-03-16T09:20:00+08:00"
+date: "2022-03-16T09:23:00+08:00"
 categories: [economy]
 description: "The report on 10 March showed the fastest inflation since 1982."
 ---

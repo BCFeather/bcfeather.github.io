@@ -1,7 +1,7 @@
 ---
 slug: "zanardi-dies-at-fifty-nine-after-a-second-accident"
 title: "Zanardi dies at fifty-nine after a second accident"
-date: "2026-05-01T22:00:00+08:00"
+date: "2026-05-01T22:10:00+08:00"
 categories: [sport]
 description: "The Italian driver who won in Formula One, in American open-wheel racing and then in handcycling at the Paralympics died on 1 May, five years after the road accident that left him with a severe head injury."
 ---

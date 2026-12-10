@@ -1,7 +1,7 @@
 ---
 slug: "myostatin-turns-out-to-drive-follicle-stimulating-hormone"
 title: "Myostatin turns out to drive follicle-stimulating hormone"
-date: "2025-01-16T14:05:00+08:00"
+date: "2025-01-16T14:08:00+08:00"
 categories: [science]
 description: "A muscle-derived protein best known for limiting muscle growth also drives the pituitary to release follicle-stimulating hormone in mice and rats, which raises a question for the myostatin inhibitors now in trials for muscle wasting."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "hypothalamic-neurons-fire-both-when-a-mouse-attacks-and-when-it-watches"
 title: "Hypothalamic neurons fire both when a mouse attacks and when it watches"
-date: "2023-02-15T09:00:00+08:00"
+date: "2023-02-15T09:03:00+08:00"
 categories: [science]
 description: "Aggression mirroring neurons in the mouse ventrolateral subdivision of the ventromedial hypothalamus represent fights performed by the animal itself and by others, and forcing their activity produced attacks aimed even at a mirror."
 ---

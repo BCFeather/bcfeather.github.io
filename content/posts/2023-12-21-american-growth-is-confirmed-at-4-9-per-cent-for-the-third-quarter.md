@@ -1,7 +1,7 @@
 ---
 slug: "american-growth-is-confirmed-at-4-9-per-cent-for-the-third-quarter"
 title: "American growth is confirmed at 4.9 per cent for the third quarter"
-date: "2023-12-21T09:20:00+08:00"
+date: "2023-12-21T09:23:00+08:00"
 categories: [economy]
 description: "The final estimate left the quarter unchanged and revised the consumer spending down a little, and the profits were the strongest in a year."
 ---

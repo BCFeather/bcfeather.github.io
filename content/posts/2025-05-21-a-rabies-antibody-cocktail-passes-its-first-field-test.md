@@ -1,7 +1,7 @@
 ---
 slug: "a-rabies-antibody-cocktail-passes-its-first-field-test"
 title: "Rabies antibody cocktail passes its first field test"
-date: "2025-05-21T09:20:00+08:00"
+date: "2025-05-21T09:23:00+08:00"
 categories: [science]
 description: "A monoclonal antibody cocktail given to 159 patients with severe animal bites produced adverse events in 10.7 per cent of them, all mild and local, with no rabies in six months."
 ---

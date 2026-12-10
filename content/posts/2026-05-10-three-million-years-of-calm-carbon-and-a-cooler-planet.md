@@ -1,7 +1,7 @@
 ---
 slug: "three-million-years-of-calm-carbon-and-a-cooler-planet"
 title: "Three million years of calm carbon and a cooler planet"
-date: "2026-05-10T11:05:00+08:00"
+date: "2026-05-10T11:08:00+08:00"
 categories: [science]
 description: "A shallow ice core from the Allan Hills blue ice has pushed direct greenhouse-gas measurements back three million years. Over that span, global cooling outpaced any change in CO2, a finding that complicates the simple story of carbon as the main long-term driver."
 ---

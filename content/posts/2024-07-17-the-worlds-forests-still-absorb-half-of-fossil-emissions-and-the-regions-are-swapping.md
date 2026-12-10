@@ -1,7 +1,7 @@
 ---
 slug: "the-worlds-forests-still-absorb-half-of-fossil-emissions-and-the-regions-are-swapping"
 title: "The world's forests still absorb half of fossil emissions, and the regions are swapping"
-date: "2024-07-17T09:00:00+08:00"
+date: "2024-07-17T09:03:00+08:00"
 categories: [science]
 description: "Three decades of ground plots show a steady global forest carbon sink built from rising temperate and regrowth uptake and falling boreal and intact-tropical uptake."
 ---

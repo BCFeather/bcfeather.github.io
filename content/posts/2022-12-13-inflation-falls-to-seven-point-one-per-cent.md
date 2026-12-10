@@ -1,7 +1,7 @@
 ---
 slug: "inflation-falls-to-seven-point-one-per-cent"
 title: "Inflation falls to 7.1 per cent, the smallest monthly rise in a year"
-date: "2022-12-13T21:00:00+08:00"
+date: "2022-12-13T21:10:00+08:00"
 categories: [economy]
 description: "United States inflation falls to 7.1 per cent in November, the smallest monthly rise in nearly a year."
 ---

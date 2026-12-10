@@ -1,7 +1,7 @@
 ---
 slug: "a-metabolic-enzyme-in-the-nucleus-controls-how-histones-are-demethylated"
 title: "Metabolic enzyme in the nucleus controls histone demethylation"
-date: "2023-07-14T09:50:00+08:00"
+date: "2023-07-14T09:53:00+08:00"
 categories: [science]
 description: "A nuclear-localized form of alpha-ketoglutarate dehydrogenase supplies the cofactor that histone demethylases need, linking metabolism to chromatin."
 ---

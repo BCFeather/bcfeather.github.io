@@ -1,7 +1,7 @@
 ---
 slug: "figma-sells-shares-at-thirty-three-and-closes-at-a-hundred-and-fifteen"
 title: "Figma sells shares at 33 dollars and closes at 115"
-date: "2025-07-31T20:40:00+08:00"
+date: "2025-07-31T20:43:00+08:00"
 categories: [business]
 description: "Figma priced its initial public offering at 33 dollars on 31 July and closed its first session at 115.50, a gain of 250 per cent and the largest technology listing of the year."
 ---

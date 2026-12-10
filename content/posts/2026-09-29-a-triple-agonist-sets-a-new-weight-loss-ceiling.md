@@ -1,7 +1,7 @@
 ---
 slug: "a-triple-agonist-sets-a-new-weight-loss-ceiling"
 title: "Triple agonist sets a new weight-loss ceiling"
-date: "2026-09-29T09:20:00+08:00"
+date: "2026-09-29T09:23:00+08:00"
 categories: [science]
 description: "Retatrutide produced mean weight reductions of 17.6 to 25.0 per cent over the dose range in 2,339 adults with obesity, with improvements in knee osteoarthritis pain and sleep apnoea events."
 ---

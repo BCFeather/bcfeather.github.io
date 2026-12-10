@@ -1,7 +1,7 @@
 ---
 slug: "a-quantum-metric-effect-shows-up-in-an-antiferromagnet"
 title: "Quantum metric effect shows up in an antiferromagnet"
-date: "2023-07-14T09:20:00+08:00"
+date: "2023-07-14T09:23:00+08:00"
 categories: [science]
 description: "A nonlinear Hall response in a topological antiferromagnetic heterostructure is traced to the quantum metric of its electronic states."
 ---

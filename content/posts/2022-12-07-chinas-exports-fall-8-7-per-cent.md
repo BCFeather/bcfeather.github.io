@@ -1,7 +1,7 @@
 ---
 slug: "chinas-exports-fall-8-7-per-cent"
 title: "China's exports fall 8.7 per cent"
-date: "2022-12-07T09:20:00+08:00"
+date: "2022-12-07T09:23:00+08:00"
 categories: [economy]
 description: "November customs figures published on 7 December showed the steepest decline since 2020."
 ---

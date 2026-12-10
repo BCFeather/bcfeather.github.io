@@ -1,7 +1,7 @@
 ---
 slug: "a-snowflake-yeast-learns-to-be-big"
 title: "Snowflake yeast learns to be big"
-date: "2025-03-20T14:05:00+08:00"
+date: "2025-03-20T14:08:00+08:00"
 categories: [science]
 description: "A single duplication of the genome is enough to set snowflake yeast on the path to multicellularity, and the path then runs faster than the textbook allows, the experiment reported in *Nature* shows."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "dog-genomes-push-the-animals-spread-across-western-eurasia-to-14-200-years-ago"
 title: "Dog genomes push the animals' spread across western Eurasia to 14,200 years ago"
-date: "2026-03-26T10:00:00+08:00"
+date: "2026-03-26T10:03:00+08:00"
 categories: [science]
 description: "Dog genomes push the animals' spread across western Eurasia to 14,200 years ago"
 ---

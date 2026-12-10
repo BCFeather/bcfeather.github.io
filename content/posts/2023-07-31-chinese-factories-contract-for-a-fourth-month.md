@@ -1,7 +1,7 @@
 ---
 slug: "chinese-factories-contract-for-a-fourth-month"
 title: "Chinese factories contract for a fourth month"
-date: "2023-07-31T09:20:00+08:00"
+date: "2023-07-31T09:30:00+08:00"
 categories: [economy]
 description: "The official index rose to 49.3 in July but stayed below 50, and the new orders and the export orders were still the weak lines."
 ---

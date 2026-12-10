@@ -1,7 +1,7 @@
 ---
 slug: "a-lattice-of-optomechanical-cells-carries-a-topological-edge-mode"
 title: "A lattice of optomechanical cells carries a topological edge mode"
-date: "2022-12-12T11:00:00+08:00"
+date: "2022-12-12T11:03:00+08:00"
 categories: [science]
 description: "A chain of superconducting microwave optomechanical cells is coupled into a lattice with a non-trivial band structure, and the edge mode that the topology predicts appears in the mechanical spectrum where the bulk has no states."
 ---

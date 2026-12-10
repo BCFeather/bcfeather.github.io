@@ -1,7 +1,7 @@
 ---
 slug: "doxycycline-after-sex-cut-chlamydia-and-syphilis-by-more-than-four-fifths"
 title: "Doxycycline after sex cut chlamydia and syphilis by more than four fifths"
-date: "2024-10-30T09:00:00+08:00"
+date: "2024-10-30T09:03:00+08:00"
 categories: [science]
 description: "In 545 men who have sex with men on HIV pre-exposure prophylaxis, doxycycline within 72 hours of sex lowered chlamydia and syphilis incidence to 8.8 per 100 person-years from 53.2."
 ---

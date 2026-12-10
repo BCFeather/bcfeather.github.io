@@ -1,7 +1,7 @@
 ---
 slug: "american-inflation-reaches-8-3-per-cent"
 title: "American inflation reaches 8.3 per cent"
-date: "2022-09-21T09:20:00+08:00"
+date: "2022-09-21T09:23:00+08:00"
 categories: [economy]
 description: "The August report came in above forecast, core prices rose 6.3 per cent, and the stock market fell 4 per cent in a day."
 ---

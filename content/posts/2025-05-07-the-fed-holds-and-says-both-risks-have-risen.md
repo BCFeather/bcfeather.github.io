@@ -1,7 +1,7 @@
 ---
 slug: "the-fed-holds-and-says-both-risks-have-risen"
 title: "Fed holds and says both risks have risen"
-date: "2025-05-07T14:05:00+08:00"
+date: "2025-05-07T14:08:00+08:00"
 categories: [economy]
 description: "The Federal Open Market Committee left rates at 4.25 to 4.5 per cent on 7 May, and its statement judged that the risks of higher unemployment and higher inflation had both risen."
 ---

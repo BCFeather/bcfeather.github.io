@@ -1,7 +1,7 @@
 ---
 slug: "blocking-complex-i-in-microglia-calms-a-smouldering-inflammation"
 title: "Blocking complex I in microglia calms a smouldering inflammation"
-date: "2024-03-17T11:05:00+08:00"
+date: "2024-03-17T11:08:00+08:00"
 categories: [science]
 description: "Activated microglia sustain neuroinflammation through mitochondrial complex I, which drives reverse electron transport and reactive oxygen species, and inhibiting the enzyme protected the central nervous system in a mouse model, the authors report in *Nature*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "an-odor-map-that-predicts-how-a-molecule-smells"
 title: "Odor map predicts how a molecule smells"
-date: "2023-09-01T09:20:00+08:00"
+date: "2023-09-01T09:23:00+08:00"
 categories: [science]
 description: "Human ratings for a library of odorants collapse into a few dozen perceptual dimensions, and the coordinates predict how unfamiliar molecules will be judged."
 ---

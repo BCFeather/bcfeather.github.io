@@ -1,7 +1,7 @@
 ---
 slug: "passaging-sars-cov-2-against-nirmatrelvir-finds-many-roads-to-resistance"
 title: "Passaging SARS-CoV-2 against nirmatrelvir finds many roads to resistance"
-date: "2022-11-09T18:00:00+08:00"
+date: "2022-11-09T18:03:00+08:00"
 categories: [science]
 description: "Fifty-three lineages selected in vitro carry mutations at 23 protease residues, and the strongest single change costs a fitness that compensatory mutations restore."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "cancer-incidence-forecast-to-2050-puts-the-growth-in-the-old-and-the-poor"
 title: "Cancer incidence forecast to 2050 puts the growth in the old and the poor"
-date: "2025-09-25T09:05:00+08:00"
+date: "2025-09-25T09:08:00+08:00"
 categories: [science]
 description: "A Global Burden of Disease analysis of 47 cancer types in 204 countries traces incidence, mortality and attributable risk from 1990 to 2023 and projects the burden to 2050."
 ---

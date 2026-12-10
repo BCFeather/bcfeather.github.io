@@ -1,7 +1,7 @@
 ---
 slug: "ten-years-of-higgs-data-turn-a-discovery-into-a-coupling-map"
 title: "ATLAS combines ten years of Higgs data into a map of how strongly the boson couples to each particle"
-date: "2022-07-02T09:00:00+08:00"
+date: "2022-07-02T09:03:00+08:00"
 categories: [science]
 description: "With more than thirty times the 2012 dataset, ATLAS measures Higgs couplings to gluons, photons, vector bosons and third-generation fermions together, and finds a pattern consistent with the standard model."
 ---

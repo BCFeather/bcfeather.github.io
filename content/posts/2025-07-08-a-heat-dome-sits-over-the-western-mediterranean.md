@@ -1,7 +1,7 @@
 ---
 slug: "a-heat-dome-sits-over-the-western-mediterranean"
 title: "Heat dome sits over the western Mediterranean"
-date: "2025-07-08T09:20:00+08:00"
+date: "2025-07-08T09:23:00+08:00"
 categories: [science]
 description: "Temperatures passed 40 degrees Celsius across southern Spain and Portugal in the first week of July as a stationary ridge held hot air over the western Mediterranean for six days."
 ---

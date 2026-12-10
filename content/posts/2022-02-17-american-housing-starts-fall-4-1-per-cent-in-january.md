@@ -1,7 +1,7 @@
 ---
 slug: "american-housing-starts-fall-4-1-per-cent-in-january"
 title: "American housing starts fall 4.1 per cent in January"
-date: "2022-02-17T09:20:00+08:00"
+date: "2022-02-17T09:23:00+08:00"
 categories: [economy]
 description: "The report on 17 February showed builders held back by costs and weather."
 ---

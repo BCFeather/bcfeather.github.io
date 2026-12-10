@@ -1,7 +1,7 @@
 ---
 slug: "a-neuron-whose-axon-starts-in-a-dendrite-escapes-inhibition"
 title: "A neuron whose axon starts in a dendrite escapes inhibition"
-date: "2022-09-22T10:00:00+08:00"
+date: "2022-09-22T10:03:00+08:00"
 categories: [science]
 description: "Hippocampal pyramidal cells whose axon leaves a basal dendrite fire during sharp wave ripples that silence their neighbours, because input to that dendrite never passes the somatic inhibitory gate."
 ---

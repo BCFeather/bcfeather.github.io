@@ -1,7 +1,7 @@
 ---
 slug: "lactase-persistence-was-selected-by-famine-not-by-milk"
 title: "Lactase persistence was selected by famine, not by milk"
-date: "2022-07-27T09:20:00+08:00"
+date: "2022-07-27T09:44:00+08:00"
 categories: [science]
 description: "Analysis of 7,000 pottery fat residues from 550 European archaeological sites found prehistoric milk use widespread but variable, uniform selection explained allele frequencies as well as milk-intensity matching, and in 500,000 UK Biobank participants lactase genotype was only weakly tied to milk intake or fitness."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "ligands-turn-an-insulating-nanocrystal-into-a-light-emitter"
 title: "Ligands turn an insulating nanocrystal into a light emitter"
-date: "2025-11-21T11:05:00+08:00"
+date: "2025-11-21T11:08:00+08:00"
 categories: [science]
 description: "Organic ligands anchored on 4 nm lanthanide-doped fluoride nanocrystals generate excitons externally and transfer them into the crystal, producing efficient, colour-tunable electroluminescence, as the authors report in *Nature*."
 ---

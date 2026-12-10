@@ -1,7 +1,7 @@
 ---
 slug: "light-couples-two-levitated-nanoparticles-through-its-phase"
 title: "Light couples two levitated nanoparticles through its phase"
-date: "2022-08-31T18:00:00+08:00"
+date: "2022-08-31T18:03:00+08:00"
 categories: [science]
 description: "Two optically trapped nanoparticles interact through a phase-coherent dipole-dipole force that can be switched off by destroying the coherence, and the pair also couples electrostatically when charged."
 ---

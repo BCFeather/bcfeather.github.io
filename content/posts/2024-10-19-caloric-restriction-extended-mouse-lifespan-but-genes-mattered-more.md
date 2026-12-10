@@ -1,7 +1,7 @@
 ---
 slug: "caloric-restriction-extended-mouse-lifespan-but-genes-mattered-more"
 title: "Caloric restriction extended mouse lifespan, but genes mattered more"
-date: "2024-10-19T10:00:00+08:00"
+date: "2024-10-19T10:03:00+08:00"
 categories: [science]
 description: "In 960 genetically diverse mice, graded caloric restriction and intermittent fasting both lengthened life in proportion to the restriction, while genetics outweighed diet."
 ---

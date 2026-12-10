@@ -1,7 +1,7 @@
 ---
 slug: "carney-visits-beijing-and-restarts-the-economic-dialogue"
 title: "Carney's Beijing visit restarts a dialogue suspended since 2018"
-date: "2026-01-14T20:00:00+08:00"
+date: "2026-01-14T20:03:00+08:00"
 categories: [news]
 description: "Prime Minister Mark Carney visited Beijing from 14 to 17 January and signed a joint statement that restarted the economic and financial dialogue and renewed the currency swap for a third term."
 ---

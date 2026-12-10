@@ -1,7 +1,7 @@
 ---
 slug: "fathers-face-a-rising-risk-of-suicide-attempt-while-mothers-face-a-falling-one"
 title: "Fathers face a rising risk of suicide attempt while mothers face a falling one"
-date: "2025-09-26T13:05:00+08:00"
+date: "2025-09-26T13:08:00+08:00"
 categories: [science]
 description: "A Swedish register study of 2,196,276 pregnancies found suicide attempts less common in mothers during and after pregnancy than before conception, while fathers showed a different pattern."
 ---

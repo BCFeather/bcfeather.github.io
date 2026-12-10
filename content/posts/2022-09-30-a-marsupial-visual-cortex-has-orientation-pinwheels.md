@@ -1,7 +1,7 @@
 ---
 slug: "a-marsupial-visual-cortex-has-orientation-pinwheels"
 title: "A marsupial visual cortex has orientation pinwheels"
-date: "2022-09-30T12:00:00+08:00"
+date: "2022-09-30T12:03:00+08:00"
 categories: [science]
 description: "Optical imaging of the cortex of an Australian marsupial reveals pinwheel orientation maps like those of carnivores and primates, which implies that the salt-and-pepper maps of rodents are a derived form."
 ---

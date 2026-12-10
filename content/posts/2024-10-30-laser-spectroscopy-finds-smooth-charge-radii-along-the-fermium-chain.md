@@ -1,7 +1,7 @@
 ---
 slug: "laser-spectroscopy-finds-smooth-charge-radii-along-the-fermium-chain"
 title: "Laser spectroscopy finds smooth charge radii along the fermium chain"
-date: "2024-10-30T11:05:00+08:00"
+date: "2024-10-30T11:08:00+08:00"
 categories: [science]
 description: "Laser spectroscopy of fermium isotopes and an extension of nobelium data showed that nuclear charge radii change smoothly across the region, which constrains how shell effects shape the heaviest nuclei."
 ---

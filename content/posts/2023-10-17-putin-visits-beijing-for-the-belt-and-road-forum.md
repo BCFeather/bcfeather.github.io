@@ -1,7 +1,7 @@
 ---
 slug: "putin-visits-beijing-for-the-belt-and-road-forum"
 title: "Putin visits Beijing for the Belt and Road forum"
-date: "2023-10-17T22:00:00+08:00"
+date: "2023-10-17T22:03:00+08:00"
 categories: [news]
 description: "The Russian president makes his first trip beyond the former Soviet bloc since the warrant was issued, and he stands beside Xi Jinping at the forum that the war has made more important for both countries."
 ---

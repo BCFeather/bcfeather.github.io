@@ -1,7 +1,7 @@
 ---
 slug: "output-grows-three-per-cent-as-imports-give-the-quarter-back"
 title: "Output grows 3 per cent as imports give the quarter back"
-date: "2025-07-30T09:20:00+08:00"
+date: "2025-07-30T09:23:00+08:00"
 categories: [economy]
 description: "American output grew at a 3 per cent annual rate in the second quarter, the advance estimate said, as imports fell back after the first quarter's rush and consumers kept spending."
 ---

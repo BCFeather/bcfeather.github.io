@@ -1,7 +1,7 @@
 ---
 slug: "four-steps-take-mtorc1-from-recruitment-to-full-activation"
 title: "Four steps take mTORC1 from recruitment to full activation"
-date: "2025-09-17T09:30:00+08:00"
+date: "2025-09-17T09:47:00+08:00"
 categories: [science]
 description: "Reconstitution on membranes and cryo-electron microscopy resolve how RHEB, RAGs and Ragulator bring mTORC1 to the lysosome and switch it on."
 ---

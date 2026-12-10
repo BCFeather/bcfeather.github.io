@@ -1,7 +1,7 @@
 ---
 slug: "half-of-the-world-s-large-lakes-are-shrinking"
 title: "Half of the world's large lakes are shrinking"
-date: "2023-05-19T09:20:00+08:00"
+date: "2023-05-19T09:23:00+08:00"
 categories: [science]
 description: "Satellite measurements show that more than half of the world's large lakes lost water between 1992 and 2020, with warming and irrigation accounting for most of the decline."
 ---

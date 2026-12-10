@@ -1,7 +1,7 @@
 ---
 slug: "a-seven-point-quake-hits-baqing-county-at-night"
 title: "A seven-point quake hits Baqing county at night"
-date: "2026-10-22T22:00:00+08:00"
+date: "2026-10-22T22:03:00+08:00"
 categories: [news]
 description: "A magnitude 7.0 earthquake struck Baqing county in Nagqu prefecture, Tibet, at 22.33 on 22 October, cracking and collapsing the herders' houses in a sparsely populated district at the start of the winter."
 ---

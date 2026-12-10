@@ -1,7 +1,7 @@
 ---
 slug: "a-topological-magnet-carries-a-quantum-state-made-of-linked-loops"
 title: "A topological magnet carries a quantum state made of linked loops"
-date: "2022-04-28T14:05:00+08:00"
+date: "2022-04-28T14:08:00+08:00"
 categories: [science]
 description: "Photoemission from a magnetic topological material reveals a linked-loop state, a configuration of electronic bands that had been predicted and not seen."
 ---

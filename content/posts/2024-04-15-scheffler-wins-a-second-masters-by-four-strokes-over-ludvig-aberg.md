@@ -1,7 +1,7 @@
 ---
 slug: "scheffler-wins-a-second-masters-by-four-strokes-over-ludvig-aberg"
 title: "Scheffler wins a second Masters by four strokes over Aberg"
-date: "2024-04-15T10:05:00+08:00"
+date: "2024-04-15T10:08:00+08:00"
 categories: [sport]
 description: "Scottie Scheffler closed with a 68 at Augusta National to finish at 11 under par and win the 2024 Masters by four strokes, earning a second green jacket and 3.6 million dollars from a 20-million-dollar purse."
 ---

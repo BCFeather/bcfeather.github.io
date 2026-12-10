@@ -1,7 +1,7 @@
 ---
 slug: "red-sea-war-risk-premiums-halve"
 title: "Red Sea war-risk premiums halve as transits resume"
-date: "2026-05-15T12:05:00+08:00"
+date: "2026-05-15T12:15:00+08:00"
 categories: [news]
 description: "Insurance brokers reported on 12 May that the war-risk premium for a container ship crossing the Bab el-Mandeb had fallen to 0.45 per cent of hull value, half the level of March, and the largest carriers have begun restoring Suez routings that they abandoned two years ago."
 ---

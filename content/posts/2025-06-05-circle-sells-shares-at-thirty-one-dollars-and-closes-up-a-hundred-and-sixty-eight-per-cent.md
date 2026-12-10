@@ -1,7 +1,7 @@
 ---
 slug: "circle-sells-shares-at-thirty-one-dollars-and-closes-up-a-hundred-and-sixty-eight-per-cent"
 title: "Circle sells shares at 31 dollars and closes up 168 per cent"
-date: "2025-06-05T14:05:00+08:00"
+date: "2025-06-05T14:08:00+08:00"
 categories: [business]
 description: "Circle Internet Group, the company behind the USDC stablecoin, priced its initial public offering at 31 dollars on 5 June and closed its first session at 83 dollars, a gain of 168 per cent."
 ---

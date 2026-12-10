@@ -1,7 +1,7 @@
 ---
 slug: "elizabeth-holmes-sentenced-to-eleven-years"
 title: "Elizabeth Holmes is sentenced to more than eleven years for Theranos"
-date: "2022-11-18T22:00:00+08:00"
+date: "2022-11-18T22:03:00+08:00"
 categories: [business]
 description: "Elizabeth Holmes is sentenced to more than eleven years in prison for fraud at Theranos, in a courtroom in San Jose."
 ---

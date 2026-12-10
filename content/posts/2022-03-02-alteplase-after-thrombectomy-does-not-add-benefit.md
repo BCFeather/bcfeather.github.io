@@ -1,7 +1,7 @@
 ---
 slug: "alteplase-after-thrombectomy-does-not-add-benefit"
 title: "Dripping alteplase into a reopened artery rarely helps"
-date: "2022-03-02T09:30:00+08:00"
+date: "2022-03-02T09:33:00+08:00"
 categories: [science]
 description: "A phase 2b trial in Catalonia gave intra-arterial alteplase to 61 patients after successful thrombectomy and found no clear improvement in independence at 90 days, though the study stopped early."
 ---

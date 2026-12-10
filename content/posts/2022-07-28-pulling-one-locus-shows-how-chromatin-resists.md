@@ -1,7 +1,7 @@
 ---
 slug: "pulling-one-locus-shows-how-chromatin-resists"
 title: "Pulling one locus shows how chromatin resists"
-date: "2022-07-28T13:05:00+08:00"
+date: "2022-07-28T13:08:00+08:00"
 categories: [science]
 description: "A magnetic handle attached to a single genomic site measures the stiffness of chromatin inside a living nucleus."
 ---

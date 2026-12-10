@@ -1,7 +1,7 @@
 ---
 slug: "boron-nitride-memristors-that-survive-the-cmos-step"
 title: "Boron nitride memristors survive the CMOS step"
-date: "2025-09-16T10:00:00+08:00"
+date: "2025-09-16T10:03:00+08:00"
 categories: [technology]
 description: "Hexagonal boron nitride grown directly onto finished transistors yields memristors with a 92.5 per cent yield and a million-cycle endurance."
 ---

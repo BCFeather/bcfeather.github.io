@@ -1,7 +1,7 @@
 ---
 slug: "an-earthquake-flattens-part-of-port-vila"
 title: "An earthquake flattens part of Port Vila"
-date: "2024-12-17T22:00:00+08:00"
+date: "2024-12-17T22:03:00+08:00"
 categories: [news]
 description: "A magnitude 7.4 quake strikes under the capital of Vanuatu at lunchtime, and the buildings fall in the centre while the rescue works through the rubble and the state of emergency follows."
 ---

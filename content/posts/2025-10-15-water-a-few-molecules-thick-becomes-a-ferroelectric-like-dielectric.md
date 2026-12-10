@@ -1,7 +1,7 @@
 ---
 slug: "water-a-few-molecules-thick-becomes-a-ferroelectric-like-dielectric"
 title: "Water a few molecules thick becomes a ferroelectric-like dielectric"
-date: "2025-10-15T09:00:00+08:00"
+date: "2025-10-15T09:03:00+08:00"
 categories: [science]
 description: "Scanning dielectric microscopy shows that water confined to a few molecular layers has an in-plane dielectric constant near 1,000 and a proton conductivity approaching that of a superionic liquid."
 ---

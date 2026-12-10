@@ -1,7 +1,7 @@
 ---
 slug: "american-housing-starts-rise-14-8-per-cent-as-the-mortgages-ease"
 title: "American housing starts rise 14.8 per cent as the mortgages ease"
-date: "2023-12-19T09:20:00+08:00"
+date: "2023-12-19T09:23:00+08:00"
 categories: [economy]
 description: "The November figures jumped as the builders started the single-family homes, and the permits fell, which the economists read as a temporary relief."
 ---

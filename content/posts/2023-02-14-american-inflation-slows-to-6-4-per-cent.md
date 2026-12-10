@@ -1,7 +1,7 @@
 ---
 slug: "american-inflation-slows-to-6-4-per-cent"
 title: "American inflation slows to 6.4 per cent"
-date: "2023-02-14T09:20:00+08:00"
+date: "2023-02-14T09:23:00+08:00"
 categories: [economy]
 description: "The January reading was the seventh consecutive decline and above the forecast, with shelter the largest single contributor."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "trivalent-scandium-makes-an-unnatural-dna-polymerase-a-hundred-times-faster"
 title: "Trivalent scandium makes an unnatural DNA polymerase faster"
-date: "2023-10-26T11:05:00+08:00"
+date: "2023-10-26T11:08:00+08:00"
 categories: [science]
 description: "Time-resolved crystallography shows that a polymerase building phosphoramidate DNA uses a single calcium ion, and swapping in scandium(III) restores a two-metal-like activation that speeds the reaction more than 100-fold and yields strands 100 nucleotides long."
 ---

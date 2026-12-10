@@ -1,7 +1,7 @@
 ---
 slug: "nlrp11-lps-receptor"
 title: "NLRP11 senses bacterial LPS in the human cytosol and drives caspase-4 inflammasome activation"
-date: "2023-07-21T11:05:00+08:00"
+date: "2023-07-21T11:08:00+08:00"
 categories: [science]
 description: "The primate-specific protein NLRP11 acts as a cytosolic pattern-recognition receptor for bacterial lipopolysaccharide and is required for efficient caspase-4 inflammasome activation in human macrophages, a study in *Science Immunology* reports."
 ---

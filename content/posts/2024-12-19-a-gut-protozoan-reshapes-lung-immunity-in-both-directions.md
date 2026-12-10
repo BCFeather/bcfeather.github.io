@@ -1,7 +1,7 @@
 ---
 slug: "a-gut-protozoan-reshapes-lung-immunity-in-both-directions"
 title: "A gut protozoan reshapes lung immunity in both directions"
-date: "2024-12-19T10:00:00+08:00"
+date: "2024-12-19T10:03:00+08:00"
 categories: [science]
 description: "A commensal protozoan in the mouse gut drove lung eosinophilia through a three part immune network, worsening allergic airway inflammation while blocking the spread of tuberculosis."
 ---

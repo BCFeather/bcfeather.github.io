@@ -1,7 +1,7 @@
 ---
 slug: "wild-meat-feeds-a-continent-and-falls-where-the-forest-falls"
 title: "Wild meat feeds a continent and falls where the forest falls"
-date: "2025-11-26T15:00:00+08:00"
+date: "2025-11-26T15:03:00+08:00"
 categories: [science]
 description: "A dataset of 447,438 hunted animals from 625 Amazonian localities estimates an annual harvest of 0.57 million tonnes of animal biomass, enough to supply nearly half the protein and iron needs of rural people where the forest is intact."
 ---

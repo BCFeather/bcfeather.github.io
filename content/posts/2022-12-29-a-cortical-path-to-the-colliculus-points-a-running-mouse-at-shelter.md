@@ -1,7 +1,7 @@
 ---
 slug: "a-cortical-path-to-the-colliculus-points-a-running-mouse-at-shelter"
 title: "A cortical path to the colliculus points a running mouse at shelter"
-date: "2022-12-29T11:00:00+08:00"
+date: "2022-12-29T11:03:00+08:00"
 categories: [science]
 description: "Neurons in the mouse retrosplenial cortex and superior colliculus carry the direction of shelter in egocentric coordinates, and silencing the cortical input makes an escaping animal run past the nearest refuge."
 ---

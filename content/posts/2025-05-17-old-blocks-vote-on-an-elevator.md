@@ -1,7 +1,7 @@
 ---
 slug: "old-blocks-vote-on-an-elevator"
 title: "Old blocks vote on an elevator"
-date: "2025-05-17T09:20:00+08:00"
+date: "2025-05-17T09:23:00+08:00"
 categories: [society]
 description: "Adding a lift to a six-storey building from the 1990s requires two-thirds of the owners to agree, and the sixth floor is always keener than the first."
 ---

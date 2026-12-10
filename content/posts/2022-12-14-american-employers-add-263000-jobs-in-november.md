@@ -1,7 +1,7 @@
 ---
 slug: "american-employers-add-263000-jobs-in-november"
 title: "American employers add 263,000 jobs in November"
-date: "2022-12-14T09:20:00+08:00"
+date: "2022-12-14T09:23:00+08:00"
 categories: [economy]
 description: "The report published on 2 December showed unemployment at 3.7 per cent, and wage growth rose to 5.1 per cent."
 ---

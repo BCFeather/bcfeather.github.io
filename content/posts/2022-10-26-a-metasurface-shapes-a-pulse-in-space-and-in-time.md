@@ -1,7 +1,7 @@
 ---
 slug: "a-metasurface-shapes-a-pulse-in-space-and-in-time"
 title: "A metasurface shapes a pulse in space and in time"
-date: "2022-10-26T16:00:00+08:00"
+date: "2022-10-26T16:03:00+08:00"
 categories: [science]
 description: "A metasurface placed in a Fourier plane gives complete spatiotemporal control of an ultrafast pulse, with wide bandwidth and high spectral and spatial resolution at the same time."
 ---

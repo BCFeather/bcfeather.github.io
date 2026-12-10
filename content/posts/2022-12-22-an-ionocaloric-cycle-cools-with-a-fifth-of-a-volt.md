@@ -1,7 +1,7 @@
 ---
 slug: "an-ionocaloric-cycle-cools-with-a-fifth-of-a-volt"
 title: "An ionocaloric cycle cools with a fifth of a volt"
-date: "2022-12-22T11:00:00+08:00"
+date: "2022-12-22T11:03:00+08:00"
 categories: [science]
 description: "Driving ions into and out of a solid refrigerant with about 0.22 volts produces a temperature lift of up to twenty-five degrees and a coefficient of performance that is thirty per cent of Carnot, using a material with no global warming potential."
 ---

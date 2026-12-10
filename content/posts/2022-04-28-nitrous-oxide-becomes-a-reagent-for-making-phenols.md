@@ -1,7 +1,7 @@
 ---
 slug: "nitrous-oxide-becomes-a-reagent-for-making-phenols"
 title: "Nitrous oxide becomes a reagent for making phenols"
-date: "2022-04-28T21:07:00+08:00"
+date: "2022-04-28T21:10:00+08:00"
 categories: [science]
 description: "A catalytic system activates nitrous oxide at mild temperature and uses it to convert aryl halides into phenols, which turns a greenhouse gas into a chemical feedstock."
 ---

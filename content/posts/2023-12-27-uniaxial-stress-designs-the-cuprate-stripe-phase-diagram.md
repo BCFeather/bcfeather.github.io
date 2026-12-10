@@ -1,7 +1,7 @@
 ---
 slug: "uniaxial-stress-designs-the-cuprate-stripe-phase-diagram"
 title: "Uniaxial stress designs the cuprate stripe phase diagram"
-date: "2023-12-27T11:00:00+08:00"
+date: "2023-12-27T11:03:00+08:00"
 categories: [science]
 description: "Applying uniaxial stress to a striped cuprate moves the boundary between the stripe-ordered and the uniform phases, which turns a phase diagram that was fixed by chemistry into one that an experiment can tune."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-flexible-electrode-reads-the-electrical-activity-and-the-rna-of-the-same-heart-cell"
 title: "A flexible electrode reads the electrical activity and the RNA of the same heart cell"
-date: "2023-04-19T09:00:00+08:00"
+date: "2023-04-19T09:03:00+08:00"
 categories: [science]
 description: "A flexible bioelectronic array combined with in situ RNA sequencing recorded millisecond electrical activity and gene expression from the same cardiomyocytes, allowing the two measurements to be compared cell by cell."
 ---

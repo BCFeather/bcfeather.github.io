@@ -1,7 +1,7 @@
 ---
 slug: "american-durable-goods-orders-rose-0-8-per-cent-in-march"
 title: "American durable goods orders rose 0.8 per cent in March"
-date: "2022-04-27T09:20:00+08:00"
+date: "2022-04-27T09:23:00+08:00"
 categories: [economy]
 description: "The report on 27 April showed business investment holding up."
 ---

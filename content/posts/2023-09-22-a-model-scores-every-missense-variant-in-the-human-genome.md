@@ -1,7 +1,7 @@
 ---
 slug: "a-model-scores-every-missense-variant-in-the-human-genome"
 title: "Model scores every missense variant in the human genome"
-date: "2023-09-22T09:20:00+08:00"
+date: "2023-09-22T09:23:00+08:00"
 categories: [science]
 description: "A protein language model calibrated against labelled variants turns an abstract score into a probability for every possible amino-acid substitution in the human proteome."
 ---

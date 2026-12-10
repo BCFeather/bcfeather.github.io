@@ -1,7 +1,7 @@
 ---
 slug: "the-proteasome-makes-its-own-antibiotics-while-it-dismantles-proteins"
 title: "The proteasome makes its own antibiotics while it dismantles proteins"
-date: "2025-03-06T10:05:00+08:00"
+date: "2025-03-06T10:08:00+08:00"
 categories: [science]
 description: "Peptides cut from cellular proteins by the proteasome kill bacteria by disrupting their membranes, and infection shifts the proteasome's composition towards the cleavage pattern that produces more of them."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "eight-patients-test-a-stem-cell-therapy-for-parkinsons"
 title: "Eight patients test a stem-cell therapy for Parkinson's"
-date: "2026-07-09T09:20:00+08:00"
+date: "2026-07-09T09:23:00+08:00"
 categories: [science]
 description: "A first-in-human trial finds the transplant safe and sees early evidence of graft survival, with six of seven patients cutting their medication."
 ---

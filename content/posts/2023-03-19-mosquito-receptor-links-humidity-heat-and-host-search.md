@@ -1,7 +1,7 @@
 ---
 slug: "mosquito-receptor-links-humidity-heat-and-host-search"
 title: "A mosquito receptor links humidity, heat and the search for a host"
-date: "2023-03-19T16:05:00+08:00"
+date: "2023-03-19T16:08:00+08:00"
 categories: [science]
 description: "The ionotropic receptor *Ir93a* mediates both humidity and heat sensing in malaria and dengue mosquitoes, guiding host proximity, blood feeding and the search for egg-laying sites, the team reports in *Neuron*."
 ---

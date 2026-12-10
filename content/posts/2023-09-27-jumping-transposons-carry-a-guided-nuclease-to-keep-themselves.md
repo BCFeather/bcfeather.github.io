@@ -1,7 +1,7 @@
 ---
 slug: "jumping-transposons-carry-a-guided-nuclease-to-keep-themselves"
 title: "Jumping transposons carry a guided nuclease to keep themselves"
-date: "2023-09-27T12:00:00+08:00"
+date: "2023-09-27T12:03:00+08:00"
 categories: [science]
 description: "TnpB and IscB, the CRISPR relatives encoded inside IS200 and IS605 transposons, cut DNA at guided sites and prevent the permanent loss that peel and paste transposition would otherwise cause."
 ---

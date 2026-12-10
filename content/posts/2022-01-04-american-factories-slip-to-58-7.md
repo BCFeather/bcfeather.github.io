@@ -1,7 +1,7 @@
 ---
 slug: "american-factories-slip-to-58-7"
 title: "American factories slip to 58.7"
-date: "2022-01-04T09:20:00+08:00"
+date: "2022-01-04T09:23:00+08:00"
 categories: [economy]
 description: "The survey published on 4 January showed growth easing as the Omicron wave hit staff."
 ---

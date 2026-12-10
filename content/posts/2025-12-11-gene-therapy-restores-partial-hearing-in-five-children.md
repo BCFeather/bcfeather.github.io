@@ -1,7 +1,7 @@
 ---
 slug: "gene-therapy-restores-partial-hearing-in-five-children"
 title: "Gene therapy restores partial hearing in five children"
-date: "2025-12-11T13:05:00+08:00"
+date: "2025-12-11T13:08:00+08:00"
 categories: [science]
 description: "Five children with a genetic form of deafness have gained hearing after an inner-ear injection of a viral vector, and the gain is partial and the trial is the first for this mutation."
 ---

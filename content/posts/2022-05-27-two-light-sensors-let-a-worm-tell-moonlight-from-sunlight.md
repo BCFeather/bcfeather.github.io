@@ -1,7 +1,7 @@
 ---
 slug: "two-light-sensors-let-a-worm-tell-moonlight-from-sunlight"
 title: "Two light sensors let a worm tell moonlight from sunlight"
-date: "2022-05-27T13:08:00+08:00"
+date: "2022-05-27T13:11:00+08:00"
 categories: [science]
 description: "A marine worm uses two photoreceptors with different sensitivities to entrain a circalunar clock without confusing a bright moon with a dim sun."
 ---

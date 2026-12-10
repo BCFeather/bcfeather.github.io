@@ -1,7 +1,7 @@
 ---
 slug: "the-fed-holds-and-lowers-its-growth-forecast"
 title: "The Fed holds and lowers its growth forecast for the year"
-date: "2025-03-25T18:05:00+08:00"
+date: "2025-03-25T18:08:00+08:00"
 categories: [economy]
 description: "The Federal Reserve left its policy rate where it was and cut its projection for growth, which is the combination that a committee produces when tariffs are in the outlook."
 ---

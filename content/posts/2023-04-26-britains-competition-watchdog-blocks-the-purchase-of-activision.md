@@ -1,7 +1,7 @@
 ---
 slug: "britains-competition-watchdog-blocks-the-purchase-of-activision"
 title: "Britain's competition watchdog blocks the purchase of Activision"
-date: "2023-04-26T09:20:00+08:00"
+date: "2023-04-26T09:23:00+08:00"
 categories: [business]
 description: "The regulator said the deal would harm the competition in the cloud gaming market, a conclusion that the two companies will appeal."
 ---

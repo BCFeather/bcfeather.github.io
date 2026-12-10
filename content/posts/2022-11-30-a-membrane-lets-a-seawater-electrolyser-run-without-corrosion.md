@@ -1,7 +1,7 @@
 ---
 slug: "a-membrane-lets-a-seawater-electrolyser-run-without-corrosion"
 title: "A membrane lets a seawater electrolyser run without corrosion"
-date: "2022-11-30T11:00:00+08:00"
+date: "2022-11-30T11:03:00+08:00"
 categories: [science]
 description: "A hydrophobic membrane that admits water vapour and blocks ions keeps salt away from the electrodes, so an alkaline electrolyser splits seawater for thousands of hours without chlorine or corrosion."
 ---

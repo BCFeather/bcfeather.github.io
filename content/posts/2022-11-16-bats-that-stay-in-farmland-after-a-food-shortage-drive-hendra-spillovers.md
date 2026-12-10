@@ -1,7 +1,7 @@
 ---
 slug: "bats-that-stay-in-farmland-after-a-food-shortage-drive-hendra-spillovers"
 title: "Bats that stay in farmland after a food shortage drive Hendra spillovers"
-date: "2022-11-16T20:00:00+08:00"
+date: "2022-11-16T20:03:00+08:00"
 categories: [science]
 description: "Twenty-five years of land-use, behaviour and spillover data show that transient hunger responses became permanent residency, and that winter flowering in remnant forest prevents clusters."
 ---

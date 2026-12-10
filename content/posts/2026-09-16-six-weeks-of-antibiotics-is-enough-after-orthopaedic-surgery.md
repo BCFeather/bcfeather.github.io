@@ -1,7 +1,7 @@
 ---
 slug: "six-weeks-of-antibiotics-is-enough-after-orthopaedic-surgery"
 title: "Six weeks of antibiotics is enough after orthopaedic surgery"
-date: "2026-09-16T14:05:00+08:00"
+date: "2026-09-16T14:08:00+08:00"
 categories: [science]
 description: "The SOLARIO trial found definite treatment failure in 11.1 per cent of patients given a short course against 14.1 per cent given a long one, with noninferiority met and far fewer side effects."
 ---

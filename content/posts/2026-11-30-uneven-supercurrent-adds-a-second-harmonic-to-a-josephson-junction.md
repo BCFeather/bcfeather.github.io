@@ -1,7 +1,7 @@
 ---
 slug: "uneven-supercurrent-adds-a-second-harmonic-to-a-josephson-junction"
 title: "Uneven supercurrent adds a second harmonic to a Josephson junction"
-date: "2026-11-30T11:05:00+08:00"
+date: "2026-11-30T11:08:00+08:00"
 categories: [science]
 description: "Mercury telluride junctions with a deliberately inhomogeneous transmission carry a strong second harmonic in the current-phase relation and a diode effect, and microwave admittance shows that Andreev level excitations set the loss that has kept such junctions out of qubit circuits."
 ---

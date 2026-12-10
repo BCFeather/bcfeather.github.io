@@ -1,7 +1,7 @@
 ---
 slug: "bone-dna-from-greenland-middens-finds-the-fish-and-the-whales"
 title: "Bone DNA from Greenland middens finds the fish and the whales"
-date: "2022-10-06T12:00:00+08:00"
+date: "2022-10-06T12:03:00+08:00"
 categories: [science]
 description: "Bulk bone DNA from twelve Greenland middens spanning four thousand years identifies forty-two species, including nine fish and five whales, correcting a record biased against fragile fish bones."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "lotus-flowers-keep-their-own-heat"
 title: "Lotus flowers keep their own heat"
-date: "2025-06-30T09:20:00+08:00"
+date: "2025-06-30T09:37:00+08:00"
 categories: [science]
 description: "The lotus holds its flowers above the water and controls their temperature, which is one of the few cases in botany where a plant behaves like a warm-blooded animal."
 ---

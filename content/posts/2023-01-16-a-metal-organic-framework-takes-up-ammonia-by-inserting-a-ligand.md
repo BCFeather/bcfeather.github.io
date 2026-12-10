@@ -1,7 +1,7 @@
 ---
 slug: "a-metal-organic-framework-takes-up-ammonia-by-inserting-a-ligand"
 title: "A metal-organic framework takes up ammonia by inserting a ligand"
-date: "2023-01-16T09:20:00+08:00"
+date: "2023-01-16T09:23:00+08:00"
 categories: [science]
 description: "A three-dimensional metal-organic framework captures ammonia by inserting it cooperatively into its metal-linker bonds, a mechanism that could separate the gas from industrial streams."
 ---

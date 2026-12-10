@@ -1,7 +1,7 @@
 ---
 slug: "mrna-delivers-a-car-t-to-b-cells-without-a-virus"
 title: "mRNA delivers a CAR T to B cells without a virus"
-date: "2022-08-31T13:00:00+08:00"
+date: "2022-08-31T13:10:00+08:00"
 categories: [science]
 description: "Transient expression of a chimeric receptor from injected mRNA gave remission in a small trial of B-cell lymphoma without viral integration."
 ---

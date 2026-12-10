@@ -1,7 +1,7 @@
 ---
 slug: "one-year-of-takaichi-defence-first-and-the-support-that-fell-away"
 title: "One year of Takaichi: defence first, and the support that fell away"
-date: "2026-10-18T21:08:00+08:00"
+date: "2026-10-18T21:11:00+08:00"
 categories: [news]
 description: "A year after Takaichi Sanae became Japan's first female prime minister, her defence agenda is unmistakable and her approval rating is sliding. A review of what the year has shown."
 ---

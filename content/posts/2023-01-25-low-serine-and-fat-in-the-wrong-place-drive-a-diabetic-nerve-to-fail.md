@@ -1,7 +1,7 @@
 ---
 slug: "low-serine-and-fat-in-the-wrong-place-drive-a-diabetic-nerve-to-fail"
 title: "Low serine and fat in the wrong place drive a diabetic nerve to fail"
-date: "2023-01-25T11:00:00+08:00"
+date: "2023-01-25T11:03:00+08:00"
 categories: [science]
 description: "Diabetic mice with neuropathy had low systemic serine and glycine, a serine tolerance test detected the deficit, and restoring serine or lowering sphingolipids alleviated the nerve damage."
 ---

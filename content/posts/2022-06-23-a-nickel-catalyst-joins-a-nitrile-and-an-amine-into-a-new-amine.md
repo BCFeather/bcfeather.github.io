@@ -1,7 +1,7 @@
 ---
 slug: "a-nickel-catalyst-joins-a-nitrile-and-an-amine-into-a-new-amine"
 title: "A nickel catalyst joins a nitrile and an amine into a new amine"
-date: "2022-06-23T16:09:00+08:00"
+date: "2022-06-23T16:12:00+08:00"
 categories: [science]
 description: "A homogeneous nickel catalyst couples a nitrile with an amine under hydrogen and builds a secondary amine without the stoichiometric reductants that the classical routes need."
 ---

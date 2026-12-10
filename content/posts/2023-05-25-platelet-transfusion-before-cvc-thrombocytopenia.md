@@ -1,7 +1,7 @@
 ---
 slug: "platelet-transfusion-before-cvc-thrombocytopenia"
 title: "Routine platelet transfusion before central lines did not meet its non-inferiority margin"
-date: "2023-05-25T14:00:00+08:00"
+date: "2023-05-25T14:03:00+08:00"
 categories: [science]
 description: "A randomized non-inferiority trial found more catheter-related bleeding when prophylactic platelets were withheld before ultrasound-guided central venous catheter placement, with 4.8 per cent bleeding after transfusion versus 11.9 per cent without, the investigators report in *The New England Journal of Medicine*."
 ---

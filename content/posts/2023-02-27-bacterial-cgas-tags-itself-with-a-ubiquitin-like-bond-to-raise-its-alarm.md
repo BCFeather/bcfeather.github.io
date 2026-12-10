@@ -1,7 +1,7 @@
 ---
 slug: "bacterial-cgas-tags-itself-with-a-ubiquitin-like-bond-to-raise-its-alarm"
 title: "Bacterial cGAS tags itself with a ubiquitin-like bond to raise its alarm"
-date: "2023-02-27T09:00:00+08:00"
+date: "2023-02-27T09:03:00+08:00"
 categories: [science]
 description: "The CBASS protein Cap2 forms a thioester with the C terminal glycine of bacterial cGAS and conjugates it to target proteins, which raises cyclic dinucleotide output, and phage protein Vs.4 counters by sequestering the messenger."
 ---

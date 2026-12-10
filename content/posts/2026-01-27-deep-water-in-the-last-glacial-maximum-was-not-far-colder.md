@@ -1,7 +1,7 @@
 ---
 slug: "deep-water-in-the-last-glacial-maximum-was-not-far-colder"
 title: "Deep water in the last glacial maximum was not far colder"
-date: "2026-01-27T14:05:00+08:00"
+date: "2026-01-27T14:08:00+08:00"
 categories: [science]
 description: "Measurements from sediment cores suggest that North Atlantic water below 1.5 kilometres cooled by only about 1.8 degrees Celsius at the peak of the last ice age, implying that deep convection continued."
 ---

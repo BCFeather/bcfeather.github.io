@@ -1,7 +1,7 @@
 ---
 slug: "a-carry-trade-unwinds-when-the-peso-loses-eight-per-cent"
 title: "A carry trade unwinds when the peso loses eight per cent"
-date: "2025-02-25T09:20:00+08:00"
+date: "2025-02-25T09:23:00+08:00"
 categories: [business]
 description: "A currency yielding 5.5 points more than the dollar attracts borrowed money until it depreciates by 8 per cent in a week, and the exit is faster than the entry."
 ---

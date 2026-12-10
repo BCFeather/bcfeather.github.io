@@ -1,7 +1,7 @@
 ---
 slug: "stereo-seq-v2-reads-total-rna-in-archival-paraffin-blocks"
 title: "Stereo-seq V2 reads total RNA in archival paraffin blocks"
-date: "2025-08-29T15:05:00+08:00"
+date: "2025-08-29T15:08:00+08:00"
 categories: [science]
 description: "Random-primer capture brings single-cell spatial transcriptomics to formalin-fixed paraffin sections, recovering non-polyadenylated RNA and immune receptor sequences from stored clinical tissue."
 ---

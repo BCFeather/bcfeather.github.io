@@ -1,7 +1,7 @@
 ---
 slug: "sensory-nerves-in-fat-tissue-put-a-brake-on-the-sympathetic-system"
 title: "Sensory nerves in fat tissue put a brake on the sympathetic system"
-date: "2022-08-31T07:00:00+08:00"
+date: "2022-08-31T07:03:00+08:00"
 categories: [science]
 description: "Tools that target dorsal root ganglion neurons innervating subcutaneous fat show that ablating them enlarges the pad, enriches beige adipocytes and raises body temperature, and that the effect needs an intact sympathetic supply."
 ---

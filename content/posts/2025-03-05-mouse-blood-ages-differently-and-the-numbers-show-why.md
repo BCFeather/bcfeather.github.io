@@ -1,7 +1,7 @@
 ---
 slug: "mouse-blood-ages-differently-and-the-numbers-show-why"
 title: "Mouse blood ages differently and the numbers show why"
-date: "2025-03-05T09:20:00+08:00"
+date: "2025-03-05T09:23:00+08:00"
 categories: [science]
 description: "A study of blood stem cells in mice published in *Nature* finds that the animals accumulate about 45 mutations a year in their blood-forming cells, only three times the human rate despite a lifespan thirty times shorter."
 ---

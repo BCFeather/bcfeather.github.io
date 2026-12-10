@@ -1,7 +1,7 @@
 ---
 slug: "freezing-water-drops-record-their-own-crystal-order"
 title: "Freezing water drops record their own crystal order"
-date: "2023-08-17T09:20:00+08:00"
+date: "2023-08-17T09:23:00+08:00"
 categories: [science]
 description: "X-ray scattering from a stream of supercooled droplets resolves the metastable phase that appears before stable ice and the defect density that follows."
 ---

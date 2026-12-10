@@ -1,7 +1,7 @@
 ---
 slug: "a-palladium-catalyst-walks-a-halogen-to-the-end-of-a-chain"
 title: "A palladium catalyst walks a halogen to the end of a chain"
-date: "2022-01-31T11:07:00+08:00"
+date: "2022-01-31T11:10:00+08:00"
 categories: [science]
 description: "A pyridine-oxazoline ligand carrying a hydroxyl group lets palladium convert internal alkenes, including refinery mixtures of isomers, into primary alkyl halides, a selectivity that hydrohalogenation has traditionally reversed."
 ---

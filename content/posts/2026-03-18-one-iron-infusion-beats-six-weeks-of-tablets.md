@@ -1,7 +1,7 @@
 ---
 slug: "one-iron-infusion-beats-six-weeks-of-tablets"
 title: "One iron infusion beats six weeks of tablets"
-date: "2026-03-18T14:05:00+08:00"
+date: "2026-03-18T14:08:00+08:00"
 categories: [science]
 description: "In Nigerian women with anaemia after childbirth, a single intravenous dose of ferric carboxymaltose restored haemoglobin and iron stores faster than six weeks of oral ferrous sulfate, and the benefit persisted at six months."
 ---

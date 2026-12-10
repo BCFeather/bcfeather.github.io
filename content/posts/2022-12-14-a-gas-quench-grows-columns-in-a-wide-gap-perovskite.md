@@ -1,7 +1,7 @@
 ---
 slug: "a-gas-quench-grows-columns-in-a-wide-gap-perovskite"
 title: "A gas quench grows columns in a wide-gap perovskite"
-date: "2022-12-14T11:00:00+08:00"
+date: "2022-12-14T11:03:00+08:00"
 categories: [science]
 description: "A gentle gas quench after a fast bromide crystallization gives a columnar film of mixed bromide-iodide perovskite, and a cell with a 1.75 electron volt gap reaches more than twenty per cent efficiency, 1.33 volts and less than five per cent loss over eleven hundred hours."
 ---

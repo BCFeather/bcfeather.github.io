@@ -1,7 +1,7 @@
 ---
 slug: "a-bnt162b2-booster-restores-protection-after-coronavac"
 title: "A different vaccine restores protection after two doses of CoronaVac"
-date: "2022-02-10T13:05:00+08:00"
+date: "2022-02-10T13:08:00+08:00"
 categories: [science]
 description: "In a Brazilian test-negative study of nearly 14 million people, two doses of CoronaVac fell from 82.1 to 72.5 per cent effectiveness against severe COVID over six months, and a BNT162b2 booster raised it to 97.3 per cent."
 ---

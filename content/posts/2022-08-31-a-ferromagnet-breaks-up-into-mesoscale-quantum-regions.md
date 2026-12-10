@@ -1,7 +1,7 @@
 ---
 slug: "a-ferromagnet-breaks-up-into-mesoscale-quantum-regions"
 title: "A ferromagnet breaks up into mesoscale quantum regions"
-date: "2022-08-31T09:55:00+08:00"
+date: "2022-08-31T09:58:00+08:00"
 categories: [science]
 description: "A layered ferromagnet hosts phase transitions that occur in regions a few tens of nanometres across, which is neither a bulk transition nor a local fluctuation."
 ---

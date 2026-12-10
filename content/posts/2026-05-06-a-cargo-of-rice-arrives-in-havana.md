@@ -1,7 +1,7 @@
 ---
 slug: "a-cargo-of-rice-arrives-in-havana"
 title: "A cargo of rice arrives in Havana"
-date: "2026-05-06T22:00:00+08:00"
+date: "2026-05-06T22:03:00+08:00"
 categories: [news]
 description: "A Chinese shipment of rice and of the parts for the island's generating sets arrived in the first week of May, on a scale that the Cuban government described as the largest of its kind, and the grid was still short of the demand."
 ---

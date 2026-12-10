@@ -1,7 +1,7 @@
 ---
 slug: "the-monkeypox-polymerase-holds-dna-in-a-sliding-clamp"
 title: "The monkeypox polymerase holds DNA in a sliding clamp"
-date: "2022-12-09T11:00:00+08:00"
+date: "2022-12-09T11:03:00+08:00"
 categories: [science]
 description: "A 2.8 ångström cryo-electron microscopy structure of the monkeypox DNA polymerase holoenzyme with DNA shows a forward sliding clamp built from the F8, A22 and E4 subunits, and a binding mode shared with other B-family polymerases."
 ---

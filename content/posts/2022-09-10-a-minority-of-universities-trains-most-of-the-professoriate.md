@@ -1,7 +1,7 @@
 ---
 slug: "a-minority-of-universities-trains-most-of-the-professoriate"
 title: "A decade of hiring records shows a small group of universities supplying most US tenure-track faculty"
-date: "2022-09-10T10:00:00+08:00"
+date: "2022-09-10T10:03:00+08:00"
 categories: [society]
 description: "Employment and doctoral-origin records for all PhD-granting US universities from 2011 to 2020 show steep prestige hierarchies, higher attrition for foreign-trained faculty and parity projected to lag."
 ---

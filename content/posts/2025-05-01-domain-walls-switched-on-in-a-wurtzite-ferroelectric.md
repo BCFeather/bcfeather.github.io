@@ -1,7 +1,7 @@
 ---
 slug: "domain-walls-switched-on-in-a-wurtzite-ferroelectric"
 title: "Domain walls switched on in a wurtzite ferroelectric"
-date: "2025-05-01T09:20:00+08:00"
+date: "2025-05-01T09:23:00+08:00"
 categories: [science]
 description: "An electric field creates and moves domain walls in a wurtzite ferroelectric, a *Nature* paper reports, giving a nitride-compatible material a reconfigurable nanostructure."
 ---

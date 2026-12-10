@@ -1,7 +1,7 @@
 ---
 slug: "the-human-airway-has-a-cell-that-rebuilds-alveoli"
 title: "A cell found only in human lungs rebuilds the alveoli"
-date: "2022-03-30T10:05:00+08:00"
+date: "2022-03-30T10:08:00+08:00"
 categories: [science]
 description: "Human respiratory bronchioles contain a secretory cell that acts as a unidirectional progenitor for alveolar type 2 cells, a population absent in mice and transcriptionally altered in chronic obstructive pulmonary disease."
 ---

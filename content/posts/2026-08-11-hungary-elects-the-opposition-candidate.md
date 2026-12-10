@@ -1,7 +1,7 @@
 ---
 slug: "hungary-elects-the-opposition-candidate"
 title: "Hungary elects the opposition candidate"
-date: "2026-08-11T22:00:00+08:00"
+date: "2026-08-11T22:03:00+08:00"
 categories: [news]
 description: "András Baka was elected president of Hungary on 11 August by a parliament whose majority had just cut the office's powers, a result that the government's two thirds could not prevent."
 ---

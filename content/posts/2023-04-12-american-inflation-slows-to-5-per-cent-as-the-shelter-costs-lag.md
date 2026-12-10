@@ -1,7 +1,7 @@
 ---
 slug: "american-inflation-slows-to-5-per-cent-as-the-shelter-costs-lag"
 title: "American inflation slows to 5 per cent as the shelter costs lag"
-date: "2023-04-12T09:20:00+08:00"
+date: "2023-04-12T09:23:00+08:00"
 categories: [economy]
 description: "The consumer price index rose by 5 per cent over the year in March, the slowest since May 2021, while the core measure stayed at 5.6 per cent on the shelter and the services."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "giuliani-files-for-bankruptcy-after-the-defamation-verdict"
 title: "Giuliani files for bankruptcy after the defamation verdict"
-date: "2023-12-21T23:00:00+08:00"
+date: "2023-12-21T23:03:00+08:00"
 categories: [business]
 description: "The former mayor lists the debts above the hundred and fifty million dollars and the assets of the fraction, and the women whom he defamed wait for the judgment that the court has entered."
 ---

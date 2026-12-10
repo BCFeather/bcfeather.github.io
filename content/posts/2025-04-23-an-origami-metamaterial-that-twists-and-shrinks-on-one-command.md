@@ -1,7 +1,7 @@
 ---
 slug: "an-origami-metamaterial-that-twists-and-shrinks-on-one-command"
 title: "Origami metamaterial that twists and shrinks on one command"
-date: "2025-04-23T14:05:00+08:00"
+date: "2025-04-23T14:08:00+08:00"
 categories: [science]
 description: "A chiral metamaterial twists through 90 degrees, contracts 25 per cent in plane and shrinks more than half in height, all driven by a single input, the group reports in *Nature*."
 ---

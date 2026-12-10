@@ -1,7 +1,7 @@
 ---
 slug: "openai-and-softbank-commit-a-hundred-billion-to-new-computing"
 title: "OpenAI and SoftBank commit a hundred billion dollars to new computing"
-date: "2025-01-21T23:00:00+08:00"
+date: "2025-01-21T23:03:00+08:00"
 categories: [business]
 description: "Stargate, announced at the White House, pairs OpenAI with SoftBank, Oracle and MGX on data centres aimed at 500 billion dollars over four years, starting in Texas."
 ---

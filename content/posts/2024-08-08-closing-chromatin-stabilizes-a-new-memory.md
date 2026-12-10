@@ -1,7 +1,7 @@
 ---
 slug: "closing-chromatin-stabilizes-a-new-memory"
 title: "Chromatin that closes after induction stabilizes a new memory"
-date: "2024-08-08T09:20:00+08:00"
+date: "2024-08-08T09:23:00+08:00"
 categories: [science]
 description: "Chromatin compaction at specific loci constrains the gene expression that memory formation requires, according to work in *Science*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "state-specific-configuration-interaction-earns-its-extra-cost"
 title: "State-specific configuration interaction earns its extra cost"
-date: "2022-11-08T11:05:00+08:00"
+date: "2022-11-08T11:08:00+08:00"
 categories: [science]
 description: "Optimizing orbitals and determinants separately for each excited state, then adding perturbative or Davidson corrections, beats ground-state-based methods on a benchmark of nearly three hundred excitation energies."
 ---

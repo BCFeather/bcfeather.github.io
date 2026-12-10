@@ -1,7 +1,7 @@
 ---
 slug: "american-consumer-prices-rose-6-1-per-cent-in-january"
 title: "American consumer prices rose 6.1 per cent in January"
-date: "2022-02-25T09:20:00+08:00"
+date: "2022-02-25T09:23:00+08:00"
 categories: [economy]
 description: "The report on 25 February showed the bank's preferred measure at a new high."
 ---

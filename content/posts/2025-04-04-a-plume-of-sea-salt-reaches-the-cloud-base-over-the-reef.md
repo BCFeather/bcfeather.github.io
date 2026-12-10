@@ -1,7 +1,7 @@
 ---
 slug: "a-plume-of-sea-salt-reaches-the-cloud-base-over-the-reef"
 title: "Plume of sea salt reaches the cloud base over the reef"
-date: "2025-04-04T09:20:00+08:00"
+date: "2025-04-04T09:23:00+08:00"
 categories: [science]
 description: "An outdoor marine cloud brightening trial off the Great Barrier Reef carried sea-salt aerosol from the surface to 900 metres, far below any rate a deployment would need."
 ---

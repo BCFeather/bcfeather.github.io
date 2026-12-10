@@ -1,7 +1,7 @@
 ---
 slug: "the-dorsal-horn-merges-touch-channels-into-six-outputs"
 title: "The dorsal horn merges touch channels into six outputs"
-date: "2022-11-30T17:00:00+08:00"
+date: "2022-11-30T17:03:00+08:00"
 categories: [science]
 description: "Recordings from the mouse spinal cord show that dorsal horn neurons pool input from low- and high-threshold mechanoreceptors into six response profiles, and that local inhibition retunes the output that reaches the cortex."
 ---

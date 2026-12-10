@@ -1,7 +1,7 @@
 ---
 slug: "the-general-assembly-finds-a-hundred-and-forty-one-names"
 title: "The general assembly finds a hundred and forty-one names"
-date: "2022-03-02T22:00:00+08:00"
+date: "2022-03-02T22:03:00+08:00"
 categories: [news]
 description: "The assembly votes to demand that Russia stop the use of force and withdraw, and the five votes against and the thirty-five abstentions show the map of the countries that will not choose."
 ---

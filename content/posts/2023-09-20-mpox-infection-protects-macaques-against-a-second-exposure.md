@@ -1,7 +1,7 @@
 ---
 slug: "mpox-infection-protects-macaques-against-a-second-exposure"
 title: "Mpox infection protects macaques against a second exposure"
-date: "2023-09-20T09:00:00+08:00"
+date: "2023-09-20T09:03:00+08:00"
 categories: [science]
 description: "Eighteen rhesus macaques infected by three routes mounted antibody and T cell responses, cleared lesions by day 28 and resisted a re-challenge that infected every naive control."
 ---

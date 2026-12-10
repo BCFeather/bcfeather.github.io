@@ -1,7 +1,7 @@
 ---
 slug: "colloids-in-the-fluid-make-bacteria-swim-faster"
 title: "Colloids in the fluid make bacteria swim faster"
-date: "2022-03-31T10:05:00+08:00"
+date: "2022-03-31T10:08:00+08:00"
 categories: [science]
 description: "Measurements and theory show that the non-Newtonian character of a complex fluid, rather than its viscosity alone, raises the swimming speed of bacteria and changes how they turn."
 ---

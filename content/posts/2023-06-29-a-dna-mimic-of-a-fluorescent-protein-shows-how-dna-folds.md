@@ -1,7 +1,7 @@
 ---
 slug: "a-dna-mimic-of-a-fluorescent-protein-shows-how-dna-folds"
 title: "DNA mimic of a fluorescent protein shows how DNA folds"
-date: "2023-06-29T09:20:00+08:00"
+date: "2023-06-29T09:23:00+08:00"
 categories: [science]
 description: "An RNA aptamer known as Lettuce folds into an unusual three-dimensional structure to switch on a fluorophore, which illuminates how nucleic acids achieve protein-like function."
 ---

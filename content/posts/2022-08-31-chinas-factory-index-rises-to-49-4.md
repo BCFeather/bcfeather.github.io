@@ -1,7 +1,7 @@
 ---
 slug: "chinas-factory-index-rises-to-49-4"
 title: "China's factory index rises to 49.4"
-date: "2022-08-31T09:20:00+08:00"
+date: "2022-08-31T09:23:00+08:00"
 categories: [economy]
 description: "The August survey published on 31 August stayed below 50 as heat and lockdowns cut output."
 ---

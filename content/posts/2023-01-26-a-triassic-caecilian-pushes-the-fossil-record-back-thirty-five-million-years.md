@@ -1,7 +1,7 @@
 ---
 slug: "a-triassic-caecilian-pushes-the-fossil-record-back-thirty-five-million-years"
 title: "A Triassic caecilian pushes the fossil record back thirty-five million years"
-date: "2023-01-26T12:00:00+08:00"
+date: "2023-01-26T12:03:00+08:00"
 categories: [science]
 description: "Late Triassic fossils from Arizona include the oldest stem caecilian, extending the group's record by about 35 million years and placing living amphibians inside the dissorophoid temnospondyls."
 ---

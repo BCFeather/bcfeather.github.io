@@ -1,7 +1,7 @@
 ---
 slug: "trump-is-found-liable-for-sexual-abuse-in-a-civil-courtroom"
 title: "Trump is found liable for sexual abuse in a civil courtroom"
-date: "2023-05-09T23:05:00+08:00"
+date: "2023-05-09T23:08:00+08:00"
 categories: [news]
 description: "A federal jury in New York found Donald Trump liable on 9 May for sexually abusing the writer E. Jean Carroll in a department store in the 1990s, and for defaming her when she described it. The verdict carried no prison term and no presidential immunity, only a bill and a finding."
 ---

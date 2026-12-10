@@ -1,7 +1,7 @@
 ---
 slug: "american-retail-sales-rise-0-9-per-cent-in-may"
 title: "American retail sales rise 0.9 per cent in May"
-date: "2022-06-15T09:20:00+08:00"
+date: "2022-06-15T09:23:00+08:00"
 categories: [economy]
 description: "The report published on 15 June showed spending holding up as petrol and cars sold more."
 ---

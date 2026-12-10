@@ -1,7 +1,7 @@
 ---
 slug: "a-county-museum-puts-its-whole-store-room-online"
 title: "A county museum puts its whole store room online"
-date: "2026-09-21T11:06:00+08:00"
+date: "2026-09-21T11:09:00+08:00"
 categories: [culture]
 description: "A small museum in Jiangsu has published photographs and records of its entire collection, including the objects that never leave storage. The catalogue is imperfect and unfinished, and it is a more interesting document than the exhibitions the museum is known for."
 ---

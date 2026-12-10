@@ -1,7 +1,7 @@
 ---
 slug: "ecb-raises-rates-by-75-basis-points"
 title: "ECB raises rates by 75 basis points"
-date: "2022-10-27T09:20:00+08:00"
+date: "2022-10-27T09:37:00+08:00"
 categories: [economy]
 description: "The governing council delivered its largest increase on record on 8 September and raised its inflation forecasts again."
 ---

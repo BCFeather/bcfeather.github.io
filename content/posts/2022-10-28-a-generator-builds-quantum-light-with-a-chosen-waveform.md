@@ -1,7 +1,7 @@
 ---
 slug: "a-generator-builds-quantum-light-with-a-chosen-waveform"
 title: "A generator builds quantum light with a chosen waveform"
-date: "2022-10-28T13:00:00+08:00"
+date: "2022-10-28T13:03:00+08:00"
 categories: [science]
 description: "An architecture for a quantum arbitrary waveform generator combines integrated photonic elements that act on single photons, and the authors demonstrate its core by producing highly nonclassical states at a high repetition rate."
 ---

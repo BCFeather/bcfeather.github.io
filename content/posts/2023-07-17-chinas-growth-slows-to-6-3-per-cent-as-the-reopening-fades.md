@@ -1,7 +1,7 @@
 ---
 slug: "chinas-growth-slows-to-6-3-per-cent-as-the-reopening-fades"
 title: "China's growth slows to 6.3 per cent as the reopening fades"
-date: "2023-07-17T09:20:00+08:00"
+date: "2023-07-17T09:23:00+08:00"
 categories: [economy]
 description: "The second quarter grew faster than the forecast on the base of last year's lockdowns, but the quarter-on-quarter pace fell to 0.8 per cent."
 ---

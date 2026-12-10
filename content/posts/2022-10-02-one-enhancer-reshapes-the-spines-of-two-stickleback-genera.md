@@ -1,7 +1,7 @@
 ---
 slug: "one-enhancer-reshapes-the-spines-of-two-stickleback-genera"
 title: "One enhancer reshapes the spines of two stickleback genera"
-date: "2022-10-02T11:00:00+08:00"
+date: "2022-10-02T11:03:00+08:00"
 categories: [science]
 description: "Variants at a single non-coding enhancer near HOXDB shorten, lengthen and add dorsal spines in two stickleback genera, and the alleles act by different molecular means on the same regulatory region."
 ---

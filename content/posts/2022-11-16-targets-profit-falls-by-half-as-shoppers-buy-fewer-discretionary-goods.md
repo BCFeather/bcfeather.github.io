@@ -1,7 +1,7 @@
 ---
 slug: "targets-profit-falls-by-half-as-shoppers-buy-fewer-discretionary-goods"
 title: "Target's profit falls by half as shoppers buy fewer discretionary goods"
-date: "2022-11-16T22:00:00+08:00"
+date: "2022-11-16T22:03:00+08:00"
 categories: [business]
 description: "Third-quarter net income was 712 million dollars and the company cut its forecast for the holiday quarter, saying customers had shifted to food and essentials."
 ---

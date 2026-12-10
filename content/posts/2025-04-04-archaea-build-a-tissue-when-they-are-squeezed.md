@@ -1,7 +1,7 @@
 ---
 slug: "archaea-build-a-tissue-when-they-are-squeezed"
 title: "Archaea build a tissue when they are squeezed"
-date: "2025-04-04T09:20:00+08:00"
+date: "2025-04-04T09:30:00+08:00"
 categories: [science]
 description: "Under a press, salt-loving archaea stop separating after division and assemble a sheet with two cell types and junctions like an animal epithelium."
 ---

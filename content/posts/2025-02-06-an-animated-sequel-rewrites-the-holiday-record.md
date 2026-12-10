@@ -1,7 +1,7 @@
 ---
 slug: "an-animated-sequel-rewrites-the-holiday-record"
 title: "Animated sequel rewrites the holiday record"
-date: "2025-02-06T09:20:00+08:00"
+date: "2025-02-06T09:23:00+08:00"
 categories: [business]
 description: "The eight-day holiday took 9.5 billion yuan and 187 million admissions, and one animated film took half the box office on its own."
 ---

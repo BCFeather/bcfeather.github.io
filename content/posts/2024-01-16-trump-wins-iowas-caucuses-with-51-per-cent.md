@@ -1,7 +1,7 @@
 ---
 slug: "trump-wins-iowas-caucuses-with-51-per-cent"
 title: "Trump wins Iowa's caucuses with 51 per cent"
-date: "2024-01-16T22:07:00+08:00"
+date: "2024-01-16T22:10:00+08:00"
 categories: [news]
 description: "Iowa's Republican caucuses on 15 January gave Donald Trump 51.1 per cent of the vote in wind chills near minus thirty, with Ron DeSantis second on 21.2 and Nikki Haley third on 19.1, and a turnout of about 110,000."
 ---

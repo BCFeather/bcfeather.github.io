@@ -1,7 +1,7 @@
 ---
 slug: "russia-launches-its-first-lunar-probe-in-forty-seven-years"
 title: "Russia launches its first lunar probe in forty-seven years"
-date: "2023-08-11T23:00:00+08:00"
+date: "2023-08-11T23:03:00+08:00"
 categories: [science]
 description: "Luna 25 left the Vostochny cosmodrome on 11 August, bound for the south pole of the moon, and it was built on a budget that the sanctions had cut and a schedule that the engineers had shortened."
 ---

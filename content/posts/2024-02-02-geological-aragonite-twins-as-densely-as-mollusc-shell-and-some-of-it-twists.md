@@ -1,7 +1,7 @@
 ---
 slug: "geological-aragonite-twins-as-densely-as-mollusc-shell-and-some-of-it-twists"
 title: "Geological aragonite twins as densely as mollusc shell, and some of it twists"
-date: "2024-02-02T09:20:00+08:00"
+date: "2024-02-02T09:30:00+08:00"
 categories: [science]
 description: "Single-crystal diffraction and electron microscopy of aragonite from several localities show twin densities as high as those in mollusc shell, diffuse scattering from strain, and a chiral diffraction pattern produced by growth twisting."
 ---

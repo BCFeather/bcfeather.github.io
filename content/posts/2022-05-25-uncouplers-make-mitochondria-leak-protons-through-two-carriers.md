@@ -1,7 +1,7 @@
 ---
 slug: "uncouplers-make-mitochondria-leak-protons-through-two-carriers"
 title: "Uncouplers make mitochondria leak protons through two carriers"
-date: "2022-05-25T10:02:00+08:00"
+date: "2022-05-25T10:12:00+08:00"
 categories: [science]
 description: "Fatty acids and synthetic uncouplers open a proton path through the adenine nucleotide translocator and through UCP1, and the two carriers share a mechanism."
 ---

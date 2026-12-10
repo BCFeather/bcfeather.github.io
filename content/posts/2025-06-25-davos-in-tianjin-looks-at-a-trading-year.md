@@ -1,7 +1,7 @@
 ---
 slug: "davos-in-tianjin-looks-at-a-trading-year"
 title: "Davos in Tianjin looks at a trading year"
-date: "2025-06-25T09:20:00+08:00"
+date: "2025-06-25T09:23:00+08:00"
 categories: [news]
 description: "The summer meeting of the World Economic Forum opened in Tianjin with a tariff truce two months old, and the agenda was about what firms do when the rules change every quarter."
 ---

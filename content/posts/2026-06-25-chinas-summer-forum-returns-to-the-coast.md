@@ -1,7 +1,7 @@
 ---
 slug: "chinas-summer-forum-returns-to-the-coast"
 title: "China's summer forum returns to the coast"
-date: "2026-06-25T21:07:00+08:00"
+date: "2026-06-25T21:10:00+08:00"
 categories: [news]
 description: "The World Economic Forum's summer meeting opened on 23 June in Dalian, bringing global business and political leaders to a port city on China's northeast coast. The conversation is about growth, energy and open trade, and the phrase on everyone's lips is China opportunity."
 ---

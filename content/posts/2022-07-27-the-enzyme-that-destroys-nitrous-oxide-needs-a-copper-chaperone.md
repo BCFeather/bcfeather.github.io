@@ -1,7 +1,7 @@
 ---
 slug: "the-enzyme-that-destroys-nitrous-oxide-needs-a-copper-chaperone"
 title: "The enzyme that destroys nitrous oxide needs a copper chaperone"
-date: "2022-07-27T09:00:00+08:00"
+date: "2022-07-27T09:03:00+08:00"
 categories: [science]
 description: "Assembly of the copper enzyme that turns nitrous oxide into nitrogen depends on a dedicated protein that delivers the metal to the right site."
 ---

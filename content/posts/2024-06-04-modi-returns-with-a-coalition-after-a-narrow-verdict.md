@@ -1,7 +1,7 @@
 ---
 slug: "modi-returns-with-a-coalition-after-a-narrow-verdict"
 title: "Modi returns with a coalition after a narrow verdict"
-date: "2024-06-04T20:00:00+08:00"
+date: "2024-06-04T20:03:00+08:00"
 categories: [news]
 description: "The Indian election results of 4 June left the Bharatiya Janata Party with 240 seats, short of the majority, and Narendra Modi formed his third government on the support of the regional allies."
 ---

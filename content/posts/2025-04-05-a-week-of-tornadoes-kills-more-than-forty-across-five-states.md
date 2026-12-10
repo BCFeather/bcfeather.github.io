@@ -1,7 +1,7 @@
 ---
 slug: "a-week-of-tornadoes-kills-more-than-forty-across-five-states"
 title: "A week of tornadoes kills more than forty across five states"
-date: "2025-04-05T23:00:00+08:00"
+date: "2025-04-05T23:03:00+08:00"
 categories: [news]
 description: "Repeated outbreaks from Arkansas to Ohio produced more than 100 confirmed tornadoes, some on the ground for 30 miles, and killed at least 45 people in a single week."
 ---

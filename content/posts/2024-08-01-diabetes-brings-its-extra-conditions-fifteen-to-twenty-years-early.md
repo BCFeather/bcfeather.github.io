@@ -1,7 +1,7 @@
 ---
 slug: "diabetes-brings-its-extra-conditions-fifteen-to-twenty-years-early"
 title: "Diabetes brings its extra conditions fifteen to twenty years early"
-date: "2024-08-01T09:00:00+08:00"
+date: "2024-08-01T09:03:00+08:00"
 categories: [society]
 description: "Among 46 million English adults, severe multimorbidity arrived 20 years earlier in women and 15 in men with diabetes, and each extra condition at 50 cost four years of life."
 ---

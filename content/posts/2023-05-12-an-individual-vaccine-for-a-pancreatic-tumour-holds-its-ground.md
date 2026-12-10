@@ -1,7 +1,7 @@
 ---
 slug: "an-individual-vaccine-for-a-pancreatic-tumour-holds-its-ground"
 title: "Individual vaccine for a pancreatic tumour holds its ground"
-date: "2023-05-12T09:15:00+08:00"
+date: "2023-05-12T09:18:00+08:00"
 categories: [science]
 description: "A vaccine tailored to each patient's tumour mutations, given with immunotherapy and chemotherapy after surgery for pancreatic cancer, produced strong immune responses and delayed recurrence in a small trial."
 ---

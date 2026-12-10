@@ -1,7 +1,7 @@
 ---
 slug: "the-blood-brain-barrier-in-ants-tunes-the-hormone-that-sets-the-caste"
 title: "The blood brain barrier in ants tunes the hormone that sets the caste"
-date: "2023-09-07T09:00:00+08:00"
+date: "2023-09-07T09:03:00+08:00"
 categories: [science]
 description: "Juvenile hormone esterase sits inside the ant blood brain barrier and sets how much juvenile hormone reaches the brain, and changing its level switched behaviour between worker castes."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-progenitor-cell-explains-the-richness-of-human-interneurons"
 title: "Progenitor cell explains the richness of human interneurons"
-date: "2026-01-15T09:20:00+08:00"
+date: "2026-01-15T09:30:00+08:00"
 categories: [science]
 description: "Single-cell and spatial transcriptomics of the human medial ganglionic eminence identified a progenitor in the subventricular zone that keeps producing inhibitory neurons and glia throughout development."
 ---

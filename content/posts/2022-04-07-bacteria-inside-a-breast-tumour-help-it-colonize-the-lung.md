@@ -1,7 +1,7 @@
 ---
 slug: "bacteria-inside-a-breast-tumour-help-it-colonize-the-lung"
 title: "Bacteria inside a breast tumour help it colonize the lung"
-date: "2022-04-07T10:02:00+08:00"
+date: "2022-04-07T10:05:00+08:00"
 categories: [science]
 description: "Bacteria that live inside breast cancer cells reorganize the cytoskeleton so that the cells survive the shear stress of the bloodstream, which raises the number of metastases that form in the lung."
 ---

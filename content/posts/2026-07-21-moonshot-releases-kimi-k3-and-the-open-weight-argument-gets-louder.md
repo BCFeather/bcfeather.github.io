@@ -1,7 +1,7 @@
 ---
 slug: "moonshot-releases-kimi-k3-and-the-open-weight-argument-gets-louder"
 title: "Moonshot releases Kimi K3 and the open-weight argument gets louder"
-date: "2026-07-21T23:55:00+08:00"
+date: "2026-07-21T23:58:00+08:00"
 categories: [technology]
 description: "A Beijing lab published weights for a model it says matches the frontier on reasoning benchmarks, at a price per token that American labs cannot match without losing money."
 ---

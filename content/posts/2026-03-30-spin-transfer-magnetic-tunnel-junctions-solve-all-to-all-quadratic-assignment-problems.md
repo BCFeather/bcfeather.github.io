@@ -1,7 +1,7 @@
 ---
 slug: "spin-transfer-magnetic-tunnel-junctions-solve-all-to-all-quadratic-assignment-problems"
 title: "Spin-transfer magnetic tunnel junctions solve all-to-all quadratic assignment problems"
-date: "2026-03-30T13:05:00+08:00"
+date: "2026-03-30T13:08:00+08:00"
 categories: [science]
 description: "A scalable probabilistic processor built from spin-transfer-torque magnetic tunnel junctions solves all-to-all connected quadratic assignment problems, an optimization route that avoids the energy cost of conventional search, *Nature Communications* reports."
 ---

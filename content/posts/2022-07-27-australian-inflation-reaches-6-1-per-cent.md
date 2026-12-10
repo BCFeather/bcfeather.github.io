@@ -1,7 +1,7 @@
 ---
 slug: "australian-inflation-reaches-6-1-per-cent"
 title: "Australian inflation reaches 6.1 per cent"
-date: "2022-07-27T09:20:00+08:00"
+date: "2022-07-27T09:37:00+08:00"
 categories: [economy]
 description: "The June quarter figures published on 27 July were the highest since 1990."
 ---

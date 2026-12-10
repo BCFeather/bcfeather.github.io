@@ -1,7 +1,7 @@
 ---
 slug: "the-auditory-midbrain-hears-the-vibrations-that-the-skin-feels"
 title: "The auditory midbrain hears the vibrations that the skin feels"
-date: "2024-12-18T17:00:00+08:00"
+date: "2024-12-18T17:03:00+08:00"
 categories: [science]
 description: "Pacinian corpuscles carry high frequency vibration to the lateral cortex of the inferior colliculus, where most neurons also receive sound and respond most strongly when touch and sound coincide."
 ---

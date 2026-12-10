@@ -1,7 +1,7 @@
 ---
 slug: "july-brings-5-3-per-cent-industrial-growth-and-17-3-per-cent-more-trade"
 title: "July brings 5.3 per cent industrial growth and 17.3 per cent more trade"
-date: "2026-08-17T23:05:00+08:00"
+date: "2026-08-17T23:08:00+08:00"
 categories: [economy]
 description: "The National Bureau of Statistics reported on 17 August that industrial value added rose 5.3 per cent in the first seven months and services output 4.7 per cent, while goods trade grew 17.3 per cent. Services retail outpaced goods retail."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-thermogalvanic-cell-makes-power-and-hydrogen-from-warm-water"
 title: "Thermogalvanic cell makes power and hydrogen from warm water"
-date: "2023-07-21T09:20:00+08:00"
+date: "2023-07-21T09:23:00+08:00"
 categories: [science]
 description: "A photocatalytic cycle regenerates the redox couple of a thermogalvanic cell while evolving hydrogen, so the concentration gradient sustains and the output rises."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "payrolls-add-a-hundred-and-thirty-nine-thousand-and-the-market-takes-it"
 title: "Payrolls add 139,000 and the market takes it"
-date: "2025-06-06T14:05:00+08:00"
+date: "2025-06-06T14:08:00+08:00"
 categories: [economy]
 description: "American employers added 139,000 jobs in May and unemployment held at 4.2 per cent for a third month, a report strong enough to keep the Federal Reserve waiting."
 ---

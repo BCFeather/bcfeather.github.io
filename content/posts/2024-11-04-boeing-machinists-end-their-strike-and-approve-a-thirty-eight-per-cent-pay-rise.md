@@ -1,7 +1,7 @@
 ---
 slug: "boeing-machinists-end-their-strike-and-approve-a-thirty-eight-per-cent-pay-rise"
 title: "Boeing machinists end their strike and approve a thirty-eight per cent pay rise"
-date: "2024-11-04T22:00:00+08:00"
+date: "2024-11-04T22:03:00+08:00"
 categories: [business]
 description: "About 33,000 Boeing machinists voted on 4 November to accept a contract giving them a 38 per cent wage increase over four years, ending a seven-week strike that had halted production of most of the company's airliners."
 ---

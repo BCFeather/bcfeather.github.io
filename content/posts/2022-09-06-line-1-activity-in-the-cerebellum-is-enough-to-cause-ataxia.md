@@ -1,7 +1,7 @@
 ---
 slug: "line-1-activity-in-the-cerebellum-is-enough-to-cause-ataxia"
 title: "LINE-1 activity in the cerebellum is enough to cause ataxia"
-date: "2022-09-06T09:00:00+08:00"
+date: "2022-09-06T09:03:00+08:00"
 categories: [science]
 description: "Driving the LINE-1 promoter in mouse Purkinje cells produces DNA damage, gliosis and degeneration with progressive ataxia, and a reverse transcriptase inhibitor slows the decline."
 ---

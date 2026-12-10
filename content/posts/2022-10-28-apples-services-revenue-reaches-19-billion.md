@@ -1,7 +1,7 @@
 ---
 slug: "apples-services-revenue-reaches-19-billion"
 title: "Apple's services revenue reaches 19 billion"
-date: "2022-10-28T09:20:00+08:00"
+date: "2022-10-28T09:23:00+08:00"
 categories: [business]
 description: "The company reported record revenue for the quarter to September and said growth would slow in the holiday period."
 ---

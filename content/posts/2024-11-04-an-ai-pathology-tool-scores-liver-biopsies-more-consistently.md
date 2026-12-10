@@ -1,7 +1,7 @@
 ---
 slug: "an-ai-pathology-tool-scores-liver-biopsies-more-consistently"
 title: "An AI pathology tool scores liver biopsies more consistently"
-date: "2024-11-04T14:00:00+08:00"
+date: "2024-11-04T14:03:00+08:00"
 categories: [science]
 description: "A multisite validation of an artificial intelligence system for scoring metabolic dysfunction-associated steatohepatitis found higher repeatability and reproducibility than manual reading, and assistive use improved agreement between pathologists."
 ---

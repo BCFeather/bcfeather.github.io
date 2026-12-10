@@ -1,7 +1,7 @@
 ---
 slug: "iran-says-the-strait-is-back-under-its-control"
 title: "Iran says the strait is back under its control"
-date: "2026-04-18T22:00:00+08:00"
+date: "2026-04-18T22:03:00+08:00"
 categories: [news]
 description: A day after the waterway reopened, Iran's military said the arrangement had reverted, accusing Washington of broken promises, and the tankers heading north turned back.
 ---

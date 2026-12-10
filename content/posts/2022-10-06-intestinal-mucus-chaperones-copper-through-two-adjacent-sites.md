@@ -1,7 +1,7 @@
 ---
 slug: "intestinal-mucus-chaperones-copper-through-two-adjacent-sites"
 title: "Intestinal mucus chaperones copper through two adjacent sites"
-date: "2022-10-06T11:00:00+08:00"
+date: "2022-10-06T11:03:00+08:00"
 categories: [science]
 description: "Structures of the intestinal mucin MUC2 reveal adjacent binding sites for cupric and cuprous copper, which block redox cycling and protect the tissue while still allowing the metal to be absorbed."
 ---

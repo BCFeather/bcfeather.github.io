@@ -1,7 +1,7 @@
 ---
 slug: "brown-algal-sex-chromosomes-show-how-u-and-v-systems-rise-and-fall"
 title: "Brown algal sex chromosomes show how U and V systems rise and fall"
-date: "2025-08-25T10:05:00+08:00"
+date: "2025-08-25T10:08:00+08:00"
 categories: [science]
 description: "Genomes of nine brown algae trace U and V sex chromosomes to a single origin between 450 and 224 million years ago, and show two separate routes by which they later disappeared."
 ---

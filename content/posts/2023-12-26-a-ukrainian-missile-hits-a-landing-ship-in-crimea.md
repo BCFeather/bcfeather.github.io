@@ -1,7 +1,7 @@
 ---
 slug: "a-ukrainian-missile-hits-a-landing-ship-in-crimea"
 title: "A Ukrainian missile hits a landing ship in Crimea"
-date: "2023-12-26T23:00:00+08:00"
+date: "2023-12-26T23:03:00+08:00"
 categories: [news]
 description: "The strike at Feodosia destroys the Novocherkassk, and the Russian defence says one person died while the Ukrainian air force claims the ship that carried the drones was beyond repair."
 ---

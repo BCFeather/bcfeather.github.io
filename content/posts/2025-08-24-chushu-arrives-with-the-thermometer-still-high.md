@@ -1,7 +1,7 @@
 ---
 slug: "chushu-arrives-with-the-thermometer-still-high"
 title: "Chushu arrives with the thermometer still high"
-date: "2025-08-24T09:20:00+08:00"
+date: "2025-08-24T09:23:00+08:00"
 categories: [essay]
 description: "The solar term that marks the end of heat falls on 23 August, and the city observes it by doing exactly what it did in July, with slightly shorter evenings."
 ---

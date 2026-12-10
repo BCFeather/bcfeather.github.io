@@ -1,7 +1,7 @@
 ---
 slug: "wrecks-become-reefs-what-war-left-on-the-seabed"
 title: "Wrecks become reefs: what the war left on the seabed"
-date: "2025-09-28T09:05:00+08:00"
+date: "2025-09-28T09:08:00+08:00"
 categories: [science]
 description: "A survey published this week finds that the metal hulls sunk in two world wars now carry biological communities comparable to natural rocky reefs, and that the older structures are the richer ones."
 ---

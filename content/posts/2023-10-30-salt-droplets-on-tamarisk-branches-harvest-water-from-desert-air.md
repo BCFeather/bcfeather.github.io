@@ -1,7 +1,7 @@
 ---
 slug: "salt-droplets-on-tamarisk-branches-harvest-water-from-desert-air"
 title: "Salt droplets on tamarisk branches harvest water from desert air"
-date: "2023-10-30T15:00:00+08:00"
+date: "2023-10-30T15:03:00+08:00"
 categories: [science]
 description: "The Athel tamarisk excretes concentrated brine that crystallizes into a mixture of at least ten minerals on its surface, and the droplets stay attached strongly enough to cycle through deliquescence as desert humidity rises and falls."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-thermoset-that-comes-apart-into-its-monomers"
 title: "A thermoset that comes apart into its monomers"
-date: "2022-09-26T13:00:00+08:00"
+date: "2022-09-26T13:03:00+08:00"
 categories: [science]
 description: "Replacing the irreversible cyanate trimerization with a reversible nucleophilic aromatic substitution yields polycyanurate networks that keep the properties of the commercial resin and can be depolymerized to the original monomers."
 ---

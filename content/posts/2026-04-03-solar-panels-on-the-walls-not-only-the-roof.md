@@ -1,7 +1,7 @@
 ---
 slug: "solar-panels-on-the-walls-not-only-the-roof"
 title: "Solar panels on the walls, not only the roof"
-date: "2026-04-03T14:05:00+08:00"
+date: "2026-04-03T14:08:00+08:00"
 categories: [technology]
 description: "Global modelling finds that putting photovoltaics on building façades would generate substantial electricity, cut building energy use and reduce emissions, and that the option is largely unexploited."
 ---

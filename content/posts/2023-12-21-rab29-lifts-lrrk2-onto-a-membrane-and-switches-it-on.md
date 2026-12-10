@@ -1,7 +1,7 @@
 ---
 slug: "rab29-lifts-lrrk2-onto-a-membrane-and-switches-it-on"
 title: "Rab29 lifts LRRK2 onto a membrane and switches it on"
-date: "2023-12-21T15:00:00+08:00"
+date: "2023-12-21T15:03:00+08:00"
 categories: [science]
 description: "Structures of the Parkinson kinase LRRK2 bound to Rab29 show an asymmetric dimer in which one protomer is activated by the membrane anchor and the other is held in an inactive geometry."
 ---

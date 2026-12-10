@@ -1,7 +1,7 @@
 ---
 slug: "southern-europe-has-fewer-fires-and-far-more-dangerous-weather"
 title: "Southern Europe has fewer fires and far more dangerous weather"
-date: "2026-07-31T18:05:00+08:00"
+date: "2026-07-31T18:08:00+08:00"
 categories: [science]
 description: "Fire-weather days have more than doubled since 1981 across Iberia, France, Italy and Greece even as annual fire counts fell about 40 per cent, a study in Scientific Reports finds."
 ---

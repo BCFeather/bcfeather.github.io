@@ -1,7 +1,7 @@
 ---
 slug: "british-inflation-holds-above-10-per-cent-as-the-food-prices-bite"
 title: "British inflation holds above 10 per cent as the food prices bite"
-date: "2023-04-19T09:20:00+08:00"
+date: "2023-04-19T09:23:00+08:00"
 categories: [economy]
 description: "The consumer price index fell less than expected to 10.1 per cent in March, with the food inflation at 19.1 per cent, the highest since 1977."
 ---

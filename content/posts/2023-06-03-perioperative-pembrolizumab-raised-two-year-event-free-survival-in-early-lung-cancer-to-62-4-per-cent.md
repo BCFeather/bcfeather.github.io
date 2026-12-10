@@ -1,7 +1,7 @@
 ---
 slug: "perioperative-pembrolizumab-raised-two-year-event-free-survival-in-early-lung-cancer-to-62-4-per-cent"
 title: "Perioperative pembrolizumab raised two-year event-free survival in early lung cancer to 62.4 per cent"
-date: "2023-06-03T10:05:00+08:00"
+date: "2023-06-03T10:08:00+08:00"
 categories: [science]
 description: "Giving pembrolizumab before and after surgery for resectable lung cancer lifted two-year event-free survival to 62.4 per cent against 40.6 per cent with chemotherapy alone, KEYNOTE-671 reports in *The New England Journal of Medicine*."
 ---

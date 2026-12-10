@@ -1,7 +1,7 @@
 ---
 slug: "a-global-map-finds-groundwater-fed-ecosystems-on-a-third-of-drylands"
 title: "A global map finds groundwater-fed ecosystems on a third of drylands"
-date: "2024-07-17T11:00:00+08:00"
+date: "2024-07-17T11:03:00+08:00"
 categories: [science]
 description: "Thirty-metre mapping shows most groundwater-dependent ecosystems sitting where aquifers are declining, and only a fifth under protective management."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "jwst-confirms-two-luminous-galaxies-at-redshift-fourteen"
 title: "JWST confirms two luminous galaxies already assembled 300 million years after the Big Bang"
-date: "2024-07-30T14:05:00+08:00"
+date: "2024-07-30T14:08:00+08:00"
 categories: [science]
 description: "Spectra from the JADES survey place two bright galaxies at redshifts of 14.32 and 13.90, showing that massive stellar systems were in place 300 million years after the Big Bang and that black hole accretion cannot account for their abundance."
 ---

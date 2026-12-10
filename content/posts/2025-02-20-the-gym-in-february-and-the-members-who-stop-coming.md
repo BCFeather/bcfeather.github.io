@@ -1,7 +1,7 @@
 ---
 slug: "the-gym-in-february-and-the-members-who-stop-coming"
 title: "The gym in February and the members who stop coming"
-date: "2025-02-20T21:00:00+08:00"
+date: "2025-02-20T21:03:00+08:00"
 categories: [business]
 description: "The first wave of new members thins out in the second half of February, and the gym industry has built a pricing model that survives the thinning."
 ---

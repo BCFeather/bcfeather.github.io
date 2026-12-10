@@ -1,7 +1,7 @@
 ---
 slug: "little-red-dots-are-young-black-holes-wrapped-in-gas"
 title: "Little red dots are young black holes wrapped in gas"
-date: "2026-01-15T09:20:00+08:00"
+date: "2026-01-15T09:37:00+08:00"
 categories: [science]
 description: "Hydrogen spectra from JWST show that the compact red objects are small supermassive black holes inside dense ionized cocoons, with electron scattering broadening their lines."
 ---

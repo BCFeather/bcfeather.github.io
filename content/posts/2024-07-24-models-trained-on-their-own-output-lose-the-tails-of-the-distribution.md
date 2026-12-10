@@ -1,7 +1,7 @@
 ---
 slug: "models-trained-on-their-own-output-lose-the-tails-of-the-distribution"
 title: "Models trained on their own output lose the tails of the distribution"
-date: "2024-07-24T09:00:00+08:00"
+date: "2024-07-24T09:03:00+08:00"
 categories: [technology]
 description: "Training successive generative models on text and images made by their predecessors erases rare cases and eventually the shape of the distribution itself."
 ---

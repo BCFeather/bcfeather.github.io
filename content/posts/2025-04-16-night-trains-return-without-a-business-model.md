@@ -1,7 +1,7 @@
 ---
 slug: "night-trains-return-without-a-business-model"
 title: "Night trains return without a business model"
-date: "2025-04-16T09:20:00+08:00"
+date: "2025-04-16T09:23:00+08:00"
 categories: [society]
 description: "Sleeper services have multiplied across Europe on subsidies and political enthusiasm, and the operators still lose money on every passenger they carry."
 ---

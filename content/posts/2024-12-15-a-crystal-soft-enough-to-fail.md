@@ -1,7 +1,7 @@
 ---
 slug: "a-crystal-soft-enough-to-fail"
 title: "A crystal soft enough to fail"
-date: "2024-12-15T11:05:00+08:00"
+date: "2024-12-15T11:08:00+08:00"
 categories: [science]
 description: "The perovskite absorber heals its own defects and lets its ions move, and the same softness that makes the cell cheap is what limits its life."
 ---

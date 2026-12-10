@@ -1,7 +1,7 @@
 ---
 slug: "chinas-central-bank-offers-sixteen-measures-to-support-property-developers"
 title: "China's central bank offers sixteen measures to support property developers"
-date: "2022-11-14T19:00:00+08:00"
+date: "2022-11-14T19:03:00+08:00"
 categories: [economy]
 description: "The package extends loan terms, encourages bond sales and asks banks to keep building projects going, and it is the most direct official help for the sector in two years."
 ---

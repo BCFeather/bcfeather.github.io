@@ -1,7 +1,7 @@
 ---
 slug: "eleven-die-in-a-parachute-plane-in-lorraine"
 title: "Eleven die in a parachute plane in Lorraine"
-date: "2026-06-28T22:00:00+08:00"
+date: "2026-06-28T22:03:00+08:00"
 categories: [news]
 description: "A small parachute aircraft crashed shortly after take-off near Tomblaine in eastern France on 28 June, killing all 11 people on board, and the investigation is looking at the loading and the engine."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "chinese-exports-rise-eight-per-cent-while-american-orders-fall"
 title: "Chinese exports rise 8 per cent while American orders fall"
-date: "2025-05-09T14:05:00+08:00"
+date: "2025-05-09T14:08:00+08:00"
 categories: [economy]
 description: "China's exports rose 8.1 per cent in April even as shipments to the United States fell 21 per cent, because orders went to Southeast Asia and Europe instead."
 ---

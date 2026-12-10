@@ -1,7 +1,7 @@
 ---
 slug: "chelsea-beat-paris-and-take-the-club-world-cup"
 title: "Chelsea beat Paris and take the club World Cup"
-date: "2025-07-13T14:05:00+08:00"
+date: "2025-07-13T14:08:00+08:00"
 categories: [sport]
 description: "Chelsea won the expanded club World Cup on 13 July, beating Paris Saint-Germain 3-0 in New Jersey with two goals from Cole Palmer and a prize of about 114 million dollars."
 ---

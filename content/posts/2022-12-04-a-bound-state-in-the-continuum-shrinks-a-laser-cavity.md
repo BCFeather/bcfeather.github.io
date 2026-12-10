@@ -1,7 +1,7 @@
 ---
 slug: "a-bound-state-in-the-continuum-shrinks-a-laser-cavity"
 title: "A bound state in the continuum shrinks a laser cavity"
-date: "2022-12-04T11:00:00+08:00"
+date: "2022-12-04T11:03:00+08:00"
 categories: [science]
 description: "Combining a bound state in the continuum with a photonic bandgap confines light in three dimensions in a small resonator, and the resulting laser has a quality factor of 32,500 and a threshold of eighty watts per square centimetre."
 ---

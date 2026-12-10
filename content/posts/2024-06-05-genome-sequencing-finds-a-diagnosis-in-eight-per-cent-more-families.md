@@ -1,7 +1,7 @@
 ---
 slug: "genome-sequencing-finds-a-diagnosis-in-eight-per-cent-more-families"
 title: "Genome sequencing finds a diagnosis in eight per cent more families"
-date: "2024-06-05T13:00:00+08:00"
+date: "2024-06-05T13:03:00+08:00"
 categories: [science]
 description: "In 822 families who had already been tested without a result, whole-genome sequencing diagnosed 29.3 per cent of the initial cohort, and for 8.2 per cent of families the answer required the genome rather than a reanalysed exome."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "netflix-posts-a-revenue-of-8-2-billion-dollars-as-the-password-sharing-ends"
 title: "Netflix posts a revenue of 8.2 billion dollars as the password sharing ends"
-date: "2023-07-19T09:20:00+08:00"
+date: "2023-07-19T09:51:00+08:00"
 categories: [business]
 description: "The quarter to June added about 5.9 million subscribers, and the company said the paid sharing had begun to convert the borrowers into the paying accounts."
 ---

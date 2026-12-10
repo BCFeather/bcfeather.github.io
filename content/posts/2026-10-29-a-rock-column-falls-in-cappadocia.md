@@ -1,7 +1,7 @@
 ---
 slug: "a-rock-column-falls-in-cappadocia"
 title: "A rock column falls in Cappadocia"
-date: "2026-10-29T22:00:00+08:00"
+date: "2026-10-29T22:03:00+08:00"
 categories: [news]
 description: "One of the fairy chimneys at Cappadocia collapsed on 29 October and killed three people and injured five, in a valley where the tuff columns draw two million visitors a year and the erosion is accelerating."
 ---

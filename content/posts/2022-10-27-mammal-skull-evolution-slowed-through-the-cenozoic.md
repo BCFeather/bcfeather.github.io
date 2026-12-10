@@ -1,7 +1,7 @@
 ---
 slug: "mammal-skull-evolution-slowed-through-the-cenozoic"
 title: "Mammal skull evolution slowed through the Cenozoic"
-date: "2022-10-27T13:00:00+08:00"
+date: "2022-10-27T13:03:00+08:00"
 categories: [science]
 description: "A three-dimensional skull dataset for living and extinct placental mammals shows evolutionary rates peaking early and attenuating, with bursts of innovation that shrink in amplitude over sixty-six million years."
 ---

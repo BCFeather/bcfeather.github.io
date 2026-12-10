@@ -1,7 +1,7 @@
 ---
 slug: "a-bacterial-defence-clamps-free-dna-ends-and-cuts-them"
 title: "A bacterial defence clamps free DNA ends and cuts them"
-date: "2024-12-31T12:00:00+08:00"
+date: "2024-12-31T12:03:00+08:00"
 categories: [science]
 description: "Cryo-electron microscopy showed how the single protein SduA of the Shedu system clamps a free DNA end and nicks the duplex at a fixed distance, which stops linear phage DNA from replicating."
 ---

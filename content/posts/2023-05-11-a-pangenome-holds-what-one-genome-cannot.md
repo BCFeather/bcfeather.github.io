@@ -1,7 +1,7 @@
 ---
 slug: "a-pangenome-holds-what-one-genome-cannot"
 title: "Pangenome holds what one genome cannot"
-date: "2023-05-11T09:20:00+08:00"
+date: "2023-05-11T09:23:00+08:00"
 categories: [science]
 description: "A reference assembled from many human genomes captures structural variation that a single sequence misses."
 ---

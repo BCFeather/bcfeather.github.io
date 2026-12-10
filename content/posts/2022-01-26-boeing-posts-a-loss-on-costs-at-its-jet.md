@@ -1,7 +1,7 @@
 ---
 slug: "boeing-posts-a-loss-on-costs-at-its-jet"
 title: "Boeing posts a loss on costs at its jet"
-date: "2022-01-26T09:20:00+08:00"
+date: "2022-01-26T09:23:00+08:00"
 categories: [business]
 description: "The company reported on 26 January a charge of 3.5 billion dollars for delays."
 ---

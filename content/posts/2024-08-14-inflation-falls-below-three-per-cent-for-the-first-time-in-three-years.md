@@ -1,7 +1,7 @@
 ---
 slug: "inflation-falls-below-three-per-cent-for-the-first-time-in-three-years"
 title: "Inflation falls below three per cent for the first time in three years"
-date: "2024-08-14T09:20:00+08:00"
+date: "2024-08-14T09:23:00+08:00"
 categories: [economy]
 description: "Consumer prices rose 2.9 per cent in the year to July, and the core measure that excludes food and energy also slowed, which is the reading the committee wanted."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-sticker-of-an-ultrasound-probe-follows-the-heart-through-a-workout"
 title: "A sticker of an ultrasound probe follows the heart through a workout"
-date: "2023-01-25T10:00:00+08:00"
+date: "2023-01-25T10:03:00+08:00"
 categories: [science]
 description: "A wearable ultrasonic patch coupled to the skin well enough to image the left ventricle from several views during motion, and a deep learning model turned the recordings into stroke volume and cardiac output."
 ---

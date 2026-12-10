@@ -1,7 +1,7 @@
 ---
 slug: "surface-waves-from-two-impacts-map-the-crust-of-mars"
 title: "Surface waves from two impacts map the crust of Mars"
-date: "2022-10-27T14:00:00+08:00"
+date: "2022-10-27T14:03:00+08:00"
 categories: [science]
 description: "Surface waves recorded from two meteorite impacts give a shear velocity of about 3.2 kilometres per second in the mid crust north of the dichotomy, denser than the layered crust beneath the InSight lander."
 ---

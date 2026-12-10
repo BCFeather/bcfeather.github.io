@@ -1,7 +1,7 @@
 ---
 slug: "a-ligand-lets-blue-perovskite-quantum-dots-form-on-the-substrate"
 title: "A ligand lets blue perovskite quantum dots form on the substrate"
-date: "2022-12-25T11:00:00+08:00"
+date: "2022-12-25T11:03:00+08:00"
 categories: [science]
 description: "A ligand with a polar head and a halide-substituted tail keeps ultrasmall caesium lead bromide quantum dots monodisperse and coupled while they are synthesized directly on a substrate, giving blue emitting films that keep their solution properties."
 ---

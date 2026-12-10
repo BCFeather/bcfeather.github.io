@@ -1,7 +1,7 @@
 ---
 slug: "chinese-retail-sales-rise-12-7-per-cent-as-the-factories-stall"
 title: "Chinese retail sales rise 12.7 per cent as the factories stall"
-date: "2023-06-15T09:20:00+08:00"
+date: "2023-06-15T09:30:00+08:00"
 categories: [economy]
 description: "The May figures showed the consumption growing faster than expected on a weak base, while the industrial output slowed and the property investment kept falling."
 ---

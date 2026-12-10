@@ -1,7 +1,7 @@
 ---
 slug: "a-cluster-of-cancer-cells-crawls-without-adhesions"
 title: "A cluster of cancer cells crawls without adhesions"
-date: "2022-09-30T11:00:00+08:00"
+date: "2022-09-30T11:03:00+08:00"
 categories: [science]
 description: "Tumour clusters confined in nonadhesive channels move by contracting at the rear and letting the jiggling of their cells create a friction gradient, a collective amoeboid mode that needs no focal adhesions."
 ---

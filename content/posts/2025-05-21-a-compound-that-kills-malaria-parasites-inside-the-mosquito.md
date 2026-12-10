@@ -1,7 +1,7 @@
 ---
 slug: "a-compound-that-kills-malaria-parasites-inside-the-mosquito"
 title: "Compound that kills malaria parasites inside the mosquito"
-date: "2025-05-21T20:40:00+08:00"
+date: "2025-05-21T20:43:00+08:00"
 categories: [science]
 description: "A screen in *Nature* finds 22 compounds that block parasite development in mosquitoes, the best killing every parasite within six minutes of contact and lasting a year on netting."
 ---

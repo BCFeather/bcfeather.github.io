@@ -1,7 +1,7 @@
 ---
 slug: "paris-wins-europe-by-five-goals"
 title: "Paris wins Europe by five goals"
-date: "2025-05-31T14:05:00+08:00"
+date: "2025-05-31T14:08:00+08:00"
 categories: [sport]
 description: "Paris Saint-Germain beat Inter Milan 5-0 in the Champions League final on 31 May, the largest margin in the competition's history and the club's first title."
 ---

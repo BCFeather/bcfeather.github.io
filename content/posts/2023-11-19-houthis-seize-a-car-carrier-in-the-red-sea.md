@@ -1,7 +1,7 @@
 ---
 slug: "houthis-seize-a-car-carrier-in-the-red-sea"
 title: "Houthis seize a car carrier in the Red Sea"
-date: "2023-11-19T22:00:00+08:00"
+date: "2023-11-19T22:03:00+08:00"
 categories: [news]
 description: "Commandos take the Galaxy Leader and its twenty-five crew to the port of Hodeidah, and the attack turns the shipping lane into the front of a war that the world trade pays for."
 ---

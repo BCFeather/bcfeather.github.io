@@ -1,7 +1,7 @@
 ---
 slug: "drone-link-at-140-gigahertz-barely-notices-its-own-tilt"
 title: "Drone link at 140 gigahertz barely notices its own tilt"
-date: "2024-04-10T10:05:00+08:00"
+date: "2024-04-10T10:08:00+08:00"
 categories: [science]
 description: "A ground-to-drone channel measured at 140 gigahertz suggests pointing tolerance tracks beamwidth more than wavelength."
 ---

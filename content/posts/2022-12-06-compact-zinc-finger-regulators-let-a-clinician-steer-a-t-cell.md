@@ -1,7 +1,7 @@
 ---
 slug: "compact-zinc-finger-regulators-let-a-clinician-steer-a-t-cell"
 title: "Compact zinc finger regulators let a clinician steer a T cell"
-date: "2022-12-06T11:00:00+08:00"
+date: "2022-12-06T11:03:00+08:00"
 categories: [science]
 description: "Synthetic zinc finger transcription regulators built mostly from human proteins and switched by approved small molecules give user-defined control over therapeutic genes in primary T cells, and a circuit orders proliferation before killing."
 ---

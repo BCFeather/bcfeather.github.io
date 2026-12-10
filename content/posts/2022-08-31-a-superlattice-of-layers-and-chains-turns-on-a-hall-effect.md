@@ -1,7 +1,7 @@
 ---
 slug: "a-superlattice-of-layers-and-chains-turns-on-a-hall-effect"
 title: "A superlattice alternates a layer and a chain and turns on a Hall effect"
-date: "2022-08-31T14:00:00+08:00"
+date: "2022-08-31T14:03:00+08:00"
 categories: [science]
 description: "Vanadium disulfide layers alternate with one-dimensional vanadium sulfide chains in a film grown from the vapour, and the hybrid shows an anomalous Hall effect with the magnetic field in the plane, up to 380 kelvin."
 ---

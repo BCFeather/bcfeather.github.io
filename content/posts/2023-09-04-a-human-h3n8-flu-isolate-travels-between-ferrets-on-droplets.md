@@ -1,7 +1,7 @@
 ---
 slug: "a-human-h3n8-flu-isolate-travels-between-ferrets-on-droplets"
 title: "A human H3N8 flu isolate travels between ferrets on droplets"
-date: "2023-09-04T09:00:00+08:00"
+date: "2023-09-04T09:03:00+08:00"
 categories: [science]
 description: "A chicken H3N8 virus taken from a patient with severe pneumonia replicated in human airway cells, carried human receptor preference and the PB2 E627K substitution, and passed between ferrets by respiratory droplets."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "synthetic-images-make-medical-classifiers-fairer-when-the-data-shifts"
 title: "Synthetic images make medical classifiers fairer when the data shifts"
-date: "2024-04-01T13:00:00+08:00"
+date: "2024-04-01T13:03:00+08:00"
 categories: [technology]
 description: "Diffusion models can learn realistic augmentations from a small labelled set, and adding the synthetic images made diagnostic models more robust and more equitable across histopathology, chest X-ray and dermatology."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "prostaglandin-e2-starves-tumour-infiltrating-lymphocytes-of-interleukin-2"
 title: "Prostaglandin E2 starves tumour-infiltrating lymphocytes of interleukin-2"
-date: "2024-04-24T09:00:00+08:00"
+date: "2024-04-24T09:03:00+08:00"
 categories: [science]
 description: "Tumour tissue holds enough prostaglandin E2 to strip the IL-2 receptor of its signalling chain, which leaves tumour-reactive T cells unable to expand and pushes them into ferroptotic death, and blocking the receptor restored their expansion."
 ---

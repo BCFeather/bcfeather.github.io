@@ -1,7 +1,7 @@
 ---
 slug: "how-a-rate-cycle-ends-without-a-recession"
 title: "How a rate cycle ends without a recession"
-date: "2025-01-30T09:20:00+08:00"
+date: "2025-01-30T09:23:00+08:00"
 categories: [economy]
 description: "The difference between a pause and a pivot is a judgement about the neutral rate, and the judgement is made with data that arrives late."
 ---

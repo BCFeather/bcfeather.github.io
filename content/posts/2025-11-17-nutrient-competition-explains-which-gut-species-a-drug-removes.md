@@ -1,7 +1,7 @@
 ---
 slug: "nutrient-competition-explains-which-gut-species-a-drug-removes"
 title: "Nutrient competition explains which gut species a drug removes"
-date: "2025-11-17T09:50:00+08:00"
+date: "2025-11-17T09:53:00+08:00"
 categories: [science]
 description: "Screening stool-derived communities against 707 drugs across about five thousand community-drug conditions showed that nutrient competition, rather than direct toxicity, shaped most compositional shifts, which were largely reversible."
 ---

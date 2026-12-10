@@ -1,7 +1,7 @@
 ---
 slug: "the-bank-of-england-holds-rates-and-says-the-job-is-not-done"
 title: "Bank of England holds rates and says the job is not done"
-date: "2023-12-14T09:20:00+08:00"
+date: "2023-12-14T09:23:00+08:00"
 categories: [economy]
 description: "The committee kept the rate at 5.25 per cent and pushed back on the market bets for the spring cuts."
 ---

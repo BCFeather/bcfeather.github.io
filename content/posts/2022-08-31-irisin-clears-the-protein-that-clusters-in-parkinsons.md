@@ -1,7 +1,7 @@
 ---
 slug: "irisin-clears-the-protein-that-clusters-in-parkinsons"
 title: "Irisin clears the protein that clusters in Parkinson's"
-date: "2022-08-31T16:00:00+08:00"
+date: "2022-08-31T16:10:00+08:00"
 categories: [science]
 description: "A muscle hormone promoted the clearance of aggregated alpha-synuclein and improved movement in a mouse model of Parkinson's disease."
 ---

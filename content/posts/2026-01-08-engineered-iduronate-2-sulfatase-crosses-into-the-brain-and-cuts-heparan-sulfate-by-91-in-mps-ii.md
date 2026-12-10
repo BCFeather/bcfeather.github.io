@@ -1,7 +1,7 @@
 ---
 slug: "engineered-iduronate-2-sulfatase-crosses-into-the-brain-and-cuts-heparan-sulfate-by-91-in-mps-ii"
 title: "Engineered iduronate-2-sulfatase crosses into the brain and cuts heparan sulfate by 91% in MPS II"
-date: "2026-01-08T10:05:00+08:00"
+date: "2026-01-08T10:08:00+08:00"
 categories: [science]
 description: "Weekly intravenous tividenofusp alfa reduced cerebrospinal fluid heparan sulfate by 91% in boys with MPS II and stabilized adaptive behaviour, *NEJM* reports."
 ---

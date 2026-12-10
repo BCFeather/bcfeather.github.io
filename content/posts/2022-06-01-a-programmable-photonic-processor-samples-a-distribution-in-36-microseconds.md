@@ -1,7 +1,7 @@
 ---
 slug: "a-programmable-photonic-processor-samples-a-distribution-in-36-microseconds"
 title: "A programmable photonic processor returns a sample in 36 microseconds that an exact classical simulation would need 9,000 years to compute"
-date: "2022-06-01T09:00:00+08:00"
+date: "2022-06-01T09:03:00+08:00"
 categories: [technology]
 description: "Borealis squeezes light in 216 modes with programmable gates on every element, and a single Gaussian boson sample takes 36 microseconds against more than 9,000 years for an exact classical simulation."
 ---

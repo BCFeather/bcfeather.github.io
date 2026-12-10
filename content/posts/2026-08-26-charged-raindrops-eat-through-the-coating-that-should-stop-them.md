@@ -1,7 +1,7 @@
 ---
 slug: "charged-raindrops-eat-through-the-coating-that-should-stop-them"
 title: "Charged raindrops eat through the coating that should stop them"
-date: "2026-08-26T20:40:00+08:00"
+date: "2026-08-26T20:43:00+08:00"
 categories: [science]
 description: "Water drops sliding off common surfaces acquire a small charge, and after thousands of drops the charge breaks down a protective coating and corrodes the metal beneath."
 ---

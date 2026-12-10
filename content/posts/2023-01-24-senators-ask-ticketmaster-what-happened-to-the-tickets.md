@@ -1,7 +1,7 @@
 ---
 slug: "senators-ask-ticketmaster-what-happened-to-the-tickets"
 title: "Senators ask Ticketmaster what happened to the tickets"
-date: "2023-01-24T23:00:00+08:00"
+date: "2023-01-24T23:03:00+08:00"
 categories: [business]
 description: "The sale that collapsed in November brought the company's president before a Senate committee on 24 January, where Republicans and Democrats together asked about fees, bots and the size of the market."
 ---

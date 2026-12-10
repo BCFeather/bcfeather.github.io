@@ -1,7 +1,7 @@
 ---
 slug: "giant-crystals-from-the-young-earths-magma-ocean"
 title: "Giant crystals from the young Earth's magma ocean"
-date: "2026-01-23T10:05:00+08:00"
+date: "2026-01-23T10:08:00+08:00"
 categories: [science]
 description: "In the 21 January issue of *Nature*, a team led by Northwestern Polytechnical University reports that bridgmanite, the main mineral of the lower mantle, can crystallize into giants centimetres to metres across in a deep magma ocean, reshaping the standard picture of how the young Earth solidified."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-oxygen-minimum-zone-grows-four-million-square-kilometres"
 title: "The oxygen minimum zone grows four million square kilometres"
-date: "2025-02-16T11:05:00+08:00"
+date: "2025-02-16T11:08:00+08:00"
 categories: [science]
 description: "The layer of the ocean that holds too little oxygen for most fish has grown by four million square kilometres since 1970, and the growth is fastest at 300 to 600 metres."
 ---

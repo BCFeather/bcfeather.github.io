@@ -1,7 +1,7 @@
 ---
 slug: "a-neptune-that-survives-where-it-should-have-boiled"
 title: "Neptune that survives where it should have boiled"
-date: "2025-02-25T09:20:00+08:00"
+date: "2025-02-25T09:30:00+08:00"
 categories: [science]
 description: "Observations of LTT 9779 b reported in *Nature Astronomy* describe an atmosphere that has kept its volatiles despite a dayside hot enough to vaporize rock, in a region of parameter space where planets are rare."
 ---

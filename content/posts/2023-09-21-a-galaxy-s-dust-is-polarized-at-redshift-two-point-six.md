@@ -1,7 +1,7 @@
 ---
 slug: "a-galaxy-s-dust-is-polarized-at-redshift-two-point-six"
 title: "A galaxy's dust is polarized at redshift 2.6"
-date: "2023-09-21T09:20:00+08:00"
+date: "2023-09-21T09:23:00+08:00"
 categories: [science]
 description: "Polarized far-infrared emission from dust in a galaxy a quarter of the universe's age shows a magnetic field ordered on the scale of the galaxy."
 ---

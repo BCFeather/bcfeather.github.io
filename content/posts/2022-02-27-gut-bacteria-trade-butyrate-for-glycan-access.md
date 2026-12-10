@@ -1,7 +1,7 @@
 ---
 slug: "gut-bacteria-trade-butyrate-for-glycan-access"
 title: "Gut bacteria trade butyrate for glycan access"
-date: "2022-02-27T15:08:00+08:00"
+date: "2022-02-27T15:11:00+08:00"
 categories: [science]
 description: "Fitness among Bacteroides strains is an emergent property of which glycans are available and how much butyrate accumulates, with the same metabolite inhibiting some strains and feeding others."
 ---

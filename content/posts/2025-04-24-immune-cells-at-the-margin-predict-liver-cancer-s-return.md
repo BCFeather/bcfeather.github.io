@@ -1,7 +1,7 @@
 ---
 slug: "immune-cells-at-the-margin-predict-liver-cancer-s-return"
 title: "Where natural killer cells sit predicts liver cancer recurrence"
-date: "2025-04-24T09:20:00+08:00"
+date: "2025-04-24T09:30:00+08:00"
 categories: [science]
 description: "Tissue architecture rather than cell counts carries the prognostic signal in resected liver cancer, a spatial scoring method reported in *Nature* suggests."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-gut-tells-the-brain-when-water-has-arrived"
 title: "The gut tells the brain when water has arrived"
-date: "2022-01-26T16:05:00+08:00"
+date: "2022-01-26T16:08:00+08:00"
 categories: [science]
 description: "Vagal neurons that innervate the hepatic portal area respond to dilute fluid in the gut and drive the early satiation of thirst, a signal that arrives before the water has reached the blood."
 ---

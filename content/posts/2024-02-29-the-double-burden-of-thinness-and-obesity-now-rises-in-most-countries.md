@@ -1,7 +1,7 @@
 ---
 slug: "the-double-burden-of-thinness-and-obesity-now-rises-in-most-countries"
 title: "The double burden of thinness and obesity now rises in most countries"
-date: "2024-02-29T09:00:00+08:00"
+date: "2024-02-29T09:03:00+08:00"
 categories: [society]
 description: "A pooled analysis of 3,663 population studies covering 222 million people finds that the combined prevalence of underweight and obesity rose in 81 per cent of countries for women, driven almost everywhere by obesity."
 ---

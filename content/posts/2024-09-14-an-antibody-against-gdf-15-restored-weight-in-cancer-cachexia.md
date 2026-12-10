@@ -1,7 +1,7 @@
 ---
 slug: "an-antibody-against-gdf-15-restored-weight-in-cancer-cachexia"
 title: "An antibody against GDF-15 restored weight in cancer cachexia"
-date: "2024-09-14T09:00:00+08:00"
+date: "2024-09-14T09:03:00+08:00"
 categories: [science]
 description: "In 187 patients with cancer cachexia, ponsegromab produced dose-dependent weight gain of up to 2.81 kilograms over twelve weeks, with appetite and activity improving at the top dose."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "an-a400m-drops-water-on-a-real-fire"
 title: "An A400M drops water on a real fire"
-date: "2026-07-25T22:00:00+08:00"
+date: "2026-07-25T22:10:00+08:00"
 categories: [news]
 description: "A French A400M fitted with a retardant kit flew its first mission against the fires in the Gironde on 25 July, the first use of the aircraft in that role in real conditions and the first such kit certified in Europe."
 ---

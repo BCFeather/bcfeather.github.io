@@ -1,7 +1,7 @@
 ---
 slug: "the-summer-internship-and-the-first-office"
 title: "The summer internship and the first office"
-date: "2025-06-29T21:05:00+08:00"
+date: "2025-06-29T21:08:00+08:00"
 categories: [society]
 description: "Every June a large number of students who have never worked in an office begin a two-month internship at one. What they learn in the first fortnight is mostly about the parts of a workplace that no course covers, and almost none of it will appear on a CV."
 ---

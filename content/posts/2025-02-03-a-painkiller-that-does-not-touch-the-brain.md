@@ -1,7 +1,7 @@
 ---
 slug: "a-painkiller-that-does-not-touch-the-brain"
 title: "Painkiller that does not touch the brain"
-date: "2025-02-03T09:20:00+08:00"
+date: "2025-02-03T09:23:00+08:00"
 categories: [science]
 description: "The Food and Drug Administration approved suzetrigine on 30 January for moderate to severe acute pain, the first new class of analgesic in more than twenty years and the first that blocks a sodium channel found only in peripheral nerves."
 ---

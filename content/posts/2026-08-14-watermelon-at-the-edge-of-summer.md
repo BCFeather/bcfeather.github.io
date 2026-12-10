@@ -1,7 +1,7 @@
 ---
 slug: "watermelon-at-the-edge-of-summer"
 title: "Watermelon at the edge of summer"
-date: "2026-08-14T19:07:00+08:00"
+date: "2026-08-14T19:10:00+08:00"
 categories: [essay]
 description: "A piece on the watermelon as the unofficial punctuation of summer: how it is bought, judged, shared and eaten, and why the last weeks of the season taste like its rind. No fruit carries the season the way this one does."
 ---

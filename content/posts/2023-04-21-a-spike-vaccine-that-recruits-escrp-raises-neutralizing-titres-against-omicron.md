@@ -1,7 +1,7 @@
 ---
 slug: "a-spike-vaccine-that-recruits-escrp-raises-neutralizing-titres-against-omicron"
 title: "A spike vaccine that recruits ESCRT raises neutralizing titres against Omicron"
-date: "2023-04-21T09:00:00+08:00"
+date: "2023-04-21T09:03:00+08:00"
 categories: [science]
 description: "Inserting an ESCRT binding region into the cytoplasmic tail of spike made virus like particles that bud efficiently, and two mRNA lipid nanoparticle doses raised neutralizing titres against Omicron more than tenfold and held them for three months."
 ---

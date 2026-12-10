@@ -1,7 +1,7 @@
 ---
 slug: "a-framework-for-lebanon-that-one-party-rejects"
 title: "A framework for Lebanon that one party rejects"
-date: "2026-06-26T22:00:00+08:00"
+date: "2026-06-26T22:03:00+08:00"
 categories: [news]
 description: "Israel and Lebanon signed a framework agreement in Washington on 26 June covering the border, the disarmament of the militias and the reconstruction of the south, and Hezbollah rejected it within hours of its publication."
 ---

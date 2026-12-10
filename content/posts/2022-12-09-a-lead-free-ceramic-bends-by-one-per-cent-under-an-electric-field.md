@@ -1,7 +1,7 @@
 ---
 slug: "a-lead-free-ceramic-bends-by-one-per-cent-under-an-electric-field"
 title: "A lead-free ceramic bends by one per cent under an electric field"
-date: "2022-12-09T19:00:00+08:00"
+date: "2022-12-09T19:03:00+08:00"
 categories: [technology]
 description: "Strontium-doped potassium sodium niobate reaches a giant electrostrain of 1.05 per cent and a large-signal coefficient of 2,100 picometres per volt."
 ---

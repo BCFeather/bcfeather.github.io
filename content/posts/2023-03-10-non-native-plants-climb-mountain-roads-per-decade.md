@@ -1,7 +1,7 @@
 ---
 slug: "non-native-plants-climb-mountain-roads-per-decade"
 title: "Non-native plants climb mountain roads at about sixteen per cent per decade"
-date: "2023-03-10T10:05:00+08:00"
+date: "2023-03-10T10:08:00+08:00"
 categories: [science]
 description: "Repeated surveys along mountain roads on five continents show non-native plant richness rising by roughly sixteen per cent per decade and moving uphill in ten of eleven regions, the team reports in *Nature Ecology & Evolution*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-sill-complex-thirty-six-kilometres-down-feeds-two-hawaiian-volcanoes"
 title: "A sill complex thirty-six kilometres down feeds two Hawaiian volcanoes"
-date: "2022-12-17T11:00:00+08:00"
+date: "2022-12-17T11:03:00+08:00"
 categories: [science]
 description: "A deep-learning catalogue of nearly two hundred thousand earthquakes beneath Hawaii resolves a fifteen-kilometre sill complex at thirty-six to forty-three kilometres depth that links the plumbing of Kilauea to a shallow fault near Mauna Loa."
 ---

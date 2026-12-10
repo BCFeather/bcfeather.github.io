@@ -1,7 +1,7 @@
 ---
 slug: "a-spacecraft-sets-off-for-a-metal-asteroid"
 title: "A spacecraft sets off for a metal asteroid"
-date: "2023-10-13T21:05:00+08:00"
+date: "2023-10-13T21:08:00+08:00"
 categories: [science]
 description: "NASA launched the Psyche probe on 13 October 2023 aboard a Falcon Heavy rocket, sending it on a six-year journey to an asteroid that may be the exposed core of a small planet, with arrival planned for 2029."
 ---

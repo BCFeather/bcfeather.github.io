@@ -1,7 +1,7 @@
 ---
 slug: "summer-work-paid-by-the-order"
 title: "Summer work paid by the order"
-date: "2025-06-23T09:20:00+08:00"
+date: "2025-06-23T09:23:00+08:00"
 categories: [society]
 description: "Students who take summer work in delivery, retail and hospitality earn by the hour, and the hours are the part that the contracts never quite specify."
 ---

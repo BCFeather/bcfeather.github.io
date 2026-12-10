@@ -1,7 +1,7 @@
 ---
 slug: "higher-order-eulerian-numbers-get-a-counting-interpretation"
 title: "Higher-order Eulerian numbers get a counting interpretation"
-date: "2023-12-28T09:20:00+08:00"
+date: "2023-12-28T09:23:00+08:00"
 categories: [science]
 description: "A family of higher-order Eulerian numbers is defined by counting permutations against a pattern of runs, and the recurrence, generating function and closed form all follow, with the second order reproducing a known identity with Stirling numbers."
 ---

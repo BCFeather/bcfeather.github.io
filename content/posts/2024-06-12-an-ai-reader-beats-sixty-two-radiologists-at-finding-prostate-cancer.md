@@ -1,7 +1,7 @@
 ---
 slug: "an-ai-reader-beats-sixty-two-radiologists-at-finding-prostate-cancer"
 title: "An AI reader beats sixty-two radiologists at finding prostate cancer"
-date: "2024-06-12T13:00:00+08:00"
+date: "2024-06-12T13:03:00+08:00"
 categories: [technology]
 description: "On 400 paired MRI examinations the system reached an AUROC of 0.91 against 0.86 for 62 radiologists, detected 6.8 per cent more significant cancers at the same specificity and halved false positives at the same sensitivity."
 ---

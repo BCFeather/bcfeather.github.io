@@ -1,7 +1,7 @@
 ---
 slug: "accessory-genes-shape-how-a-variant-causes-disease"
 title: "Accessory genes, not the spike alone, shape how a variant causes disease"
-date: "2022-08-31T13:00:00+08:00"
+date: "2022-08-31T13:03:00+08:00"
 categories: [science]
 description: "Chimeric viruses that carry a standard backbone with each variant spike, and viruses with accessory gene deletions, show that nonspike mutations contribute to replication and to disease in animals."
 ---

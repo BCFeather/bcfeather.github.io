@@ -1,7 +1,7 @@
 ---
 slug: "a-superconducting-camera-reaches-400000-pixels"
 title: "A superconducting camera reaches 400,000 pixels"
-date: "2023-10-25T14:00:00+08:00"
+date: "2023-10-25T14:03:00+08:00"
 categories: [science]
 description: "A nanowire single-photon camera packs 400,000 pixels into four square millimetres, a 400-fold gain on the previous best, with unity quantum efficiency at two wavelengths and a dark-count rate near one per 10,000 seconds per pixel."
 ---

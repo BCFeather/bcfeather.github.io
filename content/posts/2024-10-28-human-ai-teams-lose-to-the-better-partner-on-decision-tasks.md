@@ -1,7 +1,7 @@
 ---
 slug: "human-ai-teams-lose-to-the-better-partner-on-decision-tasks"
 title: "Human-AI teams lose to the better partner on decision tasks"
-date: "2024-10-28T09:00:00+08:00"
+date: "2024-10-28T09:03:00+08:00"
 categories: [technology]
 description: "A meta-analysis of 106 experiments and 370 effect sizes finds human-AI combinations perform worse than the better of the two alone, with losses on decisions and gains on creative work."
 ---

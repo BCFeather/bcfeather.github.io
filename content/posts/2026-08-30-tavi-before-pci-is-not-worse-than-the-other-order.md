@@ -1,7 +1,7 @@
 ---
 slug: "tavi-before-pci-is-not-worse-than-the-other-order"
 title: "TAVI before PCI is not worse than the other order"
-date: "2026-08-30T14:05:00+08:00"
+date: "2026-08-30T14:08:00+08:00"
 categories: [science]
 description: "A European trial randomized patients with severe aortic stenosis and coronary disease to valve replacement first or angioplasty first, and the valve-first strategy was noninferior at one year."
 ---

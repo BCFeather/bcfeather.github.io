@@ -1,7 +1,7 @@
 ---
 slug: "qatar-opens-the-world-cup-and-loses"
 title: "Qatar opens the World Cup and loses the opening match"
-date: "2022-11-20T23:00:00+08:00"
+date: "2022-11-20T23:03:00+08:00"
 categories: [sport]
 description: "The World Cup opens in Qatar, and the hosts lose their first match to Ecuador in front of a crowd that had waited twelve years."
 ---

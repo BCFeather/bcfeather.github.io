@@ -1,7 +1,7 @@
 ---
 slug: "chinese-retail-sales-rise-2-5-per-cent-as-the-stimulus-falters"
 title: "Chinese retail sales rise 2.5 per cent as the stimulus falters"
-date: "2023-08-15T09:20:00+08:00"
+date: "2023-08-15T09:30:00+08:00"
 categories: [economy]
 description: "The July figures came in below the forecast and the weakest since the spring, while the industrial output slowed and the property investment kept falling."
 ---

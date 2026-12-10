@@ -1,7 +1,7 @@
 ---
 slug: "a-motor-cortex-that-also-regulates-the-body-s-state"
 title: "Motor cortex also regulates the body's state"
-date: "2023-04-25T09:20:00+08:00"
+date: "2023-04-25T09:23:00+08:00"
 categories: [science]
 description: "A network interleaved with the classic effector regions of the motor cortex integrates action with internal state, which redraws a map long treated as purely muscular."
 ---

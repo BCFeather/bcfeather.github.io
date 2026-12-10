@@ -1,7 +1,7 @@
 ---
 slug: "one-battle-after-another-takes-six-oscars"
 title: "One Battle After Another takes six Oscars"
-date: "2026-03-15T20:00:00+08:00"
+date: "2026-03-15T20:03:00+08:00"
 categories: [news]
 description: "One Battle After Another won six awards at the ninety-eighth Academy Awards on 15 March, including the best picture, and the ceremony was the first to be streamed live in the markets without the broadcast television."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "rust-inside-the-kernel-four-years-in"
 title: "Rust inside the kernel, four years in"
-date: "2026-01-13T11:05:00+08:00"
+date: "2026-01-13T11:08:00+08:00"
 categories: [technology]
 description: "The kernel's Rust support has passed a million lines across drivers and subsystems, and the first driver written entirely in the language has been merged. The argument has moved from memory safety to maintenance."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-gut-metabolite-from-tryptophan-speeds-up-nerve-repair"
 title: "Fasting speeds nerve repair through a clostridial metabolite that pulls neutrophils to the injury"
-date: "2022-06-28T10:00:00+08:00"
+date: "2022-06-28T10:03:00+08:00"
 categories: [science]
 description: "Intermittent fasting accelerates axon regrowth after sciatic nerve crush in mice, and the effect depends on Clostridium sporogenes making indole-3-propionic acid, which acts through neutrophil chemotaxis."
 ---

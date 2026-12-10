@@ -1,7 +1,7 @@
 ---
 slug: "mobile-world-congress-returns-to-barcelona-at-full-size"
 title: "Mobile World Congress returns to Barcelona at full size"
-date: "2023-02-27T09:20:00+08:00"
+date: "2023-02-27T09:23:00+08:00"
 categories: [technology]
 description: "The trade show drew about 88,000 visitors and put satellite phones, private networks and open radio systems at the centre."
 ---

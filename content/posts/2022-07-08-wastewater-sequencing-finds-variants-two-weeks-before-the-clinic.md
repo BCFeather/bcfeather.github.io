@@ -1,7 +1,7 @@
 ---
 slug: "wastewater-sequencing-finds-variants-two-weeks-before-the-clinic"
 title: "Sewage sequencing detected SARS-CoV-2 variants up to 14 days before clinical samples carried them"
-date: "2022-07-08T09:00:00+08:00"
+date: "2022-07-08T09:03:00+08:00"
 categories: [society]
 description: "A 295-day sequencing effort on a university campus and its county resolved several strains from mixed wastewater and found transmission that clinical genomic surveillance never recorded."
 ---

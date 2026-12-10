@@ -1,7 +1,7 @@
 ---
 slug: "some-people-with-flu-breathe-out-far-more-virus"
 title: "Some people with flu breathe out far more virus"
-date: "2026-03-19T09:20:00+08:00"
+date: "2026-03-19T09:23:00+08:00"
 categories: [science]
 description: "Air sampling during controlled influenza infection found that the amount of infectious virus a person expels varies by orders of magnitude, and that nasal viral load does not predict it."
 ---

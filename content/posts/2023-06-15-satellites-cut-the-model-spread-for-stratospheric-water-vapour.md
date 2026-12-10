@@ -1,7 +1,7 @@
 ---
 slug: "satellites-cut-the-model-spread-for-stratospheric-water-vapour"
 title: "Satellites cut the model spread for stratospheric water vapour"
-date: "2023-06-15T11:05:00+08:00"
+date: "2023-06-15T11:08:00+08:00"
 categories: [science]
 description: "An observational constraint halves the upper tail of climate model projections for how much stratospheric water vapour rises per degree of warming."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "grain-engineering-raises-the-efficiency-of-near-infrared-perovskite-leds"
 title: "Grain engineering raises the efficiency of near-infrared perovskite LEDs"
-date: "2024-12-30T18:20:00+08:00"
+date: "2024-12-30T18:23:00+08:00"
 categories: [science]
 description: "Metal halide perovskites emit efficiently in the near infrared, and controlling the grain structure of the film is what raises a device towards the efficiencies that the material promises."
 ---

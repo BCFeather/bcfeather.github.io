@@ -1,7 +1,7 @@
 ---
 slug: "a-hundred-generations-of-equality-in-neolithic-villages"
 title: "A Neolithic village narrows household wealth over a hundred generations"
-date: "2025-04-22T09:05:00+08:00"
+date: "2025-04-22T09:08:00+08:00"
 categories: [science]
 description: "Household data from a prehistoric settlement suggest that wealth differences narrowed rather than widened after farming took hold, a *PNAS* analysis argues."
 ---

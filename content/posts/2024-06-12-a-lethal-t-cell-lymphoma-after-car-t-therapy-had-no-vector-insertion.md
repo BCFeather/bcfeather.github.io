@@ -1,7 +1,7 @@
 ---
 slug: "a-lethal-t-cell-lymphoma-after-car-t-therapy-had-no-vector-insertion"
 title: "A lethal T-cell lymphoma after CAR-T therapy had no vector insertion"
-date: "2024-06-12T17:00:00+08:00"
+date: "2024-06-12T17:03:00+08:00"
 categories: [science]
 description: "Among 724 patients treated since 2016, one developed a fatal T-cell lymphoma after axicabtagene ciloleucel, and deep profiling found no oncogenic retroviral integration, only EBV positivity and clonal haematopoiesis in both tumours."
 ---

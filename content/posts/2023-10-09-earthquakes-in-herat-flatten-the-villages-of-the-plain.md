@@ -1,7 +1,7 @@
 ---
 slug: "earthquakes-in-herat-flatten-the-villages-of-the-plain"
 title: "Earthquakes in Herat flatten the villages of the plain"
-date: "2023-10-09T20:00:00+08:00"
+date: "2023-10-09T20:03:00+08:00"
 categories: [news]
 description: "A series of quakes near Herat destroys the mud houses of the districts west of the city and kills more than two thousand people, and the survivors spend the nights in the open with the winter coming."
 ---

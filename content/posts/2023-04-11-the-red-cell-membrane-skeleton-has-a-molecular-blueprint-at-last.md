@@ -1,7 +1,7 @@
 ---
 slug: "the-red-cell-membrane-skeleton-has-a-molecular-blueprint-at-last"
 title: "The red cell membrane skeleton has a molecular blueprint at last"
-date: "2023-04-11T09:00:00+08:00"
+date: "2023-04-11T09:03:00+08:00"
 categories: [science]
 description: "A reconstruction of the spectrin actin junction complex from pig red cells shows how adducin caps one end flexibly, how tropomodulin with SH3BGRL2 caps the other absolutely, and how dematin closes the ring, explaining how the network stays elastic for months."
 ---

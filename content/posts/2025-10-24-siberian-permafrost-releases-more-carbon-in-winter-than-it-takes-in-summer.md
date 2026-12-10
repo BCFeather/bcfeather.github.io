@@ -1,7 +1,7 @@
 ---
 slug: "siberian-permafrost-releases-more-carbon-in-winter-than-it-takes-in-summer"
 title: "Siberian permafrost releases more carbon in winter than it takes in summer"
-date: "2025-10-24T10:05:00+08:00"
+date: "2025-10-24T10:08:00+08:00"
 categories: [science]
 description: "A tower in Siberia has measured the carbon exchange of thawing permafrost for eleven years, and its data show that the winter release of old carbon is larger than the summer uptake, which reverses the sign of the budget."
 ---

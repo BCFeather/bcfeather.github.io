@@ -1,7 +1,7 @@
 ---
 slug: "a-molecular-catalyst-and-a-mediator-make-ammonia-from-nitrogen"
 title: "A molecular catalyst and a mediator make ammonia from nitrogen"
-date: "2022-08-31T12:00:00+08:00"
+date: "2022-08-31T12:03:00+08:00"
 categories: [science]
 description: "Pairing a nitrogen-fixing molecular complex with a co-catalyst that handles proton-coupled electron transfer raises the selectivity for ammonia at a potential where hydrogen evolution would otherwise dominate."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "chinas-manufacturing-index-dips-to-49-6"
 title: "China's manufacturing index dips to 49.6"
-date: "2022-05-31T09:20:00+08:00"
+date: "2022-05-31T09:23:00+08:00"
 categories: [economy]
 description: "The May survey published on 31 May showed the second month below 50 as lockdowns cut orders."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "american-import-prices-rose-2-per-cent-in-january"
 title: "American import prices rose 2 per cent in January"
-date: "2022-02-17T09:20:00+08:00"
+date: "2022-02-17T09:30:00+08:00"
 categories: [economy]
 description: "The report on 17 February showed the fastest gain since 2011."
 ---

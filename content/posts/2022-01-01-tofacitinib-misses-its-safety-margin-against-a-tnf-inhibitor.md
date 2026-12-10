@@ -1,7 +1,7 @@
 ---
 slug: "tofacitinib-misses-its-safety-margin-against-a-tnf-inhibitor"
 title: "Tofacitinib misses its safety margin against a TNF inhibitor over four years"
-date: "2022-01-01T09:05:00+08:00"
+date: "2022-01-01T09:08:00+08:00"
 categories: [science]
 description: "Tofacitinib carried more cancers than a TNF inhibitor over four years, and the trial missed its own noninferiority margin, the authors report in *The New England Journal of Medicine*."
 ---

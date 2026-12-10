@@ -1,7 +1,7 @@
 ---
 slug: "a-superhydrophobic-framework-membrane-separates-ethanol-fast"
 title: "A superhydrophobic framework membrane separates ethanol fast"
-date: "2022-10-20T13:00:00+08:00"
+date: "2022-10-20T13:03:00+08:00"
 categories: [science]
 description: "A flexible metal-organic framework nanosheet membrane with a faveolate pattern and a superhydrophobic surface reaches a separation factor of 8.9 for dilute ethanol in water at forty degrees, with ultrafast flux."
 ---

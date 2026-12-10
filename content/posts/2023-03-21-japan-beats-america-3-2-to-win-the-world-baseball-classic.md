@@ -1,7 +1,7 @@
 ---
 slug: "japan-beats-america-3-2-to-win-the-world-baseball-classic"
 title: "Japan beats America 3-2 to win the World Baseball Classic"
-date: "2023-03-21T09:20:00+08:00"
+date: "2023-03-21T09:23:00+08:00"
 categories: [sport]
 description: "A two-run double in the fourth and a save in the ninth gave Japan the title in Miami on 21 March."
 ---

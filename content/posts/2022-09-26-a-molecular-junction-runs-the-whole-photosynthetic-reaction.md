@@ -1,7 +1,7 @@
 ---
 slug: "a-molecular-junction-runs-the-whole-photosynthetic-reaction"
 title: "A molecular junction runs the whole photosynthetic reaction"
-date: "2022-09-26T11:00:00+08:00"
+date: "2022-09-26T11:03:00+08:00"
 categories: [science]
 description: "A bridge that holds a water-oxidizing catalyst and a reduction catalyst at a fixed distance lets light drive both half-reactions at once, and the measurement of the two rates shows where the yield is lost."
 ---

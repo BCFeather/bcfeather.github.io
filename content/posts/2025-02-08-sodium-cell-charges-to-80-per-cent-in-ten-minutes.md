@@ -1,7 +1,7 @@
 ---
 slug: "sodium-cell-charges-to-80-per-cent-in-ten-minutes"
 title: "A sodium cell charges to 80 per cent in ten minutes and lasts 3,000 cycles"
-date: "2025-02-08T09:05:00+08:00"
+date: "2025-02-08T09:08:00+08:00"
 categories: [technology]
 description: "A sodium-ion cell reaches 80 per cent charge in ten minutes and keeps 88 per cent of its capacity after 3,000 cycles, which is the combination that lithium iron phosphate has not managed at that rate."
 ---

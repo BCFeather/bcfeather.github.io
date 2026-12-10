@@ -1,7 +1,7 @@
 ---
 slug: "barley-domestication-traced-haplotype-by-haplotype"
 title: "Barley domestication traced haplotype by haplotype"
-date: "2025-09-24T09:30:00+08:00"
+date: "2025-09-24T09:33:00+08:00"
 categories: [science]
 description: "Whole-genome sequences from 682 genebank lines and 23 archaeological specimens locate the founding population of domesticated barley in the Fertile Crescent."
 ---

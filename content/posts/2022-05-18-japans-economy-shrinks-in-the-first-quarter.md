@@ -1,7 +1,7 @@
 ---
 slug: "japans-economy-shrinks-in-the-first-quarter"
 title: "Japan's economy shrinks in the first quarter"
-date: "2022-05-18T09:20:00+08:00"
+date: "2022-05-18T09:30:00+08:00"
 categories: [economy]
 description: "The figures published on 18 May showed output falling 0.2 per cent as imports rose and consumption stalled."
 ---

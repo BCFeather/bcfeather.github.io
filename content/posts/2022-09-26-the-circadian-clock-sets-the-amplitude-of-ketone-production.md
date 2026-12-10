@@ -1,7 +1,7 @@
 ---
 slug: "the-circadian-clock-sets-the-amplitude-of-ketone-production"
 title: "The circadian clock sets the amplitude of ketone production"
-date: "2022-09-26T09:00:00+08:00"
+date: "2022-09-26T09:03:00+08:00"
 categories: [science]
 description: "Caloric restriction gives blood ketones a large daily rhythm, and clock proteins bind PPAR alpha to make the ketogenic programme rhythmic, so the same restriction applied at another time gives a smaller response."
 ---

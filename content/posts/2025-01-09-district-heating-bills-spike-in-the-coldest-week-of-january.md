@@ -1,7 +1,7 @@
 ---
 slug: "district-heating-bills-spike-in-the-coldest-week-of-january"
 title: "District heating bills spike in the coldest week of January"
-date: "2025-01-09T21:05:00+08:00"
+date: "2025-01-09T21:08:00+08:00"
 categories: [society]
 description: "The northern cities heat their flats from the middle of November to the middle of March, and the coldest week of January is when the system is tested. The bill is fixed and the comfort is not."
 ---

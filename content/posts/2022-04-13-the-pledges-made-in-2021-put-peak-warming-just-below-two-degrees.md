@@ -1,7 +1,7 @@
 ---
 slug: "the-pledges-made-in-2021-put-peak-warming-just-below-two-degrees"
 title: "The pledges made in 2021 put peak warming just below two degrees"
-date: "2022-04-13T11:00:00+08:00"
+date: "2022-04-13T11:03:00+08:00"
 categories: [society]
 description: "Full implementation of the pledges submitted through 2021 gives a best estimate of 1.9 to 2.0 °C of peak warming, with a 5 to 95 per cent range from 1.4 to 2.8 °C."
 ---

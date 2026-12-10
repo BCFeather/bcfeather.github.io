@@ -1,7 +1,7 @@
 ---
 slug: "volumetric-printing-that-reads-the-part-it-is-making"
 title: "Volumetric printer reads the part it is making"
-date: "2025-09-03T10:00:00+08:00"
+date: "2025-09-03T10:24:00+08:00"
 categories: [technology]
 description: "A printing method that images the growing part and adjusts the next exposure lets structures wrap around cells and opaque surfaces."
 ---

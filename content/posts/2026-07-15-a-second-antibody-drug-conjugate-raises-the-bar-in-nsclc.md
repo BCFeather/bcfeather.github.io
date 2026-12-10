@@ -1,7 +1,7 @@
 ---
 slug: "a-second-antibody-drug-conjugate-raises-the-bar-in-nsclc"
 title: "Second antibody-drug conjugate raises the bar in NSCLC"
-date: "2026-07-15T09:20:00+08:00"
+date: "2026-07-15T09:23:00+08:00"
 categories: [science]
 description: "Adding sacituzumab tirumotecan to pembrolizumab nearly tripled progression-free survival in PD-L1-positive advanced lung cancer."
 ---

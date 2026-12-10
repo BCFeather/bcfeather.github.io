@@ -1,7 +1,7 @@
 ---
 slug: "inflation-cools-to-two-point-three-and-the-tariffs-are-not-there-yet"
 title: "Inflation cools to 2.3 per cent and the tariffs are not there yet"
-date: "2025-05-13T14:05:00+08:00"
+date: "2025-05-13T14:08:00+08:00"
 categories: [economy]
 description: "American consumer prices rose 2.3 per cent in the year to April and core prices 2.8 per cent, a third month of cooling in which the new tariffs had barely appeared."
 ---

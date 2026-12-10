@@ -1,7 +1,7 @@
 ---
 slug: "the-world-court-finds-myanmar-guilty-of-genocide"
 title: "Myanmar is found guilty of genocide in a first for the world court"
-date: "2026-11-19T22:00:00+08:00"
+date: "2026-11-19T22:03:00+08:00"
 categories: [news]
 description: "The International Court of Justice ruled on 19 November that Myanmar committed genocide against the Rohingya, the first time the court has found an entire state responsible for the crime."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-superconductor-that-owes-its-behaviour-to-geometry"
 title: "Superconductor that owes its behaviour to geometry"
-date: "2025-02-05T20:40:00+08:00"
+date: "2025-02-05T20:43:00+08:00"
 categories: [science]
 description: "Measurements of magic-angle twisted bilayer graphene in *Nature* show a superfluid stiffness far larger than ordinary theory predicts, which points to the quantum geometry of the flat band rather than to conventional electron interactions."
 ---

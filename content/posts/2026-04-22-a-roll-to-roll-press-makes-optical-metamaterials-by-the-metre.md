@@ -1,7 +1,7 @@
 ---
 slug: "a-roll-to-roll-press-makes-optical-metamaterials-by-the-metre"
 title: "A roll-to-roll press makes optical metamaterials by the metre"
-date: "2026-04-22T23:00:00+08:00"
+date: "2026-04-22T23:03:00+08:00"
 categories: [science]
 description: "A printing process that writes nanoscale structures on a moving web produced optical metamaterials at a speed no lithography line could match, the group reports in *Nature*."
 ---

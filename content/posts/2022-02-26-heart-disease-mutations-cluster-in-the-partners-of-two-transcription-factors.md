@@ -1,7 +1,7 @@
 ---
 slug: "heart-disease-mutations-cluster-in-the-partners-of-two-transcription-factors"
 title: "Heart disease mutations cluster in the partners of two transcription factors"
-date: "2022-02-26T14:05:00+08:00"
+date: "2022-02-26T14:08:00+08:00"
 categories: [science]
 description: "Mapping the protein interactomes of GATA4 and TBX5 in human cardiac progenitors, then screening 9,000 exomes, shows that congenital heart disease variants enrich in the proteins these factors bind."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "40000-signs-a-notation-that-makes-signed-languages-comparable"
 title: "40,000 signs: a notation that makes signed languages comparable"
-date: "2025-11-07T16:05:00+08:00"
+date: "2025-11-07T16:08:00+08:00"
 categories: [culture]
 description: "A dictionary project has published 40,000 signs from 12 signed languages in a single searchable format, and the interesting result is that the notation had to be designed before the entries could be compared."
 ---

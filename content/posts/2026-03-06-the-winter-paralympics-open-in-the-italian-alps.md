@@ -1,7 +1,7 @@
 ---
 slug: "the-winter-paralympics-open-in-the-italian-alps"
 title: "The winter Paralympics open in the Italian Alps"
-date: "2026-03-06T20:00:00+08:00"
+date: "2026-03-06T20:03:00+08:00"
 categories: [news]
 description: "The winter Paralympics opened in Milan and Cortina on 6 March and will run to the 15th with 600 athletes from 50 delegations competing in the six sports across the same venues as the Olympics."
 ---

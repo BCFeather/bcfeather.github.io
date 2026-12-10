@@ -1,7 +1,7 @@
 ---
 slug: "carbon-offsets-turn-out-to-be-failing-in-the-forest"
 title: "Carbon offsets turn out to be failing in the forest"
-date: "2023-08-24T09:30:00+08:00"
+date: "2023-08-24T09:33:00+08:00"
 categories: [science]
 description: "A matched-control evaluation of forest offset projects finds that the emission reductions most of them claim are not additional to what would have happened anyway."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "searching-online-makes-false-claims-more-believable"
 title: "Searching online makes false claims more believable"
-date: "2023-12-20T13:00:00+08:00"
+date: "2023-12-20T13:03:00+08:00"
 categories: [science]
 description: "Five experiments find that people who search the internet to check a false claim come away more convinced of it, an effect that grows with the persuasiveness of the search results and with the searcher's skill."
 ---

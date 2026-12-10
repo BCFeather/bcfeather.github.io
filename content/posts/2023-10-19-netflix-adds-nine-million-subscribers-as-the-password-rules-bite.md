@@ -1,7 +1,7 @@
 ---
 slug: "netflix-adds-nine-million-subscribers-as-the-password-rules-bite"
 title: "Netflix adds nine million subscribers as the password rules bite"
-date: "2023-10-19T09:20:00+08:00"
+date: "2023-10-19T09:30:00+08:00"
 categories: [business]
 description: "The third quarter was the strongest of the year for the streaming service, and the company raised the prices of its two cheaper plans in America and Britain."
 ---

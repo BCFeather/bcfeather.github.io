@@ -1,7 +1,7 @@
 ---
 slug: "a-microneedle-patch-delivers-insulin-and-glucagon-in-turn"
 title: "A microneedle patch delivers insulin and glucagon in turn"
-date: "2022-11-30T21:00:00+08:00"
+date: "2022-11-30T21:03:00+08:00"
 categories: [science]
 description: "Phenylboronic acid units in a microneedle matrix flip the polymer charge as glucose binds, so a negatively charged insulin and a positively charged glucagon analogue are released in opposite directions, and diabetic mice and minipigs hold their glucose for more than a day."
 ---

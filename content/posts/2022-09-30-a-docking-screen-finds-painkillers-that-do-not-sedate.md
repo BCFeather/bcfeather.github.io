@@ -1,7 +1,7 @@
 ---
 slug: "a-docking-screen-finds-painkillers-that-do-not-sedate"
 title: "A docking screen finds painkillers that do not sedate"
-date: "2022-09-30T09:00:00+08:00"
+date: "2022-09-30T09:03:00+08:00"
 categories: [science]
 description: "Docking 301 million virtual molecules against the alpha-2A adrenergic receptor produced agonists that relieve pain in several animal models without the sedation of dexmedetomidine."
 ---

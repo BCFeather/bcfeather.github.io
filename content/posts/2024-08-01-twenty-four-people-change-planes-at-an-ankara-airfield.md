@@ -1,7 +1,7 @@
 ---
 slug: "twenty-four-people-change-planes-at-an-ankara-airfield"
 title: "Twenty-four people change planes at an Ankara airfield"
-date: "2024-08-01T23:00:00+08:00"
+date: "2024-08-01T23:03:00+08:00"
 categories: [news]
 description: "Seven countries and months of quiet talks bring the reporter, the marine and the critic out of Russian prisons, and Berlin pays for the exchange with the man it had convicted of a murder in a park."
 ---

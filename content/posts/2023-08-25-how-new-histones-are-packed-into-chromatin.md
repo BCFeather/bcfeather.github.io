@@ -1,7 +1,7 @@
 ---
 slug: "how-new-histones-are-packed-into-chromatin"
 title: "How new histones are packed into chromatin"
-date: "2023-08-25T09:20:00+08:00"
+date: "2023-08-25T09:23:00+08:00"
 categories: [science]
 description: "A structure of the chromatin assembly factor CAF-1 holding a histone tetramer shows how new nucleosomes are deposited behind a replication fork."
 ---

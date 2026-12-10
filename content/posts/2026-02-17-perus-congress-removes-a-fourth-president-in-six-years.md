@@ -1,7 +1,7 @@
 ---
 slug: "perus-congress-removes-a-fourth-president-in-six-years"
 title: "Peru's Congress removes a fourth president in six years"
-date: "2026-02-17T20:00:00+08:00"
+date: "2026-02-17T20:03:00+08:00"
 categories: [news]
 description: "The Peruvian Congress removed President José Jerí on 17 February over the influence trafficking inquiry and the political crisis, and swore in the chamber's new speaker, José María Balcázar, as his successor."
 ---

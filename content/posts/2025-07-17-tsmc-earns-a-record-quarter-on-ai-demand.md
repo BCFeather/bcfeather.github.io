@@ -1,7 +1,7 @@
 ---
 slug: "tsmc-earns-a-record-quarter-on-ai-demand"
 title: "TSMC earns a record quarter on AI demand"
-date: "2025-07-17T09:20:00+08:00"
+date: "2025-07-17T09:23:00+08:00"
 categories: [business]
 description: "TSMC reported record profit in the second quarter on 17 July, with revenue up 44 per cent and high performance computing accounting for 60 per cent of it."
 ---

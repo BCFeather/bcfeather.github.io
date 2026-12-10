@@ -1,7 +1,7 @@
 ---
 slug: "the-thermostat-and-the-bill-that-arrives-in-january"
 title: "The thermostat and the bill that arrives in January"
-date: "2025-12-16T08:00:00+08:00"
+date: "2025-12-16T08:03:00+08:00"
 categories: [essay]
 description: "A cold month, a house that holds its heat badly, and the arithmetic of a winter that has made the meter the most political object in the room."
 ---

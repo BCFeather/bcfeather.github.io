@@ -1,7 +1,7 @@
 ---
 slug: "the-human-green-cone-pigment-cycles-more-slowly-than-rhodopsin"
 title: "The human green cone pigment cycles more slowly than rhodopsin"
-date: "2022-12-03T12:00:00+08:00"
+date: "2022-12-03T12:03:00+08:00"
 categories: [science]
 description: "Room-temperature pump-probe spectroscopy of the human green cone pigment resolves all the major intermediates between a picosecond and a millisecond, and their kinetics are consistently slower than those of bovine rhodopsin."
 ---

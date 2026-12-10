@@ -1,7 +1,7 @@
 ---
 slug: "the-ecb-pauses-at-two-per-cent-and-says-it-is-in-a-good-place"
 title: "ECB pauses at 2 per cent and says it is in a good place"
-date: "2025-07-24T14:05:00+08:00"
+date: "2025-07-24T14:08:00+08:00"
 categories: [economy]
 description: "The European Central Bank left its deposit rate at 2 per cent on 24 July, ending a run of seven consecutive cuts and describing the current setting as appropriate for an uncertain year."
 ---

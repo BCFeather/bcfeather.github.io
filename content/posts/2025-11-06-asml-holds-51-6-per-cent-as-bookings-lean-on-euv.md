@@ -1,7 +1,7 @@
 ---
 slug: "asml-holds-51-6-per-cent-as-bookings-lean-on-euv"
 title: "ASML holds 51.6 per cent as bookings lean on EUV"
-date: "2025-11-06T08:00:00+08:00"
+date: "2025-11-06T08:03:00+08:00"
 categories: [business]
 description: "ASML's third quarter reported 7.5 billion euros of net sales, a 51.6 per cent gross margin and bookings of 5.4 billion euros, of which 3.6 billion was EUV."
 ---

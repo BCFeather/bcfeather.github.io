@@ -1,7 +1,7 @@
 ---
 slug: "the-uk-biobank-releases-150119-whole-genomes"
 title: "Whole-genome sequences from 150,119 UK Biobank participants arrive with structural variants and microsatellites included"
-date: "2022-07-05T10:00:00+08:00"
+date: "2022-07-05T10:03:00+08:00"
 categories: [science]
 description: "The release lists 585 million single-nucleotide polymorphisms, 895,055 structural variants and 2,536,688 microsatellites across three ancestry cohorts, with a haplotype panel for imputation."
 ---

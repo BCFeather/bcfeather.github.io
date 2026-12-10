@@ -1,7 +1,7 @@
 ---
 slug: "mammals-mutate-at-a-rate-set-by-how-long-they-live"
 title: "Mammals mutate at a rate set by how long they live"
-date: "2022-04-27T10:00:00+08:00"
+date: "2022-04-27T10:03:00+08:00"
 categories: [science]
 description: "Across 16 species, whole-genome sequencing of 208 intestinal crypts found the somatic mutation rate per year falling as lifespan rises, so that lifetime burden varied only about threefold."
 ---

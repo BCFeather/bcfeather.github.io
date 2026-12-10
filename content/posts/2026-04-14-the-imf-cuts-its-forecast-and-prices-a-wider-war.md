@@ -1,7 +1,7 @@
 ---
 slug: "the-imf-cuts-its-forecast-and-prices-a-wider-war"
 title: "The IMF cuts its forecast and prices a wider war"
-date: "2026-04-14T22:00:00+08:00"
+date: "2026-04-14T22:03:00+08:00"
 categories: [economy]
 description: "The fund lowered global growth to 3.1 per cent and raised its inflation forecast to 4.4 per cent, and it published two scenarios in which the strait stays shut and the numbers get much worse."
 ---

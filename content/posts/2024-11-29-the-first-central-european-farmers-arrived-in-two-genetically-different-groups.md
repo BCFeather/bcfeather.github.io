@@ -1,7 +1,7 @@
 ---
 slug: "the-first-central-european-farmers-arrived-in-two-genetically-different-groups"
 title: "The first central European farmers arrived in two genetically different groups"
-date: "2024-11-29T15:00:00+08:00"
+date: "2024-11-29T15:03:00+08:00"
 categories: [science]
 description: "Genome-wide data from 250 individuals at Linearbandkeramik sites showed that eastern sites carried systematically more hunter-gatherer ancestry than western ones, and that the two groups had different histories of mixing."
 ---

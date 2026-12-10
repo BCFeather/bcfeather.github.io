@@ -1,7 +1,7 @@
 ---
 slug: "american-consumer-confidence-falls-to-110-5"
 title: "American consumer confidence falls to 110.5"
-date: "2022-02-22T09:20:00+08:00"
+date: "2022-02-22T09:23:00+08:00"
 categories: [economy]
 description: "The survey on 22 February showed the mood darkening as prices rose."
 ---

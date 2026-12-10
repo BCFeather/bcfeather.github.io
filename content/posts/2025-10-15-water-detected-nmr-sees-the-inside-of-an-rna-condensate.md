@@ -1,7 +1,7 @@
 ---
 slug: "water-detected-nmr-sees-the-inside-of-an-rna-condensate"
 title: "Water-detected NMR sees the inside of an RNA condensate"
-date: "2025-10-15T14:00:00+08:00"
+date: "2025-10-15T14:03:00+08:00"
 categories: [science]
 description: "Using water-detected nuclear magnetic resonance, researchers observed the internal structure and dynamics of condensates formed by repeat-expansion RNA, a class of droplets linked to neurodegenerative disease."
 ---

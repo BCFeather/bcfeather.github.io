@@ -1,7 +1,7 @@
 ---
 slug: "a-mask-that-condenses-breath-and-reads-its-markers-in-place"
 title: "A mask that condenses breath and reads its markers in place"
-date: "2024-08-29T09:00:00+08:00"
+date: "2024-08-29T09:03:00+08:00"
 categories: [technology]
 description: "EBCare cools exhaled breath into droplets, moves them past electrochemical sensors and sends the result to a phone, indoors and outdoors."
 ---

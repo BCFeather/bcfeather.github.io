@@ -1,7 +1,7 @@
 ---
 slug: "eurozone-inflation-reaches-10-7-per-cent"
 title: "Eurozone inflation reaches 10.7 per cent"
-date: "2022-10-31T09:20:00+08:00"
+date: "2022-10-31T09:23:00+08:00"
 categories: [economy]
 description: "The October flash estimate was another record, and the central bank raised rates by another 75 basis points a day later."
 ---

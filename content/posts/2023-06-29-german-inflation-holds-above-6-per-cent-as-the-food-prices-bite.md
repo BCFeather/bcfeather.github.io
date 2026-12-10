@@ -1,7 +1,7 @@
 ---
 slug: "german-inflation-holds-above-6-per-cent-as-the-food-prices-bite"
 title: "German inflation holds above 6 per cent as the food prices bite"
-date: "2023-06-29T09:20:00+08:00"
+date: "2023-06-29T09:37:00+08:00"
 categories: [economy]
 description: "The June figure was 6.4 per cent on the national measure and 6.8 on the European one, with the food and the services the lines that did not yield."
 ---

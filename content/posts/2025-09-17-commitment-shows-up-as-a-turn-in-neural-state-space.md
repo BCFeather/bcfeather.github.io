@@ -1,7 +1,7 @@
 ---
 slug: "commitment-shows-up-as-a-turn-in-neural-state-space"
 title: "Commitment shows up as a right-angled turn in neural state space"
-date: "2025-09-17T09:30:00+08:00"
+date: "2025-09-17T09:33:00+08:00"
 categories: [science]
 description: "Recordings from rat frontal cortex and striatum show decisions forming in two successive dynamical regimes, with a transition that behaves like the moment of commitment."
 ---

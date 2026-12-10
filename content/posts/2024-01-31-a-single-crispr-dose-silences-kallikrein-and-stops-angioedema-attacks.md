@@ -1,7 +1,7 @@
 ---
 slug: "a-single-crispr-dose-silences-kallikrein-and-stops-angioedema-attacks"
 title: "A single CRISPR dose silences kallikrein and stops angioedema attacks"
-date: "2024-01-31T09:00:00+08:00"
+date: "2024-01-31T09:03:00+08:00"
 categories: [science]
 description: "In ten patients with hereditary angioedema, one infusion of NTLA-2002 lowered plasma kallikrein by 67 to 95 per cent depending on dose and cut attack frequency by about 95 per cent overall, with no severe adverse events."
 ---

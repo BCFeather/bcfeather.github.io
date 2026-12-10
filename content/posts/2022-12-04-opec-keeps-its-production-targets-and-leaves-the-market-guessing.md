@@ -1,7 +1,7 @@
 ---
 slug: "opec-keeps-its-production-targets-and-leaves-the-market-guessing"
 title: "OPEC+ keeps its production targets and leaves the market guessing about December"
-date: "2022-12-04T22:00:00+08:00"
+date: "2022-12-04T22:03:00+08:00"
 categories: [economy]
 description: "The group confirmed the two-million-barrel cut it agreed in October, and its members are producing well below their quotas."
 ---

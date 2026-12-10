@@ -1,7 +1,7 @@
 ---
 slug: "fish-grew-new-kinds-of-teeth-and-then-multiplied"
 title: "Fish grew new kinds of teeth and then multiplied"
-date: "2025-02-26T14:05:00+08:00"
+date: "2025-02-26T14:08:00+08:00"
 categories: [science]
 description: "A comparative study of fish dentitions published in the *Proceedings of the Royal Society B* finds that lineages which evolved a new kind of tooth more easily diversified faster, which supports the idea that a key innovation can open a niche."
 ---

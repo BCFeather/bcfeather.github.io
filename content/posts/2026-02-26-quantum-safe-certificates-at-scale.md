@@ -1,7 +1,7 @@
 ---
 slug: "quantum-safe-certificates-at-scale"
 title: "Quantum-safe certificates at scale"
-date: "2026-02-26T16:00:00+08:00"
+date: "2026-02-26T16:03:00+08:00"
 categories: [technology]
 description: "A certificate authority has issued its first million post-quantum certificates, using a hybrid key exchange and a lattice signature. The migration is a compatibility problem disguised as a cryptographic one."
 ---

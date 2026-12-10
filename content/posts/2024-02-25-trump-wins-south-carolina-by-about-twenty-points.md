@@ -1,7 +1,7 @@
 ---
 slug: "trump-wins-south-carolina-by-about-twenty-points"
 title: "Trump wins South Carolina by about twenty points"
-date: "2024-02-25T21:08:00+08:00"
+date: "2024-02-25T21:11:00+08:00"
 categories: [news]
 description: "Donald Trump defeated Nikki Haley in her home state on 24 February, taking about 60 per cent of the vote to her 39.5, and winning all fifty of the state's delegates under its winner-takes-all rules."
 ---

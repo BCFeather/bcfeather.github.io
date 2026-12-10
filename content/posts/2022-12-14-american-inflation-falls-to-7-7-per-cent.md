@@ -1,7 +1,7 @@
 ---
 slug: "american-inflation-falls-to-7-7-per-cent"
 title: "American inflation falls to 7.7 per cent"
-date: "2022-12-14T09:20:00+08:00"
+date: "2022-12-14T09:30:00+08:00"
 categories: [economy]
 description: "The October report came in below forecast on 10 November, and the stock market had its best day in two years."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "bat-stem-cells-carry-a-heavy-load-of-viral-sequences-and-shrug"
 title: "Bat stem cells carry a heavy load of viral sequences and shrug"
-date: "2023-02-21T09:00:00+08:00"
+date: "2023-02-21T09:03:00+08:00"
 categories: [science]
 description: "Induced pluripotent stem cells from two bat species shared a gene expression profile resembling virus challenged cells and carried many endogenous viral sequences, mostly retroviruses, suggesting tolerance rather than resistance."
 ---

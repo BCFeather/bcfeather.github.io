@@ -1,7 +1,7 @@
 ---
 slug: "a-metasurface-emits-entangled-photon-pairs-on-resonance"
 title: "A metasurface with sharp resonances emits entangled photon pairs"
-date: "2022-08-31T15:00:00+08:00"
+date: "2022-08-31T15:03:00+08:00"
 categories: [science]
 description: "High-quality-factor resonances in a patterned semiconductor slab boost spontaneous parametric downconversion, so a layer thinner than a wavelength emits entangled photons in narrow bands that lithography selects."
 ---

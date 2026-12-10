@@ -1,7 +1,7 @@
 ---
 slug: "the-yunxian-skull-joins-a-long-standing-asian-lineage-of-homo"
 title: "The Yunxian skull joins a long-standing Asian lineage of Homo"
-date: "2025-09-27T10:05:00+08:00"
+date: "2025-09-27T10:08:00+08:00"
 categories: [science]
 description: "A reconstructed million-year-old cranium from Hubei carries a mosaic of primitive and derived features and falls within the Asian lineage that includes the Denisovans."
 ---

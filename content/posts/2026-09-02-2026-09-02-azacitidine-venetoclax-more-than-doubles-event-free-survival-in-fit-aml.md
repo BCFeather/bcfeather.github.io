@@ -1,7 +1,7 @@
 ---
 slug: "2026-09-02-azacitidine-venetoclax-more-than-doubles-event-free-survival-in-fit-aml"
 title: "Azacitidine-venetoclax more than doubles event-free survival in fit AML"
-date: "2026-09-02T10:05:00+08:00"
+date: "2026-09-02T10:08:00+08:00"
 categories: [science]
 description: "A randomized phase 2 trial in *The New England Journal of Medicine* found 14.5 months of event-free survival with azacitidine and venetoclax against 6.2 months with induction chemotherapy in adults with acute myeloid leukaemia."
 ---

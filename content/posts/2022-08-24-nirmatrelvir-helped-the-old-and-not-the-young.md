@@ -1,7 +1,7 @@
 ---
 slug: "nirmatrelvir-helped-the-old-and-not-the-young"
 title: "Nirmatrelvir helped the old and not the young"
-date: "2022-08-24T10:00:00+08:00"
+date: "2022-08-24T10:03:00+08:00"
 categories: [science]
 description: "Among 109,254 eligible adults during the Omicron surge, nirmatrelvir was associated with a hospitalization hazard ratio of 0.27 and a death hazard ratio of 0.21 in those aged 65 or older, while no benefit appeared between 40 and 64."
 ---

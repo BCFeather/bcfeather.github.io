@@ -1,7 +1,7 @@
 ---
 slug: "a-chiral-supercurrent-flows-along-quantum-hall-edges"
 title: "A chiral supercurrent flows along quantum Hall edges"
-date: "2023-11-29T15:00:00+08:00"
+date: "2023-11-29T15:03:00+08:00"
 categories: [science]
 description: "Ultra-narrow Josephson junctions in encapsulated graphene nanoribbons carry a supercurrent along a quantum Hall edge channel, with the doubled flux periodicity expected of a chiral junction."
 ---

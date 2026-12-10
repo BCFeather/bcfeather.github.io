@@ -1,7 +1,7 @@
 ---
 slug: "remote-teams-produce-fewer-breakthroughs"
 title: "Remote teams produce fewer breakthroughs"
-date: "2023-11-29T11:05:00+08:00"
+date: "2023-11-29T11:08:00+08:00"
 categories: [science]
 description: "An analysis of 20 million research articles and four million patents from the past half century finds that teams spread across cities are less likely to produce work that disrupts a field, and that the disadvantage grows as collaboration becomes more common."
 ---

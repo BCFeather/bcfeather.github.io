@@ -1,7 +1,7 @@
 ---
 slug: "a-laser-cavity-that-scales-without-losing-single-mode-operation"
 title: "A laser cavity that scales without losing single-mode operation"
-date: "2022-06-29T10:07:00+08:00"
+date: "2022-06-29T10:17:00+08:00"
 categories: [science]
 description: "A photonic crystal cavity with an open Dirac singularity emits in a single transverse mode over a large area, which lets a surface laser be scaled up."
 ---

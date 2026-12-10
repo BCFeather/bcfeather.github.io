@@ -1,7 +1,7 @@
 ---
 slug: "a-tunnel-transistor-switches-at-0-3-volts"
 title: "A tunnel transistor switches at 0.3 volts on 28 millivolts per decade"
-date: "2025-01-21T10:05:00+08:00"
+date: "2025-01-21T10:08:00+08:00"
 categories: [technology]
 description: "A tunnel junction built from two layers of a layered semiconductor switches at 0.3 volts with a subthreshold swing below the thermal limit."
 ---

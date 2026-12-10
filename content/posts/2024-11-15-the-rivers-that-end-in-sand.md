@@ -1,7 +1,7 @@
 ---
 slug: "the-rivers-that-end-in-sand"
 title: "The rivers that end in sand"
-date: "2024-11-15T09:05:00+08:00"
+date: "2024-11-15T09:08:00+08:00"
 categories: [culture]
 description: "The Tarim runs across a desert of moving dunes, and the poplar corridors along its channels depend on a water table that the allocation decides."
 ---

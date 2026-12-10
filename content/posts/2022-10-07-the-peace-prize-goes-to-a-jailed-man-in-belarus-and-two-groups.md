@@ -1,7 +1,7 @@
 ---
 slug: "the-peace-prize-goes-to-a-jailed-man-in-belarus-and-two-groups"
 title: "The Peace Prize goes to a jailed man in Belarus and two groups that document a war"
-date: "2022-10-07T23:00:00+08:00"
+date: "2022-10-07T23:03:00+08:00"
 categories: [news]
 description: "Ales Bialiatski, Memorial and the Center for Civil Liberties share the peace prize for work done under pressure in three countries."
 ---

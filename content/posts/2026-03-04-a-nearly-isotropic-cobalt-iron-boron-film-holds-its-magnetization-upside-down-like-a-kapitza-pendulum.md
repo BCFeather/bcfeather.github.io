@@ -1,7 +1,7 @@
 ---
 slug: "a-nearly-isotropic-cobalt-iron-boron-film-holds-its-magnetization-upside-down-like-a-kapitza-pendulum"
 title: "A nearly isotropic cobalt iron boron film holds its magnetization upside down like a Kapitza pendulum"
-date: "2026-03-04T14:05:00+08:00"
+date: "2026-03-04T14:08:00+08:00"
 categories: [science]
 description: "A growth and annealing protocol that cancels interface and shape anisotropy in cobalt iron boron films lets a spin-transfer torque stabilize magnetization against an applied field at low current, realizing a spintronic analogue of the Kapitza pendulum, *Nature Materials* reports."
 ---

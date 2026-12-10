@@ -1,7 +1,7 @@
 ---
 slug: "ecuador-elects-a-banana-heir-who-promised-to-fight-the-gangs"
 title: "Ecuador elects a banana heir who promised to fight the gangs"
-date: "2023-10-15T22:00:00+08:00"
+date: "2023-10-15T22:03:00+08:00"
 categories: [news]
 description: "Daniel Noboa, at thirty-five, wins the runoff against the candidate of the party of the former president, and takes an office that has the security crisis and the budget of the year on its desk."
 ---

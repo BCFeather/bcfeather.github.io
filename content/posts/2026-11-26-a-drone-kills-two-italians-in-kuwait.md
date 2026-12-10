@@ -1,7 +1,7 @@
 ---
 slug: "a-drone-kills-two-italians-in-kuwait"
 title: "One drone strike in Kuwait kills two Italians"
-date: "2026-11-26T22:00:00+08:00"
+date: "2026-11-26T22:03:00+08:00"
 categories: [news]
 description: "A drone attack on Kuwait on 26 November killed two Italian nationals and wounded a Kuwaiti and a Pakistani, the first such strike on the emirate in the war and one the secretary general called a dangerous escalation."
 ---

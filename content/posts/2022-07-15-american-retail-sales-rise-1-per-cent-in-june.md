@@ -1,7 +1,7 @@
 ---
 slug: "american-retail-sales-rise-1-per-cent-in-june"
 title: "American retail sales rise 1 per cent in June"
-date: "2022-07-15T09:20:00+08:00"
+date: "2022-07-15T09:23:00+08:00"
 categories: [economy]
 description: "The report published on 15 July showed petrol and cars driving a stronger month."
 ---

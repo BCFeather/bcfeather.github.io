@@ -1,7 +1,7 @@
 ---
 slug: "a-gut-metabolite-from-lactobacillus-rebuilt-the-t-cell-stemness-programme-that-pd-1-blockade-depends-on"
 title: "Gut metabolite from a lactic acid bacterium rebuilt the T cell stemness programme that PD-1 blockade depends on"
-date: "2024-03-14T10:05:00+08:00"
+date: "2024-03-14T10:08:00+08:00"
 categories: [science]
 description: "A tryptophan metabolite made by a common gut *Lactobacillus* raised histone acetylation at the *Tcf7* super-enhancer, expanded progenitor exhausted CD8 T cells and improved checkpoint blockade in mice, the authors report in *Cell*."
 ---

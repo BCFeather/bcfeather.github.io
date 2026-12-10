@@ -1,7 +1,7 @@
 ---
 slug: "finland-closes-the-last-crossing-on-its-eastern-border"
 title: "Finland closes the last crossing on its eastern border"
-date: "2023-11-28T22:00:00+08:00"
+date: "2023-11-28T22:03:00+08:00"
 categories: [news]
 description: "The government shuts the Arctic post at Raja-Jooseppi for two weeks and accuses the neighbour of sending the asylum seekers to the line, and the whole frontier goes quiet."
 ---

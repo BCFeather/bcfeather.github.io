@@ -1,7 +1,7 @@
 ---
 slug: "a-plankton-community-kept-changing-after-the-warming-stopped"
 title: "A plankton community kept changing after the warming stopped"
-date: "2022-10-10T12:00:00+08:00"
+date: "2022-10-10T12:03:00+08:00"
 categories: [science]
 description: "A sediment record of planktonic foraminifera shows that assemblages shifted as the last ice age ended and kept reorganizing for thousands of years after the temperature had settled, with the largest response at mid latitudes."
 ---

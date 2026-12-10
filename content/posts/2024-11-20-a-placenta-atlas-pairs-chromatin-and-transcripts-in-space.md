@@ -1,7 +1,7 @@
 ---
 slug: "a-placenta-atlas-pairs-chromatin-and-transcripts-in-space"
 title: "A placenta atlas pairs chromatin and transcripts in space"
-date: "2024-11-20T15:00:00+08:00"
+date: "2024-11-20T15:03:00+08:00"
 categories: [science]
 description: "A spatially resolved multimodal census of the first trimester human placenta paired single-nucleus chromatin accessibility with RNA sequencing and mapped both in tissue, revealing regulatory programmes that resemble those of a tumour."
 ---

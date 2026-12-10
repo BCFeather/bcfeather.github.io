@@ -1,7 +1,7 @@
 ---
 slug: "a-peroxisome-imports-folded-proteins-through-a-gel-like-gate"
 title: "A peroxisome imports folded proteins through a gel-like gate"
-date: "2022-12-08T11:00:00+08:00"
+date: "2022-12-08T11:03:00+08:00"
 categories: [science]
 description: "The peroxisomal membrane protein PEX13 carries a tyrosine-glycine domain that forms a selective hydrogel inside the bilayer, and the receptor PEX5 partitions into it with aromatic motifs and carries folded cargo through."
 ---

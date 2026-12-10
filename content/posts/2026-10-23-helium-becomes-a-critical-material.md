@@ -1,7 +1,7 @@
 ---
 slug: "helium-becomes-a-critical-material"
 title: "Helium becomes a critical material"
-date: "2026-10-23T22:00:00+08:00"
+date: "2026-10-23T22:10:00+08:00"
 categories: [news]
 description: "The American energy department designated helium a critical material on 23 October, citing the chipmaking and the cryogenics that have no substitute, and the refining capacity that the permits have been slow to expand."
 ---

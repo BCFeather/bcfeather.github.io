@@ -1,7 +1,7 @@
 ---
 slug: "an-event-camera-gives-a-car-reflexes-at-a-fiftieth-of-the-bandwidth"
 title: "An event camera gives a car reflexes at a fiftieth of the bandwidth"
-date: "2024-05-29T09:00:00+08:00"
+date: "2024-05-29T09:03:00+08:00"
 categories: [technology]
 description: "Pairing a 20-frame-per-second camera with an event sensor achieved the latency of a 5,000-frame-per-second camera at the bandwidth of a 45-frame-per-second one, without losing detection accuracy."
 ---

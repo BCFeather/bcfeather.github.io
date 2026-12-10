@@ -1,7 +1,7 @@
 ---
 slug: "tooth-enamel-dates-weaning-to-the-month"
 title: "Tooth enamel dates weaning to within three months"
-date: "2026-04-14T11:05:00+08:00"
+date: "2026-04-14T11:08:00+08:00"
 categories: [science]
 description: "Barium-to-calcium ratios in incrementally sampled tooth enamel, measured by laser ablation, place the weaning transition of 34 children from two archaeological sites within a few months. The method turns a single tooth into a monthly calendar."
 ---

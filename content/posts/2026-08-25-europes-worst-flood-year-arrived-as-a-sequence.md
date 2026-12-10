@@ -1,7 +1,7 @@
 ---
 slug: "europes-worst-flood-year-arrived-as-a-sequence"
 title: "Europe's worst flood year arrived as a sequence"
-date: "2026-08-25T16:05:00+08:00"
+date: "2026-08-25T16:08:00+08:00"
 categories: [science]
 description: "A documentary reconstruction finds sixteen major floods across Europe between late 1341 and 1343, four of them with return periods of 500 to 1,000 years, and the clustering is what modern risk plans leave out."
 ---

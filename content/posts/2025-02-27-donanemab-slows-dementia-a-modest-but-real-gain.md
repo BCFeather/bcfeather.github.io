@@ -1,7 +1,7 @@
 ---
 slug: "donanemab-slows-dementia-a-modest-but-real-gain"
 title: "Donanemab slows dementia: a modest but real gain"
-date: "2025-02-27T17:09:00+08:00"
+date: "2025-02-27T17:12:00+08:00"
 categories: [science]
 description: "The TRAILBLAZER-ALZ 2 phase 3 trial, reported in *JAMA*, finds donanemab slows early Alzheimer's disease by about 35 per cent in the key subgroup. A close reading of what the number means, and what the safety profile costs."
 ---

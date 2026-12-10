@@ -1,7 +1,7 @@
 ---
 slug: "astrocyte-leaflets-wrap-clusters-of-synapses-and-share-a-cytosol"
 title: "Astrocyte leaflets wrap clusters of synapses and share a cytosol"
-date: "2025-09-25T11:05:00+08:00"
+date: "2025-09-25T11:08:00+08:00"
 categories: [science]
 description: "Volumetric electron microscopy and calcium imaging show that astrocyte leaflets under 250 nanometres across enwrap ninety per cent of synapses in clusters and are joined into domains by gap junctions."
 ---

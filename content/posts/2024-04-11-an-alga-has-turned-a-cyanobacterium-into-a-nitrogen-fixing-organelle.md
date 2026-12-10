@@ -1,7 +1,7 @@
 ---
 slug: "an-alga-has-turned-a-cyanobacterium-into-a-nitrogen-fixing-organelle"
 title: "An alga has turned a cyanobacterium into a nitrogen-fixing organelle"
-date: "2024-04-11T09:00:00+08:00"
+date: "2024-04-11T09:03:00+08:00"
 categories: [science]
 description: "The cyanobacterium UCYN-A lives inside a marine alga, divides with the host, imports proteins the host encodes and is inherited across generations, which makes it the first known nitrogen-fixing organelle."
 ---

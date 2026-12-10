@@ -1,7 +1,7 @@
 ---
 slug: "two-medical-agents-take-on-the-whole-visit-and-not-just-the-diagnosis"
 title: "Two medical agents take on the whole visit, and not just the diagnosis"
-date: "2026-06-17T19:05:00+08:00"
+date: "2026-06-17T19:08:00+08:00"
 categories: [technology]
 description: "Nature reports MIRA and Google's AMIE managing simulated patients from history-taking to admission, with MIRA beating a six-physician panel on diagnosis and AMIE matching family doctors on management plans."
 ---

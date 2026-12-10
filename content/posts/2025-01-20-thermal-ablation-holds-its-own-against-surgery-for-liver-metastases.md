@@ -1,7 +1,7 @@
 ---
 slug: "thermal-ablation-holds-its-own-against-surgery-for-liver-metastases"
 title: "Thermal ablation holds its own against surgery for liver metastases"
-date: "2025-01-20T14:05:00+08:00"
+date: "2025-01-20T14:08:00+08:00"
 categories: [science]
 description: "A phase 3 trial in *The Lancet Oncology* finds that thermal ablation of small colorectal liver metastases is non-inferior to surgical resection on survival, which offers a less invasive option to patients who cannot take a major operation."
 ---

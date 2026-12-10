@@ -1,7 +1,7 @@
 ---
 slug: "nvidia-grows-seventy-eight-per-cent-and-warns-of-nothing"
 title: "NVIDIA grows seventy-eight per cent and warns of nothing"
-date: "2025-02-26T14:05:00+08:00"
+date: "2025-02-26T14:15:00+08:00"
 categories: [business]
 description: "NVIDIA reported fourth quarter revenue of 39.3 billion dollars on 26 February, up 78 per cent from a year earlier, with data centre sales of 35.6 billion and a gross margin that slipped as the product mix shifted."
 ---

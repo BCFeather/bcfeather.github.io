@@ -1,7 +1,7 @@
 ---
 slug: "greenland-melt-leaves-a-fingerprint-in-the-sea-surface-near-the-coast"
 title: "Greenland melt leaves a fingerprint in the sea surface near the coast"
-date: "2022-09-29T14:00:00+08:00"
+date: "2022-09-29T14:03:00+08:00"
 categories: [science]
 description: "A predicted near-field fingerprint of Greenland Ice Sheet mass loss matches an independent altimetry record once ocean dynamic variability is removed, giving a direct detection of the pattern."
 ---

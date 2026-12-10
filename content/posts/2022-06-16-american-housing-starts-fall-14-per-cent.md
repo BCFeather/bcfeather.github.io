@@ -1,7 +1,7 @@
 ---
 slug: "american-housing-starts-fall-14-per-cent"
 title: "American housing starts fall 14 per cent"
-date: "2022-06-16T09:20:00+08:00"
+date: "2022-06-16T09:23:00+08:00"
 categories: [economy]
 description: "The report published on 16 June showed builders slowing as mortgage rates reached 6 per cent."
 ---

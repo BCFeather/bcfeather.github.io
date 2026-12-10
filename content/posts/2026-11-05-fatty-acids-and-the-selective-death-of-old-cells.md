@@ -1,7 +1,7 @@
 ---
 slug: "fatty-acids-and-the-selective-death-of-old-cells"
 title: "Fatty acids and the selective death of old cells"
-date: "2026-11-05T09:40:00+08:00"
+date: "2026-11-05T09:43:00+08:00"
 categories: [science]
 description: "In a paper recently published in *Cell*, an international team led by the University of Eastern Finland reports that the fatty acid DGLA is depleted in senescent cells, and that restoring DGLA, or inhibiting the enzyme that consumes it, triggers iron ferroptosis selectively in senescent cells while sparing healthy ones. Aged mice given oral DGLA showed fewer senescent cells and improved liver and kidney markers, and a Finnish cohort linked a DGLA-boosting gene variant to lower senescence markers in fat tissue."
 ---

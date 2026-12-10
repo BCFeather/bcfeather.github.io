@@ -1,7 +1,7 @@
 ---
 slug: "ai-messages-make-people-feel-heard-until-the-label-appears"
 title: "AI messages make people feel heard until the label appears"
-date: "2024-03-29T09:00:00+08:00"
+date: "2024-03-29T09:03:00+08:00"
 categories: [technology]
 description: "In an experiment and a follow-up, AI-written supportive messages made recipients feel more heard than human-written ones and the model read emotions more accurately, but recipients felt less heard once they knew a machine had written the reply."
 ---

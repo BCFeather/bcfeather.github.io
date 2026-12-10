@@ -1,7 +1,7 @@
 ---
 slug: "a-synthetic-gene-clock-makes-yeast-alternate-between-two-ways-of-ageing"
 title: "A synthetic gene clock makes yeast alternate between two ways of ageing"
-date: "2023-04-27T11:00:00+08:00"
+date: "2023-04-27T11:03:00+08:00"
 categories: [science]
 description: "Engineers rewired the bistable switch that governs nucleolar and mitochondrial decline into an autonomous genetic oscillator, and cells that alternated between the two ageing routes suppressed both sets of hallmarks and lived longer."
 ---

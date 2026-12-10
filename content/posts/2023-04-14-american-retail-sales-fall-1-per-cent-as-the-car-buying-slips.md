@@ -1,7 +1,7 @@
 ---
 slug: "american-retail-sales-fall-1-per-cent-as-the-car-buying-slips"
 title: "American retail sales fall 1 per cent as the car buying slips"
-date: "2023-04-14T09:20:00+08:00"
+date: "2023-04-14T09:23:00+08:00"
 categories: [economy]
 description: "The March retail sales fell by 1 per cent, led by the vehicles and the petrol stations, while the control group that feeds the GDP was flat."
 ---

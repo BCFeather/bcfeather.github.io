@@ -1,7 +1,7 @@
 ---
 slug: "protonic-resistors-switch-in-nanoseconds"
 title: "Protonic resistors switch in nanoseconds"
-date: "2022-07-28T09:40:00+08:00"
+date: "2022-07-28T09:43:00+08:00"
 categories: [science]
 description: "Silicon-compatible nanoscale protonic programmable resistors shuttle protons through a solid electrolyte in nanoseconds at room temperature, giving linear, symmetric and reversible conductance states across a 20-fold range, which would let artificial synapses outpace biological ones."
 ---

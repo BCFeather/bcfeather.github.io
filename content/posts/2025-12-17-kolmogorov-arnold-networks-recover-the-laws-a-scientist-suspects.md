@@ -1,7 +1,7 @@
 ---
 slug: "kolmogorov-arnold-networks-recover-the-laws-a-scientist-suspects"
 title: "Kolmogorov-Arnold networks recover the laws a scientist suspects"
-date: "2025-12-17T09:00:00+08:00"
+date: "2025-12-17T09:03:00+08:00"
 categories: [science]
 description: "A framework built around Kolmogorov-Arnold networks identifies relevant features, exposes modular structure and compiles symbolic formulas, recovering conserved quantities and Lagrangians from data."
 ---

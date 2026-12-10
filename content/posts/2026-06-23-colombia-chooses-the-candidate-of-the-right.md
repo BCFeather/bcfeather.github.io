@@ -1,7 +1,7 @@
 ---
 slug: "colombia-chooses-the-candidate-of-the-right"
 title: "Colombia chooses the candidate of the right"
-date: "2026-06-23T22:00:00+08:00"
+date: "2026-06-23T22:03:00+08:00"
 categories: [news]
 description: "Abelardo de la Espriella won the Colombian runoff on 22 June, defeating the candidate of the governing coalition and reversing the direction that the country took in 2022."
 ---

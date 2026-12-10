@@ -1,7 +1,7 @@
 ---
 slug: "tesla-sells-fewer-cars-and-bets-the-quarter-on-a-taxi"
 title: "Tesla sells fewer cars and bets the quarter on a taxi"
-date: "2025-07-23T14:05:00+08:00"
+date: "2025-07-23T14:08:00+08:00"
 categories: [business]
 description: "Tesla reported a 12 per cent fall in quarterly revenue on 23 July as deliveries dropped and margins narrowed, and spent the call describing a robotaxi business that has ten cars on the road."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-chip-laser-holds-a-linewidth-of-one-hertz"
 title: "A chip laser holds a linewidth of one hertz"
-date: "2022-10-28T11:00:00+08:00"
+date: "2022-10-28T11:03:00+08:00"
 categories: [science]
 description: "An integrated laser locked to an eight-millilitre vacuum-gap cavity with microfabricated mirrors reaches a one-second linewidth of 1.1 hertz and a fractional instability below ten to the minus fourteen."
 ---

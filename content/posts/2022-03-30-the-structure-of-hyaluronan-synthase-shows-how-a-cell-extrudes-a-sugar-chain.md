@@ -1,7 +1,7 @@
 ---
 slug: "the-structure-of-hyaluronan-synthase-shows-how-a-cell-extrudes-a-sugar-chain"
 title: "The structure of hyaluronan synthase shows how a cell extrudes a sugar chain"
-date: "2022-03-30T14:07:00+08:00"
+date: "2022-03-30T14:10:00+08:00"
 categories: [science]
 description: "Cryo-electron microscopy of a membrane-embedded hyaluronan synthase reveals how the enzyme adds alternating sugars processively and pushes the growing polymer out through the membrane."
 ---

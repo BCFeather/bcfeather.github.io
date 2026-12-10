@@ -1,7 +1,7 @@
 ---
 slug: "teixobactin-kills-bacteria-by-binding-two-lipid-ii-molecules-at-once"
 title: "Teixobactin binds lipid II twice over, building a fibril that thins the membrane it has already blocked"
-date: "2022-08-25T09:00:00+08:00"
+date: "2022-08-25T09:03:00+08:00"
 categories: [science]
 description: "Solid-state NMR, microscopy and simulations show the enduracididine head binding the pyrophosphate-sugar of one lipid II and the N terminus binding another, which explains why resistance has not appeared."
 ---

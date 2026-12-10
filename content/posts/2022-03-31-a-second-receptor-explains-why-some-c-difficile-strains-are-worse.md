@@ -1,7 +1,7 @@
 ---
 slug: "a-second-receptor-explains-why-some-c-difficile-strains-are-worse"
 title: "A second receptor explains why some C. difficile strains are worse"
-date: "2022-03-31T23:02:00+08:00"
+date: "2022-03-31T23:05:00+08:00"
 categories: [science]
 description: "Toxin B from hypervirulent Clostridioides difficile uses tissue factor pathway inhibitor as its entry receptor in colonic crypts, which accounts for the severity of clade 2 strains."
 ---

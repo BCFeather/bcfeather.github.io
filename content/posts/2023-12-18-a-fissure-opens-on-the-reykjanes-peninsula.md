@@ -1,7 +1,7 @@
 ---
 slug: "a-fissure-opens-on-the-reykjanes-peninsula"
 title: "A fissure opens on the Reykjanes peninsula"
-date: "2023-12-18T23:00:00+08:00"
+date: "2023-12-18T23:03:00+08:00"
 categories: [science]
 description: "Lava rises through the four kilometres of the crack near Grindavik, and the town that the authorities emptied in November watches the glow while the flights stay on the ground."
 ---

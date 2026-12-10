@@ -1,7 +1,7 @@
 ---
 slug: "apple-reports-a-profit-of-23-billion-dollars-as-the-services-grow"
 title: "Apple reports a profit of 23 billion dollars as the services grow"
-date: "2023-11-02T09:20:00+08:00"
+date: "2023-11-02T09:23:00+08:00"
 categories: [business]
 description: "The quarter to September beat the forecasts on the phones and the services, and the revenue fell for a fourth quarter as the sales in China slipped."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-single-crispr-dose-lowers-angptl3-by-eighty-per-cent"
 title: "A single CRISPR dose lowers ANGPTL3 by 80 per cent"
-date: "2025-11-08T09:00:00+08:00"
+date: "2025-11-08T09:03:00+08:00"
 categories: [science]
 description: "In a phase 1 dose-escalation trial, one intravenous dose of a lipid nanoparticle carrying Cas9 and a guide RNA reduced ANGPTL3 by up to 79.7 per cent, with no dose-limiting toxicity in fifteen participants."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "an-asgard-archaeon-builds-an-actin-cytoskeleton"
 title: "An Asgard archaeon builds an actin cytoskeleton"
-date: "2023-01-31T09:20:00+08:00"
+date: "2023-01-31T09:23:00+08:00"
 categories: [science]
 description: "A cultured Asgard archaeon builds an elaborate cell with actin-based cytoskeletal filaments, offering a glimpse of the cell biology that preceded eukaryotes."
 ---

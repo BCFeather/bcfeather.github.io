@@ -1,7 +1,7 @@
 ---
 slug: "g4-ligand-chimeras-drag-g-quadruplex-proteins-out-of-chromatin-for-degradation"
 title: "G4-ligand chimeras drag G-quadruplex proteins out of chromatin for degradation"
-date: "2026-03-19T10:05:00+08:00"
+date: "2026-03-19T10:08:00+08:00"
 categories: [science]
 description: "Bifunctional molecules that combine a G-quadruplex ligand with an E3 ligase recruiter degrade G4-binding proteins in their native chromatin context, a route that avoids the need for a direct ligand to the target protein, *Nature Chemistry* reports."
 ---

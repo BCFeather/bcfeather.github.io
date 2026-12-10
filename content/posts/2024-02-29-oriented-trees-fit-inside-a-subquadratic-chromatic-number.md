@@ -1,7 +1,7 @@
 ---
 slug: "oriented-trees-fit-inside-a-subquadratic-chromatic-number"
 title: "Oriented trees fit inside a subquadratic chromatic number"
-date: "2024-02-29T12:05:00+08:00"
+date: "2024-02-29T12:08:00+08:00"
 categories: [science]
 description: "Every oriented tree is contained in any digraph whose chromatic number is about 2.9 times the tree's order raised to the three halves, the first bound below the square of the order for a 1980 conjecture."
 ---

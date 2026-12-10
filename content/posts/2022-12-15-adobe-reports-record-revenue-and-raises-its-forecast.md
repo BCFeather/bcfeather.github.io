@@ -1,7 +1,7 @@
 ---
 slug: "adobe-reports-record-revenue-and-raises-its-forecast"
 title: "Adobe reports record revenue and raises its forecast"
-date: "2022-12-15T09:20:00+08:00"
+date: "2022-12-15T09:23:00+08:00"
 categories: [business]
 description: "The company reported 10 per cent growth on 15 December and said its subscription backlog had grown."
 ---

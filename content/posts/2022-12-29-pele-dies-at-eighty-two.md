@@ -1,7 +1,7 @@
 ---
 slug: "pele-dies-at-eighty-two"
 title: "The number ten becomes a position: Pelé dies at eighty-two"
-date: "2022-12-29T23:00:00+08:00"
+date: "2022-12-29T23:03:00+08:00"
 categories: [sport]
 description: "Pelé dies at eighty-two, and the shirt he wore becomes a position rather than a number."
 ---

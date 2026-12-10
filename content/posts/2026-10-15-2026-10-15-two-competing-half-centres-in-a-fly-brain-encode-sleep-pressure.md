@@ -1,7 +1,7 @@
 ---
 slug: "2026-10-15-two-competing-half-centres-in-a-fly-brain-encode-sleep-pressure"
 title: "Two competing half-centres in a fly brain encode sleep pressure"
-date: "2026-10-15T16:05:00+08:00"
+date: "2026-10-15T16:08:00+08:00"
 categories: [science]
 description: "Recording and replaying slow waves in *Nature Neuroscience* shows that a half-centre oscillator in the fly's sleep neurons carries sleep pressure continuously."
 ---

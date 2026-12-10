@@ -1,7 +1,7 @@
 ---
 slug: "the-supreme-court-blocks-student-debt-relief"
 title: "The Supreme Court blocks student debt relief"
-date: "2023-06-30T21:00:00+08:00"
+date: "2023-06-30T21:03:00+08:00"
 categories: [news]
 description: "The Supreme Court ruled on 30 June that the education department had no authority to cancel up to twenty thousand dollars of student debt for tens of millions of borrowers, ending a programme that had been blocked since last year and that would have cost about four hundred billion dollars."
 ---

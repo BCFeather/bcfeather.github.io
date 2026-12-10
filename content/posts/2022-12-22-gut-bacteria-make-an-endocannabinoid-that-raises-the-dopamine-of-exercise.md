@@ -1,7 +1,7 @@
 ---
 slug: "gut-bacteria-make-an-endocannabinoid-that-raises-the-dopamine-of-exercise"
 title: "Gut bacteria make an endocannabinoid that raises the dopamine of exercise"
-date: "2022-12-22T12:00:00+08:00"
+date: "2022-12-22T12:03:00+08:00"
 categories: [science]
 description: "Microbiome-dependent endocannabinoids stimulate TRPV1 sensory neurons and raise ventral striatal dopamine during running, and depletion removes the drive."
 ---

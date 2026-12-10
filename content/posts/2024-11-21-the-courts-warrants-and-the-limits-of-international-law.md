@@ -1,7 +1,7 @@
 ---
 slug: "the-courts-warrants-and-the-limits-of-international-law"
 title: "The court's warrants and the limits of international law"
-date: "2024-11-21T15:06:00+08:00"
+date: "2024-11-21T15:09:00+08:00"
 categories: [news]
 description: "The International Criminal Court issued arrest warrants on 21 November for the Israeli prime minister, his former defence minister and a Hamas commander, for war crimes and crimes against humanity committed since October 2023. The warrants are the court's boldest act of the decade, and they land at the exact point where the law's reach meets the limits of its power."
 ---

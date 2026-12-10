@@ -1,7 +1,7 @@
 ---
 slug: "optical-tweezers-carry-entangled-qubits-across-a-processor"
 title: "Optical tweezers carry entangled qubits across a processor"
-date: "2022-04-20T10:00:00+08:00"
+date: "2022-04-20T10:03:00+08:00"
 categories: [technology]
 description: "Neutral atoms held in tweezer arrays are physically moved between zones of single- and two-qubit operations, which built a seven-qubit Steane code state and a thirteen-qubit surface code state."
 ---

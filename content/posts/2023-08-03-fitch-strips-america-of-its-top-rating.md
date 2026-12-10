@@ -1,7 +1,7 @@
 ---
 slug: "fitch-strips-america-of-its-top-rating"
 title: "Fitch strips America of its top rating"
-date: "2023-08-03T22:05:00+08:00"
+date: "2023-08-03T22:08:00+08:00"
 categories: [news]
 description: "Fitch cut the United States sovereign rating from AAA to AA+ on 1 August 2023, citing fiscal deterioration and repeated debt-limit confrontations, a move the Treasury rejected and markets absorbed without visible alarm."
 ---

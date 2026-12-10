@@ -1,7 +1,7 @@
 ---
 slug: "a-scattering-layer-lifts-a-bifacial-perovskite-tandem-to-29-per-cent"
 title: "A scattering layer lifts a bifacial perovskite tandem to 29 per cent"
-date: "2022-11-30T20:00:00+08:00"
+date: "2022-11-30T20:03:00+08:00"
 categories: [science]
 description: "A micrometer-scale scattering layer inside the perovskite and a non-acidic hole transport layer raise the efficiency of a semitransparent tin-lead cell from 15.6 to 19.4 per cent, and a bifacial tandem reaches an equivalent 29.3 per cent."
 ---

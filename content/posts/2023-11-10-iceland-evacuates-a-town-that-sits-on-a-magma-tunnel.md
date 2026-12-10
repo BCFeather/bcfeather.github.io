@@ -1,7 +1,7 @@
 ---
 slug: "iceland-evacuates-a-town-that-sits-on-a-magma-tunnel"
 title: "Iceland evacuates a town that sits on a magma tunnel"
-date: "2023-11-10T22:00:00+08:00"
+date: "2023-11-10T22:03:00+08:00"
 categories: [news]
 description: "The police empty Grindavik after the tremors open a corridor of the magma under the streets, and the fishing port waits for the eruption that the geologists say is coming."
 ---

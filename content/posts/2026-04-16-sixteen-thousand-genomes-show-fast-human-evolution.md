@@ -1,7 +1,7 @@
 ---
 slug: "sixteen-thousand-genomes-show-fast-human-evolution"
 title: "16,000 genomes show fast human evolution"
-date: "2026-04-16T14:05:00+08:00"
+date: "2026-04-16T14:08:00+08:00"
 categories: [science]
 description: "An analysis of nearly 16,000 ancient genomes finds hundreds of gene variants that rose or fell sharply across western Eurasia within the past 18,000 years, including ones linked to tuberculosis resistance and body fat."
 ---

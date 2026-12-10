@@ -1,7 +1,7 @@
 ---
 slug: "forty-eight-teams-twelve-groups"
 title: "Forty-eight teams, twelve groups: the arithmetic of the expanded World Cup"
-date: "2026-06-18T10:06:00+08:00"
+date: "2026-06-18T10:09:00+08:00"
 categories: [sport]
 description: "The World Cup opens in Mexico City on 20 June with forty-eight teams, twelve groups and a knockout round that admits the best third-placed sides. The format solves a scheduling problem and creates a different one: the incentive to play for a draw."
 ---

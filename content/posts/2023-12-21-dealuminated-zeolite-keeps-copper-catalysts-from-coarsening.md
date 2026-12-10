@@ -1,7 +1,7 @@
 ---
 slug: "dealuminated-zeolite-keeps-copper-catalysts-from-coarsening"
 title: "Dealuminated zeolite keeps copper catalysts from coarsening"
-date: "2023-12-21T09:20:00+08:00"
+date: "2023-12-21T09:30:00+08:00"
 categories: [science]
 description: "Removing aluminium from the framework of a Beta zeolite reverses Ostwald ripening of copper nanoparticles, so the catalyst retains its dispersion during the reaction that would normally coarsen it."
 ---

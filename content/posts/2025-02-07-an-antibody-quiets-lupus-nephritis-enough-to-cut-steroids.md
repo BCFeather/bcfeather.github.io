@@ -1,7 +1,7 @@
 ---
 slug: "an-antibody-quiets-lupus-nephritis-enough-to-cut-steroids"
 title: "Antibody quiets lupus nephritis enough to cut steroids"
-date: "2025-02-07T14:05:00+08:00"
+date: "2025-02-07T14:08:00+08:00"
 categories: [science]
 description: "A trial in *The New England Journal of Medicine* found that obinutuzumab added to standard care produced a complete renal response in 46.4 per cent of patients with active lupus nephritis at 76 weeks, against 33.1 per cent with placebo."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "meltwater-from-antarctica-slows-the-deepest-overturning-and-warms-it"
 title: "Meltwater from Antarctica slows the deepest overturning and warms it"
-date: "2023-03-29T09:00:00+08:00"
+date: "2023-03-29T09:03:00+08:00"
 categories: [science]
 description: "A high resolution coupled ocean and sea ice model run under high emissions showed Antarctic meltwater contracting the bottom water formation, letting warm deep water reach the shelf and warming the abyss over the next thirty years."
 ---

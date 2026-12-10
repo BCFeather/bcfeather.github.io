@@ -1,7 +1,7 @@
 ---
 slug: "american-consumer-sentiment-rises-to-the-highest-since-2021"
 title: "American consumer sentiment rises to the highest since 2021"
-date: "2023-07-14T09:20:00+08:00"
+date: "2023-07-14T09:37:00+08:00"
 categories: [economy]
 description: "The July index jumped to 72.6 as the inflation expectation fell, the fifth consecutive gain and the strongest in about two years."
 ---

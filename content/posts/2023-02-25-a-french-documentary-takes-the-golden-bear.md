@@ -1,7 +1,7 @@
 ---
 slug: "a-french-documentary-takes-the-golden-bear"
 title: "French documentary takes the Golden Bear in Berlin"
-date: "2023-02-25T09:20:00+08:00"
+date: "2023-02-25T09:23:00+08:00"
 categories: [culture]
 description: "Nicolas Philibert won the top prize in Berlin for a film shot inside a psychiatric day centre on the Seine."
 ---

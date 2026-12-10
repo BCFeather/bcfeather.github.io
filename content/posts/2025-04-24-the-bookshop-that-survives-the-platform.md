@@ -1,7 +1,7 @@
 ---
 slug: "the-bookshop-that-survives-the-platform"
 title: "The bookshop that survives the platform"
-date: "2025-04-24T20:05:00+08:00"
+date: "2025-04-24T20:08:00+08:00"
 categories: [culture]
 description: "The twenty-third of April is the day for books, and the shops that sell them have spent a decade learning how to live with a platform that discounts every title. The ones that survived changed what they sell."
 ---

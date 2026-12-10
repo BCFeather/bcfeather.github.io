@@ -1,7 +1,7 @@
 ---
 slug: "pencil-marks-in-a-library-book-are-a-conversation-with-a-stranger"
 title: "Pencil marks in a library book are a conversation with a stranger"
-date: "2026-07-19T21:05:00+08:00"
+date: "2026-07-19T21:08:00+08:00"
 categories: [essay]
 description: "Marginalia left by earlier borrowers turn a borrowed book into a record of other people reading it, and the record is more honest than a review."
 ---

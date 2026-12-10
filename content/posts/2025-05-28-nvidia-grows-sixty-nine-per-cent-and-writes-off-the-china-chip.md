@@ -1,7 +1,7 @@
 ---
 slug: "nvidia-grows-sixty-nine-per-cent-and-writes-off-the-china-chip"
 title: "NVIDIA grows 69 per cent and writes off the China chip"
-date: "2025-05-28T14:05:00+08:00"
+date: "2025-05-28T14:08:00+08:00"
 categories: [technology]
 description: "NVIDIA reported 44.1 billion dollars of revenue for the quarter to April, up 69 per cent, and took a 4.5 billion dollar charge after the H20 chip was placed under licence."
 ---

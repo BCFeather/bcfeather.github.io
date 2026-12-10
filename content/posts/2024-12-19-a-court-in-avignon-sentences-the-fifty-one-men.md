@@ -1,7 +1,7 @@
 ---
 slug: "a-court-in-avignon-sentences-the-fifty-one-men"
 title: "A court in Avignon sentences the fifty-one men"
-date: "2024-12-19T23:00:00+08:00"
+date: "2024-12-19T23:03:00+08:00"
 categories: [news]
 description: "Dominique Pelicot receives the twenty years and his accomplices the shorter terms, and the woman who asked for the open trial says that the shame has moved to the other side of the room."
 ---

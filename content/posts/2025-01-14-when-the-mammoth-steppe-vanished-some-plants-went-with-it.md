@@ -1,7 +1,7 @@
 ---
 slug: "when-the-mammoth-steppe-vanished-some-plants-went-with-it"
 title: "When the mammoth steppe vanished, some plants went with it"
-date: "2025-01-14T14:05:00+08:00"
+date: "2025-01-14T14:08:00+08:00"
 categories: [science]
 description: "Ancient sedimentary DNA suggests that plant extinctions after the loss of the mammoth steppe ran at 1.7 to 5.9 species per million species years, above the background rate and below the modern one, with the largest losses lagging the vegetation turnover by thousands of years."
 ---

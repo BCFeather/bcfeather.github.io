@@ -1,7 +1,7 @@
 ---
 slug: "gemini-3-1-ultra-is-googles-answer-to-the-agent-era"
 title: "Gemini 3.1 Ultra is Google's answer to the agent era"
-date: "2026-03-23T17:05:00+08:00"
+date: "2026-03-23T17:08:00+08:00"
 categories: [technology]
 description: "Google DeepMind released Gemini 3.1 Ultra on 20 March, a model with a two-million-token context window built around native multimodal reasoning. It arrived two weeks after GPT-5.4 and two days before Grok 4.20, the most compressed frontier release window the industry has seen."
 ---

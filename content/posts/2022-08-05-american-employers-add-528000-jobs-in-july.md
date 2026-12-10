@@ -1,7 +1,7 @@
 ---
 slug: "american-employers-add-528000-jobs-in-july"
 title: "American employers add 528,000 jobs in July"
-date: "2022-08-05T09:20:00+08:00"
+date: "2022-08-05T09:23:00+08:00"
 categories: [economy]
 description: "The report published on 5 August showed hiring surging and unemployment at 3.5 per cent."
 ---

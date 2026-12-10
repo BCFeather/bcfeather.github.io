@@ -1,7 +1,7 @@
 ---
 slug: "british-inflation-holds-at-6-7-per-cent-as-the-services-stay-firm"
 title: "British inflation holds at 6.7 per cent as the services stay firm"
-date: "2023-10-19T09:20:00+08:00"
+date: "2023-10-19T09:23:00+08:00"
 categories: [economy]
 description: "The September figure was unchanged after three months of falls, and the services measure rose again as the wages and the insurance kept the pressure on."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "heat-warnings-begin-in-mid-may"
 title: "Heat warnings begin in mid-May"
-date: "2025-05-18T09:20:00+08:00"
+date: "2025-05-18T09:23:00+08:00"
 categories: [society]
 description: "A yellow heat warning in the middle of May is early but not unusual, and the city's response shows how much of summer policy is now written in advance."
 ---

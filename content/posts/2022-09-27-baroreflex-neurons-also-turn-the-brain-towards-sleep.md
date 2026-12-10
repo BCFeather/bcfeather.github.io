@@ -1,7 +1,7 @@
 ---
 slug: "baroreflex-neurons-also-turn-the-brain-towards-sleep"
 title: "Baroreflex neurons also turn the brain towards sleep"
-date: "2022-09-27T10:00:00+08:00"
+date: "2022-09-27T10:03:00+08:00"
 categories: [science]
 description: "Neurons tagged for their response to a rise in blood pressure promote non-REM sleep when activated, and the pathway runs through GABAergic cells of the caudal ventrolateral medulla to inhibit the adrenergic wake-promoting neurons of the rostral medulla."
 ---

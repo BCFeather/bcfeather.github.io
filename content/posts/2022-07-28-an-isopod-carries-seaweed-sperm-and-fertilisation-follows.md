@@ -1,7 +1,7 @@
 ---
 slug: "an-isopod-carries-seaweed-sperm-and-fertilisation-follows"
 title: "An isopod carries seaweed sperm and fertilization follows"
-date: "2022-07-28T09:05:00+08:00"
+date: "2022-07-28T09:08:00+08:00"
 categories: [science]
 description: "The red alga *Gracilaria gracilis* releases spermatia that cling to a small crustacean, and the animal ferries them to female plants in moving water."
 ---

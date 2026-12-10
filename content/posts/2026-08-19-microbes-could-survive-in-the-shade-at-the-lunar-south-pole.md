@@ -1,7 +1,7 @@
 ---
 slug: "microbes-could-survive-in-the-shade-at-the-lunar-south-pole"
 title: "Microbes could survive in the shade at the lunar south pole"
-date: "2026-08-19T14:05:00+08:00"
+date: "2026-08-19T14:15:00+08:00"
 categories: [science]
 description: "Models of ultraviolet dose and summer temperature identify niches near permanently shadowed regions where terrestrial bacteria and fungi could last at least a week."
 ---

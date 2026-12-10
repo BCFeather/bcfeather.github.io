@@ -1,7 +1,7 @@
 ---
 slug: "more-layers-widen-the-superconducting-range-of-magic-angle-graphene"
 title: "More layers widen the superconducting range of magic-angle graphene"
-date: "2022-09-29T15:00:00+08:00"
+date: "2022-09-29T15:03:00+08:00"
 categories: [science]
 description: "Twisted tri-, quadri- and pentalayer graphene on a tungsten diselenide monolayer are superconducting over a filling range that grows with layer count, and the pentalayer extends well past four electrons per moiré cell."
 ---

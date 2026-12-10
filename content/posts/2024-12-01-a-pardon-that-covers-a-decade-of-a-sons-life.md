@@ -1,7 +1,7 @@
 ---
 slug: "a-pardon-that-covers-a-decade-of-a-sons-life"
 title: "A pardon that covers a decade of a son's life"
-date: "2024-12-01T23:00:00+08:00"
+date: "2024-12-01T23:03:00+08:00"
 categories: [news]
 description: "The president signs the full and unconditional pardon for Hunter Biden on the eve of the sentencing, and the Republicans call it the abuse of the office while the president calls the case the selective one."
 ---

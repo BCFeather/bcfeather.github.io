@@ -1,7 +1,7 @@
 ---
 slug: "american-retail-sales-rose-0-5-per-cent-in-march"
 title: "American retail sales rose 0.5 per cent in March"
-date: "2022-04-14T09:20:00+08:00"
+date: "2022-04-14T09:23:00+08:00"
 categories: [economy]
 description: "The report on 14 April showed spending holding up as petrol eased."
 ---

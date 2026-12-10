@@ -1,7 +1,7 @@
 ---
 slug: "santorini-and-kolumbo-share-one-feeder"
 title: "Santorini and Kolumbo share one feeder"
-date: "2025-09-24T09:30:00+08:00"
+date: "2025-09-24T09:47:00+08:00"
 categories: [science]
 description: "The 2025 crisis under Santorini traced a dike from a reservoir beneath Kolumbo, seven kilometres away, which couples two volcanoes that were mapped separately."
 ---

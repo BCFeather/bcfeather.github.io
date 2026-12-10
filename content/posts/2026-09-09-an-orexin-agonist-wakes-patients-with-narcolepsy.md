@@ -1,7 +1,7 @@
 ---
 slug: "an-orexin-agonist-wakes-patients-with-narcolepsy"
 title: "Orexin agonist wakes patients with narcolepsy"
-date: "2026-09-09T14:05:00+08:00"
+date: "2026-09-09T14:08:00+08:00"
 categories: [science]
 description: "Two phase 3 trials of oveporexton added 14 to 20 minutes of mean sleep latency at 12 weeks and cut cataplexy by 79 to 89 per cent, with urinary frequency and insomnia as the main costs."
 ---

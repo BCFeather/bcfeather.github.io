@@ -1,7 +1,7 @@
 ---
 slug: "a-crispr-injection-improved-vision-in-a-small-trial-of-leber-congenital-amaurosis"
 title: "A CRISPR injection improved vision in a small trial of Leber congenital amaurosis"
-date: "2024-05-06T09:00:00+08:00"
+date: "2024-05-06T09:03:00+08:00"
 categories: [science]
 description: "Fourteen patients received EDIT-101 under the retina in a phase 1–2 study, with no serious treatment-related events, and nine showed a meaningful gain in acuity, red-light sensitivity or mobility."
 ---

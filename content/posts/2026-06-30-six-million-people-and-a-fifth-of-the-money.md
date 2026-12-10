@@ -1,7 +1,7 @@
 ---
 slug: "six-million-people-and-a-fifth-of-the-money"
 title: "Six million people and a fifth of the money"
-date: "2026-06-30T22:00:00+08:00"
+date: "2026-06-30T22:03:00+08:00"
 categories: [news]
 description: "The food security analysis put six million Somalis in the crisis phase or worse in June, with famine conditions possible in the riverine districts, while the humanitarian appeal for the year had received a fifth of its budget."
 ---

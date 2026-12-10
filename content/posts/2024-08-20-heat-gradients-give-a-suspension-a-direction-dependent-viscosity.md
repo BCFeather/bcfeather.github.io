@@ -1,7 +1,7 @@
 ---
 slug: "heat-gradients-give-a-suspension-a-direction-dependent-viscosity"
 title: "Heat gradients give a suspension a direction-dependent viscosity"
-date: "2024-08-20T11:05:00+08:00"
+date: "2024-08-20T11:08:00+08:00"
 categories: [science]
 description: "A dilute suspension of particles held at a temperature different from the fluid acquires a viscosity that depends on the direction of the shear."
 ---

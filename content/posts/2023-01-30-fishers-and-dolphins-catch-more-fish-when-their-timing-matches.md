@@ -1,7 +1,7 @@
 ---
 slug: "fishers-and-dolphins-catch-more-fish-when-their-timing-matches"
 title: "Fishers and dolphins catch more fish when their timing matches"
-date: "2023-01-30T10:00:00+08:00"
+date: "2023-01-30T10:03:00+08:00"
 categories: [science]
 description: "Tracking artisanal fishers and wild dolphins chasing migratory mullet showed that both predators gain when casting and diving are synchronized, and that the mutualism breaks when either partner stops responding."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "shelling-kills-two-dozen-in-belgorod"
 title: "Shelling kills two dozen in Belgorod"
-date: "2023-12-30T23:00:00+08:00"
+date: "2023-12-30T23:03:00+08:00"
 categories: [news]
 description: "The city across the border counts its dead after the Ukrainian fire, and Moscow asks the Security Council to meet while Kyiv says that the target was the military and the damage came to the centre."
 ---

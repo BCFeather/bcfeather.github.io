@@ -1,7 +1,7 @@
 ---
 slug: "cafta-expo-closes-with-ai-in-the-foreground"
 title: "CAFTA expo closes with AI in the foreground"
-date: "2025-09-22T11:05:00+08:00"
+date: "2025-09-22T11:08:00+08:00"
 categories: [news]
 description: "The 22nd China-ASEAN Expo ran in Nanning from the seventeenth to the twenty-first of September and closed with 22.6 million visits recorded, a first-ever AI hall, and more than 700 outcomes."
 ---

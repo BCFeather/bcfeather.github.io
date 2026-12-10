@@ -1,7 +1,7 @@
 ---
 slug: "repeat-proteins-fold-by-consensus-not-by-accident"
 title: "Repeat proteins fold by consensus, not by accident"
-date: "2022-07-29T11:00:00+08:00"
+date: "2022-07-29T11:03:00+08:00"
 categories: [science]
 description: "A survey of designed repeat proteins shows that folding is governed by the average of the repeats and by the few positions that break the pattern."
 ---

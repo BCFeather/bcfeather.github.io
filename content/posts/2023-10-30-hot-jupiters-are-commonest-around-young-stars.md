@@ -1,7 +1,7 @@
 ---
 slug: "hot-jupiters-are-commonest-around-young-stars"
 title: "Hot Jupiters are commonest around young stars"
-date: "2023-10-30T13:00:00+08:00"
+date: "2023-10-30T13:03:00+08:00"
 categories: [science]
 description: "A sample of 383 giant planets around Sun-like stars shows that hot Jupiters cluster around younger hosts in the Galactic thin disk, and that their frequency falls with stellar age while the frequency of cooler giants does not."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "fed-holds-rates-and-signals-a-higher-peak"
 title: "Fed holds rates and signals a higher peak"
-date: "2023-06-14T09:20:00+08:00"
+date: "2023-06-14T09:23:00+08:00"
 categories: [economy]
 description: "The committee left the rate at 5 to 5.25 per cent for the first time in eleven meetings, and the projections pointed to two more rises this year."
 ---

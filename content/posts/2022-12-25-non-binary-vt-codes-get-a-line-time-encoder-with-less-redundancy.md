@@ -1,7 +1,7 @@
 ---
 slug: "non-binary-vt-codes-get-a-line-time-encoder-with-less-redundancy"
 title: "Non-binary VT codes get a line-time encoder with less redundancy"
-date: "2022-12-25T10:00:00+08:00"
+date: "2022-12-25T10:03:00+08:00"
 categories: [science]
 description: "A new construction for q-ary codes that correct one deletion or insertion encodes in linear time with at most one symbol more than the optimal redundancy requires, well below the 1984 scheme."
 ---

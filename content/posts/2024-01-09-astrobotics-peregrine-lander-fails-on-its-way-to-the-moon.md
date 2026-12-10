@@ -1,7 +1,7 @@
 ---
 slug: "astrobotics-peregrine-lander-fails-on-its-way-to-the-moon"
 title: "Astrobotic's Peregrine lander fails on its way to the Moon"
-date: "2024-01-09T21:06:00+08:00"
+date: "2024-01-09T21:09:00+08:00"
 categories: [science]
 description: "Astrobotic's Peregrine lander launched towards the moon on 8 January and lost propellant within hours, ending the first American commercial attempt to reach the lunar surface before it left Earth orbit."
 ---

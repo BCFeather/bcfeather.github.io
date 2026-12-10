@@ -1,7 +1,7 @@
 ---
 slug: "calcium-on-the-er-surface-starts-an-autophagosome"
 title: "Calcium on the ER surface starts an autophagosome"
-date: "2022-10-04T12:00:00+08:00"
+date: "2022-10-04T12:03:00+08:00"
 categories: [science]
 description: "Calcium transients on the cytosolic face of the endoplasmic reticulum drive FIP200 into liquid droplets that can fuse, and the metazoan protein EI24 sets the amplitude and frequency of the signal."
 ---

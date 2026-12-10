@@ -1,7 +1,7 @@
 ---
 slug: "fruit-fly-cytoplasm-keeps-dividing-without-a-nucleus"
 title: "Fruit-fly cytoplasm keeps dividing without a nucleus"
-date: "2023-10-12T10:05:00+08:00"
+date: "2023-10-12T10:08:00+08:00"
 categories: [science]
 description: "Embryos of Drosophila melanogaster can pinch their cytoplasm into compartments repeatedly with no nuclei present and no mitotic CDK activity, which separates the cytoplasmic division cycle from the nuclear one."
 ---

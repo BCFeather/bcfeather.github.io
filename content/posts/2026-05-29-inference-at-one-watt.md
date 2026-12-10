@@ -1,7 +1,7 @@
 ---
 slug: "inference-at-one-watt"
 title: "Resistive memory runs a 14-million-parameter model at 0.8 watts"
-date: "2026-05-29T09:20:00+08:00"
+date: "2026-05-29T09:23:00+08:00"
 categories: [technology]
 description: "A microcontroller-class chip demonstrated keyword spotting and a small language model running under a watt this month, using on-die memory and 4-bit weights. The constraint that decides the design is memory bandwidth, not arithmetic."
 ---

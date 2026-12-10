@@ -1,7 +1,7 @@
 ---
 slug: "a-staged-block-of-microglial-autophagy-restores-myelin-repair"
 title: "A staged block of microglial autophagy restores myelin repair"
-date: "2022-12-04T12:00:00+08:00"
+date: "2022-12-04T12:03:00+08:00"
 categories: [science]
 description: "In a mouse model of demyelination the autophagic-lysosomal pathway of microglia becomes overactive, and suppressing it at the right stage restores debris clearance through linoleic acid, while a sustained block does not."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "three-leaders-meet-at-camp-david-and-agree-a-standing-programme"
 title: "Three leaders meet at Camp David and agree a standing programme"
-date: "2023-08-18T23:00:00+08:00"
+date: "2023-08-18T23:03:00+08:00"
 categories: [news]
 description: "The summit of 18 August produced a commitment to multi-year trilateral exercises, a hotline and a shared line on the supply chains, and it was the first meeting of the three at the presidential retreat."
 ---

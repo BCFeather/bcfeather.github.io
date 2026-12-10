@@ -1,7 +1,7 @@
 ---
 slug: "finland-boards-a-tanker-suspected-of-cutting-a-baltic-power-cable"
 title: "Finland boards a tanker suspected of cutting a Baltic power cable"
-date: "2024-12-28T21:05:00+08:00"
+date: "2024-12-28T21:08:00+08:00"
 categories: [news]
 description: "Finnish police and border guards boarded the tanker Eagle S on 26 December and took it into custody after the Estlink 2 power cable between Finland and Estonia broke on Christmas Day, treating the case as aggravated criminal mischief."
 ---

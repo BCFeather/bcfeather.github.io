@@ -1,7 +1,7 @@
 ---
 slug: "asml-expects-flat-sales-next-year"
 title: "ASML expects flat sales next year"
-date: "2022-10-19T09:20:00+08:00"
+date: "2022-10-19T09:23:00+08:00"
 categories: [business]
 description: "The equipment maker reported strong third quarter bookings on 19 October and guided 2023 growth to about 25 per cent."
 ---

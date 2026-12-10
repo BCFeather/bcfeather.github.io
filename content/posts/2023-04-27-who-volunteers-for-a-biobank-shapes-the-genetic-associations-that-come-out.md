@@ -1,7 +1,7 @@
 ---
 slug: "who-volunteers-for-a-biobank-shapes-the-genetic-associations-that-come-out"
 title: "Who volunteers for a biobank shapes the genetic associations that come out"
-date: "2023-04-27T09:00:00+08:00"
+date: "2023-04-27T09:10:00+08:00"
 categories: [science]
 description: "Fourteen variables predicted participation in the UK Biobank, and weighting genome wide association scans by the inverse of that probability changed effect estimates, moved effective sample sizes well below the nominal count and produced new loci for twelve of nineteen traits."
 ---

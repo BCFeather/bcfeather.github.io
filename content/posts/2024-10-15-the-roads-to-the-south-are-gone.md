@@ -1,7 +1,7 @@
 ---
 slug: "the-roads-to-the-south-are-gone"
 title: "The roads to the south are gone"
-date: "2024-10-15T21:09:00+08:00"
+date: "2024-10-15T21:12:00+08:00"
 categories: [news]
 description: "At noon on 15 October, North Korea demolished the roads and railways that once linked it to the South, and Seoul answered with warning shots. The demolition was the physical form of a decision the two Koreas have been moving towards all year."
 ---

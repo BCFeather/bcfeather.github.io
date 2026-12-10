@@ -1,7 +1,7 @@
 ---
 slug: "the-fifty-three-delegations-in-beijing"
 title: "The fifty-three delegations in Beijing"
-date: "2024-09-04T22:00:00+08:00"
+date: "2024-09-04T22:03:00+08:00"
 categories: [news]
 description: "The Forum on China-Africa Cooperation met in Beijing for three days. The pledge was counted in yuan, the projects in kilometres, and the debt that is already owed was the subject that the communique handled carefully."
 ---

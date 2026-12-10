@@ -1,7 +1,7 @@
 ---
 slug: "tenecteplase-opens-basilar-arteries-up-to-24-hours-after-onset"
 title: "Tenecteplase opens basilar arteries up to 24 hours after onset"
-date: "2026-02-06T14:05:00+08:00"
+date: "2026-02-06T14:08:00+08:00"
 categories: [science]
 description: "The TRACE-5 trial found that intravenous tenecteplase within 24 hours of basilar artery occlusion reduced disability without a significant safety penalty, extending thrombolysis into a window that was previously closed."
 ---

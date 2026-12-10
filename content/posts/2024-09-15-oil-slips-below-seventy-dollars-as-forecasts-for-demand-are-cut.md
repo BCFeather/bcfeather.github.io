@@ -1,7 +1,7 @@
 ---
 slug: "oil-slips-below-seventy-dollars-as-forecasts-for-demand-are-cut"
 title: "Oil slips below seventy dollars as forecasts for demand are cut"
-date: "2024-09-15T09:20:00+08:00"
+date: "2024-09-15T09:23:00+08:00"
 categories: [economy]
 description: "Brent crude fell to its lowest since the end of 2021, and the producers' group delayed the increase in output it had planned for October."
 ---

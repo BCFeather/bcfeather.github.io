@@ -1,7 +1,7 @@
 ---
 slug: "a-fuel-depot-explosion-in-karabakh-kills-two-hundred"
 title: "A fuel depot explosion in Karabakh kills two hundred"
-date: "2023-09-25T22:00:00+08:00"
+date: "2023-09-25T22:03:00+08:00"
 categories: [news]
 description: "A blast at a fuel store near Stepanakert kills more than two hundred people as the Armenians of the enclave queue for petrol and for the road to Armenia, and the exodus accelerates."
 ---

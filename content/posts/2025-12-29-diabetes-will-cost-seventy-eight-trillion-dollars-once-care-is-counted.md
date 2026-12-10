@@ -1,7 +1,7 @@
 ---
 slug: "diabetes-will-cost-seventy-eight-trillion-dollars-once-care-is-counted"
 title: "Diabetes will cost 78.8 trillion dollars once care is counted"
-date: "2025-12-29T10:00:00+08:00"
+date: "2025-12-29T10:03:00+08:00"
 categories: [economy]
 description: "A macroeconomic model across 204 countries puts the cost of diabetes at 10.2 trillion dollars without informal care and 78.8 trillion with it, equal to 0.22 per cent of annual global output in the lower estimate."
 ---

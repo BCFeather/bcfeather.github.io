@@ -1,7 +1,7 @@
 ---
 slug: "spray-on-coating-turns-laundry-into-a-water-only-wash"
 title: "Spray-on coating turns laundry into a water-only wash"
-date: "2026-03-20T10:00:00+08:00"
+date: "2026-03-20T10:03:00+08:00"
 categories: [technology]
 description: "Five bilayers of two charged polymers, built up on cotton and polyester, let a garment come clean in water alone, so the wash needs no detergent."
 ---

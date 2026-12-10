@@ -1,7 +1,7 @@
 ---
 slug: "many-cmt2-mutations-converge-on-one-stress-granule-interaction"
 title: "Many CMT2 mutations converge on one stress granule interaction"
-date: "2023-02-03T09:00:00+08:00"
+date: "2023-02-03T09:03:00+08:00"
 categories: [science]
 description: "Under stress, proteins carrying mutations that cause different forms of Charcot Marie Tooth type 2 enter stress granules and bind G3BP abnormally, and disrupting that interaction rescued granule abnormalities and motor deficits in a CMT2D mouse."
 ---

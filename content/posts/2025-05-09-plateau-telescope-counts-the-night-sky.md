@@ -1,7 +1,7 @@
 ---
 slug: "plateau-telescope-counts-the-night-sky"
 title: "Plateau telescope counts the night sky"
-date: "2025-05-09T09:20:00+08:00"
+date: "2025-05-09T09:23:00+08:00"
 categories: [science]
 description: "Lenghu, a town at 4,200 metres in Qinghai, has become the site of a cluster of optical telescopes, and its dry air is the reason astronomers keep coming back."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-fed-lifts-rates-to-the-highest-level-in-twenty-two-years"
 title: "The Fed lifts rates to the highest level in twenty-two years"
-date: "2023-07-27T22:05:00+08:00"
+date: "2023-07-27T22:08:00+08:00"
 categories: [news]
 description: "The Federal Reserve raised its benchmark rate by a quarter point on 26 July to a range of five and a quarter to five and a half per cent, the highest since 2001 and the eleventh increase in sixteen months."
 ---

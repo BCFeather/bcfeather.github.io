@@ -1,7 +1,7 @@
 ---
 slug: "the-ruling-that-google-had-been-waiting-for"
 title: "The ruling that Google had been waiting for"
-date: "2024-08-06T21:00:00+08:00"
+date: "2024-08-06T21:03:00+08:00"
 categories: [technology]
 description: "A federal judge found that Google had illegally maintained a monopoly in search. The remedy is still to be decided, and the case will outlast the judge who wrote the opinion."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-corona-of-hot-gas-surrounds-the-magellanic-clouds"
 title: "A corona of hot gas surrounds the Magellanic Clouds"
-date: "2022-09-28T10:00:00+08:00"
+date: "2022-09-28T10:03:00+08:00"
 categories: [science]
 description: "Ultraviolet absorption towards background quasars shows highly ionized oxygen and lower ions at the velocity of the Magellanic Clouds, evidence for a warm-hot halo extending at least 35 kiloparsecs."
 ---

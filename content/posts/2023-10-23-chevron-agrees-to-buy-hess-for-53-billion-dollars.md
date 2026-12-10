@@ -1,7 +1,7 @@
 ---
 slug: "chevron-agrees-to-buy-hess-for-53-billion-dollars"
 title: "Chevron agrees to buy Hess for 53 billion dollars"
-date: "2023-10-23T09:20:00+08:00"
+date: "2023-10-23T09:23:00+08:00"
 categories: [business]
 description: "The all-share deal follows the larger purchase by Exxon in the same shale field, and it gives the buyer a stake in a project off the coast of Guyana."
 ---

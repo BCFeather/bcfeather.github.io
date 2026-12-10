@@ -1,7 +1,7 @@
 ---
 slug: "2026-10-14-a-health-programme-reshaped-village-networks-for-three-years"
 title: "A health programme reshaped village friendship networks for three years"
-date: "2026-10-14T09:05:00+08:00"
+date: "2026-10-14T09:08:00+08:00"
 categories: [society]
 description: "A randomized trial across 110 Honduran villages in *Nature* found that how many households a programme reached decided whether it knitted networks together or pulled them apart."
 ---

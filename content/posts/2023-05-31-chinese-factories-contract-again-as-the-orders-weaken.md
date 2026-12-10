@@ -1,7 +1,7 @@
 ---
 slug: "chinese-factories-contract-again-as-the-orders-weaken"
 title: "Chinese factories contract again as the orders weaken"
-date: "2023-05-31T09:20:00+08:00"
+date: "2023-05-31T09:23:00+08:00"
 categories: [economy]
 description: "The official manufacturing index fell to 48.8 in May, the second month below 50, as the new orders and the export orders both slipped."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-monolayer-semiconductor-upconverts-infrared-at-a-low-threshold"
 title: "A monolayer semiconductor upconverts infrared at a low threshold"
-date: "2022-10-26T15:00:00+08:00"
+date: "2022-10-26T15:03:00+08:00"
 categories: [science]
 description: "A bilayer of an atomically thin semiconductor and an organic annihilator converts near-infrared light to visible emission with a low threshold intensity and without the toxic elements of earlier inorganic sensitizers."
 ---

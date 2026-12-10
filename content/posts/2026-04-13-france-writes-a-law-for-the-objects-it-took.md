@@ -1,7 +1,7 @@
 ---
 slug: "france-writes-a-law-for-the-objects-it-took"
 title: "France writes a law for the objects it took"
-date: "2026-04-13T23:00:00+08:00"
+date: "2026-04-13T23:03:00+08:00"
 categories: [culture]
 description: "The National Assembly voted unanimously to make the return of looted foreign artefacts possible, for objects taken between 1815 and 1972, and the debate named Hugo and the two words he wrote about what France owed."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "broadcoms-custom-chips-carry-the-quarter"
 title: "Broadcom's custom chips carry the quarter"
-date: "2024-12-12T09:20:00+08:00"
+date: "2024-12-12T09:23:00+08:00"
 categories: [business]
 description: "Sales of accelerators designed for a handful of customers reached a scale that used to belong to the merchant chipmakers."
 ---

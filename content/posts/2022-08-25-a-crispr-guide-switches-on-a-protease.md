@@ -1,7 +1,7 @@
 ---
 slug: "a-crispr-guide-switches-on-a-protease"
 title: "A CRISPR guide switches on a protease"
-date: "2022-08-25T09:20:00+08:00"
+date: "2022-08-25T09:23:00+08:00"
 categories: [science]
 description: "A bacterial defence system couples guide RNA recognition to the activation of a protease that then cuts the cell's own proteins."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-topological-defect-bends-a-membrane-into-a-cone"
 title: "A topological defect bends a membrane into a cone"
-date: "2023-12-27T09:05:00+08:00"
+date: "2023-12-27T09:08:00+08:00"
 categories: [science]
 description: "Equilibrium theory for a fluid membrane carrying an integer nematic defect predicts a cone with an aster at its tip, and boundary constraints add deformation modes that swap splay, twist and bend against each other."
 ---

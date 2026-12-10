@@ -1,7 +1,7 @@
 ---
 slug: "the-fcc-votes-three-to-two-to-restore-net-neutrality-rules-under-title-ii"
 title: "FCC votes 3-2 to restore net neutrality rules under Title II"
-date: "2024-04-25T12:05:00+08:00"
+date: "2024-04-25T12:08:00+08:00"
 categories: [technology]
 description: "The Federal Communications Commission voted 3-2 on 25 April 2024 to reclassify broadband as a Title II telecommunications service and restore rules against blocking, throttling and paid prioritization, with industry lawsuits expected."
 ---

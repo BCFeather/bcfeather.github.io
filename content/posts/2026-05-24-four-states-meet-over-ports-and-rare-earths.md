@@ -1,7 +1,7 @@
 ---
 slug: "four-states-meet-over-ports-and-rare-earths"
 title: "Four states meet over ports and rare earths"
-date: "2026-05-24T22:00:00+08:00"
+date: "2026-05-24T22:03:00+08:00"
 categories: [news]
 description: "The Quad group met in the fourth week of May and put port finance, mineral processing and intelligence sharing on one agenda, which is the first time the three files have been treated as a single problem."
 ---

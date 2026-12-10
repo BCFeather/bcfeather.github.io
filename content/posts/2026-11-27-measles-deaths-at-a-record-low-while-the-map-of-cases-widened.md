@@ -1,7 +1,7 @@
 ---
 slug: "measles-deaths-at-a-record-low-while-the-map-of-cases-widened"
 title: "Measles deaths hit a record low while the map of cases widened"
-date: "2026-11-27T19:05:00+08:00"
+date: "2026-11-27T19:08:00+08:00"
 categories: [science]
 description: "Measles deaths fell 91 per cent from 2000 to an estimated 72,000 in 2025 even as about 10 million people were infected, with the coverage gap concentrated in low-income countries."
 ---

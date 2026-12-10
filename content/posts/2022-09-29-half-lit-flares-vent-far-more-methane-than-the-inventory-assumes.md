@@ -1,7 +1,7 @@
 ---
 slug: "half-lit-flares-vent-far-more-methane-than-the-inventory-assumes"
 title: "Half-lit flares vent far more methane than the inventory assumes"
-date: "2022-09-29T11:00:00+08:00"
+date: "2022-09-29T11:03:00+08:00"
 categories: [science]
 description: "Airborne sampling of flares in three US basins gives a combustion efficiency of 91 per cent, and unlit flares add as much again, so emissions are about five times the inventory."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "american-consumer-confidence-rises-to-103-2"
 title: "American consumer confidence rises to 103.2"
-date: "2022-08-30T09:20:00+08:00"
+date: "2022-08-30T09:23:00+08:00"
 categories: [economy]
 description: "The survey published on 30 August showed the first gain in four months as petrol prices fell."
 ---

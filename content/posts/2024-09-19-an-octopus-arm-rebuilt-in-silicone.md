@@ -1,7 +1,7 @@
 ---
 slug: "an-octopus-arm-rebuilt-in-silicone"
 title: "An octopus arm, rebuilt in silicone"
-date: "2024-09-19T18:05:00+08:00"
+date: "2024-09-19T18:08:00+08:00"
 categories: [technology]
 description: "A Beihang and Tsinghua team built a sensorized soft octopus arm that reaches 1.5 times its own length, stretches its liquid-metal wiring by 710 per cent, and obeys one human finger through a wearable glove."
 ---

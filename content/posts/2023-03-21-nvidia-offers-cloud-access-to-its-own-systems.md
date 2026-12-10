@@ -1,7 +1,7 @@
 ---
 slug: "nvidia-offers-cloud-access-to-its-own-systems"
 title: "NVIDIA offers cloud access to its own systems"
-date: "2023-03-21T09:20:00+08:00"
+date: "2023-03-21T09:30:00+08:00"
 categories: [technology]
 description: "At its developer conference the company launched a service renting its AI machines by the month, priced per GPU hour."
 ---

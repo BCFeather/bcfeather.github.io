@@ -1,7 +1,7 @@
 ---
 slug: "march-madness-and-the-money-around-it"
 title: "March Madness and the money around it"
-date: "2026-03-25T15:05:00+08:00"
+date: "2026-03-25T15:08:00+08:00"
 categories: [sport]
 description: "College basketball's championship tournament distributes about 200 million dollars to conferences each year, and the players who generate it are paid through name, image and likeness deals whose total is now comparable. The two systems do not talk to each other."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "obesity-raises-dntps-through-samhd1-and-fires-the-nlrp3-inflammasome"
 title: "Obesity raises dNTPs through SAMHD1 and fires the NLRP3 inflammasome"
-date: "2026-01-15T22:05:00+08:00"
+date: "2026-01-15T22:08:00+08:00"
 categories: [science]
 description: "Loss of the dNTP hydrolase SAMHD1 in obesity floods mitochondria with nucleotide precursors, and the oxidized mitochondrial DNA that follows keeps the NLRP3 inflammasome switched on, the group reports in *Science*."
 ---

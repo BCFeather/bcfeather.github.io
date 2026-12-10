@@ -1,7 +1,7 @@
 ---
 slug: "bnt162b2-gave-moderate-protection-to-children"
 title: "BNT162b2 gave moderate protection to children"
-date: "2022-06-29T09:20:00+08:00"
+date: "2022-06-29T09:23:00+08:00"
 categories: [science]
 description: "Among 94,728 matched children aged five to eleven in Israel during the Omicron wave, two doses of BNT162b2 were 51 per cent effective against documented infection and 48 per cent against symptomatic COVID, with a trend towards higher effectiveness in the youngest."
 ---

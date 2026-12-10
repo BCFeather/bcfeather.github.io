@@ -1,7 +1,7 @@
 ---
 slug: "credit-suisse-announces-a-loss-and-a-restructuring"
 title: "Credit Suisse announces a loss and a restructuring"
-date: "2022-10-27T09:20:00+08:00"
+date: "2022-10-27T09:30:00+08:00"
 categories: [business]
 description: "The bank reported a loss of 4 billion francs on 27 October and said it would cut 9,000 jobs."
 ---

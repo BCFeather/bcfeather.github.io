@@ -1,7 +1,7 @@
 ---
 slug: "high-flow-nasal-oxygen-does-not-reduce-interruptions-during-childrens-airway-surgery"
 title: "High-flow nasal oxygen does not reduce interruptions during children's airway surgery"
-date: "2024-05-22T09:05:00+08:00"
+date: "2024-05-22T09:08:00+08:00"
 categories: [science]
 description: "A randomized trial of 528 paediatric airway procedures found identical 88 per cent success without interruption for high-flow nasal oxygen and standard oxygen, with no difference in hypoxaemic events, the group reports in *The Lancet Respiratory Medicine*."
 ---

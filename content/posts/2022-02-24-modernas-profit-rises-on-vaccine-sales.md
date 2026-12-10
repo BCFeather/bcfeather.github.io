@@ -1,7 +1,7 @@
 ---
 slug: "modernas-profit-rises-on-vaccine-sales"
 title: "Modernas profit rises on vaccine sales"
-date: "2022-02-24T09:20:00+08:00"
+date: "2022-02-24T09:23:00+08:00"
 categories: [business]
 description: "The company reported on 24 February a strong quarter and a forecast for 2022."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "cop29-in-baku-a-deal-on-money-and-a-fight-about-how-much-it-is-worth"
 title: "COP29 in Baku: a deal on money, and a fight about how much it is worth"
-date: "2024-11-24T17:05:00+08:00"
+date: "2024-11-24T17:08:00+08:00"
 categories: [science]
 description: "The Baku summit ended with a pledge to raise climate finance to three hundred billion dollars a year. The agreement was real; so were the doubts about whether it answers the need."
 ---

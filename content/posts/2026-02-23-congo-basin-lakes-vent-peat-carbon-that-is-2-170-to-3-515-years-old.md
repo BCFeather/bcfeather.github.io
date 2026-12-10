@@ -1,7 +1,7 @@
 ---
 slug: "congo-basin-lakes-vent-peat-carbon-that-is-2-170-to-3-515-years-old"
 title: "Congo Basin lakes vent peat carbon that is 2,170 to 3,515 years old"
-date: "2026-02-23T14:05:00+08:00"
+date: "2026-02-23T14:08:00+08:00"
 categories: [science]
 description: "Dissolved inorganic carbon in Lakes Mai Ndombe and Tumba is 2,170 to 3,515 radiocarbon years old, and 39 to 40 per cent of it comes from surrounding peatlands, *Nature Geoscience* reports."
 ---

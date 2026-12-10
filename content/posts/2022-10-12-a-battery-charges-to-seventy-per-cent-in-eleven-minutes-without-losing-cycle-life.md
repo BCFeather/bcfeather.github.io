@@ -1,7 +1,7 @@
 ---
 slug: "a-battery-charges-to-seventy-per-cent-in-eleven-minutes-without-losing-cycle-life"
 title: "A battery charges to seventy per cent in eleven minutes without losing cycle life"
-date: "2022-10-12T11:00:00+08:00"
+date: "2022-10-12T11:03:00+08:00"
 categories: [technology]
 description: "Asymmetric thermal modulation and a dual-salt electrolyte let a 265 Wh per kilogram cell take a fast charge for 2,000 cycles."
 ---

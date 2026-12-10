@@ -1,7 +1,7 @@
 ---
 slug: "ocean-oxygen-rose-in-warm-periods-of-the-cenozoic"
 title: "Ocean oxygen rose in warm periods of the Cenozoic"
-date: "2022-08-31T12:00:00+08:00"
+date: "2022-08-31T12:10:00+08:00"
 categories: [science]
 description: "A geochemical record shows that the oceans held more oxygen during warm intervals of the past sixty million years, which inverts a common intuition."
 ---

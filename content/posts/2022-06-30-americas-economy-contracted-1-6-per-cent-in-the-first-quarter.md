@@ -1,7 +1,7 @@
 ---
 slug: "americas-economy-contracted-1-6-per-cent-in-the-first-quarter"
 title: "America's economy contracted 1.6 per cent in the first quarter"
-date: "2022-06-30T09:20:00+08:00"
+date: "2022-06-30T09:23:00+08:00"
 categories: [economy]
 description: "The revision published on 29 June showed the first decline since the pandemic began."
 ---

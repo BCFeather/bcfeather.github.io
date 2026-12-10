@@ -1,7 +1,7 @@
 ---
 slug: "romanias-top-court-annuls-the-presidential-election"
 title: "Romania's top court annuls the presidential election"
-date: "2024-12-06T22:05:00+08:00"
+date: "2024-12-06T22:08:00+08:00"
 categories: [news]
 description: "The Romanian Constitutional Court cancelled the whole presidential election on 6 December, two days before the runoff, after intelligence documents alleged a coordinated foreign campaign on TikTok in favour of the first-round winner."
 ---

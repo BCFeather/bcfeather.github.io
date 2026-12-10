@@ -1,7 +1,7 @@
 ---
 slug: "a-next-generation-kras-drug-wins-its-head-to-head"
 title: "A next-generation KRAS drug wins its head to head"
-date: "2026-10-25T20:00:00+08:00"
+date: "2026-10-25T20:03:00+08:00"
 categories: [science]
 description: "Divarasib doubled progression-free survival against the first-generation KRAS G12C inhibitors in previously treated lung cancer, with a six-month overall survival gain."
 ---

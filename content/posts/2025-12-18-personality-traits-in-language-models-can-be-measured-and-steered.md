@@ -1,7 +1,7 @@
 ---
 slug: "personality-traits-in-language-models-can-be-measured-and-steered"
 title: "Personality traits in language models can be measured and steered"
-date: "2025-12-18T09:00:00+08:00"
+date: "2025-12-18T09:03:00+08:00"
 categories: [technology]
 description: "Administering validated personality inventories to eighteen language models found reliable trait structure in some prompting configurations, stronger in larger and instruction-tuned models, and traits could be shifted along chosen dimensions."
 ---

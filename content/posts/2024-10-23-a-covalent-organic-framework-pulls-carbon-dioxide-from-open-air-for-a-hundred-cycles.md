@@ -1,7 +1,7 @@
 ---
 slug: "a-covalent-organic-framework-pulls-carbon-dioxide-from-open-air-for-a-hundred-cycles"
 title: "A covalent organic framework pulls carbon dioxide from open air for a hundred cycles"
-date: "2024-10-23T09:00:00+08:00"
+date: "2024-10-23T09:03:00+08:00"
 categories: [technology]
 description: "COF-999 takes up 2.05 millimoles of carbon dioxide per gram from 400 parts per million at 50 per cent humidity, half-fills in 18.8 minutes and regenerates at 60 degrees Celsius."
 ---

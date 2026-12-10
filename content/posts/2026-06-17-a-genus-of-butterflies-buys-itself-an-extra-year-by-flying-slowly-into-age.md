@@ -1,7 +1,7 @@
 ---
 slug: "a-genus-of-butterflies-buys-itself-an-extra-year-by-flying-slowly-into-age"
 title: "A genus of butterflies buys itself an extra year by ageing slowly"
-date: "2026-06-17T18:05:00+08:00"
+date: "2026-06-17T18:08:00+08:00"
 categories: [science]
 description: "Heliconius butterflies live about three times as long as close relatives, with one species reaching 348 days, and some show no measurable decline in grip strength with age."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "artemis-ii-sets-a-distance-record-on-the-way-home"
 title: "Artemis II sets a distance record on the way home"
-date: "2026-04-06T22:00:00+08:00"
+date: "2026-04-06T22:03:00+08:00"
 categories: [science]
 description: "The crew of four passed 407,000 kilometres from Earth on the return leg, further than any human has been, and the heat shield that carried them back was the part the engineers had worried about."
 ---

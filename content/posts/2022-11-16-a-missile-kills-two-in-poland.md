@@ -1,7 +1,7 @@
 ---
 slug: "a-missile-kills-two-in-poland"
 title: "A missile kills two in Poland and for a night nobody knows who fired it"
-date: "2022-11-16T21:00:00+08:00"
+date: "2022-11-16T21:03:00+08:00"
 categories: [news]
 description: "A missile falls inside Poland, two men are killed, and for a night nobody in Warsaw or in Brussels knows who fired it."
 ---

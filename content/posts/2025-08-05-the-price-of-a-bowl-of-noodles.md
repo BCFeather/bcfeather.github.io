@@ -1,7 +1,7 @@
 ---
 slug: "the-price-of-a-bowl-of-noodles"
 title: "The price of a bowl of noodles"
-date: "2025-08-05T21:05:00+08:00"
+date: "2025-08-05T21:08:00+08:00"
 categories: [business]
 description: "A bowl of noodles in a city noodle shop is one of the cheapest ways to read an economy. The price on the wall moves slowly, and the movements track rents, wheat and wages in proportions that the customer never sees."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-virus-and-its-receptor-lock-together-and-turn-as-they-bind"
 title: "A virus and its receptor lock together and turn as they bind"
-date: "2023-04-24T09:00:00+08:00"
+date: "2023-04-24T09:03:00+08:00"
 categories: [science]
 description: "The structure of Semliki Forest virus bound to its receptor VLDLR shows the third ligand binding repeat making the tightest contact through a 378 square angstrom interface and a salt bridge, and successive repeats cooperate while the particle rotates as it engages."
 ---

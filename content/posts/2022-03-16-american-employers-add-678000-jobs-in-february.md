@@ -1,7 +1,7 @@
 ---
 slug: "american-employers-add-678000-jobs-in-february"
 title: "American employers add 678,000 jobs in February"
-date: "2022-03-16T09:20:00+08:00"
+date: "2022-03-16T09:30:00+08:00"
 categories: [economy]
 description: "The report on 4 March showed hiring holding up as the war began."
 ---

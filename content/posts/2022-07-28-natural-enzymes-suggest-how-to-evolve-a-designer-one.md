@@ -1,7 +1,7 @@
 ---
 slug: "natural-enzymes-suggest-how-to-evolve-a-designer-one"
 title: "Natural enzymes suggest how to evolve a designer one"
-date: "2022-07-28T18:05:00+08:00"
+date: "2022-07-28T18:08:00+08:00"
 categories: [science]
 description: "Comparing a family of natural enzymes shows which mutations a laboratory evolution is likely to find, and which ones it will never reach."
 ---

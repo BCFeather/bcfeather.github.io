@@ -1,7 +1,7 @@
 ---
 slug: "mosquito-magnets-smell-of-carboxylic-acids"
 title: "Mosquito magnets smell of carboxylic acids"
-date: "2022-10-18T11:00:00+08:00"
+date: "2022-10-18T11:03:00+08:00"
 categories: [science]
 description: "People who attract mosquitoes most strongly carry elevated carboxylic acids on their skin, and the preference is stable across years and partly independent of the known human-odour receptors."
 ---

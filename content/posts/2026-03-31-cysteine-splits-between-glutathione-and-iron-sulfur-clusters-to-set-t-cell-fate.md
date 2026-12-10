@@ -1,7 +1,7 @@
 ---
 slug: "cysteine-splits-between-glutathione-and-iron-sulfur-clusters-to-set-t-cell-fate"
 title: "Cysteine splits between glutathione and iron-sulfur clusters to set T cell fate"
-date: "2026-03-31T16:05:00+08:00"
+date: "2026-03-31T16:08:00+08:00"
 categories: [science]
 description: "Activated CD8 T cells use cysteine both as a substrate for glutathione and as a sulfur source for NFS1-dependent iron-sulfur clusters, and deleting NFS1 pushes them towards exhaustion and weakens anti-cancer immunity, *Cell* reports."
 ---

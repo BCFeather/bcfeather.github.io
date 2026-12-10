@@ -1,7 +1,7 @@
 ---
 slug: "british-inflation-falls-to-10-7-per-cent"
 title: "British inflation falls to 10.7 per cent"
-date: "2022-12-15T09:20:00+08:00"
+date: "2022-12-15T09:37:00+08:00"
 categories: [economy]
 description: "The November figure published on 14 December was the first decline in four months."
 ---

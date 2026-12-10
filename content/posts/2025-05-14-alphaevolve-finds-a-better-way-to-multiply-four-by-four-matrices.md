@@ -1,7 +1,7 @@
 ---
 slug: "alphaevolve-finds-a-better-way-to-multiply-four-by-four-matrices"
 title: "AlphaEvolve finds a better way to multiply four-by-four matrices"
-date: "2025-05-14T09:20:00+08:00"
+date: "2025-05-14T09:23:00+08:00"
 categories: [technology]
 description: "DeepMind's AlphaEvolve found an algorithm that multiplies two 4x4 matrices in 48 scalar multiplications, one fewer than the record that had stood since 1969."
 ---

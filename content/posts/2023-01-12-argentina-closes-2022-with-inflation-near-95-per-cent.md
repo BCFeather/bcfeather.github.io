@@ -1,7 +1,7 @@
 ---
 slug: "argentina-closes-2022-with-inflation-near-95-per-cent"
 title: "Argentina closes 2022 with inflation near 95 per cent"
-date: "2023-01-12T09:20:00+08:00"
+date: "2023-01-12T09:23:00+08:00"
 categories: [economy]
 description: "Prices rose 94.8 per cent over the year, the fastest since 1991, with a monthly increase of 5.1 per cent in December that left real wages well below their level a year before."
 ---

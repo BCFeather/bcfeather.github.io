@@ -1,7 +1,7 @@
 ---
 slug: "a-catalogue-of-3756-binary-black-hole-mergers"
 title: "3,756 binary black hole simulations and what they cost"
-date: "2025-10-05T11:00:00+08:00"
+date: "2025-10-05T11:03:00+08:00"
 categories: [science]
 description: "The third SXS catalogue nearly doubles the number of binary black hole simulations available, with precessing cases to mass ratio eight and a quarter of a thousand eccentric ones."
 ---

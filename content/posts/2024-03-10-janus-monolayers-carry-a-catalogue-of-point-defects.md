@@ -1,7 +1,7 @@
 ---
 slug: "janus-monolayers-carry-a-catalogue-of-point-defects"
 title: "Janus monolayers carry a catalogue of point defects"
-date: "2024-03-10T11:05:00+08:00"
+date: "2024-03-10T11:08:00+08:00"
 categories: [science]
 description: "Scanning transmission electron microscopy, density functional theory and cryogenic emission spectroscopy together identify the point defects that dominate Janus transition metal dichalcogenides and the optical lines each one produces."
 ---

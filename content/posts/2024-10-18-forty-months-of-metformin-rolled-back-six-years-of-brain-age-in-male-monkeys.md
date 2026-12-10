@@ -1,7 +1,7 @@
 ---
 slug: "forty-months-of-metformin-rolled-back-six-years-of-brain-age-in-male-monkeys"
 title: "Forty months of metformin rolled back six years of brain age in male monkeys"
-date: "2024-10-18T09:00:00+08:00"
+date: "2024-10-18T09:03:00+08:00"
 categories: [science]
 description: "In 40 adult male cynomolgus monkeys, metformin slowed several molecular ageing clocks, with brain age regressing by about six years and Nrf2 mediating part of the neuronal effect."
 ---

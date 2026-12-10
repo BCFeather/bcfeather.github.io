@@ -1,7 +1,7 @@
 ---
 slug: "a-language-model-writes-genes-that-do-not-exist-in-nature"
 title: "Language model writes genes that do not exist in nature"
-date: "2026-01-15T14:05:00+08:00"
+date: "2026-01-15T14:08:00+08:00"
 categories: [science]
 description: "Trained on genomic context, the model Evo generated DNA sequences for protein and RNA molecules with defined activities, and the sequences generalized beyond anything found in nature."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "british-inflation-falls-to-7-9-per-cent-as-the-petrol-eases"
 title: "British inflation falls to 7.9 per cent as the petrol eases"
-date: "2023-07-19T09:20:00+08:00"
+date: "2023-07-19T09:44:00+08:00"
 categories: [economy]
 description: "The June figure came in below the forecast and the first below 8 per cent since the spring of 2022, with the core easing to 6.9."
 ---

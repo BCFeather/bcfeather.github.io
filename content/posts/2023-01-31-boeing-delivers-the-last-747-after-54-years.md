@@ -1,7 +1,7 @@
 ---
 slug: "boeing-delivers-the-last-747-after-54-years"
 title: "Boeing delivers the last 747 after 54 years"
-date: "2023-01-31T09:20:00+08:00"
+date: "2023-01-31T09:30:00+08:00"
 categories: [technology]
 description: "The final 747 freighter went to Atlas Air in a ceremony at Everett, closing a production run of 1,574 aircraft that began in 1969 and changed how people travelled long distances."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "bedrock-sinking-shows-how-long-greenland-holds-its-summer-melt"
 title: "Bedrock sinking shows how long Greenland holds its summer melt"
-date: "2024-10-30T14:05:00+08:00"
+date: "2024-10-30T14:08:00+08:00"
 categories: [science]
 description: "Elastic deformation measured at GNSS stations showed that meltwater is buffered inside and beneath the Greenland ice sheet for four and a half to nine weeks, with bedrock subsidence of up to five millimetres during the melt season."
 ---

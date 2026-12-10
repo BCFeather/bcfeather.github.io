@@ -1,7 +1,7 @@
 ---
 slug: "the-meeting-in-the-oval-office-and-the-transfer-that-both-sides-wanted-to-show"
 title: "The meeting in the Oval Office and the transfer that both sides wanted to show"
-date: "2024-11-13T22:08:00+08:00"
+date: "2024-11-13T22:11:00+08:00"
 categories: [news]
 description: "The outgoing president and the president-elect met in the Oval Office on November 13 for a conversation of nearly two hours, the ceremonial meeting of the transfer that the constitution arranges and the country expects. The meeting restored a formality that was skipped four years ago, and the restoration was the quiet demonstration that the institutions, whatever the politics, still hold."
 ---

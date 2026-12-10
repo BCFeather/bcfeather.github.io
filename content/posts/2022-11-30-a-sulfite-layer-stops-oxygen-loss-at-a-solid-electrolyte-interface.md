@@ -1,7 +1,7 @@
 ---
 slug: "a-sulfite-layer-stops-oxygen-loss-at-a-solid-electrolyte-interface"
 title: "A sulfite layer stops oxygen loss at a solid electrolyte interface"
-date: "2022-11-30T19:00:00+08:00"
+date: "2022-11-30T19:03:00+08:00"
 categories: [science]
 description: "In a lithium-rich manganese oxide cathode the unstable surface oxygen drives interfacial degradation against a solid electrolyte, and shifting the charge compensation onto sulfite keeps the interface conducting for more than three hundred cycles."
 ---

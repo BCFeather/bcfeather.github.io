@@ -1,7 +1,7 @@
 ---
 slug: "a-compostable-wing-carries-a-dye-that-reports-a-field"
 title: "A compostable wing carries a dye that reports a field"
-date: "2022-12-01T12:00:00+08:00"
+date: "2022-12-01T12:03:00+08:00"
 categories: [science]
 description: "Millimetre-scale fliers made of a plant-derived polymer spin as they fall and land predictably, and a dye printed on the wing reports pH, a heavy metal, ultraviolet exposure, humidity or temperature to a camera at a distance."
 ---

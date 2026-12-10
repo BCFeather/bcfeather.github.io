@@ -1,7 +1,7 @@
 ---
 slug: "meta-launches-threads-and-bets-against-its-rival"
 title: "Meta launches Threads and bets against its rival"
-date: "2023-07-06T22:00:00+08:00"
+date: "2023-07-06T22:03:00+08:00"
 categories: [technology]
 description: "Meta's text app Threads, launched on 5 July and built on the Instagram account system as a direct challenge to Twitter, passed thirty million sign-ups within a day and reached a hundred million in five days."
 ---

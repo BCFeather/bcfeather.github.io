@@ -1,7 +1,7 @@
 ---
 slug: "the-qiantang-bore-arrives-with-the-autumn-moon"
 title: "The Qiantang bore arrives with the autumn moon"
-date: "2024-09-10T17:05:00+08:00"
+date: "2024-09-10T17:08:00+08:00"
 categories: [culture]
 description: "A funnel-shaped bay turns the spring tide into a travelling wall twice each lunar month, and the stone sea wall at Yanguan has made the autumn bore a spectacle with a timetable."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "ctdna-chooses-who-needs-chemotherapy-after-colon-cancer-surgery"
 title: "ctDNA chooses who needs chemotherapy after colon cancer surgery"
-date: "2025-10-20T15:00:00+08:00"
+date: "2025-10-20T15:03:00+08:00"
 categories: [science]
 description: "A randomized trial in stage III colon cancer used circulating tumour DNA five to six weeks after surgery to decide who received adjuvant chemotherapy, and the strategy changed how many patients were treated."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-coefficients-of-modular-polynomials-get-explicit-bounds"
 title: "The coefficients of modular polynomials get explicit bounds"
-date: "2022-11-12T16:05:00+08:00"
+date: "2022-11-12T16:08:00+08:00"
 categories: [science]
 description: "An explicit upper bound on the coefficients of the elliptic modular polynomials has a main term that is asymptotically optimal, which turns a qualitative finiteness statement into a computable estimate."
 ---

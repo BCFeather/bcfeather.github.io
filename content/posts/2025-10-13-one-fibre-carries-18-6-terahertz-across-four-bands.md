@@ -1,7 +1,7 @@
 ---
 slug: "one-fibre-carries-18-6-terahertz-across-four-bands"
 title: "One fibre carries 18.6 terahertz across four bands"
-date: "2025-10-13T10:00:00+08:00"
+date: "2025-10-13T10:03:00+08:00"
 categories: [technology]
 description: "A cutoff-shifted single-mode fibre carries 18.6 THz of signal over 3,040 km by adding parametric converters to erbium amplifiers."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "american-inflation-falls-to-eight-point-five-per-cent"
 title: "American inflation falls to eight point five per cent as petrol gets cheaper"
-date: "2022-08-10T23:40:00+08:00"
+date: "2022-08-10T23:43:00+08:00"
 categories: [economy]
 description: "The July figures show the first monthly fall in prices for two years, and the core measure keeps rising."
 ---

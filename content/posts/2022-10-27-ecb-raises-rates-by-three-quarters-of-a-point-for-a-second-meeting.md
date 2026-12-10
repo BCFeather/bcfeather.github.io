@@ -1,7 +1,7 @@
 ---
 slug: "ecb-raises-rates-by-three-quarters-of-a-point-for-a-second-meeting"
 title: "ECB raises rates by three quarters of a point for a second meeting"
-date: "2022-10-27T21:00:00+08:00"
+date: "2022-10-27T21:03:00+08:00"
 categories: [economy]
 description: "The deposit rate reached 1.5 per cent, the bank said it would keep raising, and it changed the terms of the loans it made to banks during the pandemic."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "people-offer-bribes-to-the-nationality-they-expect-to-accept"
 title: "People offer bribes to the nationality they expect to accept"
-date: "2023-04-25T13:05:00+08:00"
+date: "2023-04-25T13:08:00+08:00"
 categories: [economy]
 description: "An incentivized bribery game played in eighteen countries shows that people offer more money to partners from nations with a reputation for corruption, and that their expectations about acceptance are largely wrong."
 ---

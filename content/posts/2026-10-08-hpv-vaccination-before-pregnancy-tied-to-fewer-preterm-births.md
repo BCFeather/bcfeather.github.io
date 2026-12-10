@@ -1,7 +1,7 @@
 ---
 slug: "hpv-vaccination-before-pregnancy-tied-to-fewer-preterm-births"
 title: "HPV vaccination before pregnancy tied to fewer preterm births"
-date: "2026-10-08T11:05:00+08:00"
+date: "2026-10-08T11:08:00+08:00"
 categories: [news]
 description: "A nationwide Swedish study in *The BMJ*, linking 624,713 first births, found women vaccinated against HPV before pregnancy had lower odds of preterm birth and other complications. The benefit looked larger for those vaccinated younger, extending the vaccine's case beyond cancer."
 ---

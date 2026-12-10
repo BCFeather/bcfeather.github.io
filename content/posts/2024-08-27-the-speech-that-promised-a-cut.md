@@ -1,7 +1,7 @@
 ---
 slug: "the-speech-that-promised-a-cut"
 title: "The speech that promised a cut"
-date: "2024-08-27T22:00:00+08:00"
+date: "2024-08-27T22:03:00+08:00"
 categories: [business]
 description: "The chairman of the Federal Reserve told a conference in Wyoming that the time had come to adjust policy. The markets had priced in the cut before the sentence was finished."
 ---

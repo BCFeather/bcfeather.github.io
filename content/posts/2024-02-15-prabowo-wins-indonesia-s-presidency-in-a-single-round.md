@@ -1,7 +1,7 @@
 ---
 slug: "prabowo-wins-indonesia-s-presidency-in-a-single-round"
 title: "Prabowo wins Indonesia's presidency in a single round"
-date: "2024-02-15T21:05:00+08:00"
+date: "2024-02-15T21:08:00+08:00"
 categories: [news]
 description: "Quick counts from several polling firms put Prabowo Subianto and his running mate Gibran Rakabuming Raka near 58 per cent in the election of 14 February, enough to avoid a runoff in a country voting for a third time in a decade."
 ---

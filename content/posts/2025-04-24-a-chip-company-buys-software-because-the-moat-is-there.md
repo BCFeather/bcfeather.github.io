@@ -1,7 +1,7 @@
 ---
 slug: "a-chip-company-buys-software-because-the-moat-is-there"
 title: "Chip company buys software because the moat is there"
-date: "2025-04-24T09:20:00+08:00"
+date: "2025-04-24T09:23:00+08:00"
 categories: [business]
 description: "The acquisitions that matter to the accelerator business are libraries and compilers, and the price reflects how hard they are to rebuild."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-silurian-lagerstatte-holds-whole-jawed-fishes"
 title: "A Silurian Lagerstatte holds whole jawed fishes"
-date: "2022-09-28T11:00:00+08:00"
+date: "2022-09-28T11:03:00+08:00"
 categories: [science]
 description: "A newly discovered Konservat-Lagerstatte from the early Silurian of Chongqing, about 436 million years old, preserves complete jawed fishes including *Xiushanosteus mirabilis* and *Shenacanthus vermiformis*, which reveal a diversification that the fragmentary record had hidden."
 ---

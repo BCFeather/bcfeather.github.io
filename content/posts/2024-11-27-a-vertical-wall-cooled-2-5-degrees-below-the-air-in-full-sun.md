@@ -1,7 +1,7 @@
 ---
 slug: "a-vertical-wall-cooled-2-5-degrees-below-the-air-in-full-sun"
 title: "A vertical wall cooled 2.5 degrees below the air in full sun"
-date: "2024-11-27T09:00:00+08:00"
+date: "2024-11-27T09:03:00+08:00"
 categories: [technology]
 description: "An angularly asymmetric thermal emitter keeps a vertical surface 2.5 degrees Celsius below ambient under 920 watts per square metre of sunlight, where earlier radiative coolers needed a sky-facing surface."
 ---

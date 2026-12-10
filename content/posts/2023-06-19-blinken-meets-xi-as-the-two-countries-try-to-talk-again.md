@@ -1,7 +1,7 @@
 ---
 slug: "blinken-meets-xi-as-the-two-countries-try-to-talk-again"
 title: "Blinken meets Xi as the two countries try to talk again"
-date: "2023-06-19T22:00:00+08:00"
+date: "2023-06-19T22:03:00+08:00"
 categories: [news]
 description: "The American secretary of state, Antony Blinken, met President Xi Jinping in Beijing on 19 June, the first visit by a secretary of state in five years, after two days of talks that produced an agreement to keep talking and little else that was announced."
 ---

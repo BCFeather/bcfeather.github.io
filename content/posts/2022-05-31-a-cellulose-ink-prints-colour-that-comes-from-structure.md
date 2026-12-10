@@ -1,7 +1,7 @@
 ---
 slug: "a-cellulose-ink-prints-colour-that-comes-from-structure"
 title: "A cellulose ink prints colour that comes from structure"
-date: "2022-05-31T14:02:00+08:00"
+date: "2022-05-31T14:05:00+08:00"
 categories: [science]
 description: "A cholesteric liquid crystal of cellulose derivatives prints three-dimensional structural colour, and a thermal hydrogel lets the printed pattern change hue on demand."
 ---

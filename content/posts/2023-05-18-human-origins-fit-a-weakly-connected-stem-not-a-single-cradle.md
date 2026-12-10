@@ -1,7 +1,7 @@
 ---
 slug: "human-origins-fit-a-weakly-connected-stem-not-a-single-cradle"
 title: "Human origins fit a weakly connected stem, not a single cradle"
-date: "2023-05-18T09:20:00+08:00"
+date: "2023-05-18T09:30:00+08:00"
 categories: [science]
 description: "Genomes from living African populations are better explained by a network of loosely connected ancestral groups than by one founding population."
 ---

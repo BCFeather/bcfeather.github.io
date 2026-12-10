@@ -1,7 +1,7 @@
 ---
 slug: "soil-microbes-answer-extreme-events-consistently-and-modestly"
 title: "Soil microbes answer extreme events consistently and modestly"
-date: "2024-11-27T23:05:00+08:00"
+date: "2024-11-27T23:08:00+08:00"
 categories: [science]
 description: "Soils from thirty European grasslands exposed to drought, flood, freezing and heat under common conditions showed a small but consistent and phylogenetically conserved microbiome response, with heat having the largest effect."
 ---

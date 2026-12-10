@@ -1,7 +1,7 @@
 ---
 slug: "american-existing-home-sales-fall-in-december"
 title: "American existing home sales fall in December"
-date: "2022-01-20T09:20:00+08:00"
+date: "2022-01-20T09:23:00+08:00"
 categories: [economy]
 description: "The report on 20 January showed sales at 6.18 million as supply stayed low."
 ---

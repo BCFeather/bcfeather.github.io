@@ -1,7 +1,7 @@
 ---
 slug: "perovskite-nanocrystals-print-into-2550-pixel-full-colour"
 title: "Perovskite nanocrystals print into 2,550-pixel full colour"
-date: "2022-10-26T12:00:00+08:00"
+date: "2022-10-26T12:10:00+08:00"
 categories: [science]
 description: "Double-layer transfer printing yields red, green and blue perovskite nanocrystal pixels at 2,550 pixels per inch on a stretchable substrate, with external quantum efficiencies of 15.3, 14.8 and 2.5 per cent."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "eurozone-inflation-falls-to-2-9-per-cent-as-the-economy-stalls"
 title: "Eurozone inflation falls to 2.9 per cent as the economy stalls"
-date: "2023-10-31T09:20:00+08:00"
+date: "2023-10-31T09:30:00+08:00"
 categories: [economy]
 description: "The October flash estimate was the lowest in more than two years, and the output contracted in the third quarter as the industry and the construction cut back."
 ---

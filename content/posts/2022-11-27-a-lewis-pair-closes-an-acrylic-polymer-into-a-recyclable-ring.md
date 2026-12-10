@@ -1,7 +1,7 @@
 ---
 slug: "a-lewis-pair-closes-an-acrylic-polymer-into-a-recyclable-ring"
 title: "A Lewis pair closes an acrylic polymer into a recyclable ring"
-date: "2022-11-27T12:00:00+08:00"
+date: "2022-11-27T12:03:00+08:00"
 categories: [science]
 description: "A tethered boron-phosphorus-boron catalyst adds a bio-based monomer two at a time and closes the chain into a genuine ring, and the cyclic acrylic decomposes about fifty degrees higher and with a narrower weight loss than its linear counterpart."
 ---

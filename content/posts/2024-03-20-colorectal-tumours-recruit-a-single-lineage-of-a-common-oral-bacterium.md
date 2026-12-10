@@ -1,7 +1,7 @@
 ---
 slug: "colorectal-tumours-recruit-a-single-lineage-of-a-common-oral-bacterium"
 title: "Colorectal tumours recruit a single lineage of a common oral bacterium"
-date: "2024-03-20T09:05:00+08:00"
+date: "2024-03-20T09:08:00+08:00"
 categories: [science]
 description: "A common oral bacterium divides into two lineages, and the colorectal tumours the authors examined were enriched only for one of them, marked by 195 genes, they report in *Nature*."
 ---

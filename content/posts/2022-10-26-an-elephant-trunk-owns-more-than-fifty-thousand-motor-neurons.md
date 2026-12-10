@@ -1,7 +1,7 @@
 ---
 slug: "an-elephant-trunk-owns-more-than-fifty-thousand-motor-neurons"
 title: "An elephant trunk owns more than fifty thousand motor neurons"
-date: "2022-10-26T11:00:00+08:00"
+date: "2022-10-26T11:03:00+08:00"
 categories: [science]
 description: "Counts of the facial motor nucleus show about 54,000 neurons in Asian elephants and 63,000 in African elephants, with an elongated dorsal and lateral arrangement that the authors link to trunk control."
 ---

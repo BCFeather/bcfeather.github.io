@@ -1,7 +1,7 @@
 ---
 slug: "sheryl-sandberg-leaves-the-company-she-helped-build"
 title: "Sheryl Sandberg leaves the company she helped build"
-date: "2022-06-08T23:05:00+08:00"
+date: "2022-06-08T23:08:00+08:00"
 categories: [business]
 description: "After fourteen years as chief operating officer of Facebook, she announced that she would leave in the autumn, closing a chapter in which an advertising machine was assembled around a social network."
 ---

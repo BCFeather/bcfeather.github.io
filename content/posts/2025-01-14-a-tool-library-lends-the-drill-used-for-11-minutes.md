@@ -1,7 +1,7 @@
 ---
 slug: "a-tool-library-lends-the-drill-used-for-11-minutes"
 title: "A tool library lends the drill a household uses for 11 minutes"
-date: "2025-01-14T10:05:00+08:00"
+date: "2025-01-14T10:08:00+08:00"
 categories: [culture]
 description: "Tool libraries lend a drill or a sewing machine the way a public library lends a book, and the model turns a purchase into a shared stock that a neighbourhood can afford."
 ---

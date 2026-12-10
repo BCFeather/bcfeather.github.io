@@ -1,7 +1,7 @@
 ---
 slug: "no-poaching-agreements-cut-silicon-valley-salaries-by-5-6-per-cent"
 title: "No-poaching agreements cut Silicon Valley salaries by 5.6 per cent"
-date: "2025-10-16T08:00:00+08:00"
+date: "2025-10-16T08:03:00+08:00"
 categories: [economy]
 description: "A difference-in-differences study around the Department of Justice inquiry finds salaries at colluding technology firms about 5.6 per cent lower."
 ---

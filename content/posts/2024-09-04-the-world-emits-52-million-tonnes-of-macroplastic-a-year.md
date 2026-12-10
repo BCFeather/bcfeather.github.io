@@ -1,7 +1,7 @@
 ---
 slug: "the-world-emits-52-million-tonnes-of-macroplastic-a-year"
 title: "The world emits 52 million tonnes of macroplastic a year"
-date: "2024-09-04T09:00:00+08:00"
+date: "2024-09-04T09:03:00+08:00"
 categories: [society]
 description: "A high-resolution inventory puts macroplastic emissions at 52.1 million tonnes a year, 57 per cent of it burned in the open and the rest left as debris."
 ---

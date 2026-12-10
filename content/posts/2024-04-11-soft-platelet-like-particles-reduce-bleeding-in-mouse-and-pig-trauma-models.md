@@ -1,7 +1,7 @@
 ---
 slug: "soft-platelet-like-particles-reduce-bleeding-in-mouse-and-pig-trauma-models"
 title: "Soft platelet-like particles cut bleeding in animal trauma models"
-date: "2024-04-11T11:05:00+08:00"
+date: "2024-04-11T11:08:00+08:00"
 categories: [science]
 description: "Synthetic microgel particles coated with fibrin-binding ligands mimicked platelet shape change and cut bleeding in rodent and porcine injury models, with renal clearance and no human data yet."
 ---

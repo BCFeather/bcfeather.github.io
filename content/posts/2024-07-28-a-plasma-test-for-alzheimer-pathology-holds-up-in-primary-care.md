@@ -1,7 +1,7 @@
 ---
 slug: "a-plasma-test-for-alzheimer-pathology-holds-up-in-primary-care"
 title: "A plasma test for Alzheimer pathology holds up in primary care"
-date: "2024-07-28T09:00:00+08:00"
+date: "2024-07-28T09:03:00+08:00"
 categories: [science]
 description: "A blood test built on p-tau217 kept an area under the curve of 0.96 when samples went from clinics to the laboratory every two weeks instead of being analysed in one batch."
 ---

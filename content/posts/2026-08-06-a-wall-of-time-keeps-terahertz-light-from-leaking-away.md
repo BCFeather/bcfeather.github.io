@@ -1,7 +1,7 @@
 ---
 slug: "a-wall-of-time-keeps-terahertz-light-from-leaking-away"
 title: "A wall of time keeps terahertz light from leaking away"
-date: "2026-08-06T11:05:00+08:00"
+date: "2026-08-06T11:08:00+08:00"
 categories: [technology]
 description: "Modulating a plasmonic metamaterial on a picosecond timescale created an all-optical photonic time crystal and halved the light lost from its cavities, the group reports in *Nature*."
 ---

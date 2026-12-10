@@ -1,7 +1,7 @@
 ---
 slug: "an-antibody-that-depletes-b-cells-eases-a-myasthenia-that-will-not-settle"
 title: "Antibody that depletes B cells eases a myasthenia that will not settle"
-date: "2025-04-08T14:05:00+08:00"
+date: "2025-04-08T14:08:00+08:00"
 categories: [science]
 description: "A phase 3 trial of inebilizumab in generalized myasthenia gravis met its endpoint at 26 weeks, with a difference of 1.9 points on the activities of daily living scale."
 ---

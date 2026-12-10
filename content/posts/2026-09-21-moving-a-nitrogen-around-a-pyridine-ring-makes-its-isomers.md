@@ -1,7 +1,7 @@
 ---
 slug: "moving-a-nitrogen-around-a-pyridine-ring-makes-its-isomers"
 title: "Moving a nitrogen around a pyridine ring makes its isomers"
-date: "2026-09-21T11:05:00+08:00"
+date: "2026-09-21T11:08:00+08:00"
 categories: [science]
 description: "Sequential insertion and removal of a nitrogen atom rearranges pyridine so that substituents end up at predictable new positions, turning positional isomers that each needed a synthesis into one reaction."
 ---

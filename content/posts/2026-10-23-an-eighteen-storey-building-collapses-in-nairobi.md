@@ -1,7 +1,7 @@
 ---
 slug: "an-eighteen-storey-building-collapses-in-nairobi"
 title: "An eighteen-storey building collapses in Nairobi"
-date: "2026-10-23T22:00:00+08:00"
+date: "2026-10-23T22:03:00+08:00"
 categories: [news]
 description: "An eighteen-storey building under construction in Nairobi collapsed on the afternoon of 23 October with the workers inside, and the search continued for days as the county and the national agencies argued over the permits."
 ---

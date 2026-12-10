@@ -1,7 +1,7 @@
 ---
 slug: "modi-addresses-congress-and-courts-american-business"
 title: "Modi addresses Congress and courts American business"
-date: "2023-06-23T17:00:00+08:00"
+date: "2023-06-23T17:03:00+08:00"
 categories: [news]
 description: "Narendra Modi addressed a joint session of Congress on 22 June during a state visit to Washington, the second Indian prime minister to do so, and used the trip to sign deals on jet engines, chip packaging and defence cooperation."
 ---

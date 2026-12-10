@@ -1,7 +1,7 @@
 ---
 slug: "a-circuit-that-fails-in-the-first-week-leaves-a-lifelong-mark-in-huntington-mice"
 title: "A circuit that fails in the first week leaves a lifelong mark in Huntington mice"
-date: "2022-09-23T09:00:00+08:00"
+date: "2022-09-23T09:03:00+08:00"
 categories: [science]
 description: "Newborn mice carrying the Huntington mutation have weaker layer 2/3 excitation for a week, and boosting glutamatergic transmission in that window preserves sensorimotor function, cognition and synapse density in adults."
 ---

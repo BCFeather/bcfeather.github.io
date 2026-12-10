@@ -1,7 +1,7 @@
 ---
 slug: "a-placental-extract-dulls-pain-without-opioids"
 title: "A placental extract dulls pain without opioids"
-date: "2024-09-05T18:20:00+08:00"
+date: "2024-09-05T18:23:00+08:00"
 categories: [science]
 description: "A protein complex extracted from human amniotic membrane reduced post-surgical pain in mice by acting directly on pain-sensing neurons, offering a route to analgesia that does not engage opioid receptors."
 ---

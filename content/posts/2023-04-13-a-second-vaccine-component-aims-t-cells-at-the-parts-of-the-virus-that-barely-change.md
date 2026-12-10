@@ -1,7 +1,7 @@
 ---
 slug: "a-second-vaccine-component-aims-t-cells-at-the-parts-of-the-virus-that-barely-change"
 title: "A second vaccine component aims T cells at the parts of the virus that barely change"
-date: "2023-04-13T09:00:00+08:00"
+date: "2023-04-13T09:03:00+08:00"
 categories: [science]
 description: "BNT162b4 encodes conserved stretches of the nucleocapsid, membrane and ORF1ab proteins across several HLA types, and boosting with it alongside the spike vaccine reduced severe disease and lowered viral titre in challenged hamsters."
 ---

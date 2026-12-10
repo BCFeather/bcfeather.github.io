@@ -1,7 +1,7 @@
 ---
 slug: "alphacode-places-in-the-top-half-of-a-competitive-programming-contest"
 title: "AlphaCode places in the top half of a competitive programming contest"
-date: "2022-12-09T09:00:00+08:00"
+date: "2022-12-09T09:03:00+08:00"
 categories: [technology]
 description: "A system that generates millions of candidate programs and clusters them down to ten submissions reaches the top 54 per cent of Codeforces competitors."
 ---

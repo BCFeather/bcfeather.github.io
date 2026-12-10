@@ -1,7 +1,7 @@
 ---
 slug: "disney-halves-its-streaming-loss-in-the-june-quarter"
 title: "Disney halves its streaming loss in the June quarter"
-date: "2023-08-09T09:20:00+08:00"
+date: "2023-08-09T09:23:00+08:00"
 categories: [business]
 description: "The quarter to June cut the loss in the streaming business by about half, and the parks earned about 2.4 billion while the subscribers fell."
 ---

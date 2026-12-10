@@ -1,7 +1,7 @@
 ---
 slug: "nvidia-grows-faster-than-the-market-expected"
 title: "NVIDIA grows faster than the market expected"
-date: "2026-02-25T14:05:00+08:00"
+date: "2026-02-25T14:15:00+08:00"
 categories: [business]
 description: "Revenue reached 68.1 billion dollars in the January quarter, up 73 per cent, with data centre sales of 62.3 billion and full-year revenue of 215.9 billion, all above consensus."
 ---

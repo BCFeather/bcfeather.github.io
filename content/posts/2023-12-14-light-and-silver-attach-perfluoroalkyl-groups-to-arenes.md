@@ -1,7 +1,7 @@
 ---
 slug: "light-and-silver-attach-perfluoroalkyl-groups-to-arenes"
 title: "Light and silver attach perfluoroalkyl groups to arenes"
-date: "2023-12-14T14:00:00+08:00"
+date: "2023-12-14T14:03:00+08:00"
 categories: [science]
 description: "Excitation of a silver(II) perfluorocarboxylate with visible light generates a perfluoroalkyl radical that adds to arenes at room temperature, which replaces a reaction that usually needs heat and strong oxidants."
 ---

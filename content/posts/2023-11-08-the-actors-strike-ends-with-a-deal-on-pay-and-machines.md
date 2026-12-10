@@ -1,7 +1,7 @@
 ---
 slug: "the-actors-strike-ends-with-a-deal-on-pay-and-machines"
 title: "The actors' strike ends with a deal on pay and machines"
-date: "2023-11-08T21:00:00+08:00"
+date: "2023-11-08T21:03:00+08:00"
 categories: [culture]
 description: "SAG-AFTRA reached a tentative agreement with the studios on 8 November 2023, ending a 118-day strike that had shut down American film and television production, with gains in minimum pay, streaming residuals and rules on artificial intelligence."
 ---

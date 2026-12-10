@@ -1,7 +1,7 @@
 ---
 slug: "interleukin-2-wakes-up-the-hiv-reservoir-in-treated-patients"
 title: "Interleukin-2 wakes up the HIV reservoir in treated patients"
-date: "2025-12-19T11:05:00+08:00"
+date: "2025-12-19T11:08:00+08:00"
 categories: [science]
 description: "Four days of recombinant interleukin-2 in nine men with suppressed HIV raised plasma viral RNA from below twenty copies to a mean of 301 at day seven, with natural killer and T cell activation, making it one of the most potent latency reversal agents tested."
 ---

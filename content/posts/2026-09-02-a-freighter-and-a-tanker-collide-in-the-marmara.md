@@ -1,7 +1,7 @@
 ---
 slug: "a-freighter-and-a-tanker-collide-in-the-marmara"
 title: "A freighter and a tanker collide in the Marmara"
-date: "2026-09-02T22:00:00+08:00"
+date: "2026-09-02T22:03:00+08:00"
 categories: [news]
 description: "The cargo ship Tuğberk İmamoğlu sank in the Sea of Marmara on 2 September after a collision with a tanker, and ten of the crew were still missing when the search resumed at first light."
 ---

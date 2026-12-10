@@ -1,7 +1,7 @@
 ---
 slug: "nine-miners-die-in-a-mine-that-had-been-warned"
 title: "Nine miners die in a mine that had been warned"
-date: "2026-05-05T22:00:00+08:00"
+date: "2026-05-05T22:17:00+08:00"
 categories: [news]
 description: "An explosion at the La Ciscuda colliery in Sutatausa killed nine of the 15 men inside, four weeks after the mining agency inspected the pit and asked for the abandoned galleries to be sealed."
 ---

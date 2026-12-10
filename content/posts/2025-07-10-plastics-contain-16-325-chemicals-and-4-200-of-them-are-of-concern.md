@@ -1,7 +1,7 @@
 ---
 slug: "plastics-contain-16-325-chemicals-and-4-200-of-them-are-of-concern"
 title: "Plastics contain 16,325 chemicals, and 4,200 of them are of concern"
-date: "2025-07-10T16:05:00+08:00"
+date: "2025-07-10T16:08:00+08:00"
 categories: [science]
 description: "An inventory of plastic chemicals catalogues 16,325 substances, identifies more than 4,200 that are persistent, bioaccumulative, mobile or toxic, and finds data gaps on properties and exposure for most of the rest."
 ---

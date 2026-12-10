@@ -1,7 +1,7 @@
 ---
 slug: "a-perovskite-diode-learns-with-a-second-order-dynamic"
 title: "A perovskite diode learns with a second-order dynamic"
-date: "2022-12-01T11:00:00+08:00"
+date: "2022-12-01T11:03:00+08:00"
 categories: [science]
 description: "A halide perovskite memdiode responds to the rate of a stimulus as well as to its size, and the second-order dynamic implements a Bienenstock-Cooper-Munro rule with both timing- and rate-based plasticity in a single two-terminal device."
 ---

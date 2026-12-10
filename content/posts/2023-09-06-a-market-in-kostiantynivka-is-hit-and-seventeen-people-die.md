@@ -1,7 +1,7 @@
 ---
 slug: "a-market-in-kostiantynivka-is-hit-and-seventeen-people-die"
 title: "A market in Kostiantynivka is hit and seventeen people die"
-date: "2023-09-06T20:00:00+08:00"
+date: "2023-09-06T20:03:00+08:00"
 categories: [news]
 description: "A missile strikes a market in the Donetsk town as shoppers gather, killing seventeen, and the question of which side fired it becomes a dispute that the investigators have not settled."
 ---

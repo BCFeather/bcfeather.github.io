@@ -1,7 +1,7 @@
 ---
 slug: "china-keeps-the-sudirman-cup-in-xiamen"
 title: "China keeps the Sudirman Cup in Xiamen"
-date: "2025-05-05T09:20:00+08:00"
+date: "2025-05-05T09:23:00+08:00"
 categories: [sport]
 description: "The mixed-team badminton title stayed at home after a final against Korea that turned on the doubles, and on a home crowd that had bought tickets months earlier."
 ---

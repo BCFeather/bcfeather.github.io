@@ -1,7 +1,7 @@
 ---
 slug: "hit-and-run-mixes-in-a-time-set-by-the-kls-constant"
 title: "Hit-and-run mixes in a time set by the KLS constant"
-date: "2022-12-07T11:00:00+08:00"
+date: "2022-12-07T11:10:00+08:00"
 categories: [science]
 description: "The hit-and-run sampler for a convex body mixes in a time that depends on the Kannan-Lovasz-Simonovits constant rather than on the ratio of the body's radii, which matches the best bounds for the ball walk."
 ---

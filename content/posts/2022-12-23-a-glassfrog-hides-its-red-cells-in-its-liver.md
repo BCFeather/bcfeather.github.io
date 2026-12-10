@@ -1,7 +1,7 @@
 ---
 slug: "a-glassfrog-hides-its-red-cells-in-its-liver"
 title: "A glassfrog hides its red cells in its liver"
-date: "2022-12-23T11:00:00+08:00"
+date: "2022-12-23T11:03:00+08:00"
 categories: [science]
 description: "Photoacoustic imaging of a resting glassfrog shows that it removes about eighty-nine per cent of its red cells from circulation and packs them in its liver, which raises its transparency two- to threefold without clotting."
 ---

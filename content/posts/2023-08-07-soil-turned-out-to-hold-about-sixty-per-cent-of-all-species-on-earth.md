@@ -1,7 +1,7 @@
 ---
 slug: "soil-turned-out-to-hold-about-sixty-per-cent-of-all-species-on-earth"
 title: "Soil turned out to hold about sixty per cent of all species on Earth"
-date: "2023-08-07T09:00:00+08:00"
+date: "2023-08-07T09:03:00+08:00"
 categories: [science]
 description: "A review of biodiversity literature estimated that 59 per cent, with an uncertainty of 15 points, of Earth's species live in soil, roughly twice earlier estimates, with enchytraeids at 98.6 per cent, *PNAS* reports."
 ---

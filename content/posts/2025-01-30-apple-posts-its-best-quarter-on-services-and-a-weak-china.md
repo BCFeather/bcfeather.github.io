@@ -1,7 +1,7 @@
 ---
 slug: "apple-posts-its-best-quarter-on-services-and-a-weak-china"
 title: "Apple posts its best quarter on services and a weak China"
-date: "2025-01-30T14:05:00+08:00"
+date: "2025-01-30T14:08:00+08:00"
 categories: [business]
 description: "Apple reported revenue of 124.3 billion dollars for the December quarter, up 4 per cent, earnings per share of 2.40 dollars, up 10 per cent, and a record in services, against an 11 per cent decline in Greater China."
 ---

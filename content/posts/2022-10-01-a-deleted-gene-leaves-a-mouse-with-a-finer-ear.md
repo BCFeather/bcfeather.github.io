@@ -1,7 +1,7 @@
 ---
 slug: "a-deleted-gene-leaves-a-mouse-with-a-finer-ear"
 title: "A deleted gene leaves a mouse with a finer ear"
-date: "2022-10-01T11:00:00+08:00"
+date: "2022-10-01T11:03:00+08:00"
 categories: [science]
 description: "Mouse models of Williams-Beuren syndrome discriminate frequencies better than wild types, because hyperexcitable cortical interneurons sharpen tuning, and half the dose of GTF2IRD1 reproduces the effect by lowering VIPR1."
 ---

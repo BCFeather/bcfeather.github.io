@@ -1,7 +1,7 @@
 ---
 slug: "etched-holes-flatten-a-silicon-lens-for-terahertz-light"
 title: "Etched holes flatten a silicon lens for terahertz light"
-date: "2024-01-31T10:05:00+08:00"
+date: "2024-01-31T10:08:00+08:00"
 categories: [science]
 description: "A 100 mm silicon lens uses a parabolic index profile etched into wafers, dropping from 3.15 at the centre to 1.87 at the edge and transmitting 75 to 100 per cent between 220 and 330 gigahertz."
 ---

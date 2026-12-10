@@ -1,7 +1,7 @@
 ---
 slug: "single-neurons-in-a-face-patch-echo-the-resting-network"
 title: "Single neurons in a face patch echo the resting network"
-date: "2022-08-31T11:00:00+08:00"
+date: "2022-08-31T11:03:00+08:00"
 categories: [science]
 description: "Simultaneous electrophysiology and fMRI in macaques show that individual face patch neurons couple to discrete cortical and subcortical areas, with some cells positively and others negatively coupled to the same network."
 ---

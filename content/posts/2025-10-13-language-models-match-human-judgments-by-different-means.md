@@ -1,7 +1,7 @@
 ---
 slug: "language-models-match-human-judgments-by-different-means"
 title: "Language models match human judgments by different means"
-date: "2025-10-13T09:00:00+08:00"
+date: "2025-10-13T09:03:00+08:00"
 categories: [technology]
 description: "Six models reproduced expert ratings of news domains while relying on lexical associations rather than contextual reasoning, which the authors call an illusion of knowledge."
 ---

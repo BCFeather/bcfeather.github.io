@@ -1,7 +1,7 @@
 ---
 slug: "household-soot-darkens-glacier-snow-by-3-watts"
 title: "Household soot darkens glacier snow by 3 watts per square metre"
-date: "2025-01-24T09:05:00+08:00"
+date: "2025-01-24T09:08:00+08:00"
 categories: [science]
 description: "Black carbon from household cooking, rather than from industry, accounts for most of the soot found in snow on a high Asian glacier, and the deposit advances the melt by eleven days."
 ---

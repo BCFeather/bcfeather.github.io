@@ -1,7 +1,7 @@
 ---
 slug: "tokyo-agrees-to-fifteen-per-cent-and-a-five-hundred-and-fifty-billion-investment"
 title: "Tokyo agrees to 15 per cent and a 550 billion dollar investment"
-date: "2025-07-22T14:05:00+08:00"
+date: "2025-07-22T14:08:00+08:00"
 categories: [economy]
 description: "Japan and the United States settled on a 15 per cent baseline tariff and a 550 billion dollar Japanese investment commitment on 22 July, ending four months of negotiation over cars and rice."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "american-producer-prices-rise-7-4-per-cent"
 title: "American producer prices rise 7.4 per cent"
-date: "2022-12-14T09:20:00+08:00"
+date: "2022-12-14T09:37:00+08:00"
 categories: [economy]
 description: "The November report published on 9 December showed the slowest annual increase since May 2021."
 ---

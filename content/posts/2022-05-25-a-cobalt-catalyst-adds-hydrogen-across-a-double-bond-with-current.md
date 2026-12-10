@@ -1,7 +1,7 @@
 ---
 slug: "a-cobalt-catalyst-adds-hydrogen-across-a-double-bond-with-current"
 title: "A cobalt catalyst adds hydrogen across a double bond with current"
-date: "2022-05-25T17:04:00+08:00"
+date: "2022-05-25T17:07:00+08:00"
 categories: [science]
 description: "Electrochemistry generates a cobalt hydride that transfers a hydrogen atom to an alkene, which replaces a stoichiometric silane reductant with electrons."
 ---

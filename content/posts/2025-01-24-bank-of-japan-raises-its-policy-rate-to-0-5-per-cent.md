@@ -1,7 +1,7 @@
 ---
 slug: "bank-of-japan-raises-its-policy-rate-to-0-5-per-cent"
 title: "Bank of Japan raises its policy rate to 0.5 per cent"
-date: "2025-01-24T14:05:00+08:00"
+date: "2025-01-24T14:08:00+08:00"
 categories: [economy]
 description: "The Bank of Japan lifted its policy rate to 0.5 per cent on 24 January, the highest level since October 2008, and said it would keep raising if wages and prices moved as it expects."
 ---

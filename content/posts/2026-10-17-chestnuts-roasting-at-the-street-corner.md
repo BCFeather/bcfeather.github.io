@@ -1,7 +1,7 @@
 ---
 slug: "chestnuts-roasting-at-the-street-corner"
 title: "Chestnuts roasting at the street corner"
-date: "2026-10-17T18:05:00+08:00"
+date: "2026-10-17T18:08:00+08:00"
 categories: [essay]
 description: "A short essay on the street-corner chestnut stall, the smell that arrives with the first cold mornings, and the small ritual of buying a paper bag of warmth in the darkening autumn evenings."
 ---

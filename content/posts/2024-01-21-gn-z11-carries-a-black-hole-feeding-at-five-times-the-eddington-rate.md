@@ -1,7 +1,7 @@
 ---
 slug: "gn-z11-carries-a-black-hole-feeding-at-five-times-the-eddington-rate"
 title: "GN-z11 carries a black hole feeding at five times the Eddington rate"
-date: "2024-01-21T16:05:00+08:00"
+date: "2024-01-21T16:08:00+08:00"
 categories: [science]
 description: "JWST spectroscopy of the galaxy GN-z11 at redshift 10.6 reveals broad-line-region lines, a fast outflow and a black hole of about a million and a half solar masses accreting near five times its Eddington limit, the authors report in *Nature*."
 ---

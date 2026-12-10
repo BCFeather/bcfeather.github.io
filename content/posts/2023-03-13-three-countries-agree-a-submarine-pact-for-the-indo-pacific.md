@@ -1,7 +1,7 @@
 ---
 slug: "three-countries-agree-a-submarine-pact-for-the-indo-pacific"
 title: "Three countries agree a submarine pact for the Indo-Pacific"
-date: "2023-03-13T22:00:00+08:00"
+date: "2023-03-13T22:03:00+08:00"
 categories: [news]
 description: "The leaders met in San Diego on 13 March and set out a plan for Australia to buy nuclear submarines from the United States and to build its own, a commitment of about 368 billion Australian dollars over three decades."
 ---

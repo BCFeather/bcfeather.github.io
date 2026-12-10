@@ -1,7 +1,7 @@
 ---
 slug: "teeth-from-guangxi-caves-split-southern-denisovans-from-an-older-lineage"
 title: "Teeth from Guangxi caves split southern Denisovans from an older lineage"
-date: "2026-11-25T09:05:00+08:00"
+date: "2026-11-25T09:08:00+08:00"
 categories: [science]
 description: "Enamel proteins from four teeth in Guangxi caves place one lineage with the Denisovans and another outside them, the authors report in *Nature*."
 ---

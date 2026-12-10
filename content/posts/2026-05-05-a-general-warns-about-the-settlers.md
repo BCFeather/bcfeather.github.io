@@ -1,7 +1,7 @@
 ---
 slug: "a-general-warns-about-the-settlers"
 title: "A general warns about the settlers"
-date: "2026-05-05T22:00:00+08:00"
+date: "2026-05-05T22:03:00+08:00"
 categories: [news]
 description: "An Israeli commander in the occupied West Bank issued a rare public warning that settler violence was beyond the army's control, in a week when the barriers on the roads doubled and the olive harvest was lost again."
 ---

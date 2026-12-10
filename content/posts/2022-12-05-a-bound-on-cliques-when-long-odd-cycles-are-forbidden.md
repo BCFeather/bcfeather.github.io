@@ -1,7 +1,7 @@
 ---
 slug: "a-bound-on-cliques-when-long-odd-cycles-are-forbidden"
 title: "A bound on cliques when long odd cycles are forbidden"
-date: "2022-12-05T11:00:00+08:00"
+date: "2022-12-05T11:03:00+08:00"
 categories: [science]
 description: "With odd circumference bounded, the number of cliques in a graph has a sharp ceiling, which extends the Erdős-Gallai theorem from edges to complete subgraphs and strengthens a recent result."
 ---

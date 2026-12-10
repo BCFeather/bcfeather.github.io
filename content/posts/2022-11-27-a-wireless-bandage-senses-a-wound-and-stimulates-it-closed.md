@@ -1,7 +1,7 @@
 ---
 slug: "a-wireless-bandage-senses-a-wound-and-stimulates-it-closed"
 title: "A wireless bandage senses a wound and stimulates it closed"
-date: "2022-11-27T13:00:00+08:00"
+date: "2022-11-27T13:03:00+08:00"
 categories: [science]
 description: "A flexible bioelectronic patch monitors skin impedance and temperature and applies electrical stimulation in response, and hydrogel electrodes that detach on demand lift healing in mice by about a quarter with a fifty per cent gain in dermal remodelling."
 ---

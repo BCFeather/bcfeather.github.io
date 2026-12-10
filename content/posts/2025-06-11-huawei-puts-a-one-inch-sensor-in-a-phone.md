@@ -1,7 +1,7 @@
 ---
 slug: "huawei-puts-a-one-inch-sensor-in-a-phone"
 title: "Huawei puts a one-inch sensor in a phone"
-date: "2025-06-11T09:20:00+08:00"
+date: "2025-06-11T09:23:00+08:00"
 categories: [technology]
 description: "The Pura 80 Ultra carries a sensor the size of a compact camera's, and a moving prism that lets one telephoto lens cover two focal lengths."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "fossil-hand-ties-paranthropus-boisei-to-precision-grips"
 title: "Fossil hand bones tie Paranthropus boisei to precision grips 1.52 million years ago"
-date: "2025-10-16T11:05:00+08:00"
+date: "2025-10-16T11:08:00+08:00"
 categories: [science]
 description: "A partial skeleton from Koobi Fora carries the first hand and foot bones unambiguously associated with *Paranthropus boisei*, and the hand combines human-like thumb proportions with a gorilla-like capacity for force, the authors report in *Nature*."
 ---

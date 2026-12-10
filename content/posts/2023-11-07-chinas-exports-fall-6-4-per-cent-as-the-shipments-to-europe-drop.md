@@ -1,7 +1,7 @@
 ---
 slug: "chinas-exports-fall-6-4-per-cent-as-the-shipments-to-europe-drop"
 title: "China's exports fall 6.4 per cent as the shipments to Europe drop"
-date: "2023-11-07T09:20:00+08:00"
+date: "2023-11-07T09:23:00+08:00"
 categories: [economy]
 description: "The October customs figures showed a second month of decline in the shipments abroad and a rise in the imports, which the analysts read as a sign of the domestic demand."
 ---

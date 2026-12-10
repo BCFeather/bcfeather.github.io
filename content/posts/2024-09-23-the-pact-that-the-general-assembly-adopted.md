@@ -1,7 +1,7 @@
 ---
 slug: "the-pact-that-the-general-assembly-adopted"
 title: "The pact that the general assembly adopted"
-date: "2024-09-23T22:00:00+08:00"
+date: "2024-09-23T22:03:00+08:00"
 categories: [news]
 description: "The summit before the general debate produced a document of fifty-six pages. It commits the members to changes that the members themselves will have to make, which is the limit of what a pact can do."
 ---

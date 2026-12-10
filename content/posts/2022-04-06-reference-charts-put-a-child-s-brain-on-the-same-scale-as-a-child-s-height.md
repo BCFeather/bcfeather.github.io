@@ -1,7 +1,7 @@
 ---
 slug: "reference-charts-put-a-child-s-brain-on-the-same-scale-as-a-child-s-height"
 title: "Reference charts put a child's brain on the same scale as a child's height"
-date: "2022-04-06T10:00:00+08:00"
+date: "2022-04-06T10:03:00+08:00"
 categories: [science]
 description: "Centile charts built from 123,984 MRI scans of 101,457 people, from 115 days after conception to age 100, give a brain measurement a place on a growth curve."
 ---

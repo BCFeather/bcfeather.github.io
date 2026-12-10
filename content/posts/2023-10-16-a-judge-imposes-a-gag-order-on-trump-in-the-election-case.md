@@ -1,7 +1,7 @@
 ---
 slug: "a-judge-imposes-a-gag-order-on-trump-in-the-election-case"
 title: "A judge imposes a gag order on Trump in the election case"
-date: "2023-10-16T22:00:00+08:00"
+date: "2023-10-16T22:03:00+08:00"
 categories: [news]
 description: "The judge in the federal case over the attempt to overturn the 2020 vote bars the former president from attacking the prosecutors and the witnesses, and the order becomes the centre of the appeal."
 ---

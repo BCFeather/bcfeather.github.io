@@ -1,7 +1,7 @@
 ---
 slug: "a-hungarian-novelist-who-writes-in-long-breaths-takes-the-literature-prize"
 title: "A Hungarian novelist who writes in long breaths takes the literature prize"
-date: "2025-10-09T20:00:00+08:00"
+date: "2025-10-09T20:03:00+08:00"
 categories: [culture]
 description: "The Swedish Academy gave its prize to László Krasznahorkai, whose paragraphs run for pages through rain, mud and ruined estates, and who is the second Hungarian laureate after Imre Kertész."
 ---

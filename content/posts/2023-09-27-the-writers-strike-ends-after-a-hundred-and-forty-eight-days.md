@@ -1,7 +1,7 @@
 ---
 slug: "the-writers-strike-ends-after-a-hundred-and-forty-eight-days"
 title: "The writers' strike ends after a hundred and forty-eight days"
-date: "2023-09-27T20:00:00+08:00"
+date: "2023-09-27T20:03:00+08:00"
 categories: [business]
 description: "The Writers Guild of America accepts a deal with the studios that pays the residuals on the streaming audiences and sets the first rules for the use of the artificial intelligence in the writing rooms."
 ---

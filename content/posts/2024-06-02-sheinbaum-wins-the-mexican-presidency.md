@@ -1,7 +1,7 @@
 ---
 slug: "sheinbaum-wins-the-mexican-presidency"
 title: "Sheinbaum wins the Mexican presidency"
-date: "2024-06-02T20:00:00+08:00"
+date: "2024-06-02T20:03:00+08:00"
 categories: [news]
 description: "Claudia Sheinbaum won the Mexican presidential election on 2 June with about 60 per cent of the vote, and she becomes the first woman to lead the country in its two hundred years of the republic."
 ---

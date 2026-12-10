@@ -1,7 +1,7 @@
 ---
 slug: "surgery-after-conversion-beats-continued-drugs-in-advanced-liver-cancer"
 title: "Surgery after conversion beats continued drugs in advanced liver cancer"
-date: "2026-08-23T14:05:00+08:00"
+date: "2026-08-23T14:08:00+08:00"
 categories: [science]
 description: "A Chinese multicentre trial randomized patients whose liver cancer became resectable on atezolizumab and bevacizumab to hepatectomy or continued systemic therapy, and time to treatment failure nearly doubled."
 ---

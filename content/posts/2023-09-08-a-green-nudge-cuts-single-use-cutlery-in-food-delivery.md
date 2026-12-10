@@ -1,7 +1,7 @@
 ---
 slug: "a-green-nudge-cuts-single-use-cutlery-in-food-delivery"
 title: "Green nudge cuts single-use cutlery in food delivery"
-date: "2023-09-08T09:20:00+08:00"
+date: "2023-09-08T09:23:00+08:00"
 categories: [science]
 description: "A field experiment on a delivery platform reverses the cutlery default and adds a small reward of green points, and the share of orders arriving without plastic rises sharply."
 ---

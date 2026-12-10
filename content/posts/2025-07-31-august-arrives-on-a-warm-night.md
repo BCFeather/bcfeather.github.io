@@ -1,7 +1,7 @@
 ---
 slug: "august-arrives-on-a-warm-night"
 title: "August arrives on a warm night"
-date: "2025-07-31T09:20:00+08:00"
+date: "2025-07-31T09:23:00+08:00"
 categories: [essay]
 description: "The last night of July is the hottest of the year in most Chinese cities, and the heat holds until the small hours without breaking."
 ---

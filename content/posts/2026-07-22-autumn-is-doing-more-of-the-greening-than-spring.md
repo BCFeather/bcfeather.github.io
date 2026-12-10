@@ -1,7 +1,7 @@
 ---
 slug: "autumn-is-doing-more-of-the-greening-than-spring"
 title: "Autumn is doing more of the greening than spring"
-date: "2026-07-22T09:20:00+08:00"
+date: "2026-07-22T09:23:00+08:00"
 categories: [science]
 description: "Satellite records decomposed by season show that a longer autumn, not a greener summer, drives much of the greening in the far north."
 ---

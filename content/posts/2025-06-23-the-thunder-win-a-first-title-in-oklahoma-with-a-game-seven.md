@@ -1,7 +1,7 @@
 ---
 slug: "the-thunder-win-a-first-title-in-oklahoma-with-a-game-seven"
 title: "Thunder win a first title in Oklahoma with a Game 7"
-date: "2025-06-23T14:05:00+08:00"
+date: "2025-06-23T14:08:00+08:00"
 categories: [sport]
 description: "Oklahoma City beat Indiana 103-91 in Game 7 on 22 June to win the franchise's first championship since it moved from Seattle, with Shai Gilgeous-Alexander taking the Finals MVP."
 ---

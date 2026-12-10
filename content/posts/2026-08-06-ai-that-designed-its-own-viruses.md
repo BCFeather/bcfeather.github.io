@@ -1,7 +1,7 @@
 ---
 slug: "ai-that-designed-its-own-viruses"
 title: "AI that designed its own viruses"
-date: "2026-08-06T14:05:00+08:00"
+date: "2026-08-06T14:08:00+08:00"
 categories: [science]
 description: "Using the generative AI models Evo 1 and Evo 2, researchers designed complete bacteriophage genomes from scratch and built 285 of the designs in the lab, in a paper in *Science*. Sixteen worked, and a cocktail of them defeated antibiotic-resistant bacteria that natural phages could not."
 ---

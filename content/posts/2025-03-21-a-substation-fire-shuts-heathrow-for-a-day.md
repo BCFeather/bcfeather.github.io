@@ -1,7 +1,7 @@
 ---
 slug: "a-substation-fire-shuts-heathrow-for-a-day"
 title: "Substation fire shuts Heathrow for a day"
-date: "2025-03-21T09:20:00+08:00"
+date: "2025-03-21T09:30:00+08:00"
 categories: [news]
 description: "A fire at an electricity substation in west London closed Heathrow for the whole of 21 March, cancelling more than a thousand flights and stranding passengers across the world, and the airport reopened late that evening."
 ---

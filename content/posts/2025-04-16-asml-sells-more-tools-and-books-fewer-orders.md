@@ -1,7 +1,7 @@
 ---
 slug: "asml-sells-more-tools-and-books-fewer-orders"
 title: "ASML sells more tools and books fewer orders"
-date: "2025-04-16T14:05:00+08:00"
+date: "2025-04-16T14:08:00+08:00"
 categories: [technology]
 description: "ASML reported 7.7 billion euros of first-quarter sales and a 54 per cent gross margin, while net bookings fell by almost half from the previous quarter."
 ---

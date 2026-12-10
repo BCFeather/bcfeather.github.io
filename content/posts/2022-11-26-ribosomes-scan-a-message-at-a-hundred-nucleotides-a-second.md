@@ -1,7 +1,7 @@
 ---
 slug: "ribosomes-scan-a-message-at-a-hundred-nucleotides-a-second"
 title: "Ribosomes scan a message at a hundred nucleotides a second"
-date: "2022-11-26T11:00:00+08:00"
+date: "2022-11-26T11:03:00+08:00"
 categories: [science]
 description: "Single-molecule tracking of yeast 43S complexes shows a slow ATP-dependent engagement with the message followed by fast directional scanning at about a hundred nucleotides per second, and a hairpin near the start codon sends the ribosome backwards."
 ---

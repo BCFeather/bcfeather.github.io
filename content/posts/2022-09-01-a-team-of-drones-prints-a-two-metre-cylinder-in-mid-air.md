@@ -1,7 +1,7 @@
 ---
 slug: "a-team-of-drones-prints-a-two-metre-cylinder-in-mid-air"
 title: "BuilDrones deposit material in flight while ScanDrones measure the print, reaching five millimetre accuracy"
-date: "2022-09-01T09:00:00+08:00"
+date: "2022-09-01T09:03:00+08:00"
 categories: [technology]
 description: "A multi-robot aerial printing framework allocates paths and team size to the geometry, and demonstrations include a 2.05 metre cylinder of insulating foam and a structural cement cylinder."
 ---

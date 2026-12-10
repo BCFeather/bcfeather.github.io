@@ -1,7 +1,7 @@
 ---
 slug: "a-battery-s-electrodes-crack-because-of-mechanics"
 title: "A battery's electrodes crack because of mechanics"
-date: "2023-09-22T10:00:00+08:00"
+date: "2023-09-22T10:03:00+08:00"
 categories: [science]
 description: "Swelling measured on individual electrode particles and modelled as a continuum predicts where cracks begin, and the charging rate turns out to set the stress."
 ---

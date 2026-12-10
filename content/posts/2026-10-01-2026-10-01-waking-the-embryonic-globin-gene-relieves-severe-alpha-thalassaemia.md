@@ -1,7 +1,7 @@
 ---
 slug: "2026-10-01-waking-the-embryonic-globin-gene-relieves-severe-alpha-thalassaemia"
 title: "Waking the embryonic globin gene relieves severe alpha-thalassaemia"
-date: "2026-10-01T11:05:00+08:00"
+date: "2026-10-01T11:08:00+08:00"
 categories: [science]
 description: "Editing the switches that silence ζ-globin in *Nature Genetics* restored an embryonic haemoglobin subunit to therapeutic levels in mouse and patient cells."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "british-inflation-slows-to-8-7-per-cent-as-the-energy-base-fades"
 title: "British inflation slows to 8.7 per cent as the energy base fades"
-date: "2023-05-17T09:20:00+08:00"
+date: "2023-05-17T09:23:00+08:00"
 categories: [economy]
 description: "The April consumer prices fell from 10.1 per cent, but the core measure rose to 6.8 per cent as the services and the wages kept the pressure."
 ---

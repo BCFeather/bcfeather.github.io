@@ -1,7 +1,7 @@
 ---
 slug: "two-dimensions-explain-how-neurons-tolerate-variable-channel-mixes"
 title: "Two dimensions explain how neurons tolerate variable channel mixes"
-date: "2024-05-03T13:05:00+08:00"
+date: "2024-05-03T13:08:00+08:00"
 categories: [science]
 description: "A dimensionality reduction of conductance-based neuron models finds two principal axes in the space of channel densities, and those axes correspond to the feedback loops that keep a neuron's activity stable."
 ---

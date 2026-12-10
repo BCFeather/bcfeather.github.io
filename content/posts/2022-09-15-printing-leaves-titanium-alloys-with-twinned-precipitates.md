@@ -1,7 +1,7 @@
 ---
 slug: "printing-leaves-titanium-alloys-with-twinned-precipitates"
 title: "Printing leaves titanium alloys with twinned precipitates"
-date: "2022-09-15T09:00:00+08:00"
+date: "2022-09-15T09:03:00+08:00"
 categories: [science]
 description: "Additive manufacturing leaves a high density of screw dislocations in a commercial titanium alloy, and a simple heat treatment turns them into internally twinned nanoprecipitates that give tensile strengths above 1,600 megapascals."
 ---

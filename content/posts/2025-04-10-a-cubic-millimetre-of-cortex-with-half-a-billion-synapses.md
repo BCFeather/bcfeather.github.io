@@ -1,7 +1,7 @@
 ---
 slug: "a-cubic-millimetre-of-cortex-with-half-a-billion-synapses"
 title: "Cubic millimetre of cortex with half a billion synapses"
-date: "2025-04-10T09:20:00+08:00"
+date: "2025-04-10T09:23:00+08:00"
 categories: [science]
 description: "The MICrONS consortium published a map of one cubic millimetre of mouse visual cortex in which every neuron, synapse and connection can be traced and compared with the cell's responses."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-weaker-atlantic-overturning-would-cool-the-arctic"
 title: "A weaker Atlantic overturning would cool the Arctic"
-date: "2024-09-16T18:20:00+08:00"
+date: "2024-09-16T18:23:00+08:00"
 categories: [science]
 description: "Two climate model suites run under the same scenario but with different Atlantic overturning states show that a weakened circulation reduces end-of-century Arctic warming by about 2 degrees Celsius, mostly through sea ice and ocean heat uptake."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-nanobody-that-neutralizes-african-elapid-snake-venoms"
 title: "Eight nanobodies cover 17 of 18 African elapid venoms"
-date: "2025-11-25T09:20:00+08:00"
+date: "2025-11-25T09:23:00+08:00"
 categories: [science]
 description: "A cocktail of eight nanobodies expressed in bacteria protected mice against 17 of the 18 most medically important elapid venoms of sub-Saharan Africa, with the eastern green mamba the one that escaped."
 ---

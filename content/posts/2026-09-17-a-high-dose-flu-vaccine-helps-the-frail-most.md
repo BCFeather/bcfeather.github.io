@@ -1,7 +1,7 @@
 ---
 slug: "a-high-dose-flu-vaccine-helps-the-frail-most"
 title: "High-dose flu vaccine helps the frail most"
-date: "2026-09-17T09:20:00+08:00"
+date: "2026-09-17T09:23:00+08:00"
 categories: [science]
 description: "In Denmark's DANFLU-2 trial, the extra protection of a high-dose influenza vaccine against hospitalization grew with frailty risk, though categorical frailty subgroups were too imprecise to confirm the pattern."
 ---

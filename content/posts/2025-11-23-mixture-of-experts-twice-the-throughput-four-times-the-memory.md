@@ -1,7 +1,7 @@
 ---
 slug: "mixture-of-experts-twice-the-throughput-four-times-the-memory"
 title: "Mixture-of-experts: twice the throughput, four times the memory"
-date: "2025-11-23T09:30:00+08:00"
+date: "2025-11-23T09:33:00+08:00"
 categories: [technology]
 description: "A mixture-of-experts model with 8 billion active parameters has been benchmarked against a dense model of the same size, and the comparison shows that the architecture's advantage depends on the batch size rather than on the model."
 ---

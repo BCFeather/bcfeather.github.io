@@ -1,7 +1,7 @@
 ---
 slug: "the-supreme-court-upholds-a-sale-or-ban-law-for-tiktok"
 title: "The Supreme Court upholds a sale-or-ban law for TikTok"
-date: "2025-01-19T20:05:00+08:00"
+date: "2025-01-19T20:08:00+08:00"
 categories: [technology]
 description: "The Supreme Court upheld the law that would ban a popular social app unless its owners sold it, and the hours that followed were the strangest the platform has known: the users posting their farewells, the rivals planning their migration, and the company's own engineers preparing the shutdown that none of them wanted. The case was never really about the app; it was about the terms on which the digital world is allowed to operate."
 ---

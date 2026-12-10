@@ -1,7 +1,7 @@
 ---
 slug: "sixty-four-kilobits-of-sot-mram-that-survive-the-wiring-stage"
 title: "Beta-tungsten memory holds 64 kilobits through the wiring stage"
-date: "2025-09-02T10:00:00+08:00"
+date: "2025-09-02T10:03:00+08:00"
 categories: [technology]
 description: "A cobalt insertion layer keeps metastable beta-tungsten in place through back-end-of-line heating, and a 64-kilobit array switches in a nanosecond."
 ---

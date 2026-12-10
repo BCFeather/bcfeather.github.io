@@ -1,7 +1,7 @@
 ---
 slug: "a-learned-model-predicts-how-well-a-prime-editor-will-edit"
 title: "A learned model predicts how well a prime editor will edit"
-date: "2023-04-28T09:00:00+08:00"
+date: "2023-04-28T09:03:00+08:00"
 categories: [science]
 description: "DeepPrime was trained on 338,996 pegRNA pairs and 3,979 engineered pegRNAs to predict prime editing efficiency across eight editor systems, seven cell types and edits up to three base pairs, and it outperformed earlier predictors on held out data."
 ---

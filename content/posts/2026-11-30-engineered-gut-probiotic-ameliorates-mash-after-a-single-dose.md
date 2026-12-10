@@ -1,7 +1,7 @@
 ---
 slug: "engineered-gut-probiotic-ameliorates-mash-after-a-single-dose"
 title: "Engineered gut probiotic ameliorates MASH after a single dose"
-date: "2026-11-30T10:05:00+08:00"
+date: "2026-11-30T10:08:00+08:00"
 categories: [science]
 description: "A probiotic engineered to make stercobilinogen in the gut relieves metabolic steatohepatitis after one dose in two mouse models, the authors report in *Cell*."
 ---

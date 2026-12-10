@@ -1,7 +1,7 @@
 ---
 slug: "a-phone-watches-how-a-toddler-looks-and-finds-sight-that-is-failing"
 title: "A phone watches how a toddler looks and finds sight that is failing"
-date: "2023-01-26T09:00:00+08:00"
+date: "2023-01-26T09:03:00+08:00"
 categories: [science]
 description: "Videos of 3,652 infants recorded on a smartphone, analysed for gaze and facial features, identified any of sixteen eye disorders with an area under the curve of 0.940 internally and 0.843 in an external set."
 ---

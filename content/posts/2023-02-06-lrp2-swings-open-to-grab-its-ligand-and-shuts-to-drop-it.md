@@ -1,7 +1,7 @@
 ---
 slug: "lrp2-swings-open-to-grab-its-ligand-and-shuts-to-drop-it"
 title: "LRP2 swings open to grab its ligand and shuts to drop it"
-date: "2023-02-06T09:00:00+08:00"
+date: "2023-02-06T09:03:00+08:00"
 categories: [science]
 description: "Cryo electron microscopy of LRP2 purified from mouse kidney at extracellular and endosomal pH showed a homodimer with two conformations, and human missense variants that cause disease appear to break the dimer apart."
 ---

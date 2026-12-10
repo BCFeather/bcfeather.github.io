@@ -1,7 +1,7 @@
 ---
 slug: "intel-posts-a-record-year"
 title: "Intel posts a record year"
-date: "2022-01-26T09:20:00+08:00"
+date: "2022-01-26T09:30:00+08:00"
 categories: [technology]
 description: "The chip maker reported on 26 January its best revenue as data centres grew."
 ---

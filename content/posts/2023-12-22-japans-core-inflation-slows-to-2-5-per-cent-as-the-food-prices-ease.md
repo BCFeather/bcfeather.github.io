@@ -1,7 +1,7 @@
 ---
 slug: "japans-core-inflation-slows-to-2-5-per-cent-as-the-food-prices-ease"
 title: "Japan's core inflation slows to 2.5 per cent as the food prices ease"
-date: "2023-12-22T09:20:00+08:00"
+date: "2023-12-22T09:30:00+08:00"
 categories: [economy]
 description: "The November figure was the lowest in more than a year, and the measure that strips the fuel and the food was still near 4 per cent."
 ---

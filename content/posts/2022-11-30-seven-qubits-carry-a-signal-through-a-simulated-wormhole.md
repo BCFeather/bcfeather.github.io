@@ -1,7 +1,7 @@
 ---
 slug: "seven-qubits-carry-a-signal-through-a-simulated-wormhole"
 title: "Seven qubits carry a signal through a simulated wormhole"
-date: "2022-11-30T12:00:00+08:00"
+date: "2022-11-30T12:03:00+08:00"
 categories: [science]
 description: "A superconducting processor runs the Sachdev-Ye-Kitaev model with a coupling between two sides, and a qubit state crosses faster than any classical route could carry it, a laboratory stand-in for a traversable wormhole."
 ---

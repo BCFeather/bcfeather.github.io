@@ -1,7 +1,7 @@
 ---
 slug: "secondhand-smoke-raises-heart-disease-risk-by-at-least-eight-per-cent"
 title: "Secondhand smoke raises heart disease risk by at least eight per cent"
-date: "2024-01-09T09:00:00+08:00"
+date: "2024-01-09T09:03:00+08:00"
 categories: [society]
 description: "A burden-of-proof review of nine health outcomes finds that passive smoking is associated with all of them, with the strongest conservative estimates for ischaemic heart disease, stroke, diabetes and lung cancer."
 ---

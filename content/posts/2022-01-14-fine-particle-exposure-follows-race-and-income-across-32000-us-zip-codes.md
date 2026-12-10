@@ -1,7 +1,7 @@
 ---
 slug: "fine-particle-exposure-follows-race-and-income-across-32000-us-zip-codes"
 title: "Fine-particle exposure follows race and income across 32,000 US zip codes"
-date: "2022-01-14T11:05:00+08:00"
+date: "2022-01-14T11:08:00+08:00"
 categories: [science]
 description: "Zip codes with more Black, Asian or Hispanic residents and lower incomes carried higher fine-particle concentrations from 2000 to 2016, and the gap against health standards widened."
 ---

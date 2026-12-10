@@ -1,7 +1,7 @@
 ---
 slug: "nuclear-magnetic-resonance-diffraction-reaches-a-tenth-of-an-angstrom"
 title: "Nuclear magnetic resonance diffraction reaches a tenth of an angstrom"
-date: "2022-09-26T10:00:00+08:00"
+date: "2022-09-26T10:03:00+08:00"
 categories: [science]
 description: "Encoding a period in the magnetization of phosphorus nuclei in an indium phosphide nanowire and reading it with a force sensor gives diffraction with subangstrom precision and interferometry that resolves a displacement of 0.07 angstrom."
 ---

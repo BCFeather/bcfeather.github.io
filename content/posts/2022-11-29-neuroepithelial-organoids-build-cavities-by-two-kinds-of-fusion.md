@@ -1,7 +1,7 @@
 ---
 slug: "neuroepithelial-organoids-build-cavities-by-two-kinds-of-fusion"
 title: "Neuroepithelial organoids build cavities by two kinds of fusion"
-date: "2022-11-29T12:00:00+08:00"
+date: "2022-11-29T12:03:00+08:00"
 categories: [science]
 description: "Reconstituted neuroepithelial tissue forms cavities and tubes through two distinct fusion modes, and a single control parameter set by their relative rates accounts for the shape space, which a pharmacological treatment can steer."
 ---

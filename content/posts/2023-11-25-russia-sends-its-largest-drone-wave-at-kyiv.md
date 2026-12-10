@@ -1,7 +1,7 @@
 ---
 slug: "russia-sends-its-largest-drone-wave-at-kyiv"
 title: "Russia sends its largest drone wave at Kyiv"
-date: "2023-11-25T22:00:00+08:00"
+date: "2023-11-25T22:03:00+08:00"
 categories: [news]
 description: "Seventy-five of the Iranian-designed drones arrive in the night of 25 November, and the air defence brings down most of them while the falling debris wounds the residents and cuts the power."
 ---

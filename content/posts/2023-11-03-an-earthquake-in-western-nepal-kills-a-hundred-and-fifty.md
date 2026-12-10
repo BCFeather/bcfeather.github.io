@@ -1,7 +1,7 @@
 ---
 slug: "an-earthquake-in-western-nepal-kills-a-hundred-and-fifty"
 title: "An earthquake in western Nepal kills a hundred and fifty"
-date: "2023-11-03T22:00:00+08:00"
+date: "2023-11-03T22:03:00+08:00"
 categories: [news]
 description: "A magnitude 6.4 quake at midnight destroys the mud houses of the districts of Jajarkot and Rukum West, and the rescue teams reach the villages on the roads that the landslides have cut."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "mrna-platform-tested-against-a-haemorrhagic-fever"
 title: "mRNA platform tested against a haemorrhagic fever"
-date: "2026-04-23T11:05:00+08:00"
+date: "2026-04-23T11:08:00+08:00"
 categories: [science]
 description: "A mRNA vaccine against a haemorrhagic fever protected 9 of 10 primates against a lethal challenge, and the platform's speed is the argument: the construct was designed in 12 days from a sequence."
 ---

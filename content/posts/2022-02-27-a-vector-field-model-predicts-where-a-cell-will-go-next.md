@@ -1,7 +1,7 @@
 ---
 slug: "a-vector-field-model-predicts-where-a-cell-will-go-next"
 title: "A vector field model predicts where a cell will go next"
-date: "2022-02-27T19:02:00+08:00"
+date: "2022-02-27T19:05:00+08:00"
 categories: [science]
 description: "An analytical framework turns single-cell RNA velocity into a continuous vector field that predicts cell fate, extracts the regulatory logic behind it and identifies the perturbations that would reprogram a cell."
 ---

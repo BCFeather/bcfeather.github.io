@@ -1,7 +1,7 @@
 ---
 slug: "a-ladder-of-er-plasma-membrane-junctions-carries-calcium-along-a-dendrite"
 title: "A ladder of ER-plasma membrane junctions carries calcium along a dendrite"
-date: "2024-12-20T10:00:00+08:00"
+date: "2024-12-20T10:03:00+08:00"
 categories: [science]
 description: "Dendrites tile their membrane with endoplasmic reticulum junctions at roughly one micrometre intervals, and a spine stimulus drove calcium release more than 20 micrometres away."
 ---

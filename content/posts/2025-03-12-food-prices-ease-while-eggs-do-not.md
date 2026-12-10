@@ -1,7 +1,7 @@
 ---
 slug: "food-prices-ease-while-eggs-do-not"
 title: "Food prices ease while eggs do not"
-date: "2025-03-12T09:20:00+08:00"
+date: "2025-03-12T09:23:00+08:00"
 categories: [economy]
 description: "Consumer prices rose 0.2 per cent in February and 2.8 per cent over the year, a smaller increase than January delivered, with eggs up 58.8 per cent from a year earlier and core inflation at 3.1 per cent."
 ---

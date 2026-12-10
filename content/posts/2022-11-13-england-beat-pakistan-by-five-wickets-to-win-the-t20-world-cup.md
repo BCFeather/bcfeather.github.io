@@ -1,7 +1,7 @@
 ---
 slug: "england-beat-pakistan-by-five-wickets-to-win-the-t20-world-cup"
 title: "England beat Pakistan by five wickets to win the T20 World Cup in Melbourne"
-date: "2022-11-13T21:30:00+08:00"
+date: "2022-11-13T21:33:00+08:00"
 categories: [sport]
 description: "Sam Curran took three for twelve and Ben Stokes made an unbeaten fifty as England chased 138 with an over to spare in front of 80,000 people at the MCG."
 ---

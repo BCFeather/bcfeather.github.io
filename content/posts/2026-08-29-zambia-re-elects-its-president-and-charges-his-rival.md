@@ -1,7 +1,7 @@
 ---
 slug: "zambia-re-elects-its-president-and-charges-his-rival"
 title: "Zambia re-elects its president and charges his rival"
-date: "2026-08-29T22:00:00+08:00"
+date: "2026-08-29T22:17:00+08:00"
 categories: [news]
 description: "Hakainde Hichilema was declared the winner of the Zambian election on 18 August with 60 per cent of the vote, and his main rival was charged with treason after a raid on his home in which a former minister was killed."
 ---

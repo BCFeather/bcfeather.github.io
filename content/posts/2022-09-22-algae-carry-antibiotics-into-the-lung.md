@@ -1,7 +1,7 @@
 ---
 slug: "algae-carry-antibiotics-into-the-lung"
 title: "Algae carry antibiotics into the lung"
-date: "2022-09-22T11:00:00+08:00"
+date: "2022-09-22T11:03:00+08:00"
 categories: [science]
 description: "Antibiotic-loaded nanoparticles attached by click chemistry to green algae swim through simulated lung fluid, spread through deep tissue and hold their cargo for days, cutting bacterial burden and mortality in a mouse model of Pseudomonas pneumonia."
 ---

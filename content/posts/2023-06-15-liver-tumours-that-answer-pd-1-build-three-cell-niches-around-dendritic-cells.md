@@ -1,7 +1,7 @@
 ---
 slug: "liver-tumours-that-answer-pd-1-build-three-cell-niches-around-dendritic-cells"
 title: "Liver tumours that answer PD-1 build three-cell niches around dendritic cells"
-date: "2023-06-15T10:00:00+08:00"
+date: "2023-06-15T10:03:00+08:00"
 categories: [science]
 description: "In hepatocellular carcinoma, response to PD-1 blockade tracked with clonal expansion of CXCL13-positive CD4 helper cells and effector-like CD8 cells meeting around mature dendritic cells, *Nature Medicine* reports."
 ---

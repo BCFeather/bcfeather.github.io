@@ -1,7 +1,7 @@
 ---
 slug: "a-new-antibody-drug-conjugate-beats-topotecan-in-relapsed-sclc"
 title: "New antibody-drug conjugate beats topotecan in relapsed SCLC"
-date: "2026-09-12T14:05:00+08:00"
+date: "2026-09-12T14:08:00+08:00"
 categories: [science]
 description: "Tambotatug pelitecan extended median survival to 13.3 months from 9.4 in relapsed small-cell lung cancer, with a hazard ratio of 0.46 and fewer severe adverse events than topotecan."
 ---

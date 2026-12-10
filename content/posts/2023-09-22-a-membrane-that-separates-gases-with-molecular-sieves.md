@@ -1,7 +1,7 @@
 ---
 slug: "a-membrane-that-separates-gases-with-molecular-sieves"
 title: "Membrane separates gases with molecular sieves"
-date: "2023-09-22T10:05:00+08:00"
+date: "2023-09-22T10:08:00+08:00"
 categories: [science]
 description: "A porous framework embedded in a polymer and bonded to it lifts gas selectivity above the polymer alone while keeping permeability usable."
 ---

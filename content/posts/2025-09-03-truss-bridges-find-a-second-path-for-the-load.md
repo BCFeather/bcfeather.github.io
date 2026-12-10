@@ -1,7 +1,7 @@
 ---
 slug: "truss-bridges-find-a-second-path-for-the-load"
 title: "Truss bridges find a second path for the load"
-date: "2025-09-03T10:00:00+08:00"
+date: "2025-09-03T10:17:00+08:00"
 categories: [technology]
 description: "Tests on a scaled bridge and simulations of every main member show which secondary mechanisms keep a truss standing after one bar fails."
 ---

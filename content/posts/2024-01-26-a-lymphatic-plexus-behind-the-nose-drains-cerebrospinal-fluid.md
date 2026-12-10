@@ -1,7 +1,7 @@
 ---
 slug: "a-lymphatic-plexus-behind-the-nose-drains-cerebrospinal-fluid"
 title: "A lymphatic plexus behind the nose drains cerebrospinal fluid"
-date: "2024-01-26T09:00:00+08:00"
+date: "2024-01-26T09:03:00+08:00"
 categories: [science]
 description: "Tracing cerebrospinal fluid in mice identified a lymphatic plexus in the nasopharynx as the main outflow route to the deep cervical nodes, with valves unlike any described before and a decline with age that signalling can partly reverse."
 ---

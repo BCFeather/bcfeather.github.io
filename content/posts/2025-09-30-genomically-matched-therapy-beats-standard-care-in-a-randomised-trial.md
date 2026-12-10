@@ -1,7 +1,7 @@
 ---
 slug: "genomically-matched-therapy-beats-standard-care-in-a-randomised-trial"
 title: "Genomically matched therapy beats standard care in a randomized trial"
-date: "2025-09-30T16:00:00+08:00"
+date: "2025-09-30T16:03:00+08:00"
 categories: [science]
 description: "The ROME trial randomized patients with advanced solid tumours to treatment matched to their genomic profile or to standard care, and matched therapy produced a higher response rate."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-five-nanometre-oxide-layer-lifts-a-tandem-solar-cell-past-thirty-two-per-cent"
 title: "A five nanometre oxide layer lifts a tandem solar cell past thirty two per cent"
-date: "2023-09-28T09:00:00+08:00"
+date: "2023-09-28T09:03:00+08:00"
 categories: [science]
 description: "Amorphous indium zinc oxide five nanometres thick replaced the crystalline transparent contact that had made self assembled monolayer coverage patchy on textured silicon, and the resulting perovskite silicon tandem cell reached an independently certified efficiency above 32 per cent."
 ---

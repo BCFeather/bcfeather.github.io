@@ -1,7 +1,7 @@
 ---
 slug: "epistasis-shaped-the-omicron-escape"
 title: "Epistasis shaped the Omicron escape"
-date: "2022-06-28T10:05:00+08:00"
+date: "2022-06-28T10:08:00+08:00"
 categories: [science]
 description: "Deep mutational scans of the receptor-binding domain from five variants show that some substitutions, notably N501Y, shift the effects of mutations at other sites, and those shifts are what enabled many of the antibody-escape substitutions in Omicron."
 ---

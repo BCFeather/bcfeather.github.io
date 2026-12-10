@@ -1,7 +1,7 @@
 ---
 slug: "p53-pulses-stop-repair-droplets-from-ripening"
 title: "p53 pulses stop repair droplets from ripening"
-date: "2022-11-28T11:00:00+08:00"
+date: "2022-11-28T11:03:00+08:00"
 categories: [science]
 description: "A theory of condensation at DNA breaks shows that the period and amplitude of p53 oscillations distribute repair material before large droplets swallow small ones, and cells with an oscillating signal repair faster than cells with a flat level."
 ---

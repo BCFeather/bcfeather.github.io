@@ -1,7 +1,7 @@
 ---
 slug: "an-antibody-for-a-rare-fusion-finds-responses-across-tumours"
 title: "Antibody for a rare fusion finds responses across tumours"
-date: "2025-02-05T14:05:00+08:00"
+date: "2025-02-05T14:08:00+08:00"
 categories: [science]
 description: "Zenocutuzumab produced responses in 30 per cent of patients with tumours carrying an NRG1 fusion, a molecular target that appears in lung, pancreatic and other cancers and that has had no approved drug."
 ---

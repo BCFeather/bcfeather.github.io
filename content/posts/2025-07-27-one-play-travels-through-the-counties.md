@@ -1,7 +1,7 @@
 ---
 slug: "one-play-travels-through-the-counties"
 title: "One play travels through the counties"
-date: "2025-07-27T09:20:00+08:00"
+date: "2025-07-27T09:23:00+08:00"
 categories: [culture]
 description: "A provincial theatre company tours a single production to county halls, and the tour is the part of the cultural budget that reaches the places without a theatre of their own."
 ---

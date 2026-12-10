@@ -1,7 +1,7 @@
 ---
 slug: "senescent-cells-make-an-inflamed-niche-that-blocks-muscle-repair"
 title: "Senescent cells make an inflamed niche that blocks muscle repair"
-date: "2022-12-26T11:00:00+08:00"
+date: "2022-12-26T11:03:00+08:00"
 categories: [science]
 description: "Single-cell transcriptomics with an enrichment step isolates rare senescent cells from damaged muscle, and their inflammatory secretome arrests stem cell proliferation at every age, while CD36 neutralization or their removal restores repair."
 ---

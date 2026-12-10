@@ -1,7 +1,7 @@
 ---
 slug: "mariupol-fails-to-hold-a-ceasefire-long-enough-to-evacuate"
 title: "Mariupol fails to hold a ceasefire long enough to evacuate"
-date: "2022-03-16T23:50:00+08:00"
+date: "2022-03-16T23:53:00+08:00"
 categories: [news]
 description: "Buses wait five hours at a departure point and leave half empty, and the siege that follows turns a city of half a million into a name on a map."
 ---

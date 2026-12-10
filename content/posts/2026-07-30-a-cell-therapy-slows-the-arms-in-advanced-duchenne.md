@@ -1,7 +1,7 @@
 ---
 slug: "a-cell-therapy-slows-the-arms-in-advanced-duchenne"
 title: "Cell therapy slows the arms in advanced Duchenne"
-date: "2026-07-30T09:20:00+08:00"
+date: "2026-07-30T09:23:00+08:00"
 categories: [science]
 description: "Quarterly infusions of deramiocel slowed upper-limb decline in boys and young men with advanced Duchenne muscular dystrophy."
 ---

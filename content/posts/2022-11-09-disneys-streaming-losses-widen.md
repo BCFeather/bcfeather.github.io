@@ -1,7 +1,7 @@
 ---
 slug: "disneys-streaming-losses-widen"
 title: "Disney's streaming losses widen"
-date: "2022-11-09T09:20:00+08:00"
+date: "2022-11-09T09:23:00+08:00"
 categories: [business]
 description: "The company reported a loss of 1.5 billion dollars in its direct-to-consumer unit on 8 November, and the shares fell 13 per cent."
 ---

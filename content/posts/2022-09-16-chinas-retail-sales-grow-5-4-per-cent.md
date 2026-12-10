@@ -1,7 +1,7 @@
 ---
 slug: "chinas-retail-sales-grow-5-4-per-cent"
 title: "China's retail sales grow 5.4 per cent"
-date: "2022-09-16T09:20:00+08:00"
+date: "2022-09-16T09:23:00+08:00"
 categories: [economy]
 description: "August figures published on 16 September showed consumption recovering slowly, while property investment fell again."
 ---

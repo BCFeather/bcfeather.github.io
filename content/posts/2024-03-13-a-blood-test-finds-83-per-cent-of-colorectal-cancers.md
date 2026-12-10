@@ -1,7 +1,7 @@
 ---
 slug: "a-blood-test-finds-83-per-cent-of-colorectal-cancers"
 title: "A blood test finds 83 per cent of colorectal cancers"
-date: "2024-03-13T09:00:00+08:00"
+date: "2024-03-13T09:03:00+08:00"
 categories: [science]
 description: "In 7,861 people eligible for screening, a cell-free DNA blood test detected 83.1 per cent of colorectal cancers with 89.6 per cent specificity, but only 13.2 per cent of advanced precancerous lesions."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-first-meeting-of-three-presidents"
 title: "Three presidents in one room on the last afternoon of APEC"
-date: "2026-11-19T17:05:00+08:00"
+date: "2026-11-19T17:08:00+08:00"
 categories: [news]
 description: "The three presidents met in Shenzhen on the closing afternoon of the APEC week, and the record they left was words, with the paper sitting in the bilateral meetings beside it."
 ---

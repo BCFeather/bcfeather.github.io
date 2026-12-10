@@ -1,7 +1,7 @@
 ---
 slug: "waste-polyethylene-becomes-propylene-in-two-catalytic-steps"
 title: "Waste polyethylene becomes propylene in two catalytic steps"
-date: "2022-09-29T10:00:00+08:00"
+date: "2022-09-29T10:03:00+08:00"
 categories: [science]
 description: "Partial dehydrogenation of polyethylene followed by isomerizing ethenolysis converts the polymer to propylene in yields above 80 per cent at temperatures well below pyrolysis."
 ---

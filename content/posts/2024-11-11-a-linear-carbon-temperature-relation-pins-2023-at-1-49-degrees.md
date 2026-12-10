@@ -1,7 +1,7 @@
 ---
 slug: "a-linear-carbon-temperature-relation-pins-2023-at-1-49-degrees"
 title: "A linear carbon-temperature relation pins 2023 at 1.49 degrees"
-date: "2024-11-11T18:20:00+08:00"
+date: "2024-11-11T18:23:00+08:00"
 categories: [science]
 description: "Using the linearity between atmospheric carbon dioxide and temperature, the authors estimate that humans had caused 1.49 plus or minus 0.11 degrees Celsius of warming by 2023, relative to a pre-1700 baseline."
 ---

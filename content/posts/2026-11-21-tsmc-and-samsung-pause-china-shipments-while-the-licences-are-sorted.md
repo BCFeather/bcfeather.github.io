@@ -1,7 +1,7 @@
 ---
 slug: "tsmc-and-samsung-pause-china-shipments-while-the-licences-are-sorted"
 title: "TSMC and Samsung pause China shipments while the licences are sorted"
-date: "2026-11-21T14:00:00+08:00"
+date: "2026-11-21T14:03:00+08:00"
 categories: [technology]
 description: "A US rule that took effect on 19 November closed the exemption that let foundries ship advanced logic to Chinese designers without a licence, and the two largest contract makers have stopped some orders while they apply."
 ---

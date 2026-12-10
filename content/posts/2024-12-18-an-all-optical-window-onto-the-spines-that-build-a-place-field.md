@@ -1,7 +1,7 @@
 ---
 slug: "an-all-optical-window-onto-the-spines-that-build-a-place-field"
 title: "An all-optical window onto the spines that build a place field"
-date: "2024-12-18T13:00:00+08:00"
+date: "2024-12-18T13:03:00+08:00"
 categories: [science]
 description: "Watching dendritic spines before and after a CA1 place field appeared showed a temporally asymmetric plasticity kernel, with basal and oblique dendrites changing at different times."
 ---

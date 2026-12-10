@@ -1,7 +1,7 @@
 ---
 slug: "nyiragongo-erupted-without-a-warning"
 title: "Nyiragongo erupted without a warning"
-date: "2022-08-31T11:05:00+08:00"
+date: "2022-08-31T11:08:00+08:00"
 categories: [science]
 description: "The May 2021 flank eruption of Nyiragongo produced six hours of lava without precursors, and the magma moved laterally into the crust afterwards, with a dyke reaching 25 kilometres south at less than 500 metres depth beneath Goma and Gisenyi."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "immunotherapy-added-to-chemotherapy-in-colon-cancer"
 title: "Immunotherapy added to chemotherapy in colon cancer"
-date: "2026-03-25T14:05:00+08:00"
+date: "2026-03-25T14:08:00+08:00"
 categories: [science]
 description: "In stage III mismatch repair-deficient colon cancer, adding atezolizumab to modified FOLFOX6 raised three-year disease-free survival to 86.3 per cent from 76.2 per cent, at the cost of more grade 3 or 4 toxicity."
 ---

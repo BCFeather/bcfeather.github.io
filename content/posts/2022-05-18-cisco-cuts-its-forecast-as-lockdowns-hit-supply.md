@@ -1,7 +1,7 @@
 ---
 slug: "cisco-cuts-its-forecast-as-lockdowns-hit-supply"
 title: "Cisco cuts its forecast as lockdowns hit supply"
-date: "2022-05-18T09:20:00+08:00"
+date: "2022-05-18T09:23:00+08:00"
 categories: [technology]
 description: "The company reported flat revenue on 18 May and said it could not get components."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "most-n-myc-regulated-genes-are-unaffected-by-phase-separation"
 title: "Most N-myc-regulated genes are unaffected by phase separation"
-date: "2024-05-30T10:05:00+08:00"
+date: "2024-05-30T10:08:00+08:00"
 categories: [science]
 description: "A chemical-genetic control at matched N-myc levels shows that 97 per cent of N-myc-regulated genes respond independently of condensate formation, with soluble complexes sufficient for activation, as reported in *Nature Structural & Molecular Biology*."
 ---

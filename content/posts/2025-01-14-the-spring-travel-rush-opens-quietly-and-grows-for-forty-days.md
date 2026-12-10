@@ -1,7 +1,7 @@
 ---
 slug: "the-spring-travel-rush-opens-quietly-and-grows-for-forty-days"
 title: "The spring travel rush opens quietly and grows for forty days"
-date: "2025-01-14T21:00:00+08:00"
+date: "2025-01-14T21:03:00+08:00"
 categories: [society]
 description: "The spring travel period opens on the fourteenth of January and runs for forty days. The first morning is quiet and the last week is not, and the shape of the period is what the operators plan for."
 ---

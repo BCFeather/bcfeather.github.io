@@ -1,7 +1,7 @@
 ---
 slug: "a-bose-einstein-condensate-in-a-twisted-bilayer-lattice-goes-from-superfluid-to-insulator"
 title: "A Bose Einstein condensate in a twisted bilayer lattice goes from superfluid to insulator"
-date: "2023-02-22T09:00:00+08:00"
+date: "2023-02-22T09:03:00+08:00"
 categories: [science]
 description: "Two independently addressed optical lattices were twisted against each other to create a moiré pattern for atoms, and a Bose Einstein condensate loaded into it showed the superfluid to Mott insulator transition of a twisted bilayer."
 ---

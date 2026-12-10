@@ -1,7 +1,7 @@
 ---
 slug: "england-keep-the-european-title-on-penalties"
 title: "England keep the European title on penalties"
-date: "2025-07-27T14:05:00+08:00"
+date: "2025-07-27T14:08:00+08:00"
 categories: [sport]
 description: "England retained the women's European Championship on 27 July, drawing 1-1 with Spain in Basel and winning the shoot-out 3-1, two years after lifting the trophy at Wembley."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "fingerprint-ridges-grow-as-travelling-waves-of-a-turing-system"
 title: "Fingerprint ridges grow as travelling waves of a Turing system"
-date: "2023-02-09T09:00:00+08:00"
+date: "2023-02-09T09:10:00+08:00"
 categories: [science]
 description: "Fingerprint ridges form when epithelium runs a truncated hair follicle programme and a Turing reaction diffusion system of EDAR, WNT and BMP signals resolves growth into bands whose merging waves set the pattern type."
 ---

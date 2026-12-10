@@ -1,7 +1,7 @@
 ---
 slug: "the-fed-holds-again-as-energy-prices-rise"
 title: "Fed holds again as energy prices rise"
-date: "2026-04-29T14:05:00+08:00"
+date: "2026-04-29T14:08:00+08:00"
 categories: [economy]
 description: "The Federal Open Market Committee kept the target range at 3.50 to 3.75 per cent on 29 April, citing elevated inflation that it attributed partly to higher global energy prices, with one dissent in favour of a cut."
 ---

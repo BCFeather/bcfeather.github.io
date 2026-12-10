@@ -1,7 +1,7 @@
 ---
 slug: "seventy-human-h5n1-cases-leave-the-virus-without-a-foothold-for-spread"
 title: "Seventy human H5N1 cases leave the virus without a foothold for spread"
-date: "2025-07-25T12:05:00+08:00"
+date: "2025-07-25T12:08:00+08:00"
 categories: [science]
 description: "The American outbreak has produced 70 confirmed human infections since March 2024, almost all from animals, with conjunctivitis the commonest sign and no transmission between people."
 ---

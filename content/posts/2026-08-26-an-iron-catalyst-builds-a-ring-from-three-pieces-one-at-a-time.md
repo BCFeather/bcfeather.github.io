@@ -1,7 +1,7 @@
 ---
 slug: "an-iron-catalyst-builds-a-ring-from-three-pieces-one-at-a-time"
 title: "An iron catalyst builds a ring from three pieces, one at a time"
-date: "2026-08-26T11:05:00+08:00"
+date: "2026-08-26T11:08:00+08:00"
 categories: [science]
 description: "An iron catalyst couples one ester with two carbenes through successive outer-sphere steps, giving cyclopropyl silyl enol ethers with control over stereo-, regio- and chemoselectivity and opening routes that noble metals could not provide."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "moving-to-a-walkable-city-adds-1-100-steps-a-day"
 title: "Moving to a walkable city adds 1,100 steps a day"
-date: "2025-08-18T15:05:00+08:00"
+date: "2025-08-18T15:08:00+08:00"
 categories: [society]
 description: "Smartphone data from 2.1 million American users, including 7,447 relocations between 1,609 cities, show that moving from the 25th to the 75th percentile of walkability raised daily walking by about 1,100 steps."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "light-whirls-arranged-into-bags-inside-a-plasmonic-lattice"
 title: "Twisted plasmonic lattices hold bags of optical skyrmions"
-date: "2025-04-22T09:00:00+08:00"
+date: "2025-04-22T09:03:00+08:00"
 categories: [science]
 description: "Plasmonic moiré superlattices confine optical skyrmions into countable groups, a *Nature Physics* paper reports, giving light a topology that can be addressed."
 ---

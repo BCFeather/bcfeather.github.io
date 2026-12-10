@@ -1,7 +1,7 @@
 ---
 slug: "three-dimensional-video-analysis-exposes-hidden-behavioural-signs-of-epilepsy"
 title: "Three dimensional video analysis exposes hidden behavioural signs of epilepsy"
-date: "2023-02-24T09:00:00+08:00"
+date: "2023-02-24T09:03:00+08:00"
 categories: [science]
 description: "Machine learning assisted three dimensional video analysis of mice with acquired and genetic epilepsy revealed behavioural fingerprints that change during epileptogenesis and respond to anti epileptic drugs, where visual scoring had seen only a few preselected signs."
 ---

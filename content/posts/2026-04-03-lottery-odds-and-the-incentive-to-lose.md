@@ -1,7 +1,7 @@
 ---
 slug: "lottery-odds-and-the-incentive-to-lose"
 title: "Lottery odds and the incentive to lose"
-date: "2026-04-03T15:00:00+08:00"
+date: "2026-04-03T15:03:00+08:00"
 categories: [sport]
 description: "A league flattened its draft lottery odds, and the first season shows teams at the bottom winning no more often than before. The reform changed the incentive to lose only at the margin, and the data explain why."
 ---

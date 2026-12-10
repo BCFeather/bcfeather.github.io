@@ -1,7 +1,7 @@
 ---
 slug: "microsoft-closes-its-purchase-of-activision-blizzard"
 title: "Microsoft closes its purchase of Activision Blizzard"
-date: "2023-10-13T20:00:00+08:00"
+date: "2023-10-13T20:03:00+08:00"
 categories: [business]
 description: "The seventy billion dollar deal clears its last regulator after twenty months of review, and the company adds Call of Duty to a games business that it had struggled to grow on its own."
 ---

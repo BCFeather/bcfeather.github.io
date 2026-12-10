@@ -1,7 +1,7 @@
 ---
 slug: "a-two-stage-electrochemical-loop-releases-pure-carbon-dioxide-at-4-5-gigajoules-per-tonne"
 title: "A two-stage electrochemical loop releases pure carbon dioxide at 4.5 gigajoules per tonne"
-date: "2026-02-27T16:05:00+08:00"
+date: "2026-02-27T16:08:00+08:00"
 categories: [science]
 description: "A hydrogen loop shifts a capture liquid from pH 13.5 to 9 and a manganese oxide redox couple then releases pure carbon dioxide, for a measured 4.5 gigajoules per tonne, *PNAS* reports."
 ---

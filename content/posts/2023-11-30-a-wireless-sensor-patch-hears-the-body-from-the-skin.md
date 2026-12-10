@@ -1,7 +1,7 @@
 ---
 slug: "a-wireless-sensor-patch-hears-the-body-from-the-skin"
 title: "A wireless sensor patch hears the body from the skin"
-date: "2023-11-30T08:40:00+08:00"
+date: "2023-11-30T08:43:00+08:00"
 categories: [science]
 description: "A soft, wireless device records broadband acousto-mechanical signals from the chest and abdomen, capturing heart sounds, breathing, swallowing and bowel activity continuously and without adhesive electrodes."
 ---

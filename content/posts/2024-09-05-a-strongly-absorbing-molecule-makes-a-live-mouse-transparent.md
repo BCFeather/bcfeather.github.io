@@ -1,7 +1,7 @@
 ---
 slug: "a-strongly-absorbing-molecule-makes-a-live-mouse-transparent"
 title: "A strongly absorbing molecule makes a live mouse transparent"
-date: "2024-09-05T09:00:00+08:00"
+date: "2024-09-05T09:03:00+08:00"
 categories: [technology]
 description: "Adding a dye that absorbs strongly in water raises the refractive index of the aqueous phase until it matches lipid, clearing skin and muscle reversibly."
 ---

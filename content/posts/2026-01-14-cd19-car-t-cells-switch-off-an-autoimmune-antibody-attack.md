@@ -1,7 +1,7 @@
 ---
 slug: "cd19-car-t-cells-switch-off-an-autoimmune-antibody-attack"
 title: "CD19 CAR T cells switch off an autoimmune antibody attack"
-date: "2026-01-14T14:05:00+08:00"
+date: "2026-01-14T14:08:00+08:00"
 categories: [science]
 description: "Eleven patients with multirefractory autoimmune haemolytic anaemia all reached complete response after a single CD19 CAR T infusion, with a median drug-free remission of 11.5 months."
 ---

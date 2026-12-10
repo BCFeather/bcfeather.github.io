@@ -1,7 +1,7 @@
 ---
 slug: "autopsies-find-sars-cov-2-rna-throughout-the-body-and-in-the-brain-months-later"
 title: "Autopsies find SARS-CoV-2 RNA throughout the body and in the brain months later"
-date: "2022-12-22T10:00:00+08:00"
+date: "2022-12-22T10:03:00+08:00"
 categories: [science]
 description: "Complete autopsies of 44 patients map viral RNA and replication from acute infection to 230 days after symptoms, with little inflammation outside the lung."
 ---

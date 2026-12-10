@@ -1,7 +1,7 @@
 ---
 slug: "dynamic-crosslinkers-weld-polar-and-apolar-plastics-into-one-strong-material"
 title: "Dynamic crosslinkers weld polar and apolar plastics into one strong material"
-date: "2023-04-26T09:00:00+08:00"
+date: "2023-04-26T09:03:00+08:00"
 categories: [science]
 description: "Crosslinkers installed in situ grafted polyolefins onto polyesters and built multiblock copolymers at the phase boundary, and the resulting thermosets were stronger than the virgin plastics and could still be reprocessed."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "methenamine-holds-its-ground-against-antibiotic-prophylaxis"
 title: "A non-antibiotic drug is nearly as good at preventing urinary infections"
-date: "2022-03-10T09:05:00+08:00"
+date: "2022-03-10T09:08:00+08:00"
 categories: [science]
 description: "In a UK non-inferiority trial of 240 women with recurrent urinary tract infections, methenamine hippurate gave 1.38 episodes per person year against 0.89 with daily antibiotics, a difference near the prespecified margin."
 ---

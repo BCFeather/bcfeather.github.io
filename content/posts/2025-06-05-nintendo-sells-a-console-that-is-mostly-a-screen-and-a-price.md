@@ -1,7 +1,7 @@
 ---
 slug: "nintendo-sells-a-console-that-is-mostly-a-screen-and-a-price"
 title: "Nintendo sells a console that is mostly a screen and a price"
-date: "2025-06-05T09:20:00+08:00"
+date: "2025-06-05T09:23:00+08:00"
 categories: [technology]
 description: "Nintendo's Switch 2 went on sale on 5 June at 449 dollars, with a 1080p screen, 256 gigabytes of storage and a launch title that costs extra, and the first allocation sold out in Japan."
 ---

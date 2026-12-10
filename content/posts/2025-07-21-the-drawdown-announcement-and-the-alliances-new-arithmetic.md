@@ -1,7 +1,7 @@
 ---
 slug: "the-drawdown-announcement-and-the-alliances-new-arithmetic"
 title: "The drawdown announcement and the alliance's new arithmetic"
-date: "2025-07-21T14:06:00+08:00"
+date: "2025-07-21T14:09:00+08:00"
 categories: [news]
 description: "The administration announced the reduction of the forces stationed in Europe, and the announcement landed in the capitals that the alliance's structure has depended on with the force of a structural change: the numbers named, the timelines set, and the questions about the alliance's future opened. The drawdown is the burden-sharing doctrine applied to the alliance's most concrete commitment, and the application's consequences will be measured through the year."
 ---

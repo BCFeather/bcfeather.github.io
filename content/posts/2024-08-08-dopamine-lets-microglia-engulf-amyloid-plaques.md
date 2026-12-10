@@ -1,7 +1,7 @@
 ---
 slug: "dopamine-lets-microglia-engulf-amyloid-plaques"
 title: "Dopamine signalling lets microglia engulf amyloid plaques"
-date: "2024-08-08T10:05:00+08:00"
+date: "2024-08-08T10:08:00+08:00"
 categories: [science]
 description: "Work in *Science* links dopamine signalling to microglial clearance of amyloid plaques in mouse models of Alzheimer's disease."
 ---

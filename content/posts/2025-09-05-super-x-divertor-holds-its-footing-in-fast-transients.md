@@ -1,7 +1,7 @@
 ---
 slug: "super-x-divertor-holds-its-footing-in-fast-transients"
 title: "Super-X divertor holds its footing in fast transients"
-date: "2025-09-05T10:00:00+08:00"
+date: "2025-09-05T10:03:00+08:00"
 categories: [technology]
 description: "Feedback control of the ionization front keeps a MAST-U plasma exhaust stable when the heat load arrives faster than the wall can spread it."
 ---

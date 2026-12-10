@@ -1,7 +1,7 @@
 ---
 slug: "a-differentiable-general-circulation-model-holds-weather-and-climate-skill-for-decades"
 title: "A differentiable general circulation model holds weather and climate skill for decades"
-date: "2024-07-22T09:00:00+08:00"
+date: "2024-07-22T09:03:00+08:00"
 categories: [science]
 description: "Coupling a differentiable solver for atmospheric dynamics to learned physics gives forecasts as good as the best models at a fraction of the computing cost."
 ---

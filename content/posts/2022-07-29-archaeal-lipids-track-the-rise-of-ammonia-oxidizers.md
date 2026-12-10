@@ -1,7 +1,7 @@
 ---
 slug: "archaeal-lipids-track-the-rise-of-ammonia-oxidizers"
 title: "Archaeal lipids track the rise of ammonia oxidizers"
-date: "2022-07-29T09:00:00+08:00"
+date: "2022-07-29T09:03:00+08:00"
 categories: [science]
 description: "A survey of archaeal lipids and genes ties a widely used sediment biomarker to marine ammonia-oxidizing archaea and to the chemistry of ancient oceans."
 ---

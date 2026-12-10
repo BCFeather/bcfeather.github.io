@@ -1,7 +1,7 @@
 ---
 slug: "german-business-confidence-falls-to-88-5"
 title: "German business confidence falls to 88.5"
-date: "2022-08-26T09:20:00+08:00"
+date: "2022-08-26T09:23:00+08:00"
 categories: [economy]
 description: "The Ifo survey published on 26 August showed the lowest reading since 2020."
 ---

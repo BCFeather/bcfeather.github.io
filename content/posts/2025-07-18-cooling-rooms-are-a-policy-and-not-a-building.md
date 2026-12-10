@@ -1,7 +1,7 @@
 ---
 slug: "cooling-rooms-are-a-policy-and-not-a-building"
 title: "Cooling rooms are a policy and not a building"
-date: "2025-07-18T14:05:00+08:00"
+date: "2025-07-18T14:08:00+08:00"
 categories: [society]
 description: "Municipal cooling centres open every summer and are used by a fraction of the people at risk, because the obstacle to escaping heat is often transport, money or isolation and not the absence of a cold room."
 ---

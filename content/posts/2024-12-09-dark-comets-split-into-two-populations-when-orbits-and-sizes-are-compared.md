@@ -1,7 +1,7 @@
 ---
 slug: "dark-comets-split-into-two-populations-when-orbits-and-sizes-are-compared"
 title: "Dark comets split into two populations when orbits and sizes are compared"
-date: "2024-12-09T18:20:00+08:00"
+date: "2024-12-09T18:30:00+08:00"
 categories: [science]
 description: "Small bodies that look asteroidal but move like comets divide into two groups that differ in orbit and in size, and the division changes how their contribution to Earth's volatiles is estimated."
 ---

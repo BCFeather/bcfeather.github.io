@@ -1,7 +1,7 @@
 ---
 slug: "what-a-reading-note-has-to-contain"
 title: "What a reading note has to contain"
-date: "2026-08-04T14:05:00+08:00"
+date: "2026-08-04T14:08:00+08:00"
 categories: [essay]
 description: "Reading notes are the bulk of this site, and the reason is that a note which records the measurement outlives a summary that records the excitement."
 ---

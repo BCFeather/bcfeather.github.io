@@ -1,7 +1,7 @@
 ---
 slug: "remote-schooling-cost-brazilian-pupils-most-of-a-year"
 title: "Remote schooling cost Brazilian pupils most of a year of learning"
-date: "2022-05-26T10:05:00+08:00"
+date: "2022-05-26T10:08:00+08:00"
 categories: [science]
 description: "Comparing school quarters before and during the pandemic in Brazil, remote learning raised the dropout risk by 365 per cent and cut test scores by 0.32 standard deviations, as if pupils had learned 27.5 per cent of what a normal year would have taught."
 ---

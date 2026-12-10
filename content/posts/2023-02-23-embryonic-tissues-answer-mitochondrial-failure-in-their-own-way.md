@@ -1,7 +1,7 @@
 ---
 slug: "embryonic-tissues-answer-mitochondrial-failure-in-their-own-way"
 title: "Embryonic tissues answer mitochondrial failure in their own way"
-date: "2023-02-23T09:00:00+08:00"
+date: "2023-02-23T09:03:00+08:00"
 categories: [science]
 description: "Mouse development showed lineage specific mitochondrial gene programmes appearing before organs form, and two mitochondrial DNA mutations that block intraorganelle protein synthesis drew compensatory responses that were tissue specific and mutation specific."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "american-existing-home-sales-fall-for-a-seventh-month"
 title: "American existing home sales fall for a seventh month"
-date: "2022-08-18T09:20:00+08:00"
+date: "2022-08-18T09:23:00+08:00"
 categories: [economy]
 description: "The report published on 18 August showed sales at 4.8 million, the lowest since 2020."
 ---

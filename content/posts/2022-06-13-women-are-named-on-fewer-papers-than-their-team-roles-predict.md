@@ -1,7 +1,7 @@
 ---
 slug: "women-are-named-on-fewer-papers-than-their-team-roles-predict"
 title: "Women on research teams are named on fewer papers and patents than their male teammates"
-date: "2022-06-13T09:00:00+08:00"
+date: "2022-06-13T09:03:00+08:00"
 categories: [society]
 description: "Administrative records, an author survey and interviews agree that women in research teams are significantly less likely to be credited with authorship, a gap that holds across most fields and career stages."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "american-factories-contract-for-a-thirteenth-month"
 title: "American factories contract for a thirteenth month"
-date: "2023-12-01T09:20:00+08:00"
+date: "2023-12-01T09:23:00+08:00"
 categories: [economy]
 description: "The manufacturing index was 46.7 in November, and the orders and the employment were the weakest parts of the survey."
 ---

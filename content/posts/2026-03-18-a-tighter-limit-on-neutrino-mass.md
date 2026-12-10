@@ -1,7 +1,7 @@
 ---
 slug: "a-tighter-limit-on-neutrino-mass"
 title: "Neutrino mass bounded below 0.3 electronvolts"
-date: "2026-03-18T10:00:00+08:00"
+date: "2026-03-18T10:03:00+08:00"
 categories: [science]
 description: "A tritium beta-decay experiment reported this month an upper limit on the electron neutrino mass of 0.3 electronvolts at 90 per cent confidence, a factor of two better than the previous generation. The measurement constrains cosmology as much as particle physics."
 ---

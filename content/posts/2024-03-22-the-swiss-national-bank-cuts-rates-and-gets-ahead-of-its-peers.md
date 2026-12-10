@@ -1,7 +1,7 @@
 ---
 slug: "the-swiss-national-bank-cuts-rates-and-gets-ahead-of-its-peers"
 title: "The Swiss National Bank cuts rates and gets ahead of its peers"
-date: "2024-03-22T23:05:00+08:00"
+date: "2024-03-22T23:08:00+08:00"
 categories: [economy]
 description: "The Swiss National Bank lowered its policy rate to 1.5 per cent on 21 March, becoming the first major central bank to cut since the inflation surge began, and it cited a franc that had strengthened and inflation already inside its target range."
 ---

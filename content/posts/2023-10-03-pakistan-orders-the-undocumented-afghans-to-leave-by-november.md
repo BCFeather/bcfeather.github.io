@@ -1,7 +1,7 @@
 ---
 slug: "pakistan-orders-the-undocumented-afghans-to-leave-by-november"
 title: "Pakistan orders the undocumented Afghans to leave by November"
-date: "2023-10-03T20:00:00+08:00"
+date: "2023-10-03T20:03:00+08:00"
 categories: [news]
 description: "The caretaker government sets a deadline of 1 November for the migrants without papers and says that the police will deport them, a decision that puts a million and a half people on the road to a border that is closed to them."
 ---

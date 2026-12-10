@@ -1,7 +1,7 @@
 ---
 slug: "confinement-puts-a-swimming-bacterium-at-two-distances-from-the-membrane"
 title: "Confinement puts a swimming bacterium at two distances from the membrane"
-date: "2024-09-14T11:05:00+08:00"
+date: "2024-09-14T11:08:00+08:00"
 categories: [science]
 description: "A cell swimming inside a spherical vesicle spends its time at two preferred distances from the membrane, and both scales shrink with the radius of the cage."
 ---

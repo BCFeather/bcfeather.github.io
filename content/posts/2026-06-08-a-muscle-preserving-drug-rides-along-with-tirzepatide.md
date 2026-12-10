@@ -1,7 +1,7 @@
 ---
 slug: "a-muscle-preserving-drug-rides-along-with-tirzepatide"
 title: "A muscle-preserving drug rides along with tirzepatide"
-date: "2026-06-08T09:20:00+08:00"
+date: "2026-06-08T09:23:00+08:00"
 categories: [science]
 description: "A phase 2 trial in *Nature Medicine* tests apitegromab, an antibody that blocks myostatin signalling, as a way of preserving lean mass during weight loss with tirzepatide."
 ---

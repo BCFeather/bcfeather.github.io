@@ -1,7 +1,7 @@
 ---
 slug: "openai-raises-forty-billion-dollars-at-a-three-hundred-billion-valuation"
 title: "OpenAI raises forty billion dollars at a three hundred billion valuation"
-date: "2025-03-31T09:20:00+08:00"
+date: "2025-03-31T09:23:00+08:00"
 categories: [business]
 description: "OpenAI said on 31 March that it had raised 40 billion dollars at a post-money valuation of 300 billion, with SoftBank Group leading a round that is the largest private financing ever recorded."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "british-inflation-returns-to-10-per-cent"
 title: "British inflation returns to 10 per cent"
-date: "2022-11-03T09:20:00+08:00"
+date: "2022-11-03T09:23:00+08:00"
 categories: [economy]
 description: "The September figure published on 19 October was driven by food, and the core rate held at 6.5 per cent."
 ---

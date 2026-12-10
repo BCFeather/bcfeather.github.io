@@ -1,7 +1,7 @@
 ---
 slug: "a-truce-in-geneva-takes-a-hundred-and-fifteen-points-off"
 title: "Truce in Geneva takes 115 points off the tariff"
-date: "2025-05-12T09:20:00+08:00"
+date: "2025-05-12T09:23:00+08:00"
 categories: [economy]
 description: "The United States and China agreed on 12 May to cut their tariff increases by 115 percentage points for 90 days, leaving 30 per cent on American imports from China and 10 per cent the other way."
 ---

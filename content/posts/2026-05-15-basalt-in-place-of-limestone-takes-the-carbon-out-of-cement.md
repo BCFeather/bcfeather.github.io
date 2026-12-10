@@ -1,7 +1,7 @@
 ---
 slug: "basalt-in-place-of-limestone-takes-the-carbon-out-of-cement"
 title: "Basalt in place of limestone takes the carbon out of cement"
-date: "2026-05-15T11:05:00+08:00"
+date: "2026-05-15T11:08:00+08:00"
 categories: [technology]
 description: "A Communications Sustainability analysis finds that making Portland cement from calcium-rich silicate rock instead of limestone could cut energy use below 60 per cent of current levels and emissions by more than 80 per cent, using unit processes that already exist."
 ---

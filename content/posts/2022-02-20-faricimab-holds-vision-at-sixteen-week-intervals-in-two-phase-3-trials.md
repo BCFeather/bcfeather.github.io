@@ -1,7 +1,7 @@
 ---
 slug: "faricimab-holds-vision-at-sixteen-week-intervals-in-two-phase-3-trials"
 title: "Faricimab holds vision at sixteen-week intervals in two phase 3 trials"
-date: "2022-02-20T10:00:00+08:00"
+date: "2022-02-20T10:03:00+08:00"
 categories: [science]
 description: "Two trials of 1,329 patients found faricimab non-inferior to aflibercept for visual acuity while extending treatment intervals to as much as sixteen weeks."
 ---

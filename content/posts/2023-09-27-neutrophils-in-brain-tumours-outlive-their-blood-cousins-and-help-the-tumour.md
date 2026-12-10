@@ -1,7 +1,7 @@
 ---
 slug: "neutrophils-in-brain-tumours-outlive-their-blood-cousins-and-help-the-tumour"
 title: "Neutrophils in brain tumours outlive their blood cousins and help the tumour"
-date: "2023-09-27T13:00:00+08:00"
+date: "2023-09-27T13:03:00+08:00"
 categories: [science]
 description: "Neutrophils taken from glioma and brain metastasis tissue lived longer than blood neutrophils, suppressed immunity and supported blood vessel growth, with a stronger inflammatory signature in metastasis."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "bnt162b2-protects-children-from-omicron-hospitalization"
 title: "Two doses protect children from Omicron hospitalization, less so from infection"
-date: "2022-03-30T09:20:00+08:00"
+date: "2022-03-30T09:23:00+08:00"
 categories: [science]
 description: "In a test-negative study at 31 US hospitals, two doses of BNT162b2 were 93 per cent effective against adolescent hospitalization during Delta, and protection against Omicron hospitalization was lower and waned faster."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-mosaic-screen-in-mouse-liver-finds-mutations-that-let-a-clone-outgrow-the-disease"
 title: "A mosaic screen in mouse liver finds mutations that let a clone outgrow the disease"
-date: "2023-04-10T09:00:00+08:00"
+date: "2023-04-10T09:03:00+08:00"
 categories: [science]
 description: "MOSAICS introduces heritable edits into scattered hepatocytes and reads their barcodes after disease, and the screen recovered Mboat7 as a validated NASH modifier before testing 472 candidate genes in mosaic livers."
 ---

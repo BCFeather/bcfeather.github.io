@@ -1,7 +1,7 @@
 ---
 slug: "american-growth-slows-to-1-1-per-cent-in-the-first-quarter"
 title: "American growth slows to 1.1 per cent in the first quarter"
-date: "2023-04-27T09:20:00+08:00"
+date: "2023-04-27T09:30:00+08:00"
 categories: [economy]
 description: "The advance estimate showed the inventories and the business investment falling, while the consumer spending held at a solid pace."
 ---

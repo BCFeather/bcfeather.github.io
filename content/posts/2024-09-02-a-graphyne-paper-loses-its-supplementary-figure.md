@@ -1,7 +1,7 @@
 ---
 slug: "a-graphyne-paper-loses-its-supplementary-figure"
 title: "A graphyne synthesis is retracted after an integrity finding"
-date: "2024-09-02T19:00:00+08:00"
+date: "2024-09-02T19:03:00+08:00"
 categories: [science]
 description: "An investigation by the University of Colorado found that data behind a supplementary figure in a 2022 carbon allotrope paper had been fabricated, and the authors have retracted the article."
 ---

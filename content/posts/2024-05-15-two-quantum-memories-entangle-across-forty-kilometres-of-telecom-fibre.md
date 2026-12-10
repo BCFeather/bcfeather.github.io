@@ -1,7 +1,7 @@
 ---
 slug: "two-quantum-memories-entangle-across-forty-kilometres-of-telecom-fibre"
 title: "Two quantum memories entangle across forty kilometres of telecom fibre"
-date: "2024-05-15T09:00:00+08:00"
+date: "2024-05-15T09:03:00+08:00"
 categories: [technology]
 description: "Silicon-vacancy centres in diamond cavities stored entanglement for a second and a half, and after conversion to telecom wavelengths the link ran through 40 kilometres of spooled fibre and a 35-kilometre loop in Boston."
 ---

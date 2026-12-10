@@ -1,7 +1,7 @@
 ---
 slug: "the-energy-agency-counts-the-barrels-the-strait-is-holding"
 title: "The energy agency counts the barrels the strait is holding"
-date: "2026-04-14T23:00:00+08:00"
+date: "2026-04-14T23:03:00+08:00"
 categories: [economy]
 description: "The oil market report recorded the largest monthly fall in supply on record, a second-quarter demand drop unseen since 2020, and a spot price that has detached from the futures entirely."
 ---

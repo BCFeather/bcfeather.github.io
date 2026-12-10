@@ -1,7 +1,7 @@
 ---
 slug: "artemis-one-lifts-off-on-its-fourth-attempt"
 title: "Artemis I lifts off on its fourth attempt and points a capsule at the Moon"
-date: "2022-11-16T23:00:00+08:00"
+date: "2022-11-16T23:03:00+08:00"
 categories: [science]
 description: "Artemis I lifts off from Cape Canaveral on its fourth attempt, sending an uncrewed capsule around the Moon and back."
 ---

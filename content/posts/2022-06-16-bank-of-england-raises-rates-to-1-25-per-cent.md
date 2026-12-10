@@ -1,7 +1,7 @@
 ---
 slug: "bank-of-england-raises-rates-to-1-25-per-cent"
 title: "Bank of England raises rates to 1.25 per cent and sees inflation at 11 per cent"
-date: "2022-06-16T21:00:00+08:00"
+date: "2022-06-16T21:03:00+08:00"
 categories: [economy]
 description: "The Monetary Policy Committee voted six to three for a quarter-point rise, the fifth in a row since December, and said consumer price inflation would reach 11 per cent in October while output falls in the second quarter."
 ---

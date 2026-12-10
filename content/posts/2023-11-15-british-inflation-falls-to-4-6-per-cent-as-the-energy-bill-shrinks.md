@@ -1,7 +1,7 @@
 ---
 slug: "british-inflation-falls-to-4-6-per-cent-as-the-energy-bill-shrinks"
 title: "British inflation falls to 4.6 per cent as the energy bill shrinks"
-date: "2023-11-15T09:20:00+08:00"
+date: "2023-11-15T09:30:00+08:00"
 categories: [economy]
 description: "The October figure was the lowest in two years and below the forecast, and the core measure fell to 5.7 per cent."
 ---

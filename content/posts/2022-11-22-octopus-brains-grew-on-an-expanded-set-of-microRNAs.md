@@ -1,7 +1,7 @@
 ---
 slug: "octopus-brains-grew-on-an-expanded-set-of-microRNAs"
 title: "Octopus brains grew on an expanded set of microRNAs"
-date: "2022-11-22T11:00:00+08:00"
+date: "2022-11-22T11:03:00+08:00"
 categories: [science]
 description: "Profiling of messenger RNAs and small RNAs across eighteen tissues of Octopus vulgaris and two other cephalopods finds a large expansion of microRNA genes expressed in neural tissue, a pattern otherwise seen mainly in vertebrates."
 ---

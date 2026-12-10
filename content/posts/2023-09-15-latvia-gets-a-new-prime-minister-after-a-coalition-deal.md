@@ -1,7 +1,7 @@
 ---
 slug: "latvia-gets-a-new-prime-minister-after-a-coalition-deal"
 title: "Latvia gets a new prime minister after a coalition deal"
-date: "2023-09-15T22:00:00+08:00"
+date: "2023-09-15T22:03:00+08:00"
 categories: [news]
 description: "Evika Silina forms a three-party government in Riga after the collapse of the previous cabinet, and the coalition takes office with a budget to write and a war on its eastern border."
 ---

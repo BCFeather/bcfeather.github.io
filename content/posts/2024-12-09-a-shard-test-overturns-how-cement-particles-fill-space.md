@@ -1,7 +1,7 @@
 ---
 slug: "a-shard-test-overturns-how-cement-particles-fill-space"
 title: "A shard test overturns how cement particles fill space"
-date: "2024-12-09T18:20:00+08:00"
+date: "2024-12-09T18:23:00+08:00"
 categories: [science]
 description: "Le Chatelier and Powers both held that hydrated calcium silicate particles occupy less volume than the material they replace, and a shard test with nanoporomechanics reverses that assumption."
 ---

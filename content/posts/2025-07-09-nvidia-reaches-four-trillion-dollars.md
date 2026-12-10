@@ -1,7 +1,7 @@
 ---
 slug: "nvidia-reaches-four-trillion-dollars"
 title: "NVIDIA reaches four trillion dollars"
-date: "2025-07-09T14:05:00+08:00"
+date: "2025-07-09T14:08:00+08:00"
 categories: [business]
 description: "NVIDIA became the first company to reach a four trillion dollar market value on 9 July, four years after it was worth a tenth of that, on demand for accelerators that shows no sign of easing."
 ---

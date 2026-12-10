@@ -1,7 +1,7 @@
 ---
 slug: "two-delegations-in-london-agree-to-implement-what-was-agreed"
 title: "Two delegations in London agree to implement what was agreed"
-date: "2025-06-10T14:05:00+08:00"
+date: "2025-06-10T14:08:00+08:00"
 categories: [economy]
 description: "American and Chinese negotiators met in London on 9 and 10 June and produced a framework that restated the Geneva truce rather than extending it, leaving tariffs where they were."
 ---

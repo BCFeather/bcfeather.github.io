@@ -1,7 +1,7 @@
 ---
 slug: "new-glenn-reaches-orbit-on-its-first-flight"
 title: "New Glenn reaches orbit on its first flight and loses the booster"
-date: "2025-01-16T17:05:00+08:00"
+date: "2025-01-16T17:08:00+08:00"
 categories: [technology]
 description: "Blue Origin's 98-metre New Glenn flew from Cape Canaveral for the first time, put its second stage and a Blue Ring pathfinder into orbit, and failed to recover the first stage."
 ---

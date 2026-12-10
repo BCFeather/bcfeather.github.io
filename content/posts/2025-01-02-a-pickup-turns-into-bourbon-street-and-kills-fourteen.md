@@ -1,7 +1,7 @@
 ---
 slug: "a-pickup-turns-into-bourbon-street-and-kills-fourteen"
 title: "A pickup turns into Bourbon Street at three in the morning and kills fourteen"
-date: "2025-01-01T07:20:00+08:00"
+date: "2025-01-02T09:08:00+08:00"
 categories: [news]
 description: "A Texas-born army veteran drove a rented Ford F-150 through a New Year crowd in the French Quarter, killing 14 and injuring 35, before police shot him dead beside the truck."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "spermidine-raises-the-burn-in-t-cells-and-helps-checkpoint-blockade"
 title: "Spermidine raises the burn in T cells and helps checkpoint blockade"
-date: "2022-10-28T12:00:00+08:00"
+date: "2022-10-28T12:10:00+08:00"
 categories: [science]
 description: "Spermidine binds the mitochondrial trifunctional protein and allosterically raises its activity, increasing fatty acid oxidation in CD8 T cells and restoring the response to anti-PD-1 therapy in aged mice."
 ---

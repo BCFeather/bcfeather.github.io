@@ -1,7 +1,7 @@
 ---
 slug: "gold-silicon-particles-turn-random-nanoscale-disorder-into-an-unclonable-key"
 title: "Gold-silicon particles turn random nanoscale disorder into an unclonable key"
-date: "2025-06-03T16:05:00+08:00"
+date: "2025-06-03T16:08:00+08:00"
 categories: [science]
 description: "Multi-resonant gold-silicon particles carry random nanoscale structure that shifts their photoluminescence spectra, giving an optical fingerprint too fine to copy and small enough to serve as a label, a mapping system and a one-time password token."
 ---

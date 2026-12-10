@@ -1,7 +1,7 @@
 ---
 slug: "a-photonic-chiplet-classifies-a-thousand-categories-at-160-tops-per-watt"
 title: "A photonic chiplet classifies a thousand categories at 160 TOPS per watt"
-date: "2024-04-11T14:00:00+08:00"
+date: "2024-04-11T14:03:00+08:00"
 categories: [technology]
 description: "An integrated photonic processor built from diffractive and interferometric units reached 160 tera-operations per second per watt, classified 1,623 categories at 91.9 per cent accuracy, and generated images with a hundredfold efficiency gain."
 ---

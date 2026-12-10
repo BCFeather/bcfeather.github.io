@@ -1,7 +1,7 @@
 ---
 slug: "a-bodysuit-measures-how-a-boy-with-duchenne-moves-and-predicts-his-course"
 title: "A bodysuit measures how a boy with Duchenne moves and predicts his course"
-date: "2023-01-19T10:00:00+08:00"
+date: "2023-01-19T10:03:00+08:00"
 categories: [science]
 description: "Seventeen sensors on a bodysuit recorded everyday movement in 21 boys with Duchenne muscular dystrophy and 17 controls across three visits, and machine learning predictions beat the standard clinical scales."
 ---

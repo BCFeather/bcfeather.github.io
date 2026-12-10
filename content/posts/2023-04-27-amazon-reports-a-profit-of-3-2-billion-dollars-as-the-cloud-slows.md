@@ -1,7 +1,7 @@
 ---
 slug: "amazon-reports-a-profit-of-3-2-billion-dollars-as-the-cloud-slows"
 title: "Amazon reports a profit of 3.2 billion dollars as the cloud slows"
-date: "2023-04-27T09:20:00+08:00"
+date: "2023-04-27T09:23:00+08:00"
 categories: [business]
 description: "The quarter beat the estimates on the profit as the cost cuts took hold, while the cloud grew by about 16 per cent and the advertising held."
 ---

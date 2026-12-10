@@ -1,7 +1,7 @@
 ---
 slug: "a-chipmaker-posts-a-year-that-was-already-priced-in"
 title: "Chipmaker posts a year that was already priced in"
-date: "2025-02-27T09:20:00+08:00"
+date: "2025-02-27T09:23:00+08:00"
 categories: [business]
 description: "NVIDIA reported 39.3 billion dollars of quarterly revenue and 130.5 billion for the year, and the shares moved on the guide rather than on the result."
 ---

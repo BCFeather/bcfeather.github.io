@@ -1,7 +1,7 @@
 ---
 slug: "a-jaw-from-the-taiwan-strait-belongs-to-a-male-denisovan"
 title: "Jaw from the Taiwan Strait belongs to a male Denisovan"
-date: "2025-04-11T14:05:00+08:00"
+date: "2025-04-11T14:08:00+08:00"
 categories: [science]
 description: "Proteins from the Penghu 1 mandible identify it as a male Denisovan, the first fossil evidence that the lineage reached subtropical eastern Asia."
 ---

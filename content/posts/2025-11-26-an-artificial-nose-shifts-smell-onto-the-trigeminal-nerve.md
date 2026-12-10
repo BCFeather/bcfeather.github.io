@@ -1,7 +1,7 @@
 ---
 slug: "an-artificial-nose-shifts-smell-onto-the-trigeminal-nerve"
 title: "An artificial nose shifts smell onto the trigeminal nerve"
-date: "2025-11-26T11:20:00+08:00"
+date: "2025-11-26T11:23:00+08:00"
 categories: [science]
 description: "A device pairing an artificial nose with an intranasal electrical stimulator let patients with olfactory loss detect and mostly discriminate odorants through the trigeminal system, a substitution rather than a restoration."
 ---

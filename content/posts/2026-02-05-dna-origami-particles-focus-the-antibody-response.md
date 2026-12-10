@@ -1,7 +1,7 @@
 ---
 slug: "dna-origami-particles-focus-the-antibody-response"
 title: "DNA origami particles focus the antibody response"
-date: "2026-02-05T09:20:00+08:00"
+date: "2026-02-05T09:23:00+08:00"
 categories: [science]
 description: "Virus-like particles built from DNA origami presented an HIV antigen in a precise array and raised broadly neutralizing antibody-producing B cells while provoking fewer irrelevant responses than protein nanoparticles."
 ---

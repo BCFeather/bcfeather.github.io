@@ -1,7 +1,7 @@
 ---
 slug: "burnout-hollows-out-a-medical-career"
 title: "Burnout hollows out a medical career"
-date: "2022-09-14T10:05:00+08:00"
+date: "2022-09-14T10:08:00+08:00"
 categories: [science]
 description: "A meta-analysis of 170 observational studies covering 239,246 physicians linked burnout to a pooled odds ratio of 3.79 for reduced job satisfaction, 3.49 for career choice regret and 3.10 for turnover intention, with a small but significant effect on productivity."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-jumping-gene-helped-an-amoeba-keep-the-alga-it-swallowed"
 title: "A jumping gene helped an amoeba keep the alga it swallowed"
-date: "2022-05-31T11:07:00+08:00"
+date: "2022-05-31T11:10:00+08:00"
 categories: [science]
 description: "The genome of a thecate amoeba carries a plastid that arrived by endosymbiosis, and a retrotransposon inserted a gene that the host needed to keep it."
 ---

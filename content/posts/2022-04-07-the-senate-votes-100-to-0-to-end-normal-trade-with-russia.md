@@ -1,7 +1,7 @@
 ---
 slug: "the-senate-votes-100-to-0-to-end-normal-trade-with-russia"
 title: "The Senate votes 100 to 0 to end normal trade relations with Russia"
-date: "2022-04-07T20:05:00+08:00"
+date: "2022-04-07T20:08:00+08:00"
 categories: [news]
 description: "Two bills passed without a single dissent, one stripping Russia and Belarus of permanent normal trade treatment and one banning imports of Russian oil, gas and coal, which turned a partisan chamber into a unanimous one for an afternoon."
 ---

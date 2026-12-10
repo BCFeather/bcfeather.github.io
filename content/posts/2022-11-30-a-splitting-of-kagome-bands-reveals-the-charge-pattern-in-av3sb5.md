@@ -1,7 +1,7 @@
 ---
 slug: "a-splitting-of-kagome-bands-reveals-the-charge-pattern-in-av3sb5"
 title: "A splitting of kagome bands reveals the charge pattern in AV3Sb5"
-date: "2022-11-30T18:00:00+08:00"
+date: "2022-11-30T18:03:00+08:00"
 categories: [science]
 description: "Angle-resolved photoemission shows a band splitting that only a three-dimensional charge order can produce in the kagome metals, and the pattern differs between caesium and the potassium and rubidium compounds, tracking the shape of their superconducting domes."
 ---

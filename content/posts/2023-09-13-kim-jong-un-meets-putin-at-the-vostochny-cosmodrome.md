@@ -1,7 +1,7 @@
 ---
 slug: "kim-jong-un-meets-putin-at-the-vostochny-cosmodrome"
 title: "Kim Jong Un meets Putin at the Vostochny cosmodrome"
-date: "2023-09-13T22:00:00+08:00"
+date: "2023-09-13T22:03:00+08:00"
 categories: [news]
 description: "The two leaders spend four hours at the Russian spaceport and talk about the satellites and the shells, and the meeting confirms that the arms trade has become the basis of a partnership."
 ---

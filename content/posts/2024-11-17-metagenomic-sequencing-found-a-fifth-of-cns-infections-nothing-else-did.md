@@ -1,7 +1,7 @@
 ---
 slug: "metagenomic-sequencing-found-a-fifth-of-cns-infections-nothing-else-did"
 title: "Metagenomic sequencing found a fifth of CNS infections nothing else did"
-date: "2024-11-17T11:00:00+08:00"
+date: "2024-11-17T11:03:00+08:00"
 categories: [science]
 description: "Seven years of clinical cerebrospinal fluid sequencing at one hospital detected a pathogen in 14.4 per cent of samples and was the only positive test in 21.8 per cent of diagnoses."
 ---

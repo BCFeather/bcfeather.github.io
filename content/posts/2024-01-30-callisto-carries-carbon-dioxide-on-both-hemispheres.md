@@ -1,7 +1,7 @@
 ---
 slug: "callisto-carries-carbon-dioxide-on-both-hemispheres"
 title: "Callisto carries carbon dioxide on both hemispheres"
-date: "2024-01-30T16:05:00+08:00"
+date: "2024-01-30T16:08:00+08:00"
 categories: [science]
 description: "Webb spectra of Callisto find solid carbon dioxide strongest near the equator of the trailing side and gas above both hemispheres, with a separate band favouring the leading side."
 ---

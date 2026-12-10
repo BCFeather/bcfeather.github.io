@@ -1,7 +1,7 @@
 ---
 slug: "a-single-model-translates-200-languages-and-raises-quality-by-44-per-cent"
 title: "A single model translates 200 languages and raises quality by 44 per cent"
-date: "2024-06-05T09:00:00+08:00"
+date: "2024-06-05T09:03:00+08:00"
 categories: [technology]
 description: "No Language Left Behind trained one sparse mixture-of-experts model on mined low-resource data, evaluated 40,000 translation directions and beat the previous state of the art by 44 per cent in BLEU on average."
 ---

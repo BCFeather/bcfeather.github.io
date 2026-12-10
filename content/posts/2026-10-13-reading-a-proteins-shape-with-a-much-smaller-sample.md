@@ -1,7 +1,7 @@
 ---
 slug: "reading-a-proteins-shape-with-a-much-smaller-sample"
 title: "Reading a protein's shape with a much smaller sample"
-date: "2026-10-13T09:07:00+08:00"
+date: "2026-10-13T09:10:00+08:00"
 categories: [science]
 description: "A method reported in *Nature Methods* recovers protein structures from electron cryo-microscopy data using samples an order of magnitude smaller than the current standard. The gain comes from better detectors and a reconstruction that treats the noisy images as a statistical problem rather than a puzzle."
 ---

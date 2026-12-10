@@ -1,7 +1,7 @@
 ---
 slug: "two-thousand-drug-pairs-are-scored-across-125-cancer-cell-lines"
 title: "Two thousand drug pairs are scored across 125 cancer cell lines"
-date: "2022-02-24T10:07:00+08:00"
+date: "2022-02-24T10:10:00+08:00"
 categories: [science]
 description: "A systematic screen of 2,025 clinically relevant two-drug combinations in breast, colorectal and pancreatic cancer cell lines maps where synergy occurs and which molecular features predict it."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "eurozone-inflation-reaches-8-6-per-cent"
 title: "Eurozone inflation reaches 8.6 per cent"
-date: "2022-07-19T09:20:00+08:00"
+date: "2022-07-19T09:30:00+08:00"
 categories: [economy]
 description: "The June figures published on 1 July set a ninth consecutive record as energy prices climbed."
 ---

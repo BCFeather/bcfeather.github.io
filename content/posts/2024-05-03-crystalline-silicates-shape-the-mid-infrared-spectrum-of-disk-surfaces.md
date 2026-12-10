@@ -1,7 +1,7 @@
 ---
 slug: "crystalline-silicates-shape-the-mid-infrared-spectrum-of-disk-surfaces"
 title: "Crystalline silicates shape the mid-infrared spectrum of disk surfaces"
-date: "2024-05-03T11:00:00+08:00"
+date: "2024-05-03T11:03:00+08:00"
 categories: [science]
 description: "A model that tracks where silicate grains crystallize, mix vertically and drift outward finds that the ten micrometre feature is dominated by crystalline dust unless the inner disk is depleted of small crystals."
 ---

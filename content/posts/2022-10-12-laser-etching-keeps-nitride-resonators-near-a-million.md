@@ -1,7 +1,7 @@
 ---
 slug: "laser-etching-keeps-nitride-resonators-near-a-million"
 title: "Laser etching keeps silicon nitride resonators near a million"
-date: "2022-10-12T09:05:00+08:00"
+date: "2022-10-12T09:08:00+08:00"
 categories: [science]
 description: "Femtosecond laser ablation cuts free-standing silicon nitride beams in ambient air without a mask, and the beams retain quality factors above one hundred thousand."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "japans-core-inflation-slows-to-3-1-per-cent-as-the-energy-fades"
 title: "Japan's core inflation slows to 3.1 per cent as the energy fades"
-date: "2023-08-18T09:20:00+08:00"
+date: "2023-08-18T09:23:00+08:00"
 categories: [economy]
 description: "The July figure fell from 3.3 per cent on the subsidies, while the measure that strips the food and the energy stayed above 4."
 ---

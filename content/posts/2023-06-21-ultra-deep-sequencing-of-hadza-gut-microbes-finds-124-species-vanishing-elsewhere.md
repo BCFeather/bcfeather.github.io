@@ -1,7 +1,7 @@
 ---
 slug: "ultra-deep-sequencing-of-hadza-gut-microbes-finds-124-species-vanishing-elsewhere"
 title: "Ultra-deep sequencing of Hadza gut microbes finds 124 species vanishing elsewhere"
-date: "2023-06-21T13:05:00+08:00"
+date: "2023-06-21T13:08:00+08:00"
 categories: [science]
 description: "Deep metagenomics of 351 faecal samples from Tanzanian hunter-gatherers recovered 91,662 genomes and identified 124 gut species that industrialized populations are losing, *Cell* reports."
 ---

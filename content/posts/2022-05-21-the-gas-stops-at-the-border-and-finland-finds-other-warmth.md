@@ -1,7 +1,7 @@
 ---
 slug: "the-gas-stops-at-the-border-and-finland-finds-other-warmth"
 title: "The gas stops at the border and Finland finds other warmth"
-date: "2022-05-21T22:00:00+08:00"
+date: "2022-05-21T22:03:00+08:00"
 categories: [business]
 description: "Gazprom closes the valve on the morning the rouble payment falls due, and the country that heats mostly with wood and with electricity says the loss is small and the storage had been filled."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "five-proteins-beat-clinical-risk-scores-for-dozens-of-diseases"
 title: "Five proteins beat clinical risk scores for dozens of diseases"
-date: "2024-07-22T10:00:00+08:00"
+date: "2024-07-22T10:03:00+08:00"
 categories: [science]
 description: "Sparse models built from about 3,000 plasma proteins improved ten-year risk prediction for 67 diseases in 41,931 UK Biobank participants."
 ---

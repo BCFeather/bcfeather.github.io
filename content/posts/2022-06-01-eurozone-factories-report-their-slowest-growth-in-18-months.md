@@ -1,7 +1,7 @@
 ---
 slug: "eurozone-factories-report-their-slowest-growth-in-18-months"
 title: "Eurozone factories report their slowest growth in 18 months"
-date: "2022-06-01T09:20:00+08:00"
+date: "2022-06-01T09:30:00+08:00"
 categories: [economy]
 description: "The survey published on 1 June showed the index falling to 54.6 as new orders stalled."
 ---

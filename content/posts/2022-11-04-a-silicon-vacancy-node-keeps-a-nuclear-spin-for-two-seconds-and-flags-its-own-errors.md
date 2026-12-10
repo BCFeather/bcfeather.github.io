@@ -1,7 +1,7 @@
 ---
 slug: "a-silicon-vacancy-node-keeps-a-nuclear-spin-for-two-seconds-and-flags-its-own-errors"
 title: "A silicon-vacancy node keeps a nuclear spin for two seconds and flags its own errors"
-date: "2022-11-04T14:00:00+08:00"
+date: "2022-11-04T14:03:00+08:00"
 categories: [technology]
 description: "An electron spin and a silicon-29 nucleus in a diamond cavity form a two-qubit node that entangles with photons and detects errors in the nuclear gate."
 ---

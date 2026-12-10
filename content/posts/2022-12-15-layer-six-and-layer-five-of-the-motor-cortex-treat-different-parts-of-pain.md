@@ -1,7 +1,7 @@
 ---
 slug: "layer-six-and-layer-five-of-the-motor-cortex-treat-different-parts-of-pain"
 title: "Layer six and layer five of the motor cortex treat different parts of pain"
-date: "2022-12-15T11:00:00+08:00"
+date: "2022-12-15T11:03:00+08:00"
 categories: [science]
 description: "Two projections leave the primary motor cortex for different targets, and activating the layer six path to the mediodorsal thalamus removes the aversion of neuropathic pain while the layer five path to the zona incerta and periaqueductal grey raises the sensory threshold."
 ---

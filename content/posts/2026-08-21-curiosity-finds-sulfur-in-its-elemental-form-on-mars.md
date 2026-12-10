@@ -1,7 +1,7 @@
 ---
 slug: "curiosity-finds-sulfur-in-its-elemental-form-on-mars"
 title: "Curiosity finds sulfur in its elemental form on Mars"
-date: "2026-08-21T09:05:00+08:00"
+date: "2026-08-21T09:08:00+08:00"
 categories: [science]
 description: "Light-toned stones in Gediz Vallis inside Gale crater are made of native sulfur, which points to magmatic vapour trapped in the frozen subsurface and released when the canyon was cut."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-last-stages-of-spermatogenesis-carry-most-of-the-evolution"
 title: "The last stages of spermatogenesis carry most of the evolution"
-date: "2022-12-20T11:00:00+08:00"
+date: "2022-12-20T11:03:00+08:00"
 categories: [science]
 description: "Single-nucleus transcriptomes from the testes of eleven species show that late spermatogenic stages fix expression changes, amino acid substitutions and new genes faster than early ones, a pattern the authors attribute to haploid selection and open chromatin."
 ---

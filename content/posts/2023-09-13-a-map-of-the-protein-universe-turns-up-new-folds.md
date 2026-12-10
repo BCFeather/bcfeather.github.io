@@ -1,7 +1,7 @@
 ---
 slug: "a-map-of-the-protein-universe-turns-up-new-folds"
 title: "A map of the protein universe turns up new folds"
-date: "2023-09-13T09:20:00+08:00"
+date: "2023-09-13T09:23:00+08:00"
 categories: [science]
 description: "Folding every sequence in a large set of metagenomes and clustering the results uncovers protein families and folds that no catalogue had recorded."
 ---

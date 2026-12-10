@@ -1,7 +1,7 @@
 ---
 slug: "a-resistance-plasmid-evolves-inside-the-gut-of-a-patient"
 title: "A resistance plasmid evolves inside the gut of a patient"
-date: "2022-10-27T11:00:00+08:00"
+date: "2022-10-27T11:03:00+08:00"
 categories: [science]
 description: "Genomes of pOXA-48 carrying enterobacteria from hospital patients show mutations that raise copy number or lower the fitness cost of the plasmid, so the last-resort resistance improves within a host."
 ---

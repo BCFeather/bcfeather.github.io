@@ -1,7 +1,7 @@
 ---
 slug: "nclx-turns-out-to-trade-protons-for-calcium"
 title: "NCLX turns out to trade protons for calcium"
-date: "2025-09-10T09:30:00+08:00"
+date: "2025-09-10T09:33:00+08:00"
 categories: [science]
 description: "Cryo-electron microscopy and reconstitution show that the mitochondrial calcium exporter runs on a proton gradient, not on sodium as its name implies."
 ---

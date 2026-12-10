@@ -1,7 +1,7 @@
 ---
 slug: "a-synthetic-notch-loop-makes-a-car-t-cell-supply-its-own-il-2"
 title: "A synthetic Notch loop makes a CAR T cell supply its own IL-2"
-date: "2022-12-07T11:00:00+08:00"
+date: "2022-12-07T11:03:00+08:00"
 categories: [science]
 description: "T cells that carry a tumour-specific synNotch receptor and a CAR produce IL-2 only where the tumour antigen is present, and the local cytokine lets them infiltrate immune-excluded tumours without the systemic toxicity of the cytokine."
 ---

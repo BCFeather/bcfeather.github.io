@@ -1,7 +1,7 @@
 ---
 slug: "erythritol-in-the-blood-tracks-with-cardiovascular-events"
 title: "Erythritol in the blood tracks with cardiovascular events"
-date: "2023-02-27T09:00:00+08:00"
+date: "2023-02-27T09:10:00+08:00"
 categories: [science]
 description: "Untargeted metabolomics in 1,157 patients found circulating polyol sweeteners, especially erythritol, associated with three year risk of major cardiovascular events, and the association held in independent United States and European cohorts."
 ---

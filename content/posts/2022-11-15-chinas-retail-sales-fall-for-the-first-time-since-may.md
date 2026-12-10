@@ -1,7 +1,7 @@
 ---
 slug: "chinas-retail-sales-fall-for-the-first-time-since-may"
 title: "China's retail sales fall for the first time since May"
-date: "2022-11-15T09:20:00+08:00"
+date: "2022-11-15T09:23:00+08:00"
 categories: [economy]
 description: "October figures published on 15 November showed consumption weakening again as restrictions returned."
 ---

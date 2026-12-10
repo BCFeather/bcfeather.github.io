@@ -1,7 +1,7 @@
 ---
 slug: "children-come-to-school-with-a-maths-network-already-built"
 title: "Children come to school with a maths network already built"
-date: "2026-07-07T09:20:00+08:00"
+date: "2026-07-07T09:23:00+08:00"
 categories: [science]
 description: "Imaging 58 children from preschool to second grade finds a cortical network for mathematics responding before formal teaching begins."
 ---

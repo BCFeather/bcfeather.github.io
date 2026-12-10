@@ -1,7 +1,7 @@
 ---
 slug: "silicon-nuclear-spins-pass-the-fidelity-threshold"
 title: "Two nuclear spins in silicon clear the fidelity bar for fault tolerance"
-date: "2022-01-20T11:05:00+08:00"
+date: "2022-01-20T11:08:00+08:00"
 categories: [science]
 description: "Gate set tomography on phosphorus donor nuclei measured single-qubit fidelities near 99.95 per cent and a two-qubit gate at 99.37 per cent."
 ---

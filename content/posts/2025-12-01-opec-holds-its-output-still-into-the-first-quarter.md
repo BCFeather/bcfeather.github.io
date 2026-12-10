@@ -1,7 +1,7 @@
 ---
 slug: "opec-holds-its-output-still-into-the-first-quarter"
 title: "OPEC holds its output still into the first quarter"
-date: "2025-12-01T22:00:00+08:00"
+date: "2025-12-01T22:03:00+08:00"
 categories: [economy]
 description: "The eight countries that have been unwinding their voluntary cuts since April decided to stop adding barrels in January, February and March, and left the market to decide what the pause means."
 ---

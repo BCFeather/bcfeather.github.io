@@ -1,7 +1,7 @@
 ---
 slug: "apple-posts-a-record-quarter-on-iphone-demand"
 title: "Apple posts a record quarter on iPhone demand"
-date: "2026-01-29T14:05:00+08:00"
+date: "2026-01-29T14:08:00+08:00"
 categories: [business]
 description: "Apple reported revenue of 143.8 billion dollars for the December quarter, up 16 per cent, with iPhone sales up 23 per cent and services at an all-time high of 30 billion dollars."
 ---

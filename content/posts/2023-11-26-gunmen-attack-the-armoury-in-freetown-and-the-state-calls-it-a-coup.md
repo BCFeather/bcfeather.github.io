@@ -1,7 +1,7 @@
 ---
 slug: "gunmen-attack-the-armoury-in-freetown-and-the-state-calls-it-a-coup"
 title: "Gunmen attack the armoury in Freetown and the state calls it a coup"
-date: "2023-11-26T22:00:00+08:00"
+date: "2023-11-26T22:03:00+08:00"
 categories: [news]
 description: "The soldiers who storm the barracks and free the prisoners of the Pademba Road prison are pushed back by the evening, and the government counts the dead and blames the men who had served the former president."
 ---

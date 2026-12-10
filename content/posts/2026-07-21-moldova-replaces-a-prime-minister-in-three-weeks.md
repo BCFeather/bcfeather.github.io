@@ -1,7 +1,7 @@
 ---
 slug: "moldova-replaces-a-prime-minister-in-three-weeks"
 title: "Moldova replaces a prime minister in three weeks"
-date: "2026-07-21T22:00:00+08:00"
+date: "2026-07-21T22:03:00+08:00"
 categories: [news]
 description: "The Moldovan prime minister resigned on 3 July and the parliament elected Vasile Tofan as his successor on 21 July, in a change that the governing party made without an election and in the middle of the country's energy talks."
 ---

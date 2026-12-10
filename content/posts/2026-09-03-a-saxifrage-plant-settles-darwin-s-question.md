@@ -1,7 +1,7 @@
 ---
 slug: "a-saxifrage-plant-settles-darwin-s-question"
 title: "Saxifrage settles Darwin's question about eating insects"
-date: "2026-09-03T14:05:00+08:00"
+date: "2026-09-03T14:08:00+08:00"
 categories: [science]
 description: "Field observations, chemical assays and genome analysis confirm that *Saxifraga candelabrum* digests and absorbs insects, vindicating a hypothesis Darwin could not test in 1875."
 ---

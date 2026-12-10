@@ -1,7 +1,7 @@
 ---
 slug: "methylation-classifier-triages-hpv-positive-women"
 title: "Methylation classifier triages HPV-positive women better than cytology"
-date: "2024-08-13T09:00:00+08:00"
+date: "2024-08-13T09:03:00+08:00"
 categories: [science]
 description: "A DNA methylation classifier triaged HPV-positive women for colposcopy more accurately than cytology, a study in *Nature Medicine* reports."
 ---

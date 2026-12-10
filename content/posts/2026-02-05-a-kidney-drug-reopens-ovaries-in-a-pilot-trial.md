@@ -1,7 +1,7 @@
 ---
 slug: "a-kidney-drug-reopens-ovaries-in-a-pilot-trial"
 title: "Kidney drug reopens ovaries in a pilot trial"
-date: "2026-02-05T14:05:00+08:00"
+date: "2026-02-05T14:08:00+08:00"
 categories: [science]
 description: "A screen of approved drugs identified finerenone as an antifibrotic agent that restored follicle development in mouse models of premature ovarian insufficiency, and a pilot trial in patients showed improved ovarian function."
 ---

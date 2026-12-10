@@ -1,7 +1,7 @@
 ---
 slug: "census-question-goes-to-court"
 title: "Census question goes to court"
-date: "2026-04-10T10:05:00+08:00"
+date: "2026-04-10T10:08:00+08:00"
 categories: [news]
 description: "A statistical agency's proposed census question has been challenged in court on the grounds that it will depress response rates in one group. The case is about how a measurement instrument distributes its own error."
 ---

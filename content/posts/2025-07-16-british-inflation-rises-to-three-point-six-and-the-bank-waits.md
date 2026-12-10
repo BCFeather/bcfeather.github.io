@@ -1,7 +1,7 @@
 ---
 slug: "british-inflation-rises-to-three-point-six-and-the-bank-waits"
 title: "British inflation rises to 3.6 per cent and the Bank waits"
-date: "2025-07-16T09:20:00+08:00"
+date: "2025-07-16T09:23:00+08:00"
 categories: [economy]
 description: "Consumer prices in Britain rose 3.6 per cent in the year to June, with services inflation still near 4.7 per cent, a month before the Bank of England decides on rates."
 ---

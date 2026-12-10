@@ -1,7 +1,7 @@
 ---
 slug: "the-bank-of-japan-doubles-its-yield-band"
 title: "The Bank of Japan doubles its yield band and leaves its policy rate alone"
-date: "2022-12-20T22:00:00+08:00"
+date: "2022-12-20T22:03:00+08:00"
 categories: [economy]
 description: "The Bank of Japan widens its yield band from plus or minus 0.25 per cent to 0.5 per cent while leaving its policy rate alone."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "an-exceptional-point-sharpens-a-tiny-acceleration"
 title: "An exceptional point sharpens a tiny acceleration"
-date: "2022-07-27T14:00:00+08:00"
+date: "2022-07-27T14:03:00+08:00"
 categories: [science]
 description: "A sensor that operates where gain and loss balance converts a small acceleration into a large frequency shift without adding noise."
 ---

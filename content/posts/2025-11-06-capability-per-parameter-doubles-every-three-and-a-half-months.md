@@ -1,7 +1,7 @@
 ---
 slug: "capability-per-parameter-doubles-every-three-and-a-half-months"
 title: "Capability per parameter doubles every three and a half months"
-date: "2025-11-06T09:00:00+08:00"
+date: "2025-11-06T09:03:00+08:00"
 categories: [technology]
 description: "Measuring capability per unit of model size rather than capability alone, an analysis of open models finds the maximum capability density doubling roughly every 3.5 months."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "amazon-posts-a-profit-of-6-7-billion-dollars-as-the-retail-margins-widen"
 title: "Amazon posts a profit of 6.7 billion dollars as the retail margins widen"
-date: "2023-07-31T09:20:00+08:00"
+date: "2023-07-31T09:23:00+08:00"
 categories: [business]
 description: "The quarter to June grew by 11 per cent, and the North American retail returned to a profit as the cost cuts and the advertising paid off."
 ---

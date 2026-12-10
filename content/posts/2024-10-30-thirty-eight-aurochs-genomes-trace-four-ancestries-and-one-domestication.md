@@ -1,7 +1,7 @@
 ---
 slug: "thirty-eight-aurochs-genomes-trace-four-ancestries-and-one-domestication"
 title: "Thirty-eight aurochs genomes trace four ancestries and one domestication"
-date: "2024-10-30T19:00:00+08:00"
+date: "2024-10-30T19:03:00+08:00"
 categories: [science]
 description: "Ancient genomes from 38 aurochs revealed four distinct ancestries across Eurasia and South Asia, showed that European populations retreated to Iberian refugia during the last glaciation, and located domestication in a small Southwest Asian group."
 ---

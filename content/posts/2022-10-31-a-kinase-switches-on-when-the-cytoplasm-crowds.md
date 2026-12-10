@@ -1,7 +1,7 @@
 ---
 slug: "a-kinase-switches-on-when-the-cytoplasm-crowds"
 title: "A kinase switches on when the cytoplasm crowds"
-date: "2022-10-31T11:00:00+08:00"
+date: "2022-10-31T11:03:00+08:00"
 categories: [science]
 description: "WNK1 condenses into droplets within seconds of a cell shrinking, and the disordered tail that drives the phase separation is required for the ion influx that restores cell volume."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-light-sheet-in-a-gel-prints-nanostructures-in-many-materials"
 title: "A light sheet in a gel prints nanostructures in many materials"
-date: "2022-12-16T11:00:00+08:00"
+date: "2022-12-16T11:03:00+08:00"
 categories: [science]
 description: "Femtosecond light sheets pattern a hydrogel into a three-dimensional template, and metals, oxides, diamond, semiconductors and biomaterials assemble into it with features between twenty and two hundred nanometres."
 ---

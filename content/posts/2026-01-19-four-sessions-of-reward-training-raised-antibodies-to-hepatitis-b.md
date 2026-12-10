@@ -1,7 +1,7 @@
 ---
 slug: "four-sessions-of-reward-training-raised-antibodies-to-hepatitis-b"
 title: "Four sessions of reward training raised antibody titres to a hepatitis B vaccine"
-date: "2026-01-19T14:05:00+08:00"
+date: "2026-01-19T14:08:00+08:00"
 categories: [science]
 description: "Participants who learned through brain imaging feedback to hold higher reward-circuit activity mounted a larger antibody response to a hepatitis B vaccine, a trial in *Nature Medicine* reports."
 ---

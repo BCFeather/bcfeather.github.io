@@ -1,7 +1,7 @@
 ---
 slug: "habitat-loss-erases-genetic-diversity-faster-than-species-counts-show"
 title: "Habitat loss erases genetic diversity faster than species counts show"
-date: "2022-09-22T11:00:00+08:00"
+date: "2022-09-22T11:10:00+08:00"
 categories: [science]
 description: "A mutations-area relationship, fitted to the genomes of 10,095 georeferenced individuals from 20 species, predicts that more than ten per cent of genetic diversity may already be lost for many threatened and non-threatened species."
 ---

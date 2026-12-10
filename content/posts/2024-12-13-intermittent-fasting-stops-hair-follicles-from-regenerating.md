@@ -1,7 +1,7 @@
 ---
 slug: "intermittent-fasting-stops-hair-follicles-from-regenerating"
 title: "Intermittent fasting stops hair follicles from regenerating"
-date: "2024-12-13T10:00:00+08:00"
+date: "2024-12-13T10:03:00+08:00"
 categories: [science]
 description: "Fasting regimens killed activated hair follicle stem cells in mice through a signal from the adrenal gland to dermal fat, and a randomized trial found slower hair growth in people."
 ---

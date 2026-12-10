@@ -1,7 +1,7 @@
 ---
 slug: "gut-nociceptors-tell-goblet-cells-to-release-mucus"
 title: "Gut nociceptors tell goblet cells to release mucus"
-date: "2022-10-14T11:00:00+08:00"
+date: "2022-10-14T11:03:00+08:00"
 categories: [science]
 description: "A subset of gut-innervating nociceptors sits against the epithelium and drives mucus secretion through CGRP and its receptor RAMP1, and the circuit is tuned by commensal bacteria."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "denmark-stops-delivering-letters-after-four-hundred-years"
 title: "Denmark stops delivering letters after 400 years"
-date: "2026-01-06T20:00:00+08:00"
+date: "2026-01-06T20:03:00+08:00"
 categories: [news]
 description: "Denmark's national post ended the delivery of letters on 1 January, closing a service that had run since 1624, and left the parcels to the private carriers that have taken most of the volume."
 ---

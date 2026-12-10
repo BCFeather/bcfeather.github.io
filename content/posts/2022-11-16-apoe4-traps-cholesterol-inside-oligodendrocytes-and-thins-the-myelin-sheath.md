@@ -1,7 +1,7 @@
 ---
 slug: "apoe4-traps-cholesterol-inside-oligodendrocytes-and-thins-the-myelin-sheath"
 title: "APOE4 traps cholesterol inside oligodendrocytes and thins the myelin sheath"
-date: "2022-11-16T10:00:00+08:00"
+date: "2022-11-16T10:03:00+08:00"
 categories: [science]
 description: "Single-cell profiling of post-mortem brains, stem-cell models and mice link the Alzheimer risk allele to misplaced cholesterol, reduced myelination and a recoverable memory deficit."
 ---

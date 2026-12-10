@@ -1,7 +1,7 @@
 ---
 slug: "a-ukrainian-diver-claims-to-have-hit-the-kerch-bridge"
 title: "A Ukrainian diver claims to have hit the Kerch bridge"
-date: "2025-06-04T23:00:00+08:00"
+date: "2025-06-04T23:03:00+08:00"
 categories: [news]
 description: "The security service said 1,100 kilograms of explosives were placed on the bridge's supports, traffic closed for hours and the damage was not visible in the imagery released."
 ---

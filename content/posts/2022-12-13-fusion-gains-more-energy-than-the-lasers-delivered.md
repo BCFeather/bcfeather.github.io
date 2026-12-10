@@ -1,7 +1,7 @@
 ---
 slug: "fusion-gains-more-energy-than-the-lasers-delivered"
 title: "A fusion reaction produces more energy than the lasers delivered to it"
-date: "2022-12-13T21:00:00+08:00"
+date: "2022-12-13T21:03:00+08:00"
 categories: [science]
 description: "The National Ignition Facility produces more energy from a fusion reaction than the laser delivered to the target, a result announced a week later."
 ---

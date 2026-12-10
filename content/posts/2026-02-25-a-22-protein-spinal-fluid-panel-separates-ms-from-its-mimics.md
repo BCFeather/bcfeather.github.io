@@ -1,7 +1,7 @@
 ---
 slug: "a-22-protein-spinal-fluid-panel-separates-ms-from-its-mimics"
 title: "A 22-protein spinal fluid panel separates MS from its mimics"
-date: "2026-02-25T18:05:00+08:00"
+date: "2026-02-25T18:08:00+08:00"
 categories: [science]
 description: "Proteomics of about 1,500 proteins per cerebrospinal fluid sample across 5,000 people yields a 22-protein panel that distinguishes multiple sclerosis from related inflammatory diseases, *Cell* reports."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "chinas-factories-report-a-second-month-of-growth"
 title: "China's factories report a second month of growth"
-date: "2023-03-15T09:20:00+08:00"
+date: "2023-03-15T09:30:00+08:00"
 categories: [economy]
 description: "The official manufacturing index rose to 52.6 in February, the highest since 2012, as the reopening reached the workshop floor."
 ---

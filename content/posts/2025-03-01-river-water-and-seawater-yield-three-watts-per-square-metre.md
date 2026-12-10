@@ -1,7 +1,7 @@
 ---
 slug: "river-water-and-seawater-yield-three-watts-per-square-metre"
 title: "River water and seawater yield three watts per square metre"
-date: "2025-03-01T10:05:00+08:00"
+date: "2025-03-01T10:08:00+08:00"
 categories: [science]
 description: "A membrane that passes one ion and blocks the other extracts 3 watts per square metre where a river meets the sea, which is the highest figure reported for the salinity gradient."
 ---

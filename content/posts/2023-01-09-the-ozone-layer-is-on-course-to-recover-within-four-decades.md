@@ -1,7 +1,7 @@
 ---
 slug: "the-ozone-layer-is-on-course-to-recover-within-four-decades"
 title: "The ozone layer is on course to recover within four decades"
-date: "2023-01-09T20:00:00+08:00"
+date: "2023-01-09T20:03:00+08:00"
 categories: [science]
 description: "A UN-backed assessment published on 9 January found the ozone layer healing on the schedule set by the Montreal Protocol, with the Antarctic hole expected to close around 2066."
 ---

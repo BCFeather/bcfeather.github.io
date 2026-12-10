@@ -1,7 +1,7 @@
 ---
 slug: "eurozone-business-activity-shrinks-for-a-sixth-month"
 title: "Eurozone business activity shrinks for a sixth month"
-date: "2022-12-16T09:20:00+08:00"
+date: "2022-12-16T09:30:00+08:00"
 categories: [economy]
 description: "The December survey published on 16 December came in at 48.8, a slight improvement on November."
 ---

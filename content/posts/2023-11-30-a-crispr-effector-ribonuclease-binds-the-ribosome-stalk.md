@@ -1,7 +1,7 @@
 ---
 slug: "a-crispr-effector-ribonuclease-binds-the-ribosome-stalk"
 title: "A CRISPR effector ribonuclease binds the ribosome stalk"
-date: "2023-11-30T09:20:00+08:00"
+date: "2023-11-30T09:23:00+08:00"
 categories: [science]
 description: "Cami1, a type III CRISPR effector, is switched on by cyclic tetra-adenylate and then cuts messenger RNA at the ribosomal A-site after docking on the ribosomal stalk, which halts translation and arrests growth."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "bird-flu-spreads-across-european-farms"
 title: "Bird flu spreads across European farms"
-date: "2022-10-20T09:20:00+08:00"
+date: "2022-10-20T09:23:00+08:00"
 categories: [science]
 description: "A record number of outbreaks were reported in October, and the virus was found in mammals for the first time."
 ---

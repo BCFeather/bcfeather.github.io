@@ -1,7 +1,7 @@
 ---
 slug: "lyles-wins-the-200-metres-for-a-sprint-double"
 title: "Lyles wins the 200 metres for a sprint double"
-date: "2023-08-25T09:20:00+08:00"
+date: "2023-08-25T09:37:00+08:00"
 categories: [sport]
 description: "The American took the 200 in 19.52 seconds five days after the 100, the first double at the world championships since 2015."
 ---

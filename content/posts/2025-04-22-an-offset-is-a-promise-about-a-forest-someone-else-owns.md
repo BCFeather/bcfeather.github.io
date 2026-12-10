@@ -1,7 +1,7 @@
 ---
 slug: "an-offset-is-a-promise-about-a-forest-someone-else-owns"
 title: "Offsets are promises about forests someone else owns"
-date: "2025-04-22T09:20:00+08:00"
+date: "2025-04-22T09:23:00+08:00"
 categories: [essay]
 description: "Carbon credits from avoided deforestation are the cheapest kind of offset and the hardest to verify, and the market has spent three years discovering that."
 ---

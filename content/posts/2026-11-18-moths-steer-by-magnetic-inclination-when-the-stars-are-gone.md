@@ -1,7 +1,7 @@
 ---
 slug: "moths-steer-by-magnetic-inclination-when-the-stars-are-gone"
 title: "Moths steer by magnetic inclination when the stars are gone"
-date: "2026-11-18T14:05:00+08:00"
+date: "2026-11-18T14:08:00+08:00"
 categories: [science]
 description: "Tethered Bogong moths steer by the tilt of the geomagnetic field under a randomized sky, and the compass fails without violet-blue light, the team shows in *Nature*."
 ---

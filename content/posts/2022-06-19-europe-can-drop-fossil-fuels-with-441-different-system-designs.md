@@ -1,7 +1,7 @@
 ---
 slug: "europe-can-drop-fossil-fuels-with-441-different-system-designs"
 title: "Europe can run a carbon-neutral energy system without imports in 441 different ways"
-date: "2022-06-19T09:00:00+08:00"
+date: "2022-06-19T09:03:00+08:00"
 categories: [economy]
 description: "A high-resolution model of the whole European energy system returns 441 feasible designs within 10 per cent of the least-cost solution, all of them self-sufficient in renewable energy and none of them identical."
 ---

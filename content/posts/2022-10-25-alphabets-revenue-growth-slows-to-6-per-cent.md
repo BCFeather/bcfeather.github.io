@@ -1,7 +1,7 @@
 ---
 slug: "alphabets-revenue-growth-slows-to-6-per-cent"
 title: "Alphabet's revenue growth slows to 6 per cent"
-date: "2022-10-25T09:20:00+08:00"
+date: "2022-10-25T09:23:00+08:00"
 categories: [business]
 description: "The company reported its weakest growth since 2013 on 25 October, and advertising held up better than feared."
 ---

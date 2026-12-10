@@ -1,7 +1,7 @@
 ---
 slug: "a-dna-patch-with-antifreeze-peptides-keeps-cells-through-freezing"
 title: "A DNA patch with antifreeze peptides keeps cells through freezing"
-date: "2022-10-28T12:00:00+08:00"
+date: "2022-10-28T12:03:00+08:00"
 categories: [science]
 description: "A flat DNA origami patch decorated with threonine peptides raises post-thaw viability to 56 per cent after a month of storage, above the 38 per cent given by dimethyl sulfoxide, and it works across cooling rates."
 ---

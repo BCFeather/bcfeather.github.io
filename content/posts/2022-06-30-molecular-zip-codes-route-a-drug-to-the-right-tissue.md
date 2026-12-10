@@ -1,7 +1,7 @@
 ---
 slug: "molecular-zip-codes-route-a-drug-to-the-right-tissue"
 title: "Molecular ZIP codes route a drug to the right tissue"
-date: "2022-06-30T11:04:00+08:00"
+date: "2022-06-30T11:07:00+08:00"
 categories: [science]
 description: "A review argues that the adhesion molecules that direct a cell to a tissue can be used to direct a drug there, and that the address system is the missing part of delivery."
 ---

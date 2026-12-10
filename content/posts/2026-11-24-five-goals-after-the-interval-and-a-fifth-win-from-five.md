@@ -1,7 +1,7 @@
 ---
 slug: "five-goals-after-the-interval-and-a-fifth-win-from-five"
 title: "Five goals after the interval, and a fifth win from five"
-date: "2026-11-24T23:05:00+08:00"
+date: "2026-11-24T23:08:00+08:00"
 categories: [sport]
 description: "Real Madrid trailed PSV Eindhoven at the interval and then scored five times in 37 minutes, one of them from a substitute, to keep a perfect record in the league phase."
 ---

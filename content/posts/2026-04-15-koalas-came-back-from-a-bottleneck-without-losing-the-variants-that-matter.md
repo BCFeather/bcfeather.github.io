@@ -1,7 +1,7 @@
 ---
 slug: "koalas-came-back-from-a-bottleneck-without-losing-the-variants-that-matter"
 title: "Koalas came back from a bottleneck without losing the variants that matter"
-date: "2026-04-15T19:05:00+08:00"
+date: "2026-04-15T19:08:00+08:00"
 categories: [science]
 description: "Whole genomes from 418 wild koalas show Victorian animals recovering from a crash to half a million, with rare variants reappearing rather than being purged, the study in *Nature Genetics* reports."
 ---

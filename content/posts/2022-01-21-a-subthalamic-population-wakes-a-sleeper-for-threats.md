@@ -1,7 +1,7 @@
 ---
 slug: "a-subthalamic-population-wakes-a-sleeper-for-threats"
 title: "A subthalamic population wakes a sleeper for threats"
-date: "2022-01-21T13:08:00+08:00"
+date: "2022-01-21T13:11:00+08:00"
 categories: [science]
 description: "Neurons in the medial subthalamic nucleus that express corticotropin-releasing hormone produce immediate arousal from REM sleep when a predator signal arrives, and the same cells regulate how much REM sleep an animal takes under sustained threat."
 ---

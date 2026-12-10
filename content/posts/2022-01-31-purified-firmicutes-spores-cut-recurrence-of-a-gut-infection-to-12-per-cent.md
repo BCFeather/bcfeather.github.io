@@ -1,7 +1,7 @@
 ---
 slug: "purified-firmicutes-spores-cut-recurrence-of-a-gut-infection-to-12-per-cent"
 title: "Purified Firmicutes spores cut recurrence of a gut infection to 12 per cent"
-date: "2022-01-31T15:00:00+08:00"
+date: "2022-01-31T15:03:00+08:00"
 categories: [science]
 description: "Three days of an oral spore therapy cut eight-week recurrence of a gut infection from 40 per cent to 12 per cent in a phase 3 trial."
 ---

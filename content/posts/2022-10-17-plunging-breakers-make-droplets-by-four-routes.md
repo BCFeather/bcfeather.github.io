@@ -1,7 +1,7 @@
 ---
 slug: "plunging-breakers-make-droplets-by-four-routes"
 title: "Plunging breakers make droplets by four routes"
-date: "2022-10-17T14:05:00+08:00"
+date: "2022-10-17T14:08:00+08:00"
 categories: [science]
 description: "Holographic measurements above a breaking wave separate four mechanisms of droplet production and show that each puts droplets at a different height with a different size."
 ---

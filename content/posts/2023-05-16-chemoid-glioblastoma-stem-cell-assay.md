@@ -1,7 +1,7 @@
 ---
 slug: "chemoid-glioblastoma-stem-cell-assay"
 title: "Stem-cell-guided chemotherapy extends survival in recurrent glioblastoma"
-date: "2023-05-16T11:05:00+08:00"
+date: "2023-05-16T11:08:00+08:00"
 categories: [science]
 description: "A randomized trial of a cancer stem cell assay that selects chemotherapy found median survival of 12.5 months versus 9.0 months with physician choice and a hazard ratio of 0.44 for death, the investigators report in *Cell Reports Medicine*."
 ---

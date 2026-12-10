@@ -1,7 +1,7 @@
 ---
 slug: "single-origin-cocoa-premiums-and-working-capital"
 title: "Single-origin cocoa premiums push working capital onto cooperatives"
-date: "2026-04-27T16:05:00+08:00"
+date: "2026-04-27T16:08:00+08:00"
 categories: [business]
 description: "European chocolate makers have shifted a fifth of their cocoa buying from bulk blends to single-origin contracts with farm-level traceability. The premium is real; so is the working capital that the shift pushes onto cooperatives."
 ---

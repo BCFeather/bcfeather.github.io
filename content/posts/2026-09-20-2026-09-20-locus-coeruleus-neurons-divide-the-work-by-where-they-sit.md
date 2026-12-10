@@ -1,7 +1,7 @@
 ---
 slug: "2026-09-20-locus-coeruleus-neurons-divide-the-work-by-where-they-sit"
 title: "Locus coeruleus neurons divide the work by where they sit"
-date: "2026-09-20T14:05:00+08:00"
+date: "2026-09-20T14:08:00+08:00"
 categories: [science]
 description: "Mouse noradrenaline neurons in the locus coeruleus project to distinct brain regions and carry different signals depending on their position, with dorsal cells reporting choice switches and reward error, *Nature* reports."
 ---

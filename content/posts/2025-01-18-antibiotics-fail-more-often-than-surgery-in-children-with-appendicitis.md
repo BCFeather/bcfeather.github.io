@@ -1,7 +1,7 @@
 ---
 slug: "antibiotics-fail-more-often-than-surgery-in-children-with-appendicitis"
 title: "Antibiotics fail more often than surgery in children with appendicitis"
-date: "2025-01-18T09:20:00+08:00"
+date: "2025-01-18T09:23:00+08:00"
 categories: [science]
 description: "In a randomized trial of 846 children with uncomplicated appendicitis, antibiotics failed in 34 per cent against 7 per cent after appendicectomy, a gap well beyond the margin the trial set for non-inferiority."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-bile-acid-binds-tulp3-to-switch-on-the-fasting-pathway"
 title: "A bile acid binds TULP3 to switch on the fasting pathway"
-date: "2024-12-18T11:00:00+08:00"
+date: "2024-12-18T11:03:00+08:00"
 categories: [science]
 description: "Lithocholic acid accumulated during calorie restriction was found to bind TULP3, which activates sirtuins and then AMPK, and a deacetylation mimic in muscle rejuvenated aged mice."
 ---

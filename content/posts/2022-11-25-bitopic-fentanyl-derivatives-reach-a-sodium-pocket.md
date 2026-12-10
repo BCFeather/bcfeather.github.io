@@ -1,7 +1,7 @@
 ---
 slug: "bitopic-fentanyl-derivatives-reach-a-sodium-pocket"
 title: "Bitopic fentanyl derivatives reach a sodium pocket"
-date: "2022-11-25T11:00:00+08:00"
+date: "2022-11-25T11:03:00+08:00"
 categories: [science]
 description: "Fentanyl analogues carrying a charged guanidino group on a linker engage the conserved sodium site of the mu-opioid receptor, keep nanomolar potency at Gi and recruit far less arrestin, with weaker adverse effects in mice."
 ---

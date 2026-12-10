@@ -1,7 +1,7 @@
 ---
 slug: "under-ice-robots-measure-the-thinnest-ice"
 title: "Under-ice robots measure the thinnest ice"
-date: "2026-02-02T10:05:00+08:00"
+date: "2026-02-02T10:08:00+08:00"
 categories: [science]
 description: "Three autonomous gliders spent the winter under the ice of a Arctic bay, mapping thickness at 20-metre resolution. The survey found the thinnest ice in places no satellite looks, and the mismatch matters for every model."
 ---

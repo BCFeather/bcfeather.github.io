@@ -1,7 +1,7 @@
 ---
 slug: "rising-carbon-dioxide-nearly-halves-the-carbon-a-warmed-peatland-loses"
 title: "Rising carbon dioxide nearly halves the carbon a warmed peatland loses"
-date: "2026-10-30T11:00:00+08:00"
+date: "2026-10-30T11:03:00+08:00"
 categories: [science]
 description: "Across five warming levels and two carbon dioxide treatments, a northern peatland lost carbon at 62.6 grams per square metre per year per degree, and an extra 500 parts per million of carbon dioxide cut that rate to 17.3 by favouring shrubs and trees over *Sphagnum*."
 ---

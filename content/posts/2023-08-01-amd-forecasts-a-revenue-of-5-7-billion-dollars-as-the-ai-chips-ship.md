@@ -1,7 +1,7 @@
 ---
 slug: "amd-forecasts-a-revenue-of-5-7-billion-dollars-as-the-ai-chips-ship"
 title: "AMD forecasts a revenue of 5.7 billion dollars as the AI chips ship"
-date: "2023-08-01T09:20:00+08:00"
+date: "2023-08-01T09:23:00+08:00"
 categories: [business]
 description: "The quarter to June fell by 18 per cent on the weak personal computer and the data centre demand, while the guidance for the autumn beat the estimate."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "astrocytes-in-the-hippocampus-learn-where-the-reward-will-be"
 title: "Astrocytes in the hippocampus learn where the reward will be"
-date: "2022-08-31T06:00:00+08:00"
+date: "2022-08-31T06:03:00+08:00"
 categories: [science]
 description: "Chronic two-photon imaging of CA1 astrocytes in awake mice shows a calcium ramp that builds towards a familiar reward location, disappears in a new environment, and returns with training."
 ---

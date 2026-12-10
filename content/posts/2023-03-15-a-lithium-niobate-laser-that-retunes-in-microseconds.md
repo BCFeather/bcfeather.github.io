@@ -1,7 +1,7 @@
 ---
 slug: "a-lithium-niobate-laser-that-retunes-in-microseconds"
 title: "Lithium niobate laser retunes in microseconds"
-date: "2023-03-15T09:20:00+08:00"
+date: "2023-03-15T09:23:00+08:00"
 categories: [science]
 description: "Silicon nitride circuits bonded to thin-film lithium niobate produce a laser that retunes in microseconds, fast enough for frequency-modulated optical ranging."
 ---

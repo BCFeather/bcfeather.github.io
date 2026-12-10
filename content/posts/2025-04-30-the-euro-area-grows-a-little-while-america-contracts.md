@@ -1,7 +1,7 @@
 ---
 slug: "the-euro-area-grows-a-little-while-america-contracts"
 title: "Euro area grows a little while America contracts"
-date: "2025-04-30T14:05:00+08:00"
+date: "2025-04-30T14:08:00+08:00"
 categories: [economy]
 description: "Euro-area output rose 0.4 per cent in the first quarter and 1.2 per cent from a year earlier, a modest number that looked strong beside the American contraction published the same day."
 ---

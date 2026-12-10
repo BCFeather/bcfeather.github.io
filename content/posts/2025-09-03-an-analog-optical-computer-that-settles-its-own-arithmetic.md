@@ -1,7 +1,7 @@
 ---
 slug: "an-analog-optical-computer-that-settles-its-own-arithmetic"
 title: "Analogue light computer settles AI work in fixed point"
-date: "2025-09-03T10:00:00+08:00"
+date: "2025-09-03T10:10:00+08:00"
 categories: [technology]
 description: "A hybrid optical and analogue electronic machine runs inference and combinatorial optimization without shuttling data through digital converters on every step."
 ---

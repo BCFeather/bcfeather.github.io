@@ -1,7 +1,7 @@
 ---
 slug: "the-ecb-raises-rates-for-the-first-time-in-eleven-years"
 title: "ECB raises rates for the first time in 11 years"
-date: "2022-07-21T09:20:00+08:00"
+date: "2022-07-21T09:23:00+08:00"
 categories: [economy]
 description: "The bank moved by 50 basis points on 21 July to lift its deposit rate to zero."
 ---

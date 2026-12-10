@@ -1,7 +1,7 @@
 ---
 slug: "stomach-infection-linked-to-gastric-cancer-fell-in-adults-but-stayed-high-in-children"
 title: "Stomach infection linked to gastric cancer fell in adults but stayed high in children"
-date: "2024-01-02T08:05:00+08:00"
+date: "2024-01-02T08:08:00+08:00"
 categories: [science]
 description: "A global meta-analysis of 1,748 studies finds that Helicobacter pylori prevalence fell among adults over three decades but remained high in children, the team reports in *Gastroenterology*."
 ---

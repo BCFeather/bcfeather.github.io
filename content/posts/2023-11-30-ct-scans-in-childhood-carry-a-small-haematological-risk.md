@@ -1,7 +1,7 @@
 ---
 slug: "ct-scans-in-childhood-carry-a-small-haematological-risk"
 title: "CT scans in childhood carry a small haematological risk"
-date: "2023-11-30T13:00:00+08:00"
+date: "2023-11-30T13:03:00+08:00"
 categories: [science]
 description: "A cohort of 948,174 people scanned before the age of 22 in nine European countries finds a dose-dependent excess of haematological malignancies, with an excess relative risk of 1.96 per 100 milligray of red bone marrow dose."
 ---

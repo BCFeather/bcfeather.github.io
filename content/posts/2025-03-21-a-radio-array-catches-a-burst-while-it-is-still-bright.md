@@ -1,7 +1,7 @@
 ---
 slug: "a-radio-array-catches-a-burst-while-it-is-still-bright"
 title: "A radio array catches a fast radio burst while it is still bright"
-date: "2025-03-21T19:57:00+08:00"
+date: "2025-03-21T19:00:00+08:00"
 categories: [science]
 description: "A telescope in South Africa localized a burst within minutes of its arrival, which let optical observers point at the source the same night."
 ---

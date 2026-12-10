@@ -1,7 +1,7 @@
 ---
 slug: "embryonic-pyramidal-neurons-form-a-transient-circuit-before-the-cortex-matures"
 title: "Embryonic pyramidal neurons form a transient circuit before the cortex matures"
-date: "2023-04-17T09:00:00+08:00"
+date: "2023-04-17T09:03:00+08:00"
 categories: [science]
 description: "A single pyramidal neuron type in the embryonic mouse cortex builds a multilayered circuit at mid-gestation, and by late gestation three types replace the single motif, in a pattern that maps onto the three adult layer five subtypes."
 ---

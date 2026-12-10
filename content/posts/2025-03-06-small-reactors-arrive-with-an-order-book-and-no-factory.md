@@ -1,7 +1,7 @@
 ---
 slug: "small-reactors-arrive-with-an-order-book-and-no-factory"
 title: "Small reactors arrive with an order book but no factory"
-date: "2025-03-06T09:20:00+08:00"
+date: "2025-03-06T09:23:00+08:00"
 categories: [business]
 description: "Utilities and data centre operators have signed agreements for hundreds of small modular reactors, and nobody has yet built one at a price anyone can verify."
 ---

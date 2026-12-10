@@ -1,7 +1,7 @@
 ---
 slug: "arsenal-beats-manchester-city-on-penalties-in-the-community-shield"
 title: "Arsenal beats Manchester City on penalties in the Community Shield"
-date: "2023-08-06T09:20:00+08:00"
+date: "2023-08-06T09:23:00+08:00"
 categories: [sport]
 description: "The teams drew 1-1 at Wembley, with the equalizer in the 101st minute, and the London side won the shootout 4-1."
 ---

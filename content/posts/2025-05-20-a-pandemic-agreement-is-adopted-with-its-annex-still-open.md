@@ -1,7 +1,7 @@
 ---
 slug: "a-pandemic-agreement-is-adopted-with-its-annex-still-open"
 title: "A pandemic agreement is adopted with its annex still open"
-date: "2025-05-20T23:40:00+08:00"
+date: "2025-05-20T23:43:00+08:00"
 categories: [science]
 description: "The World Health Assembly adopted the pandemic accord on 20 May, covering surveillance, manufacturing and a 20 per cent reserve, while the benefit-sharing annex was left for a later vote."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "american-factories-grow-at-57-6"
 title: "American factories grow at 57.6"
-date: "2022-02-01T09:20:00+08:00"
+date: "2022-02-01T09:23:00+08:00"
 categories: [economy]
 description: "The survey on 1 February showed demand holding as orders outran output."
 ---

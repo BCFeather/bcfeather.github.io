@@ -1,7 +1,7 @@
 ---
 slug: "amazons-revenue-misses-and-its-shares-fall"
 title: "Amazon's revenue misses and its shares fall"
-date: "2022-10-27T09:20:00+08:00"
+date: "2022-10-27T09:23:00+08:00"
 categories: [business]
 description: "The company reported 15 per cent growth on 27 October, below its own guidance, and warned about the holiday quarter."
 ---

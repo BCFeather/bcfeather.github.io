@@ -1,7 +1,7 @@
 ---
 slug: "blocking-ido1-restores-memory-in-alzheimers-mice"
 title: "Blocking IDO1 restores memory in mouse models of Alzheimer's disease"
-date: "2024-08-23T09:20:00+08:00"
+date: "2024-08-23T09:23:00+08:00"
 categories: [science]
 description: "Inhibiting the enzyme IDO1 reversed cognitive deficits in mouse models of Alzheimer's disease, according to work in *Science*."
 ---

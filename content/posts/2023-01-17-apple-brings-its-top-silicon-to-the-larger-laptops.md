@@ -1,7 +1,7 @@
 ---
 slug: "apple-brings-its-top-silicon-to-the-larger-laptops"
 title: "Apple brings its top silicon to the larger laptops"
-date: "2023-01-17T09:20:00+08:00"
+date: "2023-01-17T09:23:00+08:00"
 categories: [technology]
 description: "New 14-inch and 16-inch MacBook Pro models run the M2 Pro and M2 Max, with the company claiming battery life of up to 22 hours on the smaller machine."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "dry-air-sets-the-yield-ceiling-for-arabica-coffee"
 title: "Dry air sets the yield ceiling for Arabica coffee"
-date: "2022-10-13T11:00:00+08:00"
+date: "2022-10-13T11:03:00+08:00"
 categories: [science]
 description: "Vapour pressure deficit during fruit development predicts Arabica coffee yield better than temperature or rainfall, with yields falling sharply above 0.82 kilopascals and most producing countries exposed beyond two degrees of warming."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "the-fed-slows-to-half-a-point"
 title: "The Fed slows to half a point after four hundred and twenty-five in a year"
-date: "2022-12-14T22:00:00+08:00"
+date: "2022-12-14T22:03:00+08:00"
 categories: [economy]
 description: "The Federal Reserve raises rates by half a point, taking the policy rate to 4.25-4.5 per cent, and signals more to come."
 ---

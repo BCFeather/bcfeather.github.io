@@ -1,7 +1,7 @@
 ---
 slug: "the-best-chemistry-model-beats-the-best-chemist-and-fumbles-the-basics"
 title: "The best chemistry model beats the best chemist and fumbles the basics"
-date: "2025-05-20T10:05:00+08:00"
+date: "2025-05-20T10:08:00+08:00"
 categories: [science]
 description: "ChemBench puts more than 2,700 question-answer pairs to leading models and to practising chemists, finding that the best models score higher on average while remaining overconfident and inconsistent on elementary tasks."
 ---

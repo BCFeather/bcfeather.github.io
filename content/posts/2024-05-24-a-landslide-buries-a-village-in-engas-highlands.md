@@ -1,7 +1,7 @@
 ---
 slug: "a-landslide-buries-a-village-in-engas-highlands"
 title: "A landslide buries a village in Enga's highlands"
-date: "2024-05-24T20:00:00+08:00"
+date: "2024-05-24T20:03:00+08:00"
 categories: [news]
 description: "A landslide buried the village of Yambali in Enga Province in Papua New Guinea on 24 May, and the government put the estimated death toll at 670 as the rescue reached the site on the second day."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "hezbollah-opens-a-second-front-on-the-lebanese-border"
 title: "Hezbollah opens a second front on the Lebanese border"
-date: "2023-10-08T22:00:00+08:00"
+date: "2023-10-08T22:03:00+08:00"
 categories: [news]
 description: "Shelling across the blue line on 8 October kills and displaces on both sides, and the exchange settles into a daily exchange of fire that empties the towns of the Galilee and the south of Lebanon."
 ---

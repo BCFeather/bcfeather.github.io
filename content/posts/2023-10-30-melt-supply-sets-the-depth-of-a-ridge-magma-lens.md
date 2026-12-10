@@ -1,7 +1,7 @@
 ---
 slug: "melt-supply-sets-the-depth-of-a-ridge-magma-lens"
 title: "Melt supply sets the depth of a ridge magma lens"
-date: "2023-10-30T09:05:00+08:00"
+date: "2023-10-30T09:08:00+08:00"
 categories: [science]
 description: "A numerical model that separates transient magma supply from spreading rate and includes hydrothermal convection reproduces the shallow axial melt lenses seen at slow-spreading ridges, where the standard thermal framework predicts deep ones."
 ---

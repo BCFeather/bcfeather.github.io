@@ -1,7 +1,7 @@
 ---
 slug: "tirzepatide-helps-a-heart-that-is-stiff-and-a-body-that-is-heavy"
 title: "Tirzepatide helps a heart that is stiff and a body that is heavy"
-date: "2025-01-30T09:20:00+08:00"
+date: "2025-01-30T09:30:00+08:00"
 categories: [science]
 description: "In the SUMMIT trial reported in *The New England Journal of Medicine*, tirzepatide improved symptoms and exercise capacity in patients with heart failure and preserved ejection fraction who were also obese, a population that has had no drug licensed for it."
 ---

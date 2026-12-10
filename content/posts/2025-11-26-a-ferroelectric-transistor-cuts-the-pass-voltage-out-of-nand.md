@@ -1,7 +1,7 @@
 ---
 slug: "a-ferroelectric-transistor-cuts-the-pass-voltage-out-of-nand"
 title: "A ferroelectric transistor cuts the pass voltage out of NAND"
-date: "2025-11-26T17:00:00+08:00"
+date: "2025-11-26T17:03:00+08:00"
 categories: [science]
 description: "A gate stack of zirconium-doped hafnia on an oxide semiconductor channel produced ferroelectric transistors that store five bits per cell with almost no pass voltage, saving up to 96 per cent of the power of a string operation."
 ---

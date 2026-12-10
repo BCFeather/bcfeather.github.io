@@ -1,7 +1,7 @@
 ---
 slug: "a-methyl-mark-on-mitochondrial-rna-powers-metastasis"
 title: "A methyl mark on mitochondrial RNA powers metastasis"
-date: "2022-06-29T13:05:00+08:00"
+date: "2022-06-29T13:08:00+08:00"
 categories: [science]
 description: "Two modifications installed by NSUN3 raise the translation of mitochondrially encoded subunits and give a cancer cell the metabolic flexibility to colonize a distant organ."
 ---

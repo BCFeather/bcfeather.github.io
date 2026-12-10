@@ -1,7 +1,7 @@
 ---
 slug: "a-single-cell-can-be-read-and-then-watched-to-see-what-it-becomes"
 title: "A single cell's transcriptome can be read without killing it, and the cell then followed to see its fate"
-date: "2022-08-10T10:00:00+08:00"
+date: "2022-08-10T10:03:00+08:00"
 categories: [science]
 description: "Live-seq extracts RNA through fluidic force microscopy while keeping the cell alive, linking a macrophage's baseline transcriptome to its response to lipopolysaccharide and ranking genes by their effect."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "american-retail-sales-fall-1-9-per-cent-in-december"
 title: "American retail sales fall 1.9 per cent in December"
-date: "2022-01-14T09:20:00+08:00"
+date: "2022-01-14T09:23:00+08:00"
 categories: [economy]
 description: "The report on 14 January showed the weakest month in ten as stimulus faded."
 ---

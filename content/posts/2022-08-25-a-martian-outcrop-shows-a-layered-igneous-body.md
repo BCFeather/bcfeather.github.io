@@ -1,7 +1,7 @@
 ---
 slug: "a-martian-outcrop-shows-a-layered-igneous-body"
 title: "A Martian outcrop shows a layered igneous body"
-date: "2022-08-25T10:00:00+08:00"
+date: "2022-08-25T10:03:00+08:00"
 categories: [science]
 description: "The floor of Jezero crater exposes olivine-rich layers that formed by settling in a magma body, which sets a date and a setting for the rocks the rover is sampling."
 ---

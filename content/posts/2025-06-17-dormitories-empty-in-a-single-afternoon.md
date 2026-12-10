@@ -1,7 +1,7 @@
 ---
 slug: "dormitories-empty-in-a-single-afternoon"
 title: "Dormitories empty in a single afternoon"
-date: "2025-06-17T09:20:00+08:00"
+date: "2025-06-17T09:23:00+08:00"
 categories: [society]
 description: "Graduation week ends with a corridor full of abandoned furniture, and the second-hand market that forms on the pavement is the most efficient part of the university."
 ---

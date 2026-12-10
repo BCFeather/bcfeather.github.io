@@ -1,7 +1,7 @@
 ---
 slug: "imran-khan-is-arrested-and-pakistan-starts-burning"
 title: "Imran Khan is arrested and Pakistan starts burning"
-date: "2023-05-10T23:00:00+08:00"
+date: "2023-05-10T23:03:00+08:00"
 categories: [news]
 description: "Paramilitary police took Imran Khan into custody on 9 May at the Islamabad high court, and within hours crowds had attacked military buildings and the homes of officers. The army that had stayed out of politics for four years was suddenly back in the middle of it."
 ---

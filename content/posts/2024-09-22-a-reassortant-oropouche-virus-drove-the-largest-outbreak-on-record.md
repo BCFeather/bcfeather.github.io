@@ -1,7 +1,7 @@
 ---
 slug: "a-reassortant-oropouche-virus-drove-the-largest-outbreak-on-record"
 title: "A reassortant Oropouche virus drove the largest outbreak on record"
-date: "2024-09-22T16:05:00+08:00"
+date: "2024-09-22T16:08:00+08:00"
 categories: [science]
 description: "382 genomes from the Brazilian Amazon traced a midge-borne outbreak to a virus carrying surface genes from the eastern Amazon and replication genes from the Andes."
 ---

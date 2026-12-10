@@ -1,7 +1,7 @@
 ---
 slug: "american-inflation-holds-at-4-9-per-cent-as-the-rents-stay-firm"
 title: "American inflation holds at 4.9 per cent as the rents stay firm"
-date: "2023-05-10T09:20:00+08:00"
+date: "2023-05-10T09:23:00+08:00"
 categories: [economy]
 description: "The April consumer prices rose by 4.9 per cent over the year, the tenth month of decline, while the core measure eased to 5.5 per cent."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "fifty-two-people-taken-from-a-village-at-night"
 title: "Fifty-two people taken from a village at night"
-date: "2026-08-02T22:00:00+08:00"
+date: "2026-08-02T22:10:00+08:00"
 categories: [news]
 description: "Armed men raided the village of Kasuwar Daji in the Nigerian north on 2 August, killed two members of the security forces and abducted at least 52 people, in the pattern of rural kidnapping that has become the country's largest security problem."
 ---

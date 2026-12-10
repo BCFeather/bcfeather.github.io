@@ -1,7 +1,7 @@
 ---
 slug: "ebola-builds-its-viral-factory-by-packing-nucleocapsids-into-bundles"
 title: "Ebola builds its viral factory by packing nucleocapsids into bundles"
-date: "2024-12-31T14:00:00+08:00"
+date: "2024-12-31T14:03:00+08:00"
 categories: [science]
 description: "Cryo-correlative tomography of Ebola infected cells showed nucleocapsids moving from loose helices in early viral factories to compact parallel bundles as the factory solidifies and disperses."
 ---

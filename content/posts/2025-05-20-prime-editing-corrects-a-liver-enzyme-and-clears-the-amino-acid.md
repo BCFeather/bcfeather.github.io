@@ -1,7 +1,7 @@
 ---
 slug: "prime-editing-corrects-a-liver-enzyme-and-clears-the-amino-acid"
 title: "Prime editing corrects a liver enzyme and clears the amino acid"
-date: "2025-05-20T14:05:00+08:00"
+date: "2025-05-20T14:08:00+08:00"
 categories: [science]
 description: "A transient prime editor delivered as mRNA corrected a phenylketonuria mutation in mice at rates up to 20.7 per cent and pushed blood phenylalanine below the treatment threshold."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "ancient-dna-gives-mexico-a-deep-demographic-history"
 title: "Ancient DNA gives Mexico a deep demographic history"
-date: "2023-05-12T09:25:00+08:00"
+date: "2023-05-12T09:28:00+08:00"
 categories: [science]
 description: "Genomes from ancient Mexicans show a long record of isolation, admixture and migration rather than a single founding population."
 ---

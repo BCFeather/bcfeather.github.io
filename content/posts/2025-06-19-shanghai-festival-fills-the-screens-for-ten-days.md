@@ -1,7 +1,7 @@
 ---
 slug: "shanghai-festival-fills-the-screens-for-ten-days"
 title: "Shanghai festival fills the screens for ten days"
-date: "2025-06-19T09:20:00+08:00"
+date: "2025-06-19T09:23:00+08:00"
 categories: [culture]
 description: "The Shanghai festival screened hundreds of films in ten days and gave its top prize to a Kyrgyz film about carpet weavers, which is the kind of choice a festival exists to make."
 ---

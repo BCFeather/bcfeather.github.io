@@ -1,7 +1,7 @@
 ---
 slug: "europe-starts-buying-minerals-the-way-it-buys-oil"
 title: "Europe starts buying minerals the way it buys oil"
-date: "2026-09-04T08:02:00+08:00"
+date: "2026-09-04T08:05:00+08:00"
 categories: [economy]
 description: "The European Union has agreed to hold strategic stocks of rare earths, gallium and germanium, with a joint purchasing mechanism modelled on the way the bloc buys gas. The scheme is small compared with the volumes involved, but it changes the bargaining position of buyers who have spent years negotiating one factory at a time."
 ---

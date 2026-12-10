@@ -1,7 +1,7 @@
 ---
 slug: "ammonia-synthesis-without-the-iron-catalyst"
 title: "Ammonia synthesis without the iron catalyst"
-date: "2023-11-10T10:00:00+08:00"
+date: "2023-11-10T10:03:00+08:00"
 categories: [science]
 description: "Ammonia can be made from nitrogen and water at room temperature if a lithium intermediate carries the nitrogen, and the electrode chemistry that does it is the part that decides whether it works."
 ---

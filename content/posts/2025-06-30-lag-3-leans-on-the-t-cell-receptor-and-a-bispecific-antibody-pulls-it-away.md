@@ -1,7 +1,7 @@
 ---
 slug: "lag-3-leans-on-the-t-cell-receptor-and-a-bispecific-antibody-pulls-it-away"
 title: "LAG-3 leans on the T cell receptor, and a bispecific antibody pulls it away"
-date: "2025-06-30T16:05:00+08:00"
+date: "2025-06-30T16:08:00+08:00"
 categories: [science]
 description: "The inhibitory receptor LAG-3 sits close to the T cell receptor and uses a short FSAL motif in its tail to blunt the signal, and an antibody that separates the two restored responses in mice."
 ---

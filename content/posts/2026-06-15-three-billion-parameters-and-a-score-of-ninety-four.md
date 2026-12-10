@@ -1,7 +1,7 @@
 ---
 slug: "three-billion-parameters-and-a-score-of-ninety-four"
 title: "Three billion parameters and a score of ninety-four"
-date: "2026-06-15T22:00:00+08:00"
+date: "2026-06-15T22:03:00+08:00"
 categories: [science]
 description: "VibeThinker-3B scores 94.3 on AIME26 and 97.1 with test-time scaling, and its authors argue that verifiable reasoning compresses into few parameters."
 ---

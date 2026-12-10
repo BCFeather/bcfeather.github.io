@@ -1,7 +1,7 @@
 ---
 slug: "the-spring-recruitment-season-and-the-gap-it-measures"
 title: "The spring recruitment season and the gap it measures"
-date: "2025-04-08T21:00:00+08:00"
+date: "2025-04-08T21:03:00+08:00"
 categories: [society]
 description: "The spring hiring season runs through March and April, and it is the moment when the number of graduates meets the number of jobs. The gap between the two is the number that the policy is trying to move."
 ---

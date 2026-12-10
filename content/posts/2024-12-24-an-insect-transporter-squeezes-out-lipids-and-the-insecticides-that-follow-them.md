@@ -1,7 +1,7 @@
 ---
 slug: "an-insect-transporter-squeezes-out-lipids-and-the-insecticides-that-follow-them"
 title: "An insect transporter squeezes out lipids and the insecticides that follow them"
-date: "2024-12-24T10:00:00+08:00"
+date: "2024-12-24T10:03:00+08:00"
 categories: [science]
 description: "Structures of the beetle ABCH transporter with a ceramide, a labelled ceramide, a carbamate insecticide and an inhibitor revealed a long arched tunnel with arginine gates and a vent-like exit."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "twice-yearly-lenacapavir-prevented-every-hiv-infection-in-a-trial-of-young-women"
 title: "Twice-yearly lenacapavir prevented every HIV infection in a trial of young women"
-date: "2024-10-11T09:00:00+08:00"
+date: "2024-10-11T09:03:00+08:00"
 categories: [society]
 description: "Among 2,134 adolescent girls and young women in South Africa and Uganda, two injections a year produced no HIV infections, against 1.69 per 100 person-years on daily oral PrEP."
 ---

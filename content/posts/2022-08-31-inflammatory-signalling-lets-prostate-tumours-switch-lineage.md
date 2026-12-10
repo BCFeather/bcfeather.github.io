@@ -1,7 +1,7 @@
 ---
 slug: "inflammatory-signalling-lets-prostate-tumours-switch-lineage"
 title: "Inflammatory signalling lets prostate tumours switch lineage"
-date: "2022-08-31T19:00:00+08:00"
+date: "2022-08-31T19:03:00+08:00"
 categories: [science]
 description: "Mixed luminal-basal cells in prostate tumours depend on JAK and FGFR signalling to change state, and blocking those pathways raises luminal gene expression in organoids from patients with castration-resistant disease."
 ---

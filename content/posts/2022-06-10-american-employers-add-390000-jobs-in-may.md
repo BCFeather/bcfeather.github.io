@@ -1,7 +1,7 @@
 ---
 slug: "american-employers-add-390000-jobs-in-may"
 title: "American employers add 390,000 jobs in May"
-date: "2022-06-10T09:20:00+08:00"
+date: "2022-06-10T09:23:00+08:00"
 categories: [economy]
 description: "The report published on 3 June showed hiring holding up and unemployment at 3.6 per cent."
 ---

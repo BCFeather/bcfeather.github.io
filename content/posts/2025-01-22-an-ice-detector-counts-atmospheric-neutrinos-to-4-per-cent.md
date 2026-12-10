@@ -1,7 +1,7 @@
 ---
 slug: "an-ice-detector-counts-atmospheric-neutrinos-to-4-per-cent"
 title: "An ice detector counts atmospheric neutrinos to 4 per cent"
-date: "2025-01-22T11:05:00+08:00"
+date: "2025-01-22T11:08:00+08:00"
 categories: [science]
 description: "A kilometre of instrumented ice records the faint flashes made by atmospheric neutrinos, and the rate of those flashes is a test of how the atmosphere above it behaves."
 ---

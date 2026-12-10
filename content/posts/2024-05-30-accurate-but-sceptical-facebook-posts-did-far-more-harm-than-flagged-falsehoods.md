@@ -1,7 +1,7 @@
 ---
 slug: "accurate-but-sceptical-facebook-posts-did-far-more-harm-than-flagged-falsehoods"
 title: "Accurate but sceptical Facebook posts did far more harm than flagged falsehoods"
-date: "2024-05-30T09:00:00+08:00"
+date: "2024-05-30T09:10:00+08:00"
 categories: [society]
 description: "Combining laboratory experiments with a model of exposure across 233 million American users, the authors estimate that unflagged vaccine-sceptical content shifted intentions 46 times as much as misinformation that fact-checkers had flagged."
 ---

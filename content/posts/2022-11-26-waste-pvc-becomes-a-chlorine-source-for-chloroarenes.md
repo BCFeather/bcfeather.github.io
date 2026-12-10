@@ -1,7 +1,7 @@
 ---
 slug: "waste-pvc-becomes-a-chlorine-source-for-chloroarenes"
 title: "Waste PVC becomes a chlorine source for chloroarenes"
-date: "2022-11-26T12:00:00+08:00"
+date: "2022-11-26T12:03:00+08:00"
 categories: [science]
 description: "A paired electrolysis turns the hydrogen chloride released from waste poly(vinyl chloride) into a chlorinating agent for arenes, and the plasticizer that makes the polymer hard to recycle becomes the mediator that makes the reaction work."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "flex-and-sentinel-3c-lift-off-on-a-shared-vega-c"
 title: "FLEX and Sentinel-3C lift off on a shared Vega-C"
-date: "2026-09-15T18:09:00+08:00"
+date: "2026-09-15T18:12:00+08:00"
 categories: [news]
 description: "Two very different European satellites rode one Vega-C out of French Guiana on 15 September, the fluorescence-measuring FLEX and the third Sentinel-3. Riding together lets Europe place two Earth-observation missions at once, and points to a frugal era of shared launches."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "american-wholesale-prices-rise-9-7-per-cent"
 title: "American wholesale prices rise 9.7 per cent"
-date: "2022-02-15T09:20:00+08:00"
+date: "2022-02-15T09:23:00+08:00"
 categories: [economy]
 description: "The report on 15 February showed the fastest gain since 1982."
 ---

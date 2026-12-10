@@ -1,7 +1,7 @@
 ---
 slug: "tropical-trees-lose-only-2-5-per-cent-of-stem-growth-in-the-driest-years"
 title: "Tropical trees lose only 2.5 per cent of stem growth in the driest years"
-date: "2025-07-31T15:05:00+08:00"
+date: "2025-07-31T15:08:00+08:00"
 categories: [science]
 description: "Across 483 tree-ring records, the ten per cent driest years since 1930 cut stem growth by 2.5 per cent on average, with losses above 10 per cent in a quarter of cases and little carry-over into later years."
 ---

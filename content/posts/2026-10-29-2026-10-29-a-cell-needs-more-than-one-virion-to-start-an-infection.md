@@ -1,7 +1,7 @@
 ---
 slug: "2026-10-29-a-cell-needs-more-than-one-virion-to-start-an-infection"
 title: "A cell needs more than one virion to start an infection"
-date: "2026-10-29T17:05:00+08:00"
+date: "2026-10-29T17:08:00+08:00"
 categories: [science]
 description: "Single-cell infection assays in *Cell* define a supra-unitary genome threshold for replication, set by innate sensors and the negative feedback that quiets them."
 ---

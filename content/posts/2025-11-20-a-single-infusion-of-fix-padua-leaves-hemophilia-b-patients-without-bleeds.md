@@ -1,7 +1,7 @@
 ---
 slug: "a-single-infusion-of-fix-padua-leaves-hemophilia-b-patients-without-bleeds"
 title: "A single infusion of FIX-Padua leaves haemophilia B patients without bleeds"
-date: "2025-11-20T11:05:00+08:00"
+date: "2025-11-20T11:08:00+08:00"
 categories: [science]
 description: "In a phase 1/2 trial of six men and a phase 3 trial of 26 patients in China, AAV-delivered factor IX Padua cut the annualized bleeding rate to 0.60 and left 80.8 per cent of participants with no bleeds at 52 weeks."
 ---

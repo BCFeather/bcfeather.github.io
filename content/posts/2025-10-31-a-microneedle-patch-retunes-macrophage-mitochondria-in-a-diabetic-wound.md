@@ -1,7 +1,7 @@
 ---
 slug: "a-microneedle-patch-retunes-macrophage-mitochondria-in-a-diabetic-wound"
 title: "A microneedle patch retunes macrophage mitochondria in a diabetic wound"
-date: "2025-10-31T10:05:00+08:00"
+date: "2025-10-31T10:08:00+08:00"
 categories: [science]
 description: "A cascade-targeting nanoparticle delivered epigallocatechin-3-gallate and metformin to macrophage mitochondria through a microneedle patch, and diabetic wounds closed with less scarring in mice."
 ---

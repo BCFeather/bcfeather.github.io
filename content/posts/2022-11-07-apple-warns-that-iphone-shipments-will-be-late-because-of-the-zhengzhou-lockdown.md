@@ -1,7 +1,7 @@
 ---
 slug: "apple-warns-that-iphone-shipments-will-be-late-because-of-the-zhengzhou-lockdown"
 title: "Apple warns that iPhone shipments will be late because of the lockdown in Zhengzhou"
-date: "2022-11-07T18:00:00+08:00"
+date: "2022-11-07T18:03:00+08:00"
 categories: [technology]
 description: "The company said output at its largest assembly site would be lower for the quarter, and buyers of the Pro models were told to expect longer waits."
 ---

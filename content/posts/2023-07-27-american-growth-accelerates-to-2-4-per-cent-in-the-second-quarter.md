@@ -1,7 +1,7 @@
 ---
 slug: "american-growth-accelerates-to-2-4-per-cent-in-the-second-quarter"
 title: "American growth accelerates to 2.4 per cent in the second quarter"
-date: "2023-07-27T09:20:00+08:00"
+date: "2023-07-27T09:23:00+08:00"
 categories: [economy]
 description: "The advance estimate showed the output rising faster than the forecast on the consumer and the business investment, while the inventories and the trade subtracted."
 ---

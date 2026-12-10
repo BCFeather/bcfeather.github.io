@@ -1,7 +1,7 @@
 ---
 slug: "central-china-is-a-forgotten-hotspot-for-plants"
 title: "Central China is a forgotten hotspot for plants"
-date: "2026-04-01T09:20:00+08:00"
+date: "2026-04-01T09:23:00+08:00"
 categories: [science]
 description: "A dated phylogeny of 16,585 plant species finds that central China holds an exceptional concentration of endemic flora that current conservation maps overlook."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "three-tier-microchannels-take-three-thousand-watts"
 title: "Three-tier microchannels take 3,000 watts from a square centimetre"
-date: "2025-09-09T10:00:00+08:00"
+date: "2025-09-09T10:03:00+08:00"
 categories: [technology]
 description: "Etching a manifold, a jet layer and sawtooth channels into the back of a chip moves heat that would otherwise end the device."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "chorus-waves-are-heard-far-beyond-the-magnetosphere"
 title: "Chorus waves are heard far beyond the magnetosphere"
-date: "2025-01-23T14:05:00+08:00"
+date: "2025-01-23T14:08:00+08:00"
 categories: [science]
 description: "Spacecraft have recorded the rising-tone radio emission known as chorus waves more than 100,000 kilometres from Earth, far outside the region where the waves were thought to form, which means the mechanism that produces them operates in a wider range of conditions than models assumed."
 ---

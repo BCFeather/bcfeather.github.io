@@ -1,7 +1,7 @@
 ---
 slug: "vibrating-robots-lose-speed-as-the-line-fills"
 title: "Vibrating robots lose two fifths of their speed as the line fills"
-date: "2023-11-23T10:05:00+08:00"
+date: "2023-11-23T10:08:00+08:00"
 categories: [science]
 description: "In a one-dimensional array of vibration-driven vehicles the mean speed falls by a quarter to two fifths as the line fills, and the history of entry decides the rest."
 ---

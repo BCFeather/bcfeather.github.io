@@ -1,7 +1,7 @@
 ---
 slug: "an-interface-transforms-in-stops-and-starts"
 title: "An interface transforms in stops and starts"
-date: "2022-07-27T12:00:00+08:00"
+date: "2022-07-27T12:03:00+08:00"
 categories: [science]
 description: "Watching a phase boundary move inside a transmission electron microscope shows that its advance is interrupted by dislocations that pin it."
 ---

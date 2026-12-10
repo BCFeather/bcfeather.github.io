@@ -1,7 +1,7 @@
 ---
 slug: "three-sahel-states-announce-their-exit-from-ecowas"
 title: "Three Sahel states announce their exit from ECOWAS"
-date: "2024-01-29T20:00:00+08:00"
+date: "2024-01-29T20:03:00+08:00"
 categories: [news]
 description: "Mali, Burkina Faso and Niger announced on 29 January that they would withdraw from the Economic Community of West African States, and the three juntas said the bloc had become a tool of foreign pressure."
 ---

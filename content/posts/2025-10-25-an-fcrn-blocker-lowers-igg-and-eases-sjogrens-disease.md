@@ -1,7 +1,7 @@
 ---
 slug: "an-fcrn-blocker-lowers-igg-and-eases-sjogrens-disease"
 title: "An FcRn blocker lowers IgG and eases Sjögren disease"
-date: "2025-10-25T14:00:00+08:00"
+date: "2025-10-25T14:03:00+08:00"
 categories: [science]
 description: "In a phase 2 trial of 163 patients, nipocalimab, an FcRn blocker that accelerates the breakdown of IgG, reduced disease activity in moderate-to-severe Sjögren disease at the higher dose."
 ---

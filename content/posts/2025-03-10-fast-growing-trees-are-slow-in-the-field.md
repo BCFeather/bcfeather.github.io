@@ -1,7 +1,7 @@
 ---
 slug: "fast-growing-trees-are-slow-in-the-field"
 title: "Fast growing trees are slow in the field"
-date: "2025-03-10T09:20:00+08:00"
+date: "2025-03-10T09:23:00+08:00"
 categories: [science]
 description: "A global analysis in *Nature* finds that tree species built for rapid resource capture grow quickly in greenhouse experiments and slowly in real forests, which undermines a trait-based shortcut that vegetation models rely on."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-genome-wide-study-of-30000-people-with-epilepsy-found-26-risk-loci"
 title: "A genome-wide study of 30,000 people with epilepsy found 26 risk loci"
-date: "2023-08-31T14:00:00+08:00"
+date: "2023-08-31T14:03:00+08:00"
 categories: [science]
 description: "A multi-ancestry meta-analysis of 29,944 cases and 52,538 controls identified 26 loci, 19 of them specific to genetic generalized epilepsy, and implicated synaptic genes and existing antiseizure drugs, *Nature Genetics* reports."
 ---

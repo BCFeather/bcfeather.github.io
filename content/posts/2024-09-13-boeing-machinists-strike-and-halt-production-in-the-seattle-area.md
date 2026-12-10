@@ -1,7 +1,7 @@
 ---
 slug: "boeing-machinists-strike-and-halt-production-in-the-seattle-area"
 title: "Boeing machinists strike and halt production in the Seattle area"
-date: "2024-09-13T09:20:00+08:00"
+date: "2024-09-13T09:23:00+08:00"
 categories: [business]
 description: "About thirty-three thousand workers rejected a contract offering a twenty-five per cent rise over four years, and assembly lines for two narrowbody models stopped."
 ---

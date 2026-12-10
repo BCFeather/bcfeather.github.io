@@ -1,7 +1,7 @@
 ---
 slug: "two-diamond-nodes-in-separate-buildings-share-an-entangled-state"
 title: "Two diamond nodes in separate buildings share an entangled state"
-date: "2024-10-30T16:00:00+08:00"
+date: "2024-10-30T16:03:00+08:00"
 categories: [science]
 description: "Heralded entanglement was established between two independently operated diamond spin qubits ten kilometres apart, linked through twenty-five kilometres of deployed fibre with frequency conversion to the telecom L-band."
 ---

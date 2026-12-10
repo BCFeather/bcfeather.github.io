@@ -1,7 +1,7 @@
 ---
 slug: "a-hundred-minutes-in-busan-produce-a-one-year-truce"
 title: "A hundred minutes in Busan produce a one-year truce"
-date: "2025-10-30T08:00:00+08:00"
+date: "2025-10-30T08:03:00+08:00"
 categories: [business]
 description: "Trump and Xi cut the fentanyl levy and suspended the rare-earth controls for twelve months at an air-base meeting in South Korea, and left the structural dispute for a visit scheduled in April."
 ---

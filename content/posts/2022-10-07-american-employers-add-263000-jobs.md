@@ -1,7 +1,7 @@
 ---
 slug: "american-employers-add-263000-jobs"
 title: "American employers add 263,000 jobs"
-date: "2022-10-07T09:20:00+08:00"
+date: "2022-10-07T09:23:00+08:00"
 categories: [economy]
 description: "The September report showed unemployment falling to 3.5 per cent, and wage growth staying near 5 per cent."
 ---

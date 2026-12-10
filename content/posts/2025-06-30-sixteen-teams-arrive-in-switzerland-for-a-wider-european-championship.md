@@ -1,7 +1,7 @@
 ---
 slug: "sixteen-teams-arrive-in-switzerland-for-a-wider-european-championship"
 title: "Sixteen teams arrive in Switzerland for a wider European Championship"
-date: "2025-06-30T14:05:00+08:00"
+date: "2025-06-30T14:08:00+08:00"
 categories: [sport]
 description: "The women's European Championship opens on 2 July in Switzerland with sixteen teams for the first time, England defending the title and a final in Basel at the end of the month."
 ---

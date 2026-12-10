@@ -1,7 +1,7 @@
 ---
 slug: "a-party-founded-by-former-officers-wins-the-most-seats-in-austria"
 title: "Freedom Party wins the most seats in Austria"
-date: "2024-09-29T09:20:00+08:00"
+date: "2024-09-29T09:23:00+08:00"
 categories: [news]
 description: "The Freedom Party finished first in the national election for the first time, and the arithmetic of the result leaves no obvious coalition that excludes it."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-fire-in-a-hanoi-apartment-block-kills-fifty-six"
 title: "A fire in a Hanoi apartment block kills fifty-six"
-date: "2023-09-12T22:00:00+08:00"
+date: "2023-09-12T22:03:00+08:00"
 categories: [news]
 description: "Flames in a nine-storey building on a narrow street in the Vietnamese capital trap the residents behind the bars of the balconies, and fifty-six die in the worst fire the city has recorded."
 ---

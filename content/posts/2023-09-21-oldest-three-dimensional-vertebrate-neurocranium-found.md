@@ -1,7 +1,7 @@
 ---
 slug: "oldest-three-dimensional-vertebrate-neurocranium-found"
 title: "The oldest three-dimensional vertebrate neurocranium comes from Colorado"
-date: "2023-09-21T10:05:00+08:00"
+date: "2023-09-21T10:08:00+08:00"
 categories: [science]
 description: "Computed tomography of an Ordovician fossil from Colorado reveals a cartilaginous brain case that predates the oldest known three-dimensional vertebrate neurocrania, the authors write in *Nature*."
 ---

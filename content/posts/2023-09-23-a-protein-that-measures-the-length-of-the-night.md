@@ -1,7 +1,7 @@
 ---
 slug: "a-protein-that-measures-the-length-of-the-night"
 title: "A protein that measures the length of the night"
-date: "2023-09-23T09:05:00+08:00"
+date: "2023-09-23T09:08:00+08:00"
 categories: [science]
 description: "A plant flowers when the dark period passes a threshold, and the protein that carries the signal is stabilized by darkness and destroyed by light."
 ---

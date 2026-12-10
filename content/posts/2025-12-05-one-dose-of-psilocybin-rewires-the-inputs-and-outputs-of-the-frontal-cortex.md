@@ -1,7 +1,7 @@
 ---
 slug: "one-dose-of-psilocybin-rewires-the-inputs-and-outputs-of-the-frontal-cortex"
 title: "One dose of psilocybin rewires the inputs and outputs of the frontal cortex"
-date: "2025-12-05T10:05:00+08:00"
+date: "2025-12-05T10:08:00+08:00"
 categories: [science]
 description: "Rabies tracing after a single dose of psilocybin showed network-specific rewiring, strengthening routes from perceptual and default-mode regions to subcortical targets and weakening recurrent cortical loops, and the change required drug-evoked activity."
 ---

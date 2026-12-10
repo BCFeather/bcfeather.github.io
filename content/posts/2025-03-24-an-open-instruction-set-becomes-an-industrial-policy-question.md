@@ -1,7 +1,7 @@
 ---
 slug: "an-open-instruction-set-becomes-an-industrial-policy-question"
 title: "Open instruction set becomes an industrial policy question"
-date: "2025-03-24T09:20:00+08:00"
+date: "2025-03-24T09:23:00+08:00"
 categories: [technology]
 description: "RISC-V is a specification anyone can implement, and the fact that anyone can implement it is the reason governments now argue about it."
 ---

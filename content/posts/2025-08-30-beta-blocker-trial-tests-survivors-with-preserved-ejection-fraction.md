@@ -1,7 +1,7 @@
 ---
 slug: "beta-blocker-trial-tests-survivors-with-preserved-ejection-fraction"
 title: "Beta-blocker trial in Denmark and Norway tests survivors with preserved ejection fraction"
-date: "2025-08-30T13:05:00+08:00"
+date: "2025-08-30T13:08:00+08:00"
 categories: [science]
 description: "An open-label trial in Denmark and Norway randomized survivors of myocardial infarction with preserved ejection fraction to long-term beta-blockade or none, testing a practice inherited from an era before reperfusion."
 ---

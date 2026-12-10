@@ -1,7 +1,7 @@
 ---
 slug: "hail-losses-reprice-a-property-line"
 title: "Hail losses reprice a property line"
-date: "2026-03-27T09:05:00+08:00"
+date: "2026-03-27T09:08:00+08:00"
 categories: [economy]
 description: "Two hail years in a row pushed a property insurer's combined ratio above 110, and reinsurance renewals repriced the whole line. The mechanism is a change in the catastrophe model, not in the weather."
 ---

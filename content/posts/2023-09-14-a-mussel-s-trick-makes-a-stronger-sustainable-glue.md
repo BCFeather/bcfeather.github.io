@@ -1,7 +1,7 @@
 ---
 slug: "a-mussel-s-trick-makes-a-stronger-sustainable-glue"
 title: "Mussel's trick makes a stronger sustainable glue"
-date: "2023-09-14T09:20:00+08:00"
+date: "2023-09-14T09:23:00+08:00"
 categories: [science]
 description: "A plant-derived polymer carrying catechol groups borrowed from the mussel's foot protein bonds wet surfaces strongly enough to beat the incumbent adhesive."
 ---

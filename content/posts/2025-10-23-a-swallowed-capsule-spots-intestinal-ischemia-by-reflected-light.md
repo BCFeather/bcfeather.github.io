@@ -1,7 +1,7 @@
 ---
 slug: "a-swallowed-capsule-spots-intestinal-ischemia-by-reflected-light"
 title: "Swallowed capsule spots intestinal ischaemia by reflected light"
-date: "2025-10-23T10:00:00+08:00"
+date: "2025-10-23T10:03:00+08:00"
 categories: [technology]
 description: "An ingestible capsule that illuminates the small intestine at ten wavelengths and computes a luminance biomarker on board reached 90 per cent accuracy in pigs."
 ---

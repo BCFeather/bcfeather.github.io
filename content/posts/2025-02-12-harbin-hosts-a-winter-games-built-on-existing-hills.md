@@ -1,7 +1,7 @@
 ---
 slug: "harbin-hosts-a-winter-games-built-on-existing-hills"
 title: "Harbin hosts a winter games built on existing hills"
-date: "2025-02-12T09:20:00+08:00"
+date: "2025-02-12T09:23:00+08:00"
 categories: [sport]
 description: "The Asian Winter Games opened on 7 February with venues in Harbin and Yabuli, and the organizing model is an argument against building new resorts."
 ---

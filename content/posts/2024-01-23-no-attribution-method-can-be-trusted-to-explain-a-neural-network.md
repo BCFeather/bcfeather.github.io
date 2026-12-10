@@ -1,7 +1,7 @@
 ---
 slug: "no-attribution-method-can-be-trusted-to-explain-a-neural-network"
 title: "No attribution method can be trusted to explain a neural network"
-date: "2024-01-23T09:00:00+08:00"
+date: "2024-01-23T09:03:00+08:00"
 categories: [technology]
 description: "For any attribution method that is complete and linear, including integrated gradients and Shapley values, there are models on which the explanation is no better than random guessing, and repeated model evaluations often do better."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "cambodias-ruling-party-extends-its-long-run"
 title: "Cambodia's ruling party extends its long run"
-date: "2023-08-22T23:05:00+08:00"
+date: "2023-08-22T23:08:00+08:00"
 categories: [news]
 description: "The Cambodian People's Party won 120 of 125 seats in the election on 23 July, with turnout of nearly eighty-five per cent, in a vote from which the main opposition had been excluded and after which Hun Sen handed power to his son."
 ---

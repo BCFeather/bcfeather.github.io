@@ -1,7 +1,7 @@
 ---
 slug: "the-spleen-keeps-long-lived-ige-plasma-cells-that-sustain-allergy"
 title: "The spleen keeps long-lived IgE plasma cells that sustain allergy"
-date: "2025-10-31T16:00:00+08:00"
+date: "2025-10-31T16:03:00+08:00"
 categories: [science]
 description: "In mouse models of allergy, IgE plasma cells matured into a stable phenotype, resisted the apoptosis that usually follows IgE receptor crosslinking, and included a long-lived population resident in the spleen."
 ---

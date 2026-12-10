@@ -1,7 +1,7 @@
 ---
 slug: "dingri-quake-leaves-126-dead-on-a-winter-morning"
 title: "Dingri quake leaves 126 dead on a winter morning"
-date: "2025-01-08T09:20:00+08:00"
+date: "2025-01-08T09:23:00+08:00"
 categories: [news]
 description: "A magnitude 6.8 earthquake struck Tingri county in Tibet at 09:05 on 7 January, collapsing village houses built for a much gentler load."
 ---

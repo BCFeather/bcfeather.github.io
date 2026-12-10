@@ -1,7 +1,7 @@
 ---
 slug: "a-toolbox-for-finding-bias-in-a-medical-models-long-answers"
 title: "A toolbox for finding bias in a medical model's long answers"
-date: "2024-09-23T09:00:00+08:00"
+date: "2024-09-23T09:03:00+08:00"
 categories: [technology]
 description: "A human assessment framework and seven adversarial question sets surface equity harms in Med-PaLM 2 answers that aggregate accuracy hides."
 ---

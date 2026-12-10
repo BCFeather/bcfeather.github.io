@@ -1,7 +1,7 @@
 ---
 slug: "the-week-the-campus-fills-up"
 title: "The week the campus fills up"
-date: "2024-09-16T21:00:00+08:00"
+date: "2024-09-16T21:03:00+08:00"
 categories: [society]
 description: "The new students arrive in the second week of September, and the first thing they do is stand in a line for a medical check, a dormitory key and a uniform for the training that follows."
 ---

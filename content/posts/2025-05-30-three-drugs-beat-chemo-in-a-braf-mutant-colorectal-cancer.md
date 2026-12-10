@@ -1,7 +1,7 @@
 ---
 slug: "three-drugs-beat-chemo-in-a-braf-mutant-colorectal-cancer"
 title: "Three drugs beat chemotherapy in a BRAF-mutant colorectal cancer"
-date: "2025-05-30T09:20:00+08:00"
+date: "2025-05-30T09:23:00+08:00"
 categories: [science]
 description: "Encorafenib with cetuximab and mFOLFOX6 cut the risk of death by 51 per cent in BRAF V600E metastatic colorectal cancer, with median survival of 30.3 months against 15.1."
 ---

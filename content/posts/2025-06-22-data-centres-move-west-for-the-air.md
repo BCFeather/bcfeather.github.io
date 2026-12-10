@@ -1,7 +1,7 @@
 ---
 slug: "data-centres-move-west-for-the-air"
 title: "Data centres move west for the air"
-date: "2025-06-22T09:20:00+08:00"
+date: "2025-06-22T09:23:00+08:00"
 categories: [technology]
 description: "The east-west computing programme is building server halls in Gansu, Ningxia and Guizhou, where the climate does the cooling that the coast has to pay for."
 ---

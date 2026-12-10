@@ -1,7 +1,7 @@
 ---
 slug: "a-vaccine-for-respiratory-syncytial-virus-reaches-older-adults"
 title: "Vaccine for respiratory syncytial virus reaches older adults"
-date: "2023-04-07T09:20:00+08:00"
+date: "2023-04-07T09:23:00+08:00"
 categories: [science]
 description: "A bivalent vaccine built on the prefusion form of the respiratory syncytial virus fusion protein reduced lower respiratory tract illness in adults aged sixty and older, with no evident safety concern, after a single dose."
 ---

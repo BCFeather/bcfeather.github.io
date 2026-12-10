@@ -1,7 +1,7 @@
 ---
 slug: "corner-stores-promise-thirty-minutes"
 title: "Corner stores promise thirty minutes"
-date: "2025-05-15T09:20:00+08:00"
+date: "2025-05-15T09:23:00+08:00"
 categories: [business]
 description: "Instant retail has moved from groceries to phones and cosmetics, and the economics depend on a warehouse within three kilometres of the customer rather than on the app."
 ---

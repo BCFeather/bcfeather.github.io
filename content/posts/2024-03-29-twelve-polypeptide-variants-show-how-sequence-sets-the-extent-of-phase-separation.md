@@ -1,7 +1,7 @@
 ---
 slug: "twelve-polypeptide-variants-show-how-sequence-sets-the-extent-of-phase-separation"
 title: "Twelve polypeptide variants show how sequence sets the extent of phase separation"
-date: "2024-03-29T11:05:00+08:00"
+date: "2024-03-29T11:08:00+08:00"
 categories: [science]
 description: "Eleven of twelve variants of a single polypeptide phase separated, and the differences in extent tracked sequence composition rather than a single rule, the authors report in *Nature Chemistry*."
 ---

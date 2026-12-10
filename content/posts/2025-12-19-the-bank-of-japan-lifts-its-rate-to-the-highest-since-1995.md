@@ -1,7 +1,7 @@
 ---
 slug: "the-bank-of-japan-lifts-its-rate-to-the-highest-since-1995"
 title: "The Bank of Japan lifts its rate to the highest since 1995"
-date: "2025-12-19T23:00:00+08:00"
+date: "2025-12-19T23:03:00+08:00"
 categories: [economy]
 description: "The board raised the policy rate to 0.75 per cent in a unanimous vote, the first increase since January, and the yen strengthened while the government's spending plans were left to be tested by the borrowing costs."
 ---

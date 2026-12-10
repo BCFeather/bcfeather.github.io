@@ -1,7 +1,7 @@
 ---
 slug: "a-molecular-measurement-tightens-the-limit-on-the-electron-s-shape"
 title: "Molecular measurement tightens the limit on the electron's shape"
-date: "2023-07-07T09:20:00+08:00"
+date: "2023-07-07T09:23:00+08:00"
 categories: [science]
 description: "Spectroscopy of a polar molecule places a tighter bound on the electron's electric dipole moment."
 ---

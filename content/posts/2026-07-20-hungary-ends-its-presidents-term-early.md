@@ -1,7 +1,7 @@
 ---
 slug: "hungary-ends-its-presidents-term-early"
 title: "Hungary ends its president's term early"
-date: "2026-07-20T22:00:00+08:00"
+date: "2026-07-20T22:03:00+08:00"
 categories: [news]
 description: "A constitutional amendment adopted on 13 July and promulgated on 18 July ended the term of the Hungarian president, and the acting head of state took office on 20 July while the prime minister looked for a successor."
 ---

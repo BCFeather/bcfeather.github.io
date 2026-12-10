@@ -1,7 +1,7 @@
 ---
 slug: "a-male-liver-fights-infection-and-pays-with-fat"
 title: "A male liver fights infection and pays with fat"
-date: "2022-10-20T12:00:00+08:00"
+date: "2022-10-20T12:03:00+08:00"
 categories: [science]
 description: "BCL6 masculinizes hepatic gene expression at puberty and gives male mice a large survival advantage against bacterial infection, while the same programme produces fatty liver and glucose intolerance on a high-fat diet."
 ---

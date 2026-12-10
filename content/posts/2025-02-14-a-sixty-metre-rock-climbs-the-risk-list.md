@@ -1,7 +1,7 @@
 ---
 slug: "a-sixty-metre-rock-climbs-the-risk-list"
 title: "Sixty metre rock climbs the risk list"
-date: "2025-02-14T09:20:00+08:00"
+date: "2025-02-14T09:23:00+08:00"
 categories: [science]
 description: "Asteroid 2024 YR4 reached a three per cent chance of hitting Earth in 2032 before new observations lowered it again, a rare exercise in the machinery that planetary defence built for exactly this case."
 ---

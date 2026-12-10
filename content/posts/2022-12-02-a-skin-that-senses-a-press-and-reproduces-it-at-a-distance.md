@@ -1,7 +1,7 @@
 ---
 slug: "a-skin-that-senses-a-press-and-reproduces-it-at-a-distance"
 title: "A skin that senses a press and reproduces it at a distance"
-date: "2022-12-02T11:00:00+08:00"
+date: "2022-12-02T11:10:00+08:00"
 categories: [science]
 description: "A piezoelectric film acts as both a sensor and an actuator, so a patch can record a touch, send it wirelessly and drive a second patch that reproduces the pressure, in a two-way link and in a one-to-many broadcast."
 ---

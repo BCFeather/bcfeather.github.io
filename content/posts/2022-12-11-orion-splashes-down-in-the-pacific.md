@@ -1,7 +1,7 @@
 ---
 slug: "orion-splashes-down-in-the-pacific"
 title: "Orion splashes down in the Pacific and the heat shield holds"
-date: "2022-12-11T23:00:00+08:00"
+date: "2022-12-11T23:03:00+08:00"
 categories: [science]
 description: "Orion splashes down after twenty-five and a half days, and the Artemis I mission ends with a heat shield that did its work."
 ---

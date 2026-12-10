@@ -1,7 +1,7 @@
 ---
 slug: "aspirin-matches-low-molecular-weight-heparin-after-a-fracture"
 title: "Aspirin matches low-molecular-weight heparin after a fracture"
-date: "2023-01-19T09:20:00+08:00"
+date: "2023-01-19T09:23:00+08:00"
 categories: [science]
 description: "The PREVENT CLOT trial finds aspirin noninferior to low-molecular-weight heparin for preventing death after orthopaedic trauma, with 47 deaths among 6,101 aspirin patients and 45 among 6,110 given heparin, the trial authors write in *The New England Journal of Medicine*."
 ---

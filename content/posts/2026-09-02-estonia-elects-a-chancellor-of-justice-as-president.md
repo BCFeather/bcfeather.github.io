@@ -1,7 +1,7 @@
 ---
 slug: "estonia-elects-a-chancellor-of-justice-as-president"
 title: "Estonia elects a chancellor of justice as president"
-date: "2026-09-02T22:00:00+08:00"
+date: "2026-09-02T22:10:00+08:00"
 categories: [news]
 description: "The Riigikogu elected Ülle Madise as president of Estonia on 2 September, putting the country's long-serving legal ombudsman into an office that the constitution makes largely ceremonial and publicly influential."
 ---

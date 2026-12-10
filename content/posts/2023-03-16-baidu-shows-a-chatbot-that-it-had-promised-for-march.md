@@ -1,7 +1,7 @@
 ---
 slug: "baidu-shows-a-chatbot-that-it-had-promised-for-march"
 title: "Baidu shows a chatbot that it had promised for March"
-date: "2023-03-16T09:20:00+08:00"
+date: "2023-03-16T09:23:00+08:00"
 categories: [technology]
 description: "The company demonstrated Ernie Bot on 16 March, and the shares fell as the presentation relied on prepared questions."
 ---

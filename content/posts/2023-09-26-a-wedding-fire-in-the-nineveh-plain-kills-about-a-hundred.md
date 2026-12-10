@@ -1,7 +1,7 @@
 ---
 slug: "a-wedding-fire-in-the-nineveh-plain-kills-about-a-hundred"
 title: "A wedding fire in the Nineveh plain kills about a hundred"
-date: "2023-09-26T22:00:00+08:00"
+date: "2023-09-26T22:03:00+08:00"
 categories: [news]
 description: "Fireworks set off inside a wedding hall in the Christian town of Hamdaniya ignite the ceiling, and the flames spread through a room with one narrow exit while the guests are dancing."
 ---

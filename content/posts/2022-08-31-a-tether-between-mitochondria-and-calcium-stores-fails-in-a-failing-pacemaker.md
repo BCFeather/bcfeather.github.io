@@ -1,7 +1,7 @@
 ---
 slug: "a-tether-between-mitochondria-and-calcium-stores-fails-in-a-failing-pacemaker"
 title: "A tether between mitochondria and calcium stores fails in a failing pacemaker"
-date: "2022-08-31T09:00:00+08:00"
+date: "2022-08-31T09:03:00+08:00"
 categories: [science]
 description: "In a mouse model of heart failure the sinoatrial node loses mitofusin-2 at mitochondria-reticulum contacts, and knocking the protein down in node cells alone reproduces the slowed rhythm."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "digital-ads-barely-move-voter-turnout"
 title: "Two-million-voter field experiment finds digital ads barely move turnout"
-date: "2023-01-13T17:05:00+08:00"
+date: "2023-01-13T17:08:00+08:00"
 categories: [science]
 description: "An 8.9 million dollar campaign-wide experiment among two million persuadable voters in five battleground states found no average turnout effect, only modest differential mobilization, in *Nature Human Behaviour*."
 ---

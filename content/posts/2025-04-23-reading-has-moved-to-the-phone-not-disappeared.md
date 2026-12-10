@@ -1,7 +1,7 @@
 ---
 slug: "reading-has-moved-to-the-phone-not-disappeared"
 title: "Reading moved to the phone rather than disappearing"
-date: "2025-04-23T09:20:00+08:00"
+date: "2025-04-23T09:23:00+08:00"
 categories: [culture]
 description: "Book sales have held up while the time people spend reading has shifted to a screen, and the two numbers describe different industries."
 ---

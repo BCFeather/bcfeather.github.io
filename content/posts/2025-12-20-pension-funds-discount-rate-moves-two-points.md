@@ -1,7 +1,7 @@
 ---
 slug: "pension-funds-discount-rate-moves-two-points"
 title: "Pension fund's discount rate moves 2 points"
-date: "2025-12-20T10:05:00+08:00"
+date: "2025-12-20T10:08:00+08:00"
 categories: [economy]
 description: "A public pension fund has lowered its assumed return from 7 to 5 per cent, and the arithmetic turns a 78 per cent funded plan into a 61 per cent one without changing a single payment."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-mid-infrared-avalanche-photodiode-multiplies-with-holes"
 title: "Mid-infrared avalanche photodiode multiplies with holes"
-date: "2025-10-17T10:00:00+08:00"
+date: "2025-10-17T10:03:00+08:00"
 categories: [technology]
 description: "An antimonide separate absorption and multiplication avalanche photodiode reaches a gain near 1,000 at 3.9 micrometres by starting the ionization chain with holes."
 ---

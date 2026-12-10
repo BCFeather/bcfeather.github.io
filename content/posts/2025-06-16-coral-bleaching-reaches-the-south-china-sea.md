@@ -1,7 +1,7 @@
 ---
 slug: "coral-bleaching-reaches-the-south-china-sea"
 title: "Coral bleaching reaches the South China Sea"
-date: "2025-06-16T09:20:00+08:00"
+date: "2025-06-16T09:23:00+08:00"
 categories: [science]
 description: "A marine heatwave in May pushed water temperatures past the threshold that corals tolerate, and the reefs around Hainan showed the pale colour that gives bleaching its name."
 ---

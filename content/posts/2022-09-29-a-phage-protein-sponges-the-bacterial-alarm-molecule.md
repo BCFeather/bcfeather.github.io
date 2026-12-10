@@ -1,7 +1,7 @@
 ---
 slug: "a-phage-protein-sponges-the-bacterial-alarm-molecule"
 title: "A phage protein sponges the bacterial alarm molecule"
-date: "2022-09-29T09:00:00+08:00"
+date: "2022-09-29T09:03:00+08:00"
 categories: [science]
 description: "Phages carry Tad1 proteins that bind and sequester the cyclic ADPR signal made by bacterial TIR domains, and a crystal structure shows the glycocyclic linkage that the sponge recognizes."
 ---

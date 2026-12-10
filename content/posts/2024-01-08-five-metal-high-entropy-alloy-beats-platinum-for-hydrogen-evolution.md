@@ -1,7 +1,7 @@
 ---
 slug: "five-metal-high-entropy-alloy-beats-platinum-for-hydrogen-evolution"
 title: "A five-metal high-entropy alloy beats platinum for hydrogen evolution by escaping the volcano peak"
-date: "2024-01-08T14:05:00+08:00"
+date: "2024-01-08T14:08:00+08:00"
 categories: [technology]
 description: "A five-metal PtFeCoNiCu high-entropy alloy reaches a 10.8 mV overpotential for hydrogen evolution and 4.6 times the intrinsic activity of platinum-on-carbon, the authors report in *Nature Communications*."
 ---

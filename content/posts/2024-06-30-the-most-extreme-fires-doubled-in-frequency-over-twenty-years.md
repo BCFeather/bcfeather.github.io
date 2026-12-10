@@ -1,7 +1,7 @@
 ---
 slug: "the-most-extreme-fires-doubled-in-frequency-over-twenty-years"
 title: "The most extreme fires doubled in frequency over twenty years"
-date: "2024-06-30T10:05:00+08:00"
+date: "2024-06-30T10:08:00+08:00"
 categories: [science]
 description: "Counting daily clusters of fire radiative power in 21 years of satellite data showed that the frequency of the most extreme wildfire events rose 2.2-fold between 2003 and 2023, with six of the seven worst years falling in the last seven, the authors report in *Nature Ecology and Evolution*."
 ---

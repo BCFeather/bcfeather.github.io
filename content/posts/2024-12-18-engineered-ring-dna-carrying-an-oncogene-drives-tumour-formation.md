@@ -1,7 +1,7 @@
 ---
 slug: "engineered-ring-dna-carrying-an-oncogene-drives-tumour-formation"
 title: "Engineered ring DNA carrying an oncogene drives tumour formation"
-date: "2024-12-18T15:00:00+08:00"
+date: "2024-12-18T15:03:00+08:00"
 categories: [science]
 description: "Extrachromosomal DNA more than a megabase long was built on demand in cells and mice, and ring DNA carrying Myc or Mdm2 accumulated, immortalized cells and produced liver tumours."
 ---

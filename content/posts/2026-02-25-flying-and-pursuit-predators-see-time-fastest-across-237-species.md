@@ -1,7 +1,7 @@
 ---
 slug: "flying-and-pursuit-predators-see-time-fastest-across-237-species"
 title: "Flying and pursuit predators see time fastest across 237 species"
-date: "2026-02-25T11:05:00+08:00"
+date: "2026-02-25T11:08:00+08:00"
 categories: [science]
 description: "Phylogenetic comparison of 237 species from jellyfish to vertebrates finds that the tempo of visual perception tracks ecology, with flight and pursuit predation predicting finer temporal resolution, *Nature Ecology and Evolution* reports."
 ---

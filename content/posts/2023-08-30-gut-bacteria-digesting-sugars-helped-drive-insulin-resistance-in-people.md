@@ -1,7 +1,7 @@
 ---
 slug: "gut-bacteria-digesting-sugars-helped-drive-insulin-resistance-in-people"
 title: "Gut bacteria digesting sugars helped drive insulin resistance in people"
-date: "2023-08-30T10:05:00+08:00"
+date: "2023-08-30T10:08:00+08:00"
 categories: [science]
 description: "Faecal monosaccharides were raised in people with insulin resistance and tracked with microbial carbohydrate metabolism and inflammatory cytokines, and bacteria from insulin-sensitive donors improved the phenotype in mice, *Nature* reports."
 ---

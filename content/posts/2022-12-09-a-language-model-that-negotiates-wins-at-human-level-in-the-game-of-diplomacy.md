@@ -1,7 +1,7 @@
 ---
 slug: "a-language-model-that-negotiates-wins-at-human-level-in-the-game-of-diplomacy"
 title: "A language model that negotiates wins at human level in the game of Diplomacy"
-date: "2022-12-09T17:00:00+08:00"
+date: "2022-12-09T17:03:00+08:00"
 categories: [technology]
 description: "Cicero combines a language model with planning, reads intentions from messages, and scores more than twice the human average across 40 online games."
 ---

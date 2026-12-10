@@ -1,7 +1,7 @@
 ---
 slug: "a-retained-histone-makes-paternal-radiation-damage-heritable"
 title: "A retained histone makes paternal radiation damage heritable"
-date: "2022-12-19T11:00:00+08:00"
+date: "2022-12-19T11:03:00+08:00"
 categories: [science]
 description: "In nematodes with separated sexes, irradiating only the male causes embryonic lethality in the offspring, and removing the histone HIS-24 or the heterochromatin protein HPL-1 restores survival, which ties the inheritance to a restriction on repair."
 ---

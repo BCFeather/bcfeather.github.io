@@ -1,7 +1,7 @@
 ---
 slug: "a-compound-binds-a-rna-structure-and-switches-off-x-inactivation"
 title: "A compound binds an RNA structure and switches off X inactivation"
-date: "2022-03-31T14:02:00+08:00"
+date: "2022-03-31T14:05:00+08:00"
 categories: [science]
 description: "Small molecules that recognize a specific fold in the Xist RNA disrupt the interaction that silences one X chromosome, which shows that non-coding RNA structures can be drugged selectively."
 ---

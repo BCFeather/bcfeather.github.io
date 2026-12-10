@@ -1,7 +1,7 @@
 ---
 slug: "iron-sulfur-machinery-precedes-the-oxygenation-of-the-air"
 title: "Iron-sulfur machinery precedes the oxygenation of the air"
-date: "2022-09-15T10:00:00+08:00"
+date: "2022-09-15T10:03:00+08:00"
 categories: [science]
 description: "A survey of more than ten thousand bacterial and archaeal genomes identifies two minimal iron-sulfur cluster assembly systems in the last universal common ancestor, and one of them is shown to work when transplanted."
 ---

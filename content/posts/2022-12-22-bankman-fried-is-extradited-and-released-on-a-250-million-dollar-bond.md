@@ -1,7 +1,7 @@
 ---
 slug: "bankman-fried-is-extradited-and-released-on-a-250-million-dollar-bond"
 title: "Bankman-Fried is extradited and released on a 250 million dollar bond"
-date: "2022-12-22T22:00:00+08:00"
+date: "2022-12-22T22:03:00+08:00"
 categories: [business]
 description: "The founder of FTX appeared in a New York court a week after his arrest in the Bahamas, and he will live with his parents in California while he awaits trial."
 ---

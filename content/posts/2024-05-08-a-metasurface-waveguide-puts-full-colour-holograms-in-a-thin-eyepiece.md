@@ -1,7 +1,7 @@
 ---
 slug: "a-metasurface-waveguide-puts-full-colour-holograms-in-a-thin-eyepiece"
 title: "A metasurface waveguide puts full colour holograms in a thin eyepiece"
-date: "2024-05-08T09:00:00+08:00"
+date: "2024-05-08T09:03:00+08:00"
 categories: [technology]
 description: "Inverse-designed metasurface gratings, a dispersion-compensating waveguide and a learned image model removed the bulky collimation optics from a holographic augmented-reality display, leaving a compact eyepiece that shows full-colour 3D content."
 ---

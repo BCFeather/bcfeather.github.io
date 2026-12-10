@@ -1,7 +1,7 @@
 ---
 slug: "running-the-relay-for-the-ordinary-class-at-the-spring-sports-meet"
 title: "Running the relay for the ordinary class at the spring sports meet"
-date: "2024-05-10T22:00:00+08:00"
+date: "2024-05-10T22:03:00+08:00"
 categories: [essay]
 description: "A first-person account of the spring sports meet at Chizhou No. 1 Middle School, where a student in the ordinary class ran the 4x100-metre relay and found a different kind of class pride on the flat playground."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "an-orexin-agonist-that-wakes-narcolepsy-patients"
 title: "An orexin agonist that wakes narcolepsy patients"
-date: "2025-05-14T09:20:00+08:00"
+date: "2025-05-14T09:30:00+08:00"
 categories: [science]
 description: "Oveporexton, an oral agonist selective for the orexin receptor 2, improved sleep latency and cataplexy in narcolepsy type 1, a trial in *The New England Journal of Medicine* reports."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-lipid-dome-gives-piezo-its-grip-on-membrane-tension"
 title: "A lipid dome gives Piezo its grip on membrane tension"
-date: "2022-09-27T09:00:00+08:00"
+date: "2022-09-27T09:03:00+08:00"
 categories: [science]
 description: "Cryo-tomography of vesicles carrying Piezo, combined with an elasticity model that has no free parameters, yields the force-distortion law of the channel and its intrinsic radius of curvature and bending stiffness."
 ---

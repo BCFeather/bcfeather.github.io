@@ -1,7 +1,7 @@
 ---
 slug: "when-a-cohort-leaves-the-labour-force"
 title: "When a cohort leaves the labour force"
-date: "2026-03-23T09:05:00+08:00"
+date: "2026-03-23T09:08:00+08:00"
 categories: [economy]
 description: "Participation among men aged 25 to 34 has fallen 4.2 points in a decade, and the decline is concentrated among those without a post-secondary qualification. The statistic is a composition effect as much as a behavioural one."
 ---

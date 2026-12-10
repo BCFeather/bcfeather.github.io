@@ -1,7 +1,7 @@
 ---
 slug: "californias-2023-snow-deluge-carried-a-54-year-return-interval-and-may-shrink-under-warming"
 title: "California's 2023 snow deluge carried a 54-year return interval"
-date: "2024-04-29T14:05:00+08:00"
+date: "2024-04-29T14:08:00+08:00"
 categories: [science]
 description: "The 2023 California snowpack had a median return period of 41 years by observations and 54 years in a process model, while climate projections show a sharp decline in extreme snow floods by the century's end."
 ---

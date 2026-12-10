@@ -1,7 +1,7 @@
 ---
 slug: "a-woven-fibre-turns-a-shirt-into-a-microphone"
 title: "A woven fibre turns a shirt into a microphone"
-date: "2022-03-16T10:00:00+08:00"
+date: "2022-03-16T10:03:00+08:00"
 categories: [culture]
 description: "A thermally drawn piezoelectric fibre less than 0.1 per cent of the fabric by volume converts nanometre vibrations of the weave into voltages, and a shirt made from it located the direction of a sound."
 ---

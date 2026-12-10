@@ -1,7 +1,7 @@
 ---
 slug: "abu-dhabis-clean-energy-giant-breaks-ground-on-a-gigawatt-in-kazakhstan"
 title: "Abu Dhabi's clean energy giant breaks ground on a gigawatt in Kazakhstan"
-date: "2026-07-01T09:09:00+08:00"
+date: "2026-07-01T09:12:00+08:00"
 categories: [news]
 description: "Masdar broke ground on 29 June on a 1-gigawatt wind farm with 600 megawatt-hours of battery storage in Kazakhstan's Zhambyl region, a 1.4 billion dollar project that ties Gulf capital to Central Asian grids and to data-centre demand."
 ---

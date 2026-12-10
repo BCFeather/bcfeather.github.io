@@ -1,7 +1,7 @@
 ---
 slug: "the-european-central-bank-cuts-its-deposit-rate-to-3-per-cent"
 title: "The European Central Bank cuts its deposit rate to 3 per cent"
-date: "2024-12-14T21:00:00+08:00"
+date: "2024-12-14T21:03:00+08:00"
 categories: [business]
 description: "The ECB lowered its key rates by a quarter of a point on 12 December, the fourth cut since June, and revised its growth forecast down as the euro area's recovery stalled."
 ---

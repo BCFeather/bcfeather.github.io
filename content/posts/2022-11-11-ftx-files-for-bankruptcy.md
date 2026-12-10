@@ -1,7 +1,7 @@
 ---
 slug: "ftx-files-for-bankruptcy"
 title: "FTX files for bankruptcy and the trust underneath it disappears"
-date: "2022-11-11T22:00:00+08:00"
+date: "2022-11-11T22:03:00+08:00"
 categories: [business]
 description: "FTX collapses into bankruptcy in Delaware, its founder resigns, and the largest trust in the crypto industry turns out to have rested on very little."
 ---

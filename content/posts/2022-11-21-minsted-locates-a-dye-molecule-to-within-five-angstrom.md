@@ -1,7 +1,7 @@
 ---
 slug: "minsted-locates-a-dye-molecule-to-within-five-angstrom"
 title: "MINSTED locates a dye molecule to within five ångström"
-date: "2022-11-21T11:00:00+08:00"
+date: "2022-11-21T11:03:00+08:00"
 categories: [science]
 description: "By blue-shifting the depletion beam and switching single fluorophores on and off, MINSTED reaches an optical localization precision of 4.7 ångström with two thousand photons at room temperature, and resolves the nuclear pore complex at single-digit nanometre resolution."
 ---

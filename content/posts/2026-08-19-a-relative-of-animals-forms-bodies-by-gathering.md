@@ -1,7 +1,7 @@
 ---
 slug: "a-relative-of-animals-forms-bodies-by-gathering"
 title: "A single-celled relative of animals gathers into stable groups that express animal genes"
-date: "2026-08-19T09:20:00+08:00"
+date: "2026-08-19T09:23:00+08:00"
 categories: [science]
 description: "The marine phagotroph *Ministeria vibrans* builds aggregates whose kinetics repeat and whose cells express animal adhesion, signalling and transcription genes, which places aggregative multicellularity close to the animal stem."
 ---

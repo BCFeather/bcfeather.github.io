@@ -1,7 +1,7 @@
 ---
 slug: "liver-assembloids-built-from-adult-donor-cells"
 title: "Liver assembloids built from adult donor cells"
-date: "2026-01-16T14:05:00+08:00"
+date: "2026-01-16T14:08:00+08:00"
 categories: [science]
 description: "Human periportal liver assembloids assembled from primary adult cells reproduced the three cell types that matter for liver function and retained patient-specific differences in bile canaliculi and metabolism."
 ---

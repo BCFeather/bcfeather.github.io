@@ -1,7 +1,7 @@
 ---
 slug: "nvidia-ties-ten-gigawatts-to-a-hundred-billion-stake"
 title: "NVIDIA ties 10 gigawatts of OpenAI build-out to a $100 billion stake"
-date: "2025-09-22T08:00:00+08:00"
+date: "2025-09-22T08:03:00+08:00"
 categories: [business]
 description: "A letter of intent commits NVIDIA to invest up to $100 billion as OpenAI brings at least 10 gigawatts of its systems online."
 ---

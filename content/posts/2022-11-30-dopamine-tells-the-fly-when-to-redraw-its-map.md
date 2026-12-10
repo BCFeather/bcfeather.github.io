@@ -1,7 +1,7 @@
 ---
 slug: "dopamine-tells-the-fly-when-to-redraw-its-map"
 title: "Dopamine tells the fly when to redraw its map"
-date: "2022-11-30T15:00:00+08:00"
+date: "2022-11-30T15:03:00+08:00"
 categories: [science]
 description: "Dopamine neurons that innervate the fly head direction network fire specifically during turns, and blocking or boosting the signal removes or sharpens the plasticity that keeps the internal compass aligned."
 ---

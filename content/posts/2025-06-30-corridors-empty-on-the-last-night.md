@@ -1,7 +1,7 @@
 ---
 slug: "corridors-empty-on-the-last-night"
 title: "Corridors empty on the last night"
-date: "2025-06-30T09:20:00+08:00"
+date: "2025-06-30T09:23:00+08:00"
 categories: [essay]
 description: "The corridor is empty by nine, the air conditioning is off, and the building makes the sounds it makes when nobody is in it."
 ---

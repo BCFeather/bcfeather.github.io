@@ -1,7 +1,7 @@
 ---
 slug: "dapagliflozin-helps-after-a-valve-is-inserted"
 title: "Dapagliflozin helps after a valve is inserted"
-date: "2025-03-29T14:05:00+08:00"
+date: "2025-03-29T14:08:00+08:00"
 categories: [science]
 description: "Dapagliflozin reduces heart failure events and death in patients who have just undergone a transcatheter aortic valve replacement, a setting in which the drug had not previously been tested, a trial in *The New England Journal of Medicine* finds."
 ---

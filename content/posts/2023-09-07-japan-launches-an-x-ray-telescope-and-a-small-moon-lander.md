@@ -1,7 +1,7 @@
 ---
 slug: "japan-launches-an-x-ray-telescope-and-a-small-moon-lander"
 title: "Japan launches an X-ray telescope and a small moon lander"
-date: "2023-09-07T20:00:00+08:00"
+date: "2023-09-07T20:03:00+08:00"
 categories: [science]
 description: "An H-IIA rocket carries the XRISM observatory and the SLIM lander into orbit, and the pair begin two missions with very different risks, one in the spectrum of the hot gas and one on the slope of a crater."
 ---

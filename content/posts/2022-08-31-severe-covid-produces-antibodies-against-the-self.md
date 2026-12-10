@@ -1,7 +1,7 @@
 ---
 slug: "severe-covid-produces-antibodies-against-the-self"
 title: "Severe COVID produces antibodies against the self"
-date: "2022-08-31T15:00:00+08:00"
+date: "2022-08-31T15:10:00+08:00"
 categories: [science]
 description: "Patients with severe COVID-19 carry naive B cells that have escaped tolerance and make antibodies against their own tissues."
 ---

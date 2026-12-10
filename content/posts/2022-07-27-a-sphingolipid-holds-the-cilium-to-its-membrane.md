@@ -1,7 +1,7 @@
 ---
 slug: "a-sphingolipid-holds-the-cilium-to-its-membrane"
 title: "A sphingolipid holds the cilium to its membrane"
-date: "2022-07-27T15:00:00+08:00"
+date: "2022-07-27T15:03:00+08:00"
 categories: [science]
 description: "Assembly of the primary cilium requires a sphingolipid that couples the growing axoneme to the membrane around it."
 ---

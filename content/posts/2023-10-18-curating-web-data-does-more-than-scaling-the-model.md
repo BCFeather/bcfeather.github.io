@@ -1,7 +1,7 @@
 ---
 slug: "curating-web-data-does-more-than-scaling-the-model"
 title: "Curating web data does more than scaling the model"
-date: "2023-10-18T09:05:00+08:00"
+date: "2023-10-18T09:08:00+08:00"
 categories: [science]
 description: "A language-image model trained on 400 million pairs chosen by metadata balancing reached 70.8 per cent zero-shot accuracy on ImageNet, against 68.3 per cent for the data behind CLIP."
 ---

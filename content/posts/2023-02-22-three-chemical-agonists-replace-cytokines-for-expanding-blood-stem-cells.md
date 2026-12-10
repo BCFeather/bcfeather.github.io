@@ -1,7 +1,7 @@
 ---
 slug: "three-chemical-agonists-replace-cytokines-for-expanding-blood-stem-cells"
 title: "Three chemical agonists replace cytokines for expanding blood stem cells"
-date: "2023-02-22T11:00:00+08:00"
+date: "2023-02-22T11:03:00+08:00"
 categories: [science]
 description: "A culture with no added cytokines and no albumin expanded human cord blood stem cells through a phosphoinositide 3 kinase activator, a thrombopoietin receptor agonist and UM171, and the cells engrafted serially in mice."
 ---

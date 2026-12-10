@@ -1,7 +1,7 @@
 ---
 slug: "scallops-keep-a-pair-of-sex-chromosomes-alike-for-350-million-years"
 title: "Scallops keep a pair of sex chromosomes alike for 350 million years"
-date: "2022-10-24T11:00:00+08:00"
+date: "2022-10-24T11:03:00+08:00"
 categories: [science]
 description: "Eight scallop genomes reveal the oldest known homomorphic sex chromosomes in animals, kept intact for 350 million years by genes that switch their expression between the sexes."
 ---

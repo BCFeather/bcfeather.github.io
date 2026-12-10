@@ -1,7 +1,7 @@
 ---
 slug: "the-panthers-keep-the-cup-and-reinhart-scores-four"
 title: "Panthers keep the Cup and Reinhart scores four"
-date: "2025-06-17T09:20:00+08:00"
+date: "2025-06-17T09:30:00+08:00"
 categories: [sport]
 description: "Florida beat Edmonton 5-1 in Game 6 on 17 June to win a second consecutive Stanley Cup, with Sam Reinhart scoring four goals and Sam Bennett taking the Conn Smythe."
 ---
