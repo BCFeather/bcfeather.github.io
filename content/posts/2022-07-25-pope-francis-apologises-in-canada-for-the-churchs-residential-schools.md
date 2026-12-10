@@ -1,12 +1,12 @@
 ---
 slug: "pope-francis-apologises-in-canada-for-the-churchs-residential-schools"
-title: "Pope Francis apologises in Canada for the church's residential schools"
+title: "Pope Francis apologizes in Canada for the church's residential schools"
 date: "2022-07-25T22:50:00+08:00"
 categories: [culture]
 description: "Speaking at Maskwacis in Alberta, the pope asked forgiveness for the role Catholics played in schools that separated Indigenous children from their families, and heard from survivors who had waited decades for the words."
 ---
 
-Pope Francis apologised on 25 July at Maskwacis, in Alberta, for the part the Catholic Church played in the residential school system that removed Indigenous children from their families in Canada for more than a century. He said he was deeply sorry, asked forgiveness, and described the policy as one of assimilation that destroyed cultures and severed families.
+Pope Francis apologized on 25 July at Maskwacis, in Alberta, for the part the Catholic Church played in the residential school system that removed Indigenous children from their families in Canada for more than a century. He said he was deeply sorry, asked forgiveness, and described the policy as one of assimilation that destroyed cultures and severed families.
 
 The setting gave the words their weight. Maskwacis is the home of the Ermineskin Cree Nation, and the ceremony took place near the site of a former school, in front of survivors and elders, some in traditional dress and some holding photographs of children who never came home. The pope sat in a wheelchair because of a knee condition, and he listened to testimony before he spoke. Survivors described being taken from their parents at five and six years old, forbidden to speak their own languages, and beaten for using them.
 

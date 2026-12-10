@@ -3,10 +3,10 @@ slug: "balenciaga-withdraws-its-holiday-campaign-after-complaints-about-children
 title: "Balenciaga withdraws its holiday campaign after complaints about children and harnesses"
 date: "2022-11-28T21:30:00+08:00"
 categories: [culture]
-description: "The fashion house apologised and pulled the images within a week of their release, and it then sued the production company that made them."
+description: "The fashion house apologized and pulled the images within a week of their release, and it then sued the production company that made them."
 ---
 
-Balenciaga withdrew its holiday campaign on 28 November, a week after the images appeared, after complaints that the photographs showed children holding teddy bears dressed in harnesses and bondage gear. The house apologised, said it had removed the images from its channels and that it would not use them again, and its chief executive called the campaign a mistake in an interview with a fashion trade paper. The images came off the website and the social accounts, and a plain red panel replaced them.
+Balenciaga withdrew its holiday campaign on 28 November, a week after the images appeared, after complaints that the photographs showed children holding teddy bears dressed in harnesses and bondage gear. The house apologized, said it had removed the images from its channels and that it would not use them again, and its chief executive called the campaign a mistake in an interview with a fashion trade paper. The images came off the website and the social accounts, and a plain red panel replaced them.
 
 The campaign was photographed for the brand's gift collection, and the objectionable images were a small part of a large set. One showed a child standing beside a bear that wore a studded harness and a collar; another showed a bear on a bed among scattered objects. The brand's defenders said the images were meant to be ironic and that the toys were props, and the complaint was that irony is not what a viewer sees first.
 

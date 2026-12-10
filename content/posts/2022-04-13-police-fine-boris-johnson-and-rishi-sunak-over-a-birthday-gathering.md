@@ -6,7 +6,7 @@ categories: [news]
 description: "Both men accepted fixed penalty notices of 50 pounds for attending a short gathering in Downing Street on 19 June 2020, bringing the Metropolitan Police's total in the inquiry past fifty and making the prime minister the first in office found to have broken the law."
 ---
 
-Boris Johnson and Rishi Sunak each received a fixed penalty notice from the Metropolitan Police on 12 April, both for the same event: a gathering in the Cabinet Room in Downing Street on 19 June 2020, held on the prime minister's birthday. The fine was 50 pounds. Johnson paid his within hours and apologised in a statement; the chancellor, whose department had been writing the covid rules the gathering broke, paid his without comment.
+Boris Johnson and Rishi Sunak each received a fixed penalty notice from the Metropolitan Police on 12 April, both for the same event: a gathering in the Cabinet Room in Downing Street on 19 June 2020, held on the prime minister's birthday. The fine was 50 pounds. Johnson paid his within hours and apologized in a statement; the chancellor, whose department had been writing the covid rules the gathering broke, paid his without comment.
 
 The facts of that afternoon are not in dispute. Johnson's own account places the gathering shortly after 2pm, lasting less than ten minutes, after he had chaired eight meetings and returned from a school visit in Hemel Hempstead. Staff had bought cake, and a group of about a dozen people sang happy birthday. Under the regulations then in force, indoor gatherings of two or more people from different households were prohibited in England, and work meetings were exempt while social gatherings were not.
 
