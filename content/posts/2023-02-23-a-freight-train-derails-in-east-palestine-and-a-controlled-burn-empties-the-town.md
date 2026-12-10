@@ -1,0 +1,21 @@
+---
+slug: "a-freight-train-derails-in-east-palestine-and-a-controlled-burn-empties-the-town"
+title: "East Palestine derailment ends with five tank cars of vinyl chloride burned on purpose"
+date: "2023-02-23T09:20:00+08:00"
+categories: [news]
+description: "Thirty-eight cars of a Norfolk Southern freight train left the track in Ohio on 3 February, and five tank cars of vinyl chloride were burned on purpose four days later."
+---
+
+A freight train came off the rails in East Palestine, Ohio, a little before nine on the evening of 3 February, and thirty-eight of its cars left the track in a heap of tankers, hoppers and grain. The wreckage caught fire within minutes. Crews from the village and from neighbouring departments worked through the night to keep the flames away from the cars that had not been breached, and Norfolk Southern sent its own teams from a yard two hours away. Nobody died that night. The danger arrived over the following three days, when the railroad and the state of Ohio decided to burn the chemicals on purpose.
+
+The manifest read like a catalogue from a chemistry supplier. Five tank cars carried vinyl chloride, the monomer from which polyvinyl chloride is made, and the rest of the train held butyl acrylate, ethylene glycol monobutyl ether, isobutylene, residues of benzene and several hundred tonnes of combustible liquids and plastics. Vinyl chloride boils at minus 13 degrees and is shipped under pressure, which makes a damaged car a moving hazard for anyone within a few hundred metres. Smoke had already crossed the village of about 4,700 people, and the railroad said its priority was to prevent a catastrophic rupture.
+
+By Monday, 6 February, pressure inside one of the vinyl chloride cars had stopped falling as the contents boiled off. The state environmental agency, the federal Environmental Protection Agency and Norfolk Southern agreed on a controlled release. Crews dug a trench, routed the chemical into it and set it alight, and a plume of black smoke stood over the village for most of the afternoon. Residents inside a one mile radius, some 1,500 people, were told to leave, and the governor said the alternative was a blast that would have thrown shrapnel across the town.
+
+They came back two days later to streets that smelled of solvents. The EPA said its monitoring had found no levels of concern in the air, and readings taken by residents with hand held meters found spikes that the agency's fixed monitors had missed. Dead fish were counted in Sulphur Run, the creek that runs through the village, and the Ohio department of natural resources said the spill had killed aquatic life for five miles downstream. People reported headaches, sore throats and rashes, and the county health department told them to drink bottled water.
+
+The National Transportation Safety Board said in a preliminary report on 23 February that a trackside detector had flagged an overheating axle about thirty kilometres before the derailment and that the crew had slowed the train. The board also noted that the train was not classified as a high hazard flammable train, a category that would have required a stricter braking system, and that the rule which would have imposed electronic braking on such trains had been withdrawn in 2018 after a lobbying campaign by the industry.
+
+Norfolk Southern put the cost of the cleanup at more than 100 million dollars within a month, and the EPA ordered the company to pay for the removal of contaminated soil and water. Lawyers filed class actions for several thousand residents, and the state attorney general opened an investigation into whether the railroad had misled regulators about what the train was carrying. A bipartisan rail safety bill was drafted in the Senate that spring, and it was still waiting for a vote when the year ended.
+
+East Palestine is a village of about 4,700 people, and its politics now turn on one question. The railroad says the air and the water are safe. A part of the town does not believe it, and the federal agency that is meant to settle the argument has been trimming its own monitoring budget for a decade. The derailment took ninety seconds. The argument about it has no end in sight.
