@@ -8,7 +8,7 @@ description: "A phase 3 trial across five sites in four African countries found 
 
 Malaria kills mainly children under five, and the first vaccine to reach widespread use, RTS,S/AS01, reduced clinical episodes by roughly a third in its pivotal trial. A second candidate, R21/Matrix-M, had shown more than 75 per cent efficacy with seasonal dosing in a phase 2b study in Burkina Faso, and the phase 3 results now appear in *The Lancet* on 1 February.
 
-The trial ran at five sites in four African countries with different transmission intensities and seasonality, and enrolled children aged 5 to 36 months, a group in which the disease burden is concentrated. Participants were randomly assigned in a 2:1 ratio to receive 5 µg of R21 with 50 µg of Matrix-M or a licensed rabies vaccine as control, three doses four weeks apart and a booster twelve months after the third.
+The trial ran at five sites in four African countries with different transmission intensities and seasonality, and enrolled children aged 5 to 36 months, a group in which the disease burden is concentrated. Participants were randomly assigned in a 2:1 ratio to receive \(5\ \text{μg}\) of R21 with \(50\ \text{μg}\) of Matrix-M or a licensed rabies vaccine as control, three doses four weeks apart and a booster twelve months after the third.
 
 Half the children were recruited at two seasonal sites, where dosing was aligned to the transmission season, and the rest at standard sites with perennial transmission, where dosing followed the age-based schedule. More than 4,800 children were enrolled and followed for up to 18 months at the seasonal sites and 12 months at the standard sites, which makes this the largest efficacy dataset for the candidate.
 
