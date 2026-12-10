@@ -8,7 +8,7 @@ description: "An *E. coli* Wadjet complex cuts small plasmids once loop extrusio
 
 Bacterial defence systems that restrict plasmids have to distinguish a small foreign circle from the chromosome of the cell that owns them, and one family does it by measuring length. Wadjet complexes are SMC machines that extrude DNA loops and cleave only circles they have threaded entirely, which makes a plasmid's size its sentence. A study from the University of Lausanne and the Max Planck Institute of Biophysics has found what sets the upper limit of that sentence.
 
-The complex studied is ecJET, the Wadjet system of $E. coli$. Its behaviour follows from the extrusion mechanism: a small circle is fully extruded in a short time and presents the composite site the nuclease needs, while a large plasmid takes longer and can escape if the complex lets go first. Restriction therefore becomes sporadic as plasmid size rises, which the authors observed across a range of natural and synthetic plasmids.
+The complex studied is ecJET, the Wadjet system of *E. coli*. Its behaviour follows from the extrusion mechanism: a small circle is fully extruded in a short time and presents the composite site the nuclease needs, while a large plasmid takes longer and can escape if the complex lets go first. Restriction therefore becomes sporadic as plasmid size rises, which the authors observed across a range of natural and synthetic plasmids.
 
 Hyperactive variants broke the pattern. By selecting mutants that restrict plasmids larger than 150 kilobases efficiently, the team showed that the ceiling is not a fixed size threshold encoded in the protein but a kinetic limit. The mutants extend the time the complex holds its substrate, so the same machine can process larger circles.
 

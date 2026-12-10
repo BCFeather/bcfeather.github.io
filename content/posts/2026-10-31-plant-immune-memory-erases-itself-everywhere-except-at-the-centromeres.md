@@ -3,7 +3,7 @@ slug: "plant-immune-memory-erases-itself-everywhere-except-at-the-centromeres"
 title: "Plant immune memory erases itself everywhere except at the centromeres"
 date: "2026-10-31T18:05:00+08:00"
 categories: [science]
-description: "Switching on the DNA demethylase ROS1 in $Arabidopsis$ establishes immune memory that lasts at least a week, removes methylation along chromosome arms, and leaves transposon-rich pericentromeres untouched as small RNAs and methylation are redistributed there."
+description: "Switching on the DNA demethylase ROS1 in *Arabidopsis* establishes immune memory that lasts at least a week, removes methylation along chromosome arms, and leaves transposon-rich pericentromeres untouched as small RNAs and methylation are redistributed there."
 ---
 
 Plants can remember a pathogen encounter for days or weeks, and the memory is carried in chromatin rather than in antibodies. How such a memory is written and how it is erased have been separate questions, and a study from the University of Sheffield has now watched both processes in the same system.

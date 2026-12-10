@@ -6,7 +6,7 @@ categories: [science]
 description: "Calicheamicin kills bacteria well and patients badly, so a Koch Institute team built a conjugate that only switches on at a protease in infected tissue and paired it with a long-circulating bacterial self-resistance enzyme that neutralizes whatever escapes."
 ---
 
-Antibiotic discovery keeps producing molecules that work in a dish and fail in a person, and the usual reason is that the dose which kills the bacterium also damages the host. Calicheamicin is an extreme case: the enediyne from $Micromonospora\ echinospora$ is one of the most potent cytotoxins known, and its toxicity to humans has confined it to antibody-drug conjugates in oncology. A team at the Koch Institute has now made it usable as an antimicrobial by changing where it acts and by supplying an antidote for where it should not.
+Antibiotic discovery keeps producing molecules that work in a dish and fail in a person, and the usual reason is that the dose which kills the bacterium also damages the host. Calicheamicin is an extreme case: the enediyne from *Micromonospora echinospora* is one of the most potent cytotoxins known, and its toxicity to humans has confined it to antibody-drug conjugates in oncology. A team at the Koch Institute has now made it usable as an antimicrobial by changing where it acts and by supplying an antidote for where it should not.
 
 The first component is a conditionally active conjugate. Calicheamicin is attached through a peptide linker that is cleaved by a protease present in infected tissue, so the drug is inert in circulation and is released where bacteria are growing. The design follows the logic of prodrugs, with the trigger being a property of the infection rather than of the drug.
 
