@@ -10,7 +10,7 @@ Forty years ago chemists proposed that organic chemistry in space begins with th
 
 The observations come from a disk in the Orion star-forming region, and the identification rests on emission features at the wavelengths where the ion's vibrational bands fall. A detection in a disk, rather than in a diffuse cloud, places the chemistry in the region where planets assemble, which is the region that matters for the organic inventory delivered to them. A detection in a diffuse cloud would leave open whether the ion survives the collapse that builds a disk.
 
-Ultraviolet light does the work. The disk is irradiated by its young star, and the models that reproduce the emission require a radiation field strong enough to ionise methane and its precursors near the surface of the disk. Gas-phase chemistry is therefore activated by stellar photons. Deeper down, dust shields the gas and the ion disappears, which is why the emission comes from a layer rather than from the whole disk.
+Ultraviolet light does the work. The disk is irradiated by its young star, and the models that reproduce the emission require a radiation field strong enough to ionize methane and its precursors near the surface of the disk. Gas-phase chemistry is therefore activated by stellar photons. Deeper down, dust shields the gas and the ion disappears, which is why the emission comes from a layer rather than from the whole disk.
 
 That matters for the grain-surface picture. Ices on grains are where methanol and more complex species are known to form, and nobody disputes their role in cold regions. The methyl cation shows that the same disk supports a second, gas-phase route at heights where grains are warm and the ultraviolet is strong.
 

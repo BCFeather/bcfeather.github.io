@@ -6,7 +6,7 @@ categories: [business]
 description: "The Writers Guild of America stopped work on 2 May after the studios refused minimum staffing in writers' rooms and a new formula for streaming residuals, and the late-night shows went dark at once."
 ---
 
-Television writers in America stopped work on 2 May, after the Writers Guild of America and the studios failed to reach a contract by the deadline of that evening. Picket lines went up outside the studios in Los Angeles and New York the following morning, and the late-night talk shows went to repeats within a day. The guild represents about eleven thousand writers, and the strike authorisation had passed with a majority close to ninety-eight per cent.
+Television writers in America stopped work on 2 May, after the Writers Guild of America and the studios failed to reach a contract by the deadline of that evening. Picket lines went up outside the studios in Los Angeles and New York the following morning, and the late-night talk shows went to repeats within a day. The guild represents about eleven thousand writers, and the strike authorization had passed with a majority close to ninety-eight per cent.
 
 Pay sits at the centre of the dispute. The median income of a writer in television has fallen by about a quarter in real terms over the past five years, and the minimum rates in the agreement had not kept pace with the number of episodes a writer is expected to deliver. The studios offered increases of between five and six per cent a year, and the guild asked for more, and for a share of the revenue that the streaming services now take from the international market.
 

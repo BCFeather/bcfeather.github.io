@@ -1,12 +1,12 @@
 ---
 slug: "the-supreme-court-strikes-down-the-tariffs"
 title: "The Supreme Court strikes down the tariffs"
-date: "2026-02-20T20:00:00+08:00"
+date: "2026-02-20T20:10:00+08:00"
 categories: [news]
-description: "The Supreme Court ruled on 20 February that the emergency powers act does not authorise the global tariffs, and the White House answered the same afternoon with a 10 per cent levy on a different statute."
+description: "The Supreme Court ruled on 20 February that the emergency powers act does not authorize the global tariffs, and the White House answered the same afternoon with a 10 per cent levy on a different statute."
 ---
 
-The Supreme Court ruled on 20 February that the International Emergency Economic Powers Act does not authorise the president to impose the tariffs on the imports from most of the world, and the White House answered the same afternoon with a 10 per cent levy announced under a different statute. The opinion was written by the chief justice, the vote was 6 to 3, and the judgment covers the duties collected since the spring of 2025. The case came from the importers and the twelve states that sued.
+The Supreme Court ruled on 20 February that the International Emergency Economic Powers Act does not authorize the president to impose the tariffs on the imports from most of the world, and the White House answered the same afternoon with a 10 per cent levy announced under a different statute. The opinion was written by the chief justice, the vote was 6 to 3, and the judgment covers the duties collected since the spring of 2025. The case came from the importers and the twelve states that sued.
 
 The case turned on the statute. The 1977 law allows the president to regulate the transactions in a national emergency, the administration read the word regulate as the power to set the duties, and the Court held that the Congress has reserved the tariff to itself under the constitution. A law written for the sanctions is one that the judges refused to read as the tax. The law has been used for the sanctions on Iran and the assets of the central banks. The Court divided on the meaning of the word regulate.
 

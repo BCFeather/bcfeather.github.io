@@ -1,9 +1,9 @@
 ---
 slug: "autoantibodies-against-nephrin-drive-a-common-childhood-kidney-disease"
 title: "Autoantibodies against nephrin drive a common childhood kidney disease"
-date: "2024-05-25T09:00:00+08:00"
+date: "2024-05-25T09:03:00+08:00"
 categories: [science]
-description: "Antibodies to the slit diaphragm protein nephrin turned up in 44 per cent of adults with minimal change disease, 52 per cent of children with idiopathic nephrotic syndrome and up to 90 per cent of untreated active cases, and immunising mice reproduced the disease."
+description: "Antibodies to the slit diaphragm protein nephrin turned up in 44 per cent of adults with minimal change disease, 52 per cent of children with idiopathic nephrotic syndrome and up to 90 per cent of untreated active cases, and immunizing mice reproduced the disease."
 ---
 
 Nephrotic syndrome in a child appears as puffiness around the eyes, a foamy urine and a weight that rises in a week. The kidney filters leak protein, the cause is invisible on biopsy, and the treatment is steroids that work in most children and poison the rest. The kidney filters about 180 litres a day, and the slit diaphragm is the last barrier before protein reaches the urine.
@@ -14,7 +14,7 @@ The cohort covered 539 patients, 357 adults and 182 children, with 117 controls,
 
 Prevalence rose with disease activity. Among patients with active disease who were not on immunosuppression, the figure reached 69 per cent in adults and 90 per cent in children, and antibody levels tracked the course of the illness in both directions. A titre that rises before a relapse would give a clinician a warning that a protein leak cannot provide.
 
-An immunisation experiment supplied the causal test. Mice immunised with recombinant nephrin developed nephrotic syndrome with a minimal-change-like appearance, IgG deposited at the slit diaphragm, nephrin was phosphorylated and the podocyte cytoskeleton collapsed, which is the sequence a biopsy cannot show. Immunisation with recombinant nephrin reproduced the phenotype, which is the strongest evidence a mouse model can offer.
+An immunization experiment supplied the causal test. Mice immunized with recombinant nephrin developed nephrotic syndrome with a minimal-change-like appearance, IgG deposited at the slit diaphragm, nephrin was phosphorylated and the podocyte cytoskeleton collapsed, which is the sequence a biopsy cannot show. Immunization with recombinant nephrin reproduced the phenotype, which is the strongest evidence a mouse model can offer.
 
 If the antibody is the cause, the treatment changes. Steroids suppress the immune system broadly, while an antibody that removes anti-nephrin or blocks its binding would be specific, and a assay that measures the titre would let a clinician stop treatment when the antibody disappears rather than when the protein leak does. An assay that measures the titre would let a clinician stop steroids when the antibody disappears rather than when the protein leak does.
 

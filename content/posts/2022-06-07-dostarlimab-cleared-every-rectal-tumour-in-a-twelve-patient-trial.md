@@ -1,7 +1,7 @@
 ---
 slug: "dostarlimab-cleared-every-rectal-tumour-in-a-twelve-patient-trial"
 title: "Six months of dostarlimab left no detectable tumour in any of twelve patients with locally advanced rectal cancer"
-date: "2022-06-07T09:00:00+08:00"
+date: "2022-06-07T09:03:00+08:00"
 categories: [science]
 description: "Twelve patients with mismatch repair-deficient rectal cancer received dostarlimab alone for six months and all twelve had a clinical complete response, with no grade 3 adverse event and no surgery during follow-up of up to 25 months."
 ---
@@ -12,7 +12,7 @@ The trial gave dostarlimab alone every three weeks for six months to patients wi
 
 All twelve had a clinical complete response, with no tumour visible on magnetic resonance imaging, positron emission tomography, endoscopy, digital rectal examination or biopsy. None had received chemoradiotherapy or surgery, and none had progressed or recurred during follow-up that ranged from six to twenty-five months. No adverse event of grade 3 or higher was reported.
 
-A complete response rate of 100 per cent in twelve patients has a wide confidence interval, and the lower bound of 74 per cent is the number a sceptic should quote. The trial is single-arm, so the comparison is against historical controls rather than a randomised group. Single-centre recruitment and a small cohort limit how far the result travels. A hundred per cent is a small-sample artefact as often as a real effect, and the interval is the honest statement of that.
+A complete response rate of 100 per cent in twelve patients has a wide confidence interval, and the lower bound of 74 per cent is the number a sceptic should quote. The trial is single-arm, so the comparison is against historical controls rather than a randomized group. Single-centre recruitment and a small cohort limit how far the result travels. A hundred per cent is a small-sample artefact as often as a real effect, and the interval is the honest statement of that.
 
 Mismatch repair deficiency leaves a cell unable to correct replication errors, and the resulting burden of mutations makes the tumour look foreign to a T cell. Checkpoint blockade releases the brake on those T cells, and the response in metastatic disease had already suggested this setting would work. The trial extends the logic to tumours that have not spread, where the immune system has more time.
 

@@ -1,9 +1,9 @@
 ---
 slug: "shells-fall-along-a-border-that-had-held-for-two-years"
 title: "Shells fall along a border that had held for two years"
-date: "2022-09-13T22:00:00+08:00"
+date: "2022-09-13T22:03:00+08:00"
 categories: [news]
-description: "Artillery opens along the frontier between Armenia and Azerbaijan at night, and the hundred dead and the appeals to the treaty organisation make the worst week since the war of 2020."
+description: "Artillery opens along the frontier between Armenia and Azerbaijan at night, and the hundred dead and the appeals to the treaty organization make the worst week since the war of 2020."
 ---
 
 The shelling began along the border between Armenia and Azerbaijan on the night of the twelfth and the thirteenth of September, and the two armies fought with the artillery and with the drones, and the towns of the frontier took the fire. The villages had the cellars for the shelters, and the schools closed for the week, and the roads to the north carried the families away.
@@ -12,7 +12,7 @@ Armenia said that the hundred and five of its soldiers had died, and the side of
 
 Villages in the districts of Gegharkunik and of Syunik were hit, and the ministry said that the civilian infrastructure had been struck and that the water and the roads had been cut. The evacuees went to the halls of the towns, and the hospitals treated the wounded of the two sides.
 
-Nikol Pashinyan called the leaders of the alliance that the country belongs to and asked for the help under the treaty, and the organisation sent the mission to the border, and the officials of the union and of the West called for the ceasefire. The alliance said that the report would go to the capitals, and the union offered the help for the talks. The monitors said that the line had the posts of the old maps, and the officers of the two sides said that the talks would need the weeks.
+Nikol Pashinyan called the leaders of the alliance that the country belongs to and asked for the help under the treaty, and the organization sent the mission to the border, and the officials of the union and of the West called for the ceasefire. The alliance said that the report would go to the capitals, and the union offered the help for the talks. The monitors said that the line had the posts of the old maps, and the officers of the two sides said that the talks would need the weeks.
 
 Ministers of the two countries met in the hours after the appeal and the truce was agreed, and the monitors said that the firing had stopped on the line, and the officials said that the commission would meet on the demarcation. The foreign ministers met again in the weeks that followed, and the texts of the peace had the points of the demarcation and of the transport.
 

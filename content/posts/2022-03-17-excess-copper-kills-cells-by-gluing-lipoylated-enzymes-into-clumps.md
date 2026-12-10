@@ -1,7 +1,7 @@
 ---
 slug: "excess-copper-kills-cells-by-gluing-lipoylated-enzymes-into-clumps"
 title: "Excess copper kills cells by gluing lipoylated enzymes into clumps"
-date: "2022-03-17T11:05:00+08:00"
+date: "2022-03-17T11:08:00+08:00"
 categories: [science]
 description: "Copper binds the lipoylated enzymes of the tricarboxylic acid cycle, aggregates them and strips iron-sulfur proteins, a regulated death distinct from apoptosis and ferroptosis."
 ---
@@ -10,7 +10,7 @@ Copper is required by every cell, and it turns toxic above a concentration that 
 
 Cells loaded with copper through an ionophore die in a way that inhibitors of apoptosis and of ferroptosis do not prevent. Death instead requires mitochondrial respiration, which places the target inside the organelle. The requirement for respiration separates this death from the apoptosis a cytotoxic drug triggers, since a cell can undergo apoptosis without a mitochondrion that respires.
 
-Cells without usable respiration survived a copper load that killed respiring cells, and the difference pointed at the tricarboxylic acid cycle. Copper binds directly to the lipoylated components of the cycle's enzyme complexes. Lipoylation, the lipoic acid modification that carries acyl groups through those complexes, is the feature the metal recognises, and the protein itself is incidental. The metal does not need to reach the enzyme's active site, which is why the effect runs independent of the complex's catalytic chemistry.
+Cells without usable respiration survived a copper load that killed respiring cells, and the difference pointed at the tricarboxylic acid cycle. Copper binds directly to the lipoylated components of the cycle's enzyme complexes. Lipoylation, the lipoic acid modification that carries acyl groups through those complexes, is the feature the metal recognizes, and the protein itself is incidental. The metal does not need to reach the enzyme's active site, which is why the effect runs independent of the complex's catalytic chemistry.
 
 Binding does damage in two steps. The lipoylated proteins aggregate, and the aggregates take the rest of the complex out of service. Iron-sulfur cluster proteins then disappear, which removes the machinery that transfers electrons. Proteotoxic stress finishes the cell, and the sequence is ordered enough to be interrupted at more than one point. Aggregation is the step a chaperone or a chelator could act on, and the paper separates it from the loss of iron-sulfur clusters that follows.
 

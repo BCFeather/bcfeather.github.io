@@ -1,7 +1,7 @@
 ---
 slug: "twelve-thousand-height-variants-account-for-nearly-all-of-the-common-heritability"
 title: "Twelve thousand height variants account for nearly all of the common heritability"
-date: "2022-10-27T09:00:00+08:00"
+date: "2022-10-27T09:03:00+08:00"
 categories: [science]
 description: "A genome-wide association study of 5.4 million people saturates the common variant map for human height while prediction in non-European ancestries stays low."
 ---
@@ -10,7 +10,7 @@ Height is one of the most heritable traits a person can measure, and the fractio
 
 Twelve thousand one hundred and eleven independent variants reach significance, and together they explain nearly all of the common single-nucleotide heritability in European samples. The variants cluster inside 7,209 segments of roughly 90 kb, and the segments cover about 21 per cent of the genome. Density varies across the genome, with hotspots enriched for genes that matter to growth. A segment of 90 kb is a region a geneticist can resolve, and 7,209 of them are few enough to enumerate in a supplement.
 
-Prediction is where the map splits by ancestry. The same 12,111 variants account for 40 per cent of phenotypic variance in European-ancestry populations and only 10 to 20 per cent elsewhere. Effect sizes and prioritised genes look similar across groups, so the gap comes from linkage disequilibrium and from allele frequencies inside the associated regions. A prediction that travels poorly is one whose portability must be measured rather than assumed, and the paper measures it.
+Prediction is where the map splits by ancestry. The same 12,111 variants account for 40 per cent of phenotypic variance in European-ancestry populations and only 10 to 20 per cent elsewhere. Effect sizes and prioritized genes look similar across groups, so the gap comes from linkage disequilibrium and from allele frequencies inside the associated regions. A prediction that travels poorly is one whose portability must be measured rather than assumed, and the paper measures it.
 
 A saturated map changes what a height study can be. Loci stop being the bottleneck, and the work moves to pathways, which the authors show can be detected with far smaller samples than causal genes require. Pathway detection is cheap and causal attribution stays expensive. A pathway is a set of genes acting together, and a set is easier to detect than the single gene a causal claim would name.
 

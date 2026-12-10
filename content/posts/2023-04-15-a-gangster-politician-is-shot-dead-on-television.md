@@ -10,7 +10,7 @@ Atiq Ahmed and his brother Ashraf were shot dead in Prayagraj on 15 April as pol
 
 Ahmed had been a member of parliament and of the state legislature, and he had been in prison since 2019 on charges that included kidnapping and murder. The police had brought him and his brother to the hospital under escort, and the state government said the assailants had been arrested at the scene within minutes. He had been a minister in the state government of Mulayam Singh Yadav, and the family had held the seat of Phulpur for decades.
 
-Record behind the case is long. Ahmed was first elected in the 1980s, and he built an organisation in the Allahabad region that combined the votes of the poor with the intimidation of the landlords. He faced more than a hundred cases, and the witnesses in several of them had been killed or had withdrawn their statements.
+Record behind the case is long. Ahmed was first elected in the 1980s, and he built an organization in the Allahabad region that combined the votes of the poor with the intimidation of the landlords. He faced more than a hundred cases, and the witnesses in several of them had been killed or had withdrawn their statements.
 
 Killing came weeks after the police shot dead his son in an encounter in Jhansi. The chief minister said the law had been allowed to take its course, and the opposition asked why a man in custody could be murdered on camera.
 

@@ -1,12 +1,12 @@
 ---
 slug: "medicare-proposes-to-cover-aduhelm-only-inside-clinical-trials"
 title: "Medicare proposes to cover Aduhelm only inside clinical trials"
-date: "2022-01-11T22:05:00+08:00"
+date: "2022-01-11T22:08:00+08:00"
 categories: [science]
 description: "A draft national coverage decision would restrict the accelerated-approved Alzheimer's drug to patients enrolled in studies, turning a fight over one molecule into a fight over what evidence the programme will accept."
 ---
 
-The Centers for Medicare and Medicaid Services proposed on 11 January to pay for aducanumab only for patients enrolled in randomised controlled trials, a draft decision that would blunt the market for a drug the Food and Drug Administration approved seven months earlier. The drug, sold as Aduhelm, clears amyloid plaques from the brain, and it is the first treatment of its class to reach the American market.
+The Centers for Medicare and Medicaid Services proposed on 11 January to pay for aducanumab only for patients enrolled in randomized controlled trials, a draft decision that would blunt the market for a drug the Food and Drug Administration approved seven months earlier. The drug, sold as Aduhelm, clears amyloid plaques from the brain, and it is the first treatment of its class to reach the American market.
 
 Approval itself was contested. An advisory committee voted against it almost unanimously, three members resigned afterwards, and the two pivotal trials disagreed with each other: one suggested a slowing of decline, the other found nothing. The agency granted accelerated approval on the strength of the plaque removal as a surrogate marker, and it required a confirmatory trial that will not report for years. Regulators had also narrowed the label to patients with mild cognitive impairment, which quietly shrank the population that the approval appeared to cover. Biogen, the manufacturer, had already halved the price to 28,200 dollars a year in December.
 

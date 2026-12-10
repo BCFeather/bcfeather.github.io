@@ -1,12 +1,12 @@
 ---
 slug: "abu-dhabi-leaves-the-quota-room-after-sixty-years"
 title: "Abu Dhabi leaves the quota room after sixty years"
-date: "2026-05-03T22:00:00+08:00"
+date: "2026-05-03T22:03:00+08:00"
 categories: [economy]
 description: "The Emirates left OPEC and OPEC+ on 1 May with 4.85 million barrels a day of capacity and a quota of about 3.5, and it chose a week when the strait was shut so that the exit would cost the market nothing."
 ---
 
-The Emirates left the Organisation of Petroleum Exporting Countries and the wider OPEC+ arrangement on 1 May, ending a membership that began in 1967 and making it the second Gulf state to walk out in seven years. The decision was announced on 28 April, three days before it took effect, and it had been prepared for about three years according to the president's diplomatic adviser. The cartel counted it as its third largest producer, and it counted Saudi Arabia as the first.
+The Emirates left the Organization of Petroleum Exporting Countries and the wider OPEC+ arrangement on 1 May, ending a membership that began in 1967 and making it the second Gulf state to walk out in seven years. The decision was announced on 28 April, three days before it took effect, and it had been prepared for about three years according to the president's diplomatic adviser. The cartel counted it as its third largest producer, and it counted Saudi Arabia as the first.
 
 The arithmetic explains most. Abu Dhabi National Oil Company has spent 150 billion dollars on upstream expansion over the past decade, its capacity reached 4.85 million barrels a day at the start of the year, and the company plans to reach 5 million by 2027. The quota that the alliance assigned it was about 3.5 million, which left more than a million barrels a day of idle capacity behind the taps.
 

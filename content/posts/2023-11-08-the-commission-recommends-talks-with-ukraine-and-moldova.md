@@ -1,7 +1,7 @@
 ---
 slug: "the-commission-recommends-talks-with-ukraine-and-moldova"
 title: "The commission recommends talks with Ukraine and Moldova"
-date: "2023-11-08T22:00:00+08:00"
+date: "2023-11-08T22:03:00+08:00"
 categories: [news]
 description: "The report of the European executive gives the two countries the green light for the accession negotiations and Georgia the candidate status, and the leaders will decide in December."
 ---
@@ -10,7 +10,7 @@ European Commission published its report on the enlargement on 8 November, and r
 
 Report said that Ukraine had completed the four of the seven conditions that the commission had set, and it named the reform of the courts and the fight against the corruption. he report said that Ukraine had completed the four of the seven conditions that the commission had set, and it named the reform of the courts and the fight against the corruption and the law on the national minorities, and it said that the work on the remaining three would continue.
 
-Moldova received the recommendation with the conditions on the justice and on the energy, and Georgia was told that it would get the status on the understanding that the political polarisation would ease and that the government would break the influence of the oligarch. Georgia was told that it would get the status on the understanding that the political polarisation would ease and that the government would break the influence of the oligarch.
+Moldova received the recommendation with the conditions on the justice and on the energy, and Georgia was told that it would get the status on the understanding that the political polarization would ease and that the government would break the influence of the oligarch. Georgia was told that it would get the status on the understanding that the political polarization would ease and that the government would break the influence of the oligarch.
 
 Timing was the message, and the report came in the second year of the war, and the officials in Brussels said that the offer of the membership was the answer to the Russian pressure. The report came in the second year of the war, and the officials in Brussels said that the offer of the membership was the answer to the Russian pressure, and the president of the commission said that the enlargement was the investment in the security of the continent.
 

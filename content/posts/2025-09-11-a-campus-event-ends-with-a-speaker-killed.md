@@ -6,7 +6,7 @@ categories: [news]
 description: "A gunman shot a conservative activist at Utah Valley University on 10 September, and the killing set off a week of argument about political violence and about who could speak."
 ---
 
-A gunman shot and killed a conservative activist at Utah Valley University on 10 September, at an outdoor event that had drawn about 3,000 people. The speaker was hit in the neck from a roof 140 yards away, and he died in hospital an hour later. The event was the first of a tour of 15 campuses, and the organisers had booked an outdoor plaza because the hall they had reserved held only 500.
+A gunman shot and killed a conservative activist at Utah Valley University on 10 September, at an outdoor event that had drawn about 3,000 people. The speaker was hit in the neck from a roof 140 yards away, and he died in hospital an hour later. The event was the first of a tour of 15 campuses, and the organizers had booked an outdoor plaza because the hall they had reserved held only 500.
 
 The suspect was a 22-year-old from a town 30 miles away, and he was arrested after his father called the police. The rifle was a bolt-action weapon bought legally in 2023, and the state's investigation found writings that referred to the speaker's political positions. The suspect had been a student at the university for one semester in 2021, and the police said he had practised at a range in the weeks before. The police recovered a notebook with 12 pages of writing, and the state's filing says the route to the roof had been scouted twice.
 

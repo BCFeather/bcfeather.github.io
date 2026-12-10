@@ -1,14 +1,14 @@
 ---
 slug: "one-population-of-lumbar-interneurons-is-required-to-walk-again-after-paralysis"
 title: "One population of lumbar interneurons is required to walk again after paralysis"
-date: "2022-11-09T08:00:00+08:00"
+date: "2022-11-09T08:03:00+08:00"
 categories: [science]
 description: "Mouse and human data identify an excitatory interneuron cluster that becomes essential for walking only after spinal cord injury, and whose activity reproduces epidural stimulation."
 ---
 
 Epidural stimulation of the lumbar spinal cord, delivered alongside intensive rehabilitation, has restored walking in nine people with chronic spinal cord injury, and the recovery came with a surprise. Neuronal activity in the lumbar cord fell during walking rather than rising, which is the opposite of what a region doing more work should show. The authors read the fall as a signature of activity-dependent selection, on the theory that a few subpopulations take over the task and the rest quieten. Modelling the therapy in mice gave them a way to test that reading.
 
-Single-nucleus RNA sequencing and spatial transcriptomics were applied to the spinal cords of the modelled mice, which produced a molecular atlas of recovery resolved in cell type and in position. Cell type and spatial prioritisation then ranked the candidates. A single cluster of excitatory interneurons nested within the intermediate laminae stood out, and the cluster was small enough to name. A spatial atlas that resolves a behaviour needs the cell types to be recoverable from fixed tissue, and the sequencing here ran on nuclei rather than on whole cells.
+Single-nucleus RNA sequencing and spatial transcriptomics were applied to the spinal cords of the modelled mice, which produced a molecular atlas of recovery resolved in cell type and in position. Cell type and spatial prioritization then ranked the candidates. A single cluster of excitatory interneurons nested within the intermediate laminae stood out, and the cluster was small enough to name. A spatial atlas that resolves a behaviour needs the cell types to be recoverable from fixed tissue, and the sequencing here ran on nuclei rather than on whole cells.
 
 That cluster is dispensable in an intact animal, since walking proceeds without it before injury. After injury it becomes essential for the recovery that stimulation produces, a different role from the one it plays in a healthy cord. Augmenting its activity phenocopied the recovery, and ablating it prevented the spontaneous recovery that follows a moderate injury. Necessity and sufficiency in the same population is the strongest form of evidence a circuit claim can carry.
 

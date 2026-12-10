@@ -1,7 +1,7 @@
 ---
 slug: "kyiv-changes-its-prime-minister-in-the-middle-of-a-war"
 title: "Kyiv changes its prime minister in the middle of a war"
-date: "2026-07-16T22:00:00+08:00"
+date: "2026-07-16T22:03:00+08:00"
 categories: [news]
 description: "The Ukrainian parliament accepted the resignation of Prime Minister Yulia Svyrydenko on 14 July and approved Serhii Koretsky as her successor two days later, in a reshuffle that the presidency described as a change of economic management."
 ---
@@ -14,6 +14,6 @@ Its two officeholders represent two styles of management. The outgoing prime min
 
 Parliament's arithmetic is the constraint on any cabinet. The coalition has held a majority since 2019, the parties that support the president have lost seats to the new movements in the polls, and the votes on the appointments have been carried with the help of the groups that are not formally in the coalition. A government that is approved by a working majority is a government that governs by negotiation with its own chamber. The budget for next year is due in September.
 
-War is the frame that makes the reshuffle a small event. The front has been static for the spring, the drones and the missiles have been aimed at the grid and at the cities, and the mobilisation law that the parliament passed last year has been the most unpopular measure of the term. A government that changes its economic management in the middle of that is a government that is trying to fix the file that the voters feel.
+War is the frame that makes the reshuffle a small event. The front has been static for the spring, the drones and the missiles have been aimed at the grid and at the cities, and the mobilization law that the parliament passed last year has been the most unpopular measure of the term. A government that changes its economic management in the middle of that is a government that is trying to fix the file that the voters feel.
 
 What the change does not alter is the dependence on the partners. The budget support, the weapons and the air defence come from the European Union and from the United States, and the officials who manage those relationships are the ones who keep the state running. A prime minister who leaves and one who arrives both inherit the same ledger, and the ledger is written in currencies that the parliament does not control. The donors have asked for the audit of the reconstruction fund.

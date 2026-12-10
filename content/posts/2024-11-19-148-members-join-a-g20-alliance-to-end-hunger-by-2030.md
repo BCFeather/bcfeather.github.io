@@ -3,12 +3,12 @@ slug: "148-members-join-a-g20-alliance-to-end-hunger-by-2030"
 title: "148 members join a G20 alliance to end hunger by 2030"
 date: "2024-11-19T20:25:00+08:00"
 categories: [economy]
-description: "Brazil launched the Global Alliance Against Hunger and Poverty at the Rio summit on 18 November with 82 countries, the African Union, the European Union and 55 other organisations as founding members."
+description: "Brazil launched the Global Alliance Against Hunger and Poverty at the Rio summit on 18 November with 82 countries, the African Union, the European Union and 55 other organizations as founding members."
 ---
 
 On 18 November, at the G20 leaders' summit in Rio de Janeiro, Brazil launched the Global Alliance Against Hunger and Poverty, and Lula da Silva opened the session with a number: 733 million people undernourished.
 
-Founding membership came to 148, of which 82 were countries. The African Union and the European Union joined as institutions, alongside 24 international organisations, 9 international financial institutions and 31 philanthropic and non-governmental bodies.
+Founding membership came to 148, of which 82 were countries. The African Union and the European Union joined as institutions, alongside 24 international organizations, 9 international financial institutions and 31 philanthropic and non-governmental bodies.
 
 Arithmetic explains the emphasis. The G20 accounts for about 85 per cent of global GDP, 75 per cent of trade in goods and services and two-thirds of the world's population, which makes it the only forum where a hunger commitment could plausibly reach the countries that matter. The 733 million figure comes from the Food and Agriculture Organization's own count and has barely moved in a decade, which is why Brazil built the alliance around delivery, having tried declarations before.
 

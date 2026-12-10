@@ -1,7 +1,7 @@
 ---
 slug: "live-parrots-crossed-the-andes-for-feathers-a-millennium-before-the-incas"
 title: "Live parrots crossed the Andes for feathers a millennium before the Incas"
-date: "2026-03-11T10:00:00+08:00"
+date: "2026-03-11T10:03:00+08:00"
 categories: [culture]
 description: "Live parrots crossed the Andes for feathers a millennium before the Incas"
 ---
@@ -18,4 +18,4 @@ Live birds therefore crossed the Andes, carried hundreds of kilometres over pass
 
 Feathers were markers of status across the Americas, and the trade that supplied them has been inferred from the objects themselves. The genetic and isotopic evidence adds the animals themselves as witnesses, since a feather records where its owner hatched and what it ate. Ychsma ceramics and textiles already suggested long-distance exchange, and the feathers confirm it in animal material.
 
-Ychsma society preceded the Inca expansion by centuries, and a trade network of this reach at that date argues for an economy organised well beyond a single valley. The birds are the clearest evidence, because macaws do not fly over the high Andes on their own and a feather cannot walk to the coast. Macaws are long-lived and learn to speak, which makes them valuable alive and explains why traders carried them rather than plucking them in the forest. A bird carried over a pass arrives alive only if water, fruit and shelter are found along the way, which makes the route a chain of negotiations as much as a track.
+Ychsma society preceded the Inca expansion by centuries, and a trade network of this reach at that date argues for an economy organized well beyond a single valley. The birds are the clearest evidence, because macaws do not fly over the high Andes on their own and a feather cannot walk to the coast. Macaws are long-lived and learn to speak, which makes them valuable alive and explains why traders carried them rather than plucking them in the forest. A bird carried over a pass arrives alive only if water, fruit and shelter are found along the way, which makes the route a chain of negotiations as much as a track.

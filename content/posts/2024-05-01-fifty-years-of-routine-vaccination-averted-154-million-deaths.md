@@ -1,9 +1,9 @@
 ---
 slug: "fifty-years-of-routine-vaccination-averted-154-million-deaths"
 title: "Fifty years of routine vaccination averted 154 million deaths"
-date: "2024-05-01T09:00:00+08:00"
+date: "2024-05-01T09:03:00+08:00"
 categories: [society]
-description: "A modelling study of the WHO immunisation programme since 1974 credits it with 154 million deaths averted, 10.2 billion years of full health gained and 40 per cent of the fall in global infant mortality."
+description: "A modelling study of the WHO immunization programme since 1974 credits it with 154 million deaths averted, 10.2 billion years of full health gained and 40 per cent of the fall in global infant mortality."
 ---
 
 A vaccine is judged by the disease it prevents, and a programme is judged by something larger. The Expanded Programme on Immunization began in 1974 with six antigens and now reaches most of the world's children, and its fiftieth year produced the first attempt to count what it has done in a single currency. Six antigens in 1974 became fourteen pathogens today, and each addition changed the arithmetic of what a programme is worth.

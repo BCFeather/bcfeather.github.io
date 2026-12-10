@@ -1,7 +1,7 @@
 ---
 slug: "a-whole-slide-model-aligns-pathology-images-with-their-reports"
 title: "A whole-slide model aligns pathology images with their reports"
-date: "2025-11-01T09:00:00+08:00"
+date: "2025-11-01T09:03:00+08:00"
 categories: [technology]
 description: "TITAN was pretrained on 335,645 whole-slide images and their reports plus 423,122 synthetic captions, and it retrieves rare cancers and writes reports without fine-tuning."
 ---
@@ -18,4 +18,4 @@ Rare disease retrieval is the task that justifies the design. A cancer seen twic
 
 Captions are a compromise. Pathology reports are terse, inconsistent and written for a clinician who already knows the case, so a generative model was used to expand them into sentences that describe what the tissue looks like. Synthetic text inherits the errors of its generator, and the paper reports the effect through ablations rather than through assertion. The synthetic captions were priced through ablations, which is the only way to value a generated corpus.
 
-What remains unresolved is validation. Generalisation across institutions is the claim, and the evidence comes from datasets that share scanners and staining protocols to a degree that routine deployment does not. Stain variation is the oldest problem in the field, and a foundation model does not remove it. A model validated on friendly data and deployed on unfriendly data fails quietly, and the field has a history of that failure.
+What remains unresolved is validation. Generalization across institutions is the claim, and the evidence comes from datasets that share scanners and staining protocols to a degree that routine deployment does not. Stain variation is the oldest problem in the field, and a foundation model does not remove it. A model validated on friendly data and deployed on unfriendly data fails quietly, and the field has a history of that failure.

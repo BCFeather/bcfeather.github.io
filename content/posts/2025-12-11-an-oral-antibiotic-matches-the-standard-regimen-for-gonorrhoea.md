@@ -1,14 +1,14 @@
 ---
 slug: "an-oral-antibiotic-matches-the-standard-regimen-for-gonorrhoea"
 title: "An oral antibiotic matches the standard regimen for gonorrhoea"
-date: "2025-12-11T09:00:00+08:00"
+date: "2025-12-11T09:03:00+08:00"
 categories: [science]
 description: "In a phase 3 trial of 930 patients, a single 3 gram oral dose of zoliflodacin cured 90.9 per cent against 96.2 per cent for ceftriaxone plus azithromycin, inside the 12 point non-inferiority margin."
 ---
 
 Gonorrhoea has become resistant to every antibiotic the field has deployed, and the current regimen is the last reliable one. Ceftriaxone is injected, which limits who can be treated where, and azithromycin was added to slow resistance rather than because it was needed. A new oral drug would change the logistics and the epidemiology. Resistance is a numbers game, and the numbers have moved against the last reliable regimen for a decade.
 
-A phase 3 trial in *The Lancet* on 11 December compares zoliflodacin, a first-in-class oral spiropyrimidinetrione that inhibits DNA gyrase, with the standard combination. Nine hundred and thirty participants across five countries were randomised two to one to a single 3 gram oral dose or to intramuscular ceftriaxone plus oral azithromycin. Microbiologists were masked to assignment. A new mechanism is worth more than a new molecule, since cross-resistance is what ruins a replacement.
+A phase 3 trial in *The Lancet* on 11 December compares zoliflodacin, a first-in-class oral spiropyrimidinetrione that inhibits DNA gyrase, with the standard combination. Nine hundred and thirty participants across five countries were randomized two to one to a single 3 gram oral dose or to intramuscular ceftriaxone plus oral azithromycin. Microbiologists were masked to assignment. A new mechanism is worth more than a new molecule, since cross-resistance is what ruins a replacement.
 
 The primary end point was microbiological cure at the test of cure, six days after treatment, in the population without baseline resistance to either comparator drug. Cure was 90.9 per cent with zoliflodacin and 96.2 per cent with the combination. The difference of 5.3 percentage points had a confidence interval from 1.4 to 8.6, which sits inside the prespecified 12 point margin. A margin of 12 points is generous for an antibiotic trial, and it reflects how hard the disease is to study.
 

@@ -6,7 +6,7 @@ categories: [economy]
 description: "Ekrem Imamoglu, the opposition's likely presidential candidate, was detained with about 100 others, the lira lost 12 per cent in a morning and the central bank sold dollars it had spent a year accumulating."
 ---
 
-Istanbul's public prosecutor detained the city's mayor on the morning of 19 March, along with about 100 other people, on charges of corruption and of aiding a terrorist organisation. Ekrem Imamoglu, who had won the city twice against the governing party's candidates, was the opposition's most likely challenger at the next presidential election. He has been mayor since 2019 and had been expected to be nominated at a party congress in the spring.
+Istanbul's public prosecutor detained the city's mayor on the morning of 19 March, along with about 100 other people, on charges of corruption and of aiding a terrorist organization. Ekrem Imamoglu, who had won the city twice against the governing party's candidates, was the opposition's most likely challenger at the next presidential election. He has been mayor since 2019 and had been expected to be nominated at a party congress in the spring.
 
 Markets reacted within hours. The lira fell about 12 per cent against the dollar within hours, its largest single-day move in years, and the central bank sold foreign currency to slow it. The stock exchange's main index fell 7 per cent and trading in several contracts was halted. The governor of the central bank had been replaced twice in two years, and the programme the market trusted was written by the current one, who took office in February 2024.
 

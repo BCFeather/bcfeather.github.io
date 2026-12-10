@@ -1,14 +1,14 @@
 ---
 slug: "a-crconi-alloy-reaches-a-fracture-toughness-of-459-at-twenty-kelvin"
 title: "A CrCoNi alloy reaches a fracture toughness of 459 at twenty kelvin"
-date: "2022-12-02T16:00:00+08:00"
+date: "2022-12-02T16:03:00+08:00"
 categories: [science]
 description: "Crack initiation at 459 megapascal square-root metres and growth above 540 in an equiatomic alloy, from a sequence of mechanisms that act together."
 ---
 
 Fracture toughness measures the energy a crack needs to advance, and a value near 459 megapascal square-root metres is high for any metal. The measurement at twenty kelvin is the striking part, since cold usually embrittles an alloy. A crack that needs more energy than the metal's yield stress implies is a crack the material blunts before it runs. A metal that blunts a crack spreads the strain over a larger volume, and a larger volume is what raises the energy the crack needs.
 
-CrCoNi and CrMnFeCoNi are near-equiatomic alloys with a single face-centred cubic phase. Their toughness at cryogenic temperature had been inferred from ductility, and the authors measured crack initiation and growth directly instead. An alloy of several elements in equal measure is a solid solution whose configurational entropy stabilises the single phase. A single phase is what makes the mechanisms comparable, since a second phase would carry its own strength and its own failure.
+CrCoNi and CrMnFeCoNi are near-equiatomic alloys with a single face-centred cubic phase. Their toughness at cryogenic temperature had been inferred from ductility, and the authors measured crack initiation and growth directly instead. An alloy of several elements in equal measure is a solid solution whose configurational entropy stabilizes the single phase. A single phase is what makes the mechanisms comparable, since a second phase would carry its own strength and its own failure.
 
 CrCoNi gave a crack-initiation toughness of 459, and CrMnFeCoNi gave 262 in the same units. Crack growth in CrCoNi exceeded 540 after 2.25 millimetres of stable cracking, so the material resisted further advance as the crack lengthened. A toughness that rises during growth is unusual, since most metals lose resistance as a crack lengthens and the tip sharpens. A rising curve is the signature of a material that hardens while it deforms.
 

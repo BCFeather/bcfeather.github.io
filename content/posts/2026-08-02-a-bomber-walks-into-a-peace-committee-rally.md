@@ -1,14 +1,14 @@
 ---
 slug: "a-bomber-walks-into-a-peace-committee-rally"
 title: "A bomber walks into a peace committee rally"
-date: "2026-08-02T22:00:00+08:00"
+date: "2026-08-02T22:03:00+08:00"
 categories: [news]
 description: "A suicide attack at a gathering of an anti-militant committee in Kabal in Swat killed 14 people and wounded 24 on 2 August, the deadliest strike in the valley since the campaign against the committees resumed."
 ---
 
-A suicide bomber struck a gathering of an anti-militant committee in Kabal, in the Swat valley, on 2 August, killing 14 people and wounding 24, according to the police in Khyber Pakhtunkhwa. The meeting was a rally of the village defence committees that have been organised against the insurgents, the bomber reached the crowd on foot, and the district administration confirmed the toll in the afternoon. The police cordoned the square and the ambulances came from Mingora.
+A suicide bomber struck a gathering of an anti-militant committee in Kabal, in the Swat valley, on 2 August, killing 14 people and wounding 24, according to the police in Khyber Pakhtunkhwa. The meeting was a rally of the village defence committees that have been organized against the insurgents, the bomber reached the crowd on foot, and the district administration confirmed the toll in the afternoon. The police cordoned the square and the ambulances came from Mingora.
 
-The committees are the institution that the attack was aimed at. The villages of Swat formed the committees in 2007 and 2008, they were the force that pushed the militants out before the army's operation of 2009, and they have been revived since 2022 as the insurgents returned to the valley. A committee is a group of neighbours who agree to report the strangers and to guard the roads, and it is the kind of organisation that the militants have to break and not fight. The stipends have been paid since the revival began.
+The committees are the institution that the attack was aimed at. The villages of Swat formed the committees in 2007 and 2008, they were the force that pushed the militants out before the army's operation of 2009, and they have been revived since 2022 as the insurgents returned to the valley. A committee is a group of neighbours who agree to report the strangers and to guard the roads, and it is the kind of organization that the militants have to break and not fight. The stipends have been paid since the revival began.
 
 Its recent history is the reason the attack carries weight. Swat was a tourist destination before 2007, the insurgency took the district administration apart, and the operation of 2009 displaced two million people in the province. A district that has rebuilt its hotels and its schools and is again losing its policemen is a district whose recovery has been interrupted twice. The tourism that returned in 2015 has been the province's argument. The hotels reopened in 2015 and the road to Kalam was rebuilt.
 

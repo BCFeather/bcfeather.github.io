@@ -1,16 +1,16 @@
 ---
 slug: "amivantamab-plus-lazertinib-beat-osimertinib-by-seven-months-of-progression-free-survival"
 title: "Amivantamab plus lazertinib beat osimertinib by seven months of progression-free survival"
-date: "2024-10-24T09:00:00+08:00"
+date: "2024-10-24T09:03:00+08:00"
 categories: [science]
 description: "In 1,074 previously untreated EGFR-mutated lung cancers, the pair reached 23.7 months of progression-free survival against 16.6 on osimertinib, at the price of more discontinuations."
 ---
 
 Osimertinib has been the first-line standard in EGFR-mutated lung cancer since 2018, and the field has spent six years looking for something to add to it. Adding a drug to a drug that works has a poor record in this disease, mostly because the toxicity arrives before the benefit. The combination pairs an antibody against EGFR and MET with a third-generation tablet inhibitor, on the theory that hitting the receptor from two directions delays the resistance that one direction selects.
 
-The MARIPOSA trial tested a combination rather than an addition, publishing in the *New England Journal of Medicine* on 24 October under a June report. It randomised 1,074 patients with previously untreated exon 19 deletion or L858R disease to amivantamab plus lazertinib, to osimertinib or to lazertinib alone, in a 2:2:1 ratio. The third arm, lazertinib alone, is what a regulator asks for, and it shows how much of the effect the oral drug carries.
+The MARIPOSA trial tested a combination rather than an addition, publishing in the *New England Journal of Medicine* on 24 October under a June report. It randomized 1,074 patients with previously untreated exon 19 deletion or L858R disease to amivantamab plus lazertinib, to osimertinib or to lazertinib alone, in a 2:2:1 ratio. The third arm, lazertinib alone, is what a regulator asks for, and it shows how much of the effect the oral drug carries.
 
-Progression-free survival was 23.7 months on the combination and 16.6 on osimertinib, a hazard ratio of 0.70 with an interval of 0.58 to 0.85. The seven-month difference is the largest seen against osimertinib in a randomised comparison. Seven months of median progression-free survival where the standard already achieves 16 is a large change in a crowded setting. The curves separate early and stay apart, which is the pattern of a benefit that begins rather than one that accumulates.
+Progression-free survival was 23.7 months on the combination and 16.6 on osimertinib, a hazard ratio of 0.70 with an interval of 0.58 to 0.85. The seven-month difference is the largest seen against osimertinib in a randomized comparison. Seven months of median progression-free survival where the standard already achieves 16 is a large change in a crowded setting. The curves separate early and stay apart, which is the pattern of a benefit that begins rather than one that accumulates.
 
 Response rates were almost identical, 86 per cent against 85 per cent, so the benefit is duration rather than depth. Among patients who responded, the median response lasted 25.8 months on the combination and 16.8 months on osimertinib. An identical response rate with a longer duration means the combination does not shrink tumours better, it keeps them shrunk.
 

@@ -12,7 +12,7 @@ The militias were the allies of the federal army in the war in Tigray. The Fano 
 
 Order was the spark that the grievance had been waiting for. The Amhara nationalists had said for years that the federal system had given the neighbouring Tigray the land and the power that belonged to them, and that the settlement of the disputed areas was a betrayal. The dissolution of the special forces removed the institution that the region had built to defend the claim.
 
-The fighting has been reported across the region and in the towns. The residents of Bahir Dar and of Gondar described the shooting in the streets and the closures of the roads, and the internet was cut in the first weeks, and the flights were suspended. The Fano are not a single organisation, and the commanders who lead them have no common political programme beyond the demand for the region.
+The fighting has been reported across the region and in the towns. The residents of Bahir Dar and of Gondar described the shooting in the streets and the closures of the roads, and the internet was cut in the first weeks, and the flights were suspended. The Fano are not a single organization, and the commanders who lead them have no common political programme beyond the demand for the region.
 
 Government has called the militias a threat to the constitutional order. The prime minister said that the emergency was a measure to restore the authority of the state, and the officials of the region who had joined the Fano were dismissed, and the president of the region resigned in the third week of August. The federal forces have retaken the towns, and the countryside has remained contested.
 

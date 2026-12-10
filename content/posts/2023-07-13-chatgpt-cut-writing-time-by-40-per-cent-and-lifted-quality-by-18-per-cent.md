@@ -6,7 +6,7 @@ categories: [science]
 description: "A preregistered experiment put 453 college-educated professionals through occupation-specific writing tasks, and the half given ChatGPT finished 40 per cent faster with output that scored 18 per cent higher."
 ---
 
-A randomised trial of ChatGPT on professional writing reports two numbers worth remembering: 40 per cent less time and 18 per cent better output. Shakked Noy and David Zhang, then at MIT, published the result in *Science* on 13 July 2023, and the design is what makes it credible. They preregistered the experiment, recruited 453 college-educated professionals, and paid each of them for work performed rather than for showing up.
+A randomized trial of ChatGPT on professional writing reports two numbers worth remembering: 40 per cent less time and 18 per cent better output. Shakked Noy and David Zhang, then at MIT, published the result in *Science* on 13 July 2023, and the design is what makes it credible. They preregistered the experiment, recruited 453 college-educated professionals, and paid each of them for work performed rather than for showing up.
 
 Each volunteer received writing tasks matched to their occupation, the sort of document a manager, analyst or consultant produces in a normal week, and each task carried a performance payment. Half the group was given ChatGPT with a brief introduction; the other half worked with the tools already on their desk. Every submission was timed and then graded against a rubric by evaluators who did not know which condition produced it. Volunteers could not pick their own topic; each task came with a brief that fixed the audience, the length and the points the document had to make.
 

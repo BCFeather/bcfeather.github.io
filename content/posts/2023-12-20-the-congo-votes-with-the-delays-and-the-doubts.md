@@ -1,7 +1,7 @@
 ---
 slug: "the-congo-votes-with-the-delays-and-the-doubts"
 title: "The Congo votes with the delays and the doubts"
-date: "2023-12-20T22:00:00+08:00"
+date: "2023-12-20T22:03:00+08:00"
 categories: [news]
 description: "Forty-four million people are registered for the general election, and the polling stations open late and close late, and the opposition says that the irregularities have spoiled the count."
 ---
@@ -12,7 +12,7 @@ Commission had registered the forty-four million voters of the hundred million p
 
 President, Felix Tshisekedi, ran for the second term, and the opposition fielded the businessman Moise Katumbi and the former governor of Katanga. he president, Felix Tshisekedi, ran for the second term, and the opposition fielded the businessman Moise Katumbi and the former governor of Katanga and the other candidates, and the nine of them had the names on the ballot. The nine of them had the names on the ballot, and the rallies of the incumbent had filled the stadiums of the capital.
 
-Election had the observers of the church and of the civil society, and the missions of the region sent the teams. he election had the observers of the church and of the civil society, and the missions of the region sent the teams, and the officials of the opposition said that the vote had been the one that the commission had organised for the incumbent. The officials of the opposition said that the vote had been the one that the commission had organised for the incumbent, and the observers said that the turnout had been the high one.
+Election had the observers of the church and of the civil society, and the missions of the region sent the teams. he election had the observers of the church and of the civil society, and the missions of the region sent the teams, and the officials of the opposition said that the vote had been the one that the commission had organized for the incumbent. The officials of the opposition said that the vote had been the one that the commission had organized for the incumbent, and the observers said that the turnout had been the high one.
 
 East of the country has the war of the M23 and of the other groups, and the millions had no station in the zones that the rebels hold. he east of the country has the war of the M23 and of the other groups, and the millions had no station in the zones that the rebels hold, and the officials said that the voting would be held in the parts that the army controls. The officials said that the voting would be held in the parts that the army controls, and the agencies said that the displacement had taken the millions from the lists.
 

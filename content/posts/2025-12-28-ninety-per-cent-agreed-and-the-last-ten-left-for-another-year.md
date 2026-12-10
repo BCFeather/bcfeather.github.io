@@ -1,7 +1,7 @@
 ---
 slug: "ninety-per-cent-agreed-and-the-last-ten-left-for-another-year"
 title: "Ninety per cent agreed and the last ten left for another year"
-date: "2025-12-28T23:00:00+08:00"
+date: "2025-12-28T23:03:00+08:00"
 categories: [news]
 description: "Zelenskyy met the president at Mar-a-Lago and said the framework was nearly complete, that the security guarantees run fifteen years, and that the territory and the sanctions are the questions that remain."
 ---
@@ -10,7 +10,7 @@ The Ukrainian president met the American one at Mar-a-Lago on 28 December and to
 
 Security is the part that is written. The American side has offered a commitment that runs 15 years and can be renewed, with the intelligence, the air defence and the weapons deliveries that the arrangement describes. The Ukrainian side had asked for 30 years and for a clause that would require the Congress to vote on any withdrawal, and it left with neither. Two of the clauses that Kyiv had asked for, a commitment against withdrawal and a term of 30 years, were replaced by a 15-year arrangement that renews itself unless a government cancels it.
 
-Territory is the part that is not. The plan that the American envoys carried to Kyiv and to Moscow in November proposed that the Ukrainian forces withdraw from the parts of Donetsk that they still hold, and that the area be administered as a demilitarised zone with international monitors. The Ukrainian side has said that it will not cede land that its constitution claims, and the Russian side has said it will not accept a freeze along the line as it stands.
+Territory is the part that is not. The plan that the American envoys carried to Kyiv and to Moscow in November proposed that the Ukrainian forces withdraw from the parts of Donetsk that they still hold, and that the area be administered as a demilitarized zone with international monitors. The Ukrainian side has said that it will not cede land that its constitution claims, and the Russian side has said it will not accept a freeze along the line as it stands.
 
 Europe is the third piece. The plan envisages a force of European troops on the contact line, and the governments that would supply them have said they will not send soldiers without an American backstop, which is the article that the American side has been unwilling to write. The French and the British have offered a brigade each, the Poles have offered logistics, and the Germans have said the question belongs in the Bundestag.
 

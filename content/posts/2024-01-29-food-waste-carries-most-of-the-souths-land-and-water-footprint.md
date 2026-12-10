@@ -1,12 +1,12 @@
 ---
 slug: "food-waste-carries-most-of-the-souths-land-and-water-footprint"
 title: "Food waste carries most of the south's land and water footprint"
-date: "2024-01-29T09:00:00+08:00"
+date: "2024-01-29T09:03:00+08:00"
 categories: [economy]
 description: "A multi-region input-output account of food loss and waste in 121 countries finds that the global south carries over 70 per cent of the land, 82 per cent of the water and 76 per cent of the greenhouse gas embedded in food that is never eaten."
 ---
 
-Food that is harvested and never eaten consumes land, water, fuel and fertiliser for nothing. The quantities are large enough that reducing waste is a standard recommendation in every food strategy, and the recommendation is usually made without knowing where the waste occurs or what it costs in resources. A country that imports food exports the land and water that grew it, and the accounting has to follow the trade.
+Food that is harvested and never eaten consumes land, water, fuel and fertilizer for nothing. The quantities are large enough that reducing waste is a standard recommendation in every food strategy, and the recommendation is usually made without knowing where the waste occurs or what it costs in resources. A country that imports food exports the land and water that grew it, and the accounting has to follow the trade.
 
 A study in *Nature Food* on 29 January builds the account. The authors combined food balance sheets with a multi-region input-output model covering 121 countries and 20 composite regions, and tracked the land, water and emissions embedded in food loss and waste from 2004 to 2014. The framework traces every kilogram of a commodity through processing, trade and consumption, and assigns the embedded resources to the stage where the loss falls.
 

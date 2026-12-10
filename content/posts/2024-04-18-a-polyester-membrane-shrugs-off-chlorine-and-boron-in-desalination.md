@@ -1,14 +1,14 @@
 ---
 slug: "a-polyester-membrane-shrugs-off-chlorine-and-boron-in-desalination"
 title: "A polyester membrane shrugs off chlorine and boron in desalination"
-date: "2024-04-18T09:00:00+08:00"
+date: "2024-04-18T09:03:00+08:00"
 categories: [technology]
 description: "Replacing the polyamide skin of a reverse osmosis membrane with a designed polyester produced complete chlorine resistance, high boron rejection and a smooth surface that resists fouling, without losing water permeability."
 ---
 
 Half the world's desalination capacity runs through a membrane that was invented in the 1970s, and the chemistry of that membrane has barely changed. A thin polyamide film passes water and rejects salt with remarkable efficiency, and it degrades when it meets chlorine, which is the cheapest way to keep a membrane clean. A thin polyamide film passes water and rejects salt with remarkable efficiency, and it degrades when it meets chlorine.
 
-A paper in *Science* on 18 April reports a membrane that trades the amide bond for an ester. The authors designed a polyester thin film and made it by co-solvent-assisted interfacial polymerisation, reacting 3,5-dihydroxy-4-methylbenzoic acid with trimesoyl chloride at the interface between water and an organic phase. The authors designed a polyester thin film and made it by co-solvent-assisted interfacial polymerisation at a water-organic interface. The reaction pairs 3,5-dihydroxy-4-methylbenzoic acid with trimesoyl chloride, and the ester bond that results is what resists oxidation.
+A paper in *Science* on 18 April reports a membrane that trades the amide bond for an ester. The authors designed a polyester thin film and made it by co-solvent-assisted interfacial polymerization, reacting 3,5-dihydroxy-4-methylbenzoic acid with trimesoyl chloride at the interface between water and an organic phase. The authors designed a polyester thin film and made it by co-solvent-assisted interfacial polymerization at a water-organic interface. The reaction pairs 3,5-dihydroxy-4-methylbenzoic acid with trimesoyl chloride, and the ester bond that results is what resists oxidation.
 
 Resulting films keep the water permeability and the salt rejection that make a thin-film composite worth using, and it adds three properties that polyamide lacks. Chlorine resistance is complete, which means a plant can disinfect with hypochlorite instead of the more expensive alternatives it currently buys. Chlorine resistance is complete, so a plant can disinfect with hypochlorite instead of the more expensive alternatives it buys today.
 
@@ -18,4 +18,4 @@ Surface roughness is low and surface energy is low, and both properties reduce f
 
 Pretreatment is the hidden cost in every desalination plant. A membrane that tolerates chlorine and resists fouling can accept water that a polyamide train would have to filter and dose first, and the paper argues that this is the route to a simpler plant. A membrane that tolerates chlorine can accept water a polyamide train would have to filter and dose first.
 
-Manufacturing is the step to commercialisation. Interfacial polymerisation is a roll-to-roll process with tight tolerances, and a new monomer has to work on the coating lines that exist. The chemistry is convincing, and the engineering is the part that decides. Interfacial polymerisation is a roll-to-roll process with tight tolerances, and a new monomer has to work on lines that already exist.
+Manufacturing is the step to commercialization. Interfacial polymerization is a roll-to-roll process with tight tolerances, and a new monomer has to work on the coating lines that exist. The chemistry is convincing, and the engineering is the part that decides. Interfacial polymerization is a roll-to-roll process with tight tolerances, and a new monomer has to work on lines that already exist.

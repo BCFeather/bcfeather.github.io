@@ -1,7 +1,7 @@
 ---
 slug: "the-faa-stops-every-flight-in-the-country-for-four-hours"
 title: "Four hours of ground stop halt every departure in the country"
-date: "2026-11-13T22:00:00+08:00"
+date: "2026-11-13T22:03:00+08:00"
 categories: [news]
 description: "The Federal Aviation Administration ordered a nationwide ground stop on 13 November that lasted four hours, the second since the attacks of 2001, and blamed ageing equipment and an overloaded system for the disruption."
 ---
@@ -16,4 +16,4 @@ Airlines described the cascade the next morning. The planes and the crews ended 
 
 Staffing is the second file. The controllers have been working the mandatory overtime since the shutdown of 2019, the academy has been graduating fewer than the retirements, and the towers in the busiest centres have been under the established numbers. A system that depends on the overtime is one where the failure is a matter of the roster. The academy graduated 1,100 controllers last year. The retirements run to 700 a year.
 
-What the outage does to the programme is the closing question. The agency's modernisation has been funded in the annual budgets and cut in the continuing resolutions, the contractors have delivered the pieces in sequence, and the airlines have been paying the fees that the trust fund collects. A halt of four hours is one that the next appropriation will be argued around. The trust fund collects 4 billion dollars a year. The modernisation plan was approved in 2018.
+What the outage does to the programme is the closing question. The agency's modernization has been funded in the annual budgets and cut in the continuing resolutions, the contractors have delivered the pieces in sequence, and the airlines have been paying the fees that the trust fund collects. A halt of four hours is one that the next appropriation will be argued around. The trust fund collects 4 billion dollars a year. The modernization plan was approved in 2018.

@@ -1,7 +1,7 @@
 ---
 slug: "fifty-five-die-at-a-school-where-aid-was-being-handed-out"
 title: "Fifty-five die at a school where aid was being handed out"
-date: "2026-11-05T22:00:00+08:00"
+date: "2026-11-05T22:03:00+08:00"
 categories: [news]
 description: "Guided bombs struck a school in Komyshuvase in the Zaporizhzhia region on 5 November while aid was being distributed, killing 55 people, and 59 more were still missing when the rescue ended."
 ---
@@ -16,4 +16,4 @@ The front has been approaching the region. The Zaporizhzhia line has moved neith
 
 Prosecutors have opened an investigation. The security service has the fragments and the flight paths, the local office has recorded the testimonies, and the case will be filed with the court that has the jurisdiction over the territory. A file of that kind is one that the warrants will be issued from later. The court has issued the warrants for four officers. The office has recorded 400 testimonies this year. The warrants are sealed until the trial.
 
-What the strike does to the aid is the closing part. The organisations have suspended the distributions within the shelling range, the convoys will run at night on the routes that the drones watch, and the people in the villages will get the parcels from the volunteers who live there. A distribution point that is struck is one where the access is reduced to the people who are already inside. The volunteers deliver the parcels on foot. The convoys now run with the electronic warfare units. The parcels weigh 12 kilograms each.
+What the strike does to the aid is the closing part. The organizations have suspended the distributions within the shelling range, the convoys will run at night on the routes that the drones watch, and the people in the villages will get the parcels from the volunteers who live there. A distribution point that is struck is one where the access is reduced to the people who are already inside. The volunteers deliver the parcels on foot. The convoys now run with the electronic warfare units. The parcels weigh 12 kilograms each.

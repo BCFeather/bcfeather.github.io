@@ -1,7 +1,7 @@
 ---
 slug: "serial-cloning-in-mice-runs-out-after-57-generations"
 title: "Serial cloning in mice runs out after 57 generations"
-date: "2026-03-25T10:00:00+08:00"
+date: "2026-03-25T10:10:00+08:00"
 categories: [science]
 description: "Serial cloning in mice runs out after 57 generations"
 ---
@@ -14,7 +14,7 @@ Cloning continued to 57 generations, and lifespan stayed normal in the animals t
 
 Placental structure changed in all-generation clones, a defect reported before and confirmed here. When late-generation cloned mice mated naturally, their grand-offspring formed normal placentas and had improved fertility, so a single round of ordinary breeding repaired what cloning had carried forward. The placental defect appeared in every all-generation clone, which is the kind of consistent marker that points to a genomic cause.
 
-Natural mating therefore appears to restore genomic integrity, which places a limit on cloning as a technology rather than on the animals themselves. Mammalian cloning has been a research tool with low success rates, and the finding explains part of that, since errors accumulate in the donor genome and are not cleared by the cloning process. Repair in the grand-offspring suggests that the mutations are cleared during meiosis and fertilisation.
+Natural mating therefore appears to restore genomic integrity, which places a limit on cloning as a technology rather than on the animals themselves. Mammalian cloning has been a research tool with low success rates, and the finding explains part of that, since errors accumulate in the donor genome and are not cleared by the cloning process. Repair in the grand-offspring suggests that the mutations are cleared during meiosis and fertilization.
 
 The result reframes sex. Sexual reproduction removes large-scale mutations that cloning preserves, and the 20-year record makes that claim empirical, with generation counts attached to each stage of decline. The 27th generation is the point where birth rates start to slide, and colonies can plan against that number. and the decline is gradual enough to be caught before a colony empties.
 

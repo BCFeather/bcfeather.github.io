@@ -1,7 +1,7 @@
 ---
 slug: "reranking-feeds-changes-partisan-animosity-in-ten-days"
 title: "Reranking feeds changes partisan animosity in ten days"
-date: "2025-11-27T09:00:00+08:00"
+date: "2025-11-27T09:03:00+08:00"
 categories: [society]
 description: "A preregistered field experiment with 1,256 participants on X reranked posts expressing partisan animosity in real time and shifted out-party feeling by more than two points on a 100-point thermometer."
 ---
@@ -12,7 +12,7 @@ A study in *Science* on 27 November works around the ownership problem with a br
 
 An effect was measurable. Decreasing exposure to that content reduced out-party animosity by more than two points on a 100-point feeling thermometer, and increasing it raised animosity by a similar amount. The shifts were symmetric and showed no detectable difference between Republicans and Democrats. Symmetry across parties makes the effect a property of the content rather than of an audience.
 
-Two points is small and it is causal. Observational work has struggled to separate exposure from selection, since angry people seek angry content, and a randomised reranking removes that ambiguity. A field experiment of ten days also has the property that its subjects did not choose the treatment, which is the only way to answer the question. Two points on a thermometer is small and causal, a combination that observational work cannot produce.
+Two points is small and it is causal. Observational work has struggled to separate exposure from selection, since angry people seek angry content, and a randomized reranking removes that ambiguity. A field experiment of ten days also has the property that its subjects did not choose the treatment, which is the only way to answer the question. Two points on a thermometer is small and causal, a combination that observational work cannot produce.
 
 Method is the durable contribution. A platform-independent reranking tool lets academic teams run experiments on a product they do not control, which changes the relationship between the platforms and the literature. It also raises an ethical question about consenting to a manipulated feed, and the paper reports the approval it obtained. Consent for a manipulated feed is a live ethical question, and the approval obtained here is part of the method.
 

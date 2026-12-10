@@ -1,7 +1,7 @@
 ---
 slug: "a-single-cell-map-of-human-gonads-shows-where-sex-is-decided"
 title: "Single-cell and spatial maps of first and second trimester human gonads resolve the bipotent ridge and both granulosa waves"
-date: "2022-07-26T09:00:00+08:00"
+date: "2022-07-26T09:03:00+08:00"
 categories: [science]
 description: "Transcriptomics, chromatin accessibility and imaging across human and mouse gonads identify the bipotent supporting population, two waves of granulosa cells and two fetal macrophage niches."
 ---
@@ -12,7 +12,7 @@ The authors combined single-cell and spatial transcriptomics with chromatin acce
 
 In both species the early supporting population is bipotent, and in males it turns on SRY and a gonadal lineage at the mesonephric interface. The interface is where the gonad meets the kidney, and that is where the supporting cells are specified. A state defined by its neighbours is a state a culture must reproduce. A mesonephric interface is a boundary between two organs, and a boundary is where a signal can come from either side.
 
-In females the map resolves two waves of granulosa cells that compartmentalise the ovary and modulate germ cell differentiation. Two waves are a developmental strategy, since the second builds on the first. A single wave would be a simpler organ and a different one. A second wave of granulosa cells is a second source of a cell type, and a source that arrives later can build a different compartment.
+In females the map resolves two waves of granulosa cells that compartmentalize the ovary and modulate germ cell differentiation. Two waves are a developmental strategy, since the second builds on the first. A single wave would be a simpler organ and a different one. A second wave of granulosa cells is a second source of a cell type, and a source that arrives later can build a different compartment.
 
 In males the authors identify fetal testicular macrophages with SIGLEC15 and TREM2, signalling to somatic cells outside and inside the cords respectively. Macrophages in a fetal organ are not only immune cells, and their position decides which cells they talk to. The two markers separate two niches. A macrophage outside the cord and one inside it sit in different neighbourhoods, and the markers say which.
 

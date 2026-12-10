@@ -1,7 +1,7 @@
 ---
 slug: "a-quarter-of-a-million-genomes-from-the-people-genetics-usually-misses"
 title: "A quarter of a million genomes from the people genetics usually misses"
-date: "2024-02-19T09:00:00+08:00"
+date: "2024-02-19T09:03:00+08:00"
 categories: [science]
 description: "The All of Us programme released 245,388 clinical-grade genomes in which 46 per cent of participants come from racial and ethnic minorities, surfacing more than 275 million variants that had never been reported."
 ---
@@ -18,4 +18,4 @@ Access was designed as part of the science. Summary data are public, and individ
 
 A volunteer cohort is not a random one, which shapes what can be inferred. People who join a research programme differ from people who do not, and a prevalence estimate from volunteers carries that bias. The programme reports frequencies rather than population rates, and the distinction matters for anyone who wants to use the data clinically.
 
-What the release changes is the baseline for the next study. An ancestry-specific variant catalogue makes it possible to ask whether a finding generalises, and the answer will increasingly be that it does not. The genetics of the next decade will be judged on whether it recruits the people this programme did. The programme aims at a million participants, and this release covers roughly a quarter of that target.
+What the release changes is the baseline for the next study. An ancestry-specific variant catalogue makes it possible to ask whether a finding generalizes, and the answer will increasingly be that it does not. The genetics of the next decade will be judged on whether it recruits the people this programme did. The programme aims at a million participants, and this release covers roughly a quarter of that target.

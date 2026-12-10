@@ -1,7 +1,7 @@
 ---
 slug: "tajikistan-withdraws-from-the-international-criminal-court"
 title: "Tajikistan withdraws from the International Criminal Court"
-date: "2026-11-23T22:00:00+08:00"
+date: "2026-11-23T22:03:00+08:00"
 categories: [news]
 description: "Tajikistan notified the United Nations on 23 November that it is leaving the International Criminal Court, in a step announced during a state visit from Russia and one that takes effect within a year."
 ---
@@ -14,6 +14,6 @@ Withdrawals have thinned the court. The African states left in a wave between 20
 
 Consequences will land on the region. Tajikistan shares a border with Afghanistan, it hosts the Russian base, and the cases that the court has opened in the region concern the neighbours. A state that leaves is one that the court cannot investigate on its territory without the cooperation. The border runs 1,300 kilometres with Afghanistan. The court has opened cases in two neighbouring states.
 
-The government has not described an alternative. The constitution allows the ad hoc tribunals, the regional organisations have no court with the criminal jurisdiction, and the citizens' complaints have been going to the United Nations' treaty bodies. An exit without an alternative is one where the accountability ends at the border. The constitution has no war crimes chamber. The complaints route goes through Geneva. The treaty bodies have received 40 complaints.
+The government has not described an alternative. The constitution allows the ad hoc tribunals, the regional organizations have no court with the criminal jurisdiction, and the citizens' complaints have been going to the United Nations' treaty bodies. An exit without an alternative is one where the accountability ends at the border. The constitution has no war crimes chamber. The complaints route goes through Geneva. The treaty bodies have received 40 complaints.
 
 What the withdrawal does to the court is the closing question. The prosecutor has been building the cases on the deportations and the war crimes, the budget has been under pressure since the American freeze, and the assembly of the states parties meets in December. A party of 120 that loses another member is one where the universality is the argument the budget is defended with. The assembly meets in The Hague in December. The budget for 2027 is under negotiation. The states parties have not voted on the budget.

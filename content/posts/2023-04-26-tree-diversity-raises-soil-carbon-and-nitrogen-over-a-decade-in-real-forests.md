@@ -1,7 +1,7 @@
 ---
 slug: "tree-diversity-raises-soil-carbon-and-nitrogen-over-a-decade-in-real-forests"
 title: "Tree diversity raises soil carbon and nitrogen over a decade in real forests"
-date: "2023-04-26T10:00:00+08:00"
+date: "2023-04-26T10:03:00+08:00"
 categories: [science]
 description: "Canada's national forest inventory shows that increasing tree species evenness raises organic-horizon soil carbon and nitrogen by 30 and 42 per cent, and functional diversity raises mineral-horizon stocks by 32 and 50 per cent, as reported in *Nature*."
 ---
@@ -18,4 +18,4 @@ That pattern is what the biodiversity experiments predicted, and finding it in u
 
 For policy, the implication is that promoting functionally diverse forests is a carbon measure as well as an ecological one, and that the gain is in the soil rather than only in the trees. Most forest carbon accounting counts stems and ignores the floor, which is where this result locates the effect.
 
-Limits are those of an observational design. Structural equation modelling tests whether a hypothesised causal structure fits the covariances, and a different structure with the same fit would produce a different story. Canadian forests span boreal, montane and coastal systems with very different soils, and the models pool them, so a relationship that holds on average may fail in one region. The inventory also measures the top metre at best, and deep soil carbon, which is where the largest and slowest pool sits, is not resolved.
+Limits are those of an observational design. Structural equation modelling tests whether a hypothesized causal structure fits the covariances, and a different structure with the same fit would produce a different story. Canadian forests span boreal, montane and coastal systems with very different soils, and the models pool them, so a relationship that holds on average may fail in one region. The inventory also measures the top metre at best, and deep soil carbon, which is where the largest and slowest pool sits, is not resolved.

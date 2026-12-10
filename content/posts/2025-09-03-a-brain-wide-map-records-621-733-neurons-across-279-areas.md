@@ -1,14 +1,14 @@
 ---
 slug: "a-brain-wide-map-records-621-733-neurons-across-279-areas"
 title: "A brain-wide map records 621,733 neurons across 279 areas during one decision"
-date: "2025-09-03T10:00:00+08:00"
+date: "2025-09-03T10:03:00+08:00"
 categories: [science]
 description: "Twelve laboratories recorded from 621,733 neurons in 139 mice performing a single decision task, producing one coordinate system across 279 brain areas."
 ---
 
-Neuroscience has a standardisation problem that is easy to mistake for a replication problem. Every laboratory records from a different region, in a different behaviour, and analyses the result with its own pipeline, so two papers that disagree may simply be describing different things. A map that covers the whole brain at once removes that excuse, and removes it expensively. The cost is counted in probes and animals, and the benefit is a single coordinate system for a literature that has never had one.
+Neuroscience has a standardization problem that is easy to mistake for a replication problem. Every laboratory records from a different region, in a different behaviour, and analyses the result with its own pipeline, so two papers that disagree may simply be describing different things. A map that covers the whole brain at once removes that excuse, and removes it expensively. The cost is counted in probes and animals, and the benefit is a single coordinate system for a literature that has never had one.
 
-A dataset reported in *Nature* on 3 September holds recordings from 621,733 neurons, taken with 699 Neuropixels probes in 139 mice across 12 laboratories. The animals performed one decision-making task with sensory, motor and cognitive components. The probes sampled 279 areas, covering the left forebrain and midbrain and the right hindbrain and cerebellum. Twelve laboratories is the number that makes this a consortium rather than a laboratory paper, and it is also the number that makes standardisation the hard part.
+A dataset reported in *Nature* on 3 September holds recordings from 621,733 neurons, taken with 699 Neuropixels probes in 139 mice across 12 laboratories. The animals performed one decision-making task with sensory, motor and cognitive components. The probes sampled 279 areas, covering the left forebrain and midbrain and the right hindbrain and cerebellum. Twelve laboratories is the number that makes this a consortium rather than a laboratory paper, and it is also the number that makes standardization the hard part.
 
 A sequence is the first finding. Visual representations appeared transiently in classical visual areas after the stimulus, then gave way to ramp-like activity in a set of midbrain and hindbrain regions that also encoded the choice. A stimulus that is seen becomes a decision that is prepared, and the preparation lives in structures that anatomists rarely discuss in the same sentence as the visual cortex.
 

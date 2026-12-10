@@ -1,7 +1,7 @@
 ---
 slug: "the-infected-blood-inquiry-finds-a-decades-long-cover-up"
 title: "The infected blood inquiry finds a decades-long cover-up"
-date: "2024-05-20T20:00:00+08:00"
+date: "2024-05-20T20:03:00+08:00"
 categories: [news]
 description: "The public inquiry into the infected blood scandal published its report on 20 May and found that the deaths of about 2,400 people came from a cover-up that the state and the health service sustained for decades."
 ---
@@ -16,6 +16,6 @@ Compensation follows the report's demand. The government accepted the scheme in 
 
 Accountability rests with the criminal referrals. The report names the officials and the companies, the police have been asked to examine the manslaughter, and the prosecutions will take the years beyond the inquiry. A scandal of that length is one where the courts are the last forum. The police force has appointed the lead officer for the inquiry.
 
-Other countries have faced the same parallel. The Irish, the Japanese and the Canadian schemes have paid the victims, the French courts convicted the officials, and the blood services have been reorganised in the aftermath. A scandal of the plasma trade is one that the international comparison reads in the same terms. The Japanese settlement was reached after the criminal case.
+Other countries have faced the same parallel. The Irish, the Japanese and the Canadian schemes have paid the victims, the French courts convicted the officials, and the blood services have been reorganized in the aftermath. A scandal of the plasma trade is one that the international comparison reads in the same terms. The Japanese settlement was reached after the criminal case.
 
 What the report does is the apology the state owed. The prime minister apologized in the chamber on the day, the families' spokesman said the words had come too late, and the memorial for the dead will be built on the site of the department. A finding of the cover-up is one that the institutions will be asked to explain for the rest of the decade. The memorial has been promised for the site of the department.

@@ -1,7 +1,7 @@
 ---
 slug: "singapore-elects-a-president-with-a-seventy-per-cent-mandate"
 title: "Singapore elects a president with a seventy per cent mandate"
-date: "2023-09-01T20:00:00+08:00"
+date: "2023-09-01T20:03:00+08:00"
 categories: [news]
 description: "Tharman Shanmugaratnam wins the presidential election with 70.4 per cent, the first contested race for the office since 2011, and the result settles a question about the independence of the post."
 ---
@@ -16,6 +16,6 @@ The presidency in Singapore is not ceremonial. It holds the second key to the re
 
 Tharman answered the charge with the record of the office and with the rules that surround it. The constitution gives the president a veto over the spending of the reserves and over the detention of a person without trial, and no holder of the office has used the veto in the years since it was created in 1991.
 
-The government had hoped for a contest that would legitimise the office after the walkover of 2017, and it got one. Campaign rallies were held in the housing estates rather than in the halls of the centre, and the candidates spoke about the cost of living and about the trust that the office needs. Campaign spending was capped at about six hundred thousand dollars for each candidate, and the rallies were held in the community clubs, and the television debates were the first that the country had staged for the office.
+The government had hoped for a contest that would legitimize the office after the walkover of 2017, and it got one. Campaign rallies were held in the housing estates rather than in the halls of the centre, and the candidates spoke about the cost of living and about the trust that the office needs. Campaign spending was capped at about six hundred thousand dollars for each candidate, and the rallies were held in the community clubs, and the television debates were the first that the country had staged for the office.
 
 What the vote settles is the argument about the office itself. A president elected with two thirds of the vote can claim a mandate that the last two holders did not have, and the government has said that it will consult the president on the fiscal rules before the next budget. The government has said that the fiscal rules will be reviewed before the budget of February, and the economists have said that the review is the one that the reserves will depend on.

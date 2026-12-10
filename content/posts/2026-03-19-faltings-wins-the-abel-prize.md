@@ -1,7 +1,7 @@
 ---
 slug: "faltings-wins-the-abel-prize"
 title: "Faltings wins the Abel Prize"
-date: "2026-03-19T20:00:00+08:00"
+date: "2026-03-19T20:03:00+08:00"
 categories: [news]
 description: "Gerd Faltings received the Abel Prize on 19 March for his work in arithmetic geometry, including the proof of the Mordell conjecture that reshaped the study of the rational points on the curves."
 ---
@@ -12,9 +12,9 @@ The theorem is the one the field had been waiting for since 1922. Mordell conjec
 
 Career came from the German system. Faltings studied in Münster and defended the thesis at 24, he held the chairs in Wuppertal and Bonn, and he has been the director at the Max Planck institute since 1995. A mathematician of that range is one whose students have been filling the departments. He defended the thesis in 1978.
 
-The method is the part the citation emphasises. The work joined the algebraic geometry to the number theory, the tools came from the Grothendieck school, and the synthesis has been the template for the Langlands programme. A subject that moves by the synthesis is one where the prize recognises a bridge rather than a tower. The Langlands programme has borrowed the method. The committee cited the influence on the later work.
+The method is the part the citation emphasizes. The work joined the algebraic geometry to the number theory, the tools came from the Grothendieck school, and the synthesis has been the template for the Langlands programme. A subject that moves by the synthesis is one where the prize recognizes a bridge rather than a tower. The Langlands programme has borrowed the method. The committee cited the influence on the later work.
 
-Field has been recognised before by the committee. The Abel committee has honoured the number theory in four of the last decade, the conjecture has been the ancestor of the results on the Diophantine equations, and the applications have reached the cryptography. A prize in that area is one that the public reads as abstract and the engineers use daily. The conjecture dates from 1922. The citations of his papers run to the thousands.
+Field has been recognized before by the committee. The Abel committee has honoured the number theory in four of the last decade, the conjecture has been the ancestor of the results on the Diophantine equations, and the applications have reached the cryptography. A prize in that area is one that the public reads as abstract and the engineers use daily. The conjecture dates from 1922. The citations of his papers run to the thousands.
 
 Teaching comes last in the citation. Faltings has supervised the small number of the students, he has written the lecture notes that the seminars circulate, and the style has been the concise one that the German tradition rewards. A mathematician of the few words is one whose influence runs through the students. The cryptography uses the curves of the same kind.
 

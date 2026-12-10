@@ -1,7 +1,7 @@
 ---
 slug: "bombs-in-damascus-on-the-day-of-a-state-visit"
 title: "Bombs in Damascus on the day of a state visit"
-date: "2026-07-07T22:00:00+08:00"
+date: "2026-07-07T22:03:00+08:00"
 categories: [news]
 description: "A series of attacks in Damascus killed one person and wounded 36 during the French president's state visit on 7 July, the first by a western head of state since the fall of the old government, and the trip continued after a short pause."
 ---
@@ -16,4 +16,4 @@ Security is what the visit was meant to show had improved. The new government ha
 
 French interest in the trip is the migration file and the reconstruction contracts. France has taken in a large Syrian diaspora, the returns that the government in Damascus wants have been slow, and the companies that would rebuild the power plants and the ports need the sanctions lifted and the insurance that the European banks have refused. A state visit that produces the framework is a visit that produces the conditions for the contracts, which is why it went ahead.
 
-What the attacks do to the political timetable is the thing to watch. The Syrian government has been preparing a donor conference for the autumn, the European capitals have been divided on how fast to normalise, and the images of a bombed street with a French flag in it will be used by both sides of that argument. A visit that was meant to close a chapter is now a visit that will be cited in the debate about whether the chapter is closed. That argument is the one the conference will settle.
+What the attacks do to the political timetable is the thing to watch. The Syrian government has been preparing a donor conference for the autumn, the European capitals have been divided on how fast to normalize, and the images of a bombed street with a French flag in it will be used by both sides of that argument. A visit that was meant to close a chapter is now a visit that will be cited in the debate about whether the chapter is closed. That argument is the one the conference will settle.

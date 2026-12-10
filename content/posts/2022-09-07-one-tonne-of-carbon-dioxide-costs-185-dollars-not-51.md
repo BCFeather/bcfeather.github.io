@@ -1,7 +1,7 @@
 ---
 slug: "one-tonne-of-carbon-dioxide-costs-185-dollars-not-51"
 title: "Updated science puts the social cost of carbon at 185 dollars a tonne, 3.6 times the US government figure"
-date: "2022-09-07T09:00:00+08:00"
+date: "2022-09-07T09:03:00+08:00"
 categories: [economy]
 description: "Probabilistic population projections, better climate models, revised damage functions and consistent risk discounting raise the mean social cost of carbon dioxide to 185 dollars per tonne in 2020 dollars."
 ---
@@ -18,4 +18,4 @@ A higher social cost raises the estimated benefit of any mitigation policy, whic
 
 Damage functions are the weakest link, since they extrapolate from local studies to a global temperature change and miss tipping points and non-market harms. A model that excludes a cascade understates the cost, which makes the estimate conservative in the direction that matters. The range is wide for that reason. A damage function that omits a non-market harm understates a value a court might later award.
 
-A number a regulator can adopt and a court can scrutinise, and the open model makes both possible. A government that keeps a low value is making a choice with a documented cost. The paper gives that choice a price. A price on carbon is a price on damage, and a wrong price is a subsidy to the emitter.
+A number a regulator can adopt and a court can scrutinize, and the open model makes both possible. A government that keeps a low value is making a choice with a documented cost. The paper gives that choice a price. A price on carbon is a price on damage, and a wrong price is a subsidy to the emitter.

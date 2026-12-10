@@ -3,10 +3,10 @@ slug: "thrombectomy-fails-when-the-blocked-vessel-is-a-medium-one"
 title: "Thrombectomy fails when the blocked vessel is a medium one"
 date: "2025-02-08T11:50:00+08:00"
 categories: [science]
-description: "A randomised trial of 530 patients found no gain in independence at 90 days from endovascular treatment of medium-vessel occlusion, and mortality was higher in the treated group at 13.3 per cent against 8.4 per cent."
+description: "A randomized trial of 530 patients found no gain in independence at 90 days from endovascular treatment of medium-vessel occlusion, and mortality was higher in the treated group at 13.3 per cent against 8.4 per cent."
 ---
 
-Removing a clot from a large artery in the brain transformed stroke care, with roughly one in five patients avoiding disability who would otherwise have carried it. The effect is large enough that clinicians began to ask whether the same procedure helps when the blocked vessel is smaller, and the question had no randomised answer. Three trials were launched to supply one, and the answer that arrived was not the expected one.
+Removing a clot from a large artery in the brain transformed stroke care, with roughly one in five patients avoiding disability who would otherwise have carried it. The effect is large enough that clinicians began to ask whether the same procedure helps when the blocked vessel is smaller, and the question had no randomized answer. Three trials were launched to supply one, and the answer that arrived was not the expected one.
 
 The trial reported in the *New England Journal of Medicine* on 5 February enrolled 530 patients across five countries between April 2022 and June 2024. All had acute ischaemic stroke from a medium-vessel occlusion, presented within twelve hours of being last known well, and had favourable findings on non-invasive imaging. Most, at 84.7 per cent, had a primary occlusion in a branch of the middle cerebral artery.
 

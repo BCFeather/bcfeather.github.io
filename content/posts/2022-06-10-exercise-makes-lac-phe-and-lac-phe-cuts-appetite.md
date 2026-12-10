@@ -1,7 +1,7 @@
 ---
 slug: "exercise-makes-lac-phe-and-lac-phe-cuts-appetite"
 title: "Running raises a metabolite built from lactate and phenylalanine that suppresses feeding in mice"
-date: "2022-06-10T10:00:00+08:00"
+date: "2022-06-10T10:03:00+08:00"
 categories: [science]
 description: "Exercise drives CNDP2 cells to make N-lactoyl-phenylalanine from lactate and phenylalanine, and dosing the metabolite cut food intake, body weight and adiposity in obese mice while deleting its pathway made trained mice eat more."
 ---
@@ -10,7 +10,7 @@ Exercise lowers the risk of obesity and type 2 diabetes, and the mechanism has b
 
 The authors profiled metabolites in mouse plasma after a bout of running and found a compound that rose sharply, N-lactoyl-phenylalanine. The same signal appeared in human plasma after cycling or running and in racehorses after a race, a rare kind of cross-species confirmation. Lactate and phenylalanine combine into the molecule, which is why exercise produces it.
 
-CNDP2 catalyses the reaction, and it sits in macrophages, monocytes and epithelial cells across several organs. Biosynthesis therefore needs no specialised gland, and the cell types that carry the enzyme are widespread. A metabolite made by immune cells and released into blood is a signal that connects activity to appetite. The same enzyme appears in the gut epithelium, where it meets lactate from fermentation and phenylalanine from protein.
+CNDP2 catalyses the reaction, and it sits in macrophages, monocytes and epithelial cells across several organs. Biosynthesis therefore needs no specialized gland, and the cell types that carry the enzyme are widespread. A metabolite made by immune cells and released into blood is a signal that connects activity to appetite. The same enzyme appears in the gut epithelium, where it meets lactate from fermentation and phenylalanine from protein.
 
 In obese mice, a pharmacological dose of Lac-Phe reduced food intake without changing movement or energy expenditure. Chronic dosing lowered body weight and adiposity and improved glucose handling, which are the outcomes a drug would be judged on. Reducing intake while holding expenditure constant is the cleanest way to show the effect runs through feeding. Food intake was measured by weighing and movement by beam breaks, which are crude instruments for behaviour.
 

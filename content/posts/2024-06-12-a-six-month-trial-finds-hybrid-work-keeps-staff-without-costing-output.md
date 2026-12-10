@@ -1,14 +1,14 @@
 ---
 slug: "a-six-month-trial-finds-hybrid-work-keeps-staff-without-costing-output"
 title: "A six-month trial finds hybrid work keeps staff without costing output"
-date: "2024-06-12T09:00:00+08:00"
+date: "2024-06-12T09:03:00+08:00"
 categories: [economy]
-description: "Randomising 1,612 employees of a Chinese technology company to two days a week at home cut resignations by a third, left performance grades and promotions unchanged, and moved managers' beliefs about productivity from negative to positive."
+description: "Randomizing 1,612 employees of a Chinese technology company to two days a week at home cut resignations by a third, left performance grades and promotions unchanged, and moved managers' beliefs about productivity from negative to positive."
 ---
 
-Arguments about working from home rest mostly on anecdotes from executives and surveys from employees, and both sides can cite a study. A randomised trial in a company that was willing to be observed is a rarer object than either. A randomised trial inside a company that agreed to be observed is rarer than either kind of anecdote.
+Arguments about working from home rest mostly on anecdotes from executives and surveys from employees, and both sides can cite a study. A randomized trial in a company that was willing to be observed is a rarer object than either. A randomized trial inside a company that agreed to be observed is rarer than either kind of anecdote.
 
-A paper in *Nature* on 12 June reports a six-month trial at a Chinese technology company in 2021 and 2022, with 1,612 employees randomised to a hybrid schedule of two days at home per week or to five days in the office. The design is unusual because the assignment was random and the outcomes were administrative. The schedule gave each employee two days at home and three in the office, and the assignment was random.
+A paper in *Nature* on 12 June reports a six-month trial at a Chinese technology company in 2021 and 2022, with 1,612 employees randomized to a hybrid schedule of two days at home per week or to five days in the office. The design is unusual because the assignment was random and the outcomes were administrative. The schedule gave each employee two days at home and three in the office, and the assignment was random.
 
 Resignations fell by a third in the hybrid group, and job satisfaction rose. The effect on quitting was concentrated among non-managers, women and employees with long commutes, which is the pattern a simple model of commuting cost predicts. Commuting cost is the mechanism a simple model predicts, and the groups that saved most time quit least.
 

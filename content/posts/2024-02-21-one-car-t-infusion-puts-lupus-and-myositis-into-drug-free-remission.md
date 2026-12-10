@@ -1,7 +1,7 @@
 ---
 slug: "one-car-t-infusion-puts-lupus-and-myositis-into-drug-free-remission"
 title: "One CAR T infusion puts lupus and myositis into drug-free remission"
-date: "2024-02-21T09:00:00+08:00"
+date: "2024-02-21T09:03:00+08:00"
 categories: [science]
 description: "Fifteen patients with severe lupus, inflammatory myositis or systemic sclerosis received a single infusion of CD19 CAR T cells and all of them stopped immunosuppressive drugs, with a median follow-up of fifteen months."
 ---
@@ -14,7 +14,7 @@ All eight lupus patients met the DORIS remission criteria, all three myositis pa
 
 B cells disappeared for a mean of 112 days and then returned, and the returning cells were naive rather than the memory cells that drive autoimmunity. That pattern is the mechanism the authors propose: the infusion deletes the repertoire and the marrow rebuilds it without the clones that had been attacking the patient's own tissue. A returning naive repertoire is what a healthy immune system looks like, and it is the state the authors were aiming for.
 
-Toxicity was mild by the standards of CAR T therapy. Grade 1 cytokine release syndrome occurred in ten patients, one had grade 2, one had grade 1 neurotoxicity, and one was hospitalised with pneumonia. No patient died, and the infections that did occur were treatable. Infection is the expected cost of depleting B cells, and the single pneumonia is consistent with the mechanism.
+Toxicity was mild by the standards of CAR T therapy. Grade 1 cytokine release syndrome occurred in ten patients, one had grade 2, one had grade 1 neurotoxicity, and one was hospitalized with pneumonia. No patient died, and the infections that did occur were treatable. Infection is the expected cost of depleting B cells, and the single pneumonia is consistent with the mechanism.
 
 Fifteen patients is a case series and not a trial. There is no control arm, the three diseases are different, and a relapsing disease can remit on its own. The authors present the work as a rationale for controlled trials, and several are now running in Europe.
 

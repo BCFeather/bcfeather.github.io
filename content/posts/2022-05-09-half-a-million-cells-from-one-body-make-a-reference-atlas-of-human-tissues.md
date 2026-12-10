@@ -1,7 +1,7 @@
 ---
 slug: "half-a-million-cells-from-one-body-make-a-reference-atlas-of-human-tissues"
 title: "Half a million cells from one body make a reference atlas of human tissues"
-date: "2022-05-09T11:00:00+08:00"
+date: "2022-05-09T11:03:00+08:00"
 categories: [science]
 description: "Nearly 500,000 cells from 24 tissues, many of them from a single donor, resolved more than 400 cell types and let the atlas compare the same genome across organs."
 ---
@@ -10,7 +10,7 @@ A cell atlas is a dictionary, and a dictionary assembled from many people carrie
 
 The consortium profiled nearly 500,000 cells from 24 tissues and organs, and many of the samples came from the same donor. Shared genotype means that a difference between a liver cell and a skin cell is a difference of programme rather than of person. Tissue collection is where an atlas is made or lost, since an organ that is not perfused before dissociation yields cells that no longer express what they did.
 
-More than 400 cell types were characterised, with their distribution across tissues and the tissue-specific variation in their gene expression. A type that appears in several organs can now be compared with itself, which is how a tissue-specific state gets separated from a shared identity. Four hundred types exceeds the number of known cell types in most organs, and the excess reflects states as well as identities.
+More than 400 cell types were characterized, with their distribution across tissues and the tissue-specific variation in their gene expression. A type that appears in several organs can now be compared with itself, which is how a tissue-specific state gets separated from a shared identity. Four hundred types exceeds the number of known cell types in most organs, and the excess reflects states as well as identities.
 
 The single-donor design paid off in three measurements. T cells shared between tissues could be assigned to clones, so a lineage was traced across organs. B cells showed a mutation rate that varied by tissue, which is a record of the divisions each population had undergone. Shared cell types could be compared for cell-cycle state and for proliferative potential. The B-cell mutation rate works as a lineage tracer embedded in the data, since somatic hypermutation accumulates with every round of division in a germinal centre.
 

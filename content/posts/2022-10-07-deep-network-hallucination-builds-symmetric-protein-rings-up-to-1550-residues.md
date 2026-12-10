@@ -1,12 +1,12 @@
 ---
 slug: "deep-network-hallucination-builds-symmetric-protein-rings-up-to-1550-residues"
 title: "Deep network hallucination builds symmetric protein rings up to 1,550 residues"
-date: "2022-10-07T20:00:00+08:00"
+date: "2022-10-07T20:03:00+08:00"
 categories: [science]
 description: "Specifying only protomer number and length yields homo-oligomers whose crystal and cryo-electron microscopy structures match the models."
 ---
 
-Protein design has two routes to a new shape. One starts from a natural fold and edits it, and the other generates a backbone from scratch and asks whether a sequence can stabilise it. Hallucination belongs to the second route and needs no training set of that shape. A hallucinated backbone is an assertion that a chain of that length can fold into that shape, checked by the model's own confidence rather than by a database.
+Protein design has two routes to a new shape. One starts from a natural fold and edits it, and the other generates a backbone from scratch and asks whether a sequence can stabilize it. Hallucination belongs to the second route and needs no training set of that shape. A hallucinated backbone is an assertion that a chain of that length can fold into that shape, checked by the model's own confidence rather than by a database.
 
 The authors specify two numbers, the count of protomers and the length of each, and let a network adjust the backbone until the predicted structure is confident and symmetric. Nothing in the specification describes the fold itself. Two numbers are a sparse specification, and sparseness is the point, since a method that needs a template is limited to shapes already seen.
 

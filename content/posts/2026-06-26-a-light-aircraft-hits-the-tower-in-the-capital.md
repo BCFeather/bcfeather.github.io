@@ -1,14 +1,14 @@
 ---
 slug: "a-light-aircraft-hits-the-tower-in-the-capital"
 title: "A light aircraft hits the tower in the capital"
-date: "2026-06-26T22:00:00+08:00"
+date: "2026-06-26T22:10:00+08:00"
 categories: [news]
 description: "A small aircraft collided with the China Zun skyscraper in Beijing on 26 June, killing the pilot and injuring 13 people, and the aviation regulator opened an investigation into a flight that had no business in that airspace."
 ---
 
 A light aircraft struck the China Zun tower in Beijing on 26 June, killing the pilot and injuring 13 people, several of them on the ground. The aircraft was a Sunward SA 60L Aurora, a single-engine type that the domestic manufacturer sells for survey and for training, and the collision happened at a height that the fire services described as above the middle of the 528 metre tower. The images that circulated showed the wing resting against the facade.
 
-Airspace is the question the investigation will start with. The capital's control zone is closed to general aviation, the corridors that the military administers run around the city and not over it, and a light aircraft in that airspace is either authorised for a specific task or it is not where it should be. The regulator said the flight recorders had been recovered and that it would publish a preliminary account within 30 days. The corridor that it should have used runs north of the city.
+Airspace is the question the investigation will start with. The capital's control zone is closed to general aviation, the corridors that the military administers run around the city and not over it, and a light aircraft in that airspace is either authorized for a specific task or it is not where it should be. The regulator said the flight recorders had been recovered and that it would publish a preliminary account within 30 days. The corridor that it should have used runs north of the city.
 
 The damage on the ground is the part the city will count. The tower is an office building in the central business district, the impact broke glass on several floors, and the emergency services evacuated the floors around the point of contact. Thirteen injured is a small number for a collision with a skyscraper, and the fire brigade attributed it to the hour, which was late morning on a working day. The district closed two streets for the afternoon.
 

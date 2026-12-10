@@ -1,16 +1,16 @@
 ---
 slug: "a-sham-controlled-trial-shows-shunting-helps-normal-pressure-hydrocephalus"
 title: "A sham-controlled trial shows that shunting restores gait in normal-pressure hydrocephalus"
-date: "2025-09-16T09:00:00+08:00"
+date: "2025-09-16T09:03:00+08:00"
 categories: [science]
 description: "Ninety-nine patients received an open or a placebo valve setting, and gait velocity improved by 0.21 metres per second more with the open shunt at three months, while cognition and bladder symptoms did not improve."
 ---
 
 Idiopathic normal-pressure hydrocephalus presents in older adults as a triad of gait disturbance, cognitive decline and urinary urgency. The ventricles are enlarged and the pressure is normal, and the standard treatment is a shunt that drains cerebrospinal fluid. Whether the shunt helps has been argued for fifty years, because the trials were unblinded and the surgery is not neutral. The triad is taught in medical school, and the evidence behind the operation has always been thin.
 
-A trial in the *New England Journal of Medicine* on 16 September solves the blinding problem with an adjustable valve. Participants were selected for surgery only if their gait improved after a lumbar drainage test, then randomised to an open setting or to a placebo setting above 400 millimetres of water. Neither the patient nor the assessor knew which setting was active. An adjustable valve makes the sham possible because the setting can be changed through the skin without a second operation.
+A trial in the *New England Journal of Medicine* on 16 September solves the blinding problem with an adjustable valve. Participants were selected for surgery only if their gait improved after a lumbar drainage test, then randomized to an open setting or to a placebo setting above 400 millimetres of water. Neither the patient nor the assessor knew which setting was active. An adjustable valve makes the sham possible because the setting can be changed through the skin without a second operation.
 
-Ninety-nine participants were randomised and 98 were assessed for the primary outcome. Gait velocity rose by 0.23 metres per second with the open shunt and by 0.03 with the placebo, a difference of 0.21 metres per second. The Tinetti balance score improved by 2.9 points against 0.5. Gait velocity is objective and clinically meaningful, since walking speed predicts falls and admission.
+Ninety-nine participants were randomized and 98 were assessed for the primary outcome. Gait velocity rose by 0.23 metres per second with the open shunt and by 0.03 with the placebo, a difference of 0.21 metres per second. The Tinetti balance score improved by 2.9 points against 0.5. Gait velocity is objective and clinically meaningful, since walking speed predicts falls and admission.
 
 Cognition and bladder symptoms did not separate. The Montreal Cognitive Assessment moved by 1.3 points against 0.3, and the bladder questionnaire by minus 3.3 against minus 1.5, neither of which reached significance. The dissociation is clinically familiar and now documented, and it suggests that the gait circuit recovers before the cognitive one, if it recovers at all. A dissociation between gait and cognition is what a clinician observes and what a trial exists to confirm.
 

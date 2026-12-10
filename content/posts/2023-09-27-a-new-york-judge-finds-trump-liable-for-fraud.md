@@ -1,7 +1,7 @@
 ---
 slug: "a-new-york-judge-finds-trump-liable-for-fraud"
 title: "A New York judge finds Trump liable for fraud"
-date: "2023-09-27T22:00:00+08:00"
+date: "2023-09-27T22:03:00+08:00"
 categories: [business]
 description: "Justice Arthur Engoron rules before the trial that the former president and his company inflated the values of the properties for years, and the case moves to the penalties and the supervision."
 ---
@@ -18,4 +18,4 @@ Trump attended the first days of the trial and called the case a political prose
 
 The other cases against the former president were moving at the same time. The federal prosecution had charged him over the documents at Mar-a-Lago and over the attempt to overturn the election, and the case in Georgia had charged him with the racketeering. The federal prosecution had charged him over the documents at Mar-a-Lago and over the attempt to overturn the election, and the case in Georgia had charged him with the racketeering, and the calendar of the four cases overlapped with the campaign.
 
-What the ruling has done is to put the finances of the company at the centre of the election year. The banks that lend to the organisation have said that they are reviewing the exposure, and the insurers have said that the policies will be repriced, and the appeals will run through the year. The banks that lend to the organisation have said that they are reviewing the exposure, and the insurers have said that the policies will be repriced, and the appeals will run through the election year.
+What the ruling has done is to put the finances of the company at the centre of the election year. The banks that lend to the organization have said that they are reviewing the exposure, and the insurers have said that the policies will be repriced, and the appeals will run through the year. The banks that lend to the organization have said that they are reviewing the exposure, and the insurers have said that the policies will be repriced, and the appeals will run through the election year.

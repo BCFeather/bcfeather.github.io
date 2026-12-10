@@ -6,9 +6,9 @@ categories: [science]
 description: "The first overhaul of trial reporting guidance since 2010 adds items for adaptive designs, patient and public involvement, data sharing and the use of artificial intelligence in analysis."
 ---
 
-A randomised trial is only as useful as its report, and the report is written by investigators who know what they did and therefore underestimate what a reader cannot infer. CONSORT exists to close that gap, and it has been revised twice since 1996 because trials and the questions asked of them keep changing.
+A randomized trial is only as useful as its report, and the report is written by investigators who know what they did and therefore underestimate what a reader cannot infer. CONSORT exists to close that gap, and it has been revised twice since 1996 because trials and the questions asked of them keep changing.
 
-The 2025 statement, published simultaneously in *The BMJ* and *JAMA* on 14 April, is the first full revision since 2010. It was built from a scoping review, a database of empirical evidence about reporting quality, and consultation with users of the previous checklist, which is a slower process than an editorial committee and produces a document people recognise. The revision also added an explanation and elaboration paper, because a checklist item that is not explained is interpreted differently by every author.
+The 2025 statement, published simultaneously in *The BMJ* and *JAMA* on 14 April, is the first full revision since 2010. It was built from a scoping review, a database of empirical evidence about reporting quality, and consultation with users of the previous checklist, which is a slower process than an editorial committee and produces a document people recognize. The revision also added an explanation and elaboration paper, because a checklist item that is not explained is interpreted differently by every author.
 
 New items reflect what has changed in trials. Adaptive designs need their decision rules reported, because a trial that changed course mid-stream is uninterpretable without them. Patient and public involvement needs describing, since it is now a funding condition in several countries and is otherwise claimed rather than evidenced. Describing who was involved, at what stage and with what effect turns a claim of involvement into a reportable fact.
 

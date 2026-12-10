@@ -1,7 +1,7 @@
 ---
 slug: "a-retired-general-wins-the-czech-presidency"
 title: "A retired general wins the Czech presidency on a reform platform"
-date: "2023-01-28T22:00:00+08:00"
+date: "2023-01-28T22:03:00+08:00"
 categories: [news]
 description: "Petr Pavel, a former chairman of the NATO military committee, beat the former prime minister Andrej Babis by 58 per cent to 42 in the runoff on 28 January, with the highest turnout in twenty years."
 ---
@@ -10,7 +10,7 @@ Petr Pavel won the Czech presidency on 28 January, taking 58.3 per cent of the v
 
 Campaigning was a contest about the character of the state as much as about the candidates. Babis, a former prime minister and the country's richest man, ran on the cost of living and on his record in government, and Pavel ran on the rule of law and on the country's place in the alliance. The televised debates turned on Babis's dealings with the prosecution service and on Pavel's membership of the communist party before 1989.
 
-Turnout is the number the analysts emphasised. The first round in mid January drew about sixty-eight per cent, which was the highest for a presidential election since the country joined the European Union, and the second round raised it. The voters came from the cities and from the smaller towns, and the exit polls showed Pavel winning among the young and among the university educated, while Babis held the older and the rural vote. Exit polling put Pavel ahead among voters under forty by thirty points.
+Turnout is the number the analysts emphasized. The first round in mid January drew about sixty-eight per cent, which was the highest for a presidential election since the country joined the European Union, and the second round raised it. The voters came from the cities and from the smaller towns, and the exit polls showed Pavel winning among the young and among the university educated, while Babis held the older and the rural vote. Exit polling put Pavel ahead among voters under forty by thirty points.
 
 Constitutional powers are modest and the political weight is real. The president appoints the prime minister, signs the laws, represents the country abroad and holds the power to send the army on a mission with the government's consent. A president who is trusted in Brussels and in the alliance changes the tone of a country that has been governed by a president known for his closeness to Moscow and Beijing. The castle has been a rival centre of foreign policy since the previous president took office, and the new occupant has said he will not repeat that.
 

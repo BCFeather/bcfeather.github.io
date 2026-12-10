@@ -1,18 +1,18 @@
 ---
 slug: "five-billion-people-do-not-get-enough-iodine-vitamin-e-or-calcium"
 title: "Five billion people do not get enough iodine, vitamin E or calcium"
-date: "2024-08-29T09:00:00+08:00"
+date: "2024-08-29T09:10:00+08:00"
 categories: [society]
 description: "A modelling study of dietary intake in 31 countries finds inadequate intake of 15 essential micronutrients in most of the world, with the pattern differing between women and men."
 ---
 
 Micronutrient deficiency is usually counted through its consequences: anaemia, goitre, stunting. Counting the intake that causes them is harder, because it needs dietary surveys that most countries do not run. The result is a global picture assembled from biomarkers and food supply rather than from what people eat.
 
-Passarelli and colleagues estimated intake directly, publishing in *The Lancet Global Health* on 29 August. They used dietary data from 31 countries to describe the shape of intake distributions, then applied those shapes to modelled median intakes in 185 countries. Fifteen micronutrients were assessed against harmonised requirements by age and sex.
+Passarelli and colleagues estimated intake directly, publishing in *The Lancet Global Health* on 29 August. They used dietary data from 31 countries to describe the shape of intake distributions, then applied those shapes to modelled median intakes in 185 countries. Fifteen micronutrients were assessed against harmonized requirements by age and sex.
 
 More than 5 billion people do not consume enough iodine, which is 68 per cent of the world. Vitamin E is inadequate for 67 per cent and calcium for 66. More than 4 billion fall short on iron at 65 per cent, riboflavin at 55 per cent, folate at 54 per cent and vitamin C at 53 per cent.
 
-Estimates exclude fortification and supplementation, which is deliberate. The question is what food alone delivers, because that is the baseline a policy has to move. In a country with iodised salt, the iodine figure overstates the deficiency, and the paper says so.
+Estimates exclude fortification and supplementation, which is deliberate. The question is what food alone delivers, because that is the baseline a policy has to move. In a country with iodized salt, the iodine figure overstates the deficiency, and the paper says so.
 
 Men and women differ in which nutrients they miss. Women are more likely to fall short on iodine, vitamin B12, iron and selenium, and men on magnesium, vitamin B6, zinc, vitamin C, vitamin A, thiamin and niacin. The differences follow requirement and intake together, and they mean that a single national recommendation miscalculates for half the population.
 

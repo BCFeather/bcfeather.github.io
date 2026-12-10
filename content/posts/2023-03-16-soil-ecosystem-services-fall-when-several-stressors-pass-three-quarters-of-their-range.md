@@ -8,7 +8,7 @@ description: "Two global field surveys show that multiple environmental stressor
 
 Soils filter water, store carbon, cycle nutrients and grow food, and each of those services has been studied against one pressure at a time: warming, drought, nitrogen deposition, land conversion, heavy metals. Real soils experience all of them together, and the question a paper in *Nature Climate Change* from the Free University of Berlin asks is what happens when the number of simultaneous pressures is counted rather than averaged away.
 
-Two independent standardised field surveys span the biomes in question, and for each site the authors count how many environmental variables exceed a critical threshold, defined as a fraction of the maximum value observed in the dataset. They then ask how well that count predicts the maintenance of multiple ecosystem services.
+Two independent standardized field surveys span the biomes in question, and for each site the authors count how many environmental variables exceed a critical threshold, defined as a fraction of the maximum value observed in the dataset. They then ask how well that count predicts the maintenance of multiple ecosystem services.
 
 At medium levels, above half of the maximum, the number of stressors already correlates negatively with service delivery. Above three quarters, the association becomes strong and consistent: soil biodiversity falls and the joint functioning of the community declines across biomes, not in one or two exceptional sites. The threshold is a convention, and the authors show that the pattern survives moving it, which is the check that matters for a cut-off chosen from the data.
 

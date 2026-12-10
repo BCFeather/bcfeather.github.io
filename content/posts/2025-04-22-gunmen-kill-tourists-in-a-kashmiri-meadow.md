@@ -1,7 +1,7 @@
 ---
 slug: "gunmen-kill-tourists-in-a-kashmiri-meadow"
-title: "Gunmen kill tourists in a Kashmiri meadow and the two armies mobilise"
-date: "2025-04-22T22:00:00+08:00"
+title: "Gunmen kill tourists in a Kashmiri meadow and the two armies mobilize"
+date: "2025-04-22T22:03:00+08:00"
 categories: [news]
 description: "Twenty-six people died in an attack on visitors at Baisaran, India blamed a Pakistan-based group, and within a day the two countries had suspended a water treaty and closed their border."
 ---

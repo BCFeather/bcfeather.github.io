@@ -1,7 +1,7 @@
 ---
 slug: "pashinyan-holds-armenia-with-just-under-half"
 title: "Pashinyan holds Armenia with just under half"
-date: "2026-06-08T22:00:00+08:00"
+date: "2026-06-08T22:10:00+08:00"
 categories: [news]
 description: "The prime minister's party took 49.8 per cent in the parliamentary election of 7 June, enough for a majority of the seats and not enough to claim that the peace agreement with Baku has settled the country."
 ---
@@ -14,6 +14,6 @@ Turnout was high and the geography of the vote is the interesting part. The capi
 
 The economy explains the rest. Growth has been above 8 per cent on the back of the gold and the copper that the country exports and of the services that the Russian travellers buy, the currency has been strong enough to hurt the exporters, and the budget has been supported by a loan programme that the IMF renewed in April. A government that delivered growth during a war's aftermath is a government that the towns will forgive for the peace.
 
-The foreign policy that follows is a balancing act with less room than in 2018. The prime minister has kept the membership of the Russian-led security organisation, he has continued the talks with the European Union on a visa regime and on the air defence that the country buys, and he has been careful not to recognise the government in Baku's claim over the corridor's sovereignty. A small state between three large neighbours is one that signs agreements and then explains them for a decade.
+The foreign policy that follows is a balancing act with less room than in 2018. The prime minister has kept the membership of the Russian-led security organization, he has continued the talks with the European Union on a visa regime and on the air defence that the country buys, and he has been careful not to recognize the government in Baku's claim over the corridor's sovereignty. A small state between three large neighbours is one that signs agreements and then explains them for a decade.
 
-What the result settles is the mechanics and not the argument. Parliament will sit with an opposition that has made the agreement its single subject, the constitutional court will be asked to rule on the corridor's legal status within the year, and the veterans' organisations have said they will take their case to the streets in the autumn. A majority of one and a half percentage points over the threshold is a majority that governs and does not convince.
+What the result settles is the mechanics and not the argument. Parliament will sit with an opposition that has made the agreement its single subject, the constitutional court will be asked to rule on the corridor's legal status within the year, and the veterans' organizations have said they will take their case to the streets in the autumn. A majority of one and a half percentage points over the threshold is a majority that governs and does not convince.

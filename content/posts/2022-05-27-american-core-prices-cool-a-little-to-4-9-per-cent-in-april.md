@@ -6,7 +6,7 @@ categories: [economy]
 description: "The personal consumption expenditures index rose 6.3 per cent in the year to April and its core measure 4.9 per cent, both slightly below March, while the monthly core increase of 0.3 per cent stayed well above the pace consistent with two per cent inflation."
 ---
 
-The Federal Reserve's preferred inflation gauge eased in April. The personal consumption expenditures price index rose 6.3 per cent over the year, down from 6.6 per cent in March, and the core measure that excludes food and energy rose 4.9 per cent, down from 5.2 per cent, the Commerce Department reported on 27 May. The monthly core change was 0.3 per cent, which annualises to something close to four per cent.
+The Federal Reserve's preferred inflation gauge eased in April. The personal consumption expenditures price index rose 6.3 per cent over the year, down from 6.6 per cent in March, and the core measure that excludes food and energy rose 4.9 per cent, down from 5.2 per cent, the Commerce Department reported on 27 May. The monthly core change was 0.3 per cent, which annualizes to something close to four per cent.
 
 That combination looks like a plateau, and not yet a turn. Headline inflation slowed because energy prices stopped rising and because a strong dollar made imported goods cheaper, while the core measure slowed because used car prices, which had driven the 2021 surge, finally stopped climbing. Services inflation, which reflects wages and rents, kept rising, and it is the part that responds slowest to policy.
 

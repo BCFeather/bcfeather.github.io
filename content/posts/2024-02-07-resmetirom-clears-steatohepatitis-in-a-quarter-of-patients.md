@@ -1,14 +1,14 @@
 ---
 slug: "resmetirom-clears-steatohepatitis-in-a-quarter-of-patients"
 title: "Resmetirom clears steatohepatitis in a quarter of patients"
-date: "2024-02-07T09:00:00+08:00"
+date: "2024-02-07T09:03:00+08:00"
 categories: [science]
 description: "In a phase 3 trial of 966 patients with biopsy-confirmed steatohepatitis and fibrosis, resmetirom resolved the inflammation in about 30 per cent and improved fibrosis in about 25 per cent, roughly double the placebo rate."
 ---
 
 Steatohepatitis is the form of fatty liver disease in which fat is accompanied by inflammation and injury, and it is on its way to becoming the leading reason for a liver transplant in rich countries. No drug had been approved when this trial reported, and the field had watched a series of candidates fail on the two end points that regulators require.
 
-A phase 3 trial in the *New England Journal of Medicine* on 7 February tested resmetirom, an oral agonist of the thyroid hormone receptor beta that acts on the liver and spares the heart and bone. Adults with biopsy-confirmed disease and fibrosis of stage F1B to F3 were randomised in equal groups to 80 milligrams, 100 milligrams or placebo, and the two primary end points were read at week 52 from a repeat biopsy.
+A phase 3 trial in the *New England Journal of Medicine* on 7 February tested resmetirom, an oral agonist of the thyroid hormone receptor beta that acts on the liver and spares the heart and bone. Adults with biopsy-confirmed disease and fibrosis of stage F1B to F3 were randomized in equal groups to 80 milligrams, 100 milligrams or placebo, and the two primary end points were read at week 52 from a repeat biopsy.
 
 Resolution of steatohepatitis without worsening of fibrosis occurred in 25.9 per cent of the 80-milligram group and 29.9 per cent of the 100-milligram group, against 9.7 per cent of the placebo group. Improvement in fibrosis by at least one stage without worsening of the activity score occurred in 24.2 and 25.9 per cent, against 14.2 per cent. Both p values were below 0.001. Two pathologists read each biopsy without knowing the assignment, and their disagreement rate is reported alongside the result.
 

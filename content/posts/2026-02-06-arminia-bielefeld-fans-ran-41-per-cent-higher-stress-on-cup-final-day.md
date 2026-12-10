@@ -8,7 +8,7 @@ description: "Smartwatch data from 229 supporters show stress peaking at kick-of
 
 Watching a match is a physiological event, and wearables have made it measurable outside a laboratory. Christian Deutscher, Christiane Fuchs and colleagues took smartwatch data from 229 adult supporters of Arminia Bielefeld across a 12-week window that began ten days before the 2025 DFB-Pokal final and ran ten weeks past it. Wearables record continuously, which is the method's advantage over a questionnaire, and twelve weeks covers a before and an after.
 
-The final, played at the Olympiastadion in Berlin on 24 May 2025, was the club's first; VfB Stuttgart, in their seventh, won 4-2 and took the cup for a fourth time. For the fans in the sample, mean stress derived from heart rate and heart-rate variability ran 41 per cent above non-match days on the day itself. A 4-2 final gives the sample a defeat to react to, and Stuttgart's seventh appearance and fourth win characterise the occasion.
+The final, played at the Olympiastadion in Berlin on 24 May 2025, was the club's first; VfB Stuttgart, in their seventh, won 4-2 and took the cup for a fourth time. For the fans in the sample, mean stress derived from heart rate and heart-rate variability ran 41 per cent above non-match days on the day itself. A 4-2 final gives the sample a defeat to react to, and Stuttgart's seventh appearance and fourth win characterize the occasion.
 
 Timing of the rise is the interesting detail. Stress climbed through the hours before kick-off, peaked as the match began, and stayed elevated after the final whistle, a pattern closer to an anticipatory response than to a reaction to the score. Anticipation fits a fan base that had waited decades for the fixture.
 

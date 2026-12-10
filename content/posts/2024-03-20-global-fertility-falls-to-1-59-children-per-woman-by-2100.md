@@ -1,14 +1,14 @@
 ---
 slug: "global-fertility-falls-to-1-59-children-per-woman-by-2100"
 title: "Global fertility falls to 1.59 children per woman by 2100"
-date: "2024-03-20T09:00:00+08:00"
+date: "2024-03-20T09:03:00+08:00"
 categories: [society]
 description: "The 2021 fertility analysis records a halving of the global total fertility rate since 1950, projects 1.83 by 2050 and 1.59 by 2100, and finds that only six countries would stay above replacement by the end of the century."
 ---
 
 Fertility is the variable that decides how many schools, hospitals and pensions a country needs in thirty years, and the forecast has moved faster than the institutions that depend on it. A global rate below two children per woman is a population that shrinks without migration, and most of the world is now below it. A rate of 1.59 is a population that loses a third of its size every generation, and no country has reversed a decline of that depth.
 
-Published in *The Lancet* on 20 March, the analysis is part of the Global Burden of Disease programme and synthesises 8,709 country-years of registration data with 1,455 surveys and censuses. The global total fertility rate fell from 4.84 in 1950 to 2.23 in 2021, and annual livebirths peaked at 142 million in 2016 before falling to 129 million in 2021. The forecast extrapolates completed cohort fertility at age fifty rather than the period rate, because the cohort measure is more stable.
+Published in *The Lancet* on 20 March, the analysis is part of the Global Burden of Disease programme and synthesizes 8,709 country-years of registration data with 1,455 surveys and censuses. The global total fertility rate fell from 4.84 in 1950 to 2.23 in 2021, and annual livebirths peaked at 142 million in 2016 before falling to 129 million in 2021. The forecast extrapolates completed cohort fertility at age fifty rather than the period rate, because the cohort measure is more stable.
 
 Ninety-four countries still had a rate above the replacement level of 2.1 in 2021, and 44 of the 46 countries in sub-Saharan Africa were among them. Sub-Saharan Africa accounted for 29.2 per cent of livebirths in 2021, and the forecast puts its share at 41.3 per cent in 2050 and 54.3 per cent in 2100. The exceptions are the countries where fertility never fell, and almost all of them sit in one region.
 

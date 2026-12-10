@@ -6,7 +6,7 @@ categories: [news]
 description: "The government announced on 6 March that a fund would compensate the victims of forced labour, with the money raised in Korea rather than paid by the Japanese companies that the court had ordered to pay."
 ---
 
-Seoul announced on 6 March that a foundation would compensate The plan was presented by the foreign minister as the way to close a dispute that had run for five years. The foundation is the one the foreign ministry set up, and the companies that pay into it benefited from the normalisation treaty of 1965.
+Seoul announced on 6 March that a foundation would compensate The plan was presented by the foreign minister as the way to close a dispute that had run for five years. The foundation is the one the foreign ministry set up, and the companies that pay into it benefited from the normalization treaty of 1965.
 
 Legal background runs to the rulings of 2018. The Supreme Court held that the Korean victims could claim compensation from the Japanese companies, and the judgments produced an order to seize the assets of one of them in Korea. Japan said the claims had been settled by the treaty of 1965, which had included payments to the Korean government, and it imposed export controls on the materials that the chip industry needs. The court ordered the seizure of the Korean assets of Nippon Steel in 2019, and the order was the point at which the two governments stopped talking. The treaty had been signed in 1965 with the government of Park Chung-hee, and its eight million dollars of grants paid for the steel mill and the roads.
 

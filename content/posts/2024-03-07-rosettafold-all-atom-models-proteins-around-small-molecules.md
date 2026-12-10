@@ -1,7 +1,7 @@
 ---
 slug: "rosettafold-all-atom-models-proteins-around-small-molecules"
 title: "RoseTTAFold All-Atom models proteins around small molecules"
-date: "2024-03-07T09:00:00+08:00"
+date: "2024-03-07T09:03:00+08:00"
 categories: [technology]
 description: "An extension of a protein structure network represents amino acids and DNA bases as residues and everything else atom by atom, and a diffusion version designed binders against digoxigenin, heme and bilin that crystallography confirmed."
 ---
@@ -14,8 +14,8 @@ Its training signal is the set of structures that contain such chemistry, and th
 
 Design is the second half of the paper. RFdiffusion All-Atom starts from a cloud of amino acid residues around a target molecule and denoises it into a protein that could hold the molecule. The authors built binders for digoxigenin, a cardiac drug, for heme, a cofactor, and for bilin, a light-harvesting pigment, and validated them by crystallography and by binding measurements. Denoising starts from noise around a fixed ligand, so the ligand cannot move and the protein has to accommodate it.
 
-Success on three chemically different targets is the evidence that the method generalises beyond the shape of a pocket. Digoxigenin is a small rigid molecule, heme is flat and charged at its centre, and bilin is flexible and light-sensitive, so a procedure that worked for all three is not tuned to one. Binding was measured by surface plasmon resonance and by titration, and the affinities landed in the micromolar to nanomolar range.
+Success on three chemically different targets is the evidence that the method generalizes beyond the shape of a pocket. Digoxigenin is a small rigid molecule, heme is flat and charged at its centre, and bilin is flexible and light-sensitive, so a procedure that worked for all three is not tuned to one. Binding was measured by surface plasmon resonance and by titration, and the affinities landed in the micromolar to nanomolar range.
 
-A laboratory can then propose a binder for a molecule it cares about without immunising an animal. An antibody takes months and a llama, and a designed protein takes a week of computation and a week of expression. The designed molecules are also smaller, which matters for tissue penetration and for manufacturing cost.
+A laboratory can then propose a binder for a molecule it cares about without immunizing an animal. An antibody takes months and a llama, and a designed protein takes a week of computation and a week of expression. The designed molecules are also smaller, which matters for tissue penetration and for manufacturing cost.
 
 Limits are the ones any learned model carries. A ligand that adopts several conformations in solution may be modelled in one, and a metal site with unusual geometry may fall outside the training distribution. The authors report their failures, and the failures cluster where the chemistry is rare. A covalent inhibitor that attaches to a cysteine is modelled with the bond in place, which a protein-only model could not represent at all.

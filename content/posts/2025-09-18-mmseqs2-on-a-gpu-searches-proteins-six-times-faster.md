@@ -1,7 +1,7 @@
 ---
 slug: "mmseqs2-on-a-gpu-searches-proteins-six-times-faster"
 title: "MMseqs2 on a GPU searches proteins six times faster and folds 31.8 times faster"
-date: "2025-09-18T10:00:00+08:00"
+date: "2025-09-18T10:03:00+08:00"
 categories: [technology]
 description: "A GPU build of the MMseqs2 homology search runs single-protein queries six times faster than a large CPU cluster and accelerates ColabFold structure prediction by a factor of 31.8."
 ---
@@ -10,7 +10,7 @@ Sequence databases grow faster than the computers that search them. A new genome
 
 A version of MMseqs2 reported in *Nature Methods* on 18 September moves the search onto graphics processors. A single-protein query runs six times faster than on 128 CPU cores, and a batch of queries runs 2.4 times faster than the best alternative on eight GPUs. The speedup is not a constant factor applied to everything; it comes from restructuring the prefilter and the alignment stages for parallel hardware. A prefilter reduces the search space to candidates and an alignment scores them, and the two stages are parallel in different ways.
 
-The consequence for structure prediction is the number that will be quoted. ColabFold, which uses MMseqs2 to build multiple sequence alignments before folding, runs 31.8 times faster than the standard AlphaFold2 pipeline. Foldseek, which searches structures rather than sequences, gains 4 to 27 times. Both gains come from the same substitution of a general-purpose processor for a specialised one. An alignment is only as good as the sequences in it, and a shallow alignment produces a confident wrong structure.
+The consequence for structure prediction is the number that will be quoted. ColabFold, which uses MMseqs2 to build multiple sequence alignments before folding, runs 31.8 times faster than the standard AlphaFold2 pipeline. Foldseek, which searches structures rather than sequences, gains 4 to 27 times. Both gains come from the same substitution of a general-purpose processor for a specialized one. An alignment is only as good as the sequences in it, and a shallow alignment produces a confident wrong structure.
 
 Multiple sequence alignments are where the biology enters. A deep alignment tells a folding network which residues co-vary, and co-variation is the signal that substitutes for experimental structures. Faster alignment means more queries per hour and, more importantly, the ability to search a larger database for the same wall-clock time. A cost comparison depends on the price of a GPU hour against a core hour, which varies by institution and contract.
 

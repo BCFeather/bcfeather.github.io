@@ -1,7 +1,7 @@
 ---
 slug: "a-colombian-transport-crashes-at-puerto-leguizamo"
 title: "A Colombian transport crashes at Puerto Leguízamo"
-date: "2026-03-23T20:00:00+08:00"
+date: "2026-03-23T20:03:00+08:00"
 categories: [news]
 description: "A Colombian air force Hercules crashed on take-off at Puerto Leguízamo in Putumayo on 23 March and killed 70 people, most of them soldiers, in the deadliest accident of the force's history."
 ---
@@ -12,7 +12,7 @@ The strip is the part the accident will be examined on. Puerto Leguízamo has a 
 
 A troop rotation was what the flight carried. The brigade has been rotating the battalions through the Amazon against the armed groups, the transport has been the only way to reach the garrison, and the flight was the regular rotation of the month. A force that supplies by the air is one where the single accident costs a company. The garrison holds the town and not the roads.
 
-The maintenance is the file the inquiry will open. The fleet of the Hercules has been flying since the 1970s, the spares have been the constraint of the budget, and the force has been cannibalising the older airframes for the parts. An air force of the old transports is one where the age is the risk that the accounts carry. The fleet has been through three life extensions.
+The maintenance is the file the inquiry will open. The fleet of the Hercules has been flying since the 1970s, the spares have been the constraint of the budget, and the force has been cannibalizing the older airframes for the parts. An air force of the old transports is one where the age is the risk that the accounts carry. The fleet has been through three life extensions.
 
 Control of the region has been slipping from the state. The Putumayo has been the corridor of the cocaine and the armed dissidents, the army has been holding the towns and not the roads, and the garrison at Puerto Leguízamo is the outpost on the river. A war of that geography is one where the air bridge is the lifeline. The dissidents have been in the forest since 2016.
 

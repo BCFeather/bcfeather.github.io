@@ -1,7 +1,7 @@
 ---
 slug: "biden-goes-to-dublin-and-to-the-counties-his-family-left"
 title: "Biden goes to Dublin and to the counties his family left"
-date: "2023-04-14T23:00:00+08:00"
+date: "2023-04-14T23:03:00+08:00"
 categories: [news]
 description: "After the Belfast speech the president spent three days in Ireland on 12 to 14 April, addressing the parliament and tracing the parishes of Louth and Mayo where his ancestors lived before the famine."
 ---
@@ -10,7 +10,7 @@ President Biden spent three days in Ireland from 12 April, after the speech in B
 
 The address to the parliament was the formal centre of the visit. He spoke to the two chambers in Dublin on 13 April about the partnership between the countries and about the generation that had grown up with the peace process, and he quoted the poets that the Irish members know by memory. The chamber gave him an ovation, and the members of the opposition said the visit had been a gift to the government.
 
-Ancestry was the emotional centre. He visited the church in Ballina where his ancestors were baptised, walked the streets of the town with a crowd that had waited for hours, and met the genealogists who had traced the family to a brickmaker who sailed from Cork. He told the story at every stop, and the Irish papers printed the parish records beside the photographs.
+Ancestry was the emotional centre. He visited the church in Ballina where his ancestors were baptized, walked the streets of the town with a crowd that had waited for hours, and met the genealogists who had traced the family to a brickmaker who sailed from Cork. He told the story at every stop, and the Irish papers printed the parish records beside the photographs.
 
 The anniversary supplied the political purpose. The Belfast agreement had been signed twenty-five years earlier, and the trip marked it with a speech to an audience that included the leaders of the parties that had negotiated it. The president said the peace had been built by people who had decided that the future mattered more than the grievance, and he warned that the institutions had to be kept working.
 

@@ -1,7 +1,7 @@
 ---
 slug: "one-fibre-carries-power-and-signal-without-a-chip-in-the-cloth"
 title: "One fibre carries power and signal without a chip in the cloth"
-date: "2024-04-04T09:00:00+08:00"
+date: "2024-04-04T09:03:00+08:00"
 categories: [technology]
 description: "A single body-coupled fibre harvests ambient electromagnetic energy and transmits a wireless signal, letting a garment respond to touch and show a display with no chip or battery woven into it."
 ---
@@ -16,6 +16,6 @@ Because the electronics are merged into a miniature fibre, fabrication scales wi
 
 Demonstrations include a visual-digital interface, in which a display responds to where the fabric is touched. A sleeve that changes what it shows when a hand runs along it is a small trick and a large hint, since the interaction needs no battery and no chip in the cloth. A sleeve that changes what it shows when a hand runs along it is a small trick and a large hint about where the technology goes. The interaction needs no battery in the cloth and no chip, and that changes what a garment can be sold as.
 
-Durability is the question a textile engineer will ask first. A fibre that survives weaving also has to survive washing, abrasion and the stretching that a knee or an elbow imposes a thousand times a day, and the paper reports the mechanical characterisation rather than a laundry trial. A fibre that survives weaving also has to survive washing, abrasion and the stretch a knee imposes a thousand times a day.
+Durability is the question a textile engineer will ask first. A fibre that survives weaving also has to survive washing, abrasion and the stretching that a knee or an elbow imposes a thousand times a day, and the paper reports the mechanical characterization rather than a laundry trial. A fibre that survives weaving also has to survive washing, abrasion and the stretch a knee imposes a thousand times a day.
 
 Energy budget is modest by design. Harvesting ambient electromagnetic fields yields microwatts to milliwatts, which is enough for a display that updates occasionally and not enough for a radio that transmits continuously, so the applications are the ones where a garment reacts rather than computes. Harvesting ambient fields yields microwatts to milliwatts, enough for an occasional display and not enough for a radio that transmits continuously.

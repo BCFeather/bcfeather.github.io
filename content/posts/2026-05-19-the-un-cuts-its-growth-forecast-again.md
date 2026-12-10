@@ -1,7 +1,7 @@
 ---
 slug: "the-un-cuts-its-growth-forecast-again"
 title: "The UN cuts its growth forecast again"
-date: "2026-05-19T22:00:00+08:00"
+date: "2026-05-19T22:03:00+08:00"
 categories: [economy]
 description: "The mid-year survey puts world growth at 2.5 per cent, strips two tenths off the January number, and finds the sharpest damage in Western Asia, where the projection falls by more than two points."
 ---
@@ -12,7 +12,7 @@ The regional table is the part that shows where the war lands. Western Asia, whi
 
 Inflation numbers decide what the central banks do next. Consumer prices in the developed economies are projected to rise by 2.9 per cent this year against 2.6 in 2025, and in the developing economies by 5.2 per cent against 4.2, which is the sharper move and the one that erodes real incomes fastest. The report notes that the disinflation that had been running since 2023 has stopped, and it says the cause is the same energy shock.
 
-On fertiliser the report is at its most specific and its most worried. Supplies of ammonia and urea have been disrupted, the cost of the gas that makes them has risen with the crude, and the report warns that higher fertiliser prices will reduce yields in the next season and push food prices up in the year after. A reader can trace the whole chain from a blocked strait to a smaller harvest in a country that imports neither the fertiliser nor the fuel.
+On fertilizer the report is at its most specific and its most worried. Supplies of ammonia and urea have been disrupted, the cost of the gas that makes them has risen with the crude, and the report warns that higher fertilizer prices will reduce yields in the next season and push food prices up in the year after. A reader can trace the whole chain from a blocked strait to a smaller harvest in a country that imports neither the fertilizer nor the fuel.
 
 For the central banks the report describes a dilemma rather than a prescription. Raising rates to contain the price pressures would weaken growth further, and holding them would let the expectations settle at a level above target. The market has already priced the second course, the short-term yields in the developing countries have risen with the expectation, and the borrowing costs of the governments that have the least room have risen the most.
 

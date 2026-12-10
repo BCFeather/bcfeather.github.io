@@ -1,7 +1,7 @@
 ---
 slug: "a-migrant-boat-breaks-up-off-calabria-and-kills-dozens"
 title: "A migrant boat breaks up off Calabria and kills dozens"
-date: "2023-02-26T22:00:00+08:00"
+date: "2023-02-26T22:03:00+08:00"
 categories: [news]
 description: "A wooden boat that left Turkey with about 180 people aboard struck rocks near Cutro on 26 February, and the toll passed ninety in one of the deadliest crossings recorded in the central Mediterranean."
 ---
@@ -16,4 +16,4 @@ European dimension is about the sharing of the rescue. The border agency had spo
 
 Cutro is a small town of a few thousand people, and the beach became a place of coffins in the following days. The prosecutor opened an investigation into the smugglers and into the conduct of the rescue, and the local officials asked how a coast that is watched from the air could receive a boat of that size without a vessel beside it. The coffins were laid out in a sports hall, and the school children of the town brought flowers to the seafront.
 
-This crossing is the deadliest of the year so far. The central Mediterranean route has produced more than twenty thousand deaths since 2014, according to the organisations that count them, and the boats that leave Turkey are usually larger and more crowded than the ones that leave Libya. The wreck of 26 February adds a number to that count and a case to the argument about where the rescue should begin. The survivors were taken to a reception centre in Crotone, and the prosecutor asked for the smugglers to be tried in the following months.
+This crossing is the deadliest of the year so far. The central Mediterranean route has produced more than twenty thousand deaths since 2014, according to the organizations that count them, and the boats that leave Turkey are usually larger and more crowded than the ones that leave Libya. The wreck of 26 February adds a number to that count and a case to the argument about where the rescue should begin. The survivors were taken to a reception centre in Crotone, and the prosecutor asked for the smugglers to be tried in the following months.

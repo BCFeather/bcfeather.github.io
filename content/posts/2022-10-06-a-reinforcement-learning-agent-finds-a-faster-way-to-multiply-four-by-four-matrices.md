@@ -1,7 +1,7 @@
 ---
 slug: "a-reinforcement-learning-agent-finds-a-faster-way-to-multiply-four-by-four-matrices"
 title: "A reinforcement learning agent finds a faster way to multiply four by four matrices"
-date: "2022-10-06T17:00:00+08:00"
+date: "2022-10-06T17:03:00+08:00"
 categories: [technology]
 description: "AlphaTensor recasts matrix multiplication as a game over tensor decompositions and beats Strassen for several sizes, including 4 × 4 matrices over a finite field."
 ---
@@ -18,4 +18,4 @@ Speed on paper and speed on silicon differ. The same machinery can be pointed at
 
 A search that finds a better algorithm is an existence proof about a landscape, and the landscape is vast. What the paper establishes is that the game formulation reaches it, and that the reward can be set to whatever a user cares about. The reward matters because the objective defines the problem, and a user who cares about memory traffic rather than multiplications can ask for that instead.
 
-Whether the improvements survive in floating point stays open, since a finite field gives exact arithmetic and hardware does not. The result matters as a demonstration and as a tool, and the tool is now public. Optimisation at the level of an algorithm is also an argument about where the next factor of two will come from, since process nodes no longer deliver them.
+Whether the improvements survive in floating point stays open, since a finite field gives exact arithmetic and hardware does not. The result matters as a demonstration and as a tool, and the tool is now public. Optimization at the level of an algorithm is also an argument about where the next factor of two will come from, since process nodes no longer deliver them.

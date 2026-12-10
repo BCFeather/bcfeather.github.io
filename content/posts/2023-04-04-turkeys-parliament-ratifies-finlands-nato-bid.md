@@ -1,7 +1,7 @@
 ---
 slug: "turkeys-parliament-ratifies-finlands-nato-bid"
 title: "Turkey's parliament ratifies Finland's NATO bid and leaves Sweden waiting"
-date: "2023-04-04T20:00:00+08:00"
+date: "2023-04-04T20:03:00+08:00"
 categories: [news]
 description: "The assembly in Ankara voted on 30 March to admit Finland, and the president signed the protocol the next day, which made the country the thirty-first member while its neighbour stayed outside."
 ---
@@ -10,9 +10,9 @@ Turkey's parliament voted on 30 March to ratify Finland's application to join NA
 
 Vote separated the two applicants. Sweden and Finland had applied together in May 2022, and the deal that the three countries signed in Madrid in June had treated them as a pair. Ankara held up both, and the Turkish officials said the Swedish side had not done enough against the Kurdish groups that Turkey considers terrorists, and that the burning of the Quran in Stockholm had made the case worse. The Swedish government had asked Ankara to treat the two applications together, and the Turkish officials refused to link them.
 
-Ankara found the Finnish case easier. Finland's government had tightened its laws on the export of arms and had taken steps against the organisations on the Turkish list, and the Finnish officials had negotiated without the public confrontations that marked the Swedish file. The Turkish parliament's foreign affairs committee approved the protocol in a session that lasted a few hours.
+Ankara found the Finnish case easier. Finland's government had tightened its laws on the export of arms and had taken steps against the organizations on the Turkish list, and the Finnish officials had negotiated without the public confrontations that marked the Swedish file. The Turkish parliament's foreign affairs committee approved the protocol in a session that lasted a few hours.
 
-Military consequences are real for the alliance. The Finnish defence forces have a doctrine of territorial defence, a large artillery park and a mobilisation system that the planners can count against the northern flank. The country also brings the surveillance of a long border and the ports on the Gulf of Finland, and the accession ends the ambiguity that had surrounded the region since the invasion of Ukraine. The Finnish air force has ordered sixty-four F-35 fighters, and the first deliveries are scheduled for the middle of the decade.
+Military consequences are real for the alliance. The Finnish defence forces have a doctrine of territorial defence, a large artillery park and a mobilization system that the planners can count against the northern flank. The country also brings the surveillance of a long border and the ports on the Gulf of Finland, and the accession ends the ambiguity that had surrounded the region since the invasion of Ukraine. The Finnish air force has ordered sixty-four F-35 fighters, and the first deliveries are scheduled for the middle of the decade.
 
 Sweden is left with a protocol that no parliament has ratified. The government in Stockholm had hoped that the two would enter together, and the ministers said the country had fulfilled the terms of the Madrid agreement. Turkey's president said the Swedish file would depend on the extraditions that his government had requested, and the election of May made the timetable a matter of his campaign.
 

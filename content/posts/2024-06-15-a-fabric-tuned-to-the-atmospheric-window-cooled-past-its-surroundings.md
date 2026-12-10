@@ -8,7 +8,7 @@ description: "A hierarchical fabric whose emissivity sits inside the atmospheric
 
 Radiative cooling works by emitting heat at wavelengths where the atmosphere is transparent, so the radiation escapes to space instead of being absorbed by the sky. A fabric that does this can keep a person comfortable without a compressor, and the physics has been demonstrated on roofs and on films. Cities are the difficult case, because a wall or a floor radiates back at the fabric and cancels much of the gain.
 
-The authors built a mid-infrared spectrally selective hierarchical fabric whose emissivity dominates inside the atmospheric window and falls outside it, which minimises the net heat gained from the surroundings. Molecular design set the infrared response, and a nano-micro hybrid fibrous structure produced strong Mie scattering that reflected 0.97 of the solar spectrum, so the fabric stayed white in sunlight.
+The authors built a mid-infrared spectrally selective hierarchical fabric whose emissivity dominates inside the atmospheric window and falls outside it, which minimizes the net heat gained from the surroundings. Molecular design set the infrared response, and a nano-micro hybrid fibrous structure produced strong Mie scattering that reflected 0.97 of the solar spectrum, so the fabric stayed white in sunlight.
 
 The comparison that matters is against a solar-reflecting broadband emitter, the standard cooling material. Hung vertically in simulated outdoor urban scenarios during the day, the fabric ran 2.3 degrees Celsius cooler. Vertical orientation is the test that mimics a shirt or a curtain, since a horizontal sample sees a cold sky that a person standing in a street never does.
 

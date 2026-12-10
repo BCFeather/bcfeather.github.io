@@ -1,7 +1,7 @@
 ---
 slug: "two-shocks-forty-seconds-apart-on-the-bocon-fault"
 title: "Two shocks forty seconds apart on the Boconó fault"
-date: "2026-06-25T22:00:00+08:00"
+date: "2026-06-25T22:03:00+08:00"
 categories: [news]
 description: "A magnitude 7.2 and a magnitude 7.5 struck northern Venezuela within a minute of each other on the evening of 24 June, and the government put the toll at 188 dead with La Guaira described as a tragedy."
 ---
@@ -12,7 +12,7 @@ The toll moved by the hour and it was still moving when the national assembly br
 
 Seismology is what makes the sequence unusual. Two shocks of that size in that order are a doublet, the second releasing about three times the energy of the first, and the American survey's model put the combined release at the equivalent of a single 7.6. It also issued a red alert, which is the level at which it expects a heavy toll, and its preliminary estimate ran from 10,000 to 100,000 deaths, a range that the officials on the ground called premature.
 
-Infrastructure is what will decide the recovery. The coast is where the port and the airport sit, the hillside barrios are built on slopes that the shaking destabilised, and the hospitals that took the injured were the ones already short of generators and of the diesel to run them. A quake in a country whose grid and water systems were degraded before it struck is a quake whose secondary damage is larger than its primary damage. Both systems were fragile before the ground moved.
+Infrastructure is what will decide the recovery. The coast is where the port and the airport sit, the hillside barrios are built on slopes that the shaking destabilized, and the hospitals that took the injured were the ones already short of generators and of the diesel to run them. A quake in a country whose grid and water systems were degraded before it struck is a quake whose secondary damage is larger than its primary damage. Both systems were fragile before the ground moved.
 
 Politics makes the frame unusual for the region. The government is an acting presidency, the assembly is the body that has been publishing the figures, and the state of emergency was declared within a day, which brought the international search teams in. A country that has been cut off from much of the multilateral lending for a decade is a country whose reconstruction depends on the agencies and on the donors that the sanctions have kept away. The agencies are the channel the government has left.
 

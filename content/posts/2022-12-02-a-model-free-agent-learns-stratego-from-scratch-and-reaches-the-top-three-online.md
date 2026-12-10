@@ -1,7 +1,7 @@
 ---
 slug: "a-model-free-agent-learns-stratego-from-scratch-and-reaches-the-top-three-online"
 title: "A model-free agent learns Stratego from scratch and reaches the top three online"
-date: "2022-12-02T14:00:00+08:00"
+date: "2022-12-02T14:03:00+08:00"
 categories: [technology]
 description: "DeepNash plays the imperfect-information board game at expert level without search, using game-theoretic reinforcement learning from self-play."
 ---
@@ -10,7 +10,7 @@ Stratego hides each piece's identity from the opponent, so a player must reason 
 
 DeepNash learns the game without search, which is the unusual choice. A model-free method trained by self-play on a game-theoretic objective learns a policy no fixed opponent can exploit. No tree is built at play time, so the cost of a move is a forward pass. A policy is a mapping from the visible board to a move, and a mapping fixed at play time cannot be exploited by a search. A forward pass per move is a cost a tournament server can pay many times over, since it needs no simulator.
 
-An objective of that form supplies the guarantee. A policy trained towards a Nash equilibrium is one an adversary cannot beat in the limit, and an equilibrium policy is the right target for a game with hidden information. An equilibrium in a two-player zero-sum game is a pair of strategies where neither can gain by deviating alone. An objective that rewards unexploitability is one a self-play loop can optimise without a human opponent in the loop.
+An objective of that form supplies the guarantee. A policy trained towards a Nash equilibrium is one an adversary cannot beat in the limit, and an equilibrium policy is the right target for a game with hidden information. An equilibrium in a two-player zero-sum game is a pair of strategies where neither can gain by deviating alone. An objective that rewards unexploitability is one a self-play loop can optimize without a human opponent in the loop.
 
 DeepNash beat the previous state of the art in Stratego and reached the top three of the Gravon platform for 2022 and for all time. A top-three place among human experts is the operational meaning of expert level. A platform ranking is an external check, and an external check separates a demonstration from a claim.
 

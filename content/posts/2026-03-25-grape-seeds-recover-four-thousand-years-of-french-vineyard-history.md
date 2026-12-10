@@ -1,7 +1,7 @@
 ---
 slug: "grape-seeds-recover-four-thousand-years-of-french-vineyard-history"
 title: "Grape seeds recover four thousand years of French vineyard history"
-date: "2026-03-25T10:00:00+08:00"
+date: "2026-03-25T10:03:00+08:00"
 categories: [culture]
 description: "Grape seeds recover four thousand years of French vineyard history"
 ---
@@ -12,7 +12,7 @@ Wild and domesticated vines coexist in seeds dated to between about 2,800 and 2,
 
 Propagation by cuttings, rather than by seed, moved cultivars hundreds of kilometres by the mid Iron Age, approximately 625 to 400 BCE. A clone travels only when a person carries a stem, and the appearance of identical genotypes far apart is direct evidence of trade in plant material. Levant variants in the same seeds point to planting stock that arrived from the eastern Mediterranean.
 
-One medieval sample from Valenciennes in northern France is genetically identical to modern Pinot Noir. That identity implies close to 600 years of continuous cultivation of the same genotype, through wars, phylloxera and the reorganisation of appellations. Pinot Noir's identity across six centuries also implies that the cultivar was never replaced by a seedling in that vineyard.
+One medieval sample from Valenciennes in northern France is genetically identical to modern Pinot Noir. That identity implies close to 600 years of continuous cultivation of the same genotype, through wars, phylloxera and the reorganization of appellations. Pinot Noir's identity across six centuries also implies that the cultivar was never replaced by a seedling in that vineyard.
 
 Ancient DNA from seeds is demanding, because the tissue is small, the DNA is degraded, and contamination from soil and handling is hard to exclude. The team worked with whole genomes, which allows comparison at a resolution that mitochondrial markers cannot reach. Contamination is the main risk in seed work, and the whole-genome approach required independent replication of the sequences.
 

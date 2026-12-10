@@ -1,7 +1,7 @@
 ---
 slug: "katrin-puts-the-neutrino-mass-below-0-45-electronvolts"
 title: "KATRIN puts the neutrino mass below 0.45 electronvolts"
-date: "2025-04-11T14:05:00+08:00"
+date: "2025-04-11T14:15:00+08:00"
 categories: [science]
 description: "After 259 measurement days and 36 million tritium decay electrons, the KATRIN experiment sets an upper limit of 0.45 electronvolts on the electron antineutrino mass at 90 per cent confidence."
 ---
@@ -14,7 +14,7 @@ The result reported in *Science* on 10 April rests on 259 measurement days acros
 
 Improvements came from two directions. Background events were reduced, which sharpens the endpoint region where the signal is a handful of counts, and systematic uncertainties in the molecular physics of tritium were better constrained, which matters because a mis-modelled source spectrum mimics a mass. Rotational and vibrational excitations of the tritium molecule shift the endpoint by amounts comparable to the mass being sought, so the molecular physics has to be calculated rather than fitted.
 
-That limit sits below the cosmological ceiling on the sum of the three masses, which is the comparison that makes it useful. A laboratory bound that is tighter than the cosmological one forces the cosmological analysis to explain its own assumptions rather than absorbing an unknown from particle physics. That is the useful kind of tension, because it moves a parameter that had been marginalised over into a quantity that two communities measure.
+That limit sits below the cosmological ceiling on the sum of the three masses, which is the comparison that makes it useful. A laboratory bound that is tighter than the cosmological one forces the cosmological analysis to explain its own assumptions rather than absorbing an unknown from particle physics. That is the useful kind of tension, because it moves a parameter that had been marginalized over into a quantity that two communities measure.
 
 This measurement has a floor set by its design. KATRIN is sensitive to the effective electron neutrino mass, a weighted combination of the three states, and a mass below about 0.2 electronvolts would appear as no distortion at the current sensitivity. A positive detection requires either a larger source or a different technique, and the second is being pursued in parallel with the first. A detection requires either a larger source or a different technique.
 

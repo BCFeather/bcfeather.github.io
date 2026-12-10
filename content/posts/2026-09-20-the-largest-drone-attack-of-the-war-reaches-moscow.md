@@ -1,14 +1,14 @@
 ---
 slug: "the-largest-drone-attack-of-the-war-reaches-moscow"
 title: "The largest drone attack of the war reaches Moscow"
-date: "2026-09-20T22:00:00+08:00"
+date: "2026-09-20T22:03:00+08:00"
 categories: [news]
 description: "Ukraine sent its largest drone attack of the war towards Moscow on 20 September, and the Russian defence ministry said it had destroyed most of the aircraft while the airports closed for the night."
 ---
 
 Ukraine sent its largest drone attack of the war towards Moscow on 20 September, and the Russian defence ministry said it had destroyed the aircraft over several regions while the capital's airports closed for the night. The city's mayor reported the debris in three districts, the emergency services attended the roofs, and the flights resumed in the morning. The alerts ran for five hours across the region.
 
-Scale is the part that the numbers describe. The Russian side counts the drones it says it has intercepted, the Ukrainian side counts the ones it launched, and the gap between the two numbers is the part of the war that neither publishes. A raid that reaches the capital in that number is one that the air defence has been reorganised for. The ministry's daily tally has exceeded a hundred for a month. The regional governors reported the debris in six districts.
+Scale is the part that the numbers describe. The Russian side counts the drones it says it has intercepted, the Ukrainian side counts the ones it launched, and the gap between the two numbers is the part of the war that neither publishes. A raid that reaches the capital in that number is one that the air defence has been reorganized for. The ministry's daily tally has exceeded a hundred for a month. The regional governors reported the debris in six districts.
 
 Targets have settled into a pattern through the summer. The refineries, the depots and the logistics hubs have been struck through the summer, the export terminals on the Black Sea have been hit repeatedly, and the fuel shortage has been showing in the retail prices. A drone that flies a thousand kilometres is one that the war has made cheap enough to send in the hundreds. The refineries at Ryazan and Volgograd have been hit twice.
 

@@ -1,14 +1,14 @@
 ---
 slug: "equatorial-guinea-moves-its-capital-inland"
 title: "Equatorial Guinea moves its capital inland"
-date: "2026-01-01T20:00:00+08:00"
+date: "2026-01-01T20:03:00+08:00"
 categories: [news]
 description: "Equatorial Guinea began the year with its capital at La Paz on the mainland, a move from the island city of Malabo that the government has been building towards for two decades."
 ---
 
 Equatorial Guinea began the year with its capital at La Paz in the mainland province of Wele-Nzas, and the move from the island city of Malabo closed a project the government has been building towards since 2004. The ministries relocated over the holidays, the new presidential palace was inaugurated in December, and the diplomatic missions were told to follow within the year. The palace was inaugurated on 10 December. The new city has 200,000 residents. The foreign ministry told the embassies in Malabo in November that the credentials would be received in La Paz from January.
 
-Geography is the reason for the move. Malabo sits on the island of Bioko, the mainland holds four fifths of the population, and the capital could be reached only by the flights and the ferries that the state subsidised. A capital on an island of 300,000 people is one that the other 1.3 million citizens reach at a cost. The ferries ran three times a week. The flights from Malabo to the mainland take half an hour and the ferries take four hours in good weather.
+Geography is the reason for the move. Malabo sits on the island of Bioko, the mainland holds four fifths of the population, and the capital could be reached only by the flights and the ferries that the state subsidized. A capital on an island of 300,000 people is one that the other 1.3 million citizens reach at a cost. The ferries ran three times a week. The flights from Malabo to the mainland take half an hour and the ferries take four hours in good weather.
 
 The money bought the city. La Paz has been laid out on the plan of a Chinese contractor, the ministries sit in the blocks along the boulevard, and the airport has been rebuilt for the wide-body aircraft. A capital built from the drawings is one where the state has paid for the symbolism in advance of the population. The contractor began the works in 2012. The boulevard is named after the independence of 1968 and the ministry blocks follow the plan of the Chinese contractor.
 

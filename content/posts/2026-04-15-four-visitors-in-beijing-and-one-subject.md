@@ -1,7 +1,7 @@
 ---
 slug: "four-visitors-in-beijing-and-one-subject"
 title: "Four visitors in Beijing and one subject"
-date: "2026-04-15T22:00:00+08:00"
+date: "2026-04-15T22:03:00+08:00"
 categories: [news]
 description: "Spain's prime minister, Abu Dhabi's crown prince, Vietnam's party chief and Russia's foreign minister all sat with the Chinese president within 48 hours, and each conversation came back to the strait."
 ---
@@ -14,6 +14,6 @@ Abu Dhabi's visit carried the Gulf's own arithmetic. The crown prince came from 
 
 Vietnam and Russia covered the other half of the map. The Vietnamese delegation signed 12 agreements on rail, on the digital economy and on the training of cadres, and the two parties restated the formula of six improvements that their communiqué has used since 2023. The Russian foreign minister came with a proposal on the sanctions and left with the Chinese position that the secondary penalties on the buyers of Russian crude are illegal.
 
-Common subject was the waterway, and the positions restated are the ones that have not moved. China buys about a fifth of the crude that passes the strait, it holds 90 days of strategic stocks, and it has been releasing them since March at a rate that the agency has estimated at 400,000 barrels a day. The foreign ministry has said it wants the strait reopened under a United Nations framework and that it will not join any escort arrangement that is not authorised by the Security Council.
+Common subject was the waterway, and the positions restated are the ones that have not moved. China buys about a fifth of the crude that passes the strait, it holds 90 days of strategic stocks, and it has been releasing them since March at a rate that the agency has estimated at 400,000 barrels a day. The foreign ministry has said it wants the strait reopened under a United Nations framework and that it will not join any escort arrangement that is not authorized by the Security Council.
 
 Diplomacy has a cost that the visitors understand. The shipping companies that insure the Chinese cargoes have raised their premiums by a factor of four, the refineries in Shandong have cut runs by a quarter, and the exporters of the manufactured goods that go through the Gulf have begun to route through the rail corridors to Central Asia. The four visits settled nothing, and they left the impression that Beijing intends to be in the room when a settlement is drafted. The next session on the file is in Geneva in May.

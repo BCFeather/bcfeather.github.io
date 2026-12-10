@@ -1,14 +1,14 @@
 ---
 slug: "two-cycles-of-immunotherapy-before-surgery-beat-a-year-of-adjuvant-treatment-in-stage-iii-melanoma"
 title: "Two cycles of immunotherapy before surgery beat a year of adjuvant treatment in stage III melanoma"
-date: "2024-11-18T09:00:00+08:00"
+date: "2024-11-18T09:10:00+08:00"
 categories: [science]
 description: "In 423 patients with resectable macroscopic stage III melanoma, neoadjuvant ipilimumab and nivolumab raised 12-month event-free survival to 83.7 per cent against 57.2 per cent with surgery first."
 ---
 
 Melanoma that has reached a lymph node but not an organ is curable with surgery, and the standard of care has been to operate and then give a year of adjuvant immunotherapy. Whether the drug does more good before the operation than after it had been tested only in small trials. The node is removed, the drug is given, and the order of those two events changes the outcome.
 
-The NADINA trial answered it, publishing in the *New England Journal of Medicine* on 18 November under a June report. It randomised 423 patients with resectable macroscopic stage III melanoma to two cycles of ipilimumab plus nivolumab followed by surgery, or to surgery followed by 12 cycles of adjuvant nivolumab. Only neoadjuvant patients with a partial response or no response went on to adjuvant treatment, so the trial tested a response-guided strategy rather than a fixed course.
+The NADINA trial answered it, publishing in the *New England Journal of Medicine* on 18 November under a June report. It randomized 423 patients with resectable macroscopic stage III melanoma to two cycles of ipilimumab plus nivolumab followed by surgery, or to surgery followed by 12 cycles of adjuvant nivolumab. Only neoadjuvant patients with a partial response or no response went on to adjuvant treatment, so the trial tested a response-guided strategy rather than a fixed course.
 
 Event-free survival at 12 months was 83.7 per cent in the neoadjuvant group and 57.2 per cent in the adjuvant group, with a hazard ratio of 0.32 and an interval of 0.15 to 0.66. The restricted mean difference was 8.00 months, which is a way of expressing a benefit when the curves have not plateaued. A hazard ratio of 0.32 at 12 months is large for an immunotherapy trial, and the interval is wide because the events are few.
 

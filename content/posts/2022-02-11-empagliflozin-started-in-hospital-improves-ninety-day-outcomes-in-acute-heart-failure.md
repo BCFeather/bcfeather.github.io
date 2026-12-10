@@ -1,12 +1,12 @@
 ---
 slug: "empagliflozin-started-in-hospital-improves-ninety-day-outcomes-in-acute-heart-failure"
 title: "Empagliflozin started in hospital improves ninety-day outcomes in acute heart failure"
-date: "2022-02-11T17:05:00+08:00"
+date: "2022-02-11T17:08:00+08:00"
 categories: [science]
-description: "In 530 patients randomised while in hospital with acute heart failure, empagliflozin produced clinical benefit at ninety days with a win ratio of 1.36."
+description: "In 530 patients randomized while in hospital with acute heart failure, empagliflozin produced clinical benefit at ninety days with a win ratio of 1.36."
 ---
 
-Sodium-glucose cotransporter 2 inhibitors reduce hospitalisation and death in chronic heart failure, and the trials that established that enrolled people who were stable outpatients. Starting the drug during an admission for acute heart failure was a separate question, and it had been left to clinical habit. Acute heart failure fills the wards, and the evidence for what to start before discharge has been thin, because most drugs were tested in stable outpatients and then extended by habit.
+Sodium-glucose cotransporter 2 inhibitors reduce hospitalization and death in chronic heart failure, and the trials that established that enrolled people who were stable outpatients. Starting the drug during an admission for acute heart failure was a separate question, and it had been left to clinical habit. Acute heart failure fills the wards, and the evidence for what to start before discharge has been thin, because most drugs were tested in stable outpatients and then extended by habit.
 
 The trial randomized 530 patients with a primary diagnosis of acute heart failure, whether new or a decompensation of chronic disease, and it included every ejection fraction. Participants were randomized in hospital once clinically stable, a median of three days after admission, and treated for up to ninety days at 10 mg once daily or with placebo. Randomization happened when a clinician judged the patient stable, which is a decidable moment and also a selected one, since the sickest are never enrolled.
 
@@ -18,4 +18,4 @@ Safety went in the direction that matters for a sick inpatient. Serious adverse 
 
 Limits belong to the design. Ninety days is a short horizon for a disease measured in years, the composite ranks death first while a win ratio can be carried by symptom scores, and 530 patients cannot settle a mortality question. The trial also excludes patients too unstable to randomize, which is the group a ward most wants to treat. Diuresis, renal function and volume status are the variables a ward actually watches, and the trial reports them as safety measures rather than as outcomes.
 
-Practice needs only the one result. A drug already indicated for chronic heart failure can be started before discharge, and the trial gives that habit a randomised basis. Whether starting in hospital changes readmission at a year is the next question, and the same population can answer it. Guidelines already recommend the class for chronic disease, so an inpatient start closes the gap between a diagnosis and a prescription.
+Practice needs only the one result. A drug already indicated for chronic heart failure can be started before discharge, and the trial gives that habit a randomized basis. Whether starting in hospital changes readmission at a year is the next question, and the same population can answer it. Guidelines already recommend the class for chronic disease, so an inpatient start closes the gap between a diagnosis and a prescription.

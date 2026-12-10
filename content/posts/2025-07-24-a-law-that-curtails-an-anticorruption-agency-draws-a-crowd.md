@@ -6,7 +6,7 @@ categories: [news]
 description: "A bill signed on 21 July stripped the anti-corruption bureau of its independence and brought tens of thousands into the streets, and a replacement law restored the powers three days later."
 ---
 
-The Ukrainian parliament passed a law on 21 July that placed the two anti-corruption bodies under the authority of the prosecutor general, and it was signed within hours. The National Anti-Corruption Bureau and the specialised prosecution service had been independent since 2015, and the change gave a political appointee the power to close their cases. The bill had been drafted in the president's office and it reached the chamber's agenda on the morning of the vote, which is the procedure that the opposition called a shortcut.
+The Ukrainian parliament passed a law on 21 July that placed the two anti-corruption bodies under the authority of the prosecutor general, and it was signed within hours. The National Anti-Corruption Bureau and the specialized prosecution service had been independent since 2015, and the change gave a political appointee the power to close their cases. The bill had been drafted in the president's office and it reached the chamber's agenda on the morning of the vote, which is the procedure that the opposition called a shortcut.
 
 Protests began the same evening in Kyiv and spread to Lviv, Odesa and Dnipro, and by the third day the crowds in the capital were estimated at 30,000. The demonstrators were mostly young and included veterans, and the slogan that travelled was about the two agencies by name. The crowd on the third evening stretched from the independence square to the opera house, and the police did not intervene.
 

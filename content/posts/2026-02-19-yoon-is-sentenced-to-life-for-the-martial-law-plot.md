@@ -1,12 +1,12 @@
 ---
 slug: "yoon-is-sentenced-to-life-for-the-martial-law-plot"
 title: "Yoon is sentenced to life for the martial law plot"
-date: "2026-02-19T20:00:00+08:00"
+date: "2026-02-19T20:03:00+08:00"
 categories: [news]
-description: "A Seoul court sentenced former president Yoon Suk Yeol to life imprisonment on 19 February for organising the martial law decree of December 2024, and the ruling party has called the judgment political."
+description: "A Seoul court sentenced former president Yoon Suk Yeol to life imprisonment on 19 February for organizing the martial law decree of December 2024, and the ruling party has called the judgment political."
 ---
 
-A Seoul court sentenced former president Yoon Suk Yeol to life imprisonment on 19 February for organising the martial law decree of December 2024, the first South Korean head of state to receive the sentence for the rebellion. The panel of three judges read the verdict over two hours, the defendant was in the courtroom in the prison suit, and the prosecutors had asked for the death penalty on the charge of the treason. The prosecutors had sought the death penalty. The court sat in the central district.
+A Seoul court sentenced former president Yoon Suk Yeol to life imprisonment on 19 February for organizing the martial law decree of December 2024, the first South Korean head of state to receive the sentence for the rebellion. The panel of three judges read the verdict over two hours, the defendant was in the courtroom in the prison suit, and the prosecutors had asked for the death penalty on the charge of the treason. The prosecutors had sought the death penalty. The court sat in the central district.
 
 Judges had to define the charge. The decree declared the martial law on the night of 3 December 2024, the troops were sent to the National Assembly, and the legislators climbed the walls to vote the reversal within six hours. A decree that the assembly reversed in the same night is one that the court read as an attempt, not an achievement. The decree lasted six hours. The assembly voted the reversal at 1.30 in the morning.
 

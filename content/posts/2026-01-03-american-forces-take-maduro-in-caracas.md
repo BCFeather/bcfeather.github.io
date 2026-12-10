@@ -1,7 +1,7 @@
 ---
 slug: "american-forces-take-maduro-in-caracas"
 title: "American forces take Maduro in Caracas"
-date: "2026-01-03T22:00:00+08:00"
+date: "2026-01-03T22:03:00+08:00"
 categories: [news]
 description: "American forces struck Caracas on 3 January and captured President Nicolás Maduro and his wife, and the captured leader was flown to New York to face the drug trafficking charges filed in 2020."
 ---
@@ -16,4 +16,4 @@ The transition depends on the government that remains. The vice president who to
 
 Markets responded on the oil. Venezuela holds the largest reserves in the world, the production has been a fraction of the 1990s level, and the licences that the treasury granted to the foreign companies have been the lever the sanctions used. A change of power in Caracas is one that the refiners on the Gulf coast will be reading in the contracts. The production stands at 900,000 barrels a day. The licences were granted to two American companies in 2023.
 
-What the operation does to the hemisphere is the closing question. The neighbours have condemned the strike and the organisation of the American states has been divided, the Russian and the Cuban governments have called it an aggression, and the Chinese loans have been the reconstruction finance that the next government will need. A capture in the capital of a state is one that the region will be arguing about for a generation. The opposition coalition has called for the elections in the spring. The Chinese loans stand at 20 billion dollars.
+What the operation does to the hemisphere is the closing question. The neighbours have condemned the strike and the organization of the American states has been divided, the Russian and the Cuban governments have called it an aggression, and the Chinese loans have been the reconstruction finance that the next government will need. A capture in the capital of a state is one that the region will be arguing about for a generation. The opposition coalition has called for the elections in the spring. The Chinese loans stand at 20 billion dollars.

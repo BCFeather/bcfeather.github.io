@@ -8,7 +8,7 @@ description: "The all-stock deal announced on 9 December values Interpublic at a
 
 Omnicom and Interpublic agreed to merge on 9 December, in an all-stock transaction that puts the two largest holding companies in advertising under one roof.
 
-The terms are a fixed exchange: each Interpublic share converts into 0.344 Omnicom shares. When the deal closes, Omnicom shareholders will own 60.6 per cent of the combined company and Interpublic shareholders 39.4 per cent, which values Interpublic at about $13.5 billion. The combined market capitalisation is above $30 billion. The premium implied is modest by the standards of recent media deals, which both companies attributed to the shared cost base and to the speed at which they want to close.
+The terms are a fixed exchange: each Interpublic share converts into 0.344 Omnicom shares. When the deal closes, Omnicom shareholders will own 60.6 per cent of the combined company and Interpublic shareholders 39.4 per cent, which values Interpublic at about $13.5 billion. The combined market capitalization is above $30 billion. The premium implied is modest by the standards of recent media deals, which both companies attributed to the shared cost base and to the speed at which they want to close.
 
 Scale starts the strategic case. Combined revenue is roughly $25.6 billion, ahead of WPP at about $15 billion, and the two firms employ more than 100,000 people. Media buying is the business where size translates most directly into margin, because agencies negotiate rates on behalf of clients and the largest buyers get the best terms from the platforms that now take most advertising money.
 

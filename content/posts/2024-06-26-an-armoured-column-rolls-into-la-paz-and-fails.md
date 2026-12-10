@@ -1,7 +1,7 @@
 ---
 slug: "an-armoured-column-rolls-into-la-paz-and-fails"
 title: "An armoured column rolls into La Paz and fails"
-date: "2024-06-26T20:00:00+08:00"
+date: "2024-06-26T20:03:00+08:00"
 categories: [news]
 description: "A general led armoured vehicles into the square of La Paz on 26 June in an attempt to take the government, and the president confronted him in the street and the units withdrew within hours."
 ---
@@ -16,6 +16,6 @@ Politics framed the attempt. The former president has been the rival of the curr
 
 The economy gave the plot its ground. The dollar reserves have been falling, the fuel has been short at the pumps, and the parallel market has set the rate that the central bank denies. A country of the gas revenue is one where the shortage is the political weapon. The fuel imports have been cut by the shortage of the dollars.
 
-Neighbours answered within the day. The presidents of the continent condemned the attempt, the organisation of the American states called the emergency session, and the American and the Brazilian governments recognised the constitutional order. A continent with the history of the coups is one where the reflexes have been trained. The army chief was replaced within the day.
+Neighbours answered within the day. The presidents of the continent condemned the attempt, the organization of the American states called the emergency session, and the American and the Brazilian governments recognized the constitutional order. A continent with the history of the coups is one where the reflexes have been trained. The army chief was replaced within the day.
 
 Other units refused the order, the air force stayed on the ground, and the general was left with the hundred men and the two vehicles. An institution that splits in the hours is one where the coup fails without the battle. What the day shows is the fragility that the region lives with. The continent has had the attempts before, the Brazilian and the Peruvian cases being the recent, and the Bolivian one ended with the arrest rather than the fire. A democracy saved in an afternoon is one that the next generation of the officers will be watching.

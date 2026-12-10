@@ -1,7 +1,7 @@
 ---
 slug: "three-blood-markers-predict-heart-risk-thirty-years-ahead-in-women"
 title: "Three blood markers predict heart risk thirty years ahead in women"
-date: "2024-08-31T09:00:00+08:00"
+date: "2024-08-31T09:03:00+08:00"
 categories: [science]
 description: "In 27,939 women followed for three decades, CRP, LDL cholesterol and lipoprotein(a) each carried independent risk, and the combination spread risk widest."
 ---
@@ -18,4 +18,4 @@ Widest separation came from a model containing all three. That is a modest claim
 
 Inflammation as a cardiovascular target has had a difficult decade. A trial of an anti-inflammatory drug reduced events without lowering cholesterol, and the field has argued since about whether the result is a mechanism or an artefact. A marker that predicts over 30 years strengthens the case that inflammation is on the pathway. A marker that predicts over three decades is a marker that a woman in her forties can act on, and the window is what the paper opens.
 
-Lipoprotein(a) is the marker with the clearest genetic anchor and the least clinical use. It is inherited, it is measured once in a lifetime, and the drugs that lower it are in trials. A 30-year hazard ratio of 1.33 is exactly the kind of number that justifies screening a population before those drugs arrive. A marker that is inherited and stable is a marker that can be measured once and used for a lifetime of decisions. The cohort is a limitation and a strength. It is all women, all health professionals, and mostly white at baseline, which limits generalisation. It is also 30 years of follow-up with almost complete ascertainment, and that length is what makes the long-horizon claim possible at all.
+Lipoprotein(a) is the marker with the clearest genetic anchor and the least clinical use. It is inherited, it is measured once in a lifetime, and the drugs that lower it are in trials. A 30-year hazard ratio of 1.33 is exactly the kind of number that justifies screening a population before those drugs arrive. A marker that is inherited and stable is a marker that can be measured once and used for a lifetime of decisions. The cohort is a limitation and a strength. It is all women, all health professionals, and mostly white at baseline, which limits generalization. It is also 30 years of follow-up with almost complete ascertainment, and that length is what makes the long-horizon claim possible at all.

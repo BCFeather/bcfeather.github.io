@@ -1,7 +1,7 @@
 ---
 slug: "a-hundred-and-twelve-states-back-the-hormuz-draft"
 title: "A hundred and twelve states back the Hormuz draft"
-date: "2026-05-13T22:00:00+08:00"
+date: "2026-05-13T22:03:00+08:00"
 categories: [news]
 description: "Bahrain and the United States tabled a second resolution on the strait and collected two thirds of the General Assembly as co-sponsors, while the two vetoes that killed the first draft signal what they will do again."
 ---
@@ -10,7 +10,7 @@ Bahrain and the United States tabled a second draft resolution on the strait on 
 
 The list of sponsors is the political content. Qatar, Saudi Arabia and Kuwait joined Bahrain and the United States as the core, and India, Japan, South Korea, Kenya, Argentina and most of the European Union signed as well. The Al Jazeera correspondent in New York said the list ran to three full pages, a detail that the Bahraini mission repeated to every journalist who asked. The breadth is the argument the sponsors will make in the chamber, and the two vetoes are the answer they already received.
 
-First draft failed on 7 April. It received 11 votes in favour, two against and two abstentions, and the vetoes of China and Russia blocked it after it had been narrowed to encourage only defensive coordination such as escorting merchant ships. The two explained their votes by saying the text did not address the origin of the war, which they described as the unauthorised strikes of February. The sponsors cut the escort language to a mention of defensive coordination and still lost the vote.
+First draft failed on 7 April. It received 11 votes in favour, two against and two abstentions, and the vetoes of China and Russia blocked it after it had been narrowed to encourage only defensive coordination such as escorting merchant ships. The two explained their votes by saying the text did not address the origin of the war, which they described as the unauthorized strikes of February. The sponsors cut the escort language to a mention of defensive coordination and still lost the vote.
 
 An earlier resolution is the legal floor that this draft builds on. Resolution 2817 of 11 March was adopted by 13 votes to none with China and Russia abstaining, it condemned the attacks on seven neighbours, and it held that obstructing transit through the strait is itself a threat to the peace. Its 135 co-sponsors were the largest number ever recorded for a Council text.
 

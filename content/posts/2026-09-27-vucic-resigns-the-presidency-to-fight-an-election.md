@@ -1,7 +1,7 @@
 ---
 slug: "vucic-resigns-the-presidency-to-fight-an-election"
 title: "Vučić resigns the presidency to fight an election"
-date: "2026-09-27T22:00:00+08:00"
+date: "2026-09-27T22:03:00+08:00"
 categories: [news]
 description: "Aleksandar Vučić resigned the Serbian presidency on 27 September in order to stand in the snap parliamentary election of 25 October, and the speaker of the assembly took over the office the next day."
 ---
@@ -10,7 +10,7 @@ Aleksandar Vučić resigned the presidency of Serbia on 27 September in order to
 
 Strongmen across the region have used this manoeuvre before. The presidency carries the appointment of the prime minister and the command of the army, the parliament carries the government, and a leader who moves from one to the other keeps the machine. A resignation timed to the campaign is one that the legal form was written to allow. The prime minister's office is appointed by the president. The assembly has 250 seats and a four-year term.
 
-Protests produced the election. The country has had the demonstrations in Novi Sad and Belgrade since November 2024, the student blockades have closed the faculties for a year, and the shooting at the railway station that killed sixteen people became the symbol the movement organised around. A snap vote is the answer the government chose after the pressure it could not disperse. The station canopy fell in November 2024 and killed sixteen. The faculties reopened in September on a limited basis.
+Protests produced the election. The country has had the demonstrations in Novi Sad and Belgrade since November 2024, the student blockades have closed the faculties for a year, and the shooting at the railway station that killed sixteen people became the symbol the movement organized around. A snap vote is the answer the government chose after the pressure it could not disperse. The station canopy fell in November 2024 and killed sixteen. The faculties reopened in September on a limited basis.
 
 Opposition strength is what the vote will measure. The student movement has refused to become a party, the coalition that formed around it has been held together by the local committees, and the electoral geography of the country gives the governing party the advantage in the rural districts. A boycott or a split list is the choice the opposition has been arguing about for months. The local committees have run the parallel structures in the towns. The lists were due at the commission on the 29th.
 

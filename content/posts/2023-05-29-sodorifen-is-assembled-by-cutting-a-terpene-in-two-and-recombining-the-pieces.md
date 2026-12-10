@@ -6,11 +6,11 @@ categories: [science]
 description: "Isotope labelling and computation show that the soil bacterium Serratia plymuthica builds sodorifen by fragmenting a terpene and joining the halves in a four-plus-three cycloaddition."
 ---
 
-Terpenes are the largest family of natural products, and their skeletons are made by cyclases that ionise a prenyl diphosphate and shepherd the resulting cation through a cascade. The reactions are elegant and mostly predictable: five-carbon units join head to tail and ring up. Sodorifen, a heavily methylated sesquiterpene from the soil bacterium Serratia plymuthica, breaks the pattern, and a study from the University of Bonn now explains how.
+Terpenes are the largest family of natural products, and their skeletons are made by cyclases that ionize a prenyl diphosphate and shepherd the resulting cation through a cascade. The reactions are elegant and mostly predictable: five-carbon units join head to tail and ring up. Sodorifen, a heavily methylated sesquiterpene from the soil bacterium Serratia plymuthica, breaks the pattern, and a study from the University of Bonn now explains how.
 
 The puzzle is the methyl groups. Sodorifen carries more of them than its terpene precursor can supply, and some must come from methylene carbons of the chain. Forming a methyl from a methylene means breaking a carbon-carbon bond in the middle of the molecule, which no ordinary terpene cyclase does.
 
-Isotope labelling traced the atoms, and computation tested the mechanisms that could connect them. The sequence that survives begins with a methyltransferase-mediated cyclisation, followed by a ring contraction that extrudes a carbon from the chain and leaves it as a methyl group. The skeleton that results is unusual and the reaction that makes it has no close precedent among characterised enzymes.
+Isotope labelling traced the atoms, and computation tested the mechanisms that could connect them. The sequence that survives begins with a methyltransferase-mediated cyclization, followed by a ring contraction that extrudes a carbon from the chain and leaves it as a methyl group. The skeleton that results is unusual and the reaction that makes it has no close precedent among characterized enzymes.
 
 The second half of the route is stranger. A terpene cyclase catalyses a fragmentation of the intermediate into two reactive pieces, hydrogen transfers pass atoms between them, and the fragments recombine in a four-plus-three cycloaddition. That reaction class is a workhorse of synthetic chemistry and a rarity in biosynthesis, and nothing in the terpene literature predicted it here. A four-plus-three cycloaddition needs a diene and an allylic fragment held in the right geometry, and the cyclase supplies the geometry.
 

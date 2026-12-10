@@ -1,7 +1,7 @@
 ---
 slug: "warming-shuffles-mammals-into-new-neighbours-and-their-viruses-travel-with-them"
 title: "Warming shuffles mammals into new neighbours and their viruses travel with them"
-date: "2022-04-29T11:00:00+08:00"
+date: "2022-04-29T11:03:00+08:00"
 categories: [science]
 description: "Projections for 2070 put 3,139 mammal species into new combinations at high elevations and in dense tropical populations, with an estimated 4,000 cross-species transmission events."
 ---
@@ -14,7 +14,7 @@ Species were predicted to aggregate in new combinations at high elevations, in b
 
 Bats account for most of the novel sharing, because they disperse further than other mammals and their viruses are already adapted to flight. Their routes also tend to run along evolutionary paths that facilitate emergence in humans. Dispersal ability is what makes bats different, since a flying mammal crosses barriers that a rodent cannot. Evolutionary proximity also decides whether a virus that jumps can replicate, and bat viruses sit close to the reservoir pool for coronaviruses and paramyxoviruses.
 
-The finding that matters for policy is that holding warming under 2 °C does not reduce the sharing. Range shifts are already under way, and the transition the model describes is one that has started rather than one that can be prevented. Cutting emissions does not undo shifts already set in motion, because a range that has moved does not move back when the temperature stabilises. Adaptation is the other lever, and it works on contact rates rather than on ranges.
+The finding that matters for policy is that holding warming under 2 °C does not reduce the sharing. Range shifts are already under way, and the transition the model describes is one that has started rather than one that can be prevented. Cutting emissions does not undo shifts already set in motion, because a range that has moved does not move back when the temperature stabilizes. Adaptation is the other lever, and it works on contact rates rather than on ranges.
 
 Limits are the model. A simulated network is a hypothesis about which viruses can jump, and the projection rests on range models that are themselves uncertain at the species level. The model also cannot say whether a shared virus can infect a new host, only that the opportunity for it arises. A shared virus also needs a receptor that the new host's cells present.
 

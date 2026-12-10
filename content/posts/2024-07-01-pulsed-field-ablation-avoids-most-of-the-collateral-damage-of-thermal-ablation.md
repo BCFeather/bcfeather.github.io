@@ -1,7 +1,7 @@
 ---
 slug: "pulsed-field-ablation-avoids-most-of-the-collateral-damage-of-thermal-ablation"
 title: "Pulsed field ablation avoids most of the collateral damage of thermal ablation"
-date: "2024-07-01T10:00:00+08:00"
+date: "2024-07-01T10:03:00+08:00"
 categories: [science]
 description: "A registry of 17,642 atrial fibrillation ablations found no oesophageal injury or pulmonary vein stenosis and a major complication rate of about one per cent."
 ---
@@ -14,7 +14,7 @@ Participation was 91.4 per cent of the 116 centres performing the procedure. Mea
 
 Some complications that thermal ablation reliably produces did not appear. There were no oesophageal complications, no pulmonary vein stenosis and no persistent phrenic palsy. Transient palsy occurred in 11 patients, 0.06 per cent, which is a fraction of the rates reported for cryoablation. A nerve that is stunned and recovers is a different event from one that is damaged, and the registry separates the two.
 
-Major complications occurred in about 1 per cent of patients. Pericardial tamponade accounted for 0.36 per cent and vascular events for 0.30. Stroke was 0.12 per cent and death 0.03, five patients in 17,642. Those are the numbers a centre quotes when it consents a patient. Tamponade is treatable when it is recognised, and the rate is comparable with thermal ablation rather than lower.
+Major complications occurred in about 1 per cent of patients. Pericardial tamponade accounted for 0.36 per cent and vascular events for 0.30. Stroke was 0.12 per cent and death 0.03, five patients in 17,642. Those are the numbers a centre quotes when it consents a patient. Tamponade is treatable when it is recognized, and the rate is comparable with thermal ablation rather than lower.
 
 Two complications were unexpected. Coronary arterial spasm appeared in 0.14 per cent, presumably from the field reaching an artery near the ablation site. Haemolysis-related acute renal failure requiring dialysis appeared in 0.03 per cent, a consequence of many pulses delivered in one session. Both are new and both are manageable once known. Coronary spasm can be reversed with a vasodilator, and a centre that expects it will look for it.
 

@@ -6,7 +6,7 @@ categories: [science]
 description: "An alkene-braced dysprosium bis(amide) complex reaches an energy barrier to reversal of 1,843 inverse centimetres and keeps hysteresis open to 100 kelvin, roughly twenty degrees above the previous best molecular magnet."
 ---
 
-A single-molecule magnet stores a bit in the spin of one molecule, and the useful ones hold that spin against thermal agitation at a temperature a device can reach. Liquid nitrogen is 77 kelvin, and most molecular magnets forget their magnetisation well below it. A molecule holding its spin at 100 kelvin would be the first that could be considered for a device cooled by something cheaper than helium. Molecular magnetism has spent thirty years raising that ceiling a few degrees at a time.
+A single-molecule magnet stores a bit in the spin of one molecule, and the useful ones hold that spin against thermal agitation at a temperature a device can reach. Liquid nitrogen is 77 kelvin, and most molecular magnets forget their magnetization well below it. A molecule holding its spin at 100 kelvin would be the first that could be considered for a device cooled by something cheaper than helium. Molecular magnetism has spent thirty years raising that ceiling a few degrees at a time.
 
 Progress since 2017 has come from one structural family. Axial dysprosium bis(cyclopentadienyl) complexes raised the barrier to reversal to between 1,237 and 1,631 inverse centimetres and opened hysteresis loops between 40 and 80 kelvin. The barrier is the energy needed to flip the spin, and the hysteresis temperature is where thermal energy becomes comparable to it.
 

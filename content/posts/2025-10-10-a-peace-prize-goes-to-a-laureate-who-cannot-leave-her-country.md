@@ -1,14 +1,14 @@
 ---
 slug: "a-peace-prize-goes-to-a-laureate-who-cannot-leave-her-country"
 title: "A peace prize goes to a laureate who cannot leave her country"
-date: "2025-10-10T08:00:00+08:00"
+date: "2025-10-10T08:03:00+08:00"
 categories: [news]
-description: "The Norwegian committee honoured María Corina Machado for a decade of organising against a government that has barred her from the ballot, and she accepted the award from a house in Caracas that her staff would not name."
+description: "The Norwegian committee honoured María Corina Machado for a decade of organizing against a government that has barred her from the ballot, and she accepted the award from a house in Caracas that her staff would not name."
 ---
 
 María Corina Machado was in Caracas when the Norwegian Nobel Committee announced the prize on 10 October, in a house whose address her staff declined to give. She had spent most of the previous two years moving between safe houses, and the last time she appeared in public at any length was a rally in January 2025 that ended with her leaving by a side street.
 
-The citation credited her with tireless work for democratic rights and with a struggle to achieve a peaceful transition from dictatorship to democracy. The committee's chair, Jørgen Watne Frydnes, said the award recognised a movement that had kept its claim to the ballot through a decade of disqualifications, arrests and street protests, and he noted that she had continued to organise after the courts removed her from the 2024 presidential race.
+The citation credited her with tireless work for democratic rights and with a struggle to achieve a peaceful transition from dictatorship to democracy. The committee's chair, Jørgen Watne Frydnes, said the award recognized a movement that had kept its claim to the ballot through a decade of disqualifications, arrests and street protests, and he noted that she had continued to organize after the courts removed her from the 2024 presidential race.
 
 Her response came by telephone to the committee and by video to her supporters. She dedicated the prize to the Venezuelan people and said it belonged to those who had stayed in the country when others left, and she thanked the foreign governments whose sanctions and diplomatic pressure she has credited for keeping the opposition alive. The governing party's response was swift. Diosdado Cabello, the interior minister, described the award as part of a campaign against the state, and state television gave the announcement four minutes.
 

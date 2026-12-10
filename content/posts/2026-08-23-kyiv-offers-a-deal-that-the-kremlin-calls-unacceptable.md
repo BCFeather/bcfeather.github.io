@@ -1,7 +1,7 @@
 ---
 slug: "kyiv-offers-a-deal-that-the-kremlin-calls-unacceptable"
 title: "Kyiv offers a deal that the Kremlin calls unacceptable"
-date: "2026-08-23T22:00:00+08:00"
+date: "2026-08-23T22:03:00+08:00"
 categories: [news]
 description: "The Ukrainian president sent a joint ceasefire proposal to Washington and the European capitals on 23 August that contained unusual concessions, and the Kremlin rejected the core of it while launching 127 drones at Ukrainian cities the same night."
 ---
@@ -16,4 +16,4 @@ Attacks on the same night are the pattern of the negotiation. The Russian forces
 
 European reaction is the part the proposal depends on. The governments that have been financing the Ukrainian budget have been discussing the guarantees in the councils, the American administration has been pressing for a settlement before its own election cycle, and the reconstruction money that the donors pledged is conditional on a ceasefire. A plan that the partners welcome and the adversary rejects is a plan that will be revised in the consultations. The commission has asked the member states for a position by October.
 
-What the proposal changes is the Ukrainian domestic argument. The parliament has been divided on the mobilisation, the polls show the share of the respondents who would accept a territorial freeze has risen since the spring, and the president's party has been losing the local by-elections. A government that offers the freeze is a government that is reading the same numbers, and the reading is the reason the text exists. The parliament's foreign affairs committee has asked to see the text.
+What the proposal changes is the Ukrainian domestic argument. The parliament has been divided on the mobilization, the polls show the share of the respondents who would accept a territorial freeze has risen since the spring, and the president's party has been losing the local by-elections. A government that offers the freeze is a government that is reading the same numbers, and the reading is the reason the text exists. The parliament's foreign affairs committee has asked to see the text.

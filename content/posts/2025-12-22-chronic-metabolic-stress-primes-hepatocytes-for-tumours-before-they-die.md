@@ -12,7 +12,7 @@ Most work has studied the hepatocytes that die, since death is easy to measure. 
 
 Surviving hepatocytes lose markers of mature function and gain programmes that belong to development and to cancer. A cell that reverts to an immature state is a cell that can divide, and division is what a tumour needs. Cross-species comparison is how a signature is checked for relevance, since a mouse liver and a human liver differ in their fat handling.
 
-Computational integration identified master regulators of the shift, and the authors perturbed them experimentally. A regulator that increases proliferation under stress and primes tumorigenesis is a causal claim, and the perturbation is what makes it one. Developmental programmes are silent in an adult liver and reappear in regeneration, so a reversion is a familiar move.
+Computational integration identified master regulators of the shift, and the authors perturbed them experimentally. A regulator that increases proliferation under stress and primes tumourigenesis is a causal claim, and the perturbation is what makes it one. Developmental programmes are silent in an adult liver and reappear in regeneration, so a reversion is a familiar move.
 
 Geographic regression on human tissue linked the same programmes to progression, which is the step from a mouse model to a disease. A signature that appears in human samples is a signature worth following. Proliferation under stress is a response that a liver needs for repair, and the same response is the first step of a tumour.
 

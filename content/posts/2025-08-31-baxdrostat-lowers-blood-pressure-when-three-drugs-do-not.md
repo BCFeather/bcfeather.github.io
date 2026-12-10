@@ -1,7 +1,7 @@
 ---
 slug: "baxdrostat-lowers-blood-pressure-when-three-drugs-do-not"
 title: "Baxdrostat lowers blood pressure when three drugs do not"
-date: "2025-08-31T09:05:00+08:00"
+date: "2025-08-31T09:08:00+08:00"
 categories: [science]
 description: "In 796 patients with uncontrolled or resistant hypertension, 12 weeks of baxdrostat lowered seated systolic pressure by 8.7 to 9.8 millimetres of mercury more than placebo, at the cost of potassium above 6 millimoles per litre in about 3 per cent."
 ---
@@ -10,7 +10,7 @@ Resistant hypertension is defined by the number of drugs a patient is already ta
 
 Aldosterone is the hormone that makes the kidney retain sodium, and its synthesis depends on an enzyme that has been difficult to inhibit selectively. Baxdrostat is an aldosterone synthase inhibitor, and the selectivity is the pharmacological achievement. Aldosterone synthase and cortisol synthase are similar enzymes. A drug that inhibits both causes adrenal insufficiency, so selectivity is the whole problem.
 
-The trial in the *New England Journal of Medicine* on 30 August randomised 796 patients after a placebo run-in. Eligibility required a seated systolic pressure of 135 or more despite stable treatment with two or three agents. The run-in removes patients who respond to placebo or to better adherence. What remains is a population that needs a new agent. Pressure was measured in the clinic, and a clinic reading is the endpoint regulators accept.
+The trial in the *New England Journal of Medicine* on 30 August randomized 796 patients after a placebo run-in. Eligibility required a seated systolic pressure of 135 or more despite stable treatment with two or three agents. The run-in removes patients who respond to placebo or to better adherence. What remains is a population that needs a new agent. Pressure was measured in the clinic, and a clinic reading is the endpoint regulators accept.
 
 Participants received 1 milligram of baxdrostat, 2 milligrams or placebo for 12 weeks, on top of their existing therapy. The primary endpoint was the change in seated systolic pressure. The falls were 14.5 and 15.7 millimetres of mercury against 5.8 for placebo. The placebo-corrected differences of 8.7 and 9.8 are large for an add-on drug in a population that is already treated. Three arms with two doses establish a dose response. A single dose leaves open whether more would work better.
 

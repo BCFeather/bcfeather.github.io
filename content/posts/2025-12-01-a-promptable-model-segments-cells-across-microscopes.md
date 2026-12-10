@@ -1,7 +1,7 @@
 ---
 slug: "a-promptable-model-segments-cells-across-microscopes"
 title: "A promptable model segments cells across microscopes"
-date: "2025-12-01T09:00:00+08:00"
+date: "2025-12-01T09:03:00+08:00"
 categories: [technology]
 description: "CellSAM pairs a cell detector with the Segment Anything Model and reaches human-level segmentation of mammalian cells, yeast and bacteria across imaging modalities without retraining."
 ---
@@ -14,7 +14,7 @@ Division of labour is what makes it work. A detector is good at deciding that so
 
 Evaluations span mammalian cells, yeast and bacteria across several imaging modalities. Performance reached the level of human annotators, and the model retained strong zero-shot behaviour on datasets it had never seen. A handful of examples improved it further through few-shot prompting. Bacteria are the hardest case in the set, since they are small, faint and often crowded. Fine-tuning on a few masks recovers most of the gap, and that is the pattern the field now expects from fine-tuning.
 
-Annotation is the bottleneck the field has lived with for a decade. A postdoc who spends a week drawing boundaries produces a dataset that covers one cell type under one protocol, and the dataset is obsolete when the project ends. A model that generalises converts that week into a prompt. A shared tool standardises comparisons between laboratories, which is worth more than a point of accuracy.
+Annotation is the bottleneck the field has lived with for a decade. A postdoc who spends a week drawing boundaries produces a dataset that covers one cell type under one protocol, and the dataset is obsolete when the project ends. A model that generalizes converts that week into a prompt. A shared tool standardizes comparisons between laboratories, which is worth more than a point of accuracy.
 
 Failures are the ones a segmentation model always has. Dense tissue with touching nuclei is where boundaries blur, and dividing cells change shape while the detector watches. Three-dimensional stacks are a harder problem than the two-dimensional images the model was trained on. A three-dimensional image would need a detector that works in depth, and the paper does not claim one.
 

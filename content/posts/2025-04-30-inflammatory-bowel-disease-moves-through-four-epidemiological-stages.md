@@ -6,7 +6,7 @@ categories: [science]
 description: "Data from 522 population-based studies across 82 regions and a century of records let researchers date the transitions between emergence, acceleration and compounding prevalence for inflammatory bowel disease."
 ---
 
-Inflammatory bowel disease was a diagnosis of rich countries for most of the twentieth century, and then it appeared in Asia, Latin America and Africa as those societies urbanised. The pattern is familiar from other immune conditions, and it had remained a narrative because the stages it describes had never been given numerical boundaries. Without boundaries a health system cannot say where it sits, and a forecast that cannot place the present is not usable for planning.
+Inflammatory bowel disease was a diagnosis of rich countries for most of the twentieth century, and then it appeared in Asia, Latin America and Africa as those societies urbanized. The pattern is familiar from other immune conditions, and it had remained a narrative because the stages it describes had never been given numerical boundaries. Without boundaries a health system cannot say where it sits, and a forecast that cannot place the present is not usable for planning.
 
 The analysis in *Nature* on 30 April uses 522 population-based studies from 82 regions spanning 1920 to 2024. It identifies the four stages the literature proposes, dates the transitions between them, and models the fourth, in which prevalence stops rising because the population with the disease is ageing and dying. The model gives each stage a range of incidence and prevalence, so a country can be assigned to one from its own registry data.
 

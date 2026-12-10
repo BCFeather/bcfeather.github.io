@@ -12,7 +12,7 @@ Material limited the demonstration. GaAs has strong spin-orbit coupling and a sh
 
 An experiment reported in *Science* on 14 December used graphene. A Lorentzian voltage pulse applied to a contact emitted an electron into a quantum Hall edge, and the shot noise at the output confirmed that the emission carried exactly one charge per pulse. The quantum Hall edge in graphene is spin and valley degenerate, which gives four channels at a modest field. The edge state is chiral, so an electron travels in one direction and cannot scatter backwards without leaving the edge.
 
-Coherence was tested with a beam splitter. Two Levitons arriving at an analyzer were partitioned, and the partition noise showed interference that depends on the relative phase of the pulses. A beam splitter for electrons is a quantum point contact, and the transmission is tuned by a gate. Partition noise at a splitter reveals whether the two inputs were coherent.
+Coherence was tested with a beam splitter. Two Levitons arriving at an analyser were partitioned, and the partition noise showed interference that depends on the relative phase of the pulses. A beam splitter for electrons is a quantum point contact, and the transmission is tuned by a gate. Partition noise at a splitter reveals whether the two inputs were coherent.
 
 Graphene's advantage is its cleanliness. The electrons in a ballistic channel keep their phase over micrometres, spin-orbit coupling is weak, and the Fermi velocity is high, which is the combination that quantum optics requires. A micrometre of ballistic channel is long enough for an interferometer and short enough for a chip. The Fermi velocity of graphene is about a hundred times the drift velocity of a silicon transistor.
 

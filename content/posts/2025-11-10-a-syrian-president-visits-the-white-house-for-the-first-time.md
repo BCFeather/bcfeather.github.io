@@ -1,14 +1,14 @@
 ---
 slug: "a-syrian-president-visits-the-white-house-for-the-first-time"
 title: "A Syrian president visits the White House for the first time"
-date: "2025-11-10T22:00:00+08:00"
+date: "2025-11-10T22:03:00+08:00"
 categories: [news]
 description: "Ahmed al-Sharaa met the American president in the Oval Office, the first Syrian head of state to do so since the two countries broke relations in 2012, and he left with sanctions gone and a coalition to join."
 ---
 
-Ahmed al-Sharaa met the American president in the Oval Office on 10 November, and no Syrian head of state had sat in that room since the embassy was closed in 2012. He arrived without a tie and with a delegation that included the foreign minister, and the meeting ran for about 40 minutes before the two men went to a reception that the treasury had organised for the sanctions file.
+Ahmed al-Sharaa met the American president in the Oval Office on 10 November, and no Syrian head of state had sat in that room since the embassy was closed in 2012. He arrived without a tie and with a delegation that included the foreign minister, and the meeting ran for about 40 minutes before the two men went to a reception that the treasury had organized for the sanctions file.
 
-The visit was the end of a sequence that began when his forces took Damascus in December 2024. The American sanctions that had been built up over a decade were suspended in June, the Caesar Act's secondary penalties were waived in the summer, and the treasury issued the general licences that let banks in the Gulf clear payments for Syrian imports. What remained until this week was the designation of his organisation as a terrorist group, which the State Department lifted in a notice that was published on the morning of the meeting.
+The visit was the end of a sequence that began when his forces took Damascus in December 2024. The American sanctions that had been built up over a decade were suspended in June, the Caesar Act's secondary penalties were waived in the summer, and the treasury issued the general licences that let banks in the Gulf clear payments for Syrian imports. What remained until this week was the designation of his organization as a terrorist group, which the State Department lifted in a notice that was published on the morning of the meeting.
 
 Substance of the day was a set of agreements rather than a communiqué. Syria joined the coalition that the American military leads against the Islamic State, which puts Syrian units under an umbrella that the Pentagon funds and that the Iraqi and Kurdish forces already belong to. The two governments signed an understanding on the oilfields in the east of the country, where the Kurdish-led administration has held the wells since 2017, and the treasury agreed to a licence that allows the export of crude through the Mediterranean.
 

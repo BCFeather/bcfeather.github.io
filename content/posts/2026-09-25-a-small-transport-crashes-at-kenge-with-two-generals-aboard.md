@@ -1,7 +1,7 @@
 ---
 slug: "a-small-transport-crashes-at-kenge-with-two-generals-aboard"
 title: "A small transport crashes at Kenge with two generals aboard"
-date: "2026-09-25T22:00:00+08:00"
+date: "2026-09-25T22:03:00+08:00"
 categories: [news]
 description: "A Let L-410 of Tracep Congo Aviation crashed at Kenge in the Democratic Republic of the Congo on 25 September, killing 17 people including the army's chief military prosecutor and the former president of its high military court."
 ---
@@ -16,4 +16,4 @@ Kenge's strip is the kind the interior depends on. It is unpaved, it has no inst
 
 The accident will test the regulator. The civil aviation agency has been under the supervision of the presidency since 2021, the European union has banned the Congolese carriers from its airspace, and the audits have been published with the findings that the operators dispute. A ban that has lasted fifteen years is one that the domestic traffic has grown up around. The audit findings were published in 2023 with three open items. The authority has 11 inspectors for the whole country.
 
-What the crash adds to the pattern is the part the travellers know. The country has 2.3 million square kilometres and a road network that the rains close, the aircraft is the only way to reach the provincial capitals, and the fares are set by the competition between the operators that the regulator has not been able to standardise. A transport system that runs on the second-hand turboprops is one where the safety is the price of the access. The provincial capitals are between one and three hours by air.
+What the crash adds to the pattern is the part the travellers know. The country has 2.3 million square kilometres and a road network that the rains close, the aircraft is the only way to reach the provincial capitals, and the fares are set by the competition between the operators that the regulator has not been able to standardize. A transport system that runs on the second-hand turboprops is one where the safety is the price of the access. The provincial capitals are between one and three hours by air.

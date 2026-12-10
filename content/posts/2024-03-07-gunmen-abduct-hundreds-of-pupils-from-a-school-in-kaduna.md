@@ -1,7 +1,7 @@
 ---
 slug: "gunmen-abduct-hundreds-of-pupils-from-a-school-in-kaduna"
 title: "Gunmen abduct hundreds of pupils from a school in Kaduna"
-date: "2024-03-07T20:00:00+08:00"
+date: "2024-03-07T20:03:00+08:00"
 categories: [news]
 description: "Gunmen took about 280 pupils from a primary and secondary school in Kuriga in Kaduna State on 7 March, the largest of the mass abductions that have marked the schooling in northern Nigeria."
 ---
@@ -12,7 +12,7 @@ The bandits are the economy the forest has produced. The groups have been taxing
 
 Ransoms measure the business. The families have paid in the millions of naira, the payments have been collected by the couriers, and the government has denied the payment at each case while the releases have followed the money. A trade in the children is one that the security forces have been unable to close because the forest is theirs.
 
-The law is the part the federal government tightened. The law that criminalises the ransom payments was signed in 2022, the penalty reaches the fifteen years, and the prosecutions have not reached the financiers. A statute against the ransom is one that the families break to get the children back. The law has produced two convictions since 2022. The families have sold the livestock to raise the money.
+The law is the part the federal government tightened. The law that criminalizes the ransom payments was signed in 2022, the penalty reaches the fifteen years, and the prosecutions have not reached the financiers. A statute against the ransom is one that the families break to get the children back. The law has produced two convictions since 2022. The families have sold the livestock to raise the money.
 
 Closures have damaged the schools. The federal government has advised the schools in the exposed districts to close, the parents have kept the girls at home, and the enrolment in the north-west has fallen since the first abductions. A generation educated at the risk is one that the census will count in a decade. The girls have been kept at home in the villages.
 

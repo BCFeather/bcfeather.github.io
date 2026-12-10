@@ -1,7 +1,7 @@
 ---
 slug: "twelve-logical-qubits-survive-a-million-cycles-in-288-physical-ones"
 title: "Twelve logical qubits survive a million cycles in 288 physical ones"
-date: "2024-03-27T09:00:00+08:00"
+date: "2024-03-27T09:03:00+08:00"
 categories: [technology]
 description: "A family of low-density parity-check codes reached a 0.7 per cent error threshold under circuit noise, matching the surface code, and held twelve logical qubits for nearly a million cycles with 288 physical qubits instead of 3,000."
 ---
@@ -18,4 +18,4 @@ Syndrome extraction is where a low-density code usually fails, since a parity ch
 
 What the paper reports is a memory experiment rather than a computation. Protecting stored information is the first milestone, and logical gates on these codes are a separate problem with its own literature. A memory that lasts a million cycles is the foundation, not the building. A logical gate on these codes needs a different construction, and that literature is younger than the surface code literature.
 
-Noise assumptions are what to watch. A circuit-level model with depolarising errors is a reasonable abstraction and a real device has leakage, crosstalk and drift. The claim is that the overhead advantage survives a realistic model, and the hardware that would test it is the next paper. Leakage into a third level is the error a depolarising model ignores and a transmon produces routinely.
+Noise assumptions are what to watch. A circuit-level model with depolarizing errors is a reasonable abstraction and a real device has leakage, crosstalk and drift. The claim is that the overhead advantage survives a realistic model, and the hardware that would test it is the next paper. Leakage into a third level is the error a depolarizing model ignores and a transmon produces routinely.

@@ -1,7 +1,7 @@
 ---
 slug: "a-mixed-anion-oxyhalide-conducts-lithium-at-13-7-millisiemens-per-centimetre"
 title: "A mixed-anion oxyhalide conducts lithium at 13.7 millisiemens per centimetre"
-date: "2025-10-09T09:00:00+08:00"
+date: "2025-10-09T09:03:00+08:00"
 categories: [science]
 description: "Crystalline Li3Ta3O4Cl10 and its derivatives reach ionic conductivities of up to 13.7 millisiemens per centimetre at 25 degrees Celsius and operate at 4.9 volts and at minus 50 degrees."
 ---
@@ -14,7 +14,7 @@ The design idea is a mixed anion. Sulfides, oxides and halides have each been ex
 
 The structure that results is a set of spiral chains, with oxygen at the corners shared between polyhedra and chlorine terminal at the ends. Lithium hops along a continuous path from one tetrahedral site to the next, and the barrier along that path is low. A conduction mechanism that follows a chain is easier to reason about than one that percolates through a disordered glass. A chain is a one-dimensional path, so a single defect can block it, which is the risk of an ordered conductor.
 
-Electrochemical stability is the second claim. The material tolerates 4.9 volts against lithium, which covers the high-voltage cathodes that the best energy densities require, and it still conducts at minus 50 degrees Celsius. Low-temperature operation is where sulfide electrolytes struggle and where a chloride chemistry has an advantage that has nothing to do with speed. High voltage is where chloride chemistry earns its place, since sulfide electrolytes oxidise well below 4 volts.
+Electrochemical stability is the second claim. The material tolerates 4.9 volts against lithium, which covers the high-voltage cathodes that the best energy densities require, and it still conducts at minus 50 degrees Celsius. Low-temperature operation is where sulfide electrolytes struggle and where a chloride chemistry has an advantage that has nothing to do with speed. High voltage is where chloride chemistry earns its place, since sulfide electrolytes oxidize well below 4 volts.
 
 Cathode compatibility is the third. A solid electrolyte that decomposes against an oxide cathode forms an interphase that grows with cycling, and the growth is what limits the life of the cell. The paper reports holistic compatibility, which is a claim about interfaces rather than about bulk, and interfaces are where solid-state cells usually die. An interphase that is thin and stable is the difference between a material and a cell.
 

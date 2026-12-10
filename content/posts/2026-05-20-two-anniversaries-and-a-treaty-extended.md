@@ -1,7 +1,7 @@
 ---
 slug: "two-anniversaries-and-a-treaty-extended"
 title: "Two anniversaries and a treaty extended"
-date: "2026-05-20T22:00:00+08:00"
+date: "2026-05-20T22:03:00+08:00"
 categories: [news]
 description: "The Russian president spent two days in Beijing, signed a joint statement that covers nearly every field of cooperation, and agreed to extend the friendship treaty that both sides date to 2001."
 ---
@@ -14,6 +14,6 @@ Energy is the commercial core, and it has grown because of the war. The pipeline
 
 Shipping is the new item, and it points at the strait. Both governments have an interest in the waterway reopening under a United Nations framework, both have opposed the escort arrangements that the Gulf states have proposed, and both have said that the mining and the tolls are illegal. The clause is the first time the two have written that position into a bilateral document, and it is the one that the Gulf capitals read first.
 
-Multilateral commitments fill the statement, and they are the part the analysts weigh. The two governments commit to coordinating in the Security Council, in the Shanghai Cooperation Organisation, in the BRICS group, in APEC and in the G20, and they restate the formula about a multipolar world with equal and orderly poles. Coordination in five forums is a claim about the shape of the international system, and the veto that the two cast on the Hormuz draft in April is the evidence that it works.
+Multilateral commitments fill the statement, and they are the part the analysts weigh. The two governments commit to coordinating in the Security Council, in the Shanghai Cooperation Organization, in the BRICS group, in APEC and in the G20, and they restate the formula about a multipolar world with equal and orderly poles. Coordination in five forums is a claim about the shape of the international system, and the veto that the two cast on the Hormuz draft in April is the evidence that it works.
 
 Economic weight is real and asymmetric. The trade between the two reached a record last year, most of it in the direction that the pipeline and the rail bridge run, and the Chinese side sells the machinery and the electronics that the Russian factories have needed since the sanctions. A partnership in which one side sells commodities and the other sells goods is a partnership that the war has made more valuable to both, and the extension of the treaty is the formal recognition of that.

@@ -1,7 +1,7 @@
 ---
 slug: "a-covid-vaccine-sensitises-tumours-to-checkpoint-blockade"
-title: "A COVID vaccine sensitises tumours to checkpoint blockade"
-date: "2025-10-22T09:00:00+08:00"
+title: "A COVID vaccine sensitizes tumours to checkpoint blockade"
+date: "2025-10-22T09:03:00+08:00"
 categories: [science]
 description: "SARS-CoV-2 mRNA vaccines raised type I interferon, primed CD8 T cells against tumour antigens and improved survival when given near the start of checkpoint inhibitor therapy in retrospective cohorts."
 ---
@@ -14,7 +14,7 @@ Checkpoint blockade was still required. In cold tumours the combination produced
 
 Human data are correlative and consistent. Healthy volunteers given the vaccine showed the same interferon signature and the same myeloid and lymphoid activation, and tumours from vaccinated patients expressed more PD-L1. Retrospective cohorts showed better median and three-year overall survival when vaccination fell within 100 days of starting checkpoint therapy. A hundred days is a window chosen after the fact, and a pre-specified window would be more convincing.
 
-Retrospective cohorts are the weakest form of clinical evidence and the only form available. Vaccination is not randomised, and people who accept a vaccine differ from those who refuse in ways that correlate with survival. The authors report the association with the appropriate caveats, and the effect size is large enough to justify a trial rather than to justify a change in practice. The cohorts are large and the vaccination is not random, which is the standard problem with vaccine effectiveness research.
+Retrospective cohorts are the weakest form of clinical evidence and the only form available. Vaccination is not randomized, and people who accept a vaccine differ from those who refuse in ways that correlate with survival. The authors report the association with the appropriate caveats, and the effect size is large enough to justify a trial rather than to justify a change in practice. The cohorts are large and the vaccination is not random, which is the standard problem with vaccine effectiveness research.
 
 The finding also reframes what a vaccine is. A prophylactic vaccine is judged on the disease it prevents, and an mRNA vaccine that also acts as an innate immune adjuvant is doing something that was not in the label. Repurposing an approved product is faster than developing an adjuvant, and it comes with a safety record that a new adjuvant would lack. An approved product with a known safety profile is a faster route to a trial than a new adjuvant.
 

@@ -10,7 +10,7 @@ CRISPR editors are borrowed from bacteria, and a borrowed enzyme carries the con
 
 Designing the protein rather than tinkering with it is the alternative. The paper in *Nature* on 30 July curates more than a million CRISPR operons from 26 terabases of assembled genomes and metagenomes, then trains language models on the sequences. Design inverts the search, so that the model proposes what could exist and the laboratory tests a shortlist.
 
-Its dataset is the foundation. A model trained on the few thousand characterized Cas proteins learns the family, and a model trained on a million operons learns the grammar of the family, including the parts that vary. Operons are the unit in which bacteria organise a CRISPR system, so mining them captures guides and accessory proteins together.
+Its dataset is the foundation. A model trained on the few thousand characterized Cas proteins learns the family, and a model trained on a million operons learns the grammar of the family, including the parts that vary. Operons are the unit in which bacteria organize a CRISPR system, so mining them captures guides and accessory proteins together.
 
 Generation produces 4.8 times the number of protein clusters across the CRISPR-Cas families that nature is known to contain, and the authors tailor single-guide RNA sequences for Cas9-like effectors. The scale of the output is the claim: the model explores sequence space that evolution did not. Protein clusters are the currency of the comparison, because a cluster is a family that differs from its neighbours by more than noise.
 

@@ -1,7 +1,7 @@
 ---
 slug: "an-indian-minister-resigns-and-the-protest-ends"
 title: "An Indian minister resigns and the protest ends"
-date: "2026-07-25T22:00:00+08:00"
+date: "2026-07-25T22:17:00+08:00"
 categories: [news]
 description: "India's education minister resigned on 25 July after weeks of protests at Jantar Mantar over examination irregularities, and the students who had camped in the capital began to disperse the same evening."
 ---
@@ -16,4 +16,4 @@ Its response has been the review and the replacement. The minister's resignation
 
 Coalition arithmetic is the politics of the resignation. The minister was one of the senior figures of the governing party and his seat is in the east of the country, the opposition has been attacking the government over the unemployment of the graduates, and the state elections in the autumn will be fought on the same file. A minister who leaves over an examination is a minister whose party has decided the file is a liability.
 
-What the episode shows about the Indian student politics is the capacity of the campaigns. The protests of 2024 over the same agency brought the streets of Delhi to a halt, the ones of this summer ended with a resignation, and the organisers have learned that the camp at Jantar Mantar is the format that the television covers. A campaign that wins in weeks is a campaign that the next batch of candidates will copy. The autumn elections are in four states.
+What the episode shows about the Indian student politics is the capacity of the campaigns. The protests of 2024 over the same agency brought the streets of Delhi to a halt, the ones of this summer ended with a resignation, and the organizers have learned that the camp at Jantar Mantar is the format that the television covers. A campaign that wins in weeks is a campaign that the next batch of candidates will copy. The autumn elections are in four states.

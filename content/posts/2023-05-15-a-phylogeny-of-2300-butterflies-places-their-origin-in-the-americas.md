@@ -10,7 +10,7 @@ Butterflies are the most familiar insect radiation on the planet and one of the 
 
 The dataset is broad by insect standards: 391 protein-coding genes sequenced from nearly 2300 species, drawn from 90 countries and 28 collections. That includes material from museums that was never intended for genomics, and the team's library methods had to work with degraded DNA. Support values are strong at nearly every node, which matters because most earlier disagreements came from weak resolution rather than from conflicting signal.
 
-Divergence dating puts the origin of butterflies at roughly 100 million years ago, in the Cretaceous. All but one family were already present before the end-Cretaceous extinction, so the group survived the event that removed the dinosaurs and then diversified through the Palaeogene. The K/Pg boundary reorganised the fauna without resetting it.
+Divergence dating puts the origin of butterflies at roughly 100 million years ago, in the Cretaceous. All but one family were already present before the end-Cretaceous extinction, so the group survived the event that removed the dinosaurs and then diversified through the Palaeogene. The K/Pg boundary reorganized the fauna without resetting it.
 
 Ancestral state reconstruction points to the Americas as the place of origin, with the first larval hosts in the legume family Fabaceae. Movement out of the Americas came later, when butterflies crossed Beringia into Asia and then radiated through the Palaeotropics, a route that opened as the Cretaceous Thermal Maximum warmed the high latitudes.
 

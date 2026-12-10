@@ -1,7 +1,7 @@
 ---
 slug: "a-tether-at-the-membrane-carries-proteins-out-of-a-cancer-cell"
 title: "A tether at the membrane carries proteins out of a cancer cell"
-date: "2022-08-31T10:00:00+08:00"
+date: "2022-08-31T10:03:00+08:00"
 categories: [science]
 description: "Extended-synaptotagmin 1 binds cytosolic cargo at endoplasmic reticulum-plasma membrane contacts and loads it into SEC22B vesicles, and blocking the interaction cuts secretion and tumour growth in a mouse model of liver cancer."
 ---
@@ -12,7 +12,7 @@ The machinery is extended-synaptotagmin 1, a protein that sits in the reticulum 
 
 SEC22B on the vesicle docks at the plasma membrane through a set of Q-SNAREs, and the authors identify SNAP23 among them. Docking is the step that a secretion inhibitor would target. The sequence from cargo binding to fusion is reconstructed from the colocalization and from the dependence on each component. Removing any one of them reduces the export.
 
-The functional test uses an antibody against the cargo, and blocking the interaction between the kinase and the tether reduces secretion. The tumour also grows more slowly in the mouse when the interaction is blocked. A secretion defect and a growth defect in the same experiment connect the pathway to tumorigenicity. The authors present the connection as the reason the pathway is worth targeting.
+The functional test uses an antibody against the cargo, and blocking the interaction between the kinase and the tether reduces secretion. The tumour also grows more slowly in the mouse when the interaction is blocked. A secretion defect and a growth defect in the same experiment connect the pathway to tumourigenicity. The authors present the connection as the reason the pathway is worth targeting.
 
 Contact sites between the reticulum and the plasma membrane are places where calcium is transferred and lipids are exchanged, and a role in protein traffic is a newer idea. The distance between the two membranes sets what can happen there. A tether that holds them at a few tens of nanometres creates a compartment that the bulk cytosol does not have. The authors argue that the compartment is where the cargo is sorted.
 

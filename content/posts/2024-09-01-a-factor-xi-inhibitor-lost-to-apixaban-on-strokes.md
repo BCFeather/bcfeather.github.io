@@ -1,14 +1,14 @@
 ---
 slug: "a-factor-xi-inhibitor-lost-to-apixaban-on-strokes"
 title: "A factor XI inhibitor lost to apixaban on strokes"
-date: "2024-09-01T10:00:00+08:00"
+date: "2024-09-01T10:03:00+08:00"
 categories: [science]
 description: "A trial of 14,810 patients with atrial fibrillation stopped early after asundexian produced 1.3 per cent strokes against 0.4 per cent on apixaban."
 ---
 
 Anticoagulation in atrial fibrillation is a balance between strokes and bleeds, and the balance has been settled for a decade by drugs that inhibit factor Xa. A drug that inhibits factor XI promises fewer bleeds, because that pathway matters more in pathological clotting than in normal haemostasis. Factor XI sits upstream of the amplification loop, and a deficiency causes a mild bleeding tendency rather than the severe one that factor X deficiency causes.
 
-The promise was tested against apixaban, publishing in the *New England Journal of Medicine* on 1 September. The trial randomised 14,810 patients with atrial fibrillation and a mean age of 73.9, and it was stopped early by its independent data monitoring committee. Asundexian was given at 50 milligrams once daily, a dose chosen from phase 2 data on thrombin generation rather than on clinical events.
+The promise was tested against apixaban, publishing in the *New England Journal of Medicine* on 1 September. The trial randomized 14,810 patients with atrial fibrillation and a mean age of 73.9, and it was stopped early by its independent data monitoring committee. Asundexian was given at 50 milligrams once daily, a dose chosen from phase 2 data on thrombin generation rather than on clinical events.
 
 Stroke or systemic embolism occurred in 98 patients on asundexian, 1.3 per cent, and in 26 on apixaban, 0.4 per cent. The excess is large for a trial designed to show non-inferiority, and the committee's decision followed from it. The absolute difference is nine events per thousand patient-years, which sounds small and is a threefold relative excess of the outcome the drug exists to prevent. The monitoring committee saw the difference at an interim analysis and stopped enrolment rather than waiting for the planned readout.
 

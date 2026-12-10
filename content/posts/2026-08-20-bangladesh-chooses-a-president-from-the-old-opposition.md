@@ -1,12 +1,12 @@
 ---
 slug: "bangladesh-chooses-a-president-from-the-old-opposition"
 title: "Bangladesh chooses a president from the old opposition"
-date: "2026-08-20T22:00:00+08:00"
+date: "2026-08-20T22:03:00+08:00"
 categories: [news]
 description: "Bangladesh's parliament elected Mirza Fakhrul Islam Alamgir as president on 20 August, which puts the secretary general of the party that spent fifteen years in opposition into the ceremonial office."
 ---
 
-The Bangladeshi parliament elected Mirza Fakhrul Islam Alamgir as president on 20 August, and the vote was carried by the members of the parties that have governed since the change of 2024. He is the secretary general of the nationalist party that spent fifteen years in opposition to the government that was ousted, and he has been the figure who organised its campaigns from the street. The members voted in the chamber in the morning.
+The Bangladeshi parliament elected Mirza Fakhrul Islam Alamgir as president on 20 August, and the vote was carried by the members of the parties that have governed since the change of 2024. He is the secretary general of the nationalist party that spent fifteen years in opposition to the government that was ousted, and he has been the figure who organized its campaigns from the street. The members voted in the chamber in the morning.
 
 The office he takes is the ceremonial one. The president appoints the prime minister on the majority of the chamber, he signs the bills and the ordinances, and he has the power to send a bill back once and not to refuse it. A president from the largest party of the coalition is a president whose role will be the one that the constitution assigns rather than the one that the politics suggests. The appointment of the prime minister is the act that the chamber's majority decides.
 

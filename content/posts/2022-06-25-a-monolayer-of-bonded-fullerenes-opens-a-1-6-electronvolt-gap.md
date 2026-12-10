@@ -1,7 +1,7 @@
 ---
 slug: "a-monolayer-of-bonded-fullerenes-opens-a-1-6-electronvolt-gap"
 title: "A single-crystal sheet of bonded fullerene cages carries a 1.6 electronvolt bandgap"
-date: "2022-06-25T09:00:00+08:00"
+date: "2022-06-25T09:03:00+08:00"
 categories: [technology]
 description: "Cleaving the interlayer bonds of a fullerene polymer leaves one crystalline sheet in which C60 cages share covalent links in a quasi-hexagonal lattice, with a transport gap near 1.6 electronvolts."
 ---
@@ -14,8 +14,8 @@ In the sheet, C60 cages are covalently bonded to their neighbours in a quasi-hex
 
 Transport measurements give a bandgap of about 1.6 electronvolts, which is in the range where a transistor switches at reasonable voltage. The gap comes from the bonding pattern rather than from an applied field, so it is a property of the material. A crystal with a gap and a high mobility is what a channel needs. The measurement is of transport, so the gap is the one an electron sees rather than the one a photon excites.
 
-Asymmetry in the lattice makes the sheet anisotropic, and phonons and conductivity behave differently along the two in-plane directions. Anisotropy is a nuisance for a wafer-scale process and a resource for a device that wants directionality. Polarised response is the application the property suggests. Anisotropy also means a device must be aligned to the lattice, which is a manufacturing constraint rather than a physical one.
+Asymmetry in the lattice makes the sheet anisotropic, and phonons and conductivity behave differently along the two in-plane directions. Anisotropy is a nuisance for a wafer-scale process and a resource for a device that wants directionality. Polarized response is the application the property suggests. Anisotropy also means a device must be aligned to the lattice, which is a manufacturing constraint rather than a physical one.
 
-Crystalline order survives at temperature, which distinguishes the sheet from the amorphous carbon films that are easy to make. Stability under heat is what a process step demands, since metallisation and annealing come after deposition. The report measures both, and the numbers are those of a candidate rather than a product. Thermal stability is what a back-end process demands, and a polymer of cages has more of it than a film of tubes.
+Crystalline order survives at temperature, which distinguishes the sheet from the amorphous carbon films that are easy to make. Stability under heat is what a process step demands, since metallization and annealing come after deposition. The report measures both, and the numbers are those of a candidate rather than a product. Thermal stability is what a back-end process demands, and a polymer of cages has more of it than a film of tubes.
 
 Small crystals are what the synthesis produces, and a device needs a film that covers a wafer with one orientation. Transfer and alignment are unsolved, and the interlayer cleavage is a laboratory step. The result is a new member of the two-dimensional family, and the manufacturing question is still open. A film of one orientation is what a wafer needs, and a crystal grown in solution does not supply it.

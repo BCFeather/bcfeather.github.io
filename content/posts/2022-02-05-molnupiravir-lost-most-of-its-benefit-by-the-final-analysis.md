@@ -3,7 +3,7 @@ slug: "molnupiravir-lost-most-of-its-benefit-by-the-final-analysis"
 title: "Molnupiravir's benefit shrank between its interim look and its final analysis"
 date: "2022-02-05T10:35:00+08:00"
 categories: [science]
-description: "Molnupiravir cut hospitalisation or death by 6.8 points at the interim analysis and by 3.0 points in the full cohort, with an interval that ended just short of zero."
+description: "Molnupiravir cut hospitalization or death by 6.8 points at the interim analysis and by 3.0 points in the full cohort, with an interval that ended just short of zero."
 ---
 
 Molnupiravir is an oral prodrug that misdirects the viral polymerase, and it was designed for the first days of infection, when the window for an antiviral is widest. The trial that decided its fate enrolled unvaccinated adults with mild or moderate disease and at least one risk factor for severe illness, and started treatment within five days of symptoms. Inside cells the prodrug becomes a ribonucleoside analogue that the polymerase incorporates, and the errors accumulate until the genome stops working.
@@ -16,6 +16,6 @@ The full cohort told a smaller story. By day 29, 6.8 per cent of the treated gro
 
 Subgroups cut against the headline. Point estimates favoured placebo among participants with evidence of previous infection, among those with a low baseline viral load, and among those with diabetes. One death occurred in the treated group and nine in the placebo group, which is the outcome that weighs most with a patient and the one this sample can support least. Subgroup estimates at this size are exploratory, and three of them pointing the other way is worth reporting even when none is powered to decide.
 
-Limits sit in the population and the calendar. Participants were unvaccinated, because the trial ran before vaccines reached most of them, and an antiviral tested against an unimmunised population says little about what it adds on top of immunity. The end point counts hospitalization, an outcome driven by clinical judgement as much as by disease, and five days of treatment cannot reach a virus that has already spread widely. The trial also required laboratory confirmation within five days, which excludes patients who presented late and those who never sought testing.
+Limits sit in the population and the calendar. Participants were unvaccinated, because the trial ran before vaccines reached most of them, and an antiviral tested against an unimmunized population says little about what it adds on top of immunity. The end point counts hospitalization, an outcome driven by clinical judgement as much as by disease, and five days of treatment cannot reach a virus that has already spread widely. The trial also required laboratory confirmation within five days, which excludes patients who presented late and those who never sought testing.
 
 What the paper leaves is a decision with a small number behind it. An absolute reduction of three points means that roughly thirty patients take the course for one to avoid a hospital stay, and the price of the drug and its mutagenicity questions belong to that arithmetic. Several regulators approved it on the interim data, and the final analysis is what those approvals now rest on.

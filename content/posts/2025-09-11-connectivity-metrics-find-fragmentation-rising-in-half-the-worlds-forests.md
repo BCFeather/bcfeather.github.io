@@ -1,7 +1,7 @@
 ---
 slug: "connectivity-metrics-find-fragmentation-rising-in-half-the-worlds-forests"
 title: "Half the world's forests became more fragmented once connectivity was counted"
-date: "2025-09-11T09:00:00+08:00"
+date: "2025-09-11T09:03:00+08:00"
 categories: [science]
 description: "Metrics that measure how well forest patches connect to one another show fragmentation rising in 51 to 67 per cent of forests between 2000 and 2020, nearly twice the rate that structure-based measures reported."
 ---
@@ -14,7 +14,7 @@ The gap between the two families is the paper's finding. A landscape can hold it
 
 Agriculture and logging are the drivers the analysis identifies. Neither is a surprise, and the value of the result is the geography rather than the mechanism. Tropical forests are where fragmentation is rising fastest, and the tropics are where the species that need interior habitat are concentrated and least surveyed. Logging is the driver that leaves a canopy behind, which is why structure-based metrics miss it.
 
-Protected areas are the counterexample the authors highlight. Inside protected tropical areas, fragmentation fell by as much as 82 per cent, which is a large effect for a designation that is often criticised as a line on a map. Protection appears to work where it is enforced, and the paper cannot say which areas are enforced. That result argues for enforcement as much as for designation, though the data cannot separate the two.
+Protected areas are the counterexample the authors highlight. Inside protected tropical areas, fragmentation fell by as much as 82 per cent, which is a large effect for a designation that is often criticized as a line on a map. Protection appears to work where it is enforced, and the paper cannot say which areas are enforced. That result argues for enforcement as much as for designation, though the data cannot separate the two.
 
 The measurement choice has policy consequences. A country reporting against structure-based metrics can show improvement while its forest becomes harder for wildlife to traverse. Global assessments that inform treaties rely on those metrics, so the accounting error propagates into commitments and into the money attached to them. A treaty that counts hectares will reward a country for holding area while its forest empties.
 

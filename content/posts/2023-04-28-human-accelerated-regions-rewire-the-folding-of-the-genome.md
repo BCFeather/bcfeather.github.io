@@ -3,7 +3,7 @@ slug: "human-accelerated-regions-rewire-the-folding-of-the-genome"
 title: "Human accelerated regions rewire the folding of the genome"
 date: "2023-04-28T10:25:00+08:00"
 categories: [science]
-description: "Combining an alignment of 241 mammalian genomes with deep learning and chromatin capture in neural progenitors shows human accelerated regions sitting in domains whose three-dimensional organisation differs between humans and chimpanzees, as reported in *Science*."
+description: "Combining an alignment of 241 mammalian genomes with deep learning and chromatin capture in neural progenitors shows human accelerated regions sitting in domains whose three-dimensional organization differs between humans and chimpanzees, as reported in *Science*."
 ---
 
 Some stretches of the genome are almost identical across mammals and yet differ markedly in humans, and those human accelerated regions have been candidates for what makes our lineage distinctive since the first ones were found. A conserved sequence that changed only on our branch is a natural place to look for a human-specific function. The difficulty has always been assigning them a function, because most sit outside genes, in regions with no obvious role.

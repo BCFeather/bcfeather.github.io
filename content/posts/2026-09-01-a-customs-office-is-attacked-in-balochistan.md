@@ -1,7 +1,7 @@
 ---
 slug: "a-customs-office-is-attacked-in-balochistan"
 title: "A customs office is attacked in Balochistan"
-date: "2026-09-01T22:00:00+08:00"
+date: "2026-09-01T22:03:00+08:00"
 categories: [news]
 description: "A coordinated attack on a customs post in Balochistan on 1 September killed five members of the security forces and a customs officer, and the forces killed ten of the assailants in the exchange that followed."
 ---
@@ -10,7 +10,7 @@ A coordinated attack on a customs office in Balochistan on 1 September killed fi
 
 The province is the one where the insurgency has been running for two decades. The Baloch separatist groups have been attacking the state's posts, the gas pipelines and the Chinese projects since 2004, the army has been deployed in the districts along the Iranian border, and the attacks have been concentrated where the trade and the smuggling cross. A customs post is the point where the two economies meet, which is why it is a target. Its share of the national revenue has stayed under four per cent. The district sits on the road to the Iranian border crossing.
 
-Timing is the part that the officials have been reading. The attack came at the start of the fiscal year's collection, it followed the operations that the forces conducted in the passes in August, and the group that claimed it has been issuing the statements in the same format for a decade. A claim that arrives within hours is one that the organisers wanted to be seen. The provincial police have not named the group that claimed the attack.
+Timing is the part that the officials have been reading. The attack came at the start of the fiscal year's collection, it followed the operations that the forces conducted in the passes in August, and the group that claimed it has been issuing the statements in the same format for a decade. A claim that arrives within hours is one that the organizers wanted to be seen. The provincial police have not named the group that claimed the attack.
 
 Search operations and checkpoints have been the response. The forces cordoned the district, the paramilitary units moved into the surrounding hills, and the provincial government said the operation would continue until the network was cleared. A clearance operation in terrain of that shape is one that the local press has learned to describe as a phase instead of an end. The hospitals in Quetta reported four of the wounded in a serious state.
 

@@ -1,7 +1,7 @@
 ---
 slug: "anefis-changes-hands-after-five-days"
 title: "Anéfis changes hands after five days"
-date: "2026-07-09T22:00:00+08:00"
+date: "2026-07-09T22:03:00+08:00"
 categories: [news]
 description: "The Malian army and the Russian Africa Corps retook the town of Anéfis on 9 July after a five-day battle with the Islamist coalition and the separatist front, in a campaign that has been reversing the losses of the past two years."
 ---
@@ -16,4 +16,4 @@ Anéfis is the kind of town that the war is decided by rather than the cities. I
 
 Humanitarian cost is the one the agencies have been counting. The displacement from the centre has added to the camps around Bamako and to the border with Mauritania, the schools in the recaptured towns have been closed for two years, and the aid that reaches the north goes through the convoys that both sides stop. A war that is fought for the crossings is a war in which the crossings are the first thing to be destroyed.
 
-What the recapture signals is the direction of the campaign for the rest of the year. The junta has said it will reopen the road to Timbuktu and to Gao, the Africa Corps has been reinforced since the spring, and the separatists have announced a general mobilisation in the north. A government that retakes a junction in July is a government that will try to retake the towns before the rains make the roads impassable.
+What the recapture signals is the direction of the campaign for the rest of the year. The junta has said it will reopen the road to Timbuktu and to Gao, the Africa Corps has been reinforced since the spring, and the separatists have announced a general mobilization in the north. A government that retakes a junction in July is a government that will try to retake the towns before the rains make the roads impassable.

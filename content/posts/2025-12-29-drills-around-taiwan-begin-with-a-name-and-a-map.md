@@ -1,7 +1,7 @@
 ---
 slug: "drills-around-taiwan-begin-with-a-name-and-a-map"
 title: "Drills around Taiwan begin with a name and a map"
-date: "2025-12-29T23:00:00+08:00"
+date: "2025-12-29T23:03:00+08:00"
 categories: [news]
 description: "The eastern theatre command announced live-fire exercises in five zones around the island, the first large exercise since the election season, and the Taiwan authorities said 40 aircraft crossed the median line."
 ---
@@ -16,4 +16,4 @@ The political effect inside Taiwan is the one the drills were designed to produc
 
 Economic response was muted. The index in Taipei fell 0.6 per cent, the semiconductor shares that carry the market barely moved, and the shipping companies rerouted four container services around the zones for the week. The insurers that cover the hulls have priced the risk into the rates they charge, which has risen every year since 2022 and is now about three times the level of the pandemic.
 
-Neighbours are watching the calendar. Japan's defence ministry said its aircraft had tracked the drills and that the radar incident of 6 December had not been repeated. The Philippines, whose president has been criticised at home for his handling of the American bases, said it would not comment. The exercises end on 31 December, the command has said it will publish the results, and South Korea's joint chiefs reported that four Chinese and two Russian aircraft had entered its air defence zone during the week and been shadowed without a shot.
+Neighbours are watching the calendar. Japan's defence ministry said its aircraft had tracked the drills and that the radar incident of 6 December had not been repeated. The Philippines, whose president has been criticized at home for his handling of the American bases, said it would not comment. The exercises end on 31 December, the command has said it will publish the results, and South Korea's joint chiefs reported that four Chinese and two Russian aircraft had entered its air defence zone during the week and been shadowed without a shot.

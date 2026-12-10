@@ -8,7 +8,7 @@ description: "A phylogeny built from 353 nuclear genes across almost 8,000 angio
 
 Flowering plants cover most of the land surface, feed most of the animals and supply most of the calories people eat, and their family tree has been built largely from a single genome, the plastid. Plastids are inherited from one parent, they do not recombine, and their sequences carry a biased sample of the history. A tree built that way can be confident and wrong at the same time. The angiosperm radiation is the event that made forests and grasslands, and its timing sits behind every question about when insects diversified alongside flowers.
 
-The authors assembled a tree from 353 nuclear genes for almost 8,000 genera, roughly 60 per cent of the total and a fifteen-fold increase in genus-level sampling over comparable nuclear work. The gene set was standardised so that every taxon contributed the same kind of evidence, which removes a bias that had grown with the literature.
+The authors assembled a tree from 353 nuclear genes for almost 8,000 genera, roughly 60 per cent of the total and a fifteen-fold increase in genus-level sampling over comparable nuclear work. The gene set was standardized so that every taxon contributed the same kind of evidence, which removes a bias that had grown with the literature.
 
 Many earlier relationships survived, which is a useful result in itself, and several key groups moved, especially among the rosids, the clade that holds oaks, legumes, roses and cabbages. Dated with 200 fossils, the tree shows early angiosperm evolution as a burst of diversification that produced more than 80 per cent of the orders alive today, accompanied by high conflict between gene trees.
 

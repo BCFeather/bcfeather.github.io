@@ -1,7 +1,7 @@
 ---
 slug: "ethiopia-votes-with-a-war-in-the-background"
 title: "Ethiopia votes with a war in the background"
-date: "2026-06-01T22:00:00+08:00"
+date: "2026-06-01T22:03:00+08:00"
 categories: [news]
 description: "Ethiopians voted in the parliamentary elections on 1 June, the second under the prosperity party, in a contest that the opposition contested in some regions and boycotted in others and that the observers could only partly cover."
 ---
@@ -12,7 +12,7 @@ Geography is the part that matters. The elections were held in the federal state
 
 The war is the background of the whole exercise. The conflict in Tigray ended with the Pretoria agreement of 2022, the disarmament that it provided for has been partial, and the fighting in Amhara and in Oromia has continued with the Fano militias and with the Oromo Liberation Army. The government has been fighting two insurgencies with a army that is still deployed in the north, and the elections are the political cover for the next phase of that campaign. The Pretoria agreement's monitoring has been thin.
 
-Economics is the argument the government made to the voters. The reforms that the International Monetary Fund required in 2024 floated the birr, the currency lost most of its value within a year, and the fuel subsidies were cut, which produced the inflation that the urban households have been living with since. A government that has taken those measures and is asking for a mandate is a government that is asking to be judged on the war and on the price of bread. The birr has stabilised but the prices have not.
+Economics is the argument the government made to the voters. The reforms that the International Monetary Fund required in 2024 floated the birr, the currency lost most of its value within a year, and the fuel subsidies were cut, which produced the inflation that the urban households have been living with since. A government that has taken those measures and is asking for a mandate is a government that is asking to be judged on the war and on the price of bread. The birr has stabilized but the prices have not.
 
 Observers are the part of the process the donors watch. The African Union sent a mission, the European Union did not send a full one and said it would assess the process from the reports, and the national human rights commission monitored the polling stations. A contest that the main western observation mission did not cover is a contest whose result will be accepted by the region and questioned by the parties that lost.
 

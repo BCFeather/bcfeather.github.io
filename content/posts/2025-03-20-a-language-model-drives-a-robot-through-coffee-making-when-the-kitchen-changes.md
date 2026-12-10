@@ -1,7 +1,7 @@
 ---
 slug: "a-language-model-drives-a-robot-through-coffee-making-when-the-kitchen-changes"
 title: "A language model drives a robot through coffee making when the kitchen changes"
-date: "2025-03-20T09:00:00+08:00"
+date: "2025-03-20T09:03:00+08:00"
 categories: [technology]
 description: "A GPT-4 based framework retrieves relevant past examples and plans with force and visual feedback, letting a robot finish long sequences such as coffee making and plate decoration when objects move."
 ---
@@ -18,4 +18,4 @@ The result is a robot that finishes the task, which is a modest claim and a mean
 
 Limits are in the evaluation rather than the concept. One robot, two tasks and a small number of trials cannot establish reliability, and the paper reports completion rather than the distribution of failures. Latency also matters, since a language model in the control loop is slower than a controller, and the work does not quantify how much slower. A planning step that takes a second is acceptable for coffee and unacceptable for catching a falling object, so the framework's domain is tasks that tolerate deliberation.
 
-The route to usefulness runs through recovery. A system that can be told what went wrong and replans is more valuable than one that executes a fixed sequence, and the retrieval design points there. Whether that generalises to a kitchen the robot has never seen is the experiment that would make the framework a product. Generalisation across kitchens is a harder test than a second task in the same one, because it requires the retrieval base to transfer rather than to memorise.
+The route to usefulness runs through recovery. A system that can be told what went wrong and replans is more valuable than one that executes a fixed sequence, and the retrieval design points there. Whether that generalizes to a kitchen the robot has never seen is the experiment that would make the framework a product. Generalization across kitchens is a harder test than a second task in the same one, because it requires the retrieval base to transfer rather than to memorize.

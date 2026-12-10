@@ -1,7 +1,7 @@
 ---
 slug: "a-vault-of-three-hundred-thousand-splice-events-predicts-what-a-variant-will-do"
 title: "A vault of 335,663 RNA sequencing samples predicts what a splice site variant will do to an exon"
-date: "2023-02-06T09:40:00+08:00"
+date: "2023-02-06T09:43:00+08:00"
 categories: [science]
 description: "Ranking the four most common unannotated splicing events seen across 335,663 reference RNA sequencing samples predicts mis-splicing with 92 per cent sensitivity, better than SpliceAI on 140 clinical cases, as reported in *Nature Genetics*."
 ---
@@ -16,4 +16,4 @@ Re-analysis is where the method earned its keep. Several cases that had been cla
 
 Coverage is the limitation. A cryptic site that appears in a rare tissue, or in a developmental stage absent from the reference collection, will not make the Top-4 list and will be invisible to the method. The sample set is also dominated by a few large projects and by European and North American donors, so sequence contexts that are common in other populations may be under-represented. The method predicts which event occurs, not how much of the transcript survives, and a variant that produces a stable but shortened protein raises a separate question from one that triggers decay.
 
-Underneath sits a question about how clinical genetics uses prediction. SpliceAI and its relatives generalise from learned patterns, which is powerful where data are thin and opaque where they are rich. Counting real events across a hundred thousand samples is the opposite trade, and it suggests that some of the hardest interpretive problems in the field are now limited by data curation rather than by model capacity. A curated count is also auditable in a way that learned weights are not.
+Underneath sits a question about how clinical genetics uses prediction. SpliceAI and its relatives generalize from learned patterns, which is powerful where data are thin and opaque where they are rich. Counting real events across a hundred thousand samples is the opposite trade, and it suggests that some of the hardest interpretive problems in the field are now limited by data curation rather than by model capacity. A curated count is also auditable in a way that learned weights are not.

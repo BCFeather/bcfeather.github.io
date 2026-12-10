@@ -1,7 +1,7 @@
 ---
 slug: "pfas-contamination-turns-up-in-a-substantial-share-of-the-worlds-water"
 title: "PFAS contamination turns up in a substantial share of the world's water"
-date: "2024-04-01T09:00:00+08:00"
+date: "2024-04-01T09:03:00+08:00"
 categories: [society]
 description: "A compilation of more than 45,000 surface and groundwater samples finds that a substantial fraction exceeds drinking water guidance, and that routine monitoring quantifies too few of the compounds to see the real burden."
 ---
@@ -12,7 +12,7 @@ A study in *Nature Geoscience* on 1 April assembles concentration data for more 
 
 A substantial fraction of the sampled waters exceeds at least one guidance value, and the fraction depends on the jurisdiction whose threshold is applied and on the source of the contamination. A firefighting foam site and an agricultural field are different problems, and a single global percentage hides that structure. Guidance values differ by an order of magnitude between jurisdictions, so one concentration is a violation in one country and a rounding error in another. A firefighting foam plume and an agricultural field release different mixtures, and a single global percentage averages the two.
 
-The more consequential finding is about the measurement itself. Current monitoring quantifies a limited suite of PFAS, while the class contains thousands of compounds and the products that release them contain mixtures nobody has fully characterised. The instruments are therefore counting a subset and reporting a total. A laboratory that quantifies twenty compounds and reports a total has described a fifth of a mixture that may hold hundreds.
+The more consequential finding is about the measurement itself. Current monitoring quantifies a limited suite of PFAS, while the class contains thousands of compounds and the products that release them contain mixtures nobody has fully characterized. The instruments are therefore counting a subset and reporting a total. A laboratory that quantifies twenty compounds and reports a total has described a fifth of a mixture that may hold hundreds.
 
 That gap means the burden is probably underestimated, in the authors' reading, and the underestimate grows as guidance tightens. A threshold that falls by a factor of ten turns a compliant site into a contaminated one without any new chemistry arriving. Tightening a limit is cheap for a regulator and expensive for a utility, which must install treatment or find another source.
 

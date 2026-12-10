@@ -1,9 +1,9 @@
 ---
 slug: "fifty-three-african-countries-enter-china-duty-free"
 title: "Fifty-three African countries enter China duty free"
-date: "2026-05-01T22:00:00+08:00"
+date: "2026-05-01T22:03:00+08:00"
 categories: [economy]
-description: "China began charging no tariff on imports from every African state that recognises it, and the first cargo through the gate was 24 tonnes of South African apples that cleared after midnight."
+description: "China began charging no tariff on imports from every African state that recognizes it, and the first cargo through the gate was 24 tonnes of South African apples that cleared after midnight."
 ---
 
 China began admitting goods from 53 African countries with no tariff on 1 May, a measure that the government describes as the first unilateral and complete arrangement of its kind offered by a major economy. The first consignment to clear under it was 24 tonnes of South African apples that arrived at a port in the south after midnight. The 53 are named on a customs list that the ministry published on the last evening of April. The customs service published the tariff schedule for each of them in the same notice.

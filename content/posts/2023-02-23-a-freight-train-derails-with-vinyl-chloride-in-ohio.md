@@ -1,12 +1,12 @@
 ---
 slug: "a-freight-train-derails-with-vinyl-chloride-in-ohio"
 title: "A freight train derails with vinyl chloride aboard in Ohio"
-date: "2023-02-23T23:00:00+08:00"
+date: "2023-02-23T23:03:00+08:00"
 categories: [news]
 description: "Thirty-eight cars of a Norfolk Southern train left the track in East Palestine on 3 February, and the burning of the vinyl chloride that followed emptied the town for two days."
 ---
 
-A freight train of about 150 cars left the track in East Palestine, Ohio, on the evening of 3 February. Thirty-eight cars derailed, and eleven of them carried hazardous materials, including vinyl chloride in five pressurised tank cars. The wreck caught fire, and the plume of smoke was visible from the towns around the valley. The cars were a mix of tanks, hoppers and boxcars, and the manifest listed the contents of every one of them.
+A freight train of about 150 cars left the track in East Palestine, Ohio, on the evening of 3 February. Thirty-eight cars derailed, and eleven of them carried hazardous materials, including vinyl chloride in five pressurized tank cars. The wreck caught fire, and the plume of smoke was visible from the towns around the valley. The cars were a mix of tanks, hoppers and boxcars, and the manifest listed the contents of every one of them.
 
 Response turned on the chemistry of that cargo. Vinyl chloride is a gas that is shipped as a liquid under pressure, and a damaged tank can explode as the contents expand. The railroad and the state's environmental agency decided on 6 February to burn the contents of the five cars in a controlled release, which sent a black column over the town and led to the evacuation of about two thousand people within a mile of the site. The hole that the crew cut into the tanks let the liquid drain into a trench, and the trench was set alight the next morning.
 

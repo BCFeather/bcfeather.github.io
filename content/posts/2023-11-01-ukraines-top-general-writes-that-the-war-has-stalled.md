@@ -1,7 +1,7 @@
 ---
 slug: "ukraines-top-general-writes-that-the-war-has-stalled"
 title: "Ukraine's top general writes that the war has stalled"
-date: "2023-11-01T22:00:00+08:00"
+date: "2023-11-01T22:03:00+08:00"
 categories: [news]
 description: "Valerii Zaluzhny says in an essay that the campaign has reached the positional stage, and the admission from the commander in chief sets the argument about the weapons and the recruits for the winter."
 ---
@@ -14,7 +14,7 @@ Essay was read in the capitals that send the weapons, and the officials of the g
 
 Political weight of the text was the part that the analysts watched, and the general had been the subject of the reports about the tensions with the president's office since the summer. The general had been the subject of the reports about the tensions with the president's office since the summer, and the essay was the first document of the military view that had been published in the war.
 
-The argument that followed turned on the mobilisation. The parliament had debated the bill that would lower the age of the conscription and widen the categories, and the army had asked for the 450 thousand recruits, and the government said that the economy could not absorb the number. The parliament had debated the bill that would lower the age of the conscription and widen the categories, and the army had asked for the 450 thousand recruits, and the government said that the economy could not absorb the number.
+The argument that followed turned on the mobilization. The parliament had debated the bill that would lower the age of the conscription and widen the categories, and the army had asked for the 450 thousand recruits, and the government said that the economy could not absorb the number. The parliament had debated the bill that would lower the age of the conscription and widen the categories, and the army had asked for the 450 thousand recruits, and the government said that the economy could not absorb the number.
 
 Winter was the test that the essay set out, and the strikes on the grid had begun in the autumn of the previous year. The strikes on the grid had begun in the autumn of the previous year, and the engineers had rebuilt the capacity, and the general wrote that the drones and the air defence would decide whether the cities keep the heat.
 

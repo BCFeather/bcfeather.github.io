@@ -6,7 +6,7 @@ categories: [science]
 description: "Pro-inflammatory and anti-inflammatory cytokines talk to distinct populations of vagal neurons, and silencing that circuit let inflammation run unchecked while activating it suppressed the response, the authors report in *Nature*."
 ---
 
-The brain has always been described as monitoring the body, and the vagus nerve is the cable that carries most of the traffic. What has changed in the past decade is the realisation that the traffic runs both ways, and that the brain adjusts organ function rather than merely watching it. Whether the same arrangement governs immune responses, which are diffuse and fast, has been the open question.
+The brain has always been described as monitoring the body, and the vagus nerve is the cable that carries most of the traffic. What has changed in the past decade is the realization that the traffic runs both ways, and that the brain adjusts organ function rather than merely watching it. Whether the same arrangement governs immune responses, which are diffuse and fast, has been the open question.
 
 The authors showed that a peripheral immune insult strongly activates the body-brain axis. Pro-inflammatory and anti-inflammatory cytokines communicate with different populations of vagal neurons, so the brain receives a report that distinguishes the two states rather than a single alarm. Single-cell RNA sequencing and functional imaging were used together to identify the components of the circuit. An injection of bacterial lipopolysaccharide was the insult, and the cytokine response that followed was measured in blood while neural activity was recorded.
 

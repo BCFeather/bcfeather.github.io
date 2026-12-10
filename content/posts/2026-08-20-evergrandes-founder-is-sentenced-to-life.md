@@ -1,7 +1,7 @@
 ---
 slug: "evergrandes-founder-is-sentenced-to-life"
 title: "Evergrande's founder is sentenced to life"
-date: "2026-08-20T22:00:00+08:00"
+date: "2026-08-20T22:10:00+08:00"
 categories: [news]
 description: "The Shenzhen court sentenced Xu Jiayin to life imprisonment on 20 August and fined the Evergrande group and its property arm 15.8 billion yuan, closing the case of the developer whose default shook the property market."
 ---
@@ -16,4 +16,4 @@ Property is the context the case was decided in. The sales of the new homes have
 
 Its message is the part the timing carries. The sentence came in the same week as the announcements on the local government debt, and the official press described it as a warning to the entrepreneurs who treat the balance sheet as a suggestion. A life sentence for the founder of the largest developer is the kind of case that the local officials will cite in the meetings about the property projects. The commentary in the official press ran on the evening news.
 
-What the sentence does not change is the households. The buyers of the unbuilt flats have been organised in the groups that have been petitioning the local governments, the courts have been ranking their claims behind the banks and the contractors, and the handover of the projects that the state took over has been running at a fraction of the pace. A founder in prison and a family in a rented flat is the way that the case is felt in the cities. The buyers' groups in three provinces have held weekly meetings.
+What the sentence does not change is the households. The buyers of the unbuilt flats have been organized in the groups that have been petitioning the local governments, the courts have been ranking their claims behind the banks and the contractors, and the handover of the projects that the state took over has been running at a fraction of the pace. A founder in prison and a family in a rented flat is the way that the case is felt in the cities. The buyers' groups in three provinces have held weekly meetings.

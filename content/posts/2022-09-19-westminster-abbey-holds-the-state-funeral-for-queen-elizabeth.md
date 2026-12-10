@@ -3,7 +3,7 @@ slug: "westminster-abbey-holds-the-state-funeral-for-queen-elizabeth"
 title: "Westminster Abbey holds the state funeral for Queen Elizabeth and two thousand guests attend"
 date: "2022-09-19T23:30:00+08:00"
 categories: [news]
-description: "The service filled the abbey with heads of state and with the charities she had patronised, and the day ended with a private committal at St George's Chapel in Windsor."
+description: "The service filled the abbey with heads of state and with the charities she had patronized, and the day ended with a private committal at St George's Chapel in Windsor."
 ---
 
 Queen Elizabeth's state funeral was held at Westminster Abbey on Monday morning, in front of about two thousand guests, and it was the first such funeral in Britain since that of Winston Churchill in 1965. Heads of state and government came from about two hundred countries, and the abbey's nave held them alongside the staff of the households and the representatives of the charities she had supported.

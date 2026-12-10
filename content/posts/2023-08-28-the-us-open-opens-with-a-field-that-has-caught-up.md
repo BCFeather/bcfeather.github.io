@@ -14,7 +14,7 @@ Women's draw has no favourite. Four different players won the slams of the year,
 
 Conditions are the part that the players discuss. The heat in New York in the first week was above thirty degrees, and the humidity is the one that the night sessions are designed for, and the courts are faster than the ones of the previous year. The balls were changed in 2023, and the players have said that the felt is heavier and the serve is the shot that has gained.
 
-The tournament is the one that the sport's business rests on. The American television contract is the largest of the four slams, and the night sessions are the product that the broadcaster pays for, and the schedule has been expanded to the fifteen days that the other slams have adopted. The players have said that the calendar is too long, and the organisers have said that the extra day is the one that the weather needs.
+The tournament is the one that the sport's business rests on. The American television contract is the largest of the four slams, and the night sessions are the product that the broadcaster pays for, and the schedule has been expanded to the fifteen days that the other slams have adopted. The players have said that the calendar is too long, and the organizers have said that the extra day is the one that the weather needs.
 
 Results will decide the ranking of the year. The points of the Open are the ones that separate the top of the men's and the women's lists, and the finals are due on 9 and 10 September. The tournament that began on 28 August is the one that the season has been building to, and the field is the one that has caught up with the champions.
 

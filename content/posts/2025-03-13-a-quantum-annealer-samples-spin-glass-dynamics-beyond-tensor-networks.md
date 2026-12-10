@@ -1,7 +1,7 @@
 ---
 slug: "a-quantum-annealer-samples-spin-glass-dynamics-beyond-tensor-networks"
 title: "A quantum annealer samples spin-glass dynamics beyond tensor networks"
-date: "2025-03-13T14:00:00+08:00"
+date: "2025-03-13T14:03:00+08:00"
 categories: [science]
 description: "Superconducting annealers reproduced quench dynamics of two-, three- and infinite-dimensional spin glasses closely enough to show area-law entanglement, a regime where matrix-product-state and neural-network methods fall short."
 ---
@@ -16,6 +16,6 @@ Tensor-network and neural-network approximations were then run against the same 
 
 The comparison has the shape of every advantage claim. The classical baselines were run by the same group, on the same problem, with parameters chosen in good faith, and a future algorithm could still close the gap. What the experiment adds is a problem of physical interest rather than a random circuit, which makes the result harder to dismiss as a benchmark artefact. A random circuit has no physical meaning and can be tuned to be hard, while a spin glass is a model that condensed matter physicists use, so the same sampling task has a reason to exist beyond the demonstration.
 
-Noise remains the interpretive difficulty. An annealer that is imperfect produces samples that differ from the ideal distribution in ways that can mimic thermalisation, and separating hardware error from genuine quantum dynamics requires model systems whose exact behaviour is known. The authors use dimensions in which the dynamics can be solved, which is what makes the comparison possible, and that choice also limits how far the conclusion extends beyond those models.
+Noise remains the interpretive difficulty. An annealer that is imperfect produces samples that differ from the ideal distribution in ways that can mimic thermalization, and separating hardware error from genuine quantum dynamics requires model systems whose exact behaviour is known. The authors use dimensions in which the dynamics can be solved, which is what makes the comparison possible, and that choice also limits how far the conclusion extends beyond those models.
 
 The contribution is a template. If a programmable annealer can reproduce the dynamics of a spin glass across dimensions, the same machine can be pointed at materials whose ground states are unknown, and the test of usefulness becomes whether its samples predict something a laboratory can measure. That test has not been run, and until it is the result remains a statement about simulation fidelity rather than about usefulness to materials science.

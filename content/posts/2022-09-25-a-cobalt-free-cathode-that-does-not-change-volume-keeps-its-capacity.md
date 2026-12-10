@@ -1,14 +1,14 @@
 ---
 slug: "a-cobalt-free-cathode-that-does-not-change-volume-keeps-its-capacity"
-title: "High-nickel, zero-cobalt cathodes stabilised by high-entropy doping show near-zero volume change and thermal stability at the NMC-532 level"
-date: "2022-09-25T10:00:00+08:00"
+title: "High-nickel, zero-cobalt cathodes stabilized by high-entropy doping show near-zero volume change and thermal stability at the NMC-532 level"
+date: "2022-09-25T10:03:00+08:00"
 categories: [technology]
 description: "Distributing several elements across the transition-metal sites suppresses the lattice breathing and the cracks that limit cobalt-free high-nickel cathodes, and heating tests match an ultra-stable reference."
 ---
 
 Cobalt is expensive and its supply is concentrated in one country, and a cathode that removes it would change the economics of an electric vehicle. High-nickel cathodes without cobalt have been unstable at temperature and have cracked under cycling. A cathode that neither cracks nor heats is the target. A cathode is the largest cost component of a cell, and cobalt is the part a supply chain cannot guarantee.
 
-The authors use a compositionally complex doping strategy, distributing several elements across the transition-metal sites. A high-entropy doping is a way to stabilise a lattice without a single dominant dopant. The approach is general to intercalation electrodes. A dopant set distributed rather than clustered is what the high-entropy idea requires, and mixing achieves it. A high-entropy composition is a solid solution rather than a mixture of phases.
+The authors use a compositionally complex doping strategy, distributing several elements across the transition-metal sites. A high-entropy doping is a way to stabilize a lattice without a single dominant dopant. The approach is general to intercalation electrodes. A dopant set distributed rather than clustered is what the high-entropy idea requires, and mixing achieves it. A high-entropy composition is a solid solution rather than a mixture of phases.
 
 Diffraction, electron microscopy and nanotomography show nearly zero volumetric change over a wide electrochemical window. A lattice that does not expand or contract does not accumulate the defects a breathing lattice creates. Zero strain is the mechanism behind the cycle life. A volume change of nearly zero is what tomography measures, and the measurement is the evidence for the mechanism. A crack that does not form needs no fix. A lattice that holds its volume also holds its particle contacts, and contacts are what carry current.
 

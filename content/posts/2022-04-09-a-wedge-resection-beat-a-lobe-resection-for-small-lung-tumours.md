@@ -6,7 +6,7 @@ categories: [science]
 description: "In 1,106 patients with peripheral tumours of 2 cm or less, segmentectomy gave a five-year survival of 94.3 per cent against 91.1 per cent for lobectomy, with a hazard ratio of 0.663."
 ---
 
-Removing a lobe has been the operation for early lung cancer since the 1990s, on the argument that a wider margin removes microscopic spread that a smaller excision leaves behind. The argument was never tested against a smaller operation in a randomised trial, only against the recurrence rates that followed each. The evidence rested on observational series, where a surgeon who chose a smaller operation for a smaller tumour produced a comparison that flattered the choice.
+Removing a lobe has been the operation for early lung cancer since the 1990s, on the argument that a wider margin removes microscopic spread that a smaller excision leaves behind. The argument was never tested against a smaller operation in a randomized trial, only against the recurrence rates that followed each. The evidence rested on observational series, where a surgeon who chose a smaller operation for a smaller tumour produced a comparison that flattered the choice.
 
 The trial ran at 70 institutions in Japan and enrolled 1,106 patients with peripheral tumours of 2 cm or less and a consolidation-to-tumour ratio above 0.5. Half were assigned to segmentectomy and half to lobectomy, with overall survival as the primary end point. The consolidation ratio is the entry criterion that picks out solid tumours, since a lesion that is mostly ground glass behaves differently from one that is mostly tissue.
 

@@ -3,7 +3,7 @@ slug: "a-meta-analysis-put-climate-extinction-risk-at-a-third-of-species"
 title: "A meta-analysis put climate extinction risk at a third of species"
 date: "2024-12-26T09:50:00+08:00"
 categories: [science]
-description: "Synthesising 485 studies and more than five million projections, the assessment finds extinctions accelerating above 1.5 degrees Celsius and a third of species at risk under the highest emissions."
+description: "Synthesizing 485 studies and more than five million projections, the assessment finds extinctions accelerating above 1.5 degrees Celsius and a third of species at risk under the highest emissions."
 ---
 
 Extinction risk from climate change has been estimated many times, and the estimates disagree by an order of magnitude. The disagreement comes from method: a correlative model that maps where a species could live gives one answer, a mechanistic model of physiology and dispersal gives another, and a policy debate has been conducted on numbers that are not comparable. Correlative models and mechanistic models disagree because they answer different questions: where a species could persist, and whether it can get there.
@@ -16,4 +16,4 @@ Risk is not spread evenly. Amphibians face the most, because they are ectotherms
 
 The observed record corroborates the projections. Climate change's share of documented global extinctions has risen since 1970, which is a small number of cases and a consistent direction. Protected areas were designed for a stable climate, and a species whose suitable range moves faster than it can disperse needs corridors rather than reserves. Two degrees is the number the projections turn on, and the acceleration above 1.5 is the reason the difference between the scenarios is larger than the difference between the models.
 
-Protection has a sequence to it. Beyond cutting emissions, the practical question is which species and places to prioritise, and a meta-analysis at this resolution can rank them by exposure and by the feasibility of intervention, which is more useful to a conservation agency than a global percentage. Restoration is the intervention that buys time, since a wetland or a forest fragment buffers a species against a run of bad years.
+Protection has a sequence to it. Beyond cutting emissions, the practical question is which species and places to prioritize, and a meta-analysis at this resolution can rank them by exposure and by the feasibility of intervention, which is more useful to a conservation agency than a global percentage. Restoration is the intervention that buys time, since a wetland or a forest fragment buffers a species against a run of bad years.

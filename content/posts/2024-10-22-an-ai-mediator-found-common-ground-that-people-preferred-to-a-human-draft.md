@@ -1,14 +1,14 @@
 ---
 slug: "an-ai-mediator-found-common-ground-that-people-preferred-to-a-human-draft"
 title: "An AI mediator found common ground that people preferred to a human draft"
-date: "2024-10-22T09:00:00+08:00"
+date: "2024-10-22T09:03:00+08:00"
 categories: [society]
 description: "Across 5,734 participants in small-group deliberations, statements written by an AI mediator were rated more informative, clearer and less biased than those from human mediators."
 ---
 
 Deliberation is supposed to turn a group of strangers into a body with a view, and it usually produces a document that satisfies nobody. The failure is partly logistical and partly rhetorical, because the person writing the summary has to represent a majority and a minority in the same paragraph. A facilitator who writes the summary holds a quiet power, because the sentence that survives drafting becomes the group's position.
 
-Tessler and colleagues trained a model to do that writing, publishing in *Science* on 18 October. Participants gave their opinions and their criticisms of earlier drafts, and the mediator generated and revised statements that expressed the common ground the group had reached. The model was given the participants' own words as input, and its output was a statement rather than a recommendation. Participants could criticise a draft, and the criticism was fed into the next version until the group stopped objecting.
+Tessler and colleagues trained a model to do that writing, publishing in *Science* on 18 October. Participants gave their opinions and their criticisms of earlier drafts, and the mediator generated and revised statements that expressed the common ground the group had reached. The model was given the participants' own words as input, and its output was a statement rather than a recommendation. Participants could criticize a draft, and the criticism was fed into the next version until the group stopped objecting.
 
 The design put the model in the position of a facilitator rather than a participant. It never argued for a position, it quoted the group's own language back to them, and it revised in response to criticism until the group accepted a version. A mediator that argues is a participant, and the design kept the model on the other side of the table.
 

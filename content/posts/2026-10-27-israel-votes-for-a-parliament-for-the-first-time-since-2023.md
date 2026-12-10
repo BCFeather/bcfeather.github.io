@@ -1,7 +1,7 @@
 ---
 slug: "israel-votes-for-a-parliament-for-the-first-time-since-2023"
 title: "Israel votes for a parliament for the first time since 2023"
-date: "2026-10-27T22:00:00+08:00"
+date: "2026-10-27T22:03:00+08:00"
 categories: [news]
 description: "Israel held its first parliamentary election since the war began on 27 October, with 120 seats in the Knesset to be filled and the parties of the right competing over the record of the campaign in Gaza."
 ---
@@ -16,4 +16,4 @@ Gaza is the file the next government inherits. The fighting has continued throug
 
 The second file is the West Bank. The settler violence has been the subject of the sanctions from the European capitals, the annexation legislation has been moving through the committees, and the Palestinian Authority's finances have been the lever the finance ministry has used. An election that returns the settlement parties is one where the sanctions debate becomes the coalition arithmetic. Six European states have listed the settler entities. The Palestinian Authority's revenues have been withheld since 2024.
 
-What the vote does to the region is the part the neighbours will watch. The normalisation with the Gulf has been suspended since the war, the American administration has been pushing the post-war framework, and the Lebanese and the Syrian fronts have been quiet since the autumn. A new parliament is one where the framework will have to be ratified by the same coalition that the war produced. The Gulf states have kept the normalisation on hold. The count was completed by the morning. The American envoy has been in the region since the summer.
+What the vote does to the region is the part the neighbours will watch. The normalization with the Gulf has been suspended since the war, the American administration has been pushing the post-war framework, and the Lebanese and the Syrian fronts have been quiet since the autumn. A new parliament is one where the framework will have to be ratified by the same coalition that the war produced. The Gulf states have kept the normalization on hold. The count was completed by the morning. The American envoy has been in the region since the summer.

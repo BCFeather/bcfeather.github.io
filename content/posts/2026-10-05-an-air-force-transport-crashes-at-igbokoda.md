@@ -1,14 +1,14 @@
 ---
 slug: "an-air-force-transport-crashes-at-igbokoda"
 title: "An air force transport crashes at Igbokoda"
-date: "2026-10-05T22:00:00+08:00"
+date: "2026-10-05T22:03:00+08:00"
 categories: [news]
 description: "A Nigerian Air Force ATR 42 crashed at Igbokoda in Ondo State on 5 October and killed 25 people, most of them on the ground, in one of the deadliest accidents involving a military aircraft in the country."
 ---
 
 A Nigerian Air Force ATR 42 crashed at Igbokoda in Ondo State on 5 October and killed 25 people, most of them on the ground where the aircraft came down. The twin turboprop was on a routine flight when it went down in the town, the fire spread to the buildings along the street, and the state government sent the ambulances from Akure within the hour. The smoke was visible from the Lagos road.
 
-This is a type the air force has used for the liaison and the patrol work since the 1990s. The ATR 42 carries between forty and fifty passengers, it is flown by the transport squadrons, and the fleet has been maintained under the contracts that the audits have criticised. A military transport that falls in a town is one where the question of the airworthiness becomes a public one. The fleet has four of the type in service. The air force has not flown the type since 2021.
+This is a type the air force has used for the liaison and the patrol work since the 1990s. The ATR 42 carries between forty and fifty passengers, it is flown by the transport squadrons, and the fleet has been maintained under the contracts that the audits have criticized. A military transport that falls in a town is one where the question of the airworthiness becomes a public one. The fleet has four of the type in service. The air force has not flown the type since 2021.
 
 Service records are what the inquiry will be measured against. The service has lost the aircraft in the north-east to the ground fire, the units have been flying the casualty evacuation and the resupply since 2014, and the hours have accumulated on the airframes that the budget has not replaced. An air force that is fighting an insurgency with a transport fleet is one where the maintenance competes with the operations. The airframes were bought second-hand from the European operators.
 

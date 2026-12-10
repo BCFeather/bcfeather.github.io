@@ -1,7 +1,7 @@
 ---
 slug: "gunmen-kill-one-hundred-and-forty-five-at-a-concert-hall"
 title: "Gunmen kill 145 at a concert hall near Moscow"
-date: "2024-03-22T20:00:00+08:00"
+date: "2024-03-22T20:03:00+08:00"
 categories: [news]
 description: "Four gunmen attacked the Crocus City Hall in Krasnogorsk on 22 March and killed at least 145 people before setting the building on fire, and the Islamic State claimed the attack within hours."
 ---
@@ -12,7 +12,7 @@ The building is the one the capital's suburbs use. The hall sits on the ring roa
 
 Russian officials contested the claim. The Islamic State Khorasan claimed the attack and published the photographs of the men, the Russian officials said the trail led to Ukraine, and the American intelligence had warned of the plot two weeks before. An attribution contested in the war is one that the investigation will be read through. The American officials said the claim was credible.
 
-The warning is the file the diplomacy will examine. The American embassy had published the alert on 7 March, the warning named the concerts and the shopping centres, and the Russian side called the alert the provocation at the time. A warning ignored in the politics is one that the services will be asked about. The warning was published on 7 March. The services have been criticised for the slow response.
+The warning is the file the diplomacy will examine. The American embassy had published the alert on 7 March, the warning named the concerts and the shopping centres, and the Russian side called the alert the provocation at the time. A warning ignored in the politics is one that the services will be asked about. The warning was published on 7 March. The services have been criticized for the slow response.
 
 Security changed across the country. The airports and the stations were searched through the weekend, the migration checks on the Central Asian workers were tightened, and the interior ministry reported the detentions of the suspects in the days after. A state at war is one where the rear has been treated as safe. The migration checks were tightened at the markets. The hall has been closed since the fire.
 

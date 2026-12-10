@@ -12,7 +12,7 @@ From the moment the main stage shut down, the flight did most of what it had bee
 
 Then the third ignition did not happen. A temperature measurement in the auxiliary power unit rose above a limit set in the flight software, and the software did what it was designed to do, shutting the stage down and putting it into a long coast. The demonstration phase, which included two experimental capsules meant to return to Earth, was not completed.
 
-The investigation that followed, concluded in a joint report on 16 September, found the cause in the same place the software had looked. The pressurisation behaviour of the auxiliary power unit during the long coast produced a reading that the model had not anticipated, and the limit was crossed without any hardware failing.
+The investigation that followed, concluded in a joint report on 16 September, found the cause in the same place the software had looked. The pressurization behaviour of the auxiliary power unit during the long coast produced a reading that the model had not anticipated, and the limit was crossed without any hardware failing.
 
 What the flight establishes is the core of the vehicle: the cryogenic main stage, the solid boosters, the fairing, the separation sequence and two reignitions of the Vinci engine all worked on the first attempt. The fairing, the boosters and the stage separation behaved as the models said they would, which is the part of a new launcher that is hardest to rehearse on the ground. What it does not establish is the full mission profile that customers with several orbit destinations will require, and that profile now waits for a second flight.
 

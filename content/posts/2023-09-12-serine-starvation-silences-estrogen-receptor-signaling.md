@@ -3,7 +3,7 @@ slug: "serine-starvation-silences-estrogen-receptor-signaling"
 title: "Serine starvation silences oestrogen receptor signalling through histone hypoacetylation"
 date: "2023-09-12T09:52:00+08:00"
 categories: [science]
-description: "Starving breast cancer cells of serine depletes acetyl-CoA and histone acetylation at oestrogen receptor genes, silencing a pathway that drives tumor growth, the authors show in *PNAS*."
+description: "Starving breast cancer cells of serine depletes acetyl-CoA and histone acetylation at oestrogen receptor genes, silencing a pathway that drives tumour growth, the authors show in *PNAS*."
 ---
 
 In breast cancer, loss of oestrogen receptor pathway activity promotes progression, yet the metabolic steps that silence the receptor have remained poorly understood. Oestrogen receptor alpha, encoded by *ESR1*, drives a transcriptional programme that supports tumour growth, and its suppression can accompany resistance to endocrine therapy. A metabolic stress common in tumours, serine starvation, offered a candidate link between nutrient availability and epigenetic control of the receptor, but the chain of events had not been traced.

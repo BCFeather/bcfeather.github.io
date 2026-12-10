@@ -1,7 +1,7 @@
 ---
 slug: "a-speech-neuroprosthesis-reaches-conversational-speed-after-thirty-minutes-of-calibration"
 title: "A speech neuroprosthesis reaches conversational speed after thirty minutes of calibration"
-date: "2024-08-14T09:00:00+08:00"
+date: "2024-08-14T09:03:00+08:00"
 categories: [technology]
 description: "Four electrode arrays in one man with ALS decoded attempted speech at 97.5 per cent accuracy over eight months and about 32 words a minute in conversation."
 ---
@@ -16,6 +16,6 @@ With more data the decoder improved. It sustained 97.5 per cent accuracy over 8.
 
 Vocabulary size is the part that matters clinically. A 50-word set can express needs and cannot express a thought. A 125,000-word set with a language model correcting the decoder can produce sentences the participant has never used before, which is what a conversation requires.
 
-Acoustic output came from text-to-speech software trained on recordings of his voice from before the illness. That detail is easy to pass over and it is not cosmetic. A synthetic voice that sounds like the speaker returns something the disease took, and patients report it as a reason to use the system. A decoder that only reproduces rehearsed sentences is a communication board, and one that generalises is a voice.
+Acoustic output came from text-to-speech software trained on recordings of his voice from before the illness. That detail is easy to pass over and it is not cosmetic. A synthetic voice that sounds like the speaker returns something the disease took, and patients report it as a reason to use the system. A decoder that only reproduces rehearsed sentences is a communication board, and one that generalizes is a voice.
 
-The result is one person, and the field has been here before. Decoder performance varies with electrode placement, with the stability of the recording and with the patient's ability to attempt speech consistently. A trial of a dozen participants will decide whether 30 minutes of calibration is a property of the method or of this cortex. The engineering that made it work is a stack rather than a breakthrough. High-density arrays, a recurrent decoder, a language model that resolves ambiguous phonemes into words, and a synthesiser that speaks them. Each part is a published technique, and the assembly is the news. The months-long stability of 97.5 per cent is the number that matters for a device used daily.
+The result is one person, and the field has been here before. Decoder performance varies with electrode placement, with the stability of the recording and with the patient's ability to attempt speech consistently. A trial of a dozen participants will decide whether 30 minutes of calibration is a property of the method or of this cortex. The engineering that made it work is a stack rather than a breakthrough. High-density arrays, a recurrent decoder, a language model that resolves ambiguous phonemes into words, and a synthesizer that speaks them. Each part is a published technique, and the assembly is the news. The months-long stability of 97.5 per cent is the number that matters for a device used daily.

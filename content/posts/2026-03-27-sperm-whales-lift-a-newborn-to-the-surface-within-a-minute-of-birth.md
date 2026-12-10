@@ -1,7 +1,7 @@
 ---
 slug: "sperm-whales-lift-a-newborn-to-the-surface-within-a-minute-of-birth"
 title: "Sperm whales lift a newborn to the surface within a minute of birth"
-date: "2026-03-27T10:00:00+08:00"
+date: "2026-03-27T10:10:00+08:00"
 categories: [science]
 description: "Sperm whales lift a newborn to the surface within a minute of birth"
 ---
@@ -12,7 +12,7 @@ Delivery lasted 33 minutes. Within a minute of it, adults lifted the calf clear 
 
 The calf stayed with its mother, known as Rounder, along with a half-sister called Accra and an aunt called Aurora. Two hours after birth the unit began to break up, and the calf remained with those three. A year later it was seen again with Accra and Aurora, which suggests it has passed the stage where neonatal mortality concentrates. Survival to a year is the outcome that matters most, since first-year mortality is where the losses concentrate.
 
-Vocalisations shifted at key moments. The whales produced slower, longer codas and sounds resembling human 'a' and 'i' vowels, described in the paper as coda-vowels. These carry hundreds of metres, and short-finned pilot whales and Fraser's dolphins were seen nearby and interacting with the unit. Coda dialects are learned within units, and a shift during birth is a social signal rather than a fixed call.
+Vocalizations shifted at key moments. The whales produced slower, longer codas and sounds resembling human 'a' and 'i' vowels, described in the paper as coda-vowels. These carry hundreds of metres, and short-finned pilot whales and Fraser's dolphins were seen nearby and interacting with the unit. Coda dialects are learned within units, and a shift during birth is a social signal rather than a fixed call.
 
 Lifting of this kind has now been documented in four toothed whale species, the others being false killer whales, orcas and belugas. The authors propose a single origin for it more than 34 million years ago, in the common ancestor of those lineages, as a response to the risk of drowning once cetaceans began giving birth in open water. Three of those species share the same social structure, which makes a common origin plausible.
 

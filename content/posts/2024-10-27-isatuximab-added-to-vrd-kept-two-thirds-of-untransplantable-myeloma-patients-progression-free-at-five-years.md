@@ -1,14 +1,14 @@
 ---
 slug: "isatuximab-added-to-vrd-kept-two-thirds-of-untransplantable-myeloma-patients-progression-free-at-five-years"
 title: "Isatuximab added to VRd kept two-thirds of untransplantable myeloma patients progression-free at five years"
-date: "2024-10-27T09:00:00+08:00"
+date: "2024-10-27T09:03:00+08:00"
 categories: [science]
 description: "In 446 patients with newly diagnosed myeloma who could not receive a transplant, isatuximab with bortezomib, lenalidomide and dexamethasone reached 63.2 per cent progression-free at 60 months against 45.2 per cent."
 ---
 
 Multiple myeloma has improved steadily for two decades and the improvement has been uneven, because the patients who do best are the ones young enough for a transplant. The patients who cannot be transplanted are older, frailer and the majority of new cases. Transplant eligibility is a proxy for age and fitness, and a trial restricted to ineligible patients is a trial of the people who fill clinics.
 
-The IMROZ trial addressed them, publishing in the *New England Journal of Medicine* on 27 October under a June report. It randomised 446 patients between 18 and 80 years of age to isatuximab with bortezomib, lenalidomide and dexamethasone, or to the three-drug regimen alone, in a 3:2 ratio. The four-drug regimen adds an antibody to a backbone that has been standard for a decade, which is how this disease has improved, in steps.
+The IMROZ trial addressed them, publishing in the *New England Journal of Medicine* on 27 October under a June report. It randomized 446 patients between 18 and 80 years of age to isatuximab with bortezomib, lenalidomide and dexamethasone, or to the three-drug regimen alone, in a 3:2 ratio. The four-drug regimen adds an antibody to a backbone that has been standard for a decade, which is how this disease has improved, in steps.
 
 At a median follow-up of 59.7 months, estimated progression-free survival at 60 months was 63.2 per cent on the four-drug regimen and 45.2 per cent on three drugs, with a hazard ratio of 0.60 and a 98.5 per cent interval of 0.41 to 0.88. A hazard ratio of 0.60 at five years is a large effect for a relapsing disease, and it is the kind of number that changes a standard.
 

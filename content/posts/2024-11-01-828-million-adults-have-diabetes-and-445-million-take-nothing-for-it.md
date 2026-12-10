@@ -1,7 +1,7 @@
 ---
 slug: "828-million-adults-have-diabetes-and-445-million-take-nothing-for-it"
 title: "828 million adults have diabetes and 445 million take nothing for it"
-date: "2024-11-01T09:00:00+08:00"
+date: "2024-11-01T09:03:00+08:00"
 categories: [society]
 description: "A pooled analysis of 1,108 population studies finds 828 million adults with diabetes in 2022, a rise of 630 million since 1990, with treatment coverage falling behind in poor countries."
 ---
@@ -10,7 +10,7 @@ Diabetes is unusual among chronic diseases in that it can be diagnosed with a gl
 
 The NCD Risk Factor Collaboration published the estimates in *The Lancet* on 1 November under an early online date. They pooled 1,108 population-representative studies covering 141 million adults in 200 countries, using fasting glucose, glycated haemoglobin and records of medication, and fitted a Bayesian hierarchical model to produce prevalence and treatment coverage for every year from 1990 to 2022. The case definition combined a fasting glucose of 7.0 millimoles per litre or more, a glycated haemoglobin of 6.5 per cent or more, and current medication, which is what a clinician would use.
 
-In 2022 an estimated 828 million adults had diabetes, with a credible interval of 757 to 908 million, an increase of 630 million since 1990. Age-standardised prevalence rose in 131 countries for women and 155 for men, with the largest increases in southeast Asia, south Asia, the Middle East and north Africa, and Latin America. Polynesia and Micronesia carry the highest prevalence in the world, with Pakistan and Malaysia alongside them, a pattern that runs through diet and urbanisation rather than through income.
+In 2022 an estimated 828 million adults had diabetes, with a credible interval of 757 to 908 million, an increase of 630 million since 1990. Age-standardized prevalence rose in 131 countries for women and 155 for men, with the largest increases in southeast Asia, south Asia, the Middle East and north Africa, and Latin America. Polynesia and Micronesia carry the highest prevalence in the world, with Pakistan and Malaysia alongside them, a pattern that runs through diet and urbanization rather than through income.
 
 Treatment did not keep pace. Of adults of 30 and older with diabetes, 445 million, or 59 per cent, received no medication, which is 3.5 times the number in 1990. Coverage improved in 118 countries for women and 98 for men, and it stayed flat across most of sub-Saharan Africa, the Caribbean, Pacific island states and south and southeast Asia.
 

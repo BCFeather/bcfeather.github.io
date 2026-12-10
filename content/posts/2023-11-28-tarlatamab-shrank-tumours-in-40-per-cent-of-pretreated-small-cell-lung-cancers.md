@@ -1,7 +1,7 @@
 ---
 slug: "tarlatamab-shrank-tumours-in-40-per-cent-of-pretreated-small-cell-lung-cancers"
 title: "Tarlatamab shrank tumours in 40 per cent of pretreated small cell lung cancers"
-date: "2023-11-28T09:05:00+08:00"
+date: "2023-11-28T09:08:00+08:00"
 categories: [science]
 description: "The DLL3-directed T-cell engager produced objective responses in 40 per cent of previously treated small cell lung cancers at the lower dose, with cytokine release syndrome in half."
 ---
@@ -18,4 +18,4 @@ Cytokine release syndrome was the main toxicity, in 51 per cent at the lower dos
 
 The dose-response went the wrong way, which is the finding that will shape the label. The lower dose worked better and was safer, a pattern that T-cell engagers show when overstimulation exhausts the cells that were supposed to kill the tumour, and it means the maximum tolerated dose is not the right dose. Exhaustion is measurable, and biomarker work would need to show it before the explanation is more than plausible.
 
-Confirmatory data and a survival comparison are what a regulator will ask for, and the step-up dosing schedule that mitigates cytokine release is now part of the regimen rather than an optimisation.
+Confirmatory data and a survival comparison are what a regulator will ask for, and the step-up dosing schedule that mitigates cytokine release is now part of the regimen rather than an optimization.

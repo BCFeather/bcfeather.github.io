@@ -1,7 +1,7 @@
 ---
 slug: "hydrogen-plasma-turns-bauxite-waste-into-iron-for-green-steel"
 title: "Hydrogen plasma turns bauxite waste into iron for green steel"
-date: "2024-01-24T09:00:00+08:00"
+date: "2024-01-24T09:03:00+08:00"
 categories: [technology]
 description: "Red mud, the caustic residue of alumina refining, can be reduced in a liquid state by a hydrogen plasma to yield iron, which would turn a four-billion-tonne waste problem into a fossil-free feedstock for steelmaking."
 ---
@@ -10,7 +10,7 @@ Aluminium production begins with bauxite and ends with alumina, and the caustic 
 
 A paper in *Nature* on 24 January shows how to recover the iron without a blast furnace. The authors feed red mud into a hydrogen plasma, where the material melts and the iron oxide is reduced in the liquid state. The metal then separates from the oxide slag by density and viscosity, and the two phases flow apart without the mechanical stirring a conventional furnace needs.
 
-The reduction is fast, which surprised the authors. A process that normally takes hours in a solid-state furnace completes in minutes once the material is liquid, because the reaction is no longer limited by diffusion through a solid grain. The paper describes the reactions, the neutralisation of the alkalinity and the phase changes that accompany them. The authors attribute the speed to the liquid phase, where oxide and hydrogen meet at a surface that is constantly renewed.
+The reduction is fast, which surprised the authors. A process that normally takes hours in a solid-state furnace completes in minutes once the material is liquid, because the reaction is no longer limited by diffusion through a solid grain. The paper describes the reactions, the neutralization of the alkalinity and the phase changes that accompany them. The authors attribute the speed to the liquid phase, where oxide and hydrogen meet at a surface that is constantly renewed.
 
 Hydrogen is the reducing agent, and the plasma supplies the heat, so the process emits no carbon dioxide at the point of reduction provided the hydrogen is made without fossil fuel. That is the climate case, and it is a large one: steel accounts for about 7 per cent of global emissions, and the industry has few options that work at its scale. A plasma torch runs on electricity, so the process is green in proportion to how the grid is supplied, and the paper says as much.
 

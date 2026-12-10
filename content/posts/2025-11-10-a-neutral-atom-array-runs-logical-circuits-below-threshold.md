@@ -1,14 +1,14 @@
 ---
 slug: "a-neutral-atom-array-runs-logical-circuits-below-threshold"
 title: "A neutral-atom array runs logical circuits below threshold"
-date: "2025-11-10T09:00:00+08:00"
+date: "2025-11-10T09:03:00+08:00"
 categories: [science]
 description: "Using up to 448 atoms, the experiment demonstrates surface-code error suppression 2.14 times below threshold, transversal logic, teleportation with a [[15,1,3]] code and mid-circuit qubit reuse."
 ---
 
 A quantum computer that is worth building has to keep its logical qubits correct while it computes with them. Error correction supplies the first half and logic supplies the second, and the two have usually been demonstrated separately on different machines. An architecture paper has to do both at once. A logical qubit is a physical qubit plus a promise, and the promise is kept by a code that spends many physical qubits on one.
 
-A demonstration in *Nature* on 10 November uses reconfigurable arrays of up to 448 neutral atoms. Surface codes run repeated correction rounds and suppress errors by a factor of 2.14 in a four-round characterisation circuit, below threshold, with atom loss detection and machine learning decoding providing part of the gain. Below threshold is the phrase that matters, since a code above threshold makes errors more likely than it prevents.
+A demonstration in *Nature* on 10 November uses reconfigurable arrays of up to 448 neutral atoms. Surface codes run repeated correction rounds and suppress errors by a factor of 2.14 in a four-round characterization circuit, below threshold, with atom loss detection and machine learning decoding providing part of the gain. Below threshold is the phrase that matters, since a code above threshold makes errors more likely than it prevents.
 
 Logical entanglement is the next element. Transversal gates and lattice surgery generate it between encoded qubits, and transversal teleportation with three-dimensional [[15,1,3]] codes extends the gate set to universal logic. Arbitrary-angle synthesis then costs polylogarithmic overhead, which is the difference between a universal machine and a machine with a convenient gate set. Transversal gates are cheap because they act on each physical qubit separately, and a universal set needs one that does not.
 

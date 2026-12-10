@@ -1,14 +1,14 @@
 ---
 slug: "warming-past-1-5-degrees-could-trip-several-climate-thresholds"
 title: "Several climate tipping points sit inside the Paris range, with many more likely between 2 and 3 degrees"
-date: "2022-09-04T10:00:00+08:00"
+date: "2022-09-04T10:03:00+08:00"
 categories: [science]
 description: "A synthesis of palaeoclimate, observational and model studies revises the list of core and regional tipping elements and places several thresholds between 1.5 and 2 degrees of warming."
 ---
 
 A tipping point is a threshold beyond which a part of the climate system keeps changing without further forcing, and the change is hard to reverse. The ice sheets, the Amazon forest and the permafrost each have a candidate threshold. A policy that targets 1.5 degrees needs to know how many of those thresholds sit inside the range. A threshold is a property of a system with feedback, and feedback is what makes a small forcing produce a large change.
 
-Palaeoclimate records were synthesised, observations and model studies into a revised list of core and regional tipping elements with temperature thresholds. Core elements are global in their consequences, and regional elements act on a continent or a biome. A shortlist with numbers is what a risk assessment needs. A list of elements is a list of judgements, since what counts as core depends on how far the consequences travel.
+Palaeoclimate records were synthesized, observations and model studies into a revised list of core and regional tipping elements with temperature thresholds. Core elements are global in their consequences, and regional elements act on a continent or a biome. A shortlist with numbers is what a risk assessment needs. A list of elements is a list of judgements, since what counts as core depends on how far the consequences travel.
 
 Current warming of about 1.1 degrees already sits inside the lower end of the uncertainty range for some elements. Several tipping points may be triggered in the Paris range of 1.5 to below 2 degrees. Many more become likely on the 2 to 3 degrees that current policies imply. A degree of warming is a global average, and an element responds to a regional condition the average hides.
 

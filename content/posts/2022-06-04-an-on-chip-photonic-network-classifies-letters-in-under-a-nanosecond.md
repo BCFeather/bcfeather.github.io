@@ -1,7 +1,7 @@
 ---
 slug: "an-on-chip-photonic-network-classifies-letters-in-under-a-nanosecond"
 title: "An integrated photonic network adds its layers in light and classifies a handwritten letter in 570 picoseconds"
-date: "2022-06-04T10:00:00+08:00"
+date: "2022-06-04T10:03:00+08:00"
 categories: [technology]
 description: "Light passing through successive neuron layers performs the linear step optically and a photoelectric stage supplies the activation, giving image classification in under 570 picoseconds without an analogue-to-digital converter."
 ---
@@ -10,7 +10,7 @@ Digital accelerators spend most of their energy moving numbers between memory an
 
 The chip takes an image on a pixel array and lets the light propagate through successive neuron layers. Each layer performs its linear step optically, with weights written into the phase and amplitude of the wavefront. Activation happens optoelectronically at the end of each layer, where a photodetector drives a modulator that shapes the next wavefront.
 
-Classification of a handwritten letter completes in under 570 picoseconds, which is about one clock cycle of a fast digital processor. The figure covers the optical path and excludes the loading of weights, since the weights are fixed for the task. A uniformly distributed supply beam equalises the output range across neurons, which is the trick that allows many layers to be stacked.
+Classification of a handwritten letter completes in under 570 picoseconds, which is about one clock cycle of a fast digital processor. The figure covers the optical path and excludes the loading of weights, since the weights are fixed for the task. A uniformly distributed supply beam equalizes the output range across neurons, which is the trick that allows many layers to be stacked.
 
 Two-class and four-class tasks reached accuracies above 93.8 per cent and 89.8 per cent. The letters come from a standard set, and the comparison is against software networks of similar depth. Accuracy at this level is not a record for image classification, and the interest lies in the latency and the absence of analogue-to-digital conversion. A four-class problem is harder than a two-class one, and the drop from 93.8 to 89.8 per cent is the cost of the extra distinction.
 

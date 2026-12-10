@@ -8,7 +8,7 @@ description: "In 2,111 older adults at risk of dementia, two years of structured
 
 Dementia prevention has rested on observational evidence that exercise, diet, social contact and vascular health matter. Trials of single components have mostly failed, and the field moved to multidomain interventions on the theory that the components act together. Single-domain trials have tested exercise, diet and cognitive training separately, and most reported effects too small to replicate.
 
-The US POINTER trial, published in *JAMA* on 28 July, randomised 2,111 adults aged 60 to 79 at five sites between 2019 and 2023. Participants were sedentary, ate poorly and had at least two additional risk factors, and both arms received the same four messages: move more, eat better, stay social, watch the blood pressure. The eligibility criteria describe a large population: sedentary, poorly nourished and carrying at least two risks a clinic could identify.
+The US POINTER trial, published in *JAMA* on 28 July, randomized 2,111 adults aged 60 to 79 at five sites between 2019 and 2023. Participants were sedentary, ate poorly and had at least two additional risk factors, and both arms received the same four messages: move more, eat better, stay social, watch the blood pressure. The eligibility criteria describe a large population: sedentary, poorly nourished and carrying at least two risks a clinic could identify.
 
 Arms differed in structure. One group received coached sessions with accountability, and the other received materials and self-guided access, which is the realistic comparison for a health system deciding whether to pay for coaching. Both arms received the same content, so the trial estimates the effect of coaching rather than of the advice.
 

@@ -1,7 +1,7 @@
 ---
 slug: "beijing-blocks-the-sanctions-on-its-refineries"
 title: "Beijing blocks the sanctions on its refineries"
-date: "2026-05-03T22:00:00+08:00"
+date: "2026-05-03T22:10:00+08:00"
 categories: [economy]
 description: "The commerce ministry used its blocking regulation for the first time, ordering Chinese firms to ignore American penalties on refineries that buy Iranian crude and giving them the right to sue anyone who complies."
 ---
@@ -16,4 +16,4 @@ Legal effect outside China is close to nothing. An American designation binds Am
 
 Commercial effect is the one the refiners will weigh. A buyer that can be paid in yuan through a bank in the border city, that sells its petrol to the domestic market and that never touches a dollar correspondent has little to lose from a designation. A buyer that exports its products or borrows from a foreign bank has a great deal to lose, and the order does not change the calculation.
 
-Message is aimed at third parties. The order was published in the week that the treasury's envoy was in the region asking the banks to stop clearing the trade, and its text is addressed to any organisation or individual in China that has been asked to act on the foreign measures. The next round of designations will show whether the banks treat the blocking order as a shield or as a warning. A designated refinery that keeps buying is a refinery that has accepted the cost of isolation.
+Message is aimed at third parties. The order was published in the week that the treasury's envoy was in the region asking the banks to stop clearing the trade, and its text is addressed to any organization or individual in China that has been asked to act on the foreign measures. The next round of designations will show whether the banks treat the blocking order as a shield or as a warning. A designated refinery that keeps buying is a refinery that has accepted the cost of isolation.

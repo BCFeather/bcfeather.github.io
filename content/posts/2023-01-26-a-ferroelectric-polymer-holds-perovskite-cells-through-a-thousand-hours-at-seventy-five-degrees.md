@@ -3,12 +3,12 @@ slug: "a-ferroelectric-polymer-holds-perovskite-cells-through-a-thousand-hours-a
 title: "A ferroelectric polymer holds perovskite cells through a thousand hours at seventy-five degrees"
 date: "2023-01-26T14:50:00+08:00"
 categories: [science]
-description: "An ordered dipolar polymer controls crystallisation and energy alignment in p-i-n perovskite solar cells that reach 24.6 per cent on 18 square millimetres, keep 88 per cent of the efficiency after 1000 hours at 75 degrees Celsius and survive cycling between minus 60 and 80 degrees."
+description: "An ordered dipolar polymer controls crystallization and energy alignment in p-i-n perovskite solar cells that reach 24.6 per cent on 18 square millimetres, keep 88 per cent of the efficiency after 1000 hours at 75 degrees Celsius and survive cycling between minus 60 and 80 degrees."
 ---
 
 Halide perovskites are efficient because their lattice is soft, and the same softness makes them unstable: a warm afternoon strains the crystal, a cold night contracts it, and the black phase that absorbs light can slide into a yellow one that does not. A paper in *Science* uses a polymer with a permanent dipole to hold the structure in place. A cell that passes a test at a steady temperature can still fail on a roof, where the temperature swings twice a day.
 
-The polymer is beta-poly(1,1-difluoroethylene), whose ordered dipolar structure interacts with the perovskite during crystallisation. The authors report that it controls how the film crystallises and how the energy levels at the interfaces line up, which are the two levers that determine both efficiency and the voltage a cell can deliver.
+The polymer is beta-poly(1,1-difluoroethylene), whose ordered dipolar structure interacts with the perovskite during crystallization. The authors report that it controls how the film crystallizes and how the energy levels at the interfaces line up, which are the two levers that determine both efficiency and the voltage a cell can deliver.
 
 The devices are p-i-n architecture, the inverted stack that has become the standard for tandem and for flexible applications. Power conversion efficiency reached 24.6 per cent on an aperture of 18 square millimetres and 23.1 per cent on one square centimetre. The second figure is the one that matters for scale-up, since most record efficiencies are quoted on areas too small to be manufactured. Inverted stacks are also what tandem designs need, and a stable wide-gap layer is the piece those designs lack.
 

@@ -1,7 +1,7 @@
 ---
 slug: "one-hundred-and-thirteen-projectiles-in-a-day"
 title: "One hundred and thirteen projectiles in a day"
-date: "2026-08-06T22:00:00+08:00"
+date: "2026-08-06T22:03:00+08:00"
 categories: [news]
 description: "The UN mission in Lebanon recorded 113 projectiles fired by the Israeli army on 5 August, the highest daily figure since the June framework, along with 49 airspace violations and airstrikes near its own positions."
 ---
@@ -14,6 +14,6 @@ Al Mansuri and the ground around it are the target of the operations. The missio
 
 Casualty reports are the ones the two sides describe differently. The Israeli army said two of its soldiers were killed and several wounded in an explosion after its personnel entered a building before its demolition, and the Lebanese health ministry reported one killed and 12 wounded in a strike at Tibnine and eight wounded at Burj al-Shemali. A day of 120 projectiles and a handful of casualties is a day of the artillery that the villages absorb. The health ministry counts the wounded village by village.
 
-Its own position is the part the reports have emphasised. The strikes came within the vicinity of a UN position, the peacekeepers recorded the cluster munition submunition near Marjayoun, and the mission has been reporting the engineering works and the tunnel activity that the framework forbids. A peacekeeping force that records the violations and cannot stop them is the force that the mandates are written for.
+Its own position is the part the reports have emphasized. The strikes came within the vicinity of a UN position, the peacekeepers recorded the cluster munition submunition near Marjayoun, and the mission has been reporting the engineering works and the tunnel activity that the framework forbids. A peacekeeping force that records the violations and cannot stop them is the force that the mandates are written for.
 
 What the escalation does to the framework is the question that the mediators will have to answer. The disarmament has not begun, the reconstruction money is held by the donors pending that step, and the party that rejected the text in June has not changed its position. A framework that is 40 days old and already breached by the heaviest firing of the summer is a framework that the next round of the talks will have to rebuild. The Qatari and the Egyptian mediators have kept the channels open.

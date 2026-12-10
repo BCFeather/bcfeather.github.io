@@ -1,7 +1,7 @@
 ---
 slug: "a-human-ai-loop-amplified-bias-more-than-a-human-human-loop-did"
 title: "A human-AI loop amplified bias more than a human-human loop did"
-date: "2024-12-18T09:00:00+08:00"
+date: "2024-12-18T09:03:00+08:00"
 categories: [society]
 description: "Across experiments with 1,401 participants, iterated interaction with a biased model amplified human judgement biases further than discussion with another person did, and participants underestimated the effect."
 ---
@@ -16,6 +16,6 @@ Unawareness is the part that makes the loop dangerous. Participants did not repo
 
 Three domains were tested and the pattern held across them, which is the evidence that the effect is a property of the interaction rather than of one task. Perception, emotion and social judgement are the domains where a model's error is hardest for a user to check against the world. Perception, emotion and social judgement share a property that makes them vulnerable, which is that the correct answer is not available to the person judging.
 
-Snowballing is the consequence for deployment. A small initial bias, internalised and fed back, becomes a large one over iterations, and the iterations are what a recommender or a diagnostic aid does millions of times a day. Feed a small error back through a loop with a gain above one and it grows, and the gain is what the experiments estimated.
+Snowballing is the consequence for deployment. A small initial bias, internalized and fed back, becomes a large one over iterations, and the iterations are what a recommender or a diagnostic aid does millions of times a day. Feed a small error back through a loop with a gain above one and it grows, and the gain is what the experiments estimated.
 
 The design implication is that a model used in a loop needs to be audited in the loop rather than on a benchmark, and that the user's estimate of their own independence is not a measurement of it. An audit on a static benchmark cannot see a loop, because the loop only exists in the interaction. A user's confidence in their own independence is not evidence of independence, and the study measured the gap between the two.

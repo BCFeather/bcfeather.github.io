@@ -1,7 +1,7 @@
 ---
 slug: "algeria-votes-for-an-assembly-it-barely-uses"
 title: "Algeria votes for an assembly it barely uses"
-date: "2026-07-02T22:00:00+08:00"
+date: "2026-07-02T22:03:00+08:00"
 categories: [news]
 description: "Algerians elected a new national assembly on 2 July, in a contest that the opposition parties fought separately and that the presidency has treated as an administrative exercise since the last parliament was cut down to a rubber stamp."
 ---
@@ -14,6 +14,6 @@ Turnout is the number to watch and the last assembly is the reason. The election
 
 Its economy is the backdrop that shapes the campaign. Algeria earns most of its foreign currency from gas and oil, the revenue has been strong since the price shock of 2022, and the government has been spending it on subsidies, on public wages and on a housing programme that the young households depend on. A budget that is balanced by hydrocarbon revenue is a budget that the assembly approves in a single session and that the next price fall rewrites.
 
-Parties that contested it are the map of the opposition. The former ruling front has kept its organisation and its networks in the interior, the Islamist movement is divided between the parties that accepted the system and the ones that boycotted it, and the secular left has been reduced to a handful of seats in the cities. A fragmented opposition in a chamber with limited powers is a structure that the presidency has found comfortable since 2019. The Kabyle parties ran on a regional platform.
+Parties that contested it are the map of the opposition. The former ruling front has kept its organization and its networks in the interior, the Islamist movement is divided between the parties that accepted the system and the ones that boycotted it, and the secular left has been reduced to a handful of seats in the cities. A fragmented opposition in a chamber with limited powers is a structure that the presidency has found comfortable since 2019. The Kabyle parties ran on a regional platform.
 
 What the election changes is the arithmetic of the next presidential term instead of the policy of this one. The president was re-elected in 2024 with a large majority and a turnout that the opposition disputed, his government has been managing the subsidy bill and the currency, and the assembly he now has will be asked to approve both. A chamber that approves is a chamber that the system needs, and a chamber that debates is the one it has avoided.

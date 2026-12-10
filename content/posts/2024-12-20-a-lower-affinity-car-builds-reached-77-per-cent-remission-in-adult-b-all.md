@@ -1,7 +1,7 @@
 ---
 slug: "a-lower-affinity-car-builds-reached-77-per-cent-remission-in-adult-b-all"
 title: "A lower-affinity CAR builds reached 77 per cent remission in adult B-ALL"
-date: "2024-12-20T09:00:00+08:00"
+date: "2024-12-20T09:03:00+08:00"
 categories: [science]
 description: "In 94 adults with relapsed or refractory B-cell acute lymphoblastic leukaemia, obe-cel produced overall remission in 77 per cent with grade 3 or higher cytokine release syndrome in 2.4 per cent."
 ---
@@ -16,6 +16,6 @@ Durability is the number that separates a bridge to transplant from a treatment.
 
 Toxicity was low for the class. Grade 3 or higher cytokine release syndrome occurred in 2.4 per cent of patients and grade 3 or higher neurotoxicity in 7.1 per cent, which is a fraction of what a CD28-based construct produces in the same disease. A 2.4 per cent rate of severe cytokine release is the number that changes a ward's staffing model for the infusion.
 
-The trade-off is that a lower remission rate might accompany the lower toxicity, and 77 per cent is lower than the 80 to 90 per cent reported for the more aggressive constructs. A comparison across trials is unreliable, and the choice between them will depend on whether a patient can tolerate the toxicity. A weaker binder may also mean a weaker killing signal, and the trial cannot separate the two effects without a randomised comparison. The cost of a CAR T product is the constraint on how widely any of this reaches, and a lower toxicity profile reduces the inpatient days that accompany it.
+The trade-off is that a lower remission rate might accompany the lower toxicity, and 77 per cent is lower than the 80 to 90 per cent reported for the more aggressive constructs. A comparison across trials is unreliable, and the choice between them will depend on whether a patient can tolerate the toxicity. A weaker binder may also mean a weaker killing signal, and the trial cannot separate the two effects without a randomized comparison. The cost of a CAR T product is the constraint on how widely any of this reaches, and a lower toxicity profile reduces the inpatient days that accompany it.
 
 The trial was single-arm, which is unavoidable in a disease with no good salvage option and which means the effect is measured against a historical expectation rather than against a concurrent control. A historical comparison in a disease with a median survival measured in months is more informative than it would be in a chronic condition.

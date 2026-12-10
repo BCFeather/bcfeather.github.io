@@ -1,7 +1,7 @@
 ---
 slug: "the-anc-loses-its-majority-for-the-first-time"
 title: "The ANC loses its majority for the first time"
-date: "2024-06-19T20:00:00+08:00"
+date: "2024-06-19T20:03:00+08:00"
 categories: [news]
 description: "South Africa's African National Congress won 40.2 per cent at the election of 29 May and lost the majority it had held since 1994, and the party opened the talks on a government of national unity."
 ---
@@ -18,4 +18,4 @@ Economy is the constraint the new government inherits. The growth has been below
 
 Provinces changed with the result. The party lost the KwaZulu-Natal to the MK and the coalition, it kept the Limpopo and the Eastern Cape, and the municipal governments have been the coalitions since 2021. A country of the nine provinces is one where the local arithmetic mirrors the national. The party kept the Eastern Cape by a narrow margin.
 
-What the election shows is the liberation dividend that has been spent. The party of Mandela has been the government for the thirty years, the corruption of the state capture years has cost it the cities, and the voters have been the ones who were born after 1994. A majority that ends is one that the country's politics will be reorganised around. The voters under 30 backed the MK and the EFF.
+What the election shows is the liberation dividend that has been spent. The party of Mandela has been the government for the thirty years, the corruption of the state capture years has cost it the cities, and the voters have been the ones who were born after 1994. A majority that ends is one that the country's politics will be reorganized around. The voters under 30 backed the MK and the EFF.

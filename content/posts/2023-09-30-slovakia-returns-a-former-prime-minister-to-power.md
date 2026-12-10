@@ -1,7 +1,7 @@
 ---
 slug: "slovakia-returns-a-former-prime-minister-to-power"
 title: "Slovakia returns a former prime minister to power"
-date: "2023-09-30T20:00:00+08:00"
+date: "2023-09-30T20:03:00+08:00"
 categories: [news]
 description: "Robert Fico wins the election with a promise to stop the arms to Ukraine, and the result puts a government in Bratislava that the partners in Brussels had hoped not to see."
 ---
@@ -10,7 +10,7 @@ Robert Fico won the parliamentary election in Slovakia on 30 September, and his 
 
 Liberal party, Progressive Slovakia, came second with 17.9 per cent and thirty-two seats. he liberal party, Progressive Slovakia, came second with 17.9 per cent and thirty-two seats, and the social democrats of Hlas took 14.7 per cent and twenty-seven seats, and the national party of SNS passed the threshold with 5.6 per cent and ten seats.
 
-Turnout reached sixty-eight per cent, the highest since 2002, and the analysts said that the participation of the young voters had helped the liberal party and had also mobilised the electorate of the former prime minister. Turnout reached sixty-eight per cent, the highest since 2002, and the analysts said that the participation of the young voters had helped the liberal party and had also mobilised the electorate of the former prime minister.
+Turnout reached sixty-eight per cent, the highest since 2002, and the analysts said that the participation of the young voters had helped the liberal party and had also mobilized the electorate of the former prime minister. Turnout reached sixty-eight per cent, the highest since 2002, and the analysts said that the participation of the young voters had helped the liberal party and had also mobilized the electorate of the former prime minister.
 
 Fico had campaigned on the promise to stop the military aid to Ukraine and to veto the sanctions that the European Union would need, and he said during the campaign that the country should stay out of the war. He said during the campaign that the country should not send more weapons and that the conflict had no military solution, and the government that he proposes would end the shipments that the previous cabinet began.
 

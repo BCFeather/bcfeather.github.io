@@ -1,14 +1,14 @@
 ---
 slug: "twenty-three-years-of-psa-screening-cut-prostate-cancer-deaths-by-13-per-cent"
 title: "Twenty-three years of PSA screening cut prostate cancer deaths by 13 per cent"
-date: "2025-10-29T09:00:00+08:00"
+date: "2025-10-29T09:03:00+08:00"
 categories: [science]
-description: "The European randomised trial reports a 13 per cent relative reduction in prostate cancer mortality after a median of 23 years, with one death prevented for every 456 men invited and one for every 12 men diagnosed."
+description: "The European randomized trial reports a 13 per cent relative reduction in prostate cancer mortality after a median of 23 years, with one death prevented for every 456 men invited and one for every 12 men diagnosed."
 ---
 
 Prostate cancer screening has been an argument for thirty years, and the argument has been about a ratio. Screening finds cancers that would never have killed, treatment of those cancers causes incontinence and impotence, and the question is whether the deaths prevented outweigh the harm done to the men who did not need treating. A test that finds cancers is easy and a test that finds the ones worth finding is the whole problem.
 
-Enrolment began in 1993, when the European Randomized Study of Screening for Prostate Cancer randomised 162,236 men aged 55 to 69 across eight countries to an invitation for repeated prostate-specific antigen testing or to usual care. The trial has now reported at a median follow-up of 23 years, which is long enough for the mortality difference to mature. Twenty-three years is long enough to see the mortality difference and longer than most trials survive.
+Enrolment began in 1993, when the European Randomized Study of Screening for Prostate Cancer randomized 162,236 men aged 55 to 69 across eight countries to an invitation for repeated prostate-specific antigen testing or to usual care. The trial has now reported at a median follow-up of 23 years, which is long enough for the mortality difference to mature. Twenty-three years is long enough to see the mortality difference and longer than most trials survive.
 
 Mortality was 13 per cent lower in the screening group, a rate ratio of 0.87 with a confidence interval of 0.80 to 0.95. The absolute reduction was 0.22 percentage points. Incidence was 30 per cent higher in the screened group, which is the overdiagnosis that the argument has always been about. A relative reduction of 13 per cent sounds large and an absolute reduction of 0.22 per cent is what a man is deciding about.
 

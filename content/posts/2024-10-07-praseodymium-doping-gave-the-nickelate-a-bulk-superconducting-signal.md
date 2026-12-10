@@ -1,7 +1,7 @@
 ---
 slug: "praseodymium-doping-gave-the-nickelate-a-bulk-superconducting-signal"
 title: "Praseodymium doping gave the nickelate a bulk superconducting signal"
-date: "2024-10-07T14:00:00+08:00"
+date: "2024-10-07T14:03:00+08:00"
 categories: [science]
 description: "Substituting praseodymium for lanthanum suppressed competing phases in La3Ni2O7 and produced a diamagnetic signal, 82.5 K onset and 60 K zero resistance at 18 to 20 GPa."
 ---
@@ -12,7 +12,7 @@ A paper in *Nature* on 2 October addresses both the missing signal and the phase
 
 For La2PrNi2O7 the orthorhombic structure turns tetragonal at about 11 gigapascals, and superconductivity appears gradually above that pressure. At 18 to 20 gigapascals the onset of the transition reaches 82.5 kelvin and zero resistance arrives at 60 kelvin, the highest values reported for a nickelate. The zero-resistance temperature of 60 kelvin sits twenty kelvin below the onset, the width a granular polycrystalline sample shows when weak links lie between grains.
 
-Bulk superconductivity was then established by a diamagnetic signal below roughly 75 kelvin, with superconducting shielding fractions that a filamentary path cannot produce. That measurement is the one the field was waiting for, since it converts a resistance anomaly into a volume effect and lets the phase responsible be identified with the structure that the doping stabilised. Shielding fractions were large enough to exclude the filamentary reading, and that measurement turned earlier reports into a claim about the bulk.
+Bulk superconductivity was then established by a diamagnetic signal below roughly 75 kelvin, with superconducting shielding fractions that a filamentary path cannot produce. That measurement is the one the field was waiting for, since it converts a resistance anomaly into a volume effect and lets the phase responsible be identified with the structure that the doping stabilized. Shielding fractions were large enough to exclude the filamentary reading, and that measurement turned earlier reports into a claim about the bulk.
 
 Pressure remains the obstacle. Eighty kelvin at twenty gigapascals is a laboratory condition, and a superconductor that needs a diamond anvil is a physics result rather than a technology. Chemical pressure, thinner samples and strain engineering are the routes by which nickelates might be brought towards ambient conditions, and the phase purity reported here is a prerequisite for all of them. A phase-pure sample is the precondition for all of it, since a mixed sample cannot say which structure carries the current, and the doping recipe is what other groups will copy.
 

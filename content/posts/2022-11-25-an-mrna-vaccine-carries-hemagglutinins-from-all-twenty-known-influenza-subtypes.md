@@ -1,7 +1,7 @@
 ---
 slug: "an-mrna-vaccine-carries-hemagglutinins-from-all-twenty-known-influenza-subtypes"
 title: "An mRNA vaccine carries hemagglutinins from all twenty known influenza subtypes"
-date: "2022-11-25T16:00:00+08:00"
+date: "2022-11-25T16:03:00+08:00"
 categories: [science]
 description: "A single lipid nanoparticle delivers hemagglutinin from every influenza A subtype and both B lineages, and protects mice and ferrets against mismatched strains."
 ---
@@ -16,6 +16,6 @@ Antibody dependence was tested by depletion, and protection fell when antibodies
 
 Ferret challenge is the standard influenza work accepts, because the ferret airway resembles a human one. Protection in that model against a subtype absent from the seasonal vaccine is the result a public health agency would read as a hedge. A ferret that clears a mismatched subtype shows the vaccine primed a response broad enough to cover a hemagglutinin it never saw.
 
-Twenty antigens also raise a manufacturing question, since each mRNA species has to be synthesised and the mixture has to stay stable. A formulation with twenty components is one whose release assay has to quantify all of them. A release assay for twenty species is a cost, and the cost is what decides whether the product could be made at pandemic scale. A mixture of twenty mRNAs is also a mixture whose ratios a regulator would want to see, and ratios are what a release assay reports.
+Twenty antigens also raise a manufacturing question, since each mRNA species has to be synthesized and the mixture has to stay stable. A formulation with twenty components is one whose release assay has to quantify all of them. A release assay for twenty species is a cost, and the cost is what decides whether the product could be made at pandemic scale. A mixture of twenty mRNAs is also a mixture whose ratios a regulator would want to see, and ratios are what a release assay reports.
 
 The vaccine is a hedge rather than a replacement. A product covering every known subtype would be given before a pandemic is declared, and the immunity it leaves would be the first line while a matched vaccine is made. A hedge vaccine would be stockpiled rather than deployed, and stockpiling is a policy choice the immunogenicity data can support.

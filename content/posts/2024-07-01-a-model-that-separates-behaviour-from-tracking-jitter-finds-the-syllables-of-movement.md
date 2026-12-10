@@ -1,7 +1,7 @@
 ---
 slug: "a-model-that-separates-behaviour-from-tracking-jitter-finds-the-syllables-of-movement"
 title: "A model that separates behaviour from tracking jitter finds the syllables of movement"
-date: "2024-07-01T09:00:00+08:00"
+date: "2024-07-01T09:03:00+08:00"
 categories: [technology]
 description: "Keypoint-MoSeq treats jitter as noise and pose dynamics as signal, recovering behavioural modules without human labels in mice and fruit flies."
 ---
@@ -16,6 +16,6 @@ The method needs no human labels. It is trained on the keypoint data alone, whic
 
 On all three it outperforms the clustering methods that are currently used. It identifies transitions better, it captures the correlation between neural activity and behaviour better, and its classification of solitary and social behaviour agrees with human annotation more closely than the alternatives. Agreement with human annotation is the only ground truth available, and it is a weak one because annotators disagree with each other.
 
-The model generalises beyond the syllable timescale. It finds fast sniff-aligned movements in mice and a spectrum of oscillatory behaviours in flies, structures that a fixed timescale would blur. The same framework recovers them because the state duration is learned rather than set by the analyst. Sniffing is fast and small, and a method that averages over a second cannot see it.
+The model generalizes beyond the syllable timescale. It finds fast sniff-aligned movements in mice and a spectrum of oscillatory behaviours in flies, structures that a fixed timescale would blur. The same framework recovers them because the state duration is learned rather than set by the analyst. Sniffing is fast and small, and a method that averages over a second cannot see it.
 
 What the field gets is a standard preprocessing step. Behaviour becomes a sequence of discrete symbols that can be aligned to neural recordings, compared across animals and averaged across laboratories. The biology that follows depends on the syllables being real, and the paper's argument is that they are the ones an expert would mark. A shared vocabulary of syllables is what lets two laboratories compare a knockout with a wild type.

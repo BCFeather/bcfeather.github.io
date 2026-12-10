@@ -8,7 +8,7 @@ description: "With 4.2 tonne-years of xenon exposure and a new way to reject lea
 
 A dark matter detector is a machine for converting absence into a number. Every month without a signal lowers the cross section that a weakly interacting massive particle could still have, and the field advances by exclusion rather than by discovery. The discrimination is statistical rather than perfect, and every analysis is a statement about how many nuclear recoils would have been visible above the leakage of electronic ones.
 
-LUX-ZEPLIN is a two-phase xenon time projection chamber, in which a particle recoiling off a xenon nucleus produces both scintillation light and ionisation electrons. The ratio of the two signals separates a nuclear recoil from an electronic one, which is the discrimination that makes a xenon detector useful. Reporting the new exposure separately from the old lets a reader see how much of the limit comes from added data rather than from the reanalysis.
+LUX-ZEPLIN is a two-phase xenon time projection chamber, in which a particle recoiling off a xenon nucleus produces both scintillation light and ionization electrons. The ratio of the two signals separates a nuclear recoil from an electronic one, which is the discrimination that makes a xenon detector useful. Reporting the new exposure separately from the old lets a reader see how much of the limit comes from added data rather than from the reanalysis.
 
 Results in *Physical Review Letters* on 1 July use 280 live days and 4.2 tonne-years of exposure, of which 3.3 tonne-years and 220 days are new since the previous analysis. Tagging a background actively means measuring a signature that identifies the event, which is more powerful than modelling how often it should occur.
 

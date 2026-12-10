@@ -1,7 +1,7 @@
 ---
 slug: "a-drug-target-with-human-genetic-support-succeeds-2-6-times-more-often"
 title: "A drug target with human genetic support succeeds 2.6 times more often"
-date: "2024-04-17T09:00:00+08:00"
+date: "2024-04-17T09:03:00+08:00"
 categories: [economy]
 description: "An analysis of a decade of clinical programmes puts the success probability of mechanisms backed by human genetics at 2.6 times that of mechanisms without it, a ratio that holds across effect sizes and allele frequencies."
 ---
@@ -16,6 +16,6 @@ Variation across areas is informative. The advantage differs by therapy area and
 
 Three variables that people expect to matter do not. The size of the genetic effect, the frequency of the risk allele and the year in which the association was discovered leave the ratio largely unchanged, which suggests the benefit comes from knowing the target is involved rather than from knowing how strongly. Effect size, risk allele frequency and year of discovery leave the ratio largely unchanged, which points at involvement rather than strength.
 
-For a portfolio manager, genetic validation is a screen rather than a guarantee. A programme with support still fails two times in three, and a programme without it can succeed, but the ordering of a pipeline by this criterion is a better use of capital than ordering it by preclinical enthusiasm. A programme with support still fails two times in three, and one without it can succeed, so the ordering is a better use of capital than enthusiasm. Genetic evidence is growing and the fraction of targets with support is rising, which means the field is realising a finite advantage.
+For a portfolio manager, genetic validation is a screen rather than a guarantee. A programme with support still fails two times in three, and a programme without it can succeed, but the ordering of a pipeline by this criterion is a better use of capital than ordering it by preclinical enthusiasm. A programme with support still fails two times in three, and one without it can succeed, so the ordering is a better use of capital than enthusiasm. Genetic evidence is growing and the fraction of targets with support is rising, which means the field is realizing a finite advantage.
 
-Saturation is where the authors close. Genetic evidence is growing, and the fraction of targets with support is rising, which means the field is realising a finite advantage. The next increment has to come from something else, and functional genomics is the candidate the paper points to.
+Saturation is where the authors close. Genetic evidence is growing, and the fraction of targets with support is rising, which means the field is realizing a finite advantage. The next increment has to come from something else, and functional genomics is the candidate the paper points to.

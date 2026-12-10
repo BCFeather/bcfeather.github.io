@@ -1,14 +1,14 @@
 ---
 slug: "an-ultrasound-patch-tracks-deep-arteries-while-its-wearer-moves"
 title: "An ultrasound patch tracks deep arteries while its wearer moves"
-date: "2023-05-22T09:05:00+08:00"
+date: "2023-05-22T09:08:00+08:00"
 categories: [science]
 description: "A wireless patch of transducer array and flexible control circuit followed central blood pressure, heart rate and cardiac output for twelve hours on people who were walking around."
 ---
 
 Wearable ultrasound has promised hands-free imaging for a decade, and the probes that reached the clinic stayed tethered. Wires supply power and carry data, and any movement of the subject slides the probe off the vessel it was imaging. A team at the University of California San Diego has built a patch that removes both constraints and demonstrated it on people in motion.
 
-The device is an ultrasonic system on a patch. A flexible control circuit, miniaturised to sit on the skin beside the transducer array, handles signal conditioning and wireless communication, so the whole assembly is worn without a cable. Machine learning tracks the target tissue as it moves, which is the part that turns a stream of images into a measurement.
+The device is an ultrasonic system on a patch. A flexible control circuit, miniaturized to sit on the skin beside the transducer array, handles signal conditioning and wireless communication, so the whole assembly is worn without a cable. Machine learning tracks the target tissue as it moves, which is the part that turns a stream of images into a measurement.
 
 Depth is the number that matters for the applications claimed. The patch reached tissues as deep as 164 millimetres, which is well past the superficial vessels that earlier wearables addressed and into the range of the central circulation. On mobile subjects it recorded central blood pressure, heart rate and cardiac output continuously for up to twelve hours.
 

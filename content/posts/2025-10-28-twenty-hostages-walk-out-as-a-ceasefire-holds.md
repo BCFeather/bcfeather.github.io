@@ -1,7 +1,7 @@
 ---
 slug: "twenty-hostages-walk-out-as-a-ceasefire-holds"
 title: "Twenty hostages walk out as a ceasefire holds"
-date: "2025-10-28T08:00:00+08:00"
+date: "2025-10-28T08:03:00+08:00"
 categories: [news]
 description: "The first phase of the American plan took effect on 10 October, and the exchange on the 13th returned twenty living Israelis for 1,968 prisoners, with the dead and the second phase still to be settled."
 ---
@@ -12,7 +12,7 @@ The count had been public for weeks. Twenty living men and women were held, and 
 
 The agreement itself was signed on 9 October at Sharm el-Sheikh by the mediators, Egypt, Qatar and the United States, and it took effect at noon the following day. Its first phase ran for 72 hours of quiet before the exchange and then continued while the two sides negotiated the second. Israeli forces withdrew to a line that the plan calls yellow, which leaves about half of the strip's territory in their hands and the whole of the border with Egypt outside it.
 
-Later stages are the ones that have not been agreed. It envisages a Palestinian committee of technocrats to run the strip, an international stabilisation force of Arab and other troops, and a Board of Peace chaired by the American president, and it makes the disarmament of Hamas the condition for reconstruction money. The mediators have said the second phase would be discussed in Cairo within a week. No Palestinian faction has accepted disarmament in writing.
+Later stages are the ones that have not been agreed. It envisages a Palestinian committee of technocrats to run the strip, an international stabilization force of Arab and other troops, and a Board of Peace chaired by the American president, and it makes the disarmament of Hamas the condition for reconstruction money. The mediators have said the second phase would be discussed in Cairo within a week. No Palestinian faction has accepted disarmament in writing.
 
 Aid is the part of the bargain that is measurable. The plan promises 600 lorries a day, and the United Nations has counted several hundred fewer entering at the crossings it can observe, with the shortfall spread across the north, where the distribution network was destroyed. Bakeries have reopened in the south and the price of flour has fallen by half, and the hospitals that kept operating through the war are treating the wounded who can now reach them.
 

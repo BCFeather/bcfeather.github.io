@@ -1,9 +1,9 @@
 ---
 slug: "blocking-il-11-extends-mouse-lifespan-by-a-quarter"
 title: "Blocking IL-11 extends mouse lifespan by a quarter"
-date: "2024-07-17T10:00:00+08:00"
+date: "2024-07-17T10:03:00+08:00"
 categories: [science]
-description: "Deleting or neutralising an inflammatory cytokine late in life improved metabolism and muscle function and extended median survival in both sexes."
+description: "Deleting or neutralizing an inflammatory cytokine late in life improved metabolism and muscle function and extended median survival in both sexes."
 ---
 
 Inflammation is one of the few ageing processes with a plausible single handle. The IL-6 family of cytokines sits at the junction of chronic inflammation, metabolism and fibrosis, and one member of it, IL-11, had been studied mostly in lung and liver disease. Widjaja and colleagues asked what it does over a whole lifespan. Most anti-ageing interventions have to start before the damage is done, which is not a clinical option for a patient of 75.

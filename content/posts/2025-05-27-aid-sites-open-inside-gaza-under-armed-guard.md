@@ -6,7 +6,7 @@ categories: [news]
 description: "The Gaza Humanitarian Foundation began distributing food at sites guarded by private contractors, with the United Nations refusing to take part and crowds of thousands arriving at each opening."
 ---
 
-The Gaza Humanitarian Foundation opened its first distribution sites on 26 May, delivering flour and food parcels at four locations inside the strip under the guard of private security contractors. The organisation was set up with American and Israeli backing and replaced the United Nations system that had distributed aid until March. The foundation is registered in the United States and its funding has not been disclosed, and its security contractor is a company that has recruited staff from three countries.
+The Gaza Humanitarian Foundation opened its first distribution sites on 26 May, delivering flour and food parcels at four locations inside the strip under the guard of private security contractors. The organization was set up with American and Israeli backing and replaced the United Nations system that had distributed aid until March. The foundation is registered in the United States and its funding has not been disclosed, and its security contractor is a company that has recruited staff from three countries.
 
 United Nations agencies declined to cooperate, saying the arrangement violated the principles of impartiality and that the sites put civilians in the way of military operations. The Israeli army has controlled the approaches to each site, and Palestinians arriving have been searched and, in several cases, detained. The agencies' refusal was formal: the humanitarian coordinator told the security council that the sites were a substitute for a system that had worked for decades.
 
