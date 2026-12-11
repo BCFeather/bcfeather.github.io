@@ -1,7 +1,7 @@
 ---
 slug: "eurozone-inflation-reaches-10-per-cent"
 title: "Eurozone inflation reaches 10 per cent"
-date: "2022-10-27T09:20:00+08:00"
+date: "2022-09-30T09:20:00+08:00"
 categories: [economy]
 description: "The September flash estimate published on 30 September was a record for the currency area, driven by energy."
 ---
@@ -14,6 +14,6 @@ Estonia reported 24 per cent, and France reported 6.2, because it had capped gas
 
 Real rates were deeply negative, and the bank said it would raise again in October. The central bank had raised rates by 125 basis points by the end of September, and its deposit rate was 0.75 per cent. Economists said the bank was behind the curve and that it had been slow to end its bond purchases, and the bank's own officials conceded the point in interviews.
 
-Wages had begun to follow prices. Negotiated pay in Germany rose 5 per cent in the autumn round, and the public sector settled at 5.8 in December. The bank's president said a wage-price spiral was the main risk for 2023, and the data in the spring showed that wage growth had reached 5.6 per cent, the fastest since the currency began.
+Governments answered with national money rather than a common one. Germany said on 29 September that it would borrow 200 billion euros to cap gas and electricity bills for households and firms, more than the shared schemes the commission had proposed. Brussels had suggested a cap on the revenue of generators that sell at the gas price, and the argument there was whether spending of that size in one member state distorted the single market. The bank's instrument for keeping borrowing costs together had still not been used.
 
-Inflation peaked at 10.6 per cent in October and fell below 10 in December as energy prices came down. The core rate kept rising into the spring and peaked at 5.7 per cent in March 2023. The bank kept raising until September, when the deposit rate reached 4 per cent and the council paused. The bank's next meeting was on 27 October, and it raised by three quarters of a point again.
+What would settle whether the peak had arrived is the core rate and the October meeting. Energy carried most of the headline and would drop out of the annual comparison in the new year, while services at 4.8 per cent would decide whether inflation returned to 2 per cent without a recession. The bank had raised 125 basis points and its deposit rate was still negative in real terms, which is why officials said the next step was settled and only its size was in question.

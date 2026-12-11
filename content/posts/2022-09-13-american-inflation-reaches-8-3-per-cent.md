@@ -1,7 +1,7 @@
 ---
 slug: "american-inflation-reaches-8-3-per-cent"
 title: "American inflation reaches 8.3 per cent"
-date: "2022-09-21T09:23:00+08:00"
+date: "2022-09-13T09:23:00+08:00"
 categories: [economy]
 description: "The August report came in above forecast, core prices rose 6.3 per cent, and the stock market fell 4 per cent in a day."
 ---
@@ -14,6 +14,6 @@ Energy fell 5 per cent over the month as gasoline came down from its June peak, 
 
 Markets moved violently on the release. The S&P 500 fell 4.3 per cent, its worst day since June 2020, and the Nasdaq fell 5.1 per cent. The two-year Treasury yield rose above 3.8 per cent, its highest since 2007, and the dollar rose against every major currency. Futures priced a three-quarter point increase at the September meeting with a probability near 100 per cent, and they added a chance of a full point.
 
-Both claims had some support in the data, and neither settled the question. The report changed the political argument as well as the market one. The White House said the numbers were unacceptable and pointed to the fall in gasoline, and the opposition said the stimulus of 2021 had caused the problem. The Federal Reserve met on 21 September and raised rates by three quarters for the third consecutive time. The statement said the committee would keep raising until inflation was on a path back to 2 per cent. Officials also raised their projection for the peak rate to 4.6 per cent, which the market had not priced.
+The report changed the political argument as well as the market one. The White House said the numbers were unacceptable and pointed to the fall in gasoline, and the opposition said the stimulus of 2021 had caused the problem. Both claims had some support in the data and neither settled anything: gasoline was falling because crude had come down from its June peak, while the categories still rising were services and shelter, which answer to demand and to rents rather than to energy.
 
-Inflation peaked at 9.1 per cent in June and fell steadily from there, reaching 7.1 per cent in November. Shelter kept the core measure high into 2023, and the annual rate for that component peaked at 8.2 per cent in March. The August report was the last one that surprised the market to the upside in that cycle. The average thirty-year mortgage rate passed 6 per cent in the same week, its highest since 2008.
+Ahead of the meeting on 20 and 21 September, the question was not whether rates would rise but by how much, and the report moved the odds towards three quarters of a point. The committee had said in July that another unusually large increase might be appropriate at this meeting, and the report removed the doubt. What would settle whether inflation was turning is the next two reports, since shelter is measured with a lag of six months to a year and the rents already signed would keep the index high into the new year whatever happened to energy. The mortgage rate, close to 6 per cent for a thirty-year loan, was already doing part of the committee's work.
