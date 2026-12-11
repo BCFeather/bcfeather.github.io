@@ -1,0 +1,19 @@
+---
+slug: "mali-s-dialogue-hands-goita-five-more-years-and-dissolves-the-parties-that-stayed-away"
+title: "Mali's dialogue hands Goïta five more years and dissolves the parties that stayed away"
+date: "2025-04-30T17:25:00+08:00"
+categories: [news]
+description: "A consultation the parties boycotted recommended a renewable five-year term for General Assimi Goïta, the dissolution of political parties and the end of the opposition leader's status."
+---
+
+A two-day consultation in Bamako ended on 29 April with a recommendation that General Assimi Goïta be installed as president for a renewable five years, that political parties be dissolved, and that the status of opposition leader be abolished. More than 400 delegates attended, drawn from the regions, the capital district and the diaspora; the parties that would have contested any election did not.
+
+Nothing in the transition charter required the consultation, and nothing in it bound the authorities to the outcome. Its composition was the point: delegates were selected rather than elected, and the organisations that might have supplied an alternative stayed away by choice, describing the exercise as a device for dismantling multiparty politics. An official of one boycotting party told reporters that installing a president without a vote would breach the constitution the transition swore to uphold.
+
+Mali has run on a transition charter since the second coup in 2021, when Goïta, then a colonel, removed the interim president who had appointed him. Elections were promised for February 2022 and postponed repeatedly. The junta suspended political activity in April 2024 and withdrew from the West African bloc with Niger and Burkina Faso, forming an alliance of its own. Both partners have already extended their leaders' mandates by five years, which is the precedent the Bamako recommendation follows.
+
+April also brought a break with Algeria. Algerian forces shot down a Malian drone on 1 April, saying it had crossed the border; Bamako called the act aggression, accused Algiers of supporting armed groups, withdrew from joint military cooperation and closed its airspace to its neighbour, which reciprocated. The two states share a frontier of nearly 1,400 kilometres across the Sahara, and the quarrel removes the channel through which Mali's army had coordinated with the partner that had mediated with the northern movements since 2015. In the week before the dialogue closed, the ministry of reconciliation announced a pact with Tuareg leaders from three communities, which the Azawad Liberation Front declined to sign.
+
+The security record inside the country is worse than the diplomacy. Fighters loyal to al-Qaeda in the Sahel struck army positions in Ségou and Mopti with drones during April, and in the west villagers reported finding dozens of bodies near a military base at Kwala after arrests at a market in the Kayes region on 12 April. The United Nations human rights office said on 30 April that it was outraged and asked for an investigation the army has not announced.
+
+What the consultation changes is the timetable rather than the balance of power. A five-year mandate counted from 2025 places the next scheduled transfer in 2030 at the earliest, and the dissolution of parties removes the organisations that would have to be consulted before any vote. The three Sahel states have moved in step, extending mandates and leaving the regional bloc on the same argument, which leaves outside mediation with little purchase and leaves the question of legitimacy to be answered inside Bamako. Ratification runs through a transitional council whose members the same authority appointed, so the vote that turns a recommendation into a charter is a formality with a date.

@@ -1,0 +1,19 @@
+---
+slug: "an-ivorian-court-strikes-thiam-off-the-roll-over-a-french-passport-he-renounced"
+title: "An Ivorian court strikes Thiam off the roll over a French passport he renounced"
+date: "2025-04-23T18:40:00+08:00"
+categories: [news]
+description: "A tribunal in Abidjan struck the PDCI candidate off the electoral roll on the ground that a French passport taken out in 1987 had ended his Ivorian citizenship."
+---
+
+Four days after the Democratic Party of Côte d'Ivoire named Tidjane Thiam as its candidate for October, a court in Abidjan ordered his name struck from the electoral roll. The ruling on 22 April rests on a French passport he took out in 1987 and renounced in February, and it removes from the contest the man the party had built its campaign around, a former chief executive of Credit Suisse who has led the PDCI since December 2023.
+
+Article 48 of the nationality code withdraws Ivorian citizenship from an adult who voluntarily acquires another. The tribunal put the loss in 1987, at the moment of acquisition. Thiam's lawyers argued that he had been a dual national from birth under French law, that the renunciation in February removed the foreign element, and that a citizen who gives up a second nationality recovers standing rather than losing it. The court accepted the petitioners' reading: he ceased to be Ivorian when the French passport was issued. A registration made on that basis is void.
+
+Removing him changes the arithmetic of a contest that had been organising around a single challenger. President Alassane Ouattara, in office since 2011 and returned in 2020 in a vote the opposition boycotted, has not declared whether he will stand again, and the PDCI had argued that only its candidate could gather the opposition vote behind one name. On 11 April the party suspended its participation in the electoral commission, joined by Laurent Gbagbo's party, complaining that the register had not been audited and that the body lacked independence.
+
+The exclusion arrived through two institutions in sequence. On 16 April the Independent Electoral Commission rejected ten appeals against objections to Thiam's registration, holding them admissible and ill-founded, and six days later the tribunal granted the petitioners' request. Because the code allows no appeal from that order, the party's remaining route runs through the Constitutional Council, which rules on candidacies before the final list appears. One of the ten appeals the commission rejected was Thiam's own challenge to the objections, dismissed with the rest on the ground that the objections were well founded.
+
+Other figures stand outside the ballot for other reasons, and the pattern matters more than any single name. Gbagbo, acquitted at the International Criminal Court, carries domestic convictions, as does his former ally Charles Blé Goudé; Guillaume Soro was sentenced in absentia in 2021. The effect is a field in which the incumbent's party faces no rival with a national organisation, in a country whose civil war began with a dispute over exactly this question of who counts as a citizen. Cocoa, the crop that anchors the export economy, depends on rural voters whose papers are equally contestable.
+
+The ruling decides less than the argument around it suggests. It finds that Thiam was not on the roll when he registered, and it says nothing about whether a renunciation completed before an election restores eligibility, a question the authorities have answered in statements rather than in a text any court has tested. The final register is due in June, and until then the PDCI has a candidate, a campaign and no line on the ballot. Whether Ouattara faces anyone at all depends on a document nobody has published.
