@@ -1,0 +1,19 @@
+---
+slug: "saudi-arabia-approves-casgevy-the-first-crispr-edited-therapy-for-sickle-cell-disease"
+title: "Saudi Arabia approves Casgevy, the first CRISPR-edited therapy for sickle cell disease"
+date: "2024-01-10T10:00:00+08:00"
+categories: [science]
+description: "The Saudi regulator authorised exagamglogene autotemcel for sickle cell disease and beta thalassaemia on 9 January, extending the first CRISPR/Cas9 medicine beyond its December United States approval."
+---
+
+Saudi Arabia's food and drug regulator granted marketing authorisation on 9 January for Casgevy, the CRISPR/Cas9 gene-edited therapy developed by Vertex Pharmaceuticals and CRISPR Therapeutics, for the treatment of sickle cell disease and transfusion-dependent beta thalassaemia in patients aged twelve and older. The approval extends the first medicine built on CRISPR gene editing beyond the United States, where the therapy, known as exagamglogene autotemcel or exa-cel, received its first authorisations in December 2023. Saudi Arabia has one of the highest prevalences of the two blood disorders in the world.
+
+The therapy is a one-time treatment made from the patient's own blood-forming stem cells. The cells are removed, edited outside the body at the erythroid-specific enhancer region of the *BCL11A* gene through a precise double-strand break, and then infused back into the patient after conditioning chemotherapy. The edit reduces the repression of fetal haemoglobin, the oxygen-carrying protein that is normally switched off after birth, and the resulting high levels of fetal haemoglobin compensate for the defective adult haemoglobin in sickle cell disease.
+
+In sickle cell disease, the mutated haemoglobin causes red blood cells to stiffen into a crescent shape, blocking small vessels and producing severe pain crises, organ damage and strokes. Casgevy is designed to reduce or eliminate those vaso-occlusive crises, and in transfusion-dependent beta thalassaemia it aims to reduce the need for regular blood transfusions. The clinical programme followed patients for sustained periods after treatment, and the regulators in the United States and Saudi Arabia based their decisions on the durability of the response and the safety data.
+
+The approval in Saudi Arabia reflects the high burden of the inherited blood disorders in the region, where consanguinity and a long history of sickle cell disease have made the condition a major public-health issue. The treatment is manufactured individually for each patient, which makes it expensive and complex to deliver, and the conditioning chemotherapy and hospital stay carry risks that require specialist centres. The Saudi authorisation does not by itself establish broad access, and the price and reimbursement arrangements will determine how many patients receive it.
+
+As a one-time cell-based intervention, the therapy represents a shift from lifelong symptom management, although the long-term durability of the edited cells and the risk of late effects remain under follow-up. The first patients treated in the clinical programme have remained free of severe crises for extended periods, and the companies and regulators are collecting longer-term data through registries. The technology also raises questions about equitable access, because the manufacturing and clinical infrastructure are concentrated in a small number of centres.
+
+For patients in Saudi Arabia, the authorisation opens a route to a treatment that was previously available only through clinical trials and overseas approval. The next step is implementation, including the selection of eligible patients, the capacity of specialist hospitals and the funding model for a therapy whose cost is measured in hundreds of thousands of dollars. The global rollout of Casgevy will be watched closely as a test of whether CRISPR-based medicines can move from regulatory approval to routine care.
