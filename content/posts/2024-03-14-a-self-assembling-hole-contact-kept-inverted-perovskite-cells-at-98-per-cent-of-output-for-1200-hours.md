@@ -1,6 +1,6 @@
 ---
 slug: "a-self-assembling-hole-contact-kept-inverted-perovskite-cells-at-98-per-cent-of-output-for-1200-hours"
-title: "Open framework puts spatial omics datasets from different platforms into one representation"
+title: "Self-assembling hole contact kept inverted perovskite cells at 98 per cent of output for 1,200 hours"
 date: "2024-03-14T15:20:00+08:00"
 categories: [science]
 description: "Strengthening the self-assembly of the hole transport monolayer raised inverted perovskite cell efficiency to 24.8 per cent and held 98.2 per cent of it through 1,200 hours at 85 degrees Celsius, the authors report in *Science*."

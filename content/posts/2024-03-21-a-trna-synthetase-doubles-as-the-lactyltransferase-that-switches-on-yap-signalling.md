@@ -1,6 +1,6 @@
 ---
 slug: "a-trna-synthetase-doubles-as-the-lactyltransferase-that-switches-on-yap-signalling"
-title: "Self-assembling hole contact kept inverted perovskite cells at 98 per cent of output for 1,200 hours"
+title: "Alanyl-tRNA synthetase 1 lactylates proteins and switches on YAP signalling in gastric cancer"
 date: "2024-03-21T16:10:00+08:00"
 categories: [science]
 description: "Alanyl-tRNA synthetase 1 uses lactate and ATP to attach lactyl groups to proteins, and the modification activates the YAP-TEAD complex in gastric cancer, the authors report in *The Journal of Clinical Investigation*."
