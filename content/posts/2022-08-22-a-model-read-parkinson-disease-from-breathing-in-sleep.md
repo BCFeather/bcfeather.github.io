@@ -14,8 +14,8 @@ Detection reached disease with an area under the curve of 0.90 on a held-out tes
 
 An area under the curve of 0.85 on data from elsewhere is a weaker but more honest number. An attention layer that points at sleep and at the electroencephalogram makes the model a hypothesis and not a black box, and a hypothesis can be argued with.
 
-The attention layer allows the prediction to be interpreted against sleep and against the electroencephalogram, which is the part that makes the model a hypothesis rather than a black box. A model that points at a feature is a model that a physiologist can argue with. A mechanism is plausible because Parkinson pathology reaches the nuclei that pace respiration, and plausible is not proven.
+ A model that points at a feature is a model that a physiologist can argue with. A breathing pattern that carries a diagnosis is a pattern the disease modifies through the brainstem, since Parkinson pathology reaches the nuclei that pace respiration, and plausible is not proven.
 
-A breathing pattern that carries a diagnosis is a pattern that the disease modifies through the brainstem, and the mechanism is plausible because Parkinson pathology reaches the nuclei that pace respiration. A plausible mechanism is not a proven one, and the paper presents the correlation rather than the pathway. A prodrome that lasts years is a window for a disease-modifying trial, and a window nobody can identify is a window a screening tool could open.
+ A plausible mechanism is not a proven one, and the paper presents the correlation rather than the pathway. A prodrome that lasts years is a window for a disease-modifying trial, and a window nobody can identify is a window a screening tool could open.
 
 Clinical value would lie in risk assessment before the motor signs appear, when the prodrome is years long and a disease-modifying trial has a window. A window that nobody can identify is a window that a screening tool could open. A model that estimates severity is also a model that could track progression, and the tracking is what a trial endpoint would need, because a progression measure has to be repeatable at home.

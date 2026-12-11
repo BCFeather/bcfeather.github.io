@@ -8,7 +8,7 @@ description: "The figures published on 19 August showed the fastest pace in eigh
 
 Core consumer prices rose 2.6 per cent in the year to July, the statistics bureau reported on 19 August. The reading was the highest since 2014 and it was above the 2.4 forecast. It was the fourth month above the bank's target of 2 per cent, and the headline rate was also 2.6. Core prices rose 2.6 per cent in the year to July, and the headline rate was also 2.6.
 
-Energy was the largest part. Electricity rose 25 per cent, and gas 18, because the government had ended a subsidy in June. Food rose 4.4 per cent, and the price of flour rose 15. The price of imported goods rose 20 per cent as the yen fell. Food rose 4.4 per cent, and flour 15, as the yen fell.
+Energy was the largest part. Electricity rose 25 per cent, and gas 18, because the government had ended a subsidy in June. Food rose 4.4 per cent, and the price of flour rose 15. The price of imported goods rose 20 per cent as the yen fell.
 
 That measure excludes fresh food but includes energy. The measure that also excludes energy was 1.2 per cent, and it had been 0.6 in June. The bank said the underlying inflation was still weak, and that the wage growth was slow. Core inflation was 1.2 per cent, up from 0.6 in June.
 

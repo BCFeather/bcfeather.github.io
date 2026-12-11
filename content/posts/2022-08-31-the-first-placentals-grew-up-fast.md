@@ -12,7 +12,7 @@ Palaeohistology and geochemical mapping were applied and geochemical mapping to 
 
 A gestation of about seven months, rapid dental development and a suckling interval of 30 to 75 days together describe an animal that was highly precocial, unlike the non-placental mammals and the Mesozoic precursors that it is compared with. A gestation of seven months and a suckling interval of six weeks describe an animal that invested in pregnancy and cut the lactational cost, which is the trade a placental can make.
 
-A tooth that grew for years is a tooth that recorded its own development, and the reading of it is the technique that the paper extends by 60 million years. A tooth that grows for years records its own development, and reading the record is the technique that the paper extends backwards by 60 million years.
+A tooth that grew for years is a tooth that recorded its own development, and the reading of it is the technique that the paper extends by 60 million years.
 
 An animal that is precocial at birth is an animal that invests in gestation and not in lactation, which is the trade-off that a placental can make and a marsupial cannot. A large neonate is expensive to carry and cheap to raise, and the balance between the two is the reason that body size can increase quickly.
 

@@ -6,9 +6,9 @@ categories: [economy]
 description: "The August figures published on 30 August rose on the end of a transport subsidy."
 ---
 
-Consumer prices rose 7.9 per cent in the year to August, the statistics office reported on 30 August. The figure was above the 7.8 forecast, and it was up from 7.5 in July. The harmonized rate, which is used for comparison, was 8.8, and it had been 8.5. Consumer prices rose 7.9 per cent, above the 7.8 forecast and up from 7.5 in July.
+Consumer prices rose 7.9 per cent in the year to August, the statistics office reported on 30 August. The harmonized rate, which is used for comparison, was 8.8, and it had been 8.5. Consumer prices rose 7.9 per cent, above the 7.8 forecast and up from 7.5 in July.
 
-A fuel subsidy had ended, and that was the cause. The government had cut the tax on fuel by 30 cents a litre in June, and the cut expired at the end of August. The price of fuel rose 20 per cent in the month, and the office said it had added 0.6 points to the rate. A fuel tax cut of 30 cents a litre expired at the end of August, and fuel rose 20 per cent.
+A fuel subsidy had ended, and that was the cause. The government had cut the tax on fuel by 30 cents a litre in June, and the cut expired at the end of August. The price of fuel rose 20 per cent in the month, and the office said it had added 0.6 points to the rate. Fuel rose 20 per cent in the month after the relief expired.
 
 Food rose 16 per cent in the year, and the price of bread rose 20 per cent. Energy rose 35 per cent, and the price of gas was 10 times its level of 2019. The office said the relief packages had softened the effect, and that the poor households were the most exposed. Food rose 16 per cent, and bread 20, while energy rose 35.
 
