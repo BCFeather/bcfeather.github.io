@@ -1,7 +1,7 @@
 ---
 slug: "british-inflation-returns-to-10-per-cent"
 title: "British inflation returns to 10 per cent"
-date: "2022-11-03T09:23:00+08:00"
+date: "2022-10-19T09:20:00+08:00"
 categories: [economy]
 description: "The September figure published on 19 October was driven by food, and the core rate held at 6.5 per cent."
 ---
@@ -14,6 +14,6 @@ Core inflation, which excludes food, energy, alcohol and tobacco, was 6.5 per ce
 
 Import prices were still rising at 12 per cent over the year. The figures came a day after the fiscal statement was reversed and a day before the prime minister resigned. The political chaos had pushed the pound to a record low in September, and the currency had recovered to 1.13 by the time the data was published. Real wages were falling. Regular pay rose 5.4 per cent in the three months to August, and prices rose 10, so the real terms fall was 4.6 per cent. That was the largest fall since records began in 2001. Household consumption fell 0.6 per cent in the second quarter and again in the third. The bank's own survey of companies showed that they expected to raise prices by 5 per cent next year.
 
-Rates went up by 0.75 points on 3 November to 3 per cent, the largest increase since 1989. It said it expected inflation to peak at 11 per cent in the fourth quarter and to fall to 5 per cent by the end of 2023. The forecast also showed a recession of eight consecutive quarters, which would be the longest since the 1920s.
+The next decision is on 3 November, and the market expects a rise of 0.75 points to 3 per cent, which would be the largest since 1989. The bank will publish new projections with it, and the fiscal statement that replaced the mini-budget has already been rewritten once, so the numbers those projections rest on are a moving target. Rates had risen from 0.1 per cent in December to 2.25 per cent in September, and the average two-year fixed mortgage had passed 6 per cent.
 
-Inflation peaked at 11.1 per cent in October and fell slowly through 2023. Food prices kept rising into the spring, and the rate was 8.7 per cent in April. The bank's forecast of a long recession did not materialize, because the labour market stayed tight and because energy prices fell faster than expected.
+Whether the peak has passed will be settled by the October figure, published on 16 November, and by the services component in it. The energy guarantee took effect on 1 October, so that month is the first to carry the cap rather than the prices it replaced, and the cap was set below the 3,549 pounds that the regulator's own limit would have reached. Services at 6.1 per cent is the number the bank watches, because it follows wages, and the wage round settles in the new year.

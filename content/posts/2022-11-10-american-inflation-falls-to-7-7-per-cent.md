@@ -1,7 +1,7 @@
 ---
 slug: "american-inflation-falls-to-7-7-per-cent"
 title: "American inflation falls to 7.7 per cent"
-date: "2022-12-14T09:30:00+08:00"
+date: "2022-11-10T09:20:00+08:00"
 categories: [economy]
 description: "The October report came in below forecast on 10 November, and the stock market had its best day in two years."
 ---
@@ -14,6 +14,6 @@ Futures cut the probability of a 75 basis point increase in December to 20 per c
 
 Economists said the decline in goods prices was the result of supply chains healing, and the services component was the part that would take longer. The report changed the inflation debate. The Fed's officials said in speeches afterwards that the number was welcome and that one report was not a trend. Airline fares fell 1.1 per cent, and they were still 40 per cent above their level of 2019.
 
-Rates went up by 50 basis points on 14 December, the step down that the report had made possible. The chairman said the committee would need more evidence before pausing, and it raised twice more in 2023. The October report was the first one that came in below forecast in the cycle.
+The next decision is on 14 December, and futures moved after the release to price a half-point rise as the likelier step, where three quarters of a point had been the base case before it. Officials had said they wanted to slow the pace once the policy rate was clearly restrictive, and the report gave them the room to say so.
 
-Inflation kept falling. The annual rate reached 6.4 per cent in January and 3 per cent in June 2023. Shelter inflation peaked in March at 8.2 per cent and then declined, which is the lag that the statisticians had described. The Fed stopped raising in July and held until September 2024.
+Whether the trend holds depends on shelter, the slowest part of the index. Rents are measured from leases signed months earlier, so the 0.7 per cent monthly rise describes contracts agreed in the summer and will keep the index high into the spring whatever happens to goods prices. The 0.2 per cent in services excluding shelter is the number that would have to persist for the committee to stop, and one month at that pace is evidence rather than a trend.

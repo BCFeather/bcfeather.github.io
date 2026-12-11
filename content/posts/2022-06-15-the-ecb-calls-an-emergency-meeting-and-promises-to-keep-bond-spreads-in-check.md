@@ -1,7 +1,7 @@
 ---
 slug: "the-ecb-calls-an-emergency-meeting-and-promises-to-keep-bond-spreads-in-check"
 title: "ECB calls an emergency meeting and promises to keep bond spreads in check"
-date: "2022-07-01T22:30:00+08:00"
+date: "2022-06-15T09:20:00+08:00"
 categories: [economy]
 description: "After a week in which Italian ten-year yields passed 4 per cent and the spread over Bunds reached 240 basis points, the Governing Council met eleven days early and said it would ensure its rate rises pass through evenly, while leaving the instrument for that purpose undefined."
 ---

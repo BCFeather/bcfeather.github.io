@@ -1,7 +1,7 @@
 ---
 slug: "the-fed-raises-rates-by-three-quarters-for-the-fourth-time"
 title: "Fed raises rates by three quarters for the fourth time"
-date: "2022-12-14T09:20:00+08:00"
+date: "2022-11-02T09:20:00+08:00"
 categories: [economy]
 description: "The federal funds rate reached 4 per cent on 2 November, and officials signalled a slower pace from December."
 ---
@@ -16,4 +16,4 @@ Traders said the market had expected a more hawkish statement and had been relie
 
 Mortgage rates had passed 7 per cent for the first time since 2002. The average thirty-year rate was 7.08 per cent, and applications had fallen to their lowest level since 1997. The housing market was the first part of the economy to respond, and sales of existing homes fell 28 per cent in the year.
 
-Officials said the process had not caused disruption, and the reserves in the banking system remained above the level they considered ample. The committee met again on 14 December and raised by half a point to 4.5 per cent. That was the step down that the statement had anticipated, and officials said further increases would be smaller. The terminal rate reached 5.5 per cent in July 2023, and the first cut came in September 2024. The balance sheet began to shrink in June at a pace of 95 billion dollars a month, and the reduction reached 1.5 trillion dollars by the end of 2023. The rate had risen from 3.1 per cent in December, and the monthly payment on a new loan had doubled.
+The balance sheet had been shrinking since June at a pace of 95 billion dollars a month, and officials said the process had not caused disruption because reserves in the banking system remained above the level they considered ample. What would settle whether the pace slows is the meeting on 14 December, when the committee publishes new projections, and the two payroll reports and two inflation reports that arrive before it. The chairman said the terminal rate would be higher than the 4.6 per cent of September, and the 5 per cent in futures is the estimate those projections will confirm or undercut.

@@ -3,7 +3,7 @@ slug: "a-crispr-injection-improved-vision-in-a-small-trial-of-leber-congenital-a
 title: "A CRISPR injection improved vision in a small trial of Leber congenital amaurosis"
 date: "2024-05-06T09:03:00+08:00"
 categories: [science]
-description: "Fourteen patients received EDIT-101 under the retina in a phase 1–2 study, with no serious treatment-related events, and nine showed a meaningful gain in acuity, red-light sensitivity or mobility."
+description: "Fourteen patients received EDIT-101 under the retina in a phase 1 and 2 study, with no serious treatment-related events, and nine showed a meaningful gain in acuity, red-light sensitivity or mobility."
 ---
 
 An inherited retinal degeneration is an unusual target for gene editing, because the eye is accessible, immune-privileged and small enough that a local dose can reach the cells that matter. The disease chosen for the first in vivo CRISPR trial is caused by a single deep intronic variant that creates a splice site. The eye is small, and a subretinal injection of a few hundred microlitres reaches a large fraction of the cells that need editing.

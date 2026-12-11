@@ -1,7 +1,7 @@
 ---
 slug: "metas-revenue-falls-for-a-second-quarter"
 title: "Meta's revenue falls for a second quarter"
-date: "2022-11-09T09:20:00+08:00"
+date: "2022-10-26T09:20:00+08:00"
 categories: [business]
 description: "The company reported a 4 per cent decline on 26 October and said losses at its virtual reality unit would grow."
 ---
@@ -16,4 +16,4 @@ Headcount was 87,000, up 28 per cent over the year. The company said it would ke
 
 Several analysts said the company should cut the unit or spin it off, and the chief executive said the bet was long term and that he would not change course. The strong dollar took 6 points off revenue growth. The company books half its revenue outside the United States, and it said the effect would continue in the fourth quarter. It also said the change in the way Apple handles advertising tracking had cost it 10 billion dollars since 2021, and the effect was diminishing. The company had been criticized for its spending on the metaverse, and the criticism got louder after the results. The shares had fallen 70 per cent in the year, and the market value was 250 billion dollars.
 
-Revenue returned to growth in the second quarter of 2023, and the company said it would keep spending on artificial intelligence rather than on the metaverse. The company announced 11,000 job cuts on 9 November, about 13 per cent of the workforce. It was the first large reduction in its history, and it took a charge of 4.2 billion dollars. The shares rose 20 per cent over the following two days, and they had fallen 70 per cent in the year. The unit's losses narrowed in 2023, and the company said it would cut costs by another 10 billion dollars.
+The question put to the company was whether the spending could be slowed without abandoning the bet. Headcount at 87,000 was 28 per cent higher than a year earlier, so the hiring slowdown the chief executive promised for 2023 is a smaller correction than a 20 per cent margin implies. What would settle it is the fourth-quarter guidance and the price per ad, which fell 18 per cent while impressions rose 17. The review of every team's budget is the first place a cut would show, and a fourth quarter in which costs rise while revenue falls again would put the metaverse spending in front of the board rather than the analysts.
