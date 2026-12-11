@@ -1,0 +1,19 @@
+---
+slug: "paraguays-colorado-party-keeps-the-presidency-and-the-taiwan-tie"
+title: "Paraguay's Colorado Party keeps the presidency and the Taiwan tie"
+date: "2023-04-30T23:30:00+08:00"
+categories: [news]
+description: "Santiago Peña won with 42.9 per cent in a single round, and his party took fifteen governorships, twenty-three senate seats and a majority in the lower house."
+---
+
+Paraguay elects its president in a single round with no runoff, so a plurality of the vote is enough to govern and the Colorado Party has held the presidency for all but five years since 1947. President Mario Abdo Benítez was barred by the constitution from standing again after a mandate consumed by the pandemic and by a feud with his own party's leader, which left the nomination open and the opposition with an argument about fatigue rather than about policy.
+
+Santiago Peña, who is forty-four and had been finance minister from 2015 to 2017 after a career at the central bank and the International Monetary Fund, took 42.9 per cent of the vote on 30 April. Efraín Alegre of the Liberal Party, standing for a third time at the head of a broad coalition, won 27.6 per cent, and Paraguayo Cubas of Cruzada Nacional took 23.0 per cent with a campaign built on social media and on contempt for the parties. Turnout was about 63 per cent, and the counting was quick because the ballot was paper and the count was public.
+
+The congressional result was more decisive than the presidential one. The Colorado Party won twenty-three of forty-five senate seats and forty-eight of eighty in the chamber of deputies, and its candidates took fifteen of the seventeen governorships, which gives the incoming president a working majority in both houses and control of the provincial spending that sustains local machines. An opposition that had hoped to convert a close presidential race into a legislative check ended with less than it had before the vote.
+
+Three subjects decided the campaign, and only one of them was foreign. Corruption dominated, because the United States had designated the party's leader and former president Horacio Cartes as significantly corrupt in 2022 and barred him from entry. The opposition used that designation against Peña, who had been his finance minister and remains his political ally. The economy came second, with a fiscal deficit that had widened and a slow recovery in the soybean and hydroelectric sectors. The third was Taiwan, since Paraguay is the only South American state that recognizes Taipei, and the farm lobby has been arguing for years that recognition costs it access to the Chinese market.
+
+Peña said during the campaign that he would maintain relations with Taipei, and he has repeated it since, while adding that his government would pursue trade with China through other means. The constraint on that position is structural rather than personal, because the soybean and beef exporters who finance the party see a market of 1.4 billion people behind a diplomatic condition that no government has accepted. The announcement of a Taiwanese investment of 150 million dollars in a semiconductor plant and a university programme, made in 2021 and revived during the campaign, was an attempt to price the relationship for domestic consumption.
+
+Cubas refused to accept the result and called for an audit of the count, which the electoral tribunal rejected, and he was later charged over the protests his supporters held. The more lasting consequence of the vote is that the opposition arrived at the election divided between a coalition that had already lost twice and a movement that drew a fifth of the electorate without a party structure, and the arithmetic of a single round punished the split exactly as it was designed to. Peña was inaugurated on 15 August with the largest congressional bloc any president has had since the return to civilian rule in 1989.

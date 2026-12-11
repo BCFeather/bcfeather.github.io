@@ -14,7 +14,7 @@ They measured receptive fields of retinal ganglion cells across the dorsoventral
 
 Asymmetry here is not a difference in size alone. The surround is stronger on one side than the other, which means the cell is computing a comparison between a region and its neighbours along a particular direction, and the direction is the one in which the sky meets the ground. A surround that is stronger above than below is a filter tuned to a step edge with a fixed polarity.
 
-The pattern held across cell types, which is the part that makes it an organisational principle rather than a curiosity of one population. A gradient that appears in every class of ganglion cell is a gradient in the retina's wiring, laid down during development or adjusted by activity, rather than a property of one labelled line.
+The pattern held across cell types, which is the part that makes it an organizational principle rather than a curiosity of one population. A gradient that appears in every class of ganglion cell is a gradient in the retina's wiring, laid down during development or adjusted by activity, rather than a property of one labelled line.
 
 Two readings are possible and the paper does not fully separate them. The retina may be matched to the statistics of the mouse's environment by evolution, in which case the horizon asymmetry should be present in wild animals raised in natural scenes. Or it may be calibrated by experience, in which case dark-rearing or a rotated visual environment should shift it. Either way, the result puts a quantitative prediction of efficient coding into a preparation where the prediction can be checked against anatomy.
 

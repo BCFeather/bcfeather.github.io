@@ -1,0 +1,19 @@
+---
+slug: "an-air-strike-on-a-village-ceremony-in-sagaing-kills-more-than-150"
+title: "An air strike on a village ceremony in Sagaing kills more than 150"
+date: "2023-04-11T23:00:00+08:00"
+categories: [news]
+description: "A jet bombed a gathering at Pazigyi in Kanbalu township and a helicopter fired on the rescuers, in the deadliest single incident recorded in Myanmar since the 2021 coup."
+---
+
+Sagaing region became the centre of the resistance to the 2021 coup for reasons of geography and administration, since it sits in the dry zone of upper Burma, holds a dense network of villages and had no armed ethnic organization of its own to negotiate over it. Village defence groups formed instead, and the military answered them with columns that burned houses and with aircraft that struck settlements afterwards. By the spring of 2023 the pattern had hardened into a campaign, and the villages of Kanbalu township were inside it.
+
+At about a quarter to eight on the morning of 11 April, several hundred people gathered on the edge of Pazigyi to open a village administrative office, one of the local bodies that the parallel administration of the National Unity Government has been trying to establish. A jet dropped bombs on the gathering, and a Mi-35 helicopter arrived soon after and fired on the people who had come out to carry the wounded away, which survivors described in interviews with the United Nations human rights office. A second aircraft returned in the afternoon and ended the recovery of bodies for the day.
+
+The human rights office verified 150 civilian deaths from the strike, among them nineteen women, twenty-one girls and fourteen boys, and said its count was a minimum because several victims could not be identified. It also recorded eighteen dead from the armed groups that had people at the ceremony. The National Unity Government put the toll at 186. A spokesman for the junta confirmed that the air force had attacked the site and said it had struck a base of the resistance and a store of mines, while claiming that the military had shown restraint.
+
+Air power has replaced ground contact as the junta's main answer to a war it has been losing at company level. The Armed Conflict Location and Event Data Project counted an average of eight air strikes a month in 2021, twenty-six in 2022 and thirty-two a month in the first half of 2023, with the largest increase in the central dry zone rather than in the ethnic border states where strikes had been routine. Sagaing alone accounted for 258 of the 331 strikes recorded in the central regions, which is why a village ceremony could become a mass casualty event.
+
+Two evidentiary findings from the investigation matter more than the toll. The munitions expert consulted by the rights office concluded that a fuel-air explosive had probably been used, since the dismemberment of the dead is characteristic of a pressure wave rather than of fragmentation, and satellite images showed craters consistent with high explosive. No evidence was found for the claim that the building held explosives, and every verified photograph of the casualties showed people in civilian clothes, which turns the question from an error of targeting into a question about the principle of distinction.
+
+Pazigyi emptied after the strike, and the villagers who survived moved to camps or to relatives in towns where the military does not patrol at night. The incident entered the record of the Independent Investigative Mechanism for Myanmar, the body that gathers evidence for a future prosecution, alongside the Gambia case at the International Court of Justice. Whether either forum reaches the pilots is another matter, but the strike made a specific claim available for testing, which is that a village office and a funeral party can be described as a military objective by the people who bomb them.

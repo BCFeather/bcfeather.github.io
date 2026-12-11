@@ -1,0 +1,19 @@
+---
+slug: "argentinas-inflation-passes-100-per-cent-for-the-first-time-since-1991"
+title: "Argentina's inflation passes 100 per cent for the first time since 1991"
+date: "2023-04-14T22:00:00+08:00"
+categories: [news]
+description: "Prices rose 7.7 per cent in March and 104.3 per cent over twelve months, and the central bank answered by lifting its policy rate to 81 per cent."
+---
+
+Argentina ended 2022 with consumer prices up 94.8 per cent over the year, a figure that had already broken the record set during the convertibility crisis and that the government had spent the autumn trying to bring below a hundred. The monthly rate stayed above six per cent through the first quarter of 2023, and the drought that began in the previous spring removed a large part of the export revenue that pays for imports and supports the peso in the parallel market where most transactions are priced.
+
+On 14 April the statistics institute reported that prices rose 7.7 per cent in March and 104.3 per cent over twelve months, the highest annual figure since September 1991 and the first time the index has crossed a hundred since the country abandoned hyperinflation. The cumulative rise in the first three months of the year was 21.7 per cent. Restaurants and hotels, clothing and footwear, and alcohol and tobacco all showed annual increases above a hundred per cent, which means the categories that households encounter daily were rising faster than the average.
+
+The central bank responded on 20 April by raising the rate it pays on its liquidity bills from 78 per cent to 81 per cent, the second increase of the year, and the effective annual return on those instruments reached about 113 per cent with the monthly compounding. The rate had to move because the alternative was a wider gap between the peso and the dollar, and the gap is what turns expectations into purchases. Raising it also increased the stock of interest the treasury owes to banks, which is a fiscal cost paid in the currency being defended.
+
+The mechanism behind the number is a fiscal deficit financed by the central bank, and the bank's own liabilities function as a second currency that pays interest. Successive governments have tried to contain the resulting pressure with a crawling peg that devalues the official rate on a schedule, with price controls on food, fuel and utilities, and with restrictions on access to foreign currency that produced a dozen exchange rates. Each instrument delays the pass-through, while the delay is itself a subsidy that has to be funded, which is why the monthly rate kept rising even after the controls were tightened. The bank's interest bill grows by the same movement.
+
+The drought made the arithmetic worse. Argentina is among the largest exporters of soybean meal and corn, and the 2022–23 harvest was the worst since records began, with the soy crop roughly halved. Export settlements in foreign currency fell by more than seventy per cent year on year in the first quarter, which reduced the reserves available to support the exchange rate and to pay for energy imports. The government negotiated a waiver of reserve accumulation targets in the fourth review of its 44 billion dollar programme with the International Monetary Fund, an accommodation that acknowledged the harvest rather than any change in policy.
+
+By April the central bank's own survey of forecasters put the year's inflation at 110 per cent and output at minus 2.7 per cent, and the minister of the economy, Sergio Massa, was preparing to run for president on the record of a government he had joined in the middle of its term. The index became an instrument of the campaign, cited by the opposition as proof of failure and by the government as the residue of a war and a drought. When the vote came in October, the candidate who promised to abolish the central bank finished first, and the rate that April had described had already been overtaken.

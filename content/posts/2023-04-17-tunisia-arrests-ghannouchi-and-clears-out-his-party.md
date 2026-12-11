@@ -1,0 +1,19 @@
+---
+slug: "tunisia-arrests-ghannouchi-and-clears-out-his-party"
+title: "Tunisia arrests Ghannouchi and clears out his party"
+date: "2023-04-17T23:30:00+08:00"
+categories: [news]
+description: "Plain-clothes officers took the eighty-one-year-old speaker of the dissolved parliament from his home before the evening meal, searched the Ennahda headquarters and charged him with statements that threaten state security."
+---
+
+President Kais Saied suspended parliament in July 2021, dismissed the government, rewrote the constitution by referendum a year later and then held a parliamentary election in December 2022 that the opposition boycotted, with turnout of about eleven per cent. The chamber that resulted has no bloc able to check him. What remained of organized opposition was outside the institutions, in parties that had lost their seats, in a journalists' union and in the courts, and the arrests that began in February 2023 were aimed at that residue.
+
+Rached Ghannouchi, who had been speaker of the dissolved assembly and led Ennahda for four decades, was taken from his house in Tunis on the evening of 17 April, ten minutes before the end of the Ramadan fast, by a large group of officers in plain clothes. They searched the property and removed papers and telephones and took him to a National Guard barracks at El-Aouina. Officers then entered the party's headquarters with a warrant and began emptying it. Three senior Ennahda officials were arrested the next day.
+
+The charge was a set of 'inciting statements', which the prosecution located in a speech at a meeting of the National Salvation Front, the coalition of parties that had been calling for Saied's departure. Ghannouchi was held for two days without access to a lawyer and refused to answer questions at his first appearance before an examining magistrate, who ordered him detained. The anti-terrorism judicial division handled the file, which places the accusation inside a body of law that carries long sentences and restricts the rights of the accused.
+
+Since 11 February the ministry of the interior had detained more than twenty critics, among them the owner of the country's most listened-to radio station, former ministers, judges, a businessman and trade unionists. A new provisional authority replaced the Supreme Judicial Council in 2022, and the courts that remained were staffed at the top by appointees. The pattern is what made the Ghannouchi case legible abroad, because a single arrest of an Islamist leader can be read as sectarian politics, while a sequence that runs across the spectrum is a dispute about the shape of the state.
+
+The economics gave the arrests a cost that the politics did not. Tunisia was negotiating a loan of nearly two billion dollars with the International Monetary Fund, and the fund wanted cuts to subsidies and to the losses of state enterprises before it would sign, while Saied had said publicly that the conditions were unacceptable. Creditors in Europe and Washington had tied the money to a government that could implement an agreement, and a campaign of arrests reduced the number of people who could speak for the country and increased the risk that any agreement would be repudiated later.
+
+On 15 May a court sentenced him to a year in prison and a fine of a thousand dinars over a eulogy he had given for a party member, in a ruling delivered in his absence and without his lawyers present. Further cases followed, over party finances and over an alleged plot against state security, and they accumulated into a total that outlived the government that brought them. The United States and the European Union expressed concern, the foreign ministry rejected outside interference, and the file settled into the routine of a judiciary that no longer had an interlocutor able to bargain with it.
