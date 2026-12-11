@@ -1,7 +1,7 @@
 ---
 slug: "hello-world-the-birth-of-blogfeather"
 title: "Hello, world: the birth of BlogFeather"
-date: "2022-01-01T15:38:00+08:00"
+date: "2022-01-01T06:38:00+08:00"
 categories: [essay]
 description: "The first post on this blog, and an attempt to say plainly what this place is for: a public notebook, kept in the open, with room for three subjects and for being wrong."
 ---
