@@ -3,10 +3,10 @@ slug: "greeces-rail-disaster-anniversary-brings-the-largest-protests-in-years"
 title: "Greece's rail disaster anniversary brings the largest protests in years"
 date: "2025-03-01T11:35:00+08:00"
 categories: [news]
-description: "Two years after 57 people died in a head-on collision, a general strike and marches in more than a hundred towns demanded that the inquiry reach the ministers."
+description: "Two years after 57 people died in a head-on collision at Tempi, a general strike and marches in more than a hundred towns demanded that the inquiry reach the ministers."
 ---
 
-On 28 February, two years after two trains collided head-on outside Larissa and killed 57 people, most of them students returning from a holiday, a general strike closed schools, ferries, hospitals and public offices, and marches were held in more than a hundred towns. The police put the crowd in Athens at 300,000; organisers said more. It was the largest demonstration since the debt crisis.
+On 28 February, two years after two trains collided head-on in the Tempi valley outside Larissa and killed 57 people, most of them students returning from a holiday, a general strike closed schools, ferries, hospitals and public offices, and marches were held in more than a hundred towns. The police put the crowd in Athens at 300,000; organisers said more. It was the largest demonstration since the debt crisis.
 
 Facts of the collision are not in dispute, and the state's own investigation has accepted the sequence of events that the families described within days of the crash. A passenger train and a freight train were running on the same track in opposite directions because a station master had routed one of them onto the wrong line, and the signalling system that would have prevented it had not been installed although the contract had been signed and paid for. The station master was convicted of negligent homicide and sentenced to life last year; an appeals court reduced the sentence.
 
