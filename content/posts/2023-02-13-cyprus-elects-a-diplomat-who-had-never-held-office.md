@@ -6,7 +6,7 @@ categories: [news]
 description: "Nikos Christodoulides took 52 per cent in the runoff on 12 February, beating a career politician who had promised to restart the talks on the island's division."
 ---
 
-Nikos Christodoulides won the Cypriot presidency on 12 February with 51.97 per cent against 48.03 for Andreas Mavroyiannis, a former chief negotiator in the talks on the island's division. Turnout was about 72 per cent in the runoff and 72 per cent in the first round a week earlier. Christodoulides, a former foreign minister and government spokesman, ran as an independent while the conservative party that had employed him backed him from outside, and he took office on 28 February.
+Nikos Christodoulides won the Cypriot presidency on 12 February with 51.97 per cent against 48.03 for Andreas Mavroyiannis, a former chief negotiator in the talks on the island's division. Turnout was about 72 per cent in the runoff and 72 per cent in the first round a week earlier. Christodoulides, a former foreign minister and government spokesman, ran as an independent while the conservative party that had employed him backed him from outside.
 
 Reordering came in the first round: Christodoulides took 32 per cent, Mavroyiannis 29.6 and the governing party's own candidate, Averof Neofytou, 26.1. Neofytou's defeat ended a decade in which the Democratic Rally had supplied every president, and it left the party's voters to decide the runoff without a candidate of their own. Mavroyiannis collected the votes of the left-wing party that had backed him, which was not enough to close a gap that had opened in the towns.
 

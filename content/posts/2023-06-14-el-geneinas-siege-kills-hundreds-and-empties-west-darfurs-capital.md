@@ -1,0 +1,19 @@
+---
+slug: "el-geneinas-siege-kills-hundreds-and-empties-west-darfurs-capital"
+title: "El Geneina's siege kills hundreds and empties West Darfur's capital"
+date: "2023-06-14T22:30:00+08:00"
+categories: [news]
+description: "Fighting that began on 23 April turned into a campaign against the Masalit, and by the middle of May more than 350 people had been buried in a city whose hospitals had stopped working."
+---
+
+West Darfur has been the site of a slow civil war since 2003, and El Geneina, its capital, has been attacked in almost every phase of it. The city's population is mostly Masalit, an African community that farms the land around it, while the surrounding countryside is inhabited by Arab pastoralist tribes, among them the Rizigat, whose militias the state has armed at various points over twenty years. The peace agreement of 2020 brought the armed movements into a government that never disarmed them, and the security arrangements it promised were not implemented in the province.
+
+When fighting broke out between the army and the Rapid Support Forces in Khartoum on 15 April 2023, the provinces were left to choose sides, and in West Darfur the choice was made by geography. The army withdrew to its headquarters in El Geneina on 23 April, which left the streets to the RSF and to the Arab militias that joined it. Masalit residents broke into the police headquarters and took several thousand rifles, according to the United Nations human rights office, and armed themselves for a defence that the state was not going to provide.
+
+Attacks followed at the places where civilians were. Arab fighters in the thousands, many of them on motorcycles and in RSF vehicles, went through the African neighbourhoods, the sites where displaced families had been living since earlier rounds of the war, the markets, the government buildings and the hospitals. They burned what they could not carry, and they shot people in the street. By 16 May the burial count had passed 350, and doctors at the two field hospitals still working said the wounded were arriving faster than they could be treated, with no blood and no anaesthetic.
+
+Hospitals stopped functioning in the first week of June, when the last two closed for lack of staff and supplies, and the bodies of the dead were left in the streets or buried in the courtyards of houses. Médecins Sans Frontières, which had staff in the city and in Kereneik to the north, put the toll at more than five hundred by 6 June and described convoys of wounded that could not move because the roads were held by militia. The United Nations later found thirteen mass graves around the city, and the casualties it could verify were almost entirely Masalit.
+
+Displacement ran east and west. Families who fled west crossed into Chad at Adré, where the camps filled within weeks to a population that the aid agencies had not planned for, and by the end of May the United Nations counted about a hundred thousand arrivals. Those who fled east went to El Fasher in North Darfur, which was itself under siege by the end of the year. The city that the Masalit left behind was described by returning residents in the autumn as emptied of its community, with the markets taken over by families from the militias and the administration staffed by appointees of the RSF.
+
+The political consequence arrived on 14 June, when the governor of West Darfur, Khamis Abakar, gave a television interview in which he called what was happening a genocide and said the army had not left its base to protect anyone. The RSF detained him that day, and a video of his body circulated within hours. His death removed the last official who could speak for the province, and it fixed the vocabulary that the United Nations and the American government used from that summer onward, when the word genocide stopped being a description used by survivors and became a finding in reports.

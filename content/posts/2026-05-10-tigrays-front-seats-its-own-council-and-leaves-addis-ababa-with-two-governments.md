@@ -1,0 +1,19 @@
+---
+slug: "tigrays-front-seats-its-own-council-and-leaves-addis-ababa-with-two-governments"
+title: "Tigray's front seats its own council and leaves Addis Ababa with two governments"
+date: "2026-05-10T21:40:00+08:00"
+categories: [news]
+description: "The Tigray People's Liberation Front revived the council elected in 2020, installed Debretsion Gebremichael as regional president and told administrators appointed from Addis Ababa to answer to it instead."
+---
+
+On 8 April the federal government extended the mandate of Tigray's interim administration by a year and reappointed Lieutenant General Tadesse Werede to lead it, a decision taken in Addis Ababa without a session of the body the 2022 peace agreement had created and without the consultation that agreement's text requires. The Tigray People's Liberation Front treated the reappointment as a breach, since the Pretoria agreement provides that the interim administration is formed through political dialogue between the parties, and it had accepted Tadesse's first year in office on the understanding that the arrangement would be temporary.
+
+Gathering in Axum from 15 to 19 April, the front's central committee met commanders of the Tigray forces and settled on a course that had been under discussion since the previous year: revive the regional council elected in September 2020, the ballot Addis Ababa refused to recognize and later cited among the triggers of the war. District administrations in Wukro, Enticho and Shiraro endorsed the decision within days, which the party presented as evidence of a mandate from below rather than a seizure from above.
+
+Five days later the front declared that council the only legitimate authority in the region. On 5 May the surviving members convened in Mekelle for what the party called the council's sixth regular session. The session elected Debretsion Gebremichael, who led Tigray through the war, as regional president, chose Kiros Hagos as speaker, and announced that local administrators appointed by the interim administration would answer to the council from then on. Attendance was not disclosed, and the quorum was disputed by supporters of both Tadesse and the rival faction around Getachew Reda.
+
+Between 6 and 10 May the claim turned into an administration with an office, a cabinet and a set of instructions to officials. Debretsion moved into the president's office in the regional capital, convened a cabinet meeting there, and began issuing instructions to officials who had been appointed from Addis Ababa. Tadesse declined to resign, saying from Mekelle that the move nullified the Pretoria agreement and that those who had taken power by force would answer for the consequences, which left the region with two bodies claiming the same authority and one of them holding the building.
+
+Silence from the federal government has been the loudest part of the response so far. Fighter jets have flown over Mekelle and the troop deployment assembled on Tigray's borders earlier in the year has not been withdrawn, yet no statement has set out whether Addis Ababa will treat the council as a negotiating partner, a rebel body, or a legal nullity. The National Election Board has not registered the front as a party, which is the administrative fact that makes the 2020 ballot the only mandate it can point to, and the federal election due in June gives the government an incentive to keep the dispute unresolved until its own mandate is renewed.
+
+An agreement that the council is lawful, a court ruling on the 2020 ballot and a reopened negotiation would each settle the question, though none of the three has been opened. The clause in the agreement that requires the parties to talk is the cheapest of them and the one both have avoided, which is why the region now has an administration that governs without recognition and an interim body that holds recognition without governing.
