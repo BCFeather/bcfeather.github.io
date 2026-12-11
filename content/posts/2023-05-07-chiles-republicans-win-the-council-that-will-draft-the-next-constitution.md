@@ -1,0 +1,19 @@
+---
+slug: "chiles-republicans-win-the-council-that-will-draft-the-next-constitution"
+title: "Chile's Republicans win the council that will draft the next constitution"
+date: "2023-05-07T23:30:00+08:00"
+categories: [news]
+description: "The party of José Antonio Kast took twenty-three of fifty seats with 35.4 per cent of the vote, and a compulsory ballot produced the highest turnout in three decades."
+---
+
+Chile has now tried to replace its constitution three times, and the first attempt is the one that explains the second. In September 2022 a convention elected on a parity rule and dominated by the left produced a text of 388 articles, which the electorate rejected by 62 per cent to 38 per cent, including in poor communes that had voted for the constituent process. The parties then negotiated a different procedure: a commission of experts appointed by congress would write a draft, a council of fifty directly elected members would revise it, and a committee of jurists would rule on admissibility.
+
+The election of that council on 7 May was held under compulsory voting, restored in 2022, and produced a turnout of about 82 per cent, the highest in any multi-candidate election since 1993. The Republican Party, founded by José Antonio Kast in 2019 and the most consistent opponent of both constitutional processes, won 35.4 per cent and twenty-three seats. The governing coalition's list took 28.6 per cent and sixteen seats, and the centre-right alliance of the UDI and National Renewal took 21.1 per cent and eleven, which meant the right controlled more than the three-fifths needed to approve articles and could override the experts on most questions.
+
+The result was over-read in both directions within a week. It was described as a rejection of President Gabriel Boric, whose approval had fallen below thirty per cent amid rising crime, irregular migration in the north and inflation, and it was described as a rejection of constitutional change as such, which the same voters had endorsed three times in plebiscites. Measured more narrowly, the ballot registered the collapse of the centre-left's ability to speak for the discontent of 2019 while holding office in 2023, and the discipline of a party that had spent four years saying the same thing.
+
+The mechanics that followed constrained the council more than its composition suggested. The experts' draft arrived in June with 216 articles, the council could amend but not replace them, and the admissibility committee could strike amendments that exceeded the framework agreed in the parties' December 2022 accord. The Republicans wrote in a right to life from conception, a constitutional guarantee of private property and pensions, and a stricter regime for expulsions of irregular migrants, all of it knowing that the text would face a plebiscite in December under compulsory voting and a single question.
+
+On 17 December the country rejected the second draft by 55.8 per cent to 44.2 per cent on a turnout above 84 per cent, and the result cut across the pattern of the first. Communes that had voted for Kast in 2021 voted against the text, while the rejection ran heaviest among women and in the middle of the income distribution. The Republicans had won the election to write the constitution and lost the election to ratify it, which is a different electorate and a different question, leaving a gap between the two that the party had not calculated.
+
+What survives is the constitution of 1980, amended more than sixty times, which no longer commands enthusiasm and has not been replaced in two attempts. The political class that negotiated the second procedure has little appetite for a third, and the parties that spent 2019 promising a new founding text now campaign on stability. The episode is a case study in the difference between a mandate to draft and a mandate to decide, and in how quickly a constitution-making process can become a proxy for an government's popularity.
