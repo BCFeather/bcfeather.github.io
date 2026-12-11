@@ -6,7 +6,7 @@ categories: [economy]
 description: "Consumer prices in Britain rose 3.6 per cent in the year to June, with services inflation still near 4.7 per cent, a month before the Bank of England decides on rates."
 ---
 
-A inflation print that rises while the central bank is deciding whether to cut is a print that decides the meeting, and June's numbers arrived one month before the Bank of England's August decision with headline at 3.6 per cent, up from 3.4 per cent in May, and services at about 4.7 per cent, which is the component the committee has said it needs to see fall.
+An inflation print that rises while the central bank is deciding whether to cut is a print that decides the meeting, and June's numbers arrived one month before the Bank of England's August decision with headline at 3.6 per cent, up from 3.4 per cent in May, and services at about 4.7 per cent, which is the component the committee has said it needs to see fall.
 
 Food did the damage. Prices in the shops rose at the fastest pace in more than a year as the cost of cocoa, coffee and packaged goods fed through, and the groceries line that had been falling for eleven months turned positive, which is the sort of reversal that reaches the weekly shop and the inflation expectations that go with it.
 

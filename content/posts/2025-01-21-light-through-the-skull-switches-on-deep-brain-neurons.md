@@ -6,7 +6,7 @@ categories: [science]
 description: "Optoelectronic nanoparticles injected into the brain convert near-infrared light that passes through the skull into local stimulation, producing deep brain activation in mice without the genetic modification that optogenetics requires."
 ---
 
-Deep brain stimulation is a treatment for Parkinson's disease, for essential tremor and for epilepsy, and it works by implanting electrodes in the brain and passing current through them. The operation is invasive, the hardware has to be replaced, and the stimulation is not selective: a electrode that reaches the subthalamic nucleus also affects the tissue around it, which is why the tuning of a device takes months.
+Deep brain stimulation is a treatment for Parkinson's disease, for essential tremor and for epilepsy, and it works by implanting electrodes in the brain and passing current through them. The operation is invasive, the hardware has to be replaced, and the stimulation is not selective: an electrode that reaches the subthalamic nucleus also affects the tissue around it, which is why the tuning of a device takes months.
 
 Optogenetics offered selectivity and demanded genetics. A light-sensitive protein from a bacterium is expressed in a chosen population of neurons, and a fibre optic cable delivers light to them. The technique transformed neuroscience, and it has not transformed neurology, because inserting a gene into a patient's brain is a regulatory and ethical barrier that few programmes have crossed, and the ones that did were treating inherited blindness, where the alternative is nothing.
 

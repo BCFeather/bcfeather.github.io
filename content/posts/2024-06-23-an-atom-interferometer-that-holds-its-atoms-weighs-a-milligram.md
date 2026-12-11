@@ -6,7 +6,7 @@ categories: [science]
 description: "Atoms suspended in an optical lattice for twenty-two seconds, with the lattice filtered by an optical cavity, measured the gravitational attraction of a milligram source, a sensitivity that free-fall interferometers cannot reach."
 ---
 
-Gravity is weak and universal, and that combination makes it hard to measure in a laboratory and impossible to shield. A paper in *Nature* measures the pull of a milligram with atoms that never fall. A milligram is a speck, and a source that small can be placed close to the atoms, which is where a short-range force would be visible. A lattice interferometer that is calibrated against a known mass is a instrument that can be handed to another group.
+Gravity is weak and universal, and that combination makes it hard to measure in a laboratory and impossible to shield. A paper in *Nature* measures the pull of a milligram with atoms that never fall. A milligram is a speck, and a source that small can be placed close to the atoms, which is where a short-range force would be visible. A lattice interferometer that is calibrated against a known mass is an instrument that can be handed to another group.
 
 An atom interferometer reads a phase that depends on the acceleration of the atoms, and the sensitivity grows with the square of the time they spend in the apparatus. Free fall limits that time to a second or so. Atom interferometers have measured the gravitational constant and tested the equivalence principle, and each of those tests traded source size for precision. The systematic budget is the real result, since a small signal is only as good as the list of effects that could mimic it.
 

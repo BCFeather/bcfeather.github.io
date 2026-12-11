@@ -14,7 +14,7 @@ Elastic creases in the wing that store energy when it is folded, and the stored 
 
 Retraction runs the same sequence backwards, with the wing folding as it is pulled in. Reversibility without a second mechanism is the elegant part. The elytra are the hardened forewings, and their release is the first event in the sequence. The energy stored in the creases is small, so the deployment is gentle and the wing is not torn.
 
-A flapping microrobot microrobot with the same geometry, and it flew with passively deployed wings. A robot is the strongest test of a mechanical explanation. A microrobot at this scale needs lightweight structures, and a passive wing saves an actuator. The same principle could apply to a solar array or to a antenna, and deployable structures are a large industry.
+A flapping microrobot with the same geometry, and it flew with passively deployed wings. A robot is the strongest test of a mechanical explanation. A microrobot at this scale needs lightweight structures, and a passive wing saves an actuator. The same principle could apply to a solar array or to an antenna, and deployable structures are a large industry.
 
 Scale here is a few centimetres, and the engineering interest is in small drones with a stowed footprint. Small drones need wings that fit in a pocket. The robot flew in a laboratory with a tether for power, and free flight is the next step.
 

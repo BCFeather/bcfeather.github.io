@@ -6,7 +6,7 @@ categories: [business]
 description: "President Biden opened the Indo-Pacific Economic Framework in Tokyo with twelve partners from the region, covering supply chains, clean energy, tax and anti-corruption and digital trade, with no tariff cuts on offer."
 ---
 
-President Biden launched the Indo-Pacific Economic Framework in Tokyo on 23 May, with twelve Asian partners joining the United States in a arrangement that is not a trade agreement. The founding members are Australia, Brunei, India, Indonesia, Japan, South Korea, Malaysia, New Zealand, the Philippines, Singapore, Thailand and Vietnam, a list that includes every significant economy in the region except China.
+President Biden launched the Indo-Pacific Economic Framework in Tokyo on 23 May, with twelve Asian partners joining the United States in an arrangement that is not a trade agreement. The founding members are Australia, Brunei, India, Indonesia, Japan, South Korea, Malaysia, New Zealand, the Philippines, Singapore, Thailand and Vietnam, a list that includes every significant economy in the region except China.
 
 The framework is organized around four pillars: connected supply chains, clean energy and decarbonization, tax and anti-corruption, and fair trade in the digital economy. Each is to be negotiated separately, which allows partners to join some and not others, and none involves the exchange of tariff reductions. What the United States offers instead is coordination: early-warning systems for supply chain disruptions, common standards, and investment in projects that the participants choose together. Coordination on supply chains would mean sharing data on inventories and on shipping delays, a promise that matters to manufacturers who spent 2021 waiting for components.
 

@@ -14,7 +14,7 @@ Innate T cells that produce interleukin-17 were enriched for clock genes compare
 
 The gamma-delta subset showed a rhythm in ROR gamma t and interleukin-17 across adipose depots, with a peak at night. A peak at night in a nocturnal animal is a peak in the active phase. ROR gamma t is the transcription factor that defines the interleukin-17 programme, and its rhythm is a rhythm in commitment. A cytokine rhythm is a drug target in principle, and timing a dose to a rhythm is an old idea with a new rationale.
 
-Deleting the clock gene in the immune compartment lowered the cytokine from these cells and left other T cell cytokines unchanged. A selective effect is what identifies the pathway. Deleting a clock gene in the immune compartment is a targeted manipulation, and a compartment-specific deletion is what separates a immune clock from a body clock. Homeostasis, and not defence, is the frame the authors use, and the frame is part of the contribution.
+Deleting the clock gene in the immune compartment lowered the cytokine from these cells and left other T cell cytokines unchanged. A selective effect is what identifies the pathway. Deleting a clock gene in the immune compartment is a targeted manipulation, and a compartment-specific deletion is what separates an immune clock from a body clock. Homeostasis, and not defence, is the frame the authors use, and the frame is part of the contribution.
 
 De novo lipogenesis in adipose tissue fell when the signal was lost, so the cytokine is trophic for a metabolic process. A cytokine acting as a metabolic signal is a role that immunology has been slow to accept. Other T cell cytokines were unaffected, so the clock is wired to one programme rather than to the cell in general.
 

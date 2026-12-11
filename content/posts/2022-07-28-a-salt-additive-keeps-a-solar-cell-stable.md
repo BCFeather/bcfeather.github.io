@@ -14,7 +14,7 @@ The authors dope the film with an ionic compound that both oxidizes the molecule
 
 Devices made with the new dopant keep most of their initial efficiency through an accelerated ageing test at elevated temperature, and the control cells with the standard dopant lose a much larger share. The comparison is run side by side with the same encapsulation, which removes the packaging as an explanation. The authors also show that the dopant does not move to the other contact.
 
-The chemistry of the radical is what makes the difference, because a radical that is stabilized by the counter-ion is a radical that does not react with oxygen or with the perovskite. The authors support the claim with spectroscopy and with an measurement of the oxidation potential. A dopant that is easy to oxidize is also easy to reduce, and the balance between the two is the design problem.
+The chemistry of the radical is what makes the difference, because a radical that is stabilized by the counter-ion is a radical that does not react with oxygen or with the perovskite. The authors support the claim with spectroscopy and with a measurement of the oxidation potential. A dopant that is easy to oxidize is also easy to reduce, and the balance between the two is the design problem.
 
 Stability has become the limiting property for these cells, since efficiency above twenty per cent is routine in laboratories and a module that lasts a decade in the field is not. Work of this kind addresses one of the several interfaces where degradation starts, and the authors are explicit that the other interfaces still need attention. A contact that survives heat is a necessary part and not a sufficient one.
 

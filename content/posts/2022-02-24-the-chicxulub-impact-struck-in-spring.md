@@ -12,7 +12,7 @@ A deposit in North Dakota preserved fish that died within hours of the impact, b
 
 Osteohistology, the study of bone microstructure, shows annual growth bands whose spacing reflects seasonal food supply, and the stable isotope composition of the same bone records the chemistry of the water and the animal's metabolism across the year. Combining the two in acipenseriform fish from the Tanis deposits gave a chronology spanning the final years of the Cretaceous. Growth bands in these fish are laid down seasonally, with a wide band in the months of plenty and a narrow one in the months of scarcity, and the outer band records the season of death.
 
-The fish were in a phase of active growth, with newly deposited bone and a isotopic signature characteristic of spring, when they died. The authors therefore place the impact in boreal spring, which is austral autumn, and argue that the timing shaped which lineages survived.
+The fish were in a phase of active growth, with newly deposited bone and an isotopic signature characteristic of spring, when they died. The authors therefore place the impact in boreal spring, which is austral autumn, and argue that the timing shaped which lineages survived.
 
 Seasonality changes the arithmetic of survival. An impact in spring destroys the newborns and the juveniles of that year in the northern hemisphere, while an impact in autumn destroys the stored reserves that carry a population through winter, and the two losses fall on different species. Northern spring is when plankton blooms, when juveniles are small and when migrants are arriving, so the loss of that cohort removes a year class from every food web that depends on it.
 

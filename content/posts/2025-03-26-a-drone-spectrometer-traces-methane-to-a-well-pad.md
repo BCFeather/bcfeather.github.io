@@ -12,7 +12,7 @@ Flying a pattern is the part that turns a sensor into a map. A drone that hovers
 
 Attribution is a problem of meteorology as much as of chemistry. A plume that drifts from a pad to a compressor station crosses a boundary that the regulator cares about, and the wind field at the moment of the flight decides which side of the line the source sits on. A drone that flies in wind has to be flown crosswind, because a plume that is sampled along its axis is a plume whose length is unknown. A logger that records position and wind at the same clock is what makes the two measurements comparable.
 
-The economics of the leak are the reason the measurement exists. Methane that escapes is gas that was paid for and not sold, and a super-emitter that releases a tonne an hour is a loss that a operator can see in a month of accounts if the leak is found. A source that sits inside a lease is a source that an operator has to report, and the attribution is the evidence.
+The economics of the leak are the reason the measurement exists. Methane that escapes is gas that was paid for and not sold, and a super-emitter that releases a tonne an hour is a loss that an operator can see in a month of accounts if the leak is found. A source that sits inside a lease is a source that an operator has to report, and the attribution is the evidence.
 
 Satellites have changed the map at the scale of a basin. An instrument that surveys a continent finds the largest sources and misses the small ones, and the small ones are where the count of sites is largest and the cost of a repair is lowest. A repair that costs a few thousand dollars and saves a tonne of gas a month pays back in a season. A super-emitter that is fixed is a leak that the atmosphere records as a fall in concentration.
 

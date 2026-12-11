@@ -8,7 +8,7 @@ description: "A paired electrolysis turns the hydrogen chloride released from wa
 
 Poly(vinyl chloride) is one of the least recycled plastics, since it releases a plasticizer and a corrosive gas when it is heated. A process that treats those two liabilities as reactants would change the economics of the waste stream. The authors run a paired electrolysis in which the gas chlorinates an aromatic ring. A polymer that releases a corrosive gas on heating is a nuisance in an incinerator, and a process that consumes the gas turns the nuisance into a feedstock.
 
-At the anode the the hydrogen chloride that the polymer gives up, and the cathode reduces a proton, so the two half-reactions are balanced. A paired cell needs no sacrificial reagent, and it runs in air and in the presence of water. A reaction that tolerates moisture is easy to scale. A cell that needs no membrane can be simple, and a simple cell is cheap to build and easy to maintain.
+At the anode the hydrogen chloride that the polymer gives up, and the cathode reduces a proton, so the two half-reactions are balanced. A paired cell needs no sacrificial reagent, and it runs in air and in the presence of water. A reaction that tolerates moisture is easy to scale. A cell that needs no membrane can be simple, and a simple cell is cheap to build and easy to maintain.
 
 A mediator is what the plasticizer supplies, since it shuttles charge between the electrodes and it keeps the organic phase in contact with both. A waste that contains a plasticizer is therefore an advantage and not a contaminant. The authors run the reaction with other plastics present and it still works. A plasticizer that is a small ester is also a solvent for the polymer, and the solvent keeps the reaction mixture homogeneous.
 

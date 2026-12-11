@@ -18,4 +18,4 @@ The chronosequences span the tropics to the Arctic, and the same axis appears in
 
 Time since retreat is the clock, and the clock is set by dated moraines. Chronosequences substitute space for time, which is convenient and imperfect. Biodiversity rises with productivity and then saturates, and saturation is a sign of a community that is full.
 
-A warming landscape landscape will assemble along the same route but faster, and the speed is the open question. Speed is what a projection needs. Metabarcoding recovers DNA from a gram of soil, and the method misses some taxa, which biases richness downward.
+A warming landscape will assemble along the same route but faster, and the speed is the open question. Speed is what a projection needs. Metabarcoding recovers DNA from a gram of soil, and the method misses some taxa, which biases richness downward.
