@@ -20,11 +20,22 @@ jobs:
     steps:
       - name: Checkout the sources
         uses: actions/checkout@v7
+        with:
+          # Nothing in the build reads history, so only the tip is fetched.
+          fetch-depth: 1
+
+      - name: Restore the Hugo binary
+        uses: actions/cache@v4
+        with:
+          path: /usr/local/bin/hugo
+          key: hugo-extended-0.152.2-linux-amd64
 
       - name: Install Hugo
         run: |
-          curl -sSL "https://github.com/gohugoio/hugo/releases/download/v0.152.2/hugo_extended_0.152.2_linux-amd64.tar.gz" | tar -xz -C /tmp hugo
-          sudo install -m 755 /tmp/hugo /usr/local/bin/hugo
+          if ! [ -x /usr/local/bin/hugo ]; then
+            curl -sSL "https://github.com/gohugoio/hugo/releases/download/v0.152.2/hugo_extended_0.152.2_linux-amd64.tar.gz" | tar -xz -C /tmp hugo
+            sudo install -m 755 /tmp/hugo /usr/local/bin/hugo
+          fi
           hugo version
 
       - name: Validate post front matter
@@ -37,7 +48,11 @@ jobs:
         run: hugo --buildFuture --gc -d public
 
       - name: Generate the JSON indexes
-        run: python3 scripts/gen-json.py public
+        run: |
+          python3 scripts/gen-json.py public
+          # public/index.json is the reshaped intermediate; nothing on the site
+          # links to it, so it should not travel in the Pages artifact.
+          rm -f public/index.json
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

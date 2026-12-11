@@ -10,11 +10,12 @@
   <meta property="og:title" content="{{ .Title }}">
   <meta property="og:locale" content="en">
   {{- with $desc }}
-  <meta name="description" content="{{ . }}">
-  <meta name="twitter:description" property="og:description" content="{{ . }}">
+  {{/* One tag carries both names: search engines read name="description", link
+       previews read property="og:description", and the Twitter card falls back
+       to og: when its own tag is absent, so three copies were not needed. */}}
+  <meta name="description" property="og:description" content="{{ . }}">
   {{- end }}
   <link rel="canonical" href="{{ .Permalink }}">
-  <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:site_name" content="{{ site.Title }}">
   <meta property="og:type" content="{{ if $isPost }}article{{ else }}website{{ end }}">
   {{- if $isPost }}
@@ -22,7 +23,6 @@
   <meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}">
   {{- end }}
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="{{ .Title }}">
   <meta name="twitter:site" content="@CaozheB72170">
   <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
   <link rel="icon" type="image/png" href="/assets/img/favicons/favicon-96x96.png" sizes="96x96">
