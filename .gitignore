@@ -6,3 +6,9 @@ vendor/
 public/
 resources/
 .hugo_build.lock
+
+__pycache__/
+*.pyc
+.tmpbuild/
+work/*.json
+unused.py
