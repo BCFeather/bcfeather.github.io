@@ -3,7 +3,7 @@ slug: "the-winter-quiet-and-the-years-last-preparations"
 title: "Winter's quiet week and the year's last preparations"
 date: "2025-12-08T17:33:00+08:00"
 categories: [culture]
-description: "The second week of December brought the particular quiet that the winter reserves for it: the year's business winding down, the streets taking on the season's light, and the preparations for the holidays and the new year beginning in earnest. The quiet is the year's last pause, and the pause is the season's gift before the turning."
+description: "The second week of December brought the quiet the winter reserves for it, as parliaments recessed, the streets took on the season's light and households began the shopping and the travel that the holidays require, with the turning still three weeks away and the year's record waiting to be read."
 ---
 
 December's second week brought the quiet the winter reserves for it, and that quiet was the year's last pause. The year's business began to wind down, the sessions and the deadlines giving way to the holidays that the calendar has fixed. The streets took on the season's light, the early dusk and the decorations that the cities have begun to hang; and the preparations for the holidays and the new year began in earnest, the shopping, the travel, the plans that the season's end commands.
