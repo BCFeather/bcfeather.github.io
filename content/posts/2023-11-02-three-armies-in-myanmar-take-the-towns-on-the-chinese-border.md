@@ -16,4 +16,4 @@ The Chinese government said that it had asked the parties to stop the fire and t
 
 The offensive has also been the fight for the control of the scam centres that the criminal gangs run along the border, and the Chinese police had pressed the junta to close them, and the alliance said that the compounds were the part of the economy that the war had made.
 
-What the operation has shown is the weakness of the army that had held the country for the decades, and the analysts said that the losses of the border were the largest since the coup, and the resistance has taken the towns of the centre in the months that followed. The analysts said that the losses of the border were the largest since the coup, and the resistance has taken the towns of the centre in the months that followed, and the junta has lost the control of the routes to the sea.
+What the operation has shown is the weakness of the army that had held the country for the decades, and the analysts said that the losses of the border were the largest since the coup, and the resistance has taken the towns of the centre in the months that followed.

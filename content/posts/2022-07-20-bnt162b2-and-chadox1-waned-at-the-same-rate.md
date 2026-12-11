@@ -18,4 +18,4 @@ By weeks 23 to 26, the rate of a positive test in vaccinated people was similar 
 
 An observational cohort cannot control for the differences between people who accept a vaccine and people who refuse one, and the unvaccinated group in England differs in age, in health and in behaviour. A booster is needed before protection against infection disappears, and the protection against death is the one that lasts, so the message has to distinguish the two.
 
-The policy implication is that a booster is needed before the second dose's protection against infection disappears, and that the protection against death is the one that lasts. A message that a vaccine stops infection would have been wrong within six months, and a message that it stops death has held, and the distinction is the one that public communication got wrong.
+ A message that a vaccine stops infection would have been wrong within six months, and a message that it stops death has held, and the distinction is the one that public communication got wrong.

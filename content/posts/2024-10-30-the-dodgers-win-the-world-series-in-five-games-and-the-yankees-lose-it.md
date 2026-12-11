@@ -16,4 +16,4 @@ Payroll is the background. The club carries one of the largest wage bills in the
 
 Opponent's season is the contrast. New York had won its division and had beaten the teams that were expected to stop it, and it arrived at the final with a bullpen that had been used heavily. A bullpen that is tired is a bullpen that loses the fifth inning.
 
-What the series shows is that a title can be decided by a single inning of fielding, and the club that makes the fewest mistakes in October is usually the one that is still playing in November. A bullpen that is tired is a bullpen that loses the fifth inning, and the club that makes the fewest mistakes in October is usually the one still playing in November.
+What the series shows is that a title can be decided by a single inning of fielding, and the club that makes the fewest mistakes in October is usually the one that is still playing in November.

@@ -10,7 +10,7 @@ Flow batteries store energy in liquid electrolytes held in tanks, and their capa
 
 The study reported in *Nature* on 29 November probed the redox behaviour under conditions that resemble a working battery, not a voltammetry cell. A synthetic library of extended bispyridinium compounds was screened across a wide range of potentials, and the performance of each member was tracked as it cycled.
 
-Analysis produced a descriptor. The singlet-triplet free energy gap of the molecule predicts the onset of previously unidentified capacity fade mechanisms, which means that a quantity computed from electronic structure can rank candidates before they are synthesized into cells. A quantity computed from electronic structure can rank candidates before they are synthesized into cells, which is what the field has needed.
+Analysis produced a descriptor. The singlet-triplet free energy gap of the molecule predicts the onset of previously unidentified capacity fade mechanisms, which means that a quantity computed from electronic structure can rank candidates before they are synthesized into cells.
 
 Operando nuclear magnetic resonance and related spectroscopies were used to identify what the fade actually is. The gap determines whether a reduced state relaxes into a configuration that dimerizes, decomposes or reacts with oxygen, and the descriptor works because each of those pathways has the same electronic bottleneck.
 

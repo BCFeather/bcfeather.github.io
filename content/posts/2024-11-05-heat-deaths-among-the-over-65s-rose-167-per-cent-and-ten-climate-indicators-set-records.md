@@ -12,7 +12,7 @@ It appeared in *The Lancet* on 30 October, with 122 researchers from United Nati
 
 Annual mean surface temperature reached 1.45 degrees Celsius above the pre-industrial baseline in 2023, and records continued into 2024. Ten of the 15 indicators reached levels the collaboration flags as record highs, which is the largest number in the series. The 1.45 degree value is an annual mean, and one year above the Paris threshold is not the same as breaching the multiyear target. Records continued through 2024, the year in which the report was written.
 
-Heat mortality among people older than 65 rose 167 per cent compared with the 1990s. About 65 per cent of that rise would have occurred from population ageing alone, so the report attributes 102 percentage points to temperature, a decomposition that turns an alarming number into an attributable one. The decomposition is what turns an alarming number into an attributable one, because ageing alone would have produced most of the rise.
+Heat mortality among people older than 65 rose 167 per cent compared with the 1990s. About 65 per cent of that rise would have occurred from population ageing alone, so the report attributes 102 percentage points to temperature, a decomposition that turns an alarming number into an attributable one.
 
 Exposure changed behaviour as well as survival. Outdoor physical activity carried a moderate or higher heat-stress risk for 27.7 per cent more hours than the 1990s average, and sleep loss reached 6 per cent more hours than the 1986 to 2005 baseline, which matters because sleep is where the cardiovascular system recovers. Six per cent more sleep lost sounds small and accumulates across a summer, which is when cardiac admissions peak.
 

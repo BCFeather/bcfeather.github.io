@@ -14,7 +14,7 @@ Of 375 infectious diseases known to affect humans, 218 have at some point been a
 
 A hazard differs from a trend, and the paper counts events rather than projections. A flood that contaminated a water supply is a documented pathway, and the pathway is evidence that the mechanism exists and not evidence that it will become more frequent. A flood that contaminated a water supply is a documented mechanism, and the documentation is evidence of the mechanism rather than evidence of its future frequency.
 
-Diversity of the pathways is the finding that matters for adaptation, because a health system cannot prepare for a thousand mechanisms at once. A hazard that acts through a hundred routes is a hazard that defeats a targeted response, and the conclusion that the authors draw is that the response has to be at the source. A hazard that acts through a hundred routes defeats a targeted response, and the defeat is the reason the authors conclude that the response has to be at the source.
+Diversity of the pathways is the finding that matters for adaptation, because a health system cannot prepare for a thousand mechanisms at once. A hazard that acts through a hundred routes is a hazard that defeats a targeted response, and the conclusion that the authors draw is that the response has to be at the source.
 
 Greenhouse gas emissions are the source, and the paper argues that reducing them is more feasible than adapting to the aggregate. An argument that adaptation is infeasible is an argument that a modeller can make and a politician can ignore, and the paper makes it without hedging.
 

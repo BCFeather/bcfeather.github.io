@@ -10,7 +10,7 @@ Tourism carried the quarter. Germany grew 0.8, and it had been the weakest of th
 
 Employment rose 0.5 per cent, and the number in work reached 159 million. Unemployment was 6.8 per cent in April, which is the lowest since the currency began. The office said the hotels had added 300,000 jobs, and that the young had returned to work. Tourism carried the quarter, and hotels added 300,000 jobs.
 
-Inflation was 8.1 per cent in May, and the bank had signalled a rise in July. Its president said the bank would raise by 25 basis points, and that it would end its bond buying in June. The market priced a rise of 50 points after the May figure. The bank planned to end bond buying in June, and to raise by 25 points in July.
+Inflation was 8.1 per cent in May, and the bank had signalled a rise in July. Its president said the bank would raise by 25 basis points, and that it would end its bond buying in June. The market priced a rise of 50 points after the May figure.
 
 The second quarter was stronger. Germany grew 0.1, and the industry began to slow as the price of gas rose. The office said the third quarter would be weaker. The market priced a 50 point rise after the May inflation figure.
 

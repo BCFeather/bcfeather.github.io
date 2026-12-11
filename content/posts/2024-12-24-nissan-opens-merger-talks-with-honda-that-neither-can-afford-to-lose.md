@@ -6,7 +6,7 @@ categories: [business]
 description: "Two Japanese carmakers signed a memorandum to explore a holding company, and the talks are a response to a Chinese market that has rewritten their volume assumptions."
 ---
 
-Nissan and Honda signed a memorandum of understanding on 23 December to explore a joint holding company that would own both businesses, with a target of concluding the structure within a year. Mitsubishi, which is partly owned by Nissan, was named as a possible third member, and the talks follow a year in which Nissan cut its forecasts twice. A memorandum that sets a year for a structure is a memorandum that leaves the hard decisions outside. A memorandum that sets a deadline for a structure leaves the hard decisions outside its scope.
+Nissan and Honda signed a memorandum of understanding on 23 December to explore a joint holding company that would own both businesses, with a target of concluding the structure within a year. Mitsubishi, which is partly owned by Nissan, was named as a possible third member, and the talks follow a year in which Nissan cut its forecasts twice. A memorandum that sets a year for a structure is a memorandum that leaves the hard decisions outside.
 
 Pressure is volume. A carmaker's cost per vehicle depends on how many it builds, and Nissan's factories were sized for a market that has shrunk. A company that cuts nine thousand jobs and twenty per cent of capacity is a company that has admitted its assumptions were wrong, and the admission came after a decade of trying to grow in markets where its rivals were stronger. A factory that was built for a volume that did not arrive is a factory that has to close.
 

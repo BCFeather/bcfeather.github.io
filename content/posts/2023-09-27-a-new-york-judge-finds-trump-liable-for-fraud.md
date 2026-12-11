@@ -10,7 +10,7 @@ Justice Arthur Engoron of the state supreme court in New York ruled on 26 Septem
 
 The ruling came before the trial that was due to begin on 2 October, and it resolved the central claim of the lawsuit that the attorney general of the state filed in 2022, and the judge said that the evidence was the accountants' work and the documents of the loans.
 
-The judge cancelled the business certificates that the company holds for the properties in New York, and he ordered the appointment of an independent monitor to supervise the compliance, and he said that the defendants had refused to accept the findings of the valuations. The order revoked the certificates that the company holds for the buildings in New York, and it appointed a monitor to supervise the compliance, and the judge said that the defendants had refused to accept the findings of the valuations.
+The judge cancelled the business certificates that the company holds for the properties in New York, and he ordered the appointment of an independent monitor to supervise the compliance, and he said that the defendants had refused to accept the findings of the valuations.
 
 The trial that opened in the following week was left to decide the penalties and the other claims, and the state asked for about two hundred and fifty million dollars and for the ban on the family running the businesses in the state. Trump attended the first days of the trial and called the case a political prosecution, and the judge had already fined him for the attacks on the court staff, and the gag order followed the posts on the social media.
 

@@ -8,7 +8,7 @@ description: "The report on 16 February showed a rebound after December's fall."
 
 All 13 categories rose, and the report said the gain was the largest since March 2021. The rebound was broad. Sales were 3.2 per cent above their level before the pandemic, and they had risen 12 per cent in the year. Economists said the consumers had spent their savings, and that the demand had shifted back to goods. The gain was far above the 2.1 forecast, and it followed a December fall of 2.5. Car dealers rose 4.5 per cent, furniture 7.2, online 14 and department stores 9.2.
 
-Omicron cut spending in December, and the rebound followed. The report said the restaurants had risen 0.9 per cent, and that the grocery stores had risen 2.3. The office said the wave had cut footfall in the middle of January, and that it had recovered by the end of the month. Sales were 3.2 per cent above their pre-pandemic level, and 12 per cent higher in the year.
+Omicron cut spending in December, and the rebound followed. The report said the restaurants had risen 0.9 per cent, and that the grocery stores had risen 2.3. The office said the wave had cut footfall in the middle of January, and that it had recovered by the end of the month.
 
 Prices cut the real gain. Inflation was 7.5 per cent in January, and the real sales rose 1.2 per cent. The report said the consumers had paid 20 per cent more for cars than a year earlier, and that the volume had fallen 10 per cent. Restaurants rose 0.9 per cent, and grocery stores 2.3. Footfall fell in the middle of January and recovered by the end of the month.
 

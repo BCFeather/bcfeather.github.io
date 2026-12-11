@@ -16,6 +16,6 @@ Microsoft argued that the purchase was the entry into the market of the mobile g
 
 Activision had been in the trouble since the lawsuits over the culture of the workplace in 2021, and the sales of the Call of Duty titles had fallen in the last year, and the company cut the staff and closed the studios before the deal closed.
 
-The games business of Microsoft had the studios that made the small titles and had failed to produce the hits that the console needed, and the new studios give it the catalogue that the subscription service lives on. The new studios give Microsoft the catalogue that the subscription service lives on, and the titles that the console needed, and the analysts said that the price was the premium for the catalogue.
+The games business of Microsoft had the studios that made the small titles and had failed to produce the hits that the console needed, and the new studios give it the catalogue that the subscription service lives on.
 
 What the deal has changed is the map of the industry, and the analysts said that the subscription of the games is the model that the companies now compete on, and the regulators of the two continents have said that the case will be the template for the next mergers.

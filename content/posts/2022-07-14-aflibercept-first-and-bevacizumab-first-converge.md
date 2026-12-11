@@ -16,6 +16,6 @@ A cheaper drug followed by an escalation is therefore a strategy that produces t
 
 Serious adverse events occurred in 52 per cent of patients on aflibercept monotherapy and 36 per cent of those on the bevacizumab-first strategy, and hospitalizations in 48 and 32 per cent. A difference in serious adverse events in a trial of 270 patients is not a safety signal, and the direction is the one that a clinician would note without acting on it.
 
-A treat-and-switch design answers the question that a payer asks rather than the question that a pharmacologist asks, because the comparison is between two strategies and not between two molecules. The practical form is a strategy most clinics can adopt without a change in their injection schedule. A strategy that most clinics can adopt without a change in schedule is the practical form of the result, and the form is why the trial was funded.
+A treat-and-switch design answers the question that a payer asks rather than the question that a pharmacologist asks, because the comparison is between two strategies and not between two molecules. The practical form is a strategy most clinics can adopt without a change in their injection schedule.
 
 Price differences between the drugs is the reason the trial was funded, and the expensive drug is not better for the average patient. An individual patient may still respond to one drug and not the other, and the switch protocol is what accommodates that variation.

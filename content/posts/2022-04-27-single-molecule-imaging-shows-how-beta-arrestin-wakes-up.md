@@ -16,7 +16,7 @@ In the absence of a ligand, the autoinhibition is strong. The basal state is pop
 
 The single-molecule approach resolves heterogeneity that an ensemble measurement averages. The authors find that the protein switches between states on a timescale of milliseconds and that the phosphopeptide shifts the equilibrium rather than locking the protein into one conformation. A shift in equilibrium is a mechanism that a drug can act on. An ensemble measurement averages the heterogeneity away, and the heterogeneity is where the pharmacology lives.
 
-The receptor context matters. The authors compare peptides that carry different numbers of phosphates and find that the number sets the fraction of the protein that activates, which is how a receptor with several phosphorylation sites can produce a graded response. A graded response is what the pharmacology of biased agonists requires. A receptor with several phosphorylation sites can produce a graded response, and the number of phosphates is what grades it.
+The receptor context matters. The authors compare peptides that carry different numbers of phosphates and find that the number sets the fraction of the protein that activates, which is how a receptor with several phosphorylation sites can produce a graded response. A graded response is what the pharmacology of biased agonists requires.
 
 On the pathways that depend on distinct arrestin surfaces, the structural result connects to the pharmacology of biased signalling. A ligand that stabilizes one arrestin conformation over another would produce a different pattern of downstream effects, and the authors map the conformations onto the pathways that are known to depend on distinct arrestin surfaces. The map is a hypothesis for the design of biased compounds.
 

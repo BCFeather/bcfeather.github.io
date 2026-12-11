@@ -6,7 +6,7 @@ categories: [science]
 description: "Tumour tissue holds enough prostaglandin E2 to strip the IL-2 receptor of its signalling chain, which leaves tumour-reactive T cells unable to expand and pushes them into ferroptotic death, and blocking the receptor restored their expansion."
 ---
 
-Adoptive cell therapy takes T cells out of a tumour, grows them in a dish and returns them in numbers that the body cannot produce. The growing step is where the therapy succeeds or fails, and cells that have lived in a tumour often refuse to divide once they are out. Adoptive transfer returns cells in numbers the body cannot produce, and the dish is where those numbers are made.
+Adoptive cell therapy takes T cells out of a tumour, grows them in a dish and returns them in numbers that the body cannot produce. The growing step is where the therapy succeeds or fails, and cells that have lived in a tumour often refuse to divide once they are out.
 
 A paper in *Nature* on 24 April explains part of that refusal. Prostaglandin E2 is present at high concentration in tumour tissue, and it acts on the EP2 and EP4 receptors of human CD8 T cells to impair their sensing of interleukin-2, the signal that drives expansion.
 

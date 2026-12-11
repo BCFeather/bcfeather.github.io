@@ -8,7 +8,7 @@ description: "The June figures published on 29 June eased as a fuel subsidy took
 
 A fuel subsidy was the cause, after the government cut fuel tax by 30 cents a litre in June and introduced a cheap rail ticket. The office said the fuel price had fallen 5 per cent, and that the ticket had cut the cost of transport. Consumer prices rose 7.6 per cent, below the 7.9 of May and the first fall in eight months. The June reading was the first fall in eight months, and the monthly gain was 0.1 per cent.
 
-Food was still rising. It rose 13 per cent in the year, and the price of oil rose 40. Energy rose 38 per cent, and the price of gas was 10 times its level of 2019. The office said the relief packages had softened the effect for the poorest households. Fuel prices fell 5 per cent, and the rail ticket cut transport costs. Energy rose 38 per cent, and gas cost ten times its level of 2019.
+Food was still rising. It rose 13 per cent in the year, and the price of oil rose 40. Energy rose 38 per cent, and the price of gas was 10 times its level of 2019. The office said the relief packages had softened the effect for the poorest households. Fuel prices fell 5 per cent, and the rail ticket cut transport costs.
 
 Bank officials called the fall temporary, expecting 10 per cent in October once the subsidy expired. Its president said the bank would raise rates until the inflation fell. Food rose 13 per cent, and cooking oil 40, while energy rose 38. Relief packages softened the effect, and the poorest households were the most exposed. The bank said it would keep raising rates until inflation fell.
 

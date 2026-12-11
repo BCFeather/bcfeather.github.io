@@ -10,7 +10,7 @@ Output fell 0.1 per cent in the second quarter, the statistics office reported o
 
 Household spending fell 0.2 per cent, and it was the first fall since 2021. Real incomes had fallen 3 per cent, and the price of gas had risen 10 times. The office said the cost of living had cut the demand for goods, and that the services had held up.
 
-Manufacturing fell 0.3 per cent, and construction fell 0.5. The health sector fell 0.4 because of the end of the testing programme, and the office said it had cut 0.3 points from the total. The oil and gas sector fell 2 per cent as the fields were maintained. The trade deficit was 30 billion pounds, and it was the largest on record. Imports rose 4 per cent, and exports fell 1. The office said the figures were distorted by the price of fuel, and that the volume had fallen less. The health sector fell 0.4 after the testing programme ended, cutting 0.3 points from the total.
+Manufacturing fell 0.3 per cent, and construction fell 0.5. The health sector fell 0.4 because of the end of the testing programme, and the office said it had cut 0.3 points from the total. The oil and gas sector fell 2 per cent as the fields were maintained. The trade deficit was 30 billion pounds, and it was the largest on record. Imports rose 4 per cent, and exports fell 1. The office said the figures were distorted by the price of fuel, and that the volume had fallen less.
 
 A day earlier, the bank had forecast a recession. The bank said output would fall for five quarters, and that inflation would reach 13 per cent. Its governor said the country was in a difficult position, and that the bank could not offset the fall in real incomes.
 

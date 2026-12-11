@@ -8,7 +8,7 @@ description: "A blast at a fuel store near Stepanakert kills more than two hundr
 
 A fuel depot at Berkadzor, a few kilometres from Stepanakert, exploded on 25 September while hundreds of people were queuing for the petrol that would take them to Armenia, and more than two hundred people died and about three hundred were injured. The queue had formed since the morning, and the drivers had waited with the cans and the cars for the petrol that the stations had rationed for weeks.
 
-The store held the fuel that the authorities of the enclave had kept for the vehicles of the evacuations, and the blast came hours after the first convoys had left for the border, and the ambulances could not reach the site until the following morning. The blast came hours after the first convoys had left for the border, and the ambulances could not reach the site until the following morning, and the hospital of Stepanakert was short of the blood and the morphine.
+The store held the fuel that the authorities of the enclave had kept for the vehicles of the evacuations, and the blast came hours after the first convoys had left for the border, and the ambulances could not reach the site until the following morning.
 
 The authorities of Karabakh said that the cause was an accident and that the fire had started in the tanks, and the Russian peacekeepers who were stationed nearby helped to move the wounded to the hospital in Stepanakert. The Russian peacekeepers who were stationed nearby helped to move the wounded, and their medics worked with the Armenian doctors in the corridor that the ceasefire had opened.
 

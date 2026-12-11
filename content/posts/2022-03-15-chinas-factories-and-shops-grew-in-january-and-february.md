@@ -16,4 +16,4 @@ Unemployment reached 5.5 per cent in February, and the office said 10 million pe
 
 Lockdowns cut the figures in March. The office said the retail had fallen 3.5 per cent, and that the industrial output had risen 5. The office said the Shanghai lockdown had cut the ports, and that the exports had fallen 3 per cent in April. Ten million people looked for work, and youth unemployment reached 15 per cent.
 
-Growth of 4.8 per cent in the first quarter, and 0.4 in the second. The office said the property had fallen 30 per cent in the year, and that the government had cut rates. The office said the growth had fallen to 3 per cent in 2022, and that the property had cut 5 points from the figure. Retail fell 3.5 per cent in March, and industrial output rose 5. Exports fell 3 per cent in April as the Shanghai lockdown hit ports.
+Growth of 4.8 per cent in the first quarter, and 0.4 in the second. The office said the property had fallen 30 per cent in the year, and that the government had cut rates. The office said the growth had fallen to 3 per cent in 2022, and that the property had cut 5 points from the figure.

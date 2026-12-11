@@ -10,7 +10,7 @@ The patients whose heart contracts normally were the ones left out. A drug devel
 
 Over a median of 2.3 years the primary outcome of worsening heart failure or cardiovascular death occurred in 16.4 per cent of the dapagliflozin group and 19.5 per cent of the placebo group, a hazard ratio of 0.82 with an interval from 0.73 to 0.92. An absolute reduction of three points over two and a half years is the number a patient experiences, and a relative reduction of 18 per cent is the number a meta-analysis pools.
 
-An absolute reduction of about three percentage points over two and a half years is the number that a patient experiences, and the relative reduction of 18 per cent is the number that a meta-analysis will pool. Both are correct and they answer different questions. A range above 40 per cent includes two categories that cardiologists had treated separately, and a drug that works across both simplifies a guideline.
+ Both are correct and they answer different questions. A range above 40 per cent includes two categories that cardiologists had treated separately, and a drug that works across both simplifies a guideline.
 
 An ejection fraction above 40 per cent includes two categories that cardiologists had treated as one, and the trial enrolled both. A drug that works across the range is a drug that simplifies a guideline, and the simplicity is the practical contribution. A benefit that appears within weeks in patients without diabetes is a benefit that glucose lowering cannot explain, and the explanation is still owed.
 

@@ -12,7 +12,7 @@ A fuel subsidy had ended, and that was the cause. The government had cut the tax
 
 Food rose 16 per cent in the year, and the price of bread rose 20 per cent. Energy rose 35 per cent, and the price of gas was 10 times its level of 2019. The office said the relief packages had softened the effect, and that the poor households were the most exposed. Food rose 16 per cent, and bread 20, while energy rose 35.
 
-Inflation was expected to peak in the autumn, the bank said. It said the figure would reach 10 per cent in October, and that it would fall to 7 in 2023. Its president said the bank would raise rates until the inflation fell, and that the process would take two years. The bank expected 10 per cent in October, and 7 per cent in 2023.
+Inflation was expected to peak in the autumn, the bank said. It said the figure would reach 10 per cent in October, and that it would fall to 7 in 2023. Its president said the bank would raise rates until the inflation fell, and that the process would take two years.
 
 A 65 billion euro package was announced in September. It capped the price of gas at 40 cents a kilowatt hour from October, and it paid the difference. It also capped the price of electricity, and it said it would finance the plan with a windfall tax. The economy grew 0.1 per cent in the second quarter, and the institute said it would contract in the third. The chemical industry had cut output, and the car makers had moved production abroad. The government said the country would avoid a deep recession. Gas was capped at 40 cents a kilowatt hour, and a windfall tax paid for it.
 

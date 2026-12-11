@@ -12,7 +12,7 @@ She said the bank would go as far as needed, and that it would act on the data. 
 
 A new tool to cap the borrowing costs of Italy and of Spain was also announced. The instrument would let it buy bonds of the countries that were under pressure, and it would have conditions. The market said the tool was weaker than it had hoped, and the spread between Italian and German bonds widened. The instrument would run for two years, and it would carry conditions for the governments that used it.
 
-Inflation was 8.6 per cent in June, and the bank said it would reach 9 in the autumn. Its forecast for the year was 7.3 per cent, and it said growth would be 2.8. It cut the forecast for 2023 to 2.1, and it said a recession was possible. The euro reached 0.99 dollars in July, and the price of imported energy rose with it.
+Inflation was 8.6 per cent in June, and the bank said it would reach 9 in the autumn. Its forecast for the year was 7.3 per cent, and it said growth would be 2.8. It cut the forecast for 2023 to 2.1, and it said a recession was possible.
 
 Germany said the bank should raise faster, and Italy said it should protect the spread. The bank's balance sheet was 8.8 trillion euros, and it said it would reduce it in 2023. It had stopped buying bonds in June, and it said it would keep the holdings it had. Its president said the reduction would be gradual. The governments were divided on the response. The bank said it would use the new tool only if the transmission of its policy was threatened, and it did in the autumn. Forecasts for the year were cut, and the bank said a recession was possible in the winter.
 

@@ -14,4 +14,4 @@ The announcement came after a series of the attacks that the government blamed o
 
 The Taliban government said that the order was unacceptable and that the two countries should talk, and it opened the reception centres at the crossings, and the aid agencies said that the returns would be the largest movement of the people across that border in a decade.
 
-What the deadline has produced is the rush of the families who sold the furniture and the animals to pay for the bus to the border, and the officials at Torkham said that thousands crossed in the last week of October, and the United Nations asked the government to halt the deportations. The officials at Torkham said that thousands crossed in the last week of October, and the United Nations asked the government to halt the deportations, and the buses that carried the families queued for kilometres on the road.
+What the deadline has produced is the rush of the families who sold the furniture and the animals to pay for the bus to the border, and the officials at Torkham said that thousands crossed in the last week of October, and the United Nations asked the government to halt the deportations.

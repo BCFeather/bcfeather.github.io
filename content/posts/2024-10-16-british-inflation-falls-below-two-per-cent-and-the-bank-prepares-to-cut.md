@@ -10,7 +10,7 @@ Consumer prices in Britain rose 1.7 per cent in the year to September, below the
 
 Composition is the familiar one. Food prices stopped rising and energy was cheaper than a year earlier, while services remained close to five per cent, which is the component that the committee has said it needs to see fall. A headline that undershoots on food is a headline that the committee treats cautiously.
 
-Market moved immediately. Traders priced a cut at the November meeting with a probability close to certainty, and the expectation for the following year fell, which is the response that a central bank watches. A forecast that is repriced is a forecast that changes the borrowing costs of households. Traders priced a cut at the November meeting with a probability close to certainty, and the expectation for the following year fell, which changes the borrowing costs of households.
+Market moved immediately. Traders priced a cut at the November meeting with a probability close to certainty, and the expectation for the following year fell, which is the response that a central bank watches. A forecast that is repriced is a forecast that changes the borrowing costs of households.
 
 Wage data are the counterweight. Private sector pay has been rising at more than five per cent, and the committee has said that a rate above productivity is inconsistent with the target over the medium term. A wage settlement that is signed in the autumn is a settlement that appears in next year's prices.
 

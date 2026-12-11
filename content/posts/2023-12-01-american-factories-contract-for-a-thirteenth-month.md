@@ -8,7 +8,7 @@ description: "The manufacturing index was 46.7 in November, and the orders and t
 
 Manufacturing activity measured 46.7 in November on the Institute for Supply Management index, unchanged from October and below the forecast of 47.6. A reading under 50 signals the contraction. The reading has been below the line for thirteen months, the longest stretch since the downturn of 2001, and the index has not been above 50 since October of last year. The survey covers the firms that buy the materials and the parts, and the reading is one of the first indicators of the month.
 
-Orders were the weakest part. The new orders index was about 48, and the backlog fell for a fourteenth month as the customers bought only what they needed. An order that is not placed is a line that is slowed. The export orders were about 46, and the respondents in the machinery industry said the sales to Europe had fallen. The new export orders were about 46, and the respondents said the sales to Europe had fallen for a third quarter.
+Orders were the weakest part. The new orders index was about 48, and the backlog fell for a fourteenth month as the customers bought only what they needed. An order that is not placed is a line that is slowed. The export orders were about 46, and the respondents in the machinery industry said the sales to Europe had fallen.
 
 Employment was soft. The index was about 45, and the survey respondents said the hiring was on hold and the overtime had been cut. A shift that is not scheduled is a payroll that shrinks. The number of the manufacturing payrolls has fallen by about 30,000 over the year, and the survey suggests more cuts in the winter.
 

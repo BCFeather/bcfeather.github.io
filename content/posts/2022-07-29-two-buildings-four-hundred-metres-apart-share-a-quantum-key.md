@@ -12,7 +12,7 @@ Generation and analysis of event-ready entanglement between two independently tr
 
 A Bell parameter of 2.578 was measured was 2.578, above the classical limit of 2, and the quantum bit error rate was 0.078, low enough for a key. The protocol produced a secret key rate of 0.07 bits per entanglement generation event in the asymptotic limit. A Bell parameter above 2 is the evidence that the correlations are not explained by any local hidden variable, and the size of the violation is what sets the key rate.
 
-A Bell violation closes the detection loophole because the measurement outcomes are used as they are, and it closes the locality loophole because the two stations are far enough apart that no signal could connect the events. The two loopholes are the ones that a device-independent protocol has to close, and the distance is what closes the second. A detection loophole closes when the outcomes are used as they are, and a locality loophole closes when the stations are far enough apart that light cannot connect them.
+A Bell violation closes the detection loophole because the measurement outcomes are used as they are, and it closes the locality loophole because the two stations are far enough apart that no signal could connect the events. The two loopholes are the ones that a device-independent protocol has to close, and the distance is what closes the second.
 
 An entanglement fidelity and a bit error rate are the two parameters that decide whether a protocol can extract a key, and both are reported. A rate of 0.07 bits per event is small, and the smallness is the price of not trusting the hardware and not a defect of the protocol.
 

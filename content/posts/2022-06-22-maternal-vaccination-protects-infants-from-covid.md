@@ -12,7 +12,7 @@ Enrolment covered 537 infants hospitalized with COVID and 512 controls without i
 
 Effectiveness against hospitalization was 52 per cent overall, with an interval from 33 to 65, 80 per cent during the Delta period and 38 per cent during the Omicron period. Among the case infants, 21 per cent received intensive care, and two died, neither of whose mothers had been vaccinated. Two deaths in a cohort of 537 cases is a small number and a meaningful one, and the fact that neither mother had been vaccinated is the kind of detail that a case series contributes.
 
-Timing mattered: effectiveness was 69 per cent when the doses came after twenty weeks of pregnancy and 38 per cent when they came in the first twenty weeks. Placental transfer of antibody rises through the third trimester, which is the mechanism behind the timing effect. Placental transfer of antibody rises through the third trimester, which is why the timing effect is a mechanism and not a statistical curiosity.
+Timing mattered: effectiveness was 69 per cent when the doses came after twenty weeks of pregnancy and 38 per cent when they came in the first twenty weeks. Placental transfer of antibody rises through the third trimester, which is the mechanism behind the timing effect.
 
 A test-negative design controls for the propensity to seek care, because cases and controls are both tested and both come from the same hospitals. The design cannot control for differences between mothers who vaccinate and mothers who do not, and the adjustment is as good as the variables that the hospitals recorded.
 

@@ -14,6 +14,6 @@ Moldova received the recommendation with the conditions on the justice and on th
 
 The leaders of the union will decide in December, and the decision needs the unanimity, and the government of Hungary had said that it would not accept the talks with Ukraine while the war continues, and the diplomats worked on the formula that would keep the door open.
 
-The candidate countries have the long road of the chapters, and the officials said that the talks with the two would begin with the screening of the legislation, and the experience of the countries that joined in the past decade showed that the process takes the years. The experience of the countries that joined in the past decade showed that the process takes the years, and the officials said that the screening alone would take the twelve months.
+The candidate countries have the long road of the chapters, and the officials said that the talks with the two would begin with the screening of the legislation, and the experience of the countries that joined in the past decade showed that the process takes the years.
 
 What the report has done is to put the enlargement at the centre of the agenda of the union for the first time since the Balkan wars, and the analysts said that the promise would shape the reconstruction of Ukraine, and the leaders will have to decide whether the promise survives the veto of a single member.

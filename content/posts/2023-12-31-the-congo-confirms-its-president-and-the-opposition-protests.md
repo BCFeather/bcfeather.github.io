@@ -10,7 +10,7 @@ The commission of the election in the Democratic Republic of the Congo published
 
 The runner-up, Moise Katumbi, had the eighteen per cent, and the other candidates shared the rest, and the turnout was the forty-three per cent of the registered voters, and the officials said that the count had covered the whole country with the exceptions of the east.
 
-The opposition rejected the result on the same day, and the leaders said that the vote had been the farce and that the commission had counted the ballots of the zones where the stations had not opened, and they called the protests for the week. The leaders said that the commission had counted the ballots of the zones where the stations had not opened, and they called the protests for the week, and the lawyers said that the challenge would go to the court.
+The opposition rejected the result on the same day, and the leaders said that the vote had been the farce and that the commission had counted the ballots of the zones where the stations had not opened, and they called the protests for the week.
 
 The observers of the church and of the civil society said that the vote had the problems of the machines and of the lists, and the missions of the region said that the process had not met the standard, and the officials said that the irregularities had not changed the outcome.
 
