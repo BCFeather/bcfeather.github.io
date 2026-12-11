@@ -13,7 +13,7 @@ A paper in *Nature Communications* on 9 May 2024 measures it. The authors built 
 
 Response here is decidedly non-Newtonian, and it divides by stress. At low stress the mixture carries a yield strength and stops, which is where deposition begins. At intermediate stress it shear-thins, so that faster patches resist less than slow ones and the flow organizes into channels with locally higher velocity. At high stress it shear-thickens, so that rapid shearing raises resistance, the mixture decouples, and ash can rise into a co-current plume above the ground-hugging part.
 
-Condensing the three regimes into one map is the paper's second contribution. into a single diagram in dimensionless stress and strain rate. The diagram is the practical product, since it lets a modeller place a current on the map and see which behaviour dominates, and it allows a current to cross from one regime to another as it travels and loses energy.
+Condensing the three regimes into a single diagram in dimensionless stress and strain rate is the paper's second contribution. The diagram is the practical product, since it lets a modeller place a current on the map and see which behaviour dominates, and it allows a current to cross from one regime to another as it travels and loses energy.
 
 Previous work in the field had two options, a Coulomb friction model that treats the current as a sliding block, and a suspension model that treats it as a dilute turbulent flow. Neither covers the concentrated, particle-rich core that does the damage, and the new measurements sit exactly there. What the paper adds is a constitutive law for that core, with the coefficients that a depth-averaged model needs to be fitted against deposits.
 

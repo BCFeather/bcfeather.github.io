@@ -14,7 +14,7 @@ Markets read the meeting as a cut delayed and not a cut cancelled. Futures prici
 
 Committee members who spoke afterwards described the balance differently. One emphasized the risk that inflation stays above target for a third year, and another emphasized the risk that hiring stops before prices do. A committee with both views in it is a committee that will move slowly. A member who speaks after the meeting is a member who is signalling a preference. A committee with two readings of the same data moves at the pace of the slower one.
 
-dollar and the mortgage rate are the channels that reach a household. A mortgage rate that follows the ten-year yield fell within a week, and a refinancing that becomes possible at a lower rate is the transmission that a policy statement does not mention.
+The dollar and the mortgage rate are the channels that reach a household. A mortgage rate that follows the ten-year yield fell within a week, and a refinancing that becomes possible at a lower rate is the transmission that a policy statement does not mention.
 
 The forecast is a document that the committee will revise in June. What the March version records is a committee that has stopped describing inflation as a problem of the past and has started describing it as a problem of the present. A forecast that is revised in June is a forecast that the committee treats as provisional. A document that names tariffs without modelling them is a document that waits for the rule.
 

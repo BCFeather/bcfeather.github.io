@@ -10,7 +10,7 @@ A membrane that separates molecules by size needs pores of a defined diameter, a
 
 Shape-persistent rings are the building blocks, and the authors assemble them at an interface so that they stack face to face and the rings line up. The alignment is confirmed by diffraction and by permeation measurements that show a sharp cut-off. A sharp cut-off is the signature of aligned channels rather than a tangled network. A ring that keeps its shape is what allows the stack to hold a channel open, and the authors choose the chemistry for that property. A stack that holds its alignment over a square centimetre is what a module needs, and the authors report films at that scale.
 
-Permeation tests compare molecules that are similar in mass and different in width, and the film passes the narrow one and rejects the wide one. A separation that follows width  instead of  mass is what a shape-selective pore should produce. The authors run a series of such pairs to establish the trend.
+Permeation tests compare molecules that are similar in mass and different in width, and the film passes the narrow one and rejects the wide one. A separation that follows width instead of mass is what a shape-selective pore should produce. The authors run a series of such pairs to establish the trend.
 
 Thinness is an advantage here, and a thin selective layer is what a membrane needs for a high flux. The authors measure the flux and report a value that is higher than commercial membranes of comparable selectivity. A combination of selectivity and flux is the figure of merit that matters.
 

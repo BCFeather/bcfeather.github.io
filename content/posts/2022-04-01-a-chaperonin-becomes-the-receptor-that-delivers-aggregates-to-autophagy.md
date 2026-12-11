@@ -18,5 +18,5 @@ The disease link is a mouse model of neurodegeneration. Animals without CCT2 in 
 
 At the level of exposed hydrophobic surface, a chaperonin and an aggregate are the same problem, the chaperonin connection suggests a mechanism for selectivity. A chaperonin binds exposed hydrophobic surfaces, and an aggregate is a surface that is entirely hydrophobic, so the same chemistry that recognizes a misfolded protein recognizes an aggregate. The authors propose that the chaperonin acts as a sensor of the aggregate state.
 
-By increasing the receptor  and not  by inhibiting a protease, the therapeutic idea is to increase the receptor  and not  to inhibit a protease. An aggregate that is cleared before it becomes visible is a better outcome than one that is dissolved after it has formed, and the authors show that overexpressing CCT2 reduces the aggregate load in cells. Whether the effect translates is the next experiment.
+By increasing the receptor and not by inhibiting a protease, the therapeutic idea is to increase the receptor and not to inhibit a protease. An aggregate that is cleared before it becomes visible is a better outcome than one that is dissolved after it has formed, and the authors show that overexpressing CCT2 reduces the aggregate load in cells. Whether the effect translates is the next experiment.
 
