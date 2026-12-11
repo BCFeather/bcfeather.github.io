@@ -12,7 +12,7 @@ Consumption was weaker than first reported. Household spending rose 0.1 per cent
 
 Imports rose 3.2 per cent in volume, and the first estimate had been 3.9. The trade deficit was 3 trillion yen, and energy imports cost 40 per cent more than a year earlier. Exports rose 0.4, and the demand from China had fallen as the lockdowns began. The government had spent 10 trillion yen on stimulus in the autumn, and it announced another package in the spring.
 
-Business investment fell 0.7 per cent, and it had fallen for two quarters. Machine tool orders fell 5 per cent, and construction fell 3. Firms said the uncertainty about the supply chain was the reason, and that they would wait before investing. The government had spent 10 trillion yen on stimulus in the autumn, and it announced another package in the spring. The measures included subsidies for fuel and for electricity, and payments to households with children. Economists said the effect would show in the second quarter.
+Business investment fell 0.7 per cent, and it had fallen for two quarters. Machine tool orders fell 5 per cent, and construction fell 3. Firms said the uncertainty about the supply chain was the reason, and that they would wait before investing. The measures included subsidies for fuel and for electricity, and payments to households with children. Economists said the effect would show in the second quarter.
 
 Rates stayed at minus 0.1 per cent, and the yield cap was held. Its governor said the weak yen was helping exports, and that the bank would not tighten. It bought 10 trillion yen of bonds in the quarter, and the yen reached 130 to the dollar.
 

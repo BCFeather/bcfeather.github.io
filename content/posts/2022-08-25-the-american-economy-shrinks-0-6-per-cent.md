@@ -14,6 +14,6 @@ Business investment fell 5.5 per cent, and it had fallen 2.5. Spending on equipm
 
 Economists said the fall was driven by inventories and by trade, and that the demand from households was still positive. The report did not change the view of a recession. The Atlanta Fed said the third quarter would grow 1.5 per cent. Equipment spending fell 2.9 per cent, and structures 12. The builders had stopped work, and the oil sector had cut rigs.
 
-A third estimate confirmed the fall of 0.6 per cent. The economy grew 3.2 per cent in the third quarter, and 2.6 in the fourth. The year's growth was 2.1 per cent, and the country avoided a recession in 2022. Residential investment had fallen 20 per cent from its peak, and the mortgage rate had doubled. The office said the sector would stay weak until rates fell.
+A third estimate confirmed the fall of 0.6 per cent. The economy grew 3.2 per cent in the third quarter, and 2.6 in the fourth. The year's growth was 2.1 per cent, and the country avoided a recession in 2022. The office said the sector would stay weak until rates fell.
 
 Growth was 2 per cent in the first quarter and 2.1 in the second, and the country avoided the recession that most economists had forecast. The Fed raised rates to 4.5 per cent by December, and the economy slowed in 2023. Economists said the fall came from inventories and trade, while household demand was positive. The Atlanta Fed expected growth of 1.5 per cent in the third quarter.

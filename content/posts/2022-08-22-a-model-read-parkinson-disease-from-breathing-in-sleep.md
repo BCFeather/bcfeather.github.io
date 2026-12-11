@@ -12,7 +12,7 @@ A model was trained on nocturnal breathing data from 7,671 individuals across se
 
 Detection reached disease with an area under the curve of 0.90 on a held-out test set and 0.85 on an external one, and estimated severity and progression in agreement with the Movement Disorder Society rating scale, with a correlation of 0.94. An external test set is the test that matters, because a model that performs on data from the same hospitals has learned the hospitals.
 
-An external test set is the test that matters, because a model that performs on data from the same hospitals has learned the hospitals. An area under the curve of 0.85 on data from elsewhere is a weaker but more honest number. An attention layer that points at sleep and at the electroencephalogram makes the model a hypothesis and not a black box, and a hypothesis can be argued with.
+An area under the curve of 0.85 on data from elsewhere is a weaker but more honest number. An attention layer that points at sleep and at the electroencephalogram makes the model a hypothesis and not a black box, and a hypothesis can be argued with.
 
 The attention layer allows the prediction to be interpreted against sleep and against the electroencephalogram, which is the part that makes the model a hypothesis rather than a black box. A model that points at a feature is a model that a physiologist can argue with. A mechanism is plausible because Parkinson pathology reaches the nuclei that pace respiration, and plausible is not proven.
 

@@ -10,7 +10,7 @@ A democracy in which supporters of one party dislike supporters of the other is 
 
 The review covers interventions that aim to reduce animosity and behaviours towards a political outgroup, conducted both as academic projects and as programmes run by practitioners in non-profit organizations. It appeared in *Nature Human Behaviour*, 19 September 2022. A framework is useful when it tells a practitioner where an intervention sits and what it can and cannot change.
 
-A framework of three levels: thoughts, which covers correcting misconceptions and highlighting commonalities; relationships, which covers dialogue skills and positive contact; and institutions, which covers public discourse and political structures. A framework is useful when it tells a practitioner where an intervention sits and what it can and cannot change. An effect that is easy to deliver is one that is easy to measure and easy to overestimate, and the asymmetry is the trap of the thoughts level.
+A framework of three levels: thoughts, which covers correcting misconceptions and highlighting commonalities; relationships, which covers dialogue skills and positive contact; and institutions, which covers public discourse and political structures. An effect that is easy to deliver is one that is easy to measure and easy to overestimate, and the asymmetry is the trap of the thoughts level.
 
 Interventions at the level of thoughts are the easiest to test and the easiest to scale, because a message can be delivered to many people at once. An effect that is easy to deliver is an effect that is easy to measure and easy to overestimate. A condition that requires equal status and shared goals is one a programme can arrange and one a spontaneous encounter will not.
 

@@ -17,5 +17,3 @@ A deep learning model extracted ventricular volume from the continuous recording
 Stroke volume and cardiac output came out as waveforms, and a waveform shows change across a beat. Motion changes the geometry of the view, and a fixed view is easier to automate than a moving one. Neonatal and fetal imaging are other settings where stillness is unavailable, and the same problem appears there. A flexible substrate has to match the modulus of skin, and modulus matching is why the patch does not slide.
 
 Continuous measurement is the clinical prize, since a single echocardiogram misses the deterioration between scans. Home monitoring of heart failure is an application, and hospital readmission is the outcome it would target. Cost will decide adoption, and a disposable patch has a different economics from a machine. Deep learning on images is only as good as the segmentation it was trained on, and segmentation is the hidden task.
-
-Critically ill and post operative patients are the first users, and a population that cannot walk to a scanner is the obvious place to start.

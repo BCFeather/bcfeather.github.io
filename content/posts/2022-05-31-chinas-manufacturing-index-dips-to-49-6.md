@@ -10,7 +10,7 @@ Output was 49.7, and new orders 48.1. The statistics bureau published the survey
 
 Lockdowns had lifted in Shanghai, and the index recovered from the April low. The delivery time index rose to 41, which is still low, and the inventory index was 47. The statisticians said 30 per cent of firms had reported disruption, down from 50 in April. The services index was 47.1, and it had been 41.9 in April. The catering index was 40, and the transport index 44. The survey said the recovery was uneven, and that the small firms were the slowest to reopen.
 
-Caixin's private survey was 48.1, and it was weaker than the official one. The difference is usual, because the official survey covers more large state-owned firms. The export orders index in the private survey was 45, and it had been below 50 for a year. The catering index was 40, and the transport index 44. Small firms were the slowest to reopen, and their index was 45.
+Caixin's private survey was 48.1, and it was weaker than the official one. The difference is usual, because the official survey covers more large state-owned firms. The export orders index in the private survey was 45, and it had been below 50 for a year. Small firms were the slowest to reopen, and their index was 45.
 
 Measures announced in May cut taxes by 140 billion yuan, and banks were told to lend more. The State Council said it would send teams to 12 provinces to check that the measures were applied, and it said growth was the priority. The export orders index was 45, and it had been below 50 for a year.
 

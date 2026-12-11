@@ -17,5 +17,3 @@ Respiratory chain supercomplexes, metabolic enzymes, biogenesis factors and redo
 Interactors of the import machinery appeared in the data, and an interactor list is where quality control begins. A protein without a partner is either new or orphaned, and either state is informative. A map of assemblies is a parts list for structural biology, and a parts list shortens the search for a target. A reference dataset in yeast gives other laboratories a coordinate system, and a shared coordinate system is how a field accumulates.
 
 Quality control removes a protein that fails to assemble, and a removal pathway is visible as a protein that appears with chaperones instead of partners. Respiratory supercomplexes are conserved from yeast to mammals, and conservation is a reason to start in yeast. Five thousand peaks from one organelle is a lot, and the number reflects how dynamic the proteome is. Import quality control is the paper's focus, and a focus is what turns a catalogue into an argument.
-
-Complexome profiling separates assemblies by size in a gel, and size is a coarse but robust coordinate.

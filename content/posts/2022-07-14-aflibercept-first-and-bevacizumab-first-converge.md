@@ -12,7 +12,7 @@ Randomization covered 312 eyes of 270 adults with centre-involving oedema and a 
 
 Over two years the bevacizumab-first group gained 14.0 letters and the aflibercept monotherapy group gained 15.0, an adjusted difference of 0.8 letters with an interval from minus 0.9 to 2.5. Seventy per cent of the bevacizumab-first eyes were switched. A difference of one letter is below the threshold that a patient can perceive, and the interval excludes a difference that would matter clinically.
 
-A difference of one letter is below the threshold that a patient can perceive, and the interval excludes a difference that would matter clinically. A cheaper drug followed by an escalation is therefore a strategy that produces the same vision at a lower cost. A cheaper drug followed by an escalation produces the same vision at a lower cost, and the saving is the result that a payer will act on.
+A cheaper drug followed by an escalation is therefore a strategy that produces the same vision at a lower cost. A cheaper drug followed by an escalation produces the same vision at a lower cost, and the saving is the result that a payer will act on.
 
 Serious adverse events occurred in 52 per cent of patients on aflibercept monotherapy and 36 per cent of those on the bevacizumab-first strategy, and hospitalizations in 48 and 32 per cent. The difference in a trial of 270 patients is not a safety signal, and the direction is the one that a clinician would note. A difference in serious adverse events in a trial of 270 patients is not a safety signal, and the direction is the one that a clinician would note without acting on it.
 

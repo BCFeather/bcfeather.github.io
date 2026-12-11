@@ -12,7 +12,7 @@ Gas prices were the cause, the institute said. The price of gas had risen 10 tim
 
 Manufacturing fell to 84, and it was the lowest since 2020. The car makers said the supply of parts had improved, and that the energy costs were the problem. The construction index fell to 76, and the trade index fell to 84. The services index was 88, and it had risen because of the tourism. The hotels in the south were full, and the sector said the summer had been good. The institute said the services would slow in the autumn.
 
-Growth of 0.1 per cent in the second quarter was expected to turn into a contraction in the third. The government said it would spend 65 billion euros on relief, and that it would cap the price of gas in October. The services index was 88, lifted by tourism in the south. The institute said the services would slow in the autumn.
+Growth of 0.1 per cent in the second quarter was expected to turn into a contraction in the third. The government said it would spend 65 billion euros on relief, and that it would cap the price of gas in October. The services index was 88, lifted by tourism in the south.
 
 Storage was 80 per cent full, and the government expected 95 by November. The price of gas fell 30 per cent in September, and the institute said the worst had passed. The index rose to 84 in September, and it rose to 92 in December. The government planned 65 billion euros of relief, and a gas price cap in October. Gas storage was 80 per cent full, and the price of gas fell 30 per cent in September.
 

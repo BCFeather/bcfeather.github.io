@@ -17,5 +17,3 @@ Rate law derivation demands a steady state assumption and a set of approximation
 Visual kinetic methods made the analysis friendlier, and friendliness is not the same as correctness. Greener processes need less solvent and lower temperature, and both come from understanding the energy profile. A prediction is a starting point for an experiment, and the experiment remains the arbiter. Reporting a mechanism class alongside a trace is a small change to a supplementary table, and small changes travel fast.
 
 A trained model can handle networks with many steps, and scale is exactly what the analytic approach lacks. Training data came from simulated networks with known mechanisms, and simulation is how a supervised label is produced honestly. Statistical confidence on a classification is the piece a reaction optimization would need, and the paper supplies it. Mechanistic ambiguity slows optimization, and anything that shortens the argument helps.
-
-Classification is a hypothesis about a mechanism, and a hypothesis is what an experimentalist tests next.

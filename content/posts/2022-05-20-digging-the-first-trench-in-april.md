@@ -8,7 +8,7 @@ description: "A note on turning a patch of grass into a bed."
 
 Six barrowloads went to the corner, and the trench took three days. The work was slow. My back ached in a way that felt honest. I found a bottle cap, a marble, and half a brick. Each one went into a jam jar on the shelf, and the jar began to fill. The soil was dark, and the worms came up with every spade. A dry week had been forecast, and four days came. The neighbour said the plot had been grass for 20 years.
 
-Rain came on the fourth day, and the ground closed up again. The weather turned. I stood under the apple tree and watched the water run off the bed. It found the lowest corner and made a small pool. I cut a channel with the hoe, and the pool drained by evening. Six barrowloads went to the corner, and the trench took three days. A bottle cap, a marble and half a brick went into a jam jar. My back ached in a way that felt honest.
+Rain came on the fourth day, and the ground closed up again. The weather turned. I stood under the apple tree and watched the water run off the bed. It found the lowest corner and made a small pool. I cut a channel with the hoe, and the pool drained by evening. A bottle cap, a marble and half a brick went into a jam jar.
 
 Broad beans, onions, and a row of radish that the children chose. The seeds went in late. We marked the rows with sticks and wrote the names in pencil. The pencil smudged in the rain, and the names became guesses. Rain on the fourth day closed the ground again. A channel cut with the hoe drained the pool by evening. The apple tree in the corner held its blossom for a week.
 

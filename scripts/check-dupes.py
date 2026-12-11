@@ -48,15 +48,30 @@ def duplicates(paragraph):
 
 
 def check(path):
-    text = open(path, encoding="utf-8").read()
+    try:
+        text = open(path, encoding="utf-8").read()
+    except FileNotFoundError:
+        return []
     pieces = text.split("---", 2)
     body = pieces[2] if len(pieces) == 3 else text
+    paragraphs = [p for p in body.strip().split("\n\n") if p.strip()]
     hits = []
-    for index, paragraph in enumerate(
-        [p for p in body.strip().split("\n\n") if p.strip()], start=1
-    ):
+    for index, paragraph in enumerate(paragraphs, start=1):
         for a, b in duplicates(paragraph):
             hits.append((index, a, b))
+    # A sentence repeated in a later paragraph is the same defect with a wider
+    # reach, so exact repeats are reported too; near matches are left to the
+    # paragraph rule because prose legitimately circles back on a subject.
+    seen = {}
+    for index, paragraph in enumerate(paragraphs, start=1):
+        for sentence in sentences(paragraph):
+            if len(sentence.split()) < 8:
+                continue
+            key = normalise(sentence)
+            if key in seen and seen[key][0] != index:
+                hits.append((index, sentence, seen[key][1]))
+            else:
+                seen.setdefault(key, (index, sentence))
     return hits
 
 
@@ -71,6 +86,7 @@ def main(argv):
         else:
             files.append(target)
     flagged = 0
+    files = [f for f in files if os.path.exists(f)]
     for path in files:
         for paragraph, a, b in check(path):
             flagged += 1
