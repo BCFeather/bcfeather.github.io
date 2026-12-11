@@ -10,9 +10,9 @@ Wholesale olive oil prices fell by roughly a third during 2024 from the record t
 
 Drought was the cause of the spike. Two consecutive years of heat and low rainfall cut the Mediterranean crop, and the trees that survived produced less oil rather than less fruit, which is a yield problem that irrigation cannot fix within a season. A tree that is stressed in one year is a tree that produces less in the next.
 
-Demand response was quick. Households switched to sunflower oil and to cheaper blends, and restaurants reduced the quantity they put on the table, which is the price mechanism working in a market where the substitute is close. A price that triples is a price that changes behaviour.
+Demand response was quick. Households switched to sunflower oil and to cheaper blends, and restaurants reduced the quantity they put on the table, which is the price mechanism working in a market where the substitute is close. A price that triples is a price that changes behaviour, and the behaviour changed faster than the trees could recover.
 
-Recovery is uneven. Spain produced a much larger crop than the year before, and Greece and Italy recovered less, so the price fell from a peak rather than back to the level of 2021. A harvest that recovers is not a market that normalizes.
+Recovery is uneven. Spain produced a much larger crop than the year before, and Greece and Italy recovered less, so the price fell from a peak rather than back to the level of 2021. A harvest that recovers is not a market that normalizes, because the groves that were abandoned during the drought take years to return to production and the buyers who switched to sunflower oil do not all switch back at the first discount, so the price settles above where it started rather than at it.
 
 Fraudulent trade is the side effect. When the price is high, the incentive to blend cheaper oil into the labelled product grows, and the regulators in several countries reported seizures of mislabelled bottles. A high price is an invitation to adulterate.
 
