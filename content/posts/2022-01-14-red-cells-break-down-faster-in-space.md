@@ -12,7 +12,7 @@ Blood and breath were sampled before, during and after six-month missions. Haemo
 
 The signal persisted. One year after landing, the astronauts still showed increased haemolysis, reticulocytosis and haemoglobin, which is not the pattern of a transient adaptation to fluid shifts. If the cause were the loss of gravitational loading on the circulation, the values should have normalized within weeks of return, and they did not. Carbon monoxide is the specific marker of haem catabolism, which makes it a cleaner signal than a fall in red cell count, since the count reflects production as well.
 
-Haemolysis, the authors conclude, is a primary effect is a primary effect of microgravity and that the anaemia of space flight is a haemolytic condition. That reframing matters for how crews are monitored, because a haemolytic process consumes iron and can drive stone formation and oxidative stress in ways that a simple reduction in red cell mass does not.
+Haemolysis, the authors conclude, is a primary effect of microgravity, and the anaemia of space flight is a haemolytic condition. That reframing matters for how crews are monitored, because a haemolytic process consumes iron and can drive stone formation and oxidative stress in ways that a simple reduction in red cell mass does not.
 
 Practically the population has widened. Short flights and space tourism expose people who have not been through the medical selection that astronauts undergo, and a condition that affects everyone in orbit regardless of fitness is a screening question. The measurement itself, carbon monoxide in exhaled breath, is portable enough to be used on a commercial flight.
 
