@@ -3,10 +3,10 @@ slug: "argentina-goes-to-a-runoff-between-two-opposite-men"
 title: "Argentina goes to a runoff between two opposite men"
 date: "2023-10-22T23:15:00+08:00"
 categories: [news]
-description: "Argentina's first-round election on 22 October 2023 ended with the economy minister Sergio Massa on 36.7 per cent and the libertarian Javier Milei on 29.99 per cent, sending them to a runoff on 19 November."
+description: "Argentina's first-round election on 22 October 2023 ended with the economy minister Sergio Massa on 36.7 per cent and the libertarian Javier Milei on 29.99 per cent, sending them to a runoff set for 19 November."
 ---
 
-Argentina voted on 22 October and produced a result that almost nobody predicted. The economy minister, Sergio Massa, took 36.7 per cent of the vote, a share larger than most polls had given him, and Javier Milei, the libertarian outsider who had won the primaries in August, took 29.99 per cent. Patricia Bullrich of the centre-right coalition finished third with about 23.8 per cent and was eliminated, which sent the two remaining candidates to a runoff on 19 November.
+Argentina voted on 22 October and produced a result that almost nobody predicted. The economy minister, Sergio Massa, took 36.7 per cent of the vote, a share larger than most polls had given him, and Javier Milei, the libertarian outsider who had won the primaries in August, took 29.99 per cent. Patricia Bullrich of the centre-right coalition finished third with about 23.8 per cent and was eliminated, which sent the two remaining candidates to a runoff set for 19 November.
 
 The campaign took place inside an economic emergency. Inflation was running at more than 140 per cent a year, the central bank's reserves were negative on a net basis, and the currency had been held at an official rate through capital controls that pushed transactions into a parallel market. Massa ran as the candidate of the governing Peronist coalition and also as the man who currently sets the price of the peso, which his opponents described as an unfair advantage and his supporters described as evidence that he understands the machinery.
 

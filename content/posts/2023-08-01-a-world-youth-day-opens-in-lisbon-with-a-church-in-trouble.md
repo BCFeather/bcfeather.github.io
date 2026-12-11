@@ -6,7 +6,7 @@ categories: [news]
 description: "The Catholic gathering opened on 1 August with about a million registered pilgrims, and the pope arrived to a country where the abuse crisis and the decline of the parishes are the subjects the organizers had to manage."
 ---
 
-The World Youth Day opened in Lisbon on 1 August, and the organizers had registered about a million pilgrims from more than a hundred countries. The event runs for six days, and the pope arrives on 2 August, and the programme is the one that the church has used since 1985, with the catechesis in the mornings and the vigil on the Saturday night and the mass on the Sunday.
+The World Youth Day opened in Lisbon on 1 August, and the organizers had registered about a million pilgrims from more than a hundred countries. The event runs for six days, and the pope is due to arrive on 2 August, and the programme is the one that the church has used since 1985, with the catechesis in the mornings and the vigil on the Saturday night and the mass on the Sunday.
 
 Lisbon prepared for a crowd that is larger than its population. The schools and the halls were opened as dormitories, the transport was extended, and the fire service issued the warnings about the heat, and the temperature in the first week of August was above thirty-five degrees. The parishes of the dioceses that received the pilgrims had spent two years recruiting the host families.
 

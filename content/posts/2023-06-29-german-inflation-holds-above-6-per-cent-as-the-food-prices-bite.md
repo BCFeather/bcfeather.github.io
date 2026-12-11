@@ -16,4 +16,4 @@ Services held. The prices of the services rose by about 5.4 per cent, and the on
 
 Regional figures were mixed. The inflation in North Rhine-Westphalia was about 6.3, and the one in Bavaria about 6.5, and the one in Berlin about 6.6. The differences are smaller than a year ago, which the economists read as the sign of the broad pressure. The inflation in the eastern states was about 6.9 per cent, which is higher than the west for the first time in a year.
 
-This release sets up the eurozone figure. A national rate of 6.4 per cent with the food at 13.7 is the arithmetic that keeps the bank on course for July, and the July meeting is the one that will decide the autumn. The eurozone figure is published on 30 June, and the forecast is about 5.6 per cent.
+This release sets up the eurozone figure. A national rate of 6.4 per cent with the food at 13.7 is the arithmetic that keeps the bank on course for July, and the July meeting is the one that will decide the autumn. The eurozone figure is due on 30 June, and the forecast is about 5.6 per cent.

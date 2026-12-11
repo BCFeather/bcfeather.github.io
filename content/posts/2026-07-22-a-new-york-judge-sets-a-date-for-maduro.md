@@ -6,7 +6,7 @@ categories: [news]
 description: "The federal court in Manhattan set 1 June 2027 for the trial of the Venezuelan president on 22 July, a date that the prosecution and the defence proposed jointly and that keeps him in custody for another year."
 ---
 
-A federal judge in Manhattan set 1 June 2027 as the date for the trial of the Venezuelan president on 22 July, a date that the prosecution and the defence proposed jointly in a filing the day before. He appeared in the courtroom in the morning, the hearing lasted less than an hour, and the protests outside the building were the largest since the arraignment in January. The courtroom was closed to the public and the press was admitted by pool.
+A federal judge in Manhattan scheduled the trial of the Venezuelan president for 1 June 2027 in a ruling on 22 July, a date that the prosecution and the defence proposed jointly in a filing the day before. He appeared in the courtroom in the morning, the hearing lasted less than an hour, and the protests outside the building were the largest since the arraignment in January. The courtroom was closed to the public and the press was admitted by pool.
 
 The case is the one that began with the operation in Caracas. The American forces took him from the capital in the first week of January, he was flown to New York and arraigned on the charges that the grand jury had returned in 2020, and the government of his successor has been running the country since. A trial that begins eighteen months after the arrest is a trial whose evidence has to be assembled from a state that is no longer his. The indictment was unsealed again in January.
 

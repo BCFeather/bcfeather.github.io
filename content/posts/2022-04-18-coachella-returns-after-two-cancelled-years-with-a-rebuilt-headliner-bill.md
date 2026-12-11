@@ -6,7 +6,7 @@ categories: [essay]
 description: "The Coachella Valley Music and Arts Festival reopened in Indio after two pandemic cancellations, with Harry Styles, Billie Eilish and a last-minute Swedish House Mafia and Weeknd pairing leading the bill."
 ---
 
-Coachella opened its first weekend on 15 April 2022 at the Empire Polo Club in Indio, California, ending a gap of nearly three years since the 2019 edition. The festival had been cancelled in 2020 and 2021 as the pandemic restricted large gatherings, and the 2022 event ran across two weekends, 15 to 17 April and 22 to 24 April. Harry Styles headlined Friday, Billie Eilish Saturday, and Swedish House Mafia with the Weeknd closed Sunday.
+Coachella opened its first weekend on 15 April 2022 at the Empire Polo Club in Indio, California, ending a gap of nearly three years since the 2019 edition. The festival had been cancelled in 2020 and 2021 as the pandemic restricted large gatherings, and the 2022 event was scheduled across two weekends, 15 to 17 April and 22 to 24 April. Harry Styles headlined Friday, Billie Eilish Saturday, and Swedish House Mafia with the Weeknd closed Sunday.
 
 The headliner bill changed weeks before the gates opened. The initial January announcement listed Ye, the artist formerly known as Kanye West, alongside Styles and Eilish. On 4 April, Ye withdrew, and organisers replaced the Sunday slot with a shared set from Swedish House Mafia and the Weeknd, two acts with separate Coachella histories. The swap assembled a headline night on short notice and kept the three-night structure intact.
 

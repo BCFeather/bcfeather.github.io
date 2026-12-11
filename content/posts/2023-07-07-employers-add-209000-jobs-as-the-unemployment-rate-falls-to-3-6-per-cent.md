@@ -16,4 +16,4 @@ A second survey was strong. The employment rose by about 270,000, and the number
 
 Markets read it as a mixed report. The two-year yield fell by about 10 basis points and the ten-year by about 5, and the traders kept the odds of a July increase at about 90 per cent. The dollar fell against the basket. The committee meets on 25 and 26 July, and the market expects another quarter-point increase to 5.25 to 5.5 per cent.
 
-This report is the one the committee wanted to see before July. A job market that adds 209,000 jobs with the wages at 4.4 is a market that is cooling without breaking, and the cooling is the part that the arithmetic needs. The inflation report of 12 July is the other half of the case, and the core at 4.8 is the number the committee wants to see fall.
+This report is the one the committee wanted to see before July. A job market that adds 209,000 jobs with the wages at 4.4 is a market that is cooling without breaking, and the cooling is the part that the arithmetic needs. The inflation report due on 12 July is the other half of the case, and the core at 4.8 is the number the committee wants to see fall.

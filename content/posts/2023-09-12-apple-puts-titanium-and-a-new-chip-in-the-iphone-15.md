@@ -6,7 +6,7 @@ categories: [technology]
 description: "The company replaced the stainless steel frame with titanium, put the chip from its laptop into the phone, and kept the prices in America where they were."
 ---
 
-Apple introduced the iPhone 15 at its headquarters on 12 September, with a titanium frame, a new chip and a brighter screen. The phones go on sale on 22 September in most markets. The company also introduced the Watch Series 9 with a new chip and a gesture that lets the wearer answer a call by tapping two fingers. The company said the phones will be available in more than a hundred countries by the end of the month, and the pre-orders open on 15 September.
+Apple introduced the iPhone 15 at its headquarters on 12 September, with a titanium frame, a new chip and a brighter screen. The phones are due on sale on 22 September in most markets. The company also introduced the Watch Series 9 with a new chip and a gesture that lets the wearer answer a call by tapping two fingers. The company said the phones will be available in more than a hundred countries by the end of the month, and the pre-orders open on 15 September.
 
 Titanium is the visual change. The metal is lighter than the stainless steel it replaces, and the company said the frame is stronger for the same weight. A material that saves grams is a design that the rivals will copy within a year. The titanium is about a third lighter than the steel, and the company said the phones will be the lightest of the large models.
 

@@ -6,7 +6,7 @@ categories: [society]
 description: "China's education ministry puts this year's gaokao registration at 12.9 million, with exams on 7 and 8 June, upgraded security gates to catch smart glasses, and braille papers for blind candidates for the thirteenth year running."
 ---
 
-Registration for this year's national college entrance examination closed at 12.9 million candidates, the education ministry said on 3 June, with papers to be sat on 7 and 8 June. The figure makes the gaokao the largest scheduled event in the Chinese calendar, larger than any single country's armed forces and larger than the population of Belgium. Add parents, teachers and police on duty, and the two days engage a good part of the country.
+Registration for this year's national college entrance examination closed at 12.9 million candidates, the education ministry said on 3 June, with papers scheduled for 7 and 8 June. The figure makes the gaokao the largest scheduled event in the Chinese calendar, larger than any single country's armed forces and larger than the population of Belgium. Add parents, teachers and police on duty, and the two days engage a good part of the country.
 
 Numbers of that size turn an examination into a logistics problem. Provincial authorities must print, transport and guard papers for tens of thousands of halls, and the ministry's briefing reads like a security plan: reinforced screening gates at every entrance, training for invigilators in spotting smart glasses, and live video monitoring across exam rooms.
 

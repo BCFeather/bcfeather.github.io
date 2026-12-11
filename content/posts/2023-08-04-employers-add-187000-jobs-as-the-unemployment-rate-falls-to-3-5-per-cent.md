@@ -16,4 +16,4 @@ A second survey was stronger. The employment rose by about 270,000, and the numb
 
 Markets took it as a sign of the cooling without the break. The two-year yield fell by about 12 basis points, and the traders cut the odds of a September increase to about 20 per cent. The dollar fell against the basket. The committee meets on 19 and 20 September, and the market expects the rate to be left at 5.25 to 5.5 per cent.
 
-This report is the one that closes the summer. A job market that adds 187,000 jobs with the wages at 4.4 is a market that is landing rather than crashing, and the landing is the part the committee has been trying to arrange. The inflation report of 10 August is the other half of the case, and the core at 4.7 is the number the committee wants to see fall.
+This report is the one that closes the summer. A job market that adds 187,000 jobs with the wages at 4.4 is a market that is landing rather than crashing, and the landing is the part the committee has been trying to arrange. The inflation report due on 10 August is the other half of the case, and the core at 4.7 is the number the committee wants to see fall.

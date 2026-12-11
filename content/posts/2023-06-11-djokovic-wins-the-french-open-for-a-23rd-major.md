@@ -14,6 +14,6 @@ His body held. Djokovic had spent about 12 hours on the court through the fortni
 
 His records make a long list. The 23rd major puts him level with Serena Williams in the Open era, and the third title at each of the four is the mark no man had reached. He has now won at least one major in each of the last 12 years, and the streak is the longest of the Open era. The prize money was about 2.3 million euros, and the total for the fortnight was about 49 million.
 
-Ranking follows the title. He returns to number one on 12 June, and the gap over Alcaraz is about 400 points. The Spaniard had beaten him in the semi-final of the previous year, and the rivalry is the one that the tour will be built around. He has spent a record 387 weeks at number one, and the record is the one he says means the most to him.
+Ranking follows the title. He is to return to number one on 12 June, and the gap over Alcaraz is about 400 points. The Spaniard had beaten him in the semi-final of the previous year, and the rivalry is the one that the tour will be built around. He has spent a record 387 weeks at number one, and the record is the one he says means the most to him.
 
 Little drama came with the final. A champion who wins 7-6, 6-3, 7-5 on the clay is a champion who has solved the surface, and the surface has been the last one to give him trouble. He said he would play at Wimbledon in July, and the grass has been the surface he has won seven times.

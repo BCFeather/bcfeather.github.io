@@ -1,7 +1,7 @@
 ---
 slug: "finlands-government-decides-to-apply-for-nato-membership"
 title: "Finland's government decides to apply for NATO membership and sends the question to parliament"
-date: "2022-05-15T16:20:00+08:00"
+date: "2022-05-17T21:15:00+08:00"
 categories: [news]
 description: "The foreign and security policy committee backed the application a day after the president told Putin directly, and Sweden's party leaders met the same weekend to decide."
 ---

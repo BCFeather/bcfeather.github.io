@@ -6,7 +6,7 @@ categories: [culture]
 description: "The Dragon Boat Festival falls on 31 May this year, and the races that mark it have become a test of whether a city's river can still be raced on."
 ---
 
-The Dragon Boat Festival falls on the fifth day of the fifth lunar month, which is 31 May this year, and the races that go with it are held on rivers and lakes across the country. A dragon boat is long, narrow and paddled by twenty or more people to a drum, and it needs water with a consistent depth, which is not a given. It needs water with a consistent depth, which is not a given on rivers that were dredged for shipping and then left to silt.
+The Dragon Boat Festival falls on the fifth day of the fifth lunar month, which this year is on 31 May, and the races that go with it are held on rivers and lakes across the country. A dragon boat is long, narrow and paddled by twenty or more people to a drum, and it needs water with a consistent depth, which is not a given. It needs water with a consistent depth, which is not a given on rivers that were dredged for shipping and then left to silt.
 
 Cities have spent the past twenty years restoring the rivers they industrialized. The dredging, the removal of the concrete banks, the treatment of the sewage that used to enter them, and the construction of weirs to keep a minimum flow are all part of the same programme, and the boat race is the visible test of whether it worked. The boat race is the visible test of whether the programme worked, and it is a test that the public can read.
 

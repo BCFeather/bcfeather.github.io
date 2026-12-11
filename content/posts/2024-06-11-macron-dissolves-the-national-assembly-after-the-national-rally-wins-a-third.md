@@ -6,7 +6,7 @@ categories: [news]
 description: "The president called a snap election within an hour of a European result that put his own list at half the far right's vote, and the country votes in three weeks."
 ---
 
-Eight in the evening on 9 June brought the result: the National Rally list on about 31.4 per cent, the president's Renaissance list on 14.6, the Socialists on 13.8 and the left alliance on 9.9. Within the hour Emmanuel Macron had dissolved the National Assembly and called legislative elections for 30 June and 7 July. It was the first dissolution by a French president since 1997, and it was announced before the last polling stations in the overseas territories had closed.
+Eight in the evening on 9 June brought the result: the National Rally list on about 31.4 per cent, the president's Renaissance list on 14.6, the Socialists on 13.8 and the left alliance on 9.9. Within the hour Emmanuel Macron had dissolved the National Assembly and called legislative elections scheduled for 30 June and 7 July. It was the first dissolution by a French president since 1997, and it was announced before the last polling stations in the overseas territories had closed.
 
 From the Élysée came the reasoning that a parliament which had no majority for anything should be replaced by one that does. The outgoing assembly was elected in 2022 with a relative majority for the president's coalition, and it has since passed a pension reform without a vote, survived a dozen censure motions and governed by decree on the budget. Dissolution converts that deadlock into a decision the voters make, and it converts the president's own position into the object of the same vote.
 

@@ -16,4 +16,4 @@ Services held at about 7.4 per cent. The restaurants rose by about 8, and the on
 
 Its core is the problem. A core at 6.9 per cent is about three times the target, and the bank has said it would need to see it fall before it stops. The market had priced a peak of about 6 per cent on the policy rate, and the report did not change it. The committee meets on 21 September, and the decision will be the one after the pause of August.
 
-This release is the one before the September meeting. A headline at 6.8 with the core at 6.9 is the split that has defined the year, and the split is the part that keeps the bank's options open. The wage report of 12 September is the other half of the case, and the private sector pay is the number the committee watches.
+This release is the one before the September meeting. A headline at 6.8 with the core at 6.9 is the split that has defined the year, and the split is the part that keeps the bank's options open. The wage report due on 12 September is the other half of the case, and the private sector pay is the number the committee watches.

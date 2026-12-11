@@ -6,7 +6,7 @@ categories: [sport]
 description: "The tournament began on 25 August in the Philippines, Japan and Indonesia, with the field expanded to thirty-two and the Olympic places attached to the results of the Asian and the American teams."
 ---
 
-The basketball World Cup opened on 25 August, and the tournament is the first with thirty-two teams and the first that three countries have hosted. The games are in Manila, in Okinawa and in Jakarta, and the final is in Manila on 10 September, and the format is the one that the federation adopted after the tournament of 2019.
+The basketball World Cup opened on 25 August, and the tournament is the first with thirty-two teams and the first that three countries have hosted. The games are in Manila, in Okinawa and in Jakarta, and the final is set for Manila on 10 September, and the format is the one that the federation adopted after the tournament of 2019.
 
 Expansion changed the field. The teams that had not qualified for decades, among them South Sudan and Cape Verde, arrived through the qualifying windows that the federation played across two years, and the smaller associations used the windows to build the squads that the domestic leagues had not produced. The debutants have said that the qualification is the prize that the windows were designed for.
 

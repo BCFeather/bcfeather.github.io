@@ -10,7 +10,7 @@ Spain took over the rotating presidency of the European Union on 1 July, and it 
 
 The timing is unusual and the institutions know it. A member state that holds the presidency is expected to be a neutral broker, and a government in the middle of a campaign is not neutral about anything. The officials in Brussels have said that the programme will continue whoever wins, because the presidency is a secretariat as much as a political office, and the files move on a timetable that the election cannot change.
 
-Election day is 23 July, and the polls put the government behind. The prime minister called the vote after the local elections of May, and he has campaigned on the economy and on the record of the recovery. The opposition has campaigned on the cost of housing and on the alliances that a government of the right would need, and the result may leave the presidency in the hands of a caretaker for the second half of its term.
+Election day is set for 23 July, and the polls put the government behind. The prime minister called the vote after the local elections of May, and he has campaigned on the economy and on the record of the recovery. The opposition has campaigned on the cost of housing and on the alliances that a government of the right would need, and the result may leave the presidency in the hands of a caretaker for the second half of its term.
 
 The agenda has its own urgency. The reform of the electricity market is a file that the Spanish government has pushed since 2022, and it is meant to break the link between the price of gas and the price of power. The negotiations with the Balkans are a promise that the union made in 2003 and has not kept, and the war in Ukraine has made the promise a question of security.
 

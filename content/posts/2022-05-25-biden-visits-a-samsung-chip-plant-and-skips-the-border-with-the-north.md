@@ -1,7 +1,7 @@
 ---
 slug: "biden-visits-a-samsung-chip-plant-and-skips-the-border-with-the-north"
 title: "Biden visits a Samsung chip plant in South Korea and skips the border with the North"
-date: "2022-05-20T20:10:00+08:00"
+date: "2022-05-25T22:40:00+08:00"
 categories: [news]
 description: "The first stop of his first Asian trip was a semiconductor fab in Pyeongtaek, and the decision not to go to the demilitarised zone avoided a gesture that previous presidents had made."
 ---
