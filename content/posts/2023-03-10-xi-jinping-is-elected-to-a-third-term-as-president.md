@@ -6,7 +6,7 @@ categories: [news]
 description: "The national people's congress confirmed him on 10 March for a term that the constitution had allowed only after the 2018 amendment, and the premier who followed him was a man he had worked with in Shanghai."
 ---
 
-On 10 March the national people's congress elected Xi Jinping to a third term as president, The vote followed the amendment of 2018, which removed the limit of two consecutive terms from the constitution, and it made him the first president since the founding of the republic to hold the office for a third term. The deputies had met through the week to approve the work report and the budget, and the vote for the presidency came at the end of the session.
+On 10 March the national people's congress elected Xi Jinping to a third term as president. The vote followed the amendment of 2018, which removed the limit of two consecutive terms from the constitution, and it made him the first president since the founding of the republic to hold the office for a third term. The deputies had met through the week to approve the work report and the budget, and the vote for the presidency came at the end of the session.
 
 Congress is the formal stage on which the leadership is announced. About 2,950 deputies met in the Great Hall of the People, and the results of the votes were read out with the counts that the assembly has always published. The premier, Li Qiang, was confirmed the following day, and the new cabinet was named in the weeks that followed. The votes were counted by hand, and the assembly published the totals in the bulletin that the delegates read on the floor.
 

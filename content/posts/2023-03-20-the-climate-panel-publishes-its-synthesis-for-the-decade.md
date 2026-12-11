@@ -6,7 +6,7 @@ categories: [science]
 description: "The report approved in Interlaken on 20 March gathered six years of assessment into a single document, and it said the window for a warming of 1.5 degrees is closing faster than the earlier reports had found."
 ---
 
-In Interlaken on 20 March the Intergovernmental Panel on Climate Change approved its synthesis report, The approval took an extended session, and the text was negotiated line by line by officials from nearly two hundred countries. The session ran two days longer than planned, and the delegations argued over the language on finance and on fossil fuels.
+In Interlaken on 20 March the Intergovernmental Panel on Climate Change approved its synthesis report. The approval took an extended session, and the text was negotiated line by line by officials from nearly two hundred countries. The session ran two days longer than planned, and the delegations argued over the language on finance and on fossil fuels.
 
 Findings are stated with a confidence that the panel reserves for the well measured. Human activity has warmed the planet by about 1.1 degrees above the pre-industrial level, and the emissions have continued to rise. The report says the world has already locked in a warming of about 1.5 degrees on the current trajectory, and that the remaining budget for that target is small and shrinking. The report says the last decade was the warmest on record, and that the sea level rose faster in the past century than in any century before it.
 

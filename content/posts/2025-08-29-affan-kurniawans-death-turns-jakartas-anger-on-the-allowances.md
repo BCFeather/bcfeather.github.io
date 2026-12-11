@@ -6,7 +6,7 @@ categories: [news]
 description: "Affan Kurniawan died under an armoured car outside parliament on 28 August, and the protests that followed in a dozen cities have turned on a housing payment to legislators that is roughly ten times the minimum wage."
 ---
 
-A police armoured vehicle ran over and killed a twenty-one-year-old motorcycle taxi driver outside the parliament building in Jakarta on 28 August, and by the weekend the death of Affan Kurniawan had brought tens of thousands of people into the streets of a dozen cities. The vehicle was escorting legislators past a crowd that had gathered to protest their pay and privileges, The driver was working a shift for one of the ride-hailing platforms.
+A police armoured vehicle ran over and killed a twenty-one-year-old motorcycle taxi driver outside the parliament building in Jakarta on 28 August, and by the weekend the death of Affan Kurniawan had brought tens of thousands of people into the streets of a dozen cities. The vehicle was escorting legislators past a crowd that had gathered to protest their pay and privileges. The driver was working a shift for one of the ride-hailing platforms.
 
 Anger had been building for months over the allowances that members of the House of Representatives voted themselves, which include a housing payment of 50 million rupiah a month, roughly ten times the minimum wage in the capital. The payments were approved quietly in the previous session, became a subject of viral clips in August, and gave the demonstrations a demand that was easier to explain than any of the government's programme.
 

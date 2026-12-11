@@ -12,7 +12,7 @@ Enrichment of a particular sphingolipid marks the membrane at the base of the ci
 
 That lipid sits in the membrane that invaginates around the axoneme, and the authors show that a protein which binds the lipid is required for the sheath to follow the bundle. Removing the protein produces the same phenotype as removing the lipid, which links the two. Two perturbations with one phenotype is the classic way to place components in a pathway.
 
-A signalling organelle is what the cilium is,, and a cell that cannot build one cannot respond to the pathways that use it. The authors show that a signalling response is lost in the cells that lack the lipid, which connects the structural defect to a function. A structural paper that shows a functional consequence is more convincing than one that stops at the shape.
+A signalling organelle is what the cilium is, and a cell that cannot build one cannot respond to the pathways that use it. The authors show that a signalling response is lost in the cells that lack the lipid, which connects the structural defect to a function. A structural paper that shows a functional consequence is more convincing than one that stops at the shape.
 
 Sphingolipids are also components of membrane domains that sort proteins, and the authors ask whether the lipid composition of the cilium is what keeps its proteins in place. They find that a subset of ciliary proteins mislocalizes when the lipid is missing, which supports the idea. The subset is not the whole, and they report which proteins are affected. A subset that mislocalizes is a subset that the lipid holds in place, and the authors list the proteins so that another laboratory can test the list.
 

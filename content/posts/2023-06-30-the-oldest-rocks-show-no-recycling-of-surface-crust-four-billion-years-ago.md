@@ -10,7 +10,7 @@ Subduction is the mechanism that returns water and surface rock to the mantle, a
 
 The samples come from the Acasta Gneiss Complex in northwest Canada, which preserves rocks dated to 4.0 billion years ago. The team measured silicon and oxygen isotopes in zircon, in quartz and in whole rock, and used several analytical techniques so that the result would not depend on one method.
 
-Zircon is the most reliable recorder of primary silicon. The mineral survives melting and metamorphism, it retains its isotopic composition, and it can be dated with uranium-lead methods. Zircons also record the melt they grew in, and their oxygen isotopes separate a mantle source from one that has seen weathering.. The authors screened the zircons for disturbance and kept only those whose isotope ratios looked primary.
+Zircon is the most reliable recorder of primary silicon. The mineral survives melting and metamorphism, it retains its isotopic composition, and it can be dated with uranium-lead methods. Zircons also record the melt they grew in, and their oxygen isotopes separate a mantle source from one that has seen weathering. The authors screened the zircons for disturbance and kept only those whose isotope ratios looked primary.
 
 Those zircons carry a light silicon signature, consistent with a source that had not seen surface material. Compiling the reliable Acasta data with filtered Archaean data from around the world shows that a heavy silicon signature becomes widespread from 3.8 billion years ago, which the authors read as the earliest record of surface silicon recycling.
 

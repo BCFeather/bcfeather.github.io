@@ -12,7 +12,7 @@ Proteins that resolve R-loops, from RNase H to the helicases that unwind the hyb
 
 A response described in *Proceedings of the National Academy of Sciences* on 29 December is necroptosis. Cells with excessive R-loops activated the kinases that execute this pathway, and blocking them rescued the cells without restoring the loop level. A necroptotic death is inflammatory and an apoptotic death is quiet, and the distinction shapes the immune response.
 
-Mitochondrial traffic is is the step that the study establishes. Damage in the nucleus produced a signal that depolarized the mitochondrion, and the depolarization released the effectors that the necroptotic kinases require. A signal from the nucleus to the mitochondrion is the step that the paper localizes, and the molecule is still unknown.
+Mitochondrial traffic is the step that the study establishes. Damage in the nucleus produced a signal that depolarized the mitochondrion, and the depolarization released the effectors that the necroptotic kinases require. A signal from the nucleus to the mitochondrion is the step that the paper localizes, and the molecule is still unknown.
 
 Its pathway matters clinically. Necroptosis releases damage-associated molecules that recruit immune cells, and a tumour that accumulates R-loops would therefore be inflamed, which is a state that some therapies exploit. The pathway matters clinically. A tumour with a high R-loop level would be visible to an immune cell, and the visibility is what a checkpoint inhibitor releases. A clinical grade inhibitor of the pathway exists and is in trials for other indications.
 
