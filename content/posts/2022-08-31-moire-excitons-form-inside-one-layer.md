@@ -1,5 +1,5 @@
 ---
-slug: "moiré-excitons-form-inside-one-layer"
+slug: "moire-excitons-form-inside-one-layer"
 title: "Moiré excitons form inside one layer"
 date: "2022-08-31T13:40:00+08:00"
 categories: [science]

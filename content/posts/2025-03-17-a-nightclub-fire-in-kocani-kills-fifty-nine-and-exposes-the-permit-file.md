@@ -4,7 +4,9 @@ title: "A nightclub fire in Kočani kills fifty-nine and exposes the permit file
 date: "2025-03-17T17:45:00+08:00"
 categories: [news]
 description: "Sparks from a stage set the ceiling alight at 2.35 in the morning, the venue had one usable exit, and the licence it operated under had expired."
----At about 2.35 on 16 March, during a concert by the band DNK in the town of Kočani in eastern North Macedonia, sparks from stage pyrotechnics reached the ceiling and the foam lining above the stage caught fire. The hall held about 250 people, most of them in their teens and twenties. Fifty-nine died, some at the scene and others in hospitals in Skopje and in neighbouring countries, and about 155 were injured, many with burns to the airway.
+---
+
+At about 2.35 on 16 March, during a concert by the band DNK in the town of Kočani in eastern North Macedonia, sparks from stage pyrotechnics reached the ceiling and the foam lining above the stage caught fire. The hall held about 250 people, most of them in their teens and twenties. Fifty-nine died, some at the scene and others in hospitals in Skopje and in neighbouring countries, and about 155 were injured, many with burns to the airway.
 
 The building was a converted carpet warehouse with a single usable staircase and a rear door that opened inwards. Video from the hall shows the ceiling burning above the crowd within a minute, and the smoke descending faster than people could reach the exit. Fire officers have said the foam was not fire-retardant, that the extinguishers had not been inspected, and that the alarm was not connected to the lighting circuit that failed when the fire started.
 

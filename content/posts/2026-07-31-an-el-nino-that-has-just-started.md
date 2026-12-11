@@ -3,7 +3,7 @@ slug: "an-el-nino-that-has-just-started"
 title: "An El Niño that has just started"
 date: "2026-07-31T22:10:00+08:00"
 categories: [news]
-description: The meteorological organization's outlook at the end of July put Pacific sea-surface temperatures nearly three degrees above normal and forecast heat across almost every land area through October, with 45 million people at risk of acute hunger.
+description: "The meteorological organization's outlook at the end of July put Pacific sea-surface temperatures nearly three degrees above normal and forecast heat across almost every land area through October, with 45 million people at risk of acute hunger."
 ---
 
 WMO published its outlook on 31 July with a forecast that almost every land area on earth would be hotter than normal between August and October, and it put the sea-surface temperatures in the key Pacific monitoring regions at nearly three degrees above the average. The event is an El Niño that has only just begun, and the ocean that drives it has never been this warm this early in a cycle. Its regional office in Asia has issued the advisories.

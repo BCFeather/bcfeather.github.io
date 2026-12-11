@@ -4,7 +4,9 @@ title: "Greenland's election passes the independence question to a slow party"
 date: "2025-03-12T19:30:00+08:00"
 categories: [news]
 description: "Demokraatit took 29.9 per cent on a turnout of 71, and the voters who rewarded it asked for mining revenue and schools before a date for a referendum."
----Greenland's 31-seat parliament was elected on 11 March, and the result reordered a party system that had been stable for a decade. Demokraatit, a liberal party that had never led a government, took 29.9 per cent and ten seats. Naleraq, which wants a referendum within the next term, doubled to 24.5 per cent and eight seats. Inuit Ataqatigiit, the governing party, fell to 21.4 per cent; Siumut, which dominated politics for forty years, dropped to 14.7. Turnout was 70.9 per cent.
+---
+
+Greenland's 31-seat parliament was elected on 11 March, and the result reordered a party system that had been stable for a decade. Demokraatit, a liberal party that had never led a government, took 29.9 per cent and ten seats. Naleraq, which wants a referendum within the next term, doubled to 24.5 per cent and eight seats. Inuit Ataqatigiit, the governing party, fell to 21.4 per cent; Siumut, which dominated politics for forty years, dropped to 14.7. Turnout was 70.9 per cent.
 
 Framing of the campaign shifted in January, when the American president refused to rule out force. The American president's insistence that the island should belong to the United States turned a debate about fisheries quotas into a debate about sovereignty, and every party said it would refuse annexation. The disagreement was about speed: Naleraq wanted a referendum before the next election, while Demokraatit argued that independence requires a tax base that does not yet exist, and that the state that pays for schools and hospitals must be built before the one that receives the block grant is dissolved.
 

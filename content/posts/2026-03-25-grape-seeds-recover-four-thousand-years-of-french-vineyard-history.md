@@ -3,7 +3,7 @@ slug: "grape-seeds-recover-four-thousand-years-of-french-vineyard-history"
 title: "Grape seeds recover four thousand years of French vineyard history"
 date: "2026-03-25T10:03:00+08:00"
 categories: [culture]
-description: "Grape seeds recover four thousand years of French vineyard history"
+description: "Grape seeds recover four thousand years of French vineyard history."
 ---
 
 Whole-genome sequences from 54 archaeological grape seeds trace French viticulture from the Bronze Age to the end of the medieval period, and the pips carry the embryo's DNA not the mother vine's. Forty-seven seeds came from France and two from Ibiza, and the span runs from about 4,000 years ago to roughly 500 years ago. The study appears in *Nature Communications*. Seeds are the most durable grape tissue in the archaeological record, and they carry the embryo's genome.

@@ -3,7 +3,7 @@ slug: "one-shinbone-of-960-millimetres-points-to-a-4-700-kilogram-tyrannosaur"
 title: "One shinbone of 960 millimetres points to a 4,700 kilogram tyrannosaur"
 date: "2026-03-13T10:03:00+08:00"
 categories: [science]
-description: "One shinbone of 960 millimetres points to a 4,700 kilogram tyrannosaur"
+description: "One shinbone of 960 millimetres points to a 4,700 kilogram tyrannosaur."
 ---
 
 A single shinbone from the Kirtland Formation in New Mexico belonged to a tyrannosaur estimated at about 4,700 kilograms, the largest known from its interval. The description appears in *Scientific Reports*. The formation's age comes from radiometric and palynological work on nearby beds.

@@ -4,7 +4,9 @@ title: "Fighters take four hundred passengers from a train in the Bolan pass"
 date: "2025-03-12T21:10:00+08:00"
 categories: [news]
 description: "The Jaffar Express was stopped by a demolished track and held in a tunnel for a day, and the rescue left 21 passengers and four soldiers dead, with the insurgency now striking the railway itself."
----The Jaffar Express left Quetta for Peshawar on 11 March with nine coaches and about 440 people aboard, and it stopped in the Bolan pass when the track ahead had been blown up. Armed men boarded the train, took the passengers into a tunnel and held them for most of a day. When the army's operation ended, 21 passengers and four soldiers were dead, along with 33 attackers, according to the military's account. The Baloch Liberation Army claimed that more than 200 hostages had been killed, a figure no independent source has confirmed.
+---
+
+The Jaffar Express left Quetta for Peshawar on 11 March with nine coaches and about 440 people aboard, and it stopped in the Bolan pass when the track ahead had been blown up. Armed men boarded the train, took the passengers into a tunnel and held them for most of a day. When the army's operation ended, 21 passengers and four soldiers were dead, along with 33 attackers, according to the military's account. The Baloch Liberation Army claimed that more than 200 hostages had been killed, a figure no independent source has confirmed.
 
 The group's choice of target marks a change from the pattern of the past two years. Its attacks in 2024 were aimed at checkpoints, at workers from other provinces and at a naval base outside Gwadar, and its fighters have usually dispersed after a few hours. Holding several hundred civilians in a tunnel forced the state to negotiate time and to accept casualties among the people it was rescuing; it put the railway, which runs through the most sparsely populated district in the country, at the centre of the conflict.
 

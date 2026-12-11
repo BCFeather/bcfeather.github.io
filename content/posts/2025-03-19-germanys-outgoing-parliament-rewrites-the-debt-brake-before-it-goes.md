@@ -4,7 +4,9 @@ title: "Germany's outgoing parliament rewrites the debt brake before it goes"
 date: "2025-03-19T16:15:00+08:00"
 categories: [economy]
 description: "The Bundestag voted 513 to 207 to exempt defence spending from the borrowing limit and to create a 500 billion euro infrastructure fund, and the new chamber cannot undo it easily."
----Germany's parliament voted on 18 March by 513 to 207 to change the constitution in two places: defence spending above 1 per cent of gross domestic product will no longer count against the debt brake, and a fund of 500 billion euros will be created for infrastructure and for climate measures over twelve years. The states will be allowed to borrow 0.35 per cent of their output, which some of them have not been able to do since 2020. The Bundesrat approved the change three days later.
+---
+
+Germany's parliament voted on 18 March by 513 to 207 to change the constitution in two places: defence spending above 1 per cent of gross domestic product will no longer count against the debt brake, and a fund of 500 billion euros will be created for infrastructure and for climate measures over twelve years. The states will be allowed to borrow 0.35 per cent of their output, which some of them have not been able to do since 2020. The Bundesrat approved the change three days later.
 
 Timing explains the coalition behind the vote, which assembled a two-thirds majority three weeks before it lost one. The election on 23 February returned a chamber in which the Alternative for Germany and the Left hold more than a third of the seats together, which is enough to block a constitutional amendment. The outgoing chamber still had the two-thirds majority that the old parties commanded, and the Christian Democrats, the Social Democrats and the Greens used it in the three weeks before the new members were seated. The vote was the last legislative act of a parliament that had already been dissolved.
 

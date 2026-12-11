@@ -4,7 +4,9 @@ title: "South Sudan's vice-president is held and the peace agreement stops worki
 date: "2025-03-27T18:30:00+08:00"
 categories: [news]
 description: "Riek Machar was placed under house arrest after fighting in Upper Nile, the oil pipeline through Sudan has been shut since February, and the 2018 settlement has lost its second signatory."
----Riek Machar, the first vice-president and the leader of the Sudan People's Liberation Movement in Opposition, was detained at his residence in Juba on 26 March, and the government said he was being held for his own protection. The detention followed two weeks of fighting in Upper Nile state between the army and a militia that the government associates with Machar's party. A curfew was imposed in the capital; the United Nations mission withdrew non-essential staff.
+---
+
+Riek Machar, the first vice-president and the leader of the Sudan People's Liberation Movement in Opposition, was detained at his residence in Juba on 26 March, and the government said he was being held for his own protection. The detention followed two weeks of fighting in Upper Nile state between the army and a militia that the government associates with Machar's party. A curfew was imposed in the capital; the United Nations mission withdrew non-essential staff.
 
 The fighting began in Nasir, a town on the Sobat river near the Ethiopian border, where a local militia attacked an army base and killed a general. The army responded with air strikes and with a disarmament campaign that has driven tens of thousands of people into the swamps and across the border. Machar's party says the militia is not under its command, and the government says the party's commanders have been arming it since January. Neither claim has been tested.
 

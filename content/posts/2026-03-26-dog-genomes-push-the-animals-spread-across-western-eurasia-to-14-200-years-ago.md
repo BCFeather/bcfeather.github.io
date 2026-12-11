@@ -3,7 +3,7 @@ slug: "dog-genomes-push-the-animals-spread-across-western-eurasia-to-14-200-year
 title: "Dog genomes push the animals' spread across western Eurasia to 14,200 years ago"
 date: "2026-03-26T10:03:00+08:00"
 categories: [science]
-description: "Dog genomes push the animals' spread across western Eurasia to 14,200 years ago"
+description: "Dog genomes push the animals' spread across western Eurasia to 14,200 years ago."
 ---
 
 Two studies in *Nature* report the oldest dog genomes yet recovered, the earliest from Switzerland at 14,200 years ago, and place a genetically similar dog population across western Eurasia by that date. The previous genetic record reached back about 10,900 years, so the new material closes a gap of more than three millennia. Both papers appeared together, and their agreement on timing is the strongest part of the case.

@@ -10,7 +10,7 @@ Reaching for a cup, a hand corrects itself before the person decides to correct 
 
 A paper in *eLife* on 4 July 2024 proposes that the error being learned is perceptual rather than sensory. Vision and proprioception each give an estimate of where the hand is, the brain combines them in proportion to their reliabilities, and what reaches the adaptation mechanism is that combined estimate. The error the system acts on is therefore a property of the observer, not of the display.
 
-The first experiment tests the premise directly. As a visual perturbation grows, the uncertainty attached to the visual cue grows with it, and that curve is measured through psychophysics rather than assumed. It rises faster than a linear account would predict, which matters because the shape of the curve is the input the rest of the model runs on. 
+The first experiment tests the premise directly. As a visual perturbation grows, the uncertainty attached to the visual cue grows with it, and that curve is measured through psychophysics rather than assumed. It rises faster than a linear account would predict, which matters because the shape of the curve is the input the rest of the model runs on.
 
 The second experiment then predicts trial-by-trial learning across a range of perturbation sizes, and the predictions hold. Over-learning at small offsets falls out of the model because visual reliability is high there, so a small offset is perceived almost as given. Saturation at large offsets falls out for the opposite reason, since reliability collapses and the perceptual error stops growing even as the imposed perturbation continues to grow.
 

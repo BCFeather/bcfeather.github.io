@@ -4,7 +4,9 @@ title: "A storm drops half a year of rain on Bahía Blanca in a morning"
 date: "2025-03-08T18:20:00+08:00"
 categories: [news]
 description: "Nearly 300 millimetres fell on the Argentine port in a few hours, the Napostá overflowed, and 16 people died in a city whose drainage was designed for a drier climate."
----Rain began before dawn on 7 March and by midday the station at the port had recorded close to 300 millimetres, which is about half the city's annual total. The Napostá stream, which runs through the centre in a concrete channel, came over its banks and filled the low streets of the southern districts within an hour. The provincial government put the death toll at 16, with more than a thousand people evacuated and several still missing when the water fell.
+---
+
+Rain began before dawn on 7 March and by midday the station at the port had recorded close to 300 millimetres, which is about half the city's annual total. The Napostá stream, which runs through the centre in a concrete channel, came over its banks and filled the low streets of the southern districts within an hour. The provincial government put the death toll at 16, with more than a thousand people evacuated and several still missing when the water fell.
 
 Bahía Blanca sits on a plain that slopes gently towards the estuary, and its drainage was built for a rainfall regime that no longer holds. Two streams cross the city, both channelled and partly covered; the pumps that lift storm water into the estuary depend on electricity that failed early in the morning. The districts that flooded first are the ones built on the flood plain in the 1980s, when the planning code allowed it; the families there are the ones with the least insurance.
 

@@ -3,7 +3,7 @@ slug: "simulated-microgravity-blunts-sperm-navigation-and-cuts-mouse-fertilisati
 title: "Simulated microgravity blunts sperm navigation and cuts mouse fertilization by 30 per cent"
 date: "2026-03-27T10:03:00+08:00"
 categories: [science]
-description: "Simulated microgravity blunts sperm navigation and cuts mouse fertilization by 30 per cent"
+description: "Simulated microgravity blunts sperm navigation and cuts mouse fertilization by 30 per cent."
 ---
 
 Sperm from humans, mice and pigs swim less reliably through a narrow channel when gravity is simulated away, and fewer mouse eggs are fertilized as a result. The study appears in *Communications Biology* and bears on the reproductive questions that crewed missions to the Moon and Mars will eventually have to answer. Crewed missions to the Moon and Mars are planned within the decade, and the reproductive question has no answer yet.

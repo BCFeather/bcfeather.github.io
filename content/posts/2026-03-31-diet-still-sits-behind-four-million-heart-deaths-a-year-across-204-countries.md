@@ -3,7 +3,7 @@ slug: "diet-still-sits-behind-four-million-heart-deaths-a-year-across-204-countr
 title: "Suboptimal diet still sits behind 4.06 million heart deaths a year across 204 countries"
 date: "2026-03-31T10:03:00+08:00"
 categories: [science]
-description: "Suboptimal diet still sits behind 4.06 million heart deaths a year across 204 countries"
+description: "Suboptimal diet still sits behind 4.06 million heart deaths a year across 204 countries."
 ---
 
 Suboptimal diet sits behind 4.06 million ischaemic heart disease deaths in 2023 and 96.84 million disability-adjusted life years lost in the same year. The estimate comes from a Global Burden of Disease analysis covering 204 countries and territories across 1990 to 2023, published in *Nature Medicine*. Its value lies in the disaggregation, because a single global average hides where the deaths fall. Between 1990 and 2023 the absolute number of such deaths fell in most high-income regions while rising in parts of Africa and Asia.

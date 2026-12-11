@@ -6,7 +6,7 @@ categories: [science]
 description: "Engineered defective interfering particles suppressed HIV in humanized mice by consuming the machinery the virus needs, a report in *Science* suggests."
 ---
 
-A virus that cannot replicate on its own can still be a competitor if it enters the same cells and uses the same machinery. Defective interfering particles are natural examples, and they carry a deletion that makes them dependent on a helper. The dependency is what makes them safe and what makes them a therapy candidate. Defective particles exist in nature, and engineering one is a matter of removing what it needs. 
+A virus that cannot replicate on its own can still be a competitor if it enters the same cells and uses the same machinery. Defective interfering particles are natural examples, and they carry a deletion that makes them dependent on a helper. The dependency is what makes them safe and what makes them a therapy candidate. Defective particles exist in nature, and engineering one is a matter of removing what it needs.
 
 Work in *Science* on 8 August 2024 engineers such a particle for HIV. The authors delete the genes that the particle cannot do without, keep the packaging signals, and produce a stock that can enter cells and express its remaining genes without producing infectious progeny. Coinfection with wild-type virus then supplies what the particle lacks. Dependence on a helper is the safety mechanism, and it is also the limitation. A stock that cannot produce progeny is the safety property a therapeutic needs.
 

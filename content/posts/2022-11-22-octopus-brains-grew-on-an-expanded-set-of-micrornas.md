@@ -1,5 +1,5 @@
 ---
-slug: "octopus-brains-grew-on-an-expanded-set-of-microRNAs"
+slug: "octopus-brains-grew-on-an-expanded-set-of-micrornas"
 title: "Octopus brains grew on an expanded set of microRNAs"
 date: "2022-11-22T11:03:00+08:00"
 categories: [science]

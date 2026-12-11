@@ -10,7 +10,7 @@ North Korea launched a rocket that put a satellite into orbit on 21 November, an
 
 The two earlier launches had failed in May and in August, and the engineers had blamed the engines and the stage separation, and the officials said that the Russian help had been the part of the third mission that worked.
 
-The satellite was named the Malligyong-1, and the state media said that the images of the "enemy" areas would be the product, and the officials of the South said that the spacecraft had entered the orbit and that the tests of the communications would take the weeks. The officials of the South said that the spacecraft had entered the orbit and that the tests of the communications would take the weeks, and the analysts said that the resolution of the images was not known.
+The satellite was named the Malligyong-1, and the state media said that the images of the 'enemy' areas would be the product, and the officials of the South said that the spacecraft had entered the orbit and that the tests of the communications would take the weeks. The officials of the South said that the spacecraft had entered the orbit and that the tests of the communications would take the weeks, and the analysts said that the resolution of the images was not known.
 
 The launch came after the summit with the Russian president at the cosmodrome, and the officials in Seoul said that the technology had come from the partner, and the government of the South said that the two countries had traded the shells for the help.
 

@@ -6,7 +6,7 @@ categories: [science]
 description: "Spectroscopic monitoring of the star HD 118203 revealed a second, massive planet on a fourteen-year orbit around the hot Jupiter already known there, a study in *Astronomy & Astrophysics* reports."
 ---
 
-A hot Jupiter is a gas giant on an orbit of a few days, and its existence is a puzzle because a giant planet should not form that close to a star. Migration is the accepted explanation, and the architecture of the system is the evidence that distinguishes one migration route from another. A distant companion can drive the migration, and finding one around a known hot Jupiter is therefore a test. Architecture is the observable that survives when the formation itself cannot be watched. 
+A hot Jupiter is a gas giant on an orbit of a few days, and its existence is a puzzle because a giant planet should not form that close to a star. Migration is the accepted explanation, and the architecture of the system is the evidence that distinguishes one migration route from another. A distant companion can drive the migration, and finding one around a known hot Jupiter is therefore a test. Architecture is the observable that survives when the formation itself cannot be watched.
 
 The team reported in *Astronomy & Astrophysics* on 20 August 2024 monitored the star HD 118203 with a high-resolution spectrograph for several years. Radial velocity measures the star's reflex motion, and a long-period companion appears as a slow drift that a short-period planet's signal sits on top of. The authors fit both signals together rather than subtracting one first. A slow drift under a fast signal is the signature, and fitting both together is the method. A baseline is what makes a slow signal detectable at all.
 

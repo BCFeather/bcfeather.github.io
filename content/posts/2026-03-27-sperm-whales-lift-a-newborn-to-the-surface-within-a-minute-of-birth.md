@@ -3,7 +3,7 @@ slug: "sperm-whales-lift-a-newborn-to-the-surface-within-a-minute-of-birth"
 title: "Sperm whales lift a newborn to the surface within a minute of birth"
 date: "2026-03-27T10:10:00+08:00"
 categories: [science]
-description: "Sperm whales lift a newborn to the surface within a minute of birth"
+description: "Sperm whales lift a newborn to the surface within a minute of birth."
 ---
 
 A wild sperm whale birth off Dominica in July 2023 was recorded from the air, from a boat and from hydrophones, producing the most detailed account of a cetacean birth published so far. The observations appear in *Scientific Reports* and cover a unit of 11 previously studied sperm whales. The unit had been studied for years, so the adults could be identified individually and their relationships were already known.

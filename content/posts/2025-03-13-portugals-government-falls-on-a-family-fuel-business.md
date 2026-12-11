@@ -4,7 +4,9 @@ title: "Portugal's government falls on a family fuel business"
 date: "2025-03-13T20:05:00+08:00"
 categories: [news]
 description: "A confidence motion was rejected by 137 votes to 88 after a scandal about a fuel company owned by the prime minister's family, and the country votes again in May."
----Luis Montenegro's minority government lost a confidence motion on 11 March by 137 votes to 88; the president, Marcelo Rebelo de Sousa, dissolved parliament and called an election for 18 May. The trigger was a report about a fuel distribution company in which the prime minister's family holds a stake and which holds a public concession, and about payments that the company received from a municipal council. Montenegro told parliament the business was his wife's and his children's, and that he had done nothing wrong.
+---
+
+Luis Montenegro's minority government lost a confidence motion on 11 March by 137 votes to 88; the president, Marcelo Rebelo de Sousa, dissolved parliament and called an election for 18 May. The trigger was a report about a fuel distribution company in which the prime minister's family holds a stake and which holds a public concession, and about payments that the company received from a municipal council. Montenegro told parliament the business was his wife's and his children's, and that he had done nothing wrong.
 
 Mechanics of the case have been slower than the politics. The company, which supplies heating oil and fuel in the north, has a licence that is granted by a public body, and the payments at issue came from a council controlled by Montenegro's party. The public prosecutor's office opened an inquiry; the prime minister refused to resign on the ground that an investigation is not a conviction. The opposition argued that a minister who is under investigation cannot vote on the budget that funds the regulator.
 

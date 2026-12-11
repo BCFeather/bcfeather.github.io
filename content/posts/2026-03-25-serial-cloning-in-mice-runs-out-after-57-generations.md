@@ -3,7 +3,7 @@ slug: "serial-cloning-in-mice-runs-out-after-57-generations"
 title: "Serial cloning in mice runs out after 57 generations"
 date: "2026-03-25T10:10:00+08:00"
 categories: [science]
-description: "Serial cloning in mice runs out after 57 generations"
+description: "Serial cloning in mice runs out after 57 generations."
 ---
 
 Twenty years of serial cloning in mice ended with a final generation that did not survive after birth, and birth rates began to fall after the 27th generation. The study appears in *Nature Communications*. The programme ran at a single laboratory, and the animals were followed from birth to death in each generation. The colony was maintained under standard conditions, and each generation was bred from the previous one by somatic cell transfer.

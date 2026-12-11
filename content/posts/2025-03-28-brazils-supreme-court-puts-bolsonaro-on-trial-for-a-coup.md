@@ -4,7 +4,9 @@ title: "Brazil's supreme court puts Bolsonaro on trial for a coup"
 date: "2025-03-28T09:40:00+08:00"
 categories: [news]
 description: "Five judges accepted the charges unanimously, making the former president and seven allies defendants in a case about a draft decree that would have annulled the 2022 election."
----The first panel of Brazil's supreme court voted unanimously on 26 March to accept the charges against Jair Bolsonaro and seven others, which makes them defendants and opens a trial that is expected to run into 2026. The charge is that they conspired to overturn the result of the 2022 election, that they drafted a decree to annul the vote, and that they pressed the commanders of the armed forces to support it. The former president denies everything and says the case is political.
+---
+
+The first panel of Brazil's supreme court voted unanimously on 26 March to accept the charges against Jair Bolsonaro and seven others, which makes them defendants and opens a trial that is expected to run into 2026. The charge is that they conspired to overturn the result of the 2022 election, that they drafted a decree to annul the vote, and that they pressed the commanders of the armed forces to support it. The former president denies everything and says the case is political.
 
 The documents are the core of the prosecution. Federal police found a draft decree at the home of the former justice minister, Anderson Torres, which would have placed the electoral court under executive control and ordered a review of the count. A meeting at the presidential residence in December 2022 was recorded in the visitors' book, and the prosecution says it was held to secure the army's signature on the plan. The navy commander refused; the army commander told investigators he had been asked and declined.
 

@@ -3,7 +3,7 @@ slug: "recirculating-water-lets-carbon-be-stored-as-minerals-in-arid-rock"
 title: "Recirculating water lets carbon be stored as minerals in arid rock"
 date: "2026-03-26T10:10:00+08:00"
 categories: [technology]
-description: "Recirculating water lets carbon be stored as minerals in arid rock"
+description: "Recirculating water lets carbon be stored as minerals in arid rock."
 ---
 
 A pilot project in western Saudi Arabia stored carbon dioxide underground as rock minerals without drawing on any external water supply. The results appear in *Nature* and describe a storage route for regions where water is the binding constraint. The site lies in a region where refineries emit carbon dioxide in concentrated streams, which is the kind of source mineral storage suits.

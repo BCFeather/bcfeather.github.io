@@ -4,7 +4,9 @@ title: "Three dimensional video analysis exposes hidden behavioural signs of epi
 date: "2023-02-24T09:03:00+08:00"
 categories: [science]
 description: "Machine learning assisted three dimensional video analysis of mice with acquired and genetic epilepsy revealed behavioural fingerprints that change during epileptogenesis and respond to anti epileptic drugs, where visual scoring had seen only a few preselected signs."
----Animal trials in epilepsy have watched a handful of signs, and a handful leaves most of the behaviour unexamined. Manual assessment is slow, two scorers watching one mouse disagree about what it did, and the handicap sits in the scoring as much as in the disease. A study in *Neuron* replaces the score sheet with three dimensional video, keeps a standard anti-seizure drug in the design as its reference point, then runs the cameras through the night, when the animals are awake and most seizures are not.
+---
+
+Animal trials in epilepsy have watched a handful of signs, and a handful leaves most of the behaviour unexamined. Manual assessment is slow, two scorers watching one mouse disagree about what it did, and the handicap sits in the scoring as much as in the disease. A study in *Neuron* replaces the score sheet with three dimensional video, keeps a standard anti-seizure drug in the design as its reference point, then runs the cameras through the night, when the animals are awake and most seizures are not.
 
 Depth recording separates a posture from a projection, which is why the capture is three dimensional rather than flat. Pose estimation tracks joints without markers, so the skeleton comes out of the pixels, and speed, posture and stereotyped movement enter a feature set broad enough for a classifier to find structure in. Subtle signs, the kind a caregiver notices first, surface in the animal record on the same footing. The dark phase, where a human observer sees nothing, comes within reach of machine vision. Equipment that costs little can be copied into the next laboratory, and a measure that runs continuously does not miss the intermittent event.
 

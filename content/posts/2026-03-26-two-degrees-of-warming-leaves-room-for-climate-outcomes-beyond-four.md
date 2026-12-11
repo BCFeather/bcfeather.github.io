@@ -3,7 +3,7 @@ slug: "two-degrees-of-warming-leaves-room-for-climate-outcomes-beyond-four"
 title: "Two degrees of warming leaves room for climate outcomes beyond four"
 date: "2026-03-26T10:17:00+08:00"
 categories: [science]
-description: "Two degrees of warming leaves room for climate outcomes beyond four"
+description: "Two degrees of warming leaves room for climate outcomes beyond four."
 ---
 
 Individual climate models at 2 degrees Celsius of warming project extremes that exceed the multimodel average at 3 or even 4 degrees. The analysis appears in *Nature* and argues that averaging has hidden the outcomes that risk managers most need to see. The gap between the mean and the tail is the subject of the paper, and it widens where a system has a threshold.

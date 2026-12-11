@@ -3,7 +3,7 @@ slug: "the-base-of-the-upper-mantle-is-soft-under-the-fiji-deep-quake"
 title: "The base of the upper mantle is soft under the Fiji deep quake"
 date: "2023-02-22T10:20:00+08:00"
 categories: [science]
-description: "Postseismic deformation after the 2018 magnitude 8.2 Fiji earthquake required a hundred kilometre layer at the bottom of the mantle transition zone with a viscosity near a hundred times lower than the surrounding mantle"
+description: "Postseismic deformation after the 2018 magnitude 8.2 Fiji earthquake required a hundred kilometre layer at the bottom of the mantle transition zone with a viscosity near a hundred times lower than the surrounding mantle."
 ---
 
 Viscosity decides how the mantle flows, and estimates of it disagree between methods. A paper in *Nature* uses the rebound after a deep earthquake to settle one number. Postseismic deformation is the slow creep that follows a rupture, and slow creep samples the material around the fault. Dehydration melting produces a weak residue, and water is the most likely explanation in a cold slab environment. The result gives modellers a number to use, and a number replaces a range of guesses. The earthquake rupture was deep and compact, and a compact source makes the surrounding response easier to model. A hundred kilometre thickness is a specific number, and specificity is what a later study can test.

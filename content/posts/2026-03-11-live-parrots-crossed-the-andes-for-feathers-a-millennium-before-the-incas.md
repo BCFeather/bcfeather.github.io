@@ -3,7 +3,7 @@ slug: "live-parrots-crossed-the-andes-for-feathers-a-millennium-before-the-incas
 title: "Live parrots crossed the Andes for feathers a millennium before the Incas"
 date: "2026-03-11T10:03:00+08:00"
 categories: [culture]
-description: "Live parrots crossed the Andes for feathers a millennium before the Incas"
+description: "Live parrots crossed the Andes for feathers a millennium before the Incas."
 ---
 
 Feathers from ceremonial headdresses in a tomb at Pachacamac on the Peruvian coast came from parrots that lived in Amazonian lowland forest on the far side of the Andes. The analysis appears in *Nature Communications*. Feathers survive in dry coastal tombs where cloth and bone decay away, which is why they carry the record, and the tomb's ceramic sequence supplies the date.
