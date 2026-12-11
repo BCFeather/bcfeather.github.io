@@ -8,7 +8,7 @@ description: "A student opens fire at a house and then in a teaching hospital of
 
 A gunman killed three people in Rotterdam on the afternoon of 28 September, first at a house in the west of the city and then in the education centre of the Erasmus medical centre, and the police arrested him near the hospital an hour later. The police said that the man had set the house on fire before he went to the hospital, and the neighbours called the brigade when the smoke appeared, and the fire was put out before it spread to the other floors.
 
-The victims were a woman of thirty-nine, her daughter of fourteen and a lecturer of the medical school, and the police said that the man had set the house on fire before he went to the hospital, and the neighbours called the brigade when the smoke appeared.
+The victims were a woman of thirty-nine, her daughter of fourteen and a lecturer of the medical school.
 
 The gunman was a student of the university, and he wore the vest and the headphones that the students of the course use, and he entered the teaching building with a gun and started shooting in the corridor and in the classroom. He entered the teaching building with a gun and started shooting in the corridor and in the classroom, and the students ran to the exits, and the teachers locked the doors of the other rooms.
 

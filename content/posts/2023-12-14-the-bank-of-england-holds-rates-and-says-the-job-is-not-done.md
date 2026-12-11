@@ -14,6 +14,6 @@ Inflation is falling. The measure was 4.6 per cent in October, and the bank expe
 
 Wages are the constraint. The private sector pay has been rising by about 7 per cent, and the bank said it needed about 5 before it could relax. A wage that is firm is a service that is expensive. The bank said the labour market was loosening but slowly, and the vacancies have fallen from the peak by about a fifth.
 
-Growth is flat. The economy has stagnated for a year, and the bank expects a small rise next year as the real incomes recover. A flat that persists is a slack that builds. The unemployment rate is about 4.2 per cent, and the bank expects it to reach 5.1 by the end of 2025.
+Growth is flat. The economy has stagnated for a year, and the bank expects a small rise next year as the real incomes recover. A flat that persists is a slack that builds. Unemployment, at about 4.2 per cent, was forecast to reach 5.1 by the end of 2025.
 
 What the meeting shows is that the bank has ended the increases and is fighting the market over the timing of the cuts, and the fight is the substance of the guidance. A bank that tells the market it is wrong is a bank that is ready to be unpopular, and the unpopularity is the price of the credibility. The bank's next meeting is in February, and the traders have cut their bets on the spring reduction after the statement. The forecast for the growth was cut to about 0.2 per cent for the year, and the bank expects a small rise next year.

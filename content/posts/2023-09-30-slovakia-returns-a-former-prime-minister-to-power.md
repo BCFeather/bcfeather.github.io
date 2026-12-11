@@ -12,7 +12,7 @@ The liberal party, Progressive Slovakia, came second with 17.9 per cent and thir
 
 Turnout reached sixty-eight per cent, the highest since 2002, and the analysts said that the participation of the young voters had helped the liberal party and had also mobilized the electorate of the former prime minister. Fico had campaigned on the promise to stop the military aid to Ukraine and to veto the sanctions that the European Union would need, and he said during the campaign that the country should stay out of the war. He said during the campaign that the country should not send more weapons and that the conflict had no military solution, and the government that he proposes would end the shipments that the previous cabinet began.
 
-Coalition that Fico built with Hlas and SNS holds seventy-nine seats. The coalition that he built with Hlas and SNS holds seventy-nine seats, and the three parties agree on the welfare spending and on the tax on the banks, and they differ on the foreign policy that the president has to sign.
+ The coalition that he built with Hlas and SNS holds seventy-nine seats, and the three parties agree on the welfare spending and on the tax on the banks, and they differ on the foreign policy that the president has to sign.
 
 The president of the country, Zuzana Caputova, said that she would ask the winner to form the government, and she has the power to refuse the ministers who fail the test of the security services, and the talks on the cabinet took a week.
 
