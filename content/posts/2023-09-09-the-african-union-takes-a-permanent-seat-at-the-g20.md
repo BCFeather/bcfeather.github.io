@@ -1,0 +1,17 @@
+---
+slug: "the-african-union-takes-a-permanent-seat-at-the-g20"
+title: "The African Union takes a permanent seat at the G20 table"
+date: "2023-09-09T21:40:00+08:00"
+categories: [news]
+description: "The African Union became a full member of the G20 at the New Delhi summit, the second regional body after the European Union to hold that status."
+---
+
+The African Union took its seat among the G20 leaders on the first morning of the New Delhi summit, when the Indian prime minister, Narendra Modi, asked the bloc's chair to join the table as a permanent member and the Comoros president, Azali Assoumani, walked to the seat reserved for him. The grouping admitted the union at the start of the summit, after a run of meetings in which no member opposed it. The leaders' declaration adopted on 9 September records the admission in its opening section, and no member state lost a seat in the exchange.
+
+Representation supplied the case, since the arithmetic of the grouping had stopped matching the map. The G20 held nineteen countries and the European Union, which between them account for about 85 per cent of global output and three quarters of trade, while the African continent held one national seat, South Africa's. The union speaks for 55 states and about 1.4 billion people; its commission had sought full membership for seven years, and the Senegalese president, Macky Sall, put the argument at the United Nations general assembly in September 2022. India took it up during its presidency, with China, Russia and the United States declaring support before the summit.
+
+Attendance and drafting change with the seat, while the arithmetic of the group does not. The G20 has no charter, no votes and no budget, and it decides by consensus among members whose commitments are voluntary. A permanent member sits in every leaders' session and every sherpa meeting, receives the drafts as they circulate, and can hold a paragraph until it is rewritten. On finance and central bank tracks the union's presence is thinner, since those tracks are built around institutions the continent borrows from rather than directs. The union's chair rotates annually, which means the delegation's priorities change with each holder of the office.
+
+Development finance gave the new member its first working text at leaders' level. The declaration commits members to a new collective goal on climate finance in 2024 from a floor of 100 billion dollars a year, to tripling renewable capacity by 2030, and to overhauling multilateral development banks so that they lend more against the same capital. Each item was on the agenda before the admission, and each now carries a paragraph the union can cite in the follow-up meetings where the numbers are set. The African Development Bank has argued for a decade that its callable capital is priced against a risk premium it cannot change alone. The reform sentence is the first agreed text that names the problem at leaders' level.
+
+Limits sit beside the seat, in what a bloc can promise and what it can bind. Membership of the union is not membership of its members, so the continent's largest economies still negotiate bilaterally on debt. The commission's capacity to staff the sherpa and working-group calendar is thin, and it has asked for support in doing so. The declaration keeps its paragraph on Ukraine to language both sides could sign, which shows how far consensus reaches when a member's interest is engaged. Whether the seat converts into influence will be tested in the 2024 presidency, and the summit has left that open.
