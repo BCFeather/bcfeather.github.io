@@ -1,4 +1,9 @@
---- slug: "the-bank-of-england-raises-rates-to-0-75-per-cent" title: "Bank of England raises rates to 0.75 per cent" date: "2022-03-17T09:20:00+08:00" categories: [economy] description: "The third rise since December came as inflation reached 6.2 per cent."
+---
+slug: "the-bank-of-england-raises-rates-to-0-75-per-cent"
+title: "Bank of England raises rates to 0.75 per cent"
+date: "2022-03-17T09:20:00+08:00"
+categories: [economy]
+description: "The third rise since December came as inflation reached 6.2 per cent."
 ---
 
 Prices carried the decision. The bank said the energy cap would rise 54 per cent in April, and that the petrol had risen 20 per cent since January. Food prices had risen 6 per cent, and the bank said the war would push them further. The bank said the inflation would fall to 3 per cent in 2024. Eight of nine members backed the rise, and one wanted a half point. Rates had been at 0.1 per cent in December, before the first rise.

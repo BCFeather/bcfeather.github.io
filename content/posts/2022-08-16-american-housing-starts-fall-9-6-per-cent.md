@@ -1,4 +1,9 @@
---- slug: "american-housing-starts-fall-9-6-per-cent" title: "American housing starts fall 9.6 per cent" date: "2022-08-16T09:23:00+08:00" categories: [economy] description: "The report published on 16 August showed builders cutting back as mortgage rates reached 5.5 per cent."
+---
+slug: "american-housing-starts-fall-9-6-per-cent"
+title: "American housing starts fall 9.6 per cent"
+date: "2022-08-16T09:23:00+08:00"
+categories: [economy]
+description: "The report published on 16 August showed builders cutting back as mortgage rates reached 5.5 per cent."
 ---
 
 Housing starts fell 9.6 per cent in July to an annual rate of 1.44 million, the Commerce Department reported on 16 August. The figure was below the 1.53 million forecast, and the June figure was revised down to 1.6 million. Permits fell 1.3 per cent to 1.67 million, and they were 8 per cent below their peak. Single family starts fell 10.1 per cent, and they were 19 per cent below a year earlier.

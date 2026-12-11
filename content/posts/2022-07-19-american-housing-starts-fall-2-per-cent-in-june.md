@@ -1,4 +1,9 @@
---- slug: "american-housing-starts-fall-2-per-cent-in-june" title: "American housing starts fall 2 per cent in June" date: "2022-07-19T09:23:00+08:00" categories: [economy] description: "The report published on 19 July showed builders pulling back as rates rose above 5.5 per cent."
+---
+slug: "american-housing-starts-fall-2-per-cent-in-june"
+title: "American housing starts fall 2 per cent in June"
+date: "2022-07-19T09:23:00+08:00"
+categories: [economy]
+description: "The report published on 19 July showed builders pulling back as rates rose above 5.5 per cent."
 ---
 
 Housing starts fell 2 per cent in June to an annual rate of 1.56 million, the Commerce Department reported on 19 July. The figure was above the 1.48 million forecast, and the May figure was revised up to 1.59 million. Permits fell 0.6 per cent to 1.69 million, and they were 14 per cent below their peak.

@@ -1,4 +1,9 @@
---- slug: "american-consumer-confidence-rose-to-107-2" title: "American consumer confidence rose to 107.2" date: "2022-03-29T09:20:00+08:00" categories: [economy] description: "The survey on 29 March showed a small rebound as jobs stayed strong."
+---
+slug: "american-consumer-confidence-rose-to-107-2"
+title: "American consumer confidence rose to 107.2"
+date: "2022-03-29T09:20:00+08:00"
+categories: [economy]
+description: "The survey on 29 March showed a small rebound as jobs stayed strong."
 ---
 
 It said the consumers expected their income to rise 3.5 per cent, and that the buying plans for cars had risen. The labour market carried the gain. The survey said 50 per cent of the consumers said jobs were plentiful, and that the figure was the highest since 2000. The group's economist said the jobs had offset the petrol. The reading beat the 107 forecast after three monthly falls. Expectations rose to 76.6, and current conditions to 153.0. The survey said the consumers expected inflation of 7.9 per cent in the year.

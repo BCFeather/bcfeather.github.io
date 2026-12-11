@@ -1,4 +1,9 @@
---- slug: "greenlands-firn-zone-is-running-off-earlier" title: "Greenland's firn zone is running off earlier" date: "2022-06-16T09:30:00+08:00" categories: [science] description: "The elevation at which meltwater runs off Greenland's firn rose by 58 to 329 metres and the runoff area expanded by 29 per cent, as ice slabs formed where melt exceeded the refreezing capacity of the snow pores, and two surface mass balance models overestimate that area by 16 to 30 per cent."
+---
+slug: "greenlands-firn-zone-is-running-off-earlier"
+title: "Greenland's firn zone is running off earlier"
+date: "2022-06-16T09:30:00+08:00"
+categories: [science]
+description: "The elevation at which meltwater runs off Greenland's firn rose by 58 to 329 metres and the runoff area expanded by 29 per cent, as ice slabs formed where melt exceeded the refreezing capacity of the snow pores, and two surface mass balance models overestimate that area by 16 to 30 per cent."
 ---
 
 Greenland loses mass at the surface when meltwater runs off instead of refreezing in the snow, and the line above which the snow can absorb the melt is the boundary that matters for the ice sheet's contribution to sea level. That boundary has moved. An ice sheet loses mass at the surface when the melt escapes, and the boundary between the zone that absorbs and the zone that drains is the parameter that a sea level projection needs.

@@ -1,4 +1,9 @@
---- slug: "brentuximab-vedotin-extends-survival-in-advanced-hodgkin" title: "Brentuximab vedotin extends survival in advanced Hodgkin lymphoma" date: "2022-07-16T09:35:00+08:00" categories: [science] description: "At a median follow-up of 73 months in 1,334 patients with stage III or IV Hodgkin lymphoma, the A+AVD regimen reduced deaths with a hazard ratio of 0.59, giving six-year overall survival of 93.9 per cent against 89.4 per cent for ABVD, at the cost of more peripheral neuropathy."
+---
+slug: "brentuximab-vedotin-extends-survival-in-advanced-hodgkin"
+title: "Brentuximab vedotin extends survival in advanced Hodgkin lymphoma"
+date: "2022-07-16T09:35:00+08:00"
+categories: [science]
+description: "At a median follow-up of 73 months in 1,334 patients with stage III or IV Hodgkin lymphoma, the A+AVD regimen reduced deaths with a hazard ratio of 0.59, giving six-year overall survival of 93.9 per cent against 89.4 per cent for ABVD, at the cost of more peripheral neuropathy."
 ---
 
 A regimen that cures most young patients is hard to improve, because the ceiling is close and the follow-up has to be long enough for the difference in survival to emerge. A trial that ran for six years is the trial that could see it. A ceiling that is already close to 90 per cent is the hardest place to demonstrate an improvement, because the events are few and the follow-up has to be long.

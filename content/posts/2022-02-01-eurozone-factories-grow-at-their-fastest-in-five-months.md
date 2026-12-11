@@ -1,4 +1,9 @@
---- slug: "eurozone-factories-grow-at-their-fastest-in-five-months" title: "Eurozone factories grow at their fastest in five months" date: "2022-02-01T09:20:00+08:00" categories: [economy] description: "The survey on 1 February showed orders rising as supply chains eased."
+---
+slug: "eurozone-factories-grow-at-their-fastest-in-five-months"
+title: "Eurozone factories grow at their fastest in five months"
+date: "2022-02-01T09:20:00+08:00"
+categories: [economy]
+description: "The survey on 1 February showed orders rising as supply chains eased."
 ---
 
 Supply chains eased a little. The index for supplier deliveries fell to 62.9 from 66.2, which means deliveries were slower but less so. The survey said 40 per cent of firms reported shortages of parts, and that 25 had reported them in the autumn. Freight rates from Asia had fallen 10 per cent since October. It beat the 57.5 forecast, and new orders rose fastest since September. The output index was 55.4, and the backlog had grown for a tenth month.

@@ -1,4 +1,9 @@
---- slug: "five-streams-of-migration-reached-micronesia-and-descent-ran-through-mothers" title: "Five streams of migration reached Micronesia and descent ran through mothers" date: "2022-06-30T12:47:00+08:00" categories: [science] description: "Genomes from 164 ancient and 112 living people show five separate arrivals in Micronesia and a matrilocal society among the first seafarers."
+---
+slug: "five-streams-of-migration-reached-micronesia-and-descent-ran-through-mothers"
+title: "Five streams of migration reached Micronesia and descent ran through mothers"
+date: "2022-06-30T12:47:00+08:00"
+categories: [science]
+description: "Genomes from 164 ancient and 112 living people show five separate arrivals in Micronesia and a matrilocal society among the first seafarers."
 ---
 
 Micronesia is a scatter of small islands across a large ocean. The islands were settled earlier than the rest of remote Oceania, and the route is disputed. A single migration would leave one genetic signature and several would leave a mixture. The mixture is what the genomes show. A chain of small islands is a chain that a canoe can reach and a continent cannot, and the reachability is why the settlement was early.

@@ -1,4 +1,9 @@
---- slug: "jpmorgans-profit-falls-28-per-cent" title: "JPMorgan's profit falls 28 per cent" date: "2022-07-14T09:20:00+08:00" categories: [business] description: "The bank reported on 14 July that it had set aside more for bad loans and suspended buybacks."
+---
+slug: "jpmorgans-profit-falls-28-per-cent"
+title: "JPMorgan's profit falls 28 per cent"
+date: "2022-07-14T09:20:00+08:00"
+categories: [business]
+description: "The bank reported on 14 July that it had set aside more for bad loans and suspended buybacks."
 ---
 
 JPMorgan reported results for the quarter to June on 14 July, and revenue rose 1 per cent to 30.7 billion dollars. Net income fell 28 per cent to 8.65 billion, and earnings per share were 2.76 against the 2.88 forecast. The bank suspended its buybacks, and its shares fell 3 per cent. Its revenue was 30.7 billion dollars, and its net interest income rose 19 per cent to 15.2 billion.

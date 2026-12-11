@@ -1,4 +1,9 @@
---- slug: "the-ecb-raises-rates-for-the-first-time-in-eleven-years" title: "ECB raises rates for the first time in 11 years" date: "2022-07-21T09:23:00+08:00" categories: [economy] description: "The bank moved by 50 basis points on 21 July to lift its deposit rate to zero."
+---
+slug: "the-ecb-raises-rates-for-the-first-time-in-eleven-years"
+title: "ECB raises rates for the first time in 11 years"
+date: "2022-07-21T09:23:00+08:00"
+categories: [economy]
+description: "The bank moved by 50 basis points on 21 July to lift its deposit rate to zero."
 ---
 
 A 50 basis point rise on 21 July took the deposit rate of the European Central Bank to zero from minus 0.5. It was the first rise in 11 years and it was larger than the 25 points the bank had signalled. Its main rate went to 0.5 per cent. The bank said it would raise again in September.

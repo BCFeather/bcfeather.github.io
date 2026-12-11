@@ -1,4 +1,9 @@
---- slug: "softbanks-vision-fund-loses-3-billion-dollars" title: "SoftBanks Vision Fund loses 3 billion dollars" date: "2022-02-08T09:20:00+08:00" categories: [business] description: "The company reported on 8 February a loss as tech valuations fell."
+---
+slug: "softbanks-vision-fund-loses-3-billion-dollars"
+title: "SoftBanks Vision Fund loses 3 billion dollars"
+date: "2022-02-08T09:20:00+08:00"
+categories: [business]
+description: "The company reported on 8 February a loss as tech valuations fell."
 ---
 
 Tech valuations fell. The company said the value of its stakes in Didi and in Grab had fallen 40 per cent, and that the value of its stake in Coupang had fallen 30. The fund marked down 10 of its largest holdings, and the company said the losses would continue. The fund had invested 140 billion dollars in 500 companies, and net profit fell 99 per cent to 59 million. The loss followed a gain of 300 million a year earlier, and shares fell 5 per cent.

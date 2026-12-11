@@ -1,4 +1,9 @@
---- slug: "the-imf-cuts-its-growth-forecast-to-3-2-per-cent" title: "IMF cuts its growth forecast to 3.2 per cent" date: "2022-07-26T09:20:00+08:00" categories: [economy] description: "The report published on 26 July cut the outlook for the year and warned of a possible recession."
+---
+slug: "the-imf-cuts-its-growth-forecast-to-3-2-per-cent"
+title: "IMF cuts its growth forecast to 3.2 per cent"
+date: "2022-07-26T09:20:00+08:00"
+categories: [economy]
+description: "The report published on 26 July cut the outlook for the year and warned of a possible recession."
 ---
 
 Global growth will be 3.2 per cent this year, the International Monetary Fund said on 26 July, down from the 3.6 it had forecast. It cut the forecast for 2023 to 2.9, and it said the world was close to a recession. It was the third cut of the year, and the forecast for 2023 was cut to 2.9 per cent.

@@ -1,4 +1,9 @@
---- slug: "aflibercept-first-and-bevacizumab-first-converge" title: "Aflibercept first and bevacizumab first converge" date: "2022-07-14T09:25:00+08:00" categories: [science] description: "In 312 eyes with diabetic macular oedema, two years of aflibercept monotherapy gained 15.0 letters against 14.0 for a bevacizumab-first strategy that switched 70 per cent of eyes to aflibercept, with more serious adverse events on monotherapy."
+---
+slug: "aflibercept-first-and-bevacizumab-first-converge"
+title: "Aflibercept first and bevacizumab first converge"
+date: "2022-07-14T09:25:00+08:00"
+categories: [science]
+description: "In 312 eyes with diabetic macular oedema, two years of aflibercept monotherapy gained 15.0 letters against 14.0 for a bevacizumab-first strategy that switched 70 per cent of eyes to aflibercept, with more serious adverse events on monotherapy."
 ---
 
 Diabetic macular oedema is treated with an injection into the eye, and the two drugs that ophthalmologists use differ by a factor of thirty in price. The trial that compared them with a treat-and-switch protocol is a study of cost as much as of efficacy. A factor of thirty in price is the reason the trial exists, and the trial is a comparison of strategies and not of molecules.

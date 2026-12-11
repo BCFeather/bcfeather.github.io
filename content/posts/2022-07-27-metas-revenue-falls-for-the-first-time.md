@@ -1,4 +1,9 @@
---- slug: "metas-revenue-falls-for-the-first-time" title: "Meta's revenue falls for the first time" date: "2022-07-27T09:20:00+08:00" categories: [technology] description: "The company reported on 27 July a 1 per cent decline and guided lower for the next quarter."
+---
+slug: "metas-revenue-falls-for-the-first-time"
+title: "Meta's revenue falls for the first time"
+date: "2022-07-27T09:20:00+08:00"
+categories: [technology]
+description: "The company reported on 27 July a 1 per cent decline and guided lower for the next quarter."
 ---
 
 Meta reported results for the quarter to June on 27 July, and revenue fell 1 per cent to 28.8 billion dollars. It was the first annual decline in the company's history, and it was below the 28.9 billion forecast. Its profit fell 36 per cent to 6.7 billion, and its margin was 29 per cent. Revenue fell 1 per cent to 28.8 billion dollars.

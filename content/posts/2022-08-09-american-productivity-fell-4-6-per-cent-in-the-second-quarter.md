@@ -1,4 +1,9 @@
---- slug: "american-productivity-fell-4-6-per-cent-in-the-second-quarter" title: "American productivity fell 4.6 per cent in the second quarter" date: "2022-08-09T09:20:00+08:00" categories: [economy] description: "The report on 9 August showed the steepest drop since 1948."
+---
+slug: "american-productivity-fell-4-6-per-cent-in-the-second-quarter"
+title: "American productivity fell 4.6 per cent in the second quarter"
+date: "2022-08-09T09:20:00+08:00"
+categories: [economy]
+description: "The report on 9 August showed the steepest drop since 1948."
 ---
 
 Hours carried the fall. The report said the firms had kept their staff as the output fell, and that the hours had risen. It said the manufacturing had fallen 2 per cent, and that the services had fallen 5. The report said the productivity had fallen for two quarters, and that it had not happened since 1948. Productivity fell after a 7.4 per cent drop in the first quarter. Hours rose 2.6 per cent, output fell 1.4, and unit labour costs rose 10.8. Unit labour costs were 7.7 per cent higher in the year.

@@ -1,4 +1,9 @@
---- slug: "chinas-economy-grows-0-4-per-cent-in-the-second-quarter" title: "China's economy grows 0.4 per cent in the second quarter" date: "2022-07-15T09:20:00+08:00" categories: [economy] description: "The figures published on 15 July showed the weakest quarter since 2020 as lockdowns cut output."
+---
+slug: "chinas-economy-grows-0-4-per-cent-in-the-second-quarter"
+title: "China's economy grows 0.4 per cent in the second quarter"
+date: "2022-07-15T09:20:00+08:00"
+categories: [economy]
+description: "The figures published on 15 July showed the weakest quarter since 2020 as lockdowns cut output."
 ---
 
 Output grew 0.4 per cent in the year to June, the statistics bureau reported on 15 July. The figure was below the 1 per cent forecast and it was the weakest since the first quarter of 2020. The economy contracted 2.6 per cent from the previous quarter, and it was the first quarterly fall since 2020. The figure was below the 1 per cent forecast, and the economy contracted from the previous quarter.

@@ -1,4 +1,9 @@
---- slug: "boeing-posts-a-loss-as-787-deliveries-stall" title: "Boeing posts a loss as 787 deliveries stall" date: "2022-04-27T09:20:00+08:00" categories: [business] description: "The company reported on 27 April a loss and a weaker cash flow."
+---
+slug: "boeing-posts-a-loss-as-787-deliveries-stall"
+title: "Boeing posts a loss as 787 deliveries stall"
+date: "2022-04-27T09:20:00+08:00"
+categories: [business]
+description: "The company reported on 27 April a loss and a weaker cash flow."
 ---
 
 Deliveries carried the loss. The company said it had paused the 787 handovers in February, and that it had resumed them in August. It said the 737 had delivered 88 planes, and that the orders had risen to 4,000. The company said the defence had lost 400 million dollars on a tanker contract. Revenue fell 8 per cent to 14 billion dollars, and 95 planes were delivered. The 787 cost 1.8 billion dollars in the quarter. It was the seventh loss in eight quarters.

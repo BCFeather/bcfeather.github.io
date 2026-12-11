@@ -1,4 +1,9 @@
---- slug: "intels-revenue-falls-22-per-cent" title: "Intel's revenue falls 22 per cent" date: "2022-07-28T09:20:00+08:00" categories: [technology] description: "The chip maker reported on 28 July its worst quarter in a decade and cut its forecast."
+---
+slug: "intels-revenue-falls-22-per-cent"
+title: "Intel's revenue falls 22 per cent"
+date: "2022-07-28T09:20:00+08:00"
+categories: [technology]
+description: "The chip maker reported on 28 July its worst quarter in a decade and cut its forecast."
 ---
 
 Intel reported results for the quarter to June on 28 July, and revenue fell 22 per cent to 15.3 billion dollars. The figure was below the 17.9 billion forecast, and it was the largest fall since 2009. The company lost 454 million dollars, and its shares fell 10 per cent. Revenue fell 22 per cent to 15.3 billion dollars, which is the worst quarter since 2009.

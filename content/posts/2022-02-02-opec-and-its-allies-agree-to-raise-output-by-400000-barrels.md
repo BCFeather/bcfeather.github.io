@@ -1,4 +1,9 @@
---- slug: "opec-and-its-allies-agree-to-raise-output-by-400000-barrels" title: "OPEC and its allies agree to raise output by 400,000 barrels" date: "2022-02-02T09:20:00+08:00" categories: [economy] description: "The group on 2 February stuck to its plan as prices approached 90 dollars."
+---
+slug: "opec-and-its-allies-agree-to-raise-output-by-400000-barrels"
+title: "OPEC and its allies agree to raise output by 400,000 barrels"
+date: "2022-02-02T09:20:00+08:00"
+categories: [economy]
+description: "The group on 2 February stuck to its plan as prices approached 90 dollars."
 ---
 
 Prices carried the meeting. The group said the spare capacity was 4 million barrels a day, and that most of it sat in Saudi Arabia and the Emirates. It said the members had missed their quotas by 800,000 barrels a day in January, and that the shortfall had widened. The group's chairman said the market was tight, and that the inventories were low. The increase matched the plan set in July, leaving cuts of 2.6 million barrels a day. Brent settled at 89 dollars, up 20 per cent in the year. The group's plan dated from July, and the cuts still stood at 2.6 million barrels a day.

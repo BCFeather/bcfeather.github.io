@@ -1,4 +1,9 @@
---- slug: "tsmc-reports-a-record-quarter" title: "TSMC reports a record quarter" date: "2022-07-21T09:20:00+08:00" categories: [technology] description: "The chip maker said on 21 July that revenue had risen 44 per cent and that demand was still above supply."
+---
+slug: "tsmc-reports-a-record-quarter"
+title: "TSMC reports a record quarter"
+date: "2022-07-21T09:20:00+08:00"
+categories: [technology]
+description: "The chip maker said on 21 July that revenue had risen 44 per cent and that demand was still above supply."
 ---
 
 TSMC reported results for the quarter to June on 21 July, and revenue rose 44 per cent to 18.2 billion dollars. The figure was a record, and its profit was 7.6 billion. Its gross margin was 59.1 per cent, and it had been 50 a year earlier. The company said the demand for its most advanced chips was still above supply. Revenue was a record, and profit was 7.6 billion dollars, with a gross margin of 59.1 per cent.

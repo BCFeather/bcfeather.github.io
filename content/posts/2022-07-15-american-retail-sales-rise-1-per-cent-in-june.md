@@ -1,4 +1,9 @@
---- slug: "american-retail-sales-rise-1-per-cent-in-june" title: "American retail sales rise 1 per cent in June" date: "2022-07-15T09:23:00+08:00" categories: [economy] description: "The report published on 15 July showed petrol and cars driving a stronger month."
+---
+slug: "american-retail-sales-rise-1-per-cent-in-june"
+title: "American retail sales rise 1 per cent in June"
+date: "2022-07-15T09:23:00+08:00"
+categories: [economy]
+description: "The report published on 15 July showed petrol and cars driving a stronger month."
 ---
 
 Retail sales rose 1 per cent in June, the Commerce Department reported on 15 July, and the figure was above the 0.9 forecast. The May figure was revised to a fall of 0.1 from a fall of 0.3. Sales were 8.4 per cent above a year earlier, and the volume had begun to fall. The May figure was revised to a fall of 0.1 per cent.

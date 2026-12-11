@@ -1,4 +1,9 @@
---- slug: "american-retail-sales-rose-0-5-per-cent-in-march" title: "American retail sales rose 0.5 per cent in March" date: "2022-04-14T09:23:00+08:00" categories: [economy] description: "The report on 14 April showed spending holding up as petrol eased."
+---
+slug: "american-retail-sales-rose-0-5-per-cent-in-march"
+title: "American retail sales rose 0.5 per cent in March"
+date: "2022-04-14T09:23:00+08:00"
+categories: [economy]
+description: "The report on 14 April showed spending holding up as petrol eased."
 ---
 
 Car dealers carried the gain. The report said the car sales had risen 0.4 per cent, and that the volumes had risen 2. The report said the grocery stores had risen 1.2 per cent, and that the restaurants had risen 1.5. The report said the furniture had fallen 0.3 per cent. The gain followed a February rise of 0.8 per cent and fell short of the 0.6 forecast. Petrol stations fell 0.4 per cent, car dealers rose 0.4 and online sales 1.3. Clothing and online stores did most of the work.

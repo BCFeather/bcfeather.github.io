@@ -1,4 +1,9 @@
---- slug: "eurozone-industrial-output-rises-0-7-per-cent" title: "Eurozone industrial output rises 0.7 per cent" date: "2022-08-12T09:20:00+08:00" categories: [economy] description: "The figures published on 12 August showed a June rebound that masked a weak quarter."
+---
+slug: "eurozone-industrial-output-rises-0-7-per-cent"
+title: "Eurozone industrial output rises 0.7 per cent"
+date: "2022-08-12T09:20:00+08:00"
+categories: [economy]
+description: "The figures published on 12 August showed a June rebound that masked a weak quarter."
 ---
 
 Output rose 0.7 per cent in June from May, the statistics office reported on 12 August. The figure was above the 0.2 forecast, and the May figure was revised to a rise of 0.1. Output was 3.2 per cent above a year earlier, and it had fallen 0.3 in the second quarter.

@@ -1,4 +1,9 @@
---- slug: "microglia-dissolve-the-net-that-keeps-pain-quiet" title: "Microglia dissolve the net that keeps pain quiet" date: "2022-05-26T09:40:00+08:00" categories: [science] description: "After nerve injury, microglia in the spinal cord degrade the perineuronal nets around spinoparabrachial projection neurons, and that degradation raises the activity of those neurons and produces pain hypersensitivity."
+---
+slug: "microglia-dissolve-the-net-that-keeps-pain-quiet"
+title: "Microglia dissolve the net that keeps pain quiet"
+date: "2022-05-26T09:40:00+08:00"
+categories: [science]
+description: "After nerve injury, microglia in the spinal cord degrade the perineuronal nets around spinoparabrachial projection neurons, and that degradation raises the activity of those neurons and produces pain hypersensitivity."
 ---
 
 Perineuronal nets are lattices of chondroitin sulfate proteoglycan that wrap the soma and proximal dendrites of certain neurons, and their function is usually described as structural, a scaffold that stabilizes a mature circuit. A paper has given them a role in pain. That role is now extended into the signalling that a neuron receives from its immediate environment, and the environment in the dorsal horn turns out to be a gate for the transmission of pain.

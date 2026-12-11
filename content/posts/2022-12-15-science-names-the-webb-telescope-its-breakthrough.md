@@ -1,11 +1,11 @@
 ---
 slug: "science-names-the-webb-telescope-its-breakthrough"
-title: "Six and a half metres of gold: Science names the Webb telescope its breakthrough"
+title: "Webb telescope wins the year's breakthrough award for its first images"
 date: "2022-12-15T18:03:00+08:00"
 categories: [science]
 description: "*Science* names the James Webb Space Telescope its breakthrough of 2022, after a first year of images and disputed atmosphere results."
 ---
-Announcement came from the journal on 15 December, and the choice was the least surprising of its recent decisions. The telescope had been launched on Christmas Day in 2021, and its first full-colour images had been published in July. Between those two dates the instrument had unfolded in space, cooled to its operating temperature and begun to work. Each of those steps had been designed to be performed without a human hand nearby, and any of them could have ended the mission.
+The announcement came from the journal on 15 December, and the choice was the least surprising of its recent decisions. The telescope had been launched on Christmas Day in 2021, and its first full-colour images had been published in July. Between those two dates the instrument had unfolded in space, cooled to its operating temperature and begun to work. Each of those steps had been designed to be performed without a human hand nearby, and any of them could have ended the mission.
 
 The mirror is the size of the claim. Eighteen hexagonal segments, gold-coated, combine into a surface six and a half metres across, and they have to hold their shape to a fraction of the wavelength of the light they collect. Engineers adjusted them in space with motors that move in steps of a few nanometres, and the alignment was completed in weeks rather than in the months that had been allowed. The surface has to stay in shape while the telescope turns and while the temperature of the structure changes. One segment had to be driven through more than a hundred steps before the figure was right.
 

@@ -1,4 +1,9 @@
---- slug: "apple-posts-a-record-quarter" title: "Apple posts a record quarter" date: "2022-01-27T09:20:00+08:00" categories: [technology] description: "The company reported on 27 January its best revenue as phones sold well."
+---
+slug: "apple-posts-a-record-quarter"
+title: "Apple posts a record quarter"
+date: "2022-01-27T09:20:00+08:00"
+categories: [technology]
+description: "The company reported on 27 January its best revenue as phones sold well."
 ---
 
 Phones carried the quarter. The revenue from the iPhone rose 9 per cent, and it accounted for 58 per cent of the total. The services rose 24 per cent, and the wearables rose 13. The company said the supply of chips had limited the sales, and that the demand was stronger than the supply. Revenue was 11 per cent above a year earlier, and profit 34.6 billion dollars. The margin was 43 per cent, and shares rose 5 per cent after the report. The company's cash reached 200 billion dollars, and it said demand in China held up.

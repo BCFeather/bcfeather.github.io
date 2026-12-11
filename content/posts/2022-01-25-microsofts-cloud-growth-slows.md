@@ -1,4 +1,9 @@
---- slug: "microsofts-cloud-growth-slows" title: "Microsoft's cloud growth slows" date: "2022-01-25T09:20:00+08:00" categories: [technology] description: "The company reported on 25 January a 46 per cent rise for Azure."
+---
+slug: "microsofts-cloud-growth-slows"
+title: "Microsoft's cloud growth slows"
+date: "2022-01-25T09:20:00+08:00"
+categories: [technology]
+description: "The company reported on 25 January a 46 per cent rise for Azure."
 ---
 
 A slowdown was expected, with Azure growth guided 5 points lower as data centre costs rose. Its chief financial officer said the demand was strong, and that the supply of chips was the limit. The company said it would spend 15 billion dollars on data centres in the year. Revenue beat the 50.9 billion forecast, and the shares fell 2 per cent after the report. Cloud revenue rose 26 per cent, and Azure 46 against 50 in the previous quarter. The quarter's profit was 18.8 billion dollars, and revenue 51.7 billion.

@@ -1,4 +1,9 @@
---- slug: "german-business-confidence-falls-to-92-3" title: "German business confidence falls to 92.3" date: "2022-06-23T09:20:00+08:00" categories: [economy] description: "The survey published on 23 June showed firms expecting a recession as gas supplies tightened."
+---
+slug: "german-business-confidence-falls-to-92-3"
+title: "German business confidence falls to 92.3"
+date: "2022-06-23T09:20:00+08:00"
+categories: [economy]
+description: "The survey published on 23 June showed firms expecting a recession as gas supplies tightened."
 ---
 
 Its index fell to 92.3 in June from 93 in May, the institute reported on 23 June. The reading was the lowest since the first lockdown of 2020, and it was below the 92.9 forecast. The index for expectations was 85.8, and it had been 86.9. The index for current conditions was 99.3. The expectations index was 85.8, and it was the lowest since 2020.

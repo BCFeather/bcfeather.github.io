@@ -1,4 +1,9 @@
---- slug: "american-job-openings-fall-to-11-25-million" title: "American job openings fall to 11.25 million" date: "2022-07-06T09:20:00+08:00" categories: [economy] description: "The May survey published on 6 July showed vacancies easing from the record of March."
+---
+slug: "american-job-openings-fall-to-11-25-million"
+title: "American job openings fall to 11.25 million"
+date: "2022-07-06T09:20:00+08:00"
+categories: [economy]
+description: "The May survey published on 6 July showed vacancies easing from the record of March."
 ---
 
 There were 11.25 million job openings at the end of May, the Bureau of Labor Statistics reported on 6 July. The figure was below the 11.5 million of April and below the record of 11.9 in March. The ratio of openings to unemployed people was 1.9, and it had been 2 in March. The quits rate was 2.8 per cent, and 4.3 million people left their jobs. The figure was below the record of 11.9 million in March, and the ratio had fallen.

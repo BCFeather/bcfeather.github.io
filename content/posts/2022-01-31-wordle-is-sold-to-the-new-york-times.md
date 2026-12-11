@@ -1,7 +1,12 @@
---- slug: "wordle-is-sold-to-the-new-york-times" title: "Wordle is sold to the New York Times" date: "2022-01-31T09:20:00+08:00" categories: [culture] description: "The newspaper reported on 31 January that it had bought the game for a low seven-figure sum."
+---
+slug: "wordle-is-sold-to-the-new-york-times"
+title: "Wordle is sold to the New York Times"
+date: "2022-01-31T09:20:00+08:00"
+categories: [culture]
+description: "The newspaper reported on 31 January that it had bought the game for a low seven-figure sum."
 ---
 
-He had made it for his partner, and he released it in October. He said he had not expected the game to spread, and that he had made it in a week. He said he would donate some of the money to charity. The price was in the low seven figures, and 11 million plays a day were counted in January. The newspaper said the game would stay free.
+Josh Wardle made Wordle for his partner and released it in October. He said he had not expected the game to spread, and that he had built it in a week. *The New York Times* bought it in January for a price in the low seven figures, and 11 million plays a day were counted that month. Wardle said he would give some of the money to charity, and the paper said the game would stay free.
 
 Six tries to guess a five letter word is the whole of the game. It shows the letters in green, yellow and grey, and it can be played once a day. The engineer said the limit was deliberate, and that it made the game a habit. The newspaper said it would not change the rules. It was made by a software engineer in Brooklyn for his partner, and released in October. He said he had made it in a week and would give some of the money to charity.
 

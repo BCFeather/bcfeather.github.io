@@ -1,4 +1,9 @@
---- slug: "american-consumer-sentiment-falls-to-62-8" title: "American consumer sentiment falls to 62.8" date: "2022-02-25T09:30:00+08:00" categories: [economy] description: "The survey on 25 February showed the lowest reading in a decade."
+---
+slug: "american-consumer-sentiment-falls-to-62-8"
+title: "American consumer sentiment falls to 62.8"
+date: "2022-02-25T09:30:00+08:00"
+categories: [economy]
+description: "The survey on 25 February showed the lowest reading in a decade."
 ---
 
 Inflation was the concern. The survey said the consumers had reported paying 20 per cent more for food, and 40 per cent more for petrol. It said the buying plans for cars and for homes had fallen to their lowest since 1980. The university's economist said the confidence had fallen with the inflation, and that the war would cut it further. The index fell to 62.8 from 67.2, the lowest since November 2011. Expectations fell to 57.4, current conditions rose to 68.2, and consumers expected 4.3 per cent inflation. The reading was the lowest since November 2011, and above the 61.7 forecast.

@@ -1,4 +1,9 @@
---- slug: "american-employers-add-390000-jobs-in-may" title: "American employers add 390,000 jobs in May" date: "2022-06-10T09:23:00+08:00" categories: [economy] description: "The report published on 3 June showed hiring holding up and unemployment at 3.6 per cent."
+---
+slug: "american-employers-add-390000-jobs-in-may"
+title: "American employers add 390,000 jobs in May"
+date: "2022-06-10T09:23:00+08:00"
+categories: [economy]
+description: "The report published on 3 June showed hiring holding up and unemployment at 3.6 per cent."
 ---
 
 Employers added 390,000 jobs in May, the government reported on 3 June, and the figure was above the 328,000 forecast. The unemployment rate stayed at 3.6 per cent, which is the lowest since the pandemic began. The previous two months were revised down by 22,000 in total, and the three-month average was 408,000. The workforce grew by 200,000, and the participation rate rose to 62.3 per cent.

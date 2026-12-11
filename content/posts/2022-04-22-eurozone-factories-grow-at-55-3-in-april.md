@@ -1,4 +1,9 @@
---- slug: "eurozone-factories-grow-at-55-3-in-april" title: "Eurozone factories grow at 55.3 in April" date: "2022-04-22T09:20:00+08:00" categories: [economy] description: "The survey on 22 April showed growth slowing as costs rose."
+---
+slug: "eurozone-factories-grow-at-55-3-in-april"
+title: "Eurozone factories grow at 55.3 in April"
+date: "2022-04-22T09:20:00+08:00"
+categories: [economy]
+description: "The survey on 22 April showed growth slowing as costs rose."
 ---
 
 Costs carried the concern. The survey said the firms had reported the energy and the metals as the worst costs, and that the suppliers had taken longer to deliver. It said the German firms had cut output as the gas prices rose, and that the French firms had held up. The survey said the export orders had fallen for the second month. The index fell from 56.5 to the lowest since January 2021, above the 54.9 forecast. Output fell to 53.1, new orders to 52.7, and prices reached a record 84.6. The survey was taken in the second half of April.

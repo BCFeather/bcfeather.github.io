@@ -1,4 +1,9 @@
---- slug: "american-retail-sales-rise-0-9-per-cent-in-may" title: "American retail sales rise 0.9 per cent in May" date: "2022-06-15T09:23:00+08:00" categories: [economy] description: "The report published on 15 June showed spending holding up as petrol and cars sold more."
+---
+slug: "american-retail-sales-rise-0-9-per-cent-in-may"
+title: "American retail sales rise 0.9 per cent in May"
+date: "2022-06-15T09:23:00+08:00"
+categories: [economy]
+description: "The report published on 15 June showed spending holding up as petrol and cars sold more."
 ---
 
 Retail sales rose 0.9 per cent in May, the Commerce Department reported on 15 June, and the figure was above the 0.2 forecast. The previous month was revised up to a rise of 0.9 from 0.7. Sales were 12 per cent higher than a year earlier, and they were a record in dollar terms. The figure was above the 0.2 forecast, and April was revised up to a rise of 0.9.

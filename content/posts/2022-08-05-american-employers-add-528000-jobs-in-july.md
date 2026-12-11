@@ -1,4 +1,9 @@
---- slug: "american-employers-add-528000-jobs-in-july" title: "American employers add 528,000 jobs in July" date: "2022-08-05T09:23:00+08:00" categories: [economy] description: "The report published on 5 August showed hiring surging and unemployment at 3.5 per cent."
+---
+slug: "american-employers-add-528000-jobs-in-july"
+title: "American employers add 528,000 jobs in July"
+date: "2022-08-05T09:23:00+08:00"
+categories: [economy]
+description: "The report published on 5 August showed hiring surging and unemployment at 3.5 per cent."
 ---
 
 Employers added 528,000 jobs in July, the government reported on 5 August, and the figure was more than double the 250,000 forecast. The unemployment rate fell to 3.5 per cent, which is the lowest since February 2020. The figure had been 3.6 for four months, and the number of unemployed people was 5.7 million. Health care added 96,000 jobs, and leisure and hospitality the same. The figure was more than double the 250,000 forecast, and the rate fell to 3.5 per cent.

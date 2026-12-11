@@ -1,4 +1,9 @@
---- slug: "the-bank-of-england-raises-rates-to-1-75-per-cent" title: "Bank of England raises rates to 1.75 per cent" date: "2022-08-05T09:20:00+08:00" categories: [economy] description: "The bank moved on 4 August by 50 basis points and forecast a recession lasting five quarters."
+---
+slug: "the-bank-of-england-raises-rates-to-1-75-per-cent"
+title: "Bank of England raises rates to 1.75 per cent"
+date: "2022-08-05T09:20:00+08:00"
+categories: [economy]
+description: "The bank moved on 4 August by 50 basis points and forecast a recession lasting five quarters."
 ---
 
 A rise of 50 basis points on 4 August took the bank's rate to 1.75 per cent, the highest since 2008. It was the sixth rise since December, and it was the largest single rise since 1995. The committee voted 8 to 1 for the rise, and one member wanted 25 points.

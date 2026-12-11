@@ -1,4 +1,9 @@
---- slug: "american-retail-sales-flat-in-july" title: "American retail sales flat in July" date: "2022-08-17T09:20:00+08:00" categories: [economy] description: "The report published on 17 August showed spending unchanged as petrol prices fell."
+---
+slug: "american-retail-sales-flat-in-july"
+title: "American retail sales flat in July"
+date: "2022-08-17T09:20:00+08:00"
+categories: [economy]
+description: "The report published on 17 August showed spending unchanged as petrol prices fell."
 ---
 
 Retail sales were unchanged in July, the Commerce Department reported on 17 August, and the forecast had been a rise of 0.1 per cent. Sales were 10 per cent above a year earlier, and the volume had fallen 1 per cent. The June figure was revised to a rise of 0.8, and sales were 10 per cent above a year earlier.

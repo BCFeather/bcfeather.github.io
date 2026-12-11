@@ -1,4 +1,9 @@
---- slug: "american-retail-sales-rise-3-8-per-cent-in-january" title: "American retail sales rise 3.8 per cent in January" date: "2022-02-16T09:23:00+08:00" categories: [economy] description: "The report on 16 February showed a rebound after December's fall."
+---
+slug: "american-retail-sales-rise-3-8-per-cent-in-january"
+title: "American retail sales rise 3.8 per cent in January"
+date: "2022-02-16T09:23:00+08:00"
+categories: [economy]
+description: "The report on 16 February showed a rebound after December's fall."
 ---
 
 All 13 categories rose, and the report said the gain was the largest since March 2021. The rebound was broad. Sales were 3.2 per cent above their level before the pandemic, and they had risen 12 per cent in the year. Economists said the consumers had spent their savings, and that the demand had shifted back to goods. The gain was far above the 2.1 forecast, and it followed a December fall of 2.5. Car dealers rose 4.5 per cent, furniture 7.2, online 14 and department stores 9.2.

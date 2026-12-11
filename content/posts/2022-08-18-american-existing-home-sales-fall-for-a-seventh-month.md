@@ -1,4 +1,9 @@
---- slug: "american-existing-home-sales-fall-for-a-seventh-month" title: "American existing home sales fall for a seventh month" date: "2022-08-18T09:23:00+08:00" categories: [economy] description: "The report published on 18 August showed sales at 4.8 million, the lowest since 2020."
+---
+slug: "american-existing-home-sales-fall-for-a-seventh-month"
+title: "American existing home sales fall for a seventh month"
+date: "2022-08-18T09:23:00+08:00"
+categories: [economy]
+description: "The report published on 18 August showed sales at 4.8 million, the lowest since 2020."
 ---
 
 Sales of existing homes fell 5.9 per cent in July to an annual rate of 4.81 million, the National Association of Realtors reported on 18 August. The figure was the lowest since November 2015, and it was the sixth consecutive monthly fall. Sales were 22 per cent below a year earlier, and the median price was 403,800 dollars, up 10.8 per cent. The figure was the lowest since November 2015, and sales were 22 per cent below a year earlier.

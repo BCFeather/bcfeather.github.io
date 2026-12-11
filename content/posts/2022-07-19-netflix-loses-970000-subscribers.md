@@ -1,4 +1,9 @@
---- slug: "netflix-loses-970000-subscribers" title: "Netflix loses 970,000 subscribers" date: "2022-07-19T09:20:00+08:00" categories: [business] description: "The company reported on 19 July that growth had stalled and that it would launch an advertising tier."
+---
+slug: "netflix-loses-970000-subscribers"
+title: "Netflix loses 970,000 subscribers"
+date: "2022-07-19T09:20:00+08:00"
+categories: [business]
+description: "The company reported on 19 July that growth had stalled and that it would launch an advertising tier."
 ---
 
 Netflix reported results for the quarter to June on 19 July, and it lost 970,000 subscribers. The figure was smaller than the 2 million loss it had forecast in April, and it was the second quarterly fall. Revenue rose 8.6 per cent to 7.97 billion dollars, and profit was 1.4 billion. The loss was smaller than the 2 million it had forecast in April, and revenue rose 8.6 per cent.

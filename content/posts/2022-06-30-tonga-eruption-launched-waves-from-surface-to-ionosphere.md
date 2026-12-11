@@ -1,4 +1,9 @@
---- slug: "tonga-eruption-launched-waves-from-surface-to-ionosphere" title: "Tonga eruption launched waves from the surface to the ionosphere" date: "2022-06-30T10:20:00+08:00" categories: [science] description: "Satellite and ground-based instruments tracked the global wave response to Hunga Tonga-Hunga Ha'apai, with Lamb waves at 318 metres per second at the surface and gravity waves at 238 to 269 metres per second in the stratosphere, speeds never before seen at those heights."
+---
+slug: "tonga-eruption-launched-waves-from-surface-to-ionosphere"
+title: "Tonga eruption launched waves from the surface to the ionosphere"
+date: "2022-06-30T10:20:00+08:00"
+categories: [science]
+description: "Satellite and ground-based instruments tracked the global wave response to Hunga Tonga-Hunga Ha'apai, with Lamb waves at 318 metres per second at the surface and gravity waves at 238 to 269 metres per second in the stratosphere, speeds never before seen at those heights."
 ---
 
 The eruption of Hunga Tonga-Hunga Ha'apai in January 2022 was the largest explosive event in the atmosphere since Krakatoa, and the waves it launched circled the planet several times. An instrument network that did not exist in 1883 recorded the response from the sea surface to the ionosphere. The event also injected water vapour into the stratosphere, and that injection is a separate story, but the wave response is what the instruments recorded with the most precision.

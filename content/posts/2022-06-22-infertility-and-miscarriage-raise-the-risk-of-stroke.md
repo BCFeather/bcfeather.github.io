@@ -1,4 +1,9 @@
---- slug: "infertility-and-miscarriage-raise-the-risk-of-stroke" title: "Infertility and miscarriage raise the risk of stroke" date: "2022-06-22T09:45:00+08:00" categories: [science] description: "In 618,851 women pooled across seven countries, infertility carried a hazard ratio of 1.14 for non-fatal stroke, three or more miscarriages 1.35 for non-fatal and 1.82 for fatal stroke, and stillbirth 1.31 for non-fatal stroke."
+---
+slug: "infertility-and-miscarriage-raise-the-risk-of-stroke"
+title: "Infertility and miscarriage raise the risk of stroke"
+date: "2022-06-22T09:45:00+08:00"
+categories: [science]
+description: "In 618,851 women pooled across seven countries, infertility carried a hazard ratio of 1.14 for non-fatal stroke, three or more miscarriages 1.35 for non-fatal and 1.82 for fatal stroke, and stillbirth 1.31 for non-fatal stroke."
 ---
 
 Reproductive history is recorded in every obstetric file and used in almost no cardiovascular assessment, and the question is whether that history carries information about the risk of stroke decades later. A pooled analysis of individual participant data says that it does. A history that is recorded in every obstetric file is a history that a cardiologist rarely reads, and the paper quantifies what is being missed.

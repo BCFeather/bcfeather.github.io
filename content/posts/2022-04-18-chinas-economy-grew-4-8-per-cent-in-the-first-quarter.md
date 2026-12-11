@@ -1,4 +1,9 @@
---- slug: "chinas-economy-grew-4-8-per-cent-in-the-first-quarter" title: "China's economy grew 4.8 per cent in the first quarter" date: "2022-04-18T09:20:00+08:00" categories: [economy] description: "The figures on 18 April showed growth holding as lockdowns began."
+---
+slug: "chinas-economy-grew-4-8-per-cent-in-the-first-quarter"
+title: "China's economy grew 4.8 per cent in the first quarter"
+date: "2022-04-18T09:20:00+08:00"
+categories: [economy]
+description: "The figures on 18 April showed growth holding as lockdowns began."
 ---
 
 Factories carried the gain. The office said the industrial output had risen 6.5 per cent in the quarter, and that the car output had risen 7. The office said the steel had risen 3 per cent, and that the electronics had risen 12. The office said the exports had risen 15 per cent in the quarter, and that the ports had cleared their backlog. Output beat the 4.4 forecast but was down from 4.0 in the fourth quarter. Retail sales rose 3.3 per cent in March, and industrial output 5. The office said the lockdowns had cut trade in March.
