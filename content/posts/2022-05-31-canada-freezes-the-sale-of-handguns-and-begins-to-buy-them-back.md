@@ -1,7 +1,7 @@
 ---
 slug: "canada-freezes-the-sale-of-handguns-and-begins-to-buy-them-back"
 title: "Canada freezes the sale of handguns and begins to buy them back"
-date: "2022-05-30T16:00:00+08:00"
+date: "2022-05-31T00:20:00+08:00"
 categories: [news]
 description: "The measure would stop new purchases rather than confiscate existing weapons, and it came days after the government introduced a bill to remove licences from people who commit domestic violence."
 ---

@@ -1,0 +1,19 @@
+---
+slug: "the-january-6-committee-opens-its-hearings-with-footage-and-a-police-officer"
+title: "The January 6 committee opens its hearings with footage and a police officer's account"
+date: "2022-06-10T09:40:00+08:00"
+categories: [news]
+description: "The first prime-time session put the attack on screen minute by minute and heard from an officer who was knocked unconscious, while the panel said the president watched and did nothing for 187 minutes."
+---
+
+The House committee investigating the attack on the Capitol held its first prime-time hearing on 9 June and used it to establish a narrative rather than to present new documents. The panel showed previously unseen footage from the security cameras and from a documentary crew that had been following the Proud Boys, and it heard testimony from Caroline Edwards, a Capitol Police officer who was knocked unconscious and suffered a brain injury. The chairman, Bennie Thompson, said the attack was the result of a conspiracy to overturn an election, and the vice-chair, Liz Cheney, addressed the Republicans who had refused to appear.
+
+The structure of the hearing was designed for a television audience. Each member was given a single line of argument and a short set of clips, and the committee used its own staff to question witnesses instead of relying on the alternating five-minute rounds that House hearings usually use. That format produced a session in which the argument unfolded in order, and it also produced the most striking moment of the night, when Edwards described slipping on blood and other officers' injuries while she tried to hold a doorway.
+
+Cheney's statement was the one that the Republican Party had to answer. She said that the president had been told repeatedly that the plan to send alternate electors was illegal, that his own attorney general had called the claims false, and that he had watched the attack on television for a hundred and eighty-seven minutes before telling the rioters to go home. She invited the former officials who had resigned to testify, and she said that the committee would present evidence that some of them had been pressured to stay silent.
+
+The documentary footage came from Nick Quested, a British filmmaker who had been filming the Proud Boys before the attack. His material showed members of the group moving towards the Capitol and meeting another group, the Oath Keepers, in a garage the night before, and the committee used it to argue that the two groups were coordinating rather than acting spontaneously. The Justice Department has charged members of both organisations with seditious conspiracy, and the first trials began later in the year.
+
+What the hearing did not do was produce a witness who could describe the president's state of mind from inside the room. The committee's case rests on documents and on testimony from aides, and the aides closest to him were the ones who declined to appear. The panel said it would hold them in contempt if they continued to refuse, and the referrals it made became part of the record that the Justice Department would eventually have to consider.
+
+Four more hearings were scheduled for the following weeks, each on a theme, and the committee said it would publish a final report before the end of the year. The political effect was immediate and narrow. The hearings were watched by about twenty million people on the first night, which is a large audience for a congressional proceeding and a small one for a country of three hundred and thirty million, and the Republican leadership described them as a partisan exercise within hours.

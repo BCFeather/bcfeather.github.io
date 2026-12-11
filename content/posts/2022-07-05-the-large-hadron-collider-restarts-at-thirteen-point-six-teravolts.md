@@ -1,7 +1,7 @@
 ---
 slug: "the-large-hadron-collider-restarts-at-thirteen-point-six-teravolts"
 title: "The Large Hadron Collider restarts at 13.6 teravolts after three years of rebuilding the injectors"
-date: "2022-07-05T14:25:00+08:00"
+date: "2022-07-05T17:20:00+08:00"
 categories: [science]
 description: "CERN brought proton beams into collision at the highest energy the machine has reached, after a shutdown that replaced the injector chain and upgraded three of the four detectors."
 ---

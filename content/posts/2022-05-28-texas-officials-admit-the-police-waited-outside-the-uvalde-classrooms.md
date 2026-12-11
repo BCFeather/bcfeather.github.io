@@ -1,7 +1,7 @@
 ---
 slug: "texas-officials-admit-the-police-waited-outside-the-uvalde-classrooms"
 title: "Texas officials admit that police waited outside the Uvalde classrooms for more than an hour"
-date: "2022-05-27T22:20:00+08:00"
+date: "2022-05-28T01:20:00+08:00"
 categories: [news]
 description: "The head of the state police said the commander made the wrong decision as nineteen children were shot, and the account contradicted what the agencies had said in the first three days."
 ---

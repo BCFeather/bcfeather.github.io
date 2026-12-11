@@ -1,7 +1,7 @@
 ---
 slug: "madeleine-albright-dies-at-eighty-four"
 title: "Madeleine Albright, the first woman to run American diplomacy, dies at eighty-four"
-date: "2022-03-23T10:05:00+08:00"
+date: "2022-03-24T01:10:00+08:00"
 categories: [news]
 description: "The refugee from Prague who became secretary of state argued for intervention in Kosovo and called America the indispensable nation, and she kept teaching until the end of her life."
 ---

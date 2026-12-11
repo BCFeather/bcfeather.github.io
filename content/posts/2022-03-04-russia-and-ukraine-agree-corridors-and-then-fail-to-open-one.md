@@ -1,7 +1,7 @@
 ---
 slug: "russia-and-ukraine-agree-corridors-and-then-fail-to-open-one"
 title: "Russia and Ukraine agree on evacuation corridors and fail to open one at Mariupol"
-date: "2022-03-03T18:20:00+08:00"
+date: "2022-03-04T02:50:00+08:00"
 categories: [news]
 description: "The second round of talks ended with a deal on humanitarian routes and a temporary halt to firing near them, and the first attempt to move civilians out of Mariupol collapsed within hours."
 ---

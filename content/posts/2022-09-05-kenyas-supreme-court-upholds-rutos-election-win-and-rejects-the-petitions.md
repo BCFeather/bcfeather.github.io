@@ -1,7 +1,7 @@
 ---
 slug: "kenyas-supreme-court-upholds-rutos-election-win-and-rejects-the-petitions"
 title: "Kenya's Supreme Court upholds Ruto's election win and rejects every petition against it"
-date: "2022-09-05T13:15:00+08:00"
+date: "2022-09-05T18:20:00+08:00"
 categories: [news]
 description: "A seven-judge bench ruled unanimously that the August count was conducted lawfully, ending Raila Odinga's challenge three weeks before the inauguration."
 ---

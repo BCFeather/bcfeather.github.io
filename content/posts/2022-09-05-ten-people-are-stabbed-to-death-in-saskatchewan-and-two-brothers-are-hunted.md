@@ -1,7 +1,7 @@
 ---
 slug: "ten-people-are-stabbed-to-death-in-saskatchewan-and-two-brothers-are-hunted"
 title: "Ten people are stabbed to death in Saskatchewan and the police hunt two brothers"
-date: "2022-09-04T21:40:00+08:00"
+date: "2022-09-05T06:40:00+08:00"
 categories: [news]
 description: "Attacks in the James Smith Cree Nation and the village of Weldon left ten dead and at least fifteen injured, and an emergency alert named Damien and Myles Sanderson as suspects."
 ---

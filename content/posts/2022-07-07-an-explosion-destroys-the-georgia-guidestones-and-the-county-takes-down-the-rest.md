@@ -1,7 +1,7 @@
 ---
 slug: "an-explosion-destroys-the-georgia-guidestones-and-the-county-takes-down-the-rest"
 title: "An explosion destroys the Georgia Guidestones and the county takes down the rest of the monument"
-date: "2022-07-06T07:55:00+08:00"
+date: "2022-07-07T03:20:00+08:00"
 categories: [news]
 description: "A predawn blast broke one of the granite slabs at the roadside monument in Elberton, and the county demolished the remaining structure the same afternoon on safety grounds."
 ---

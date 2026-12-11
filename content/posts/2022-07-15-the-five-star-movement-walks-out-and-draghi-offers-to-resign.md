@@ -1,7 +1,7 @@
 ---
 slug: "the-five-star-movement-walks-out-and-draghi-offers-to-resign"
 title: "The Five Star Movement walks out of a Senate vote and Draghi offers to resign the same evening"
-date: "2022-07-14T20:15:00+08:00"
+date: "2022-07-15T01:10:00+08:00"
 categories: [news]
 description: "Five Star senators stayed away from a confidence vote on an aid package, and the prime minister told the president that a coalition without that party could not continue."
 ---

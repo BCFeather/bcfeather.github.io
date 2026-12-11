@@ -1,7 +1,7 @@
 ---
 slug: "germany-puts-two-hundred-billion-euros-behind-a-gas-price-brake"
 title: "Germany puts two hundred billion euros behind a gas price brake"
-date: "2022-09-29T15:10:00+08:00"
+date: "2022-09-29T21:30:00+08:00"
 categories: [economy]
 description: "Olaf Scholz announced a fund running to 2024 that will cap household and industrial gas bills, financed through the economic stabilisation fund outside the regular budget."
 ---

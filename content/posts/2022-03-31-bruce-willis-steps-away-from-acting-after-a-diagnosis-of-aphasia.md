@@ -1,7 +1,7 @@
 ---
 slug: "bruce-willis-steps-away-from-acting-after-a-diagnosis-of-aphasia"
 title: "Bruce Willis steps away from acting after a diagnosis of aphasia"
-date: "2022-03-30T19:40:00+08:00"
+date: "2022-03-31T05:40:00+08:00"
 categories: [culture]
 description: "His family announced the decision in a joint statement, and the Razzie awards withdrew a category mocking his recent films the same week."
 ---

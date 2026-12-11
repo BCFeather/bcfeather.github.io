@@ -1,7 +1,7 @@
 ---
 slug: "india-says-a-missile-flew-into-pakistan-by-accident"
 title: "India says a missile flew into Pakistan by accident and Pakistan demands a joint inquiry"
-date: "2022-03-11T16:40:00+08:00"
+date: "2022-03-11T19:30:00+08:00"
 categories: [news]
 description: "The missile travelled about a hundred and twenty kilometres into Punjab without a warhead going off, and New Delhi called it a malfunction while Islamabad asked why nobody noticed for a day."
 ---
