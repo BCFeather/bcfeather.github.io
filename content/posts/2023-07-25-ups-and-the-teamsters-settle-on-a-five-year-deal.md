@@ -1,7 +1,7 @@
 ---
 slug: "ups-and-the-teamsters-settle-on-a-five-year-deal"
 title: "UPS and the Teamsters settle on a five-year deal covering 340,000 workers"
-date: "2024-01-01T18:15:00+08:00"
+date: "2023-07-25T18:15:00+08:00"
 categories: [economy]
 description: "A tentative national agreement averted a strike due on 1 August, lifting part-time pay to at least 21 dollars an hour and putting air conditioning in delivery vehicles bought from 2024."
 ---
