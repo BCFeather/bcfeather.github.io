@@ -1,6 +1,6 @@
 ---
-slug: "a-coral-inherits-its-bleaching-threshold-from-the-alga-it-hosts"
-title: "A coral inherits its bleaching threshold from the alga it hosts"
+slug: "the-alga-decides-how-much-heat-a-coral-can-take"
+title: "The alga decides how much heat a coral can take"
 date: "2026-02-11T13:45:00+08:00"
 categories: [science]
 description: "Transplanting symbionts between reefs moved the temperature at which a coral expels them by more than a degree, which makes the partnership rather than the animal the unit that sets heat tolerance."
