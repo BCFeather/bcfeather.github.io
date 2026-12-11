@@ -14,6 +14,6 @@ The evolution is directed and continuous, and the authors select for insertion o
 
 The authors demonstrate insertion at several therapeutically relevant sites and in several cell types. Relevance is a judgement, and the sites chosen are the ones where a known mutation causes a loss of function. A site is relevant when a clinic already wants to correct it. Several cell types is the evidence that the system is not specific to one line. A line is a convenience, and a therapy needs a primary cell. A primary cell is where a therapy would be used, and a line is where a tool is tested.
 
-Off-target insertion is the risk that any integrating enzyme carries, and the authors map the sites where insertion occurred. A map is the evidence that a claim about specificity rests on, and the paper reports one. Off-target mapping is the standard that integrating enzymes are held to. A map is what a claim about specificity rests on.
+Off-target insertion is the risk that any integrating enzyme carries, and the authors map the sites where insertion occurred. A map is the evidence that a claim about specificity rests on, and the paper reports one. Off-target mapping is the standard that integrating enzymes are held to.
 
 What the paper establishes is that a bacterial transposase can be evolved into a mammalian tool. The step from a tool to a therapy is the delivery, and delivery is where integrating enzymes have failed before. Delivery is where integrating enzymes have failed, and it is the step that a programme would face.

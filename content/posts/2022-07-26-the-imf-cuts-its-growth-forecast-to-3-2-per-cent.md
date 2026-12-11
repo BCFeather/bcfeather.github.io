@@ -16,4 +16,4 @@ He said the world had not faced a combination of weak growth and high inflation 
 
 The fund's forecast proved too pessimistic. The reason was the strength of the American consumer, the reopening of China and the fall in the price of energy. The fund had cut its forecast in January, in April and in July. Its chief economist said the revisions had been driven by the war and by the lockdowns, and that the fund would update the numbers in October. Growth came in at 3.5 per cent in 2022 and 3 per cent in 2023, above the fund's forecast.
 
-Its October report cut the forecast for 2023 to 2.7 per cent. The fund said the risk of a recession had risen, and that the poor countries would bear the cost. Its forecast for 2024 was 2.9 per cent, and the actual growth was 3.2. The October report cut 2023 to 2.7 per cent, and the forecast for 2024 was 2.9.
+The fund said the risk of a recession had risen, and that the poor countries would bear the cost. Its forecast for 2024 was 2.9 per cent, and the actual growth was 3.2. The October report cut 2023 to 2.7 per cent, and the forecast for 2024 was 2.9.

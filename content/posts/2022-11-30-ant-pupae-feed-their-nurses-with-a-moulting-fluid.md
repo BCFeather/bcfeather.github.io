@@ -14,7 +14,7 @@ Parental care is the behaviour, and the authors show that the fluid elicits it. 
 
 Milk is the authors' analogy, since a secretion that feeds the young is a mammalian trait. An ant that feeds its pupa and eats the product is a different arrangement. The fluid goes from the pupa to the adult, which is the reverse of milk. The authors note the direction. A direction that is reversed is unusual and it suggests that the pupa is the sender and the adult is the receiver.
 
-Evolution is the question, since a solitary insect has the same moulting fluid and it does not share it. The authors compare species. A species that is solitary discards the fluid. A social one has repurposed it. The repurposing is the innovation. A species that is solitary has the same gland and it discards the fluid, and the comparison is the evidence for repurposing.
+Evolution is the question, since a solitary insect has the same moulting fluid and it does not share it. The authors compare species. A social one has repurposed it. The repurposing is the innovation. A species that is solitary has the same gland and it discards the fluid, and the comparison is the evidence for repurposing.
 
 Reverse engineering is the method, and the authors start from the behaviour and they work back to the chemistry. A screen of the fluid identifies the compounds. The authors test the candidates on adults.
 

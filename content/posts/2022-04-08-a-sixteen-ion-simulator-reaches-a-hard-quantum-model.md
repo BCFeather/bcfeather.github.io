@@ -14,7 +14,7 @@ Two familiar models are combined here: the Rabi model, in which a single two-lev
 
 Its experiment observed the ground-state transition by quenching the coupling strength slowly enough to follow the state, and measured the dynamics in several parameter regimes. Magnetization and spin-spin correlations were the probes, and the observations were compared with exact calculations for small systems.
 
-Small-system agreement is the calibration. A simulator that reproduces the theory for four ions and then scales to sixteen is a simulator whose results for sixteen can be trusted where the theory cannot reach. A comparison with exact diagonalization at four ions tests the Hamiltonian and the readout together, and a mismatch can come from either, which is why small-system agreement is a necessary calibration.
+A simulator that reproduces the theory for four ions and then scales to sixteen is a simulator whose results for sixteen can be trusted where the theory cannot reach. A comparison with exact diagonalization at four ions tests the Hamiltonian and the readout together, and a mismatch can come from either, which is why small-system agreement is a necessary calibration.
 
 At 16 ions and 16 phonon modes the effective Hilbert space dimension exceeds \(2^{57}\), and the dynamics of that space is beyond the reach of a classical supercomputer. The number is the point of the paper: it marks the size at which the device stops being a demonstration and starts being a tool. A classical simulation of sixteen coupled spin-boson sites would need to store a state vector of that dimension at every timestep, which is why the problem is quoted as intractable.
 

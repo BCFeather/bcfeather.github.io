@@ -10,7 +10,7 @@ Biodiversity rises and falls over hundreds of millions of years, and the cause o
 
 The method is a statistical one, and it separates the effect of the environment from the effect of standing diversity. A rate that depends on diversity is a rate that falls when the pool is full. The authors estimate the dependence for each group. The estimate is robust across the taxa. A model that separates the two effects needs a long time series and a good estimate of the environment, and the fossil record supplies both.
 
-Origination depends on the instantaneous diversity, and extinction depends on it with a delay. A delay is what a shared resource would produce. The authors interpret the asymmetry. A community that fills up limits the birth of new species before it raises the death rate. A delay in the extinction response is what a resource that is shared and depleted would produce, and the authors test the sign of the delay.
+Origination depends on the instantaneous diversity, and extinction depends on it with a delay. The authors interpret the asymmetry. A community that fills up limits the birth of new species before it raises the death rate. A delay in the extinction response is what a resource that is shared and depleted would produce, and the authors test the sign of the delay.
 
 The environmental effect is weaker and it is taxon specific, and the authors report the range. A mass extinction is an exception, and the model treats it separately. The authors note that the boundary is not a refutation. A mass extinction resets the pool and the dependence then appears at a lower level, which the authors show for the end-Permian. A boundary that removes most species leaves an empty pool, and the rate that follows is high for a while.
 

@@ -6,7 +6,7 @@ categories: [economy]
 description: "The revision published on 8 June confirmed growth as tourism reopened."
 ---
 
-Tourism carried the quarter. Spain grew 1.1 per cent, and Italy 0.6, and France 0.4. Germany grew 0.8, and it had been the weakest of the large economies in 2021. The office said the reopening of services had offset the fall in industry. Spain grew 1.1 per cent, Italy 0.6, France 0.4 and Germany 0.8. The annual rate was 5.4 per cent, and the fourth quarter was revised to 0.4.
+Tourism carried the quarter. Germany grew 0.8, and it had been the weakest of the large economies in 2021. The office said the reopening of services had offset the fall in industry. Spain grew 1.1 per cent, Italy 0.6, France 0.4 and Germany 0.8. The annual rate was 5.4 per cent, and the fourth quarter was revised to 0.4.
 
 Employment rose 0.5 per cent, and the number in work reached 159 million. Unemployment was 6.8 per cent in April, which is the lowest since the currency began. The office said the hotels had added 300,000 jobs, and that the young had returned to work. Employment rose 0.5 per cent, and 159 million people were in work. Tourism carried the quarter, and hotels added 300,000 jobs.
 

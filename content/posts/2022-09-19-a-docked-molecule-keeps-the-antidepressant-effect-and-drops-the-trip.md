@@ -18,4 +18,4 @@ Both compounds crossed into the brain and produced antidepressant effects in mou
 
 Mice are not people, and a behavioural assay in a mouse cannot certify the absence of a hallucination in a human. The dose that is one fortieth of fluoxetine in a mouse may not scale to a person. A clinical trial is the only test of the separation. A mouse behavioural assay is a screen, and a screen negative for psychedelic signs cannot prove absence.
 
-Library design is the general lesson, since a chemotype a general library misses can be docked if it is built deliberately. A bespoke library of 75 million is small next to a billion and specific to a receptor family. The method is a template for other aminergic targets. A template for other aminergic targets is a method a medicinal chemistry group can adopt on the next receptor.
+Library design is the general lesson, since a chemotype a general library misses can be docked if it is built deliberately. A bespoke library of 75 million is small next to a billion and specific to a receptor family. A template for other aminergic targets is a method a medicinal chemistry group can adopt on the next receptor.

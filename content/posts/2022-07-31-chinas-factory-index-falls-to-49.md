@@ -6,7 +6,7 @@ categories: [economy]
 description: "The July survey published on 31 July showed the sector contracting as lockdowns returned."
 ---
 
-Output was 49.8, and new orders 48.5. The statistics bureau published the survey on 31 July, and the manufacturing index was 49 for July. The reading was down from 50.2 in June, and it was the first month below 50 since May. The export orders index was 47.4. Output was 49.8, new orders 48.5, and export orders 47.4.
+The statistics bureau published the survey on 31 July, and the manufacturing index was 49 for July. The reading was down from 50.2 in June, and it was the first month below 50 since May. The export orders index was 47.4. Output was 49.8, new orders 48.5, and export orders 47.4.
 
 Cities with 10 per cent of the population were under restrictions, and the port of Yantian had cut its volume. The lockdowns had returned in the south. The statisticians said the demand from abroad had fallen, and that the property market was weak. The services index was 53.8, and it had been 54.3. The catering index was 51, and the transport index 52. The survey said the recovery was driven by the summer travel, and that the small firms were still below 50. Cities with a tenth of the population were under restrictions, and the port of Yantian cut its volume.
 

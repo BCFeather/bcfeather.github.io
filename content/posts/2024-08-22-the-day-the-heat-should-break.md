@@ -10,7 +10,7 @@ The twenty-second of August carried the solar term that marks the end of summer.
 
 The harder target is the evening peak. The peak hour has moved later in the past decade, from two in the afternoon to eight in the evening, because the load is now air conditioning in flats rather than machinery in factories. The evening peak is the harder one to meet. A plant can be asked to run at night. A household cannot be asked to switch off at eight. Pumped storage and gas turbines that run for two hours make up the evening reserve.
 
-Farmers read the term differently. A thunderstorm that drops twenty millimetres in an hour cools the street for a day and floods the underpass for two. Drainage in an old district was built for a storm that returns every three years. The farmers read the term differently. A field that is ripening needs dry weather. A week of rain in late August damages the grain before the harvest. Same term that ends the heat begins the month the harvest is counted in.
+A thunderstorm that drops twenty millimetres in an hour cools the street for a day and floods the underpass for two. Drainage in an old district was built for a storm that returns every three years. The farmers read the term differently. A field that is ripening needs dry weather. A week of rain in late August damages the grain before the harvest. Same term that ends the heat begins the month the harvest is counted in.
 
 Schools open in the first week of September. A classroom that has been shut for two months is unbearable in the first week. Schedule puts the physical education class in the morning for that reason. The autumn is shorter than it used to be. A city that had six weeks between the heat and the cold now has four. Season the poets wrote about has changed most.
 

@@ -8,9 +8,9 @@ description: "The seventy billion dollar deal clears its last regulator after tw
 
 Microsoft completed its purchase of Activision Blizzard on 13 October, twenty months after the deal was announced, and the price of sixty-nine billion dollars made it the largest acquisition in the history of the technology industry. The price of sixty-nine billion dollars made it the largest acquisition in the history of the technology industry, and the deal was announced in January 2022 and closed after twenty months of the reviews.
 
-Last obstacle was the Competition and Markets Authority of Britain, which had blocked the deal in April and then accepted the remedy that the companies offered in the summer. The last obstacle was the Competition and Markets Authority of Britain, which had blocked the deal in April and then accepted the remedy that the companies offered in the summer, and the approval came after the tribunal reviewed the terms of the sale of the streaming rights.
+The last obstacle was the Competition and Markets Authority of Britain, which had blocked the deal in April and then accepted the remedy that the companies offered in the summer, and the approval came after the tribunal reviewed the terms of the sale of the streaming rights.
 
-Remedy sold the cloud rights of the games to Ubisoft for fifteen years, and the regulator said that the arrangement would keep the titles available on the rival services. The remedy sold the cloud rights of the games to Ubisoft for fifteen years, and the regulator said that the arrangement would keep the titles available on the rival services, and the companies agreed to the terms that the commission had set.
+The remedy sold the cloud rights of the games to Ubisoft for fifteen years, and the regulator said that the arrangement would keep the titles available on the rival services, and the companies agreed to the terms that the commission had set.
 
 Microsoft argued that the purchase was the entry into the market of the mobile games rather than the consolidation of the console, and it pointed to the share that the PlayStation has kept, and the regulators in the union accepted the argument after the concessions.
 

@@ -12,7 +12,7 @@ A method examined to examine friction variability across the entirety of western
 
 Its main impact was an abrupt north-to-south change in bed strength that changes in melt production cannot explain. The southern ablation zone is weakened by 20 to 40 per cent relative to unmelted regions, while the northern ablation zone is strengthened. A weakening of 20 to 40 per cent is large enough to change the force balance of a glacier, and the change is what a mass-loss projection would feel.
 
-Weakening is consistent with persistent basal water storage, and the threshold is linked to differences in sliding and hydropotential gradients, which control the pressures within the drainage pathways that dewater the bed. A drainage system that cannot evacuate water fast enough is a drainage system that keeps the interface wet. A drainage system that cannot evacuate water fast enough keeps the interface wet, and the hydropotential gradient is the quantity that decides whether it can.
+Weakening is consistent with persistent basal water storage, and the threshold is linked to differences in sliding and hydropotential gradients, which control the pressures within the drainage pathways that dewater the bed. A drainage system that cannot evacuate water fast enough keeps the interface wet, and the hydropotential gradient is the quantity that decides whether it can.
 
 Whether a margin terminates on land or in the sea sets those gradients, which means that the response of an ice sheet to melt depends on its geometry rather than on its climate alone. A geometry-dependent threshold is the kind of nonlinearity that a climate model has to represent explicitly, because an averaged parameter will not reproduce it.
 

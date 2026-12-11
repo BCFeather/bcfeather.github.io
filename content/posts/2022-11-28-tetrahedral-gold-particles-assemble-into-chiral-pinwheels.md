@@ -14,7 +14,7 @@ Van der Waals attraction and electrostatic repulsion are the forces and electros
 
 Chirality is measured with an optical method, and the authors report a strong signal for the pinwheel and none for the corner-sharing lattice. A mirror image gives the opposite sign. The pair of enantiomers is a test of the assignment. A chiral signal that reverses with the hand is the test, and the authors measure both hands.
 
-A substrate breaks the symmetry, since a lattice on a surface has a top and a bottom. A free lattice in solution would be racemic. The authors show the effect of the surface. A patterned surface could select one hand. A patterned surface with a chiral template would select one hand, and the authors propose the experiment.
+A substrate breaks the symmetry, since a lattice on a surface has a top and a bottom. A free lattice in solution would be racemic. The authors show the effect of the surface. A patterned surface with a chiral template would select one hand, and the authors propose the experiment.
 
 An optical response is the application, since a chiral metamaterial rotates polarization. A thin film that does this strongly is useful for a filter. The authors measure the rotation. A device would need a large area, and the method is a bench process. A rotation of a few degrees per micrometre is large for a film of this thickness, and the authors report it.
 

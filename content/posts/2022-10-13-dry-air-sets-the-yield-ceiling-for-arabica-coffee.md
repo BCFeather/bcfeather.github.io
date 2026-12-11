@@ -18,4 +18,4 @@ Adaptation is possible, since shade trees reduce the deficit and irrigation chan
 
 Data are national yields, and a national average hides the variation within a country. A valley that is humid would fare better than a plateau. The authors note the limitation. A farm-level study would refine the map. A national average that hides a mountain valley is a limitation of the data and not of the method, and the authors say so.
 
-A variable is added to the assessment of a crop by the result, and the variable is cheap to measure. A weather station records humidity and temperature. A grower could use the index. The authors propose it as a warning tool. A warning that is based on a cheap measurement is a tool that a cooperative could run, and the authors propose a network of stations.
+A variable is added to the assessment of a crop by the result, and the variable is cheap to measure. A weather station records humidity and temperature. A grower could use the index. A warning that is based on a cheap measurement is a tool that a cooperative could run, and the authors propose a network of stations.

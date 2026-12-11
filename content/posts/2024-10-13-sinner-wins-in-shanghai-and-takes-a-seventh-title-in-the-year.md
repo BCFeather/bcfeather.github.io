@@ -6,7 +6,7 @@ categories: [sport]
 description: "The Italian beat Novak Djokovic in straight sets in the final and extended a run that has made him the tour's most consistent player of the season."
 ---
 
-Jannik Sinner beat Novak Djokovic in straight sets in the final of the Shanghai Masters on 13 October, taking his seventh title of the year and his fourth at the highest tier of the tour. The match was decided by a tie-break in the first set and by a single break in the second. The match was decided by a tie-break in the first set and by a single break in the second, and the final lasted less than two hours. He had won the tournament the year before, and the defence of a title on a fast court is the part of the season that the tour's schedule makes hardest.
+Jannik Sinner beat Novak Djokovic in straight sets in the final of the Shanghai Masters on 13 October, taking his seventh title of the year and his fourth at the highest tier of the tour. The match was decided by a tie-break in the first set and by a single break in the second, and the final lasted less than two hours. He had won the tournament the year before, and the defence of a title on a fast court is the part of the season that the tour's schedule makes hardest.
 
 Pattern of the year is the consistency. Sinner has reached the final of most of the events he has entered, and the ranking points that come from finals rather than titles have put him clear at the top of the table. A player who reaches finals is a player who does not lose early.
 

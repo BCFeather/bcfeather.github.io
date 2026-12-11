@@ -6,7 +6,7 @@ categories: [economy]
 description: "The Ifo survey published on 26 August showed the lowest reading since 2020."
 ---
 
-At 88.5 in August, the Ifo index fell from 88.9 in July to its lowest since June 2020. The forecast had been 87.5, and the reading was the third monthly fall. Its component for expectations was 80.5, and for the current situation 97.5. Expectations were 80.5, and the current situation 97.5.
+At 88.5 in August, the Ifo index fell from 88.9 in July to its lowest since June 2020. The forecast had been 87.5, and the reading was the third monthly fall. Its component for expectations was 80.5, and for the current situation 97.5.
 
 Gas prices were the cause, the institute said. The price of gas had risen 10 times, and the government had raised the alert level in June. The institute said the firms had cut production, and that the chemical industry was the most exposed. Gas had risen tenfold, and the government raised its alert level in June.
 

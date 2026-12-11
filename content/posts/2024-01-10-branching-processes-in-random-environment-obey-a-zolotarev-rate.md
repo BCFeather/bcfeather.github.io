@@ -12,7 +12,7 @@ Work posted to arXiv on 10 January 2024 studies the process \(Z_n\) through the 
 
 Quantitative content is where the paper goes beyond the qualitative statements. The authors give the optimal rate in the central limit theorem under the Zolotarev distance and under the Wasserstein distance of order \(p\), for \(p\) between zero and two, and the two families of distances measure different aspects of convergence. Zolotarev distance is sensitive to the bulk of a distribution and Wasserstein distance to its tails, so the two rates are not redundant.
 
-Optimality of a rate is a statement about a constant. The bound is of order \(1/\sqrt{n}\), and the constant matches what a Gaussian limit would give, so no improvement is available without a stronger assumption on the environment. That is what distinguishes this result from a rate that is merely valid. A rate without a constant can hide a large factor, and optimality is the statement that the factor is fixed.
+The bound is of order \(1/\sqrt{n}\), and the constant matches what a Gaussian limit would give, so no improvement is available without a stronger assumption on the environment. That is what distinguishes this result from a rate that is merely valid. A rate without a constant can hide a large factor, and optimality is the statement that the factor is fixed.
 
 Scope here is a supercritical environment with independent and identically distributed generations, and the martingale structure depends on that independence. An environment with memory, or a critical one where the walk has no drift, sits outside the hypotheses. Both exclusions matter, since the argument needs the drift and needs the independence.
 

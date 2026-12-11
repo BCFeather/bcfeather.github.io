@@ -6,11 +6,11 @@ categories: [business]
 description: "The authority said it would increase the number of daily transits from the new year, after a year in which the drought cut the number of ships that could pass."
 ---
 
-Canal authority officials said in late October that it would increase the number of daily transits from January, after a year in which the drought forced it to cut the slots and to limit the draft of the ships that passed. The reservoir that supplies the locks has recovered. The reservoir that supplies the locks has recovered, and the authority said the number of slots would rise in stages rather than at once.
+Canal authority officials said in late October that it would increase the number of daily transits from January, after a year in which the drought forced it to cut the slots and to limit the draft of the ships that passed. The reservoir that supplies the locks has recovered, and the authority said the number of slots would rise in stages rather than at once.
 
 Mechanism is water. A lock is a machine that consumes water. Every ship that passes uses fresh water from the reservoir to fill the locks, and a canal that is short of rain is a canal that can pass fewer ships per day.
 
-Restrictions were expensive. The ships that could not get a slot waited or rerouted, and the surcharges that the authority imposed were passed to the shippers. A queue is a cost that is paid by the cargo. The ships that could not get a slot waited or rerouted, and the surcharges the authority imposed were passed to the shippers, who passed them to the cargo.
+Restrictions were expensive. A queue is a cost that is paid by the cargo. The ships that could not get a slot waited or rerouted, and the surcharges the authority imposed were passed to the shippers, who passed them to the cargo.
 
 Alternative route was the relief valve. Some carriers sent their ships through the Suez Canal, which lengthened the voyage to the American east coast by weeks, and the disruption in the Red Sea then removed that option as well. A route that is closed is a route that leaves one other.
 

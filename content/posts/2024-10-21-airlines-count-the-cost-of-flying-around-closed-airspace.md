@@ -6,7 +6,7 @@ categories: [business]
 description: "Carriers have suspended routes to several cities and lengthened others, and the extra hours of flying are being paid for by passengers and by the airlines' margins."
 ---
 
-Several airlines extended the suspension of flights to cities in the eastern Mediterranean during October and rerouted others around airspace that had been closed, adding hours to routes that had been flown directly. The result is a schedule that is shorter and more expensive than the one the industry planned for. The result is a schedule that is shorter and more expensive than the one the industry planned for at the start of the year.
+Several airlines extended the suspension of flights to cities in the eastern Mediterranean during October and rerouted others around airspace that had been closed, adding hours to routes that had been flown directly. The result is a schedule that is shorter and more expensive than the one the industry planned for at the start of the year.
 
 Routing is the arithmetic. A flight between Europe and south-east Asia that avoids the closed airspace takes an hour or two longer, which costs fuel and crew time and reduces the number of rotations an aircraft can make in a week. An hour of extra flying is an hour of revenue that the aircraft does not earn.
 

@@ -12,7 +12,7 @@ Orders were strong. The survey said the new orders had risen, and that the firms
 
 War cut confidence. The survey said the firms had expected the fuel to rise 20 per cent, and that the customers had begun to postpone projects. The group's chair said the demand was strong, and that the supply was the limit. The report said the services had reported the worst inflation since 1980. The survey said the services had reported 22 months of growth.
 
-A fall to 57.1 in April, and to 55.3 in June. The survey said the prices index had reached 85.1 in April, and that the firms had reported the worst since 1980. The bank raised rates by three quarters of a point in June. Firms expected fuel to rise 20 per cent, and customers postponed projects. Prices were the worst since 1980.
+The index fell to 57.1 in April and to 55.3 in June. The survey said the prices index had reached 85.1 in April, and that the firms had reported the worst since 1980. The bank raised rates by three quarters of a point in June. Firms expected fuel to rise 20 per cent, and customers postponed projects.
 
 A fall to 53.9 in September, and to 49.6 in December. The survey said the new orders had fallen below 50, and that the employment index had risen to 51. The group said the services had slowed as the demand cooled. The prices index reached 85.1 in April. New orders rose in April, and employment stayed near 54.
 

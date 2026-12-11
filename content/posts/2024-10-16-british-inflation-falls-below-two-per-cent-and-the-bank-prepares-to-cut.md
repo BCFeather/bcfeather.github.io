@@ -6,7 +6,7 @@ categories: [economy]
 description: "Consumer prices rose 1.7 per cent in the year to September, below the target for the first time in three years, and the figure was low enough to change the market's view of the next meeting."
 ---
 
-Consumer prices in Britain rose 1.7 per cent in the year to September, below the Bank of England's two per cent target for the first time in three years, and the core measure slowed to 3.2 per cent. The figure was published on 16 October, two weeks before the next decision. The figure was published on 16 October, two weeks before the next decision, and it was the last inflation report the committee saw before that meeting.
+Consumer prices in Britain rose 1.7 per cent in the year to September, below the Bank of England's two per cent target for the first time in three years, and the core measure slowed to 3.2 per cent. The figure was published on 16 October, two weeks before the next decision, and it was the last inflation report the committee saw before that meeting.
 
 Composition is the familiar one. Food prices stopped rising and energy was cheaper than a year earlier, while services remained close to five per cent, which is the component that the committee has said it needs to see fall. A headline that undershoots on food is a headline that the committee treats cautiously.
 

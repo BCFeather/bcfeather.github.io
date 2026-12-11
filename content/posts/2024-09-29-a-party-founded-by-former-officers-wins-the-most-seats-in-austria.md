@@ -16,4 +16,4 @@ Arithmetic is the puzzle. A majority requires at least two parties, and the two 
 
 Presidency is the other institution. An office that is ceremonial in normal times is an office that decides in abnormal ones. The federal president has said that he will not appoint a chancellor who cannot find a majority, and the constitution gives him latitude in a situation the framers did not anticipate.
 
-What the election shows is that a party can win a national vote on the strength of an argument that the other parties treat as unacceptable, and that the refusal is itself a political position. The negotiations will run through the autumn. The negotiations will run through the autumn, and the first test of the result will be whether a government can be formed without the largest party in it.
+What the election shows is that a party can win a national vote on the strength of an argument that the other parties treat as unacceptable, and that the refusal is itself a political position. The negotiations will run through the autumn, and the first test of the result will be whether a government can be formed without the largest party in it.

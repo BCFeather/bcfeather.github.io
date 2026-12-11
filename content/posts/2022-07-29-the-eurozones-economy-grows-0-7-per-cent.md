@@ -8,7 +8,7 @@ description: "The figures published on 29 July showed tourism carrying the secon
 
 Output rose 0.7 per cent in the second quarter, the statistics office reported on 29 July, and the forecast had been 0.2. The annual rate was 4 per cent, and the first quarter was revised to 0.7 from 0.6. The annual rate was 4 per cent, and it was the fifth consecutive quarter of growth.
 
-Tourism was the reason. Spain grew 1.1 per cent, and Italy 1, and France 0.5. Germany grew 0.1, and it was the weakest of the large economies. The office said the reopening of services had offset the fall in industry. Industry had begun to slow. Output fell 0.3 per cent in the quarter, and the survey of factories showed orders falling. The price of gas had risen 10 times, and the chemical industry had cut production. The office said the second half would be weaker. Spain grew 1.1 per cent, Italy 1, France 0.5, and Germany only 0.1.
+Tourism was the reason. Germany grew 0.1, and it was the weakest of the large economies. The office said the reopening of services had offset the fall in industry. Industry had begun to slow. Output fell 0.3 per cent in the quarter, and the survey of factories showed orders falling. The price of gas had risen 10 times, and the chemical industry had cut production. The office said the second half would be weaker. Spain grew 1.1 per cent, Italy 1, France 0.5, and Germany only 0.1.
 
 Inflation was 8.9 per cent in July, and the bank raised rates on 21 July. Its president said the bank would raise again in September, and that growth would slow. The office said the economy would grow 2.7 per cent for the year. Gas prices had risen tenfold, and the chemical industry had cut output.
 

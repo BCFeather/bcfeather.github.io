@@ -8,7 +8,7 @@ description: "FIFA's expanded club tournament began on 14 June with thirty-two t
 
 The expanded FIFA Club World Cup began on 14 June in the United States, with thirty-two teams playing sixty-three matches in eleven cities over a month. The tournament is the first of its kind: the old competition had seven teams and was played in a week. The old competition had seven teams and was played in a week, which is why nobody outside Europe took it seriously.
 
-Format was negotiated for years. European clubs resisted an expansion that adds four matches to a season already congested, and they accepted it in exchange for a share of the revenue and a guarantee that their domestic leagues would not be asked to move fixtures. The revenue is the part that made the deal. The revenue is the part that made the deal, and the European clubs negotiated a share of it before they signed.
+Format was negotiated for years. European clubs resisted an expansion that adds four matches to a season already congested, and they accepted it in exchange for a share of the revenue and a guarantee that their domestic leagues would not be asked to move fixtures. The revenue is the part that made the deal, and the European clubs negotiated a share of it before they signed.
 
 The participant list is global in a way that the old tournament was not. Each confederation sends its champions, and the allocation gives Europe twelve places, South America six, and the rest of the world the remainder. The imbalance is the point of contention: a club from Oceania has a place, and a fourth-placed English club does not.
 
