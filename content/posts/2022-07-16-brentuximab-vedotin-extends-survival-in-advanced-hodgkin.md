@@ -1,9 +1,4 @@
----
-slug: "brentuximab-vedotin-extends-survival-in-advanced-hodgkin"
-title: "Brentuximab vedotin extends survival in advanced Hodgkin lymphoma"
-date: "2022-07-16T09:35:00+08:00"
-categories: [science]
-description: "At a median follow-up of 73 months in 1,334 patients with stage III or IV Hodgkin lymphoma, the A+AVD regimen reduced deaths with a hazard ratio of 0.59, giving six-year overall survival of 93.9 per cent against 89.4 per cent for ABVD, at the cost of more peripheral neuropathy."
+--- slug: "brentuximab-vedotin-extends-survival-in-advanced-hodgkin" title: "Brentuximab vedotin extends survival in advanced Hodgkin lymphoma" date: "2022-07-16T09:35:00+08:00" categories: [science] description: "At a median follow-up of 73 months in 1,334 patients with stage III or IV Hodgkin lymphoma, the A+AVD regimen reduced deaths with a hazard ratio of 0.59, giving six-year overall survival of 93.9 per cent against 89.4 per cent for ABVD, at the cost of more peripheral neuropathy."
 ---
 
 A regimen that cures most young patients is hard to improve, because the ceiling is close and the follow-up has to be long enough for the difference in survival to emerge. A trial that ran for six years is the trial that could see it. A ceiling that is already close to 90 per cent is the hardest place to demonstrate an improvement, because the events are few and the follow-up has to be long.
@@ -18,4 +13,4 @@ The absolute difference of 4.5 percentage points at six years is the number that
 
 Peripheral neuropathy was more common with A+AVD, and most patients in both groups had resolution or improvement by the last follow-up. Febrile neutropenia led to a recommendation for granulocyte colony-stimulating factor prophylaxis, which is a cost that the regimen carries. A regimen that replaces a drug with a targeted agent is the pattern of a decade of oncology practice, and the trial is the demonstration in a disease where the older regimen already worked.
 
-A targeted antibody-drug conjugate that replaces a cytotoxic antibiotic is the pattern that oncology has followed for a decade, and the trial is the demonstration in a disease where the older regimen was already effective. The question for a patient is whether a 4.5-point gain in survival at six years is worth a neuropathy that usually resolves. A gain of 4.5 points at six years is the number that a patient and a clinician have to discuss, and the discussion is the place where a hazard ratio becomes a decision.
+ The question for a patient is whether a 4.5-point gain in survival at six years is worth a neuropathy that usually resolves. A gain of 4.5 points at six years is the number that a patient and a clinician have to discuss, and the discussion is the place where a hazard ratio becomes a decision.

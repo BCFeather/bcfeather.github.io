@@ -1,9 +1,4 @@
----
-slug: "british-inflation-reaches-9-4-per-cent"
-title: "British inflation reaches 9.4 per cent"
-date: "2022-07-20T09:30:00+08:00"
-categories: [economy]
-description: "The June figures published on 20 July were the highest in 40 years, driven by petrol and food."
+--- slug: "british-inflation-reaches-9-4-per-cent" title: "British inflation reaches 9.4 per cent" date: "2022-07-20T09:30:00+08:00" categories: [economy] description: "The June figures published on 20 July were the highest in 40 years, driven by petrol and food."
 ---
 
 Consumer prices rose 9.4 per cent in the year to June, the statistics office reported on 20 July. It was the seventh month above 9 per cent, and the core rate was 5.8. The reading was the highest since 1982, and it was above the 9.3 per cent forecast.
@@ -16,4 +11,4 @@ Five increases since December had taken the bank's rate to 1.25 per cent. It rai
 
 Boris Johnson had resigned in July, and the foreign secretary and the chancellor were competing. The government was preparing a new leader. The pound fell to 1.19 dollars in July, and it reached a record low of 1.03 in September. The government's borrowing costs rose after its mini-budget, and the bank raised by 50 points in September. Both candidates promised tax cuts, and economists said the promises would add to inflation.
 
-Inflation reached 10.1 per cent in September and 11.1 in October, which is the highest since 1981. The bank raised to 4 per cent by December, and it reached 5.25 in August 2023. The rate fell to 10.7 in November and to 4 in December 2023. The pound reached a record low of 1.03 dollars in September, and the bank raised again.
+Inflation reached 10.1 per cent in September and 11.1 in October, which is the highest since 1981. The bank raised to 4 per cent by December, and it reached 5.25 in August 2023. The rate fell to 10.7 per cent in November and to 4 in December 2023, with the bank raising again in the autumn.

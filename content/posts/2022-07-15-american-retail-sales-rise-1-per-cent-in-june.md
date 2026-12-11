@@ -1,12 +1,7 @@
----
-slug: "american-retail-sales-rise-1-per-cent-in-june"
-title: "American retail sales rise 1 per cent in June"
-date: "2022-07-15T09:23:00+08:00"
-categories: [economy]
-description: "The report published on 15 July showed petrol and cars driving a stronger month."
+--- slug: "american-retail-sales-rise-1-per-cent-in-june" title: "American retail sales rise 1 per cent in June" date: "2022-07-15T09:23:00+08:00" categories: [economy] description: "The report published on 15 July showed petrol and cars driving a stronger month."
 ---
 
-Retail sales rose 1 per cent in June, the Commerce Department reported on 15 July, and the figure was above the 0.9 forecast. The May figure was revised to a fall of 0.1 from a fall of 0.3. Sales were 8.4 per cent above a year earlier, and the volume had begun to fall. The May figure was revised to a fall of 0.1, and sales were 8.4 per cent above a year earlier.
+Retail sales rose 1 per cent in June, the Commerce Department reported on 15 July, and the figure was above the 0.9 forecast. The May figure was revised to a fall of 0.1 from a fall of 0.3. Sales were 8.4 per cent above a year earlier, and the volume had begun to fall. The May figure was revised to a fall of 0.1 per cent.
 
 Petrol stations rose 3.6 per cent, and the price reached 5 dollars a gallon in the month. Car dealers rose 0.8, and they had fallen 2 in May. The two categories account for a fifth of the total, and they are the most volatile. Online sales rose 2.2 per cent, and the share was 14.5 per cent. Furniture fell 0.6, and electronics fell 0.4, as households cut spending on goods.
 
