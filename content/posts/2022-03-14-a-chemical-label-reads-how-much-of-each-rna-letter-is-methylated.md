@@ -1,6 +1,6 @@
 ---
-slug: "a-chemical-label-reads-how-much-of-each-rna-letter-is-methylated"
-title: "A chemical label reads how much of each RNA letter is methylated"
+slug: "chemical-labelling-measures-how-much-of-each-rna-letter-carries-a-methyl-group"
+title: "Chemical labelling measures how much of each RNA letter carries a methyl group"
 date: "2022-03-14T23:50:00+08:00"
 categories: [science]
 description: "A labelling chemistry turns the m6A mark into a sequencing handle, giving per-site methylation fractions from about thirty nanograms of RNA, the group reports in *Nature Biotechnology*."
@@ -14,6 +14,6 @@ Applying it to cell lines and to human haematopoietic stem and progenitor cells 
 
 Numbers in the paper are modest and that is the point. Thirty nanograms is two orders of magnitude below what older methods needed, and a stoichiometry reported per site is what allows a claim about a fraction of molecules rather than a claim about a region of a transcript. Sites come out as fractions rather than as marks, and a fraction is the state a binary map cannot represent.
 
-Three limits apply. The differentiation was done in culture, so the dynamics describe a model of monocytopoiesis rather than bone marrow, and the stoichiometries have not been checked against an independent method in tissue. The chemistry assumes the labelling reaction goes to completion on every accessible base, and a fraction that saturates would be read as full methylation. Nothing in the paper tests whether changing a site's methylation fraction alters the fate of the transcript, so the function of the dynamics remains open.
+The differentiation was done in culture, so the dynamics describe a model of monocytopoiesis rather than bone marrow, and the stoichiometries have not been checked against an independent method in tissue. The chemistry assumes the labelling reaction goes to completion on every accessible base, and a fraction that saturates would be read as full methylation. Nothing in the paper tests whether changing a site's methylation fraction alters the fate of the transcript, so the function of the dynamics remains open.
 
 What would settle the last question is a perturbation that moves stoichiometry at a single site while leaving everything else alone, and the method now makes that experiment measurable rather than merely describable. Until then the result is a better instrument and a map with a third dimension, and the biology it is meant to explain is still waiting on the experiment it enables.
