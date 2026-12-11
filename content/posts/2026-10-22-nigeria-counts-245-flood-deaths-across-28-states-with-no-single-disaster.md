@@ -1,0 +1,19 @@
+---
+slug: "nigeria-counts-245-flood-deaths-across-28-states-with-no-single-disaster"
+title: "Nigeria counts 245 flood deaths across 28 states with no single disaster"
+date: "2026-10-22T20:40:00+08:00"
+categories: [news]
+description: "Nigeria's emergency agency reported on 20 October that flooding had affected 673,350 people in 134 local government areas across 28 states, displaced 214,997 and killed 245, a toll spread so widely that no single event carries it."
+---
+
+Nigeria's National Emergency Management Agency put the season's flood count at 673,350 people affected across 134 local government areas in 28 states as of 20 October, with 214,997 displaced and 245 dead, and it presented the figures at a coordination forum in Abuja rather than at the site of any one flood. The agency's director-general, Zubaida Umar, said the dashboard had been built to make a scattered hazard legible, and the numbers do that: they describe a country in which the water arrived in dozens of districts over three months and left again before a camera could reach most of them.
+
+The pattern is visible in a single state, where the count is small enough to follow settlement by settlement. In Nasarawa, the River Benue overran its bank at the Eke development area and submerged 18 communities, killing two people and displacing residents whose farms and roads went under with the houses. Benue, Kogi, Adamawa and Nasarawa sit along the same corridor, and the river's rise is forecast weeks in advance by the hydrological agency, which issued an advisory in September naming 15 states at high riverine risk for the last week of that month. A warning that names a state is not a warning that reaches a household on a flood plain, and the gap between the two is where most of the 245 deaths sit.
+
+Preparedness has been reorganised around that gap since the last bad season, and the national operations centre was activated on 4 August. State agencies in Kogi, Nasarawa and Niger had begun clearing drains, mapping vulnerable communities and marking evacuation routes before the peak. The Red Cross movement opened a response covering ten states, with a budget of about 750,000 Swiss francs, direct assistance for 3,000 households over six months and early warning, water and sanitation work reaching roughly 73,000 people. Those are the figures of a system that has learned to anticipate the season, and they are also an order of magnitude below 673,350.
+
+Displacement is the part of the count that will persist long after the water has gone. A household that loses a harvest loses the year, and 214,997 people recorded as displaced in October are people who will be living with relatives or in rented rooms when the next planting season begins. Sanitation in those arrangements is usually worse than at home, which is why the agency's statement moved from displacement to cholera and to the health risks that follow standing water. The El Niño forecast for 2026 and 2027, which the agency raised at the same forum, points to heavier rainfall in the same basins.
+
+Why this does not read as a disaster in the way a single hurricane does is a question about attention rather than about severity. A flood that kills 40 people in one city produces a week of coverage and an emergency appeal; a season that kills 245 across 28 states produces a table. The table is the more accurate document, and it is also the one that never becomes a photograph, which is why the response runs on forecasts and pre-positioned stock rather than on the donations that follow a visible catastrophe.
+
+What would change the arithmetic is not more warning but more storage, since the Benue's peak is known weeks ahead and the reservoirs and embankments that could hold it are the expensive part. Until those exist, the season will keep producing a number in October, and the number will keep being larger than the attention it receives.

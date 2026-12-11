@@ -1,0 +1,19 @@
+---
+slug: "haitis-hunger-count-reaches-5-94-million-and-the-projection-is-worse"
+title: "Haiti's hunger count reaches 5.94 million and the projection is worse"
+date: "2026-10-28T22:20:00+08:00"
+categories: [news]
+description: "An IPC analysis published on 28 October found 5.94 million Haitians in crisis levels of acute food insecurity through February, with 1.8 million in the emergency phase and a projection of 6.35 million by the middle of 2027."
+---
+
+Roughly one Haitian in two is now in crisis or worse on the scale that famine analysts use, according to an IPC analysis published on 28 October, which put 5.94 million people in Phase 3 or above for the period from September to February. Within that group, 1.8 million are in Phase 4, the emergency category in which households sell assets, skip days of food or leave home to eat. The count is about a quarter of a million higher than in the same months a year earlier, and the analysis projects 6.35 million, more than half the population, for March to June 2027.
+
+What drives the number is a set of market failures that begin well before the harvest, not a harvest failure in the ordinary sense. Ten of the 30 analysis units were classified in Phase 4, and they are the capital, the Artibonite valley, the north-west and the La Gonâve island, which are the places where armed groups tax, block or close the routes that food moves along. Insecurity appears in the analysis as an economic shock as much as a physical one, since a market that cannot be reached is a market that cannot supply a shop, and a shop that cannot stock loses the customers who buy by the day.
+
+The displacement figure carries the same mechanism into the countryside, where a household that has moved twice no longer has land to work. About 1.49 million people have left their homes, many of them more than once, and a displaced household cannot farm, cannot run a stall and cannot store food. Inflation reached 17 per cent year on year in August, which sets the price of what aid does not cover, and transport costs rose with fuel prices, adding a charge to every sack that reaches a market. Poor harvests, worsened by the damage Hurricane Melissa did to farmland, cut supply at the same time, while El Niño rainfall deficits and above-average heat are reducing the next crop.
+
+Some of the pressure is recent enough to sit partly outside the analysis that the projection rests on. An armed attack on Petite-Rivière de l'Artibonite on 19 October forced thousands from their homes, and heavy rain and flooding in the last week of the month displaced people and destroyed farmland in the south and south-west. Both events fell inside the period the analysis covers, and neither is yet reflected in a full damage count. The projection for next spring therefore rests on assumptions about security and about rainfall that the past year has not been kind to.
+
+Aid is running against the trend, though the agencies delivering it hold less money than the numbers require. The World Food Programme says it has reached 2.6 million Haitians this year with food, cash, school meals and malnutrition prevention, and school feeding uses locally grown food for about three quarters of its volume, which is the design that keeps a programme from undercutting the farmers it feeds. That reach is substantial and still smaller than 5.94 million, so the gap is the part of the crisis that does not appear in a distribution table.
+
+Two numbers in the analysis deserve to be read together, because they describe the same household at different points on a slope. The 1.8 million in the emergency phase are the people whose condition becomes irreversible fastest, and the 6.35 million projected for the spring are the people who will join them if the routes stay closed. Whether that projection holds depends less on the next harvest than on whether the roads to the Artibonite open, which is a question about security and not about weather.

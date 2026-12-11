@@ -1,0 +1,19 @@
+---
+slug: "panamas-7-7-quake-shakes-the-azuero-peninsula-and-sends-the-bill-to-schools"
+title: "Panama's 7.7 quake shakes the Azuero peninsula and sends the bill to schools"
+date: "2026-10-12T20:15:00+08:00"
+categories: [news]
+description: "A magnitude 7.7 earthquake struck off Panama's Azuero peninsula on 9 October, injuring 27 people and leaving 506 families without a home, and by 12 October the damage count ran through 619 schools and 29 health facilities rather than through a death toll."
+---
+
+A magnitude 7.7 earthquake struck off Panama's Pacific coast at 12:56 p.m. local time on 9 October, about 12 kilometres west-south-west of Pitaloza Arriba on the Azuero peninsula and roughly 200 kilometres from the capital, and the United States Geological Survey put the magnitude at 7.7 after initial estimates ranged from 7.6 to 8.0. The epicentre sits where the Cocos and Nazca plates converge beneath the Panama microplate, a junction that produces fewer great ruptures than the subduction zones further north but concentrates them close to a coast that is settled and low. A small tsunami of about 1.1 metres was observed near the source, and the Pacific coast went onto alert without a destructive wave following.
+
+By 12 October the authorities had confirmed no deaths and 27 injuries, most of them minor, which is the figure that makes this event unusual for its size. Damage reports carry a count of public buildings instead. Assessments across nine provinces identified 2,164 affected families, about 7,480 people, of whom 506 lost their homes entirely while hundreds more suffered partial damage. More than 800 people were in temporary shelter, and the provinces named in the reports, Los Santos, Herrera, Veraguas and Coclé, are the country's cattle and maize interior rather than its dense cities.
+
+Schools and clinics absorbed much of the impact, with the count reaching 619 schools and 29 health facilities with damage, which matters beyond the repair bill because those are the two functions a rural district cannot replace from the next town. Roads, bridges, water lines, power and telecommunications were disrupted in the same districts, and a magnitude 6.6 aftershock on the same day, 12 kilometres west of Río Grande, added to the strain on structures that had already been shaken. Officials described widespread evacuation during the shaking, which is the response the building code is meant to make possible.
+
+Why a rupture this large killed nobody is a question with several parts. Depth and distance account for some of it, because the rupture was shallow but offshore and the strongest shaking fell on towns of a few thousand people rather than on a capital of two million. Construction accounts for more, since reinforced concrete frames with infill walls bend where unreinforced adobe and block masonry crack and drop. Panama has enforced a seismic code for decades, and the buildings that failed in the reports were the older and cheaper kind, which is where a poorer household lives and where a school in a small district is often housed.
+
+What the record does not show is how many of those 619 schools will reopen this term. A damaged roof and a cracked column are different problems, and the assessment that separates them takes engineers that the affected provinces do not have in numbers. The same gap runs through the housing figure, since 506 families who lost everything will be rehoused by a state whose reconstruction budget is set annually and whose interior has been depopulating for a generation.
+
+Comparisons will be drawn with earlier shocks on the same peninsula, and the useful lesson is not that Panama was lucky. It is that a country can absorb a 7.7 without mass casualties and still face a year of disrupted schooling, and that the damage survey, not the magnitude, is the number that decides how the year goes.

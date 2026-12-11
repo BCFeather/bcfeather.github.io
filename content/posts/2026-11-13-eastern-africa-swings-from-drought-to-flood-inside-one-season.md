@@ -1,0 +1,19 @@
+---
+slug: "eastern-africa-swings-from-drought-to-flood-inside-one-season"
+title: "Eastern Africa swings from drought to flood inside one season"
+date: "2026-11-13T20:50:00+08:00"
+categories: [news]
+description: "Floods have affected about 170,000 people in Somalia since October while drought persists in parts of Ethiopia and South Sudan, and the two conditions now share the same districts and the same relief budgets."
+---
+
+Above-average rain has fallen across Somalia, southern and south-eastern Ethiopia, Kenya, Uganda, South Sudan, Rwanda and Burundi since the start of October, and the regional forecast issued for the coming weeks expects it to continue, according to the humanitarian update published on 12 November. In Somalia the October floods affected about 170,000 people and displaced more than 17,500, with the Juba and Shabelle river levels rising towards the towns that sit between them. The same document records that drought conditions persist in parts of Ethiopia and South Sudan after below-average rains from May to October, which means both extremes are now being answered in the same districts.
+
+The sequence is what makes this season unusual, because the pasture that recovered after the long rains is the same ground the October water crossed. Pastoral areas that lost livestock to three failed rains in 2022 and 2023 were recovering on the back of the long rains, and a wet October is welcome for pasture until it arrives in a single week and washes the topsoil off the same land. Flood water that stands in a district where children are already thin produces waterborne disease quickly, while the update records suspected cholera and measles among the risks it is tracking alongside the displacement. Recovery from a drought takes years, and a flood takes the assets that had been rebuilt.
+
+River levels carry the mechanism into the towns, because the Juba and Shabelle rise in the Ethiopian highlands and cross the border with almost no gradient. A wet week upstream therefore reaches Somalia days later and spreads across flat ground rather than running off. Beledweyne and the settlements around it flooded in the same pattern in 2019, 2020 and 2023, and the households that moved to higher ground after the last one are the households now hosting relatives. Early warning exists in the form of river gauges and a regional climate centre, and it produces a forecast that a family with 200 dollars of assets has no way to act on.
+
+Money is the constraint that appears in every update from the region, since the response plans are funded well below half of what they request. The flood operation in Somalia has drawn on the same pool as the drought response that preceded it. A donor that funds one does not automatically fund the other, and a district that needs boreholes in March and sandbags in November is served by two separate appeals with two separate reporting requirements. The result is a response that is timely in aggregate and thin in the places where the two hazards overlap.
+
+El Niño conditions in the equatorial Pacific are the reason the forecast looks wet, and they arrive with a history in this region. The 1997 and 2015 events produced floods that killed hundreds and displaced hundreds of thousands, while the 2023 event produced the drought that followed. A forecast of heavier rain is therefore not news to the ministries that plan for it, and the useful question is whether the pre-positioned stock and the dredging that were promised after 2023 have arrived.
+
+What the November update shows is that they have not arrived everywhere. The count of 170,000 affected in Somalia is an early figure that will rise as the rains continue through the month. Whether it reaches the hundreds of thousands seen in past events depends on the rivers and on the next four weeks, and whether the recovery from the last drought survives depends on how long the water stays.

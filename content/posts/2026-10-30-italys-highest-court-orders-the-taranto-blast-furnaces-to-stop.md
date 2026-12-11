@@ -1,0 +1,19 @@
+---
+slug: "italys-highest-court-orders-the-taranto-blast-furnaces-to-stop"
+title: "Italy's highest court orders the Taranto blast furnaces to stop"
+date: "2026-10-30T22:35:00+08:00"
+categories: [news]
+description: "Italy's Court of Cassation rejected the operator's appeal on 29 October and upheld an order closing the hot area of the Taranto steelworks, where about 2,140 tonnes of asbestos sit in the stove equipment and mesothelioma runs at four times the expected rate."
+---
+
+Italy's Court of Cassation rejected the operator's appeal on 29 October and left standing a Milan judgment that requires the hot area of the Taranto steelworks to shut unless the plant removes its asbestos and brings particulate emissions within safe limits. The court found that continuing to run the equipment posed a serious risk to the health of residents and that the earlier ruling was correct. For a plant that has been the centre of Italian industrial policy for a decade, the decision moves the argument from the budget to the switchgear, because a blast furnace that cools is difficult and expensive to restart.
+
+The finding turns on quantities rather than on adjectives, and the quantities are documented in the plant's own maintenance record. About 2,140 tonnes of asbestos remain in the hot stoves that feed the furnaces with air heated to roughly 1,400 degrees Celsius, and the equipment can carry fibres into the outside air as it operates. The court also cited the incidence of mesothelioma in Taranto and its hinterland, which it put at about four times the expected rate. Those two facts gave the judges a measurable standard that the operator could not meet while the furnaces ran, which is why the appeal failed on the law rather than on the facts.
+
+Employment was the government's argument, and it is substantial. The plant directly employs about 8,000 people and is the only integrated steelworks in Italy that starts from iron ore and finishes with coil, which makes it the base of a supply chain reaching construction and automotive firms. Since taking office in 2022 the government has committed roughly 5 billion euros through direct funding and the national investment agency while keeping the operating company in special administration since 2024. Binding bids were due in November, and the deadline had already been extended to let investors assess the litigation.
+
+What the ruling changes is the sequence of the sale rather than its likelihood. An operator in special administration normally sells a running plant, and a plant whose furnaces have been cold for months is a different asset with a different price, one that a buyer may want for its rolling mills and its port access rather than for its ironmaking. Italian business papers have reported interest from the Indian group Jindal, the Czech engineering firm CE Industry and the American private equity group Flacks, and none of those enquiries has been framed around restarting a furnace that a court has ordered closed.
+
+The health case and the industrial case were argued for years as if they were alternatives, and the judgment refuses that framing. It does not say that Taranto should have no steel industry; it says that a particular set of equipment cannot keep operating while it holds a known carcinogen and emits dust above a limit. A plant that replaced the stoves and captured the dust could in principle run, and the cost of doing that is what the sale process is now pricing.
+
+Whether the furnaces restart is therefore a question about capital rather than about law. Once the hot area is cold, the restart cost rises towards the cost of rebuilding it, and the buyers looking at the site will weigh that against a European steel market with high energy costs and flat demand. The 8,000 jobs depend on which of those calculations the next owner finds convincing.

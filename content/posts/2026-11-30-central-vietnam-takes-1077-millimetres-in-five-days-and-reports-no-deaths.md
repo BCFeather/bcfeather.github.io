@@ -1,0 +1,19 @@
+---
+slug: "central-vietnam-takes-1077-millimetres-in-five-days-and-reports-no-deaths"
+title: "Central Vietnam takes 1,077 millimetres in five days and reports no deaths"
+date: "2026-11-30T20:35:00+08:00"
+categories: [news]
+description: "Rain from 25 to 29 November put 1,077 millimetres on a station in Da Nang and 1,008 on one in Quang Ngai, forced about 1,400 households to leave their homes, and by the end of the month had not produced a single reported death."
+---
+
+A gauge at Trà Cót in Da Nang recorded 943 millimetres of rain between 25 and 29 November, and the station at Tam Trà in the same city reached 1,077, which is more water in five days than the city receives in an average half-year. Quang Ngai's station at Ba Cung recorded 1,008 millimetres, and Ly Son island took 855, according to the figures the meteorological service published as the rain eased on 30 November. The totals are among the highest recorded in the region for a November event, arriving on ground that had been soaked by a wet October.
+
+The mechanism was a cold air mass pushing south over the central coast while an easterly disturbance carried moisture in from the sea, and the two together stalled against the Truong Son range, which is the pattern that produces central Vietnam's floods every autumn. Rain fell at 150 to 300 millimetres a day across the stretch from Hue to Khanh Hoa, with 250 to 450 a day in Da Nang and Quang Ngai and more than 800 in the wettest districts. Rivers rose to their second and third warning levels, and the small hydroelectric reservoirs above the coastal plain spilled to protect their dams, which added to the flow at the moment the plain was already full.
+
+Evacuation is where the count of zero comes from. About 1,400 households left their homes before the water arrived, with 599 in Quang Ngai, 504 in Đắk Lắk and 301 in Gia Lai, and the deputy prime minister chaired a meeting with seven provinces on 30 November to coordinate the response and the repair of the roads that had been cut. Fishing boats were called in, schools in the low-lying districts closed, and the pumps that drain the rice fields were started before the peak rather than after it. Those decisions are the reason a rainfall record did not become a death toll.
+
+A zero is a poor measure of a flood. The households that left their homes have lost a week of work and a season of winter rice in some cases, and the roads and irrigation channels that carry the water away will need repair before the next rain. Landslides in the hills behind the coastal plain are the hazard that no evacuation order reaches in time, and the soaked slopes stay unstable for weeks after the last drop. The provincial reports through 30 November list damage to houses, crops and infrastructure without listing deaths, which is a different document from a safe one.
+
+The comparison that matters is with the October 2020 sequence, when a month of similar rain in the same provinces killed more than 230 people and submerged most of the low-lying districts. What has changed since is forecasting, phone alerts and a standing protocol for pre-emptive evacuation, while what has not changed is the exposure: the same houses stand on the same flood plain and the same reservoirs spill into the same channels. A record rainfall absorbed without deaths is evidence that the response works, and it says nothing about whether the next one will be absorbable.
+
+Forecasters expect the rain to ease through the first days of December, with the cold air weakening. The repair bill will be counted in the provinces over the following weeks, and the rainfall totals will be entered in a record book that has been rewritten repeatedly in the past decade.

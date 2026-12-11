@@ -1,0 +1,19 @@
+---
+slug: "colombias-tax-bill-draws-a-national-strike-three-months-into-a-narrow-mandate"
+title: "Colombia's tax bill draws a national strike three months into a narrow mandate"
+date: "2026-11-20T22:30:00+08:00"
+categories: [news]
+description: "Unions, students and opposition parties brought a national strike against Colombia's tax reform on 19 November, a bill that lowers the corporate rate to 31 per cent while raising taxes on lower and middle incomes in a country where the new president won by 0.96 points."
+---
+
+Colombia's unions, student organisations and opposition parties brought a national strike against the government's tax reform on 19 November, three months after a presidential election decided by less than one percentage point, and the day produced disturbances in several cities without the general shutdown its organisers had called for. In Bogotá the march reached the National University, where police and demonstrators clashed and the government reported no road blockades. In Popayán, blockades went up at El Cairo on the Panamericana and around the University of Cauca, and the roads had reopened by half past five in the afternoon.
+
+The bill is the reason the streets filled, and the distribution inside it is the reason the coalition that passed nothing yet has begun to fray. It reduces the corporate income tax rate from 33 per cent to 31 per cent and raises taxes on lower and middle incomes, according to the text the government sent to Congress, which the finance ministry presents as a consolidation measure after years of deficits. A reform that shifts the burden downward while cutting the rate paid by companies is a political choice rather than a technical one, and it is the choice that turned a budget argument into a question about who the state represents. The fiscal gap it addresses is real, which is what makes the distribution the only interesting part.
+
+A mandate of 0.96 points is thin, and the coalition that carried it into office does not control the Congress that now has to pass the bill. The president won the June runoff with 49.66 per cent to 48.70 per cent, a margin of about 250,000 votes with turnout near 63 per cent. A government in that position has two routes, which are to widen the coalition or to rely on the street, and the strike shows which one the opposition has chosen to contest. The president described the day as 97 per cent peaceful and thanked those who marched without violence.
+
+Groups beyond the labour movement joined, and their presence changes what the protest is about. Lesbian, gay, bisexual and transgender organisations and Indigenous associations marched alongside the unions, which ties the tax bill to a wider argument about which constituencies the government has kept and which it has lost since the election. The opposition senator Iván Cepeda said the government's intolerance had led it to look for a scapegoat for the reform, which is the sentence that frames the dispute as one about legitimacy rather than about rates.
+
+What happens next is a committee calendar rather than a street, because the strike was called to move votes in it. The bill needs majorities in two chambers, and the count on any given week is the only number that matters to its sponsors. A reform that raises taxes on wage earners is normally amended in the chamber where the elections are closest, and the government's problem is that its own coalition contains the legislators whose districts the new burden falls on hardest.
+
+The closest historical parallel is the 2021 attempt at a tax reform, which was withdrawn after weeks of protest and left the deficit in place. Colombia's fiscal position gives the government little room to withdraw this one entirely, and the opposition knows it. The likely outcome is a bill that keeps the consolidation and loses the part that taxes salaries, which would leave the arithmetic unsolved and the argument open for another year.

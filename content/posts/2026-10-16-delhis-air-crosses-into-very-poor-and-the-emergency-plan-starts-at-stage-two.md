@@ -1,0 +1,19 @@
+---
+slug: "delhis-air-crosses-into-very-poor-and-the-emergency-plan-starts-at-stage-two"
+title: "Delhi's air crosses into very poor and the emergency plan starts at Stage Two"
+date: "2026-10-16T21:30:00+08:00"
+categories: [news]
+description: "Delhi's 24-hour average air quality index reached 312 on 15 October, the first very poor reading of the season, and the Commission for Air Quality Management moved the capital to Stage Two of its graded response the same evening."
+---
+
+Delhi's air turned very poor on 15 October, when the city's 24-hour average index reached 312 and the Commission for Air Quality Management ordered Stage Two of the Graded Response Action Plan into force that evening. The commission's forecast put fine particulate matter at 148 micrograms per cubic metre and the coarser fraction at 286 for the following two days. For a reading that arrives as a single number each afternoon, the sequence behind it is worth setting out, because the number is an average of monitors across a city of twenty million people and the measures it triggers are chosen before the weather is known.
+
+The run-up explains why the trigger came in mid-October rather than at the end of the month. September was dry, the monsoon withdrew late, and night temperatures fell sharply enough that the boundary layer compressed towards the ground, trapping what the day had put into it. Rain on 12 October had cleared the air to an index of 83, which is a reminder of how quickly the basin can be washed. By the middle of the following week the washing had stopped, and the first paddy stubble fires of the season were being counted in Punjab and Haryana, adding smoke to a load that vehicles, road dust, brick kilns and generators already carry.
+
+Stage Two of the plan covers the band from 301 to 400. It bans coal and firewood in eateries, restricts diesel generators, raises parking fees and adds bus services, and it leaves construction, industry and traffic volume largely alone until the index crosses 401 and Stage Three halts non-essential building work and bars older diesel and petrol vehicles. Stage Four, above 450, brings the closures that make the news. The ladder is designed so that the cheapest measures come first, and the ordering means the capital responds to a pollution crisis by regulating cookstoves in restaurants before it regulates the number of cars on the road.
+
+Averages conceal the exposure they are meant to describe, since no single number can carry a street. The figure is computed over 24 hours and published the same evening, so a reader meets yesterday's air while standing in today's, and the monitor that decides the city number may sit in a park while a junction two kilometres away runs far higher. Individual stations routinely read a band above or below the city average, and the stations that run highest sit in the dense northern and western districts where the traffic and the small industry are. Health advice keyed to a single number therefore reaches the people least exposed to it, while missing the ones living beside the road.
+
+The structural question is the one the National Clean Air Programme was built for, with a target of cutting particulate concentrations by 40 per cent by 2025-26 across 130 non-attainment cities against a 2017 baseline. Delhi's winter peaks depend on meteorology that no municipal body controls, on farm fires in two neighbouring states, and on a vehicle fleet that grows faster than the bus network. Emergency measures can hold a bad week to a bad week, and they cannot lower the baseline that each October starts from.
+
+What would settle the question is not another stage of the ladder but a winter of readings that do not need one. Until then the useful measure is the gap between the city average and the worst station on the worst evening, because that gap is where the hospital admissions come from and it is not what the index reports.

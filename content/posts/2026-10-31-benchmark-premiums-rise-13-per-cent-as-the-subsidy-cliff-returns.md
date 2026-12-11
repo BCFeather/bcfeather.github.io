@@ -1,0 +1,19 @@
+---
+slug: "benchmark-premiums-rise-13-per-cent-as-the-subsidy-cliff-returns"
+title: "Benchmark premiums rise 13 per cent as the subsidy cliff returns"
+date: "2026-10-31T20:25:00+08:00"
+categories: [economy]
+description: "Open enrolment on the federal marketplace begins on 1 November with benchmark silver premiums up 13 per cent on average and the income cap on premium tax credits back in force, so a household just above 400 per cent of the poverty line pays the whole increase."
+---
+
+Open enrolment for 2027 coverage begins on 1 November, and the plan that sets the subsidy for everyone in a market, the second-cheapest silver tier, will cost 13 per cent more on average than it did this year, according to an analysis published on 30 October. That is the second consecutive year of double-digit increases, after 26 per cent for 2026. The two together put benchmark premiums about 42 per cent above their 2025 level. The split matters: states using the federal platform average 11 per cent, while states that run their own marketplaces average 16 per cent, because their populations and their insurers differ.
+
+The subsidy formula is what turns a premium rise into two very different experiences. A household between 100 and 400 per cent of the federal poverty level pays a fixed share of its income for the benchmark plan, from 2.15 to 10.22 per cent under the revenue procedure that applies for 2027, and the credit expands to cover the rest of the premium. For those households the 13 per cent is largely absorbed, while the cost appears as a narrower choice of plans rather than as a larger bill. Above 400 per cent the credit is zero, so the same 13 per cent arrives in full.
+
+That threshold is the number to know before reading any premium quote this month. Under the guidelines that apply for 2027 coverage, 400 per cent of the poverty level is $63,840 for a single person, $86,560 for a household of two, $109,280 for three and $132,000 for a family of four in the contiguous states. A raise, a bonus or a good quarter of freelance work can carry a household across it, and the loss is not tapered. The enhanced credits that removed the cap for five years expired at the end of 2025, and Congress has not renewed them, which is why the older formula applies again.
+
+Insurers have already priced the consequence into the filings they submitted this summer. Their filings attribute about four percentage points of the 2026 increase to changes in the risk pool, as healthier people left when the enhanced credits lapsed, and they expect a similar effect for 2027. That is a feedback loop rather than a one-off: each increase makes coverage less attractive to the people who use it least, and their exit raises the average cost of those who remain. Some carriers have responded by withdrawing from parts of the market altogether, which leaves the enrollees in those counties with fewer plans and less price competition.
+
+For a reader choosing a plan, the practical consequence is that the premium is the least informative number on the page. A benchmark rise of 13 per cent can leave a subsidised household's contribution almost unchanged while its deductible doubles, and an unsubsidised household faces both at once. The marketplace's own comparison tools show the premium first, and the deductible, the co-insurance and the network are where the difference between two plans of the same metal tier actually lives.
+
+Two months will show whether the enrolment numbers hold. The period runs to 15 January, with a 15 December deadline for coverage that starts in January, and the states with later deadlines have extended the window for their own residents. If the risk pool deteriorates as the filings expect, the 2028 rate requests will carry the evidence in the spring.
