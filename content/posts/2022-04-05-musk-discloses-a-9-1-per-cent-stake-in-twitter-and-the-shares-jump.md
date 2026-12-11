@@ -6,7 +6,7 @@ categories: [business]
 description: "A filing revealed that the world's richest person had quietly bought seventy-three and a half million shares, and the reaction was immediate: the stock closed nearly a third higher than the day before."
 ---
 
-A regulatory filing on 4 April disclosed that Elon Musk had accumulated 73.5 million shares of Twitter, about 9.1 per cent of the company, worth roughly three billion dollars at the prices he had been paying through the winter. The stock closed at 49.97 dollars, up 27 per cent from 39.31 the previous session, a move that company filings later cited as the market's own assessment of what his involvement might mean.
+A regulatory filing on 4 April disclosed that Elon Musk had accumulated 73.5 million shares of Twitter, about 9.1 per cent of the company, worth roughly three billion dollars at the prices he had been paying through the winter. The stock closed at 49.97 dollars, up 27 per cent from 39.31 the previous session, a move that valued the holding at close to 3 billion dollars.
 
 The buying began in late January and continued in steady blocks through February and March, executed through a trust in his name and routed through a wealth manager who had been told to keep the position below five per cent. The stake was assembled in open-market purchases rather than a block trade, which kept the price from moving until the news broke. The instruction did not survive the spring: at the start of March the manager was authorized to buy past that line, and the threshold was crossed in the middle of the month.
 

@@ -12,7 +12,7 @@ Will Smith walked up the steps, struck him across the face with an open hand, an
 
 Forty minutes later Smith won the award for best actor for his role in *King Richard*, and he apologized to the Academy and to the other nominees in a speech that lasted five minutes. He did not apologize to Rock, and the room gave him a standing ovation. The Los Angeles Police Department said afterwards that Rock had declined to file a report, and the Academy said it had asked Smith to leave and that he had refused.
 
-The Academy's board met the following week and opened a disciplinary proceeding. Smith resigned from the organization on 1 April, and the board banned him from its events for ten years, including the ceremony, which he had attended every year since 1996. He issued a statement that described his behaviour as unacceptable, and he apologized to Rock in a video that he posted in July.
+The Academy's board was to meet within days, and a disciplinary proceeding against Smith was expected. Smith resigned from the organization on 1 April, and the board banned him from its events for ten years, including the ceremony, which he had attended every year since 1996. He issued a statement that described his behaviour as unacceptable, and he apologized to Rock in a video that he posted in July.
 
 Other business that evening was overshadowed and worth recording. *CODA* won best picture, the first film from a streaming service to take the prize, and Troy Kotsur became the first deaf man to win an acting award. Ariana DeBose won for her role in *West Side Story*, forty years after Rita Moreno had won for the same part. President Zelenskyy appeared by video and asked the audience to support his country, and the ceremony observed a moment of silence for the war.
 
