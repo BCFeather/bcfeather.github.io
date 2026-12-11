@@ -6,7 +6,7 @@ categories: [science]
 description: "A marine heatwave in May pushed water temperatures past the threshold that corals tolerate, and the reefs around Hainan showed the pale colour that gives bleaching its name."
 ---
 
-Coral bleaching happens when the algae that live inside coral tissue are expelled, and the coral turns white because the algae supplied most of its colour. The algae also supply most of its food, so a bleached coral is a starving coral, and if the water does not cool within a few weeks, it dies. Reefs in the region are already stressed by sedimentation, nutrient runoff and destructive fishing.
+Coral bleaching happens when the algae that live inside coral tissue are expelled, and the coral turns white because the algae supplied most of its colour. The algae also supply most of its food, so a bleached coral is a starving coral, and if the water does not cool within a few weeks, it dies. The colonies that bleach are the ones that build the structure, and the fish that the reef feeds leave when the structure dissolves.
 
 The trigger is temperature. Corals tolerate a narrow range, and a sustained rise of one or two degrees above the summer maximum is enough to start the expulsion. Marine heatwaves, which are periods of abnormal ocean warmth lasting days to months, are the usual cause, and their frequency has risen sharply since the 1980s.
 
@@ -14,6 +14,6 @@ This year's heat arrived in May, earlier than the usual peak. Satellite measurem
 
 Reefs in the region are already stressed. Coastal development, sedimentation from construction, nutrient runoff from aquaculture and destructive fishing have reduced the coral cover for decades, and a reef that has lost half its cover has less capacity to recover from a bleaching event. The bleaching is the acute problem on top of a chronic one.
 
-The response is limited. Marine protected areas reduce local stresses but cannot cool the water, and restoration projects that transplant coral fragments are expensive and slow. The one measure that would matter at scale, reducing greenhouse gas emissions, is outside the control of any marine manager.
+The response is limited. Marine protected areas reduce local stresses but cannot cool the water, and restoration projects that transplant coral fragments are expensive and slow. The one measure that would matter at scale, reducing greenhouse gas emissions, is outside the control of any marine manager, whose only lever is the local stress that the reef has already absorbed for decades.
 
-What the bleaching records show is a trend rather than a fluctuation. The intervals between severe events have shortened from decades to a few years, and each event leaves the reef a little poorer in the species that are most sensitive to heat. A reef that bleaches every three years does not have time to recover between events, and the direction of the trend is not in doubt.
+What the bleaching records show is a trend rather than a fluctuation. The intervals between severe events have shortened from decades to a few years, and each event leaves the reef a little poorer in the species that are most sensitive to heat. A reef that bleaches every three years does not have time to recover between events, and the direction of the trend is not in doubt. The reef that survives will be the one with the fewest other problems.
