@@ -6,7 +6,7 @@ categories: [economy]
 description: "The survey published on 30 August showed the first gain in four months as petrol prices fell."
 ---
 
-At 103.2 in August, the consumer confidence index rose from 95.7 in July, the Conference Board reported on 30 August. The figure was above the 98 forecast and it was the first gain in four months. The index had fallen to its lowest since 2021 in July, and it had recovered 8 points. It was the first gain in four months, and above the 98 forecast.
+At 103.2 in August, the consumer confidence index rose from 95.7 in July, the Conference Board reported on 30 August. The figure was above the 98 forecast and it was the first gain in four months. The index had fallen to its lowest since 2021 in July, and it had recovered 8 points.
 
 Present situation rose to 145.4 from 139.2. The expectations index rose to 75.1 from 65.6, and it was still below the 80 that signals a recession. The board said the consumers had seen the price of petrol fall, and that they had become less pessimistic.
 

@@ -8,11 +8,11 @@ description: "Sediment cores show a now-vanished branch of the Nile that reached
 
 Giza has pyramids several kilometres from the modern Nile, and the transport of the stone has always required an explanation. The new evidence is a buried channel that ran close to the plateau and that was deep enough for boats. A harbour at the foot of the plateau changes the logistics of the whole project.
 
-Cores drilled across the floodplain identify a sequence of river deposits that fills a channel. The deposits contain the pollen and the grain sizes that a slow-moving branch would leave. A channel filled with fine sediment is a channel that existed and then silted up. A channel filled with fine sediment is a channel that carried slow water and then silted up, and the grain sizes support that reading.
+Cores drilled across the floodplain identify a sequence of river deposits that fills a channel. The deposits contain the pollen and the grain sizes that a slow-moving branch would leave. A channel filled with fine sediment is a channel that carried slow water and then silted up, and the grain sizes support that reading.
 
 Dates from the cores place the deposits, and the dates place the channel's active life in the period of the fourth dynasty, when the pyramids were built. The coincidence in time is the link between the geology and the archaeology. A date that matches is necessary and it is not sufficient.
 
-Channel depth can be estimated from the sediments and from the position of the banks, and the authors argue that it was navigable for the boats that the Egyptians used. A draft of a metre or so is enough for a cargo of stone on a river. The estimate is what turns a channel into a harbour. A draft of a metre or so is enough for a cargo of stone on a river, and the estimate is what turns a buried channel into a usable harbour.
+Channel depth can be estimated from the sediments and from the position of the banks, and the authors argue that it was navigable for the boats that the Egyptians used. The estimate is what turns a channel into a harbour. A draft of a metre or so is enough for a cargo of stone on a river, and the estimate is what turns a buried channel into a usable harbour.
 
 A possible basin also appears in the survey, a basin where boats could have moored, and the authors place it at the foot of the plateau near the valley temples. A basin next to a temple is consistent with the written and the pictorial records. An independent line of evidence is what makes the reconstruction convincing. A basin of that shape is the kind of infrastructure a state builds when it moves stone by water.
 

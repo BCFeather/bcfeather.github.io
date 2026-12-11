@@ -16,7 +16,4 @@ The demonstration is a Stirling cycle with the material as the working body, and
 
 A cycle that moves ions through a solid also moves matter, and a material that swells and shrinks will fatigue. A cell that survives many cycles is the engineering question. The authors report a number of cycles and they note the limit. A material that swells and shrinks will crack a rigid housing, and a flexible cell is the design that the authors use.
 
-The refrigerant is a salt or a mixture and it has no vapour pressure, so a leak is not a greenhouse event. A system that is all solid and liquid can be sealed and it can be small. A heat pump for a building would be the large application. A system that is all solid and liquid can be sealed and it can be small, and a heat pump for a house would be the large version.
-
-A caloric device has been slower and less efficient than a compressor, and a low-voltage cycle narrows the gap. A material that is cheap and abundant would complete the case. The authors name candidates and they call for a search.
-
+The refrigerant is a salt or a mixture and it has no vapour pressure, so a leak is not a greenhouse event. A heat pump for a building would be the large application. A system that is all solid and liquid can be sealed and it can be small, and a heat pump for a house would be the large version. A caloric device has been slower and less efficient than a compressor, and a low-voltage cycle narrows the gap. A material that is cheap and abundant would complete the case. The authors name candidates and they call for a search.

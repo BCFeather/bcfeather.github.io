@@ -6,7 +6,7 @@ categories: [economy]
 description: "The final estimate left the quarter unchanged and revised the consumer spending down a little, and the profits were the strongest in a year."
 ---
 
-American output grew at an annual rate of 4.9 per cent in the third quarter, the final estimate from the Bureau of Economic Analysis said on 21 December, unchanged from the second estimate. The figure was in line with the forecast, and the quarter remains the fastest since the end of 2021. The figure was in line with the forecast, and the quarter remains the strongest of the year. The final estimate is the last look at the quarter before the year-end data, and the fourth quarter is due in January.
+American output grew at an annual rate of 4.9 per cent in the third quarter, the final estimate from the Bureau of Economic Analysis said on 21 December, unchanged from the second estimate. The figure was in line with the forecast, and the quarter remains the fastest since the end of 2021. The final estimate is the last look at the quarter before the year-end data, and the fourth quarter is due in January.
 
 Consumption was trimmed. The household spending rose by about 3.1 per cent rather than 3.6, and the services were the part that was cut. A revision that is small is a quarter that stands. The spending on the cars and the parts fell by about 2 per cent, and the one on the travel rose by about 6.
 

@@ -1,50 +1,43 @@
 #!/usr/bin/env python3
-"""Flag sentences that a post says twice inside one paragraph.
+"""Flag a post that says the same sentence twice.
 
-The rule is the one the rewrite queue was built on: two sentences in the same
-paragraph are duplicates when they are at least eight words long, carry the
-same numbers, and have a normalised similarity of 0.85 or more. With no
-arguments the script walks content/posts; with arguments it checks only the
-files or globs it is given, which is how a new draft should be tested:
+A sentence is a repeat when most of its three-word sequences turn up inside
+another sentence of the same post. Comparing whole sentences misses the common
+case where the second copy carries an extra tail, so the test is containment of
+the shorter sentence's trigrams in the longer one, at 0.7 or more.
 
-    python3 scripts/check-dupes.py content/posts/2026-12-11-some-post.md
+    python3 scripts/check-dupes.py                # every post
+    python3 scripts/check-dupes.py <file> [...]   # only what is named
 
 Exit status is 1 when anything is flagged.
 """
-import collections
-import difflib
 import glob
 import os
 import re
 import sys
 
-
-def normalise(sentence):
-    text = re.sub(r"[^a-z0-9 ]", "", sentence.lower())
-    return re.sub(r"\s+", " ", text).strip()
+THRESHOLD = 0.7
+MIN_WORDS = 6
 
 
-def numbers(sentence):
-    return collections.Counter(re.findall(r"\d+(?:[.,]\d+)*", sentence))
+def words(sentence):
+    return re.findall(r"[a-z0-9']+", sentence.lower())
+
+
+def trigrams(tokens):
+    return {tuple(tokens[i : i + 3]) for i in range(len(tokens) - 2)}
 
 
 def sentences(paragraph):
     return [s for s in re.split(r"(?<=[.!?])\s+", paragraph.strip()) if s.strip()]
 
 
-def duplicates(paragraph):
-    found = []
-    parts = sentences(paragraph)
-    for i in range(len(parts)):
-        for j in range(i + 1, len(parts)):
-            a, b = parts[i], parts[j]
-            if min(len(a.split()), len(b.split())) < 8:
-                continue
-            if numbers(a) != numbers(b):
-                continue
-            if difflib.SequenceMatcher(None, normalise(a), normalise(b)).ratio() >= 0.85:
-                found.append((a, b))
-    return found
+def overlaps(a, b):
+    left, right = trigrams(words(a)), trigrams(words(b))
+    smaller = min(len(left), len(right))
+    if not smaller:
+        return 0.0
+    return len(left & right) / smaller
 
 
 def check(path):
@@ -54,24 +47,13 @@ def check(path):
         return []
     pieces = text.split("---", 2)
     body = pieces[2] if len(pieces) == 3 else text
-    paragraphs = [p for p in body.strip().split("\n\n") if p.strip()]
+    parts = [s for p in body.strip().split("\n\n") if p.strip() for s in sentences(p)]
+    parts = [s for s in parts if len(words(s)) >= MIN_WORDS]
     hits = []
-    for index, paragraph in enumerate(paragraphs, start=1):
-        for a, b in duplicates(paragraph):
-            hits.append((index, a, b))
-    # A sentence repeated in a later paragraph is the same defect with a wider
-    # reach, so exact repeats are reported too; near matches are left to the
-    # paragraph rule because prose legitimately circles back on a subject.
-    seen = {}
-    for index, paragraph in enumerate(paragraphs, start=1):
-        for sentence in sentences(paragraph):
-            if len(sentence.split()) < 8:
-                continue
-            key = normalise(sentence)
-            if key in seen and seen[key][0] != index:
-                hits.append((index, sentence, seen[key][1]))
-            else:
-                seen.setdefault(key, (index, sentence))
+    for i in range(len(parts)):
+        for j in range(i + 1, len(parts)):
+            if overlaps(parts[i], parts[j]) >= THRESHOLD:
+                hits.append((parts[i], parts[j]))
     return hits
 
 
@@ -86,15 +68,13 @@ def main(argv):
         else:
             files.append(target)
     flagged = 0
-    files = [f for f in files if os.path.exists(f)]
-    for path in files:
-        for paragraph, a, b in check(path):
+    for path in [f for f in files if os.path.exists(f)]:
+        for a, b in check(path):
             flagged += 1
-            print(f"{path}: paragraph {paragraph}")
+            print(f"{path}: repeated")
             print(f"   kept: {a}")
             print(f"   also: {b}")
-    total = len(files)
-    print(f"{flagged} repeated sentence(s) in {total} post(s)")
+    print(f"{flagged} repeated sentence(s) in {len(files)} post(s)")
     return 1 if flagged else 0
 
 

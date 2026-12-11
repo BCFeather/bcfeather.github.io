@@ -6,7 +6,7 @@ categories: [business]
 description: "The filing disclosed revenue of 804 million dollars for 2023 and about 73 million daily users, and the company has never made an annual profit."
 ---
 
-Reddit published its registration for a public listing on 22 February, disclosing revenue of 804 million dollars for 2023, up 21 per cent, and a net loss of 90.8 million dollars. The platform reported about 73 million daily active users. The filing followed the confidential submission in December, and the listing is expected in March on the exchange that handles the technology companies. The filing followed the confidential submission in December, and the listing is expected in March.
+Reddit published its registration for a public listing on 22 February, disclosing revenue of 804 million dollars for 2023, up 21 per cent, and a net loss of 90.8 million dollars. The platform reported about 73 million daily active users. The filing followed the confidential submission in December, and the listing is expected in March on the exchange that handles the technology companies.
 
 Advertising is the business. Almost all the revenue comes from the ads that the users see, and the company has been building the tools that the advertisers need to target them, which is the step that the larger platforms took years ago. A platform that sells attention has to prove that the attention converts. The advertising revenue per user is a fraction of the figure that the larger platforms report, and the company says the gap is the opportunity.
 

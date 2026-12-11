@@ -12,7 +12,7 @@ Authors compressed water in a diamond anvil cell and probed it with two techniqu
 
 In the spectrum the Raman signal, the Raman signal matches a high-density amorphous ice. Authors compare the spectrum with a reference and find the match. The match is what a single-phase interpretation would predict. The diffraction does not agree. A local probe reports the nearest neighbours and it cannot see order beyond a few shells, and the limit is the point.
 
-In the pattern the diffraction shows, the diffraction shows crystals. Authors index the peaks and find a crystalline phase, and the peaks are weak and broad. A weak peak is a small crystal and the size is estimated. The estimate is nanometres. A broad peak is a small crystal and the width gives the size, and the size is nanometres, which is below the resolution that a microscope could reach and above the scale at which a continuum description fails.
+In the pattern the diffraction shows, the diffraction shows crystals. Authors index the peaks and find a crystalline phase, and the peaks are weak and broad. The estimate is nanometres. A broad peak is a small crystal and the width gives the size, and the size is nanometres, which is below the resolution that a microscope could reach and above the scale at which a continuum description fails.
 
 Altogether the sample contains, the sample contains both. Authors model the two signals as a mixture and find a fraction that fits both. A mixture is the simplest explanation and the authors test it against the alternatives. The alternatives fail. A fraction that fits both signals is the simplest explanation, and the authors test the alternatives and they fail.
 

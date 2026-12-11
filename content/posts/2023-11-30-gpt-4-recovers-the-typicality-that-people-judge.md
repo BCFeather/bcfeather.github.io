@@ -6,7 +6,7 @@ categories: [science]
 description: "A measure of concept typicality built from GPT-4 embeddings tracks human judgments of how well an item represents a category, which supports the use of large language models as instruments for social-science measurement."
 ---
 
-Concepts have structure. A robin is a better example of a bird than an ostrich is, and the gradient that people report when they judge exemplars is one of the most replicated findings in cognitive psychology, with consequences for how categories are learned, remembered and used in inference. Category structure is one of the most replicated findings in cognitive psychology. Typicality shapes learning, memory and inference in ways that a membership list cannot.
+Concepts have structure. A robin is a better example of a bird than an ostrich is, and the gradient that people report when they judge exemplars is one of the most replicated findings in cognitive psychology, with consequences for how categories are learned, remembered and used in inference. Typicality shapes learning, memory and inference in ways that a membership list cannot.
 
 Measuring that gradient at scale has been slow, because typicality has to be elicited from people, item by item, and the resulting datasets are small and tied to the population that produced them. A model that could predict the judgments would be a measurement instrument. Eliciting typicality requires a respondent for every item, which limits the scale. Small datasets also tie the norms to the population that produced them.
 

@@ -12,7 +12,7 @@ Energy was the largest part. Households paid 38 per cent more for gas and 30 per
 
 Wages had begun to rise. The government had introduced a fuel discount of 30 cents a litre at the pump, which took effect in June. It also cut the tax on petrol for three months, and it offered a 9 euro monthly ticket for public transport. The measures cost 30 billion euros. The metal workers' union had won a 6.5 per cent increase in the spring, and the chemical workers 6. The bank said wage growth was 4 per cent, and that it would feed into services prices in 2023. The core rate had been 3.1 per cent in April, and it had doubled since 2021.
 
-Output had grown 0.2 per cent in the first quarter, and the war had cut the forecast. The government cut its growth forecast to 2.2 per cent from 3.6, and it said the gas supply was the largest risk. The chemical industry had cut output 10 per cent. Its chemical industry had cut output 10 per cent, and it said the gas supply was the largest risk.
+Output had grown 0.2 per cent in the first quarter, and the war had cut the forecast. The government cut its growth forecast to 2.2 per cent from 3.6, and it said the gas supply was the largest risk. Its chemical industry had cut output 10 per cent, and it said the gas supply was the largest risk.
 
 Rates went up in July for the first time in 11 years, and again in September. Its president said the bank would go as far as needed, and the market priced a peak of 3 per cent. The actual peak was 4 per cent in September 2023.
 

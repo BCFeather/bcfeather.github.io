@@ -14,7 +14,7 @@ Emissivity in the larger features is about 20 times lower than the emissivity in
 
 Radio halos are produced by electrons of 1 to 10 gigaelectronvolts that radiate in the presence of magnetic fields, and the energy that sustains them has to come from somewhere. Turbulence from cluster mergers is the standard candidate, and a larger volume of emission requires the turbulence to reach further. A measurement of extent is a measurement of where the acceleration happens, and the where is the new constraint that the images supply.
 
-Conditions in the outer regions are quite different from those inside the halos, and the difference is what the observations establish rather than what they explain. A measurement of extent is a measurement of where the acceleration happens, and the where is the new constraint. A boundary of a halo is a boundary of sensitivity and not of physics, so a deeper observation finds a bigger halo.
+Conditions in the outer regions are quite different from those inside the halos, and the difference is what the observations establish rather than what they explain. A boundary of a halo is a boundary of sensitivity and not of physics, so a deeper observation finds a bigger halo.
 
 A halo is a region where the emission is bright enough to see, and the boundary of a halo is a boundary of sensitivity and not of physics. An observation that goes deeper finds a halo that is bigger, and the bigger halo is the one the paper reports. A sample of four clusters is enough to show a phenomenon is common and small enough to leave the rate unknown.
 

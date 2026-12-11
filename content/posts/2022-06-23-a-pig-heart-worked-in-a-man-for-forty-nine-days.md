@@ -14,7 +14,7 @@ Weaning from extracorporeal membrane oxygenation succeeded membrane oxygenation,
 
 At autopsy the graft was oedematous and had nearly doubled in weight, with scattered myocyte necrosis, interstitial oedema and red-cell extravasation, and no microvascular thrombosis. Those findings are not the signature of typical rejection, which is why the authors describe the mechanism as unresolved. An absence of thrombosis removes one of the usual explanations, and the authors report the finding without a mechanism because the mechanism is not yet established.
 
-A heart that doubles in weight is a heart that has accumulated fluid, and the fluid can come from an inflammatory response, from a capillary leak or from a failure of the lymphatic drainage that a graft does not have. The absence of thrombosis removes one of the usual explanations. A graft does not have the lymphatic drainage that a native organ has, and the absence is one of the reasons that oedema accumulates in a transplanted tissue.
+A heart that doubles in weight is a heart that has accumulated fluid, and the fluid can come from an inflammatory response, from a capillary leak or from a failure of the lymphatic drainage that a graft does not have. A graft does not have the lymphatic drainage that a native organ has, and the absence is one of the reasons that oedema accumulates in a transplanted tissue.
 
 What the case establishes is a pig organ can sustain a human circulation for weeks, which is the proof of principle that the field needed, and it also establishes that the failure mode is not the one that the immunosuppressive protocol was designed to prevent. A proof of principle is the contribution, and a failure mode that is not rejection is the surprise that the paper reports.
 

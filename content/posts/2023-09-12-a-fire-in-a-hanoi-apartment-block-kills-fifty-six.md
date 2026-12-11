@@ -14,7 +14,7 @@ Residents who escaped said that the bars on the windows and the balconies had ke
 
 Firefighters arrived within ten minutes and could not reach the upper floors with the ladders, and the crews broke the walls of the neighbouring buildings to get into the rooms, and the operation lasted through the night. The crews used the cutting equipment to open the walls of the houses on both sides, and the water came from the hydrants of the district, and the pressure was low.
 
-Owner of the building was arrested on the charge of violating the fire safety rules. The owner of the building was arrested on the charge of violating the fire safety rules, and the police said that the structure had been built as a family house and had been divided into the small flats without the permit, and that the exits had been blocked.
+The owner of the building was arrested on the charge of violating the fire safety rules, and the police said that the structure had been built as a family house and had been divided into the small flats without the permit, and that the exits had been blocked.
 
 The city has ordered the inspection of the buildings of the same kind, and the number of those is in the thousands in the districts around the industrial parks, and the workers who rent the rooms are the migrants from the provinces. The district has about ten thousand of those blocks, and the inspectors have found that most of them lack the exits that the code requires, and the owners rent the rooms by the month.
 

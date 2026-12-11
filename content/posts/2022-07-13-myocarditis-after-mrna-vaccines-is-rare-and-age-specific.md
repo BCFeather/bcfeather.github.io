@@ -12,7 +12,7 @@ A search of Medline, Embase and the Cochrane Library for large observational stu
 
 Incidence was highest in male adolescents and male young adults: 50 to 139 cases per million at ages 12 to 17 with low certainty, and 28 to 147 per million at ages 18 to 29 with moderate certainty. For girls and boys aged 5 to 11 and women aged 18 to 29, the incidence could be fewer than 20 per million. A signal that appears in the same demographic group in several countries is not an artefact of one reporting system, and the consistency is the reason the association is accepted.
 
-Age and sex patterns are consistent across countries, and it is the pattern that the passive surveillance systems detected first. A signal that appears in the same demographic group in several countries is a signal that is not an artefact of one reporting system. A very low certainty rating for the third dose is a statement about the data and not about the risk, and the two are routinely conflated in public discussion.
+Age and sex patterns are consistent across countries, and it is the pattern that the passive surveillance systems detected first. A very low certainty rating for the third dose is a statement about the data and not about the risk, and the two are routinely conflated in public discussion.
 
 Incidence after a third dose had very low certainty evidence, which is a statement about the data rather than about the risk. At ages 18 to 29 the incidence is probably higher after mRNA-1273 than after BNT162b2, with moderate certainty, and the difference is attributed to the higher dose of the former. A higher incidence after mRNA-1273 is attributed to the higher dose, and the attribution is plausible because the two products differ in the amount of RNA delivered.
 

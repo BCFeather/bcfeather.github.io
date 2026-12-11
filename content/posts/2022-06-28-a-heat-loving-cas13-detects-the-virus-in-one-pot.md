@@ -12,7 +12,7 @@ Authors searched the genomes of thermophilic bacteria for a Cas13. The enzyme th
 
 At the shared temperature the enzyme works, the enzyme works at the shared temperature. Authors measure the collateral cleavage and find a rate that is high enough for a test. A rate that is high enough is the requirement and the paper meets it. The comparison is with a mesophilic enzyme. A rate that is high enough for a fifteen-minute test is the requirement, and the paper reports the rate.
 
-On clinical swabs the test detects, the test detects the virus in a clinical sample. Authors run it on swabs and compare the result with a standard assay, and the agreement is good. An agreement with a standard is what a new test has to show. The authors report the discordant samples. An agreement with a standard assay is what a new test has to show, and the discordant samples are listed.
+On clinical swabs the test detects, the test detects the virus in a clinical sample. Authors run it on swabs and compare the result with a standard assay, and the agreement is good. The authors report the discordant samples. An agreement with a standard assay is what a new test has to show, and the discordant samples are listed.
 
 In dilution the sensitivity is, the sensitivity is adequate for a symptomatic patient. Authors dilute the sample and find a limit of detection, and the limit is in the range that a clinic uses. A limit in the clinical range is the practical bar. The bar is met and not exceeded. A limit in the range that a clinic uses is the practical bar, and the authors meet it.
 

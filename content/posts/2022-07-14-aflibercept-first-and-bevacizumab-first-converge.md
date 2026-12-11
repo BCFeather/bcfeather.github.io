@@ -14,7 +14,7 @@ Over two years the bevacizumab-first group gained 14.0 letters and the afliberce
 
 A cheaper drug followed by an escalation is therefore a strategy that produces the same vision at a lower cost. A cheaper drug followed by an escalation produces the same vision at a lower cost, and the saving is the result that a payer will act on.
 
-Serious adverse events occurred in 52 per cent of patients on aflibercept monotherapy and 36 per cent of those on the bevacizumab-first strategy, and hospitalizations in 48 and 32 per cent. The difference in a trial of 270 patients is not a safety signal, and the direction is the one that a clinician would note. A difference in serious adverse events in a trial of 270 patients is not a safety signal, and the direction is the one that a clinician would note without acting on it.
+Serious adverse events occurred in 52 per cent of patients on aflibercept monotherapy and 36 per cent of those on the bevacizumab-first strategy, and hospitalizations in 48 and 32 per cent. A difference in serious adverse events in a trial of 270 patients is not a safety signal, and the direction is the one that a clinician would note without acting on it.
 
 A treat-and-switch design answers the question that a payer asks rather than the question that a pharmacologist asks, because the comparison is between two strategies and not between two molecules. The practical form is a strategy most clinics can adopt without a change in their injection schedule. A strategy that most clinics can adopt without a change in schedule is the practical form of the result, and the form is why the trial was funded.
 

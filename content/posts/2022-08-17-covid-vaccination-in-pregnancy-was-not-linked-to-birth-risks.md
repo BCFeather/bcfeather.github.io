@@ -18,4 +18,4 @@ Results were similar by trimester of vaccination, by vaccine product and by numb
 
 A register-based cohort cannot control for the reasons a person chose to be vaccinated, and those reasons correlate with education, with income and with access to care. The direction of that confounding would be to make the vaccinated look healthier, which is why the absence of harm is the interpretable part rather than the suggestion of benefit.
 
-In practice, vaccination in pregnancy is not associated with the birth outcomes that pregnant women worry about, and the conclusion is what a clinician can say in a consultation. A consultation that has a number behind it is a consultation that changes a decision. A consultation that has a number behind it is a consultation that changes a decision, and the number is what the paper supplies.
+In practice, vaccination in pregnancy is not associated with the birth outcomes that pregnant women worry about, and the conclusion is what a clinician can say in a consultation. A consultation that has a number behind it is a consultation that changes a decision, and the number is what the paper supplies.

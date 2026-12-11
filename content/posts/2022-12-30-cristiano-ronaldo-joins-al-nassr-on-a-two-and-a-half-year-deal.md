@@ -10,7 +10,7 @@ Al Nassr announced the signing on 30 December, and the contract runs to June 202
 
 He had been dropped from the squad in October after refusing to come on as a substitute, and he gave an interview in which he said he felt betrayed. The break with United had been coming. The club terminated his contract on 22 November, and he became a free agent before the World Cup. The World Cup was his last major tournament. He scored one goal, a penalty against Ghana, and he was dropped for the knockout matches. Portugal lost to Morocco in the quarter-final, and he cried as he left the pitch. He said afterwards that his career was not over.
 
-Saudi club football had never been a major competition. It had 18 clubs, average crowds of 10,000 and a salary cap that the state-owned clubs did not observe. The government had begun a programme in 2021 to attract foreign players, and it had signed 100 of them by 2023. The aim was to improve the national team before the 2034 World Cup bid. The government had begun a programme in 2021 to attract foreign players, and it had signed 100 of them.
+Saudi club football had never been a major competition. It had 18 clubs, average crowds of 10,000 and a salary cap that the state-owned clubs did not observe. The government had begun a programme in 2021 to attract foreign players, and it had signed 100 of them by 2023. The aim was to improve the national team before the 2034 World Cup bid.
 
 Al Nassr is owned by the Public Investment Fund, which had 600 billion dollars of assets. The money behind the deal was the state. The fund paid for the contract, and it also paid for the marketing. The club said the deal would bring 100 million followers, and its social media following rose from 1 million to 10 in a month.
 

@@ -12,7 +12,7 @@ Authors characterized an antibody and mapped where it binds. The epitope sits on
 
 Across the panel the antibody neutralizes, the antibody neutralizes a panel of variants. Authors test the variants of concern and find that the antibody retains potency where others have lost it. A retained potency across a panel is the breadth claim. The panel includes the variants that circulated at the time. A potency that survives a variant is a potency that a clinic can use without a sequence, and the sequence is what a clinic does not have.
 
-Structurally the breadth is explained, the structure explains the breadth. Authors solve the complex and find that the antibody contacts residues that are identical in the related viruses. A contact with an invariant residue is a contact that a mutation cannot remove. The structure is the argument. A contact with an invariant residue is a contact that a mutation removes only at a cost, and the cost is the escape barrier.
+Structurally the breadth is explained, the structure explains the breadth. Authors solve the complex and find that the antibody contacts residues that are identical in the related viruses. The structure is the argument. A contact with an invariant residue is a contact that a mutation removes only at a cost, and the cost is the escape barrier.
 
 In animals the antibody protects, the antibody protects an animal. Authors treat a mouse and find a lower viral load and less weight loss. A protection in an animal is the step that a therapeutic needs. The dose is reported with the effect. A lower load with less weight loss is the standard pair of endpoints, and the authors report both.
 

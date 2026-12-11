@@ -8,7 +8,7 @@ description: "An analysis of a decade of clinical programmes puts the success pr
 
 Nine out of ten drug programmes that enter clinical testing fail, and the cost of that failure is carried by every drug that eventually works. Anything that raises the prior is worth more than a better molecule, which is why the industry has spent a decade buying human genetic data.
 
-A paper in *Nature* on 17 April updates an estimate the same group published years earlier. Using the growth in genetic evidence since then, the authors compare the probability of success for drug mechanisms with human genetic support against mechanisms without it, across therapy areas and phases. The authors compare the probability of success for mechanisms with human genetic support against mechanisms without it, across areas and phases.
+A paper in *Nature* on 17 April updates an estimate the same group published years earlier. Using the growth in genetic evidence since then, the authors compare the probability of success for drug mechanisms with human genetic support against mechanisms without it, across therapy areas and phases.
 
 That ratio is 2.6, meaning a mechanism with genetic support is two and a half times more likely to reach approval than one without. The earlier estimate was a doubling, and the revision comes from a larger set of programmes and a finer classification of what counts as support.
 

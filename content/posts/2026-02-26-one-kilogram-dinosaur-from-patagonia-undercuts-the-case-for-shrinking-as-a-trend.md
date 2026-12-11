@@ -12,7 +12,7 @@ Peter Makovicky and colleagues describe an almost complete skeleton of *Alnashet
 
 Anatomy matches the group in part. The snout is beak-like, the forelimbs short, the hindlimbs long and clawed, which is the alvarezsauroid plan. The forelimb digits are full-sized and the teeth are not miniaturized, and those differences give the specimen its value. Beak, short arms and long legs are the group's shared inheritance, the retained digits a departure, and teeth are the characters that usually carry the diagnosis.
 
-Miniaturization had been treated as a trend in the group, a single shrinking towards the bird-like end of the size range. With a complete skeleton in hand, the authors find repeated independent evolution within a narrow band of small body sizes instead. That reading needs more than one small species to be convincing. Repeated evolution towards small size would mean the group's smallness is ecological, and that reading needs more than one small species to convince.
+Miniaturization had been treated as a trend in the group, a single shrinking towards the bird-like end of the size range. With a complete skeleton in hand, the authors find repeated independent evolution within a narrow band of small body sizes instead. Repeated evolution towards small size would mean the group's smallness is ecological, and that reading needs more than one small species to convince.
 
 Completeness is what makes it possible. A jaw and a limb cannot tell whether a small animal is a dwarfed descendant of a large one or an ordinary member of a lineage that stayed small, and this specimen supplies enough skeleton to tell the difference. Disarticulated bones invite the reading that fits the tree you already drew.
 

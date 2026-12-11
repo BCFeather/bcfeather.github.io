@@ -12,7 +12,7 @@ A rumour is simple, and a protest is complex, and the classification is assigned
 
 The analysis reported in *Proceedings of the National Academy of Sciences* on 28 December makes the distinction a property of the decision. When a person does not know the transmission probability, the decision to adopt depends on how many contacts have already adopted, because each one is evidence about the probability. A Bayesian decision maker would treat each adopting neighbour as a datum, and the posterior shifts with the count.
 
-Its model produces a nonlinear bias. Adoption becomes a function of the number of adopting neighbours, and the function looks like the one that complex contagion is defined by, although the underlying transmission is simple. The model produces a nonlinear bias. The nonlinearity appears in the shape of the adoption curve, and the shape is what the field had read as a property of the behaviour.
+Its model produces a nonlinear bias. Adoption becomes a function of the number of adopting neighbours, and the function looks like the one that complex contagion is defined by, although the underlying transmission is simple. The nonlinearity appears in the shape of the adoption curve, and the shape is what the field had read as a property of the behaviour.
 
 Its result explains a set of field observations. Behaviours that were classified as complex on the basis of their adoption curves can be simple in their mechanism and uncertain in their setting. A behaviour that looks complex in one population can look simple in another, and the difference is the level of uncertainty. A model that predicts the curve from the uncertainty is a testable claim, and the test needs a field measurement.
 

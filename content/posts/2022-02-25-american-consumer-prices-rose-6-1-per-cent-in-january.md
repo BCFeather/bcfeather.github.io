@@ -10,7 +10,7 @@ Energy carried the rise. The price of petrol rose 9 per cent in the month, and t
 
 Officials watch this index against a 2 per cent target, and the rate was three times that. The bank raised rates in March, and its chairman said it would raise at every meeting. The market priced seven rises for the year, and the yield on the ten year note rose to 2.1 per cent. Petrol rose 9 per cent in the month, gas 20, and meat 3.4. Rent rose 0.5 per cent, and medical care 0.4.
 
-Spending held up. The report said the consumer spending had risen 2.1 per cent in the month, and that the income had risen 0.5. The savings rate fell to 6.4 per cent, and the report said the households had spent their savings. The spending was 3 per cent above its level before the pandemic. The bank raised in March, and its chairman said it would raise at every meeting. The market priced seven rises, and ten year yields reached 2.1 per cent.
+Spending held up. The report said the consumer spending had risen 2.1 per cent in the month, and that the income had risen 0.5. The savings rate fell to 6.4 per cent, and the report said the households had spent their savings. The spending was 3 per cent above its level before the pandemic. The market priced seven rises, and ten year yields reached 2.1 per cent.
 
 Core prices reached 5.4 per cent in February, and stayed there through September. The bank raised by 75 basis points in June and July, and the rate reached 4.25 per cent in December. The index rose 5.5 per cent in the year to December. Consumer spending rose 2.1 per cent in the month, and income 0.5. The savings rate fell to 6.4 per cent, and spending was 3 per cent above pre-pandemic levels.
 

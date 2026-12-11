@@ -6,7 +6,7 @@ categories: [economy]
 description: "The July figure fell from 7.9 per cent, and the core held at 6.9 as the services stayed firm and the wage growth fed through."
 ---
 
-British consumer prices rose by 6.8 per cent over the year to July, down from 7.9 in June and in line with the forecast. The monthly change was a fall of 0.4 per cent, and the core measure was about 6.9, unchanged. The figure is the lowest since February 2022. The figure is the lowest since February 2022, and the measure has fallen from the peak of 11.1 per cent in October. The retail prices index rose by about 9.0 per cent, and the one used for the indexation of the pensions was about 8.9.
+British consumer prices rose by 6.8 per cent over the year to July, down from 7.9 in June and in line with the forecast. The monthly change was a fall of 0.4 per cent, and the core measure was about 6.9, unchanged. The figure is the lowest since February 2022, and the measure has fallen from the peak of 11.1 per cent in October. The retail prices index rose by about 9.0 per cent, and the one used for the indexation of the pensions was about 8.9.
 
 Food did the work. The prices of the food rose by about 14.8 per cent, down from 17.3, and the one of the milk fell by about 5 on the month. The bread and the cereals rose by about 12, and the vegetables by about 8 as the harvest arrived. The prices of the eggs fell by about 4 per cent on the month, and the one of the cheese by about 3. The grocery inflation has been the highest in the rich countries, and the discount chains say the customers are trading down.
 

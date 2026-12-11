@@ -6,7 +6,7 @@ categories: [economy]
 description: "Hiring beat forecasts in December and wages rose faster than expected, which pushed back the market's expectation of a rate cut in the spring."
 ---
 
-American employers added 216,000 jobs in December, more than the 175,000 that forecasters expected, and the unemployment rate held at 3.7 per cent. The report was published on 5 January. The figure was revised up for the previous two months by a combined 45,000, which means the winter was stronger than the reports suggested at the time. The previous two months were revised higher, which means the winter was stronger than the reports suggested at the time.
+American employers added 216,000 jobs in December, more than the 175,000 that forecasters expected, and the unemployment rate held at 3.7 per cent. The report was published on 5 January. The figure was revised up for the previous two months by a combined 45,000, which means the winter was stronger than the reports suggested at the time.
 
 Wages were the surprise. Average hourly earnings rose 0.4 per cent on the month and 4.1 per cent on the year, faster than in November, and the economists who had expected the pay pressure to fade revised their forecasts for the spring. A wage number that accelerates is a number that the committee cannot look past. The sectors that raised pay fastest were the ones that had reported the largest shortages, and the leisure and hospitality industry is still below its pre-pandemic payroll.
 

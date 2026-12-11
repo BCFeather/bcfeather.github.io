@@ -8,7 +8,7 @@ description: "The cyanobacterium UCYN-A lives inside a marine alga, divides with
 
 Two events in the history of life are taught as singular, the acquisition of the mitochondrion and the acquisition of the chloroplast. Both began as an engulfed bacterium and ended as a permanent compartment, and the transition between those states is the part nobody has watched.
 
-A paper in *Science* on 11 April reports an organism that sits in the middle of that transition. Candidatus Atelocyanobacterium thalassa, known as UCYN-A, is a cyanobacterium with a stripped-down genome that lives inside a single-celled marine alga, and it fixes nitrogen, which no organelle of any eukaryote was known to do. UCYN-A is a cyanobacterium with a stripped-down genome that lives inside a single-celled marine alga and fixes nitrogen.
+A paper in *Science* on 11 April reports an organism that sits in the middle of that transition. Candidatus Atelocyanobacterium thalassa, known as UCYN-A, is a cyanobacterium with a stripped-down genome that lives inside a single-celled marine alga, and it fixes nitrogen, which no organelle of any eukaryote was known to do.
 
 Evidence for organelle status is a set of properties rather than a single one. UCYN-A is integrated into the architecture of the host cell, it divides in step with the host rather than on its own schedule, and it is passed to daughter cells. A symbiont that is inherited vertically is already part of the lineage.
 

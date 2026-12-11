@@ -16,4 +16,4 @@ Online sales rose 1.1 per cent, and they were 20 per cent above their level of 2
 
 Households were using credit cards, and revolving credit rose 10 per cent in the year. The saving rate was 4.4 per cent in April, and it was the lowest since 2008. The report said the spending was supported by the savings built in the pandemic. The Fed raised rates by 75 basis points on the same day. Its chairman said the spending data showed that demand was still strong, and that the committee would keep going. The market priced a 75 point rise in July as well.
 
-Sales rose again in June and then flattened in the autumn. They fell in November and December, and the year ended with growth of 9 per cent in dollars and a fall of 1 per cent in volume. The rate reached 4.5 per cent in December. The year ended with growth of 9 per cent in dollars and a fall of 1 per cent in volume.
+Sales rose again in June and then flattened in the autumn. They fell in November and December, and the year ended with growth of 9 per cent in dollars and a fall of 1 per cent in volume. The rate reached 4.5 per cent in December.

@@ -16,4 +16,4 @@ Historians contest the festival's origins. The popular account ties it to a poet
 
 Local economies have learned to use it. A county that hosts a race sells tickets, hotel rooms and river-front property, and the boats become a symbol on the town's signage. The commercialization is not new: the races were commercial in the nineteenth century too, with prizes and betting.
 
-What the day preserves is a relationship with water that a city otherwise loses. For one morning, the river is not a view or a drainage channel but a surface that people stand on, and the crowd on the bank is watching the water as much as the boats. For one morning the river is not a view or a drainage channel but a surface that people stand on.
+What the day preserves is a relationship with water that a city otherwise loses. For one morning, the river is not a view or a drainage channel but a surface that people stand on, and the crowd on the bank is watching the water as much as the boats.

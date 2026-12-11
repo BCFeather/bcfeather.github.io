@@ -16,6 +16,6 @@ A Bell violation closes the detection loophole because the measurement outcomes 
 
 An entanglement fidelity and a bit error rate are the two parameters that decide whether a protocol can extract a key, and both are reported. A rate of 0.07 bits per event is small, and the smallness is the price of not trusting the hardware and not a defect of the protocol.
 
-One assumption remains is that the two users are where they say they are, which a device-independent protocol cannot verify and which has to be guaranteed by other means. A key distribution system that trusts the locations of its users is a system that trusts the people rather than the boxes. A key distribution system that trusts the locations of its users is a system that trusts people and not boxes, and the assumption is the one that remains.
+One assumption remains is that the two users are where they say they are, which a device-independent protocol cannot verify and which has to be guaranteed by other means. A key distribution system that trusts the locations of its users is a system that trusts people and not boxes, and the assumption is the one that remains.
 
 The demonstration is between two buildings in a city, and a satellite or a fibre link would be the deployed version. A distance of 400 metres is not a network, and the step to a network is the engineering that the result now makes plausible.

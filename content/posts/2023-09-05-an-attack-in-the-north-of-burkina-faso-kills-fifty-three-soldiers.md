@@ -8,9 +8,7 @@ description: "A jihadist assault on an army detachment in Yatenga province leave
 
 An attack on an army detachment in the northern province of Yatenga killed fifty-three soldiers on 5 September, according to the statement that the general staff published two days later. The statement gave no figure for the attackers, and it said that the unit had held its positions until the reinforcements arrived from Ouahigouya.
 
-Assailants arrived in the afternoon and attacked the base from three directions. The statement said that the unit had inflicted losses on the attackers without giving a figure.
-
-Loss is the heaviest that the army has suffered since Captain Ibrahim Traore took power in September 2022. The attack is the heaviest that the army has suffered since Captain Ibrahim Traoré took power in September 2022, and it comes at a moment when the junta had claimed that the security situation was improving. The junta declared three days of mourning and said that the operations in the province would continue, and the government has promised the families the compensation that the law sets.
+Assailants arrived in the afternoon and attacked the base from three directions. The statement said that the unit had inflicted losses on the attackers without giving a figure. The attack is the heaviest that the army has suffered since Captain Ibrahim Traoré took power in September 2022, and it comes at a moment when the junta had claimed that the security situation was improving. The junta declared three days of mourning and said that the operations in the province would continue, and the government has promised the families the compensation that the law sets.
 
 Jihadist groups have besieged the northern provinces for years, and the roads that connect the towns are the ones that the convoys use with escorts. The groups have cut the supply routes to several districts and have burned the bridges and the markets, and the army has answered with the recruitment of the volunteers who fight alongside the regular units. The road to Djibo has been closed for months, and the town is supplied by the convoys that the army escorts twice a week.
 

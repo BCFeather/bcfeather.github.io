@@ -16,6 +16,6 @@ Near the channel the cells proliferate, the cells proliferate and they migrate. 
 
 Species wise the response is, the response is human. Authors measure the genes that the cells turn on and compare them with the genes that a mouse turns on, and the human pattern is different. A difference is the reason the model is worth building. The difference is reported. A human pattern that differs from a mouse pattern is the reason for a human model, and the difference is the result.
 
-For a drug the model can, the model can test a drug. Authors apply a compound that is known to help regeneration in animals and find that it helps here, and they apply one that fails in humans and find that it fails. A pair of compounds that separates the species is the strongest validation. A pair of compounds that separates the species is the strongest test a model can pass, and the pair is available.
+For a drug the model can, the model can test a drug. Authors apply a compound that is known to help regeneration in animals and find that it helps here, and they apply one that fails in humans and find that it fails. A pair of compounds that separates the species is the strongest test a model can pass, and the pair is available.
 
 As an organ the platform is, the platform is not an organ. It lacks the immune cells and the bile ducts, and the authors say so. A model that is honest about its gaps is a model that a reader can trust. The gaps are listed and the paper ends with them. An immune system and a bile duct are missing and the authors list them, and the list is the honest part.

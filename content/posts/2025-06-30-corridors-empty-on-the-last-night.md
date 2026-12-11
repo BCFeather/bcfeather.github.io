@@ -6,7 +6,7 @@ categories: [essay]
 description: "The corridor is empty by nine, the air conditioning is off, and the building makes the sounds it makes when nobody is in it."
 ---
 
-The last night of the term has a particular quiet. The corridor lights are on a timer that nobody has reset, and they go out at half past ten while the rooms behind them are still lit, so the building has a stripe of darkness down its middle. The corridor lights are on a timer that nobody has reset, and they go out at half past ten while the rooms behind them are still lit. A building that held four hundred people in September holds eleven by the end of June, and the eleven are the ones with a train in the morning.
+The last night of the term has a particular quiet. The corridor lights are on a timer that nobody has reset, and they go out at half past ten while the rooms behind them are still lit, so the building has a stripe of darkness down its middle. A building that held four hundred people in September holds eleven by the end of June, and the eleven are the ones with a train in the morning.
 
 Packing is the loud part. Tape, cardboard, a suitcase that will not close, and the negotiations in the corridor about who has a trolley and when. Someone is always leaving a bag for a friend who has an earlier train, and the bag sits by the door for two days.
 

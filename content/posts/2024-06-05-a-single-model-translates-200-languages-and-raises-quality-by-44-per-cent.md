@@ -12,10 +12,10 @@ A paper in *Nature* on 5 June describes a model trained to close part of that ga
 
 Mining addressed the data problem. New techniques extracted parallel sentences for low-resource pairs from monolingual corpora and from the web, which is where the sentences exist but are not labelled as translations. Data for a language with a million speakers is usually present somewhere and merely unfound. Parallel sentences exist on the web for many pairs, but nobody has labelled them as translations.
 
-Capacity is shared by the architecture. A mixture of experts routes each token to a subset of parameters, so a language with little data borrows from languages with a lot while keeping some parameters of its own, and the sharing is what transfer learning means at this scale. A language with little data borrows from languages with a lot while keeping some parameters of its own.
+Capacity is shared by the architecture. A mixture of experts routes each token to a subset of parameters, so a language with little data borrows from languages with a lot while keeping some parameters of its own, and the sharing is what transfer learning means at this scale.
 
 Evaluation covered 40,000 translation directions with a benchmark built for the purpose, human ratings and a toxicity detector that works in every covered language. Against the previous state of the art, the average gain was 44 per cent in BLEU, which is a large improvement for a field that counts a point or two. Forty thousand directions is a number that only a benchmark built for the purpose can evaluate.
 
 Release terms matter for the digital divide argument. The model and the benchmark were made available for non-commercial use, which lets a linguist or a ministry build on them without a licence, and the benchmark itself becomes a way to hold future systems to account. The benchmark also becomes a way to hold future systems to account for the languages they claim to serve.
 
-Quality still varies with the amount of data, and a language with a few thousand speakers will be worse than one with a hundred million. The claim is that the floor has risen, and a floor is what a community needs before it can argue for more. A language with a few thousand speakers will remain worse than one with a hundred million.
+Quality still varies with the amount of data, and a language with a few thousand speakers will be worse than one with a hundred million. The claim is that the floor has risen, and a floor is what a community needs before it can argue for more.

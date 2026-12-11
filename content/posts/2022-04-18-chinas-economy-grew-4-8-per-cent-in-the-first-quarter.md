@@ -12,7 +12,7 @@ It said the travel had fallen 40 per cent, and that the cinemas had closed. The 
 
 Property was weak. The office said the sales had fallen 20 per cent in the quarter, and that the starts had fallen 25. The office said the developers had been cut by the borrowing limits, and that the government had eased them in March. The investment fell 2.5 per cent in the quarter. Restaurants fell 16 per cent in March, and travel 40. Services grew 4 per cent in the quarter, the weakest since 2020.
 
-Unemployment reached 5.8 per cent in March, and the office said 20 million people had lost work. The office said the youth unemployment was 18 per cent, and that the services had hired less. Property sales fell 20 per cent and starts 25 in the quarter. Borrowing limits squeezed developers, and the government eased them in March. Property investment fell 2.5 per cent in the quarter.
+Unemployment reached 5.8 per cent in March, and the office said 20 million people had lost work. The office said the youth unemployment was 18 per cent, and that the services had hired less. Property sales fell 20 per cent and starts 25 in the quarter. Borrowing limits squeezed developers, and the government eased them in March.
 
 Lockdowns cut the second quarter. The office said the retail had fallen 5 per cent in April, and that the output had risen 1 per cent. The office said the Shanghai lockdown had cut the ports, and that the exports had fallen 3 per cent in April. Twenty million people lost work, and youth unemployment reached 18 per cent.
 

@@ -6,7 +6,7 @@ categories: [news]
 description: "Indonesia held its independence day ceremony in two places this year. One was the old capital and the other was a city that is still being built in the forest of East Kalimantan."
 ---
 
-Indonesia marked eighty years of independence on the seventeenth of August with a ceremony in Jakarta. A second ceremony was held in a place that has been a capital for less than a year on paper. Indonesia marked eighty years of independence on the seventeenth of August with a ceremony in Jakarta and a second ceremony in a place that has been a capital for less than a year on paper. Jakarta's problem is water in two directions. Rain that falls on the city has nowhere to go. The sea around it is rising. A sea wall is being built along the northern shore at a cost that exceeds the new capital's first phase.
+Indonesia marked eighty years of independence on the seventeenth of August with a ceremony in Jakarta and a second ceremony in a place that has been a capital for less than a year on paper. Jakarta's problem is water in two directions. Rain that falls on the city has nowhere to go. The sea around it is rising. A sea wall is being built along the northern shore at a cost that exceeds the new capital's first phase.
 
 Two years built the toll road to the site. A road that crosses a forest needs a permit for every kilometre of cleared land. Permits were issued faster than the environmental review that normally precedes them. Nusantara is the name. It sits in East Kalimantan on land that was rainforest until the diggers arrived. First phase covers a government district of offices and housing. Rest of the plan runs to 2045.
 

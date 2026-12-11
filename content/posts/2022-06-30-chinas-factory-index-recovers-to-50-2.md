@@ -16,4 +16,4 @@ Caixin's private survey was 51.7, above the official reading. Its author said th
 
 Sales of floor space fell 32 per cent in the year to June, and investment fell 5.4. The property market was still contracting. The government relaxed the rules in 100 cities, and it cut the mortgage rate, and it did not restore confidence. The index fell again in the autumn. It reached 48.1 in October and 47 in November, and it fell to 47 in December. The year ended with the index at 47, and the reopening in December was expected to lift it in 2023.
 
-Growth for the second quarter was 0.4 per cent, and the year's growth was 3 per cent. The government said in August that it would miss its target of 5.5 per cent, and it announced a package of 1 trillion yuan. The index reached 50.1 in January 2023. Sales fell 32 per cent in the year to June, and investment fell 5.4.
+Growth for the second quarter was 0.4 per cent, and the year's growth was 3 per cent. The government said in August that it would miss its target of 5.5 per cent, and it announced a package of 1 trillion yuan. The index reached 50.1 in January 2023.

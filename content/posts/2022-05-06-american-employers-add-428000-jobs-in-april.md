@@ -6,7 +6,7 @@ categories: [economy]
 description: "The report published on 6 May showed unemployment at 3.6 per cent and wage growth at 5.5 per cent."
 ---
 
-Payrolls rose by 428,000 in April, the Bureau of Labor Statistics reported on 6 May. The forecast had been 380,000, and the figure was the twelfth consecutive month above 400,000. The unemployment rate was 3.6 per cent, down from 3.8, and it was the lowest since the pandemic began. The previous two months were revised up by 40,000 in total, and the three-month average was 460,000. It was the twelfth consecutive month above 400,000 jobs.
+Payrolls rose by 428,000 in April, the Bureau of Labor Statistics reported on 6 May. The forecast had been 380,000, and the figure was the twelfth consecutive month above 400,000. The unemployment rate was 3.6 per cent, down from 3.8, and it was the lowest since the pandemic began. The previous two months were revised up by 40,000 in total, and the three-month average was 460,000.
 
 Wages rose 5.5 per cent over the year and 0.3 per cent on the month. The annual figure had been 5.6 in March, and it was the first decline in eight months. Average hourly earnings were 31.85 dollars, and the figure was still below the rate of inflation, which was 8.3 per cent.
 
@@ -16,4 +16,4 @@ Revisions in February 2023 narrowed it, and the payroll figure was revised down 
 
 Futures priced a 50 basis point rise at the June and July meetings, and the market expected the rate to reach 3 per cent by the end of the year. The report supported the Fed's plan for two more half-point increases. The actual peak was 4 per cent in November. Hiring stayed strong through the summer. Payrolls rose 390,000 in May and 372,000 in June, and the unemployment rate stayed at 3.6 per cent. The Fed raised by 75 basis points in June, which was the largest increase since 1994.
 
-Payroll growth averaged 250,000 in the first half and 180,000 in the second, and the unemployment rate rose to 3.7 per cent in August. The labour market cooled in 2023. The participation rate recovered to 62.8 per cent, and wage growth fell to 4.1 per cent. The participation rate recovered to 62.8 per cent in 2023, and wage growth fell to 4.1 per cent.
+Payroll growth averaged 250,000 in the first half and 180,000 in the second, and the unemployment rate rose to 3.7 per cent in August. The labour market cooled in 2023. The participation rate recovered to 62.8 per cent in 2023, and wage growth fell to 4.1 per cent.

@@ -16,6 +16,6 @@ A path integral is the method, and it is expensive but it is exact for this size
 
 Geometry explains why the ring is tight, since a looser ring would not create the gradient. A mutant with a wider spacing would transfer more slowly. The authors predict the rate for such a mutant. A measurement would test it. A mutant with a wider ring is a prediction that a spectroscopist could test, and the authors specify the shift.
 
-Efficiency of the whole complex is close to one, and the authors account for the loss. A loss of a few per cent is unavoidable. The model places the loss at a specific step. A design that removes it would be better than nature. A loss of a few per cent happens at the last step, where the energy leaves the ring, and the model locates it.
+Efficiency of the whole complex is close to one, and the authors account for the loss. The model places the loss at a specific step. A design that removes it would be better than nature. A loss of a few per cent happens at the last step, where the energy leaves the ring, and the model locates it.
 
 A lesson for artificial light harvesting is that a structural gradient and a vibrational match are both needed. A device that has one and not the other would underperform. The authors make that argument. A synthetic ring is a target for chemistry. A synthetic antenna would need a scaffold that holds the pigments at the right distances, and chemistry can build one.

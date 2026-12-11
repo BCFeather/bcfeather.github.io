@@ -14,6 +14,6 @@ It said the discounting had risen, and that the margins had fallen. The holidays
 
 It said the rates had risen 4 points in the year, and that the credit had become dearer. The war cut the confidence. The report said the petrol had reached 4 dollars in June, and that the households had cut their spending. Sales fell in Thanksgiving week, and shops cut orders. Discounting rose, and margins fell.
 
-It said the real sales had fallen 3 per cent, and that the online had fallen 1. The sales fell 1.1 per cent in December, and the report said the year had risen 8 per cent. Petrol reached 4 dollars in June, and ratings rose 4 points in the year. Rates rose 4 points in the year.
+It said the real sales had fallen 3 per cent, and that the online had fallen 1. The sales fell 1.1 per cent in December, and the report said the year had risen 8 per cent. Petrol reached 4 dollars in June, and ratings rose 4 points in the year.
 
 It said the restaurants had risen 2 per cent, and that the cars had risen 5. The sales rose 3 per cent in January 2023, and the report said the consumers had spent their savings. The report said the sales had risen 4 per cent in 2023, and that the real figure had risen 1 per cent. Online sales fell 1 per cent for the year. Restaurants rose 2 per cent, and car sales 5, in January. Sales rose 8 per cent for the year. The savings rate had fallen below 3 per cent.

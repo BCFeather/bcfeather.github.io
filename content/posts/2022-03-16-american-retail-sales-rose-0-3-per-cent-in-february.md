@@ -8,7 +8,7 @@ description: "The report on 16 March showed spending slowing as petrol prices ro
 
 Petrol carried the gain. The report said the stations had sold 5.3 per cent more, and that the volume had fallen 2 per cent. The report said the consumers had spent 20 per cent more on petrol than a year earlier, and that they had cut other spending. The report said the grocery stores had risen 1.5 per cent. The gain followed a January rise of 2.3 per cent, and fell short of the 0.5 forecast. Petrol stations rose 5.3 per cent, car dealers fell 0.3, online 0.2 and department stores rose 1.1.
 
-Sales in the control group fell 0.1 per cent, and it had risen 2.7 in January. The report said the furniture had fallen 1 per cent, and that the electronics had fallen 0.5. The report said the restaurants had risen 1.3 per cent, and that the hotels had risen 2.4. Station volumes fell 2 per cent even as takings rose. Consumers spent 20 per cent more on petrol than a year earlier and cut elsewhere.
+Sales in the control group fell 0.1 per cent, and it had risen 2.7 in January. The report said the furniture had fallen 1 per cent, and that the electronics had fallen 0.5. The report said the restaurants had risen 1.3 per cent, and that the hotels had risen 2.4. Station volumes fell 2 per cent even as takings rose.
 
 Inflation cut the real gain. The report said the prices had risen 7.9 per cent, and that the real sales had fallen 3 per cent in the year. The report said the households had spent their savings, and that the confidence had fallen to a decade low. Furniture fell 1 per cent and electronics 0.5, while restaurants rose 1.3 and hotels 2.4.
 

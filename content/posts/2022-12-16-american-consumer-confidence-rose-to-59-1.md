@@ -14,6 +14,6 @@ It said the Europeans had cut their spending, and that the exports had fallen. T
 
 A rise to 64.6 came in January, and to 66.4 in February. The survey said the petrol had fallen 10 per cent, and that the buying plans had risen. The index fell to 62 in March as the banks failed. The war was a concern, and energy stayed dear. European spending fell, and exports dropped. Holiday sales had been weak. Exports had fallen as world demand cooled.
 
-A fall to 57.7 came in May, and to 50 in June. The survey said the debt ceiling had cut the confidence, and that the buying plans had fallen. The index rose to 69 in December 2023. The index fell to 62 in March as banks failed. Petrol fell another 10 per cent by February.
+A fall to 57.7 came in May, and to 50 in June. The survey said the debt ceiling had cut the confidence, and that the buying plans had fallen. The index rose to 69 in December 2023. Petrol fell another 10 per cent by February.
 
 It said the buying plans for cars had risen, and that the houses had stayed slow. The index rose to 74 in 2024, and the survey said the inflation had fallen to 3 per cent. The survey said the consumers expected the rates to fall, and that the confidence had returned to its level of 2021. The debt ceiling cut confidence, and buying plans fell. Inflation fell to 3 per cent, and car plans rose. Confidence hit 50 in June as the debt ceiling fight ran on. Confidence reached 74 in 2024. Consumers said the worst of the price rises was over.

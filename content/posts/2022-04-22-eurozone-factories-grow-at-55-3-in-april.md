@@ -14,6 +14,6 @@ Prices were the worry. The survey said the firms expected to raise their prices 
 
 A fall to 54.6 in May, and to 52.1 in June. The survey said the new orders had fallen below 50, and that the prices index had fallen to 78. The bank raised rates in July, and the survey said the growth had slowed. Firms expected to raise prices 10 per cent in the year, and output prices reached 78. The survey said the customers had paid the higher prices.
 
-A fall to 50.3 in September, and to 47.8 in December. The survey said the output had fallen for six months, and that the energy had cut the chemical output 10 per cent. The survey said the demand had fallen as the rates rose. New orders fell below 50, and prices eased to 78. The bank raised rates in July.
+A fall to 50.3 in September, and to 47.8 in December. The survey said the output had fallen for six months, and that the energy had cut the chemical output 10 per cent. The survey said the demand had fallen as the rates rose. New orders fell below 50, and prices eased to 78.
 
 A reading of 44.4 in December 2023, and 45.1 in December 2024. The survey said the new orders had stayed below 50, and that the firms had cut jobs. The survey said the factories had contracted for 18 months, and that the prices had fallen. Output fell for six months, and energy cut chemical output 10 per cent. New orders stayed below 50, and firms cut jobs. Chemical output fell 10 per cent on gas prices.

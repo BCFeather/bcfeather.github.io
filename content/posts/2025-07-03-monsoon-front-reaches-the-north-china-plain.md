@@ -6,7 +6,7 @@ categories: [science]
 description: "The rainy season in Beijing begins in the first week of July, and the date is set by the same high pressure that has been sitting over the Pacific since May."
 ---
 
-The north China rainy season begins when the monsoon front reaches the latitude of Beijing, which usually happens in the first week of July. Before that, the city gets convective storms in the afternoon; after it, the rain comes in organized bands that last for days, and the total for July is several times the total for May. Before that, the city gets convective storms in the afternoon; after it, the rain comes in organized bands that last for days. In the first week of July the front that had sat over the Yangtze moved north, and the plain received its rain in three days.
+The north China rainy season begins when the monsoon front reaches the latitude of Beijing, which usually happens in the first week of July. Before that, the city gets convective storms in the afternoon; after it, the rain comes in organized bands that last for days, and the total for July is several times the total for May. In the first week of July the front that had sat over the Yangtze moved north, and the plain received its rain in three days.
 
 The front's northward progress is paced by the subtropical high. As the high extends west and north, the moisture that has been sitting over the Yangtze valley moves with it, and the rain belt follows the high's western edge. A high that stalls produces a wet July in one province and a dry one in another, and the difference is often a few hundred kilometres.
 

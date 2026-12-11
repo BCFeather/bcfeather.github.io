@@ -10,7 +10,7 @@ Sales of existing homes fell 3.4 per cent in May to an annual rate of 5.41 milli
 
 Builders said they could not add fast enough because of the cost of materials. The supply was tight. There were 1.16 million homes for sale, which is 4.3 months of supply at the current pace. The figure had been 2.5 months in 2021, and the market had been the tightest on record. The figure of 4.3 months of supply compared with 2.5 months in 2021.
 
-Mortgage rates were the cause. The rate on a 30 year loan reached 5.8 per cent in June, and it had been 3.1 in January. The payment on a 400,000 dollar loan rose 40 per cent, and the first time buyers fell to 27 per cent of the market. The figure is the lowest since the group began counting. The payment on a 400,000 dollar loan rose 40 per cent in six months.
+Mortgage rates were the cause. The rate on a 30 year loan reached 5.8 per cent in June, and it had been 3.1 in January. The payment on a 400,000 dollar loan rose 40 per cent, and the first time buyers fell to 27 per cent of the market. The figure is the lowest since the group began counting.
 
 First time buyers were 27 per cent of the total, and they had been 31 a year earlier. The South fell 4 per cent, and it had been the strongest region. The Midwest fell 3, and the West 2. Prices had not fallen, because supply was short. The median price was 15 per cent above a year earlier, and it was the highest on record. The group's economist said the market was in a transition, and that prices would fall in the autumn. He said sales would fall to 5 million by the end of the year. Investors bought 16 per cent of the homes, and they paid cash.
 

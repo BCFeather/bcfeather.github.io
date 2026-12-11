@@ -12,7 +12,7 @@ A crystal is represented as a graph of atoms and bonds, which is the natural des
 
 Training uses measured melting points, and the test is on a held-out set, and the error is small enough to be useful for the minerals that matter in the mantle. They also test on compositions from outside the training range and report how the error grows. A model that reports where it fails is a model that a user can trust.
 
-Predictions agree with the results of high-pressure experiments that were published after the model was trained, which is a stronger test than a held-out split. A prospective test is the one that matters and the authors were able to run it. Not every machine-learning paper in materials can claim one. A prospective test is the one that a materials model has to pass, and the authors were able to run it with experiments published after training.
+Predictions agree with the results of high-pressure experiments that were published after the model was trained, which is a stronger test than a held-out split. Not every machine-learning paper in materials can claim one. A prospective test is the one that a materials model has to pass, and the authors were able to run it with experiments published after training.
 
 An uncertainty estimate comes with each prediction, and the authors show that the measure correlates with the actual error. An uncertainty that is calibrated is what allows a user to decide whether to trust a number. A prediction without an error bar is difficult to use in a phase diagram.
 

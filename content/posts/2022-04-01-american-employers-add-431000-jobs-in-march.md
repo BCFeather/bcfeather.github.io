@@ -12,7 +12,7 @@ Wages rose 5.6 per cent in the year, and they had risen 5.2 in February. The mon
 
 Economists said the market was the tightest since the 1960s, and that the hires had filled the backlog. The participation rate rose to 62.4 per cent, and it had been 62.3. The report said 400,000 people had entered the labour force, and that the prime age rate had reached 82.5 per cent. Wages rose 5.6 per cent in the year, and 0.4 per cent in the month, above the 0.3 forecast. The average workweek rose to 34.7 hours, with overtime rising in factories.
 
-War cut the gain. The report said the survey had been taken in the week of 12 March, after the invasion. The report said the leisure had slowed, and that the petrol prices had cut spending. The bank raised rates on 16 March, and it said the market was tight. Four hundred thousand people entered the labour force, and the prime age rate reached 82.5 per cent. The survey was taken in the week of 12 March, after the invasion.
+War cut the gain. The report said the survey had been taken in the week of 12 March, after the invasion. The report said the leisure had slowed, and that the petrol prices had cut spending. The bank raised rates on 16 March, and it said the market was tight. Four hundred thousand people entered the labour force, and the prime age rate reached 82.5 per cent.
 
 A revision put the gain at 398,000 in the spring, and the February gain to 714,000. The report said the hiring had held up, and that the unemployment rate had stayed at 3.6 per cent in April. The bank raised by a half point in May. February's gain was revised to 714,000, and unemployment stayed at 3.6 per cent in April. A half point rise followed in May.
 

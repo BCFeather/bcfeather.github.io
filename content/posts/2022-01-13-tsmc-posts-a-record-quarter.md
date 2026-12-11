@@ -12,7 +12,7 @@ He said the company would build plants in Arizona and in Japan. The company said
 
 Industry spending on capacity reached 150 billion dollars in 2022, a quarter of it by the company. The company's shares rose 8 per cent in the year, and they fell 40 per cent in 2022 as the demand for phones weakened. Its customers included Apple and NVIDIA, and the inventory was low. The company said it would build plants in Arizona and in Japan. Its customers had raised their orders for advanced chips, and the supply remained short.
 
-Revenue rose 36 per cent in 2022 to 75.9 billion dollars, and the company raised its prices again. The company said the demand for data centres had held up, and that the phones had slowed. Its margin was 59 per cent in the fourth quarter. Revenue rose 36 per cent in 2022 to 75.9 billion dollars. Its shares fell 40 per cent in 2022 as demand for phones weakened.
+Revenue rose 36 per cent in 2022 to 75.9 billion dollars, and the company raised its prices again. The company said the demand for data centres had held up, and that the phones had slowed. Its shares fell 40 per cent in 2022 as demand for phones weakened.
 
 Spending was cut to 36 billion dollars in 2023, and revenue fell 4 per cent. The company said the customers had cut orders, and that the inventory would take two quarters to clear. The company said demand for data centres held up, and its margin was 59 per cent in the fourth quarter.
 

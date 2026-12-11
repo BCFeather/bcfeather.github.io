@@ -12,7 +12,7 @@ Costs were rising. The company said the freight had cost 1 billion dollars more 
 
 Shares fell 6 per cent, and the company lost 30 billion dollars of value. The forecast was cautious. The company said the profit would fall 1 per cent in the year, and that the sales would rise 3 per cent. It said the war in Ukraine would cut the sales in Europe, and that the fuel would cost more. The company hired 100,000 workers in the quarter, and turnover fell. Profit was forecast to fall 1 per cent, with sales up 3. The war in Ukraine was expected to cut European sales, and fuel cost more.
 
-A forecast cut came in May. It said the profit would fall 11 per cent, and that the shoppers had moved to cheaper goods. Its shares fell 11 per cent in a day, and the company lost 100 billion dollars of value in the year. Profit was then guided 11 per cent lower, and shares fell 11 per cent in a day. The company lost 100 billion dollars of value in 2022.
+A forecast cut came in May. It said the profit would fall 11 per cent, and that the shoppers had moved to cheaper goods. Its shares fell 11 per cent in a day, and the company lost 100 billion dollars of value in the year. Profit was then guided 11 per cent lower, and shares fell 11 per cent in a day.
 
 Chains in Britain were sold in 2020, and in Japan in 2021. It said it would keep its Indian business, and that the sales had risen 30 per cent there. Indian sales had risen 30 per cent, and the company said it would keep the business.
 

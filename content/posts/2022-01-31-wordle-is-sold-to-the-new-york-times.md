@@ -6,7 +6,7 @@ categories: [culture]
 description: "The newspaper reported on 31 January that it had bought the game for a low seven-figure sum."
 ---
 
-He had made it for his partner, and he released it in October. The game was made by a software engineer in Brooklyn. He said he had not expected the game to spread, and that he had made it in a week. He said he would donate some of the money to charity. The price was in the low seven figures, and 11 million plays a day were counted in January. The newspaper said the game would stay free.
+He had made it for his partner, and he released it in October. He said he had not expected the game to spread, and that he had made it in a week. He said he would donate some of the money to charity. The price was in the low seven figures, and 11 million plays a day were counted in January. The newspaper said the game would stay free.
 
 Six tries to guess a five letter word is the whole of the game. It shows the letters in green, yellow and grey, and it can be played once a day. The engineer said the limit was deliberate, and that it made the game a habit. The newspaper said it would not change the rules. It was made by a software engineer in Brooklyn for his partner, and released in October. He said he had made it in a week and would give some of the money to charity.
 

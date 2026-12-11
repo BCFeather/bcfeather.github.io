@@ -14,7 +14,7 @@ Building was one of the hundreds that the city calls hijacked. The owners had le
 
 Housing that the residents needed is the one the city has not built. The waiting list for the social housing runs to years, and the hostels that the apartheid government built are full, and the flats in the inner city have risen with the demand. The residents of the building paid about a hundred rand a month for a room, and the alternative was the street.
 
-Politics of the fire is the one that the election year has produced. The mayor visited the site and promised the inquiry and the relocation, and the opposition said that the city had known the building and had not acted, and the provincial government said that the problem is the national housing policy. The commission of inquiry will report in the autumn.
+Politics of the fire is the one that the election year has produced. The mayor visited the site and promised the inquiry and the relocation, and the opposition said that the city had known the building and had not acted, and the provincial government said that the problem is the national housing policy.
 
 The dead include the children. The list that the mortuary published has the ages, and the youngest was a baby, and the families have asked for the help with the funerals. The city has begun the inspections of the other buildings, and the residents of the block across the road were moved to a hall, and the question that the fire has asked is the one that the city has answered for a decade with the promises.
 

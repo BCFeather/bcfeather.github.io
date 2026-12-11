@@ -12,7 +12,7 @@ A global dataset was assembled of 45 pairs of events that occurred in the same a
 
 When the second event was much more hazardous than the first, its impact was almost always higher. Management built for the first event's magnitude is the explanation, and for the first event's magnitude, and the second exceeded the design level of a levee or a reservoir. A defence that is overtopped converts a moderate flood into a catastrophic one. A levee that is overtopped also traps the water behind it, and the trapping is what turns a flood into a disaster.
 
-Two pairs bucked the trend, and both had improved governance and high investment in integrated management. Integrated management means that the levee, the reservoir, the warning system and the land use plan are designed together. A system that fails at one point has another point that absorbs the failure. A system that fails at one point needs another point that absorbs the failure, and redundancy is the design principle.
+Two pairs bucked the trend, and both had improved governance and high investment in integrated management. Integrated management means that the levee, the reservoir, the warning system and the land use plan are designed together. A system that fails at one point needs another point that absorbs the failure, and redundancy is the design principle.
 
 A warming climate makes the pattern worse, given that a warmer climate is projected to produce more extreme hydrological events. A design level based on a historical distribution is a level that the future distribution will exceed more often. Infrastructure built to the past is a liability in the future. A return period estimated from a historical record is a statistic that a changing climate invalidates.
 

@@ -8,7 +8,7 @@ description: "In 300 patients randomized within 24 hours, minimally invasive eva
 
 A bleed inside the brain kills a third of the people who have one, and the operation to remove it has been tested for decades with disappointing results. Open surgery through the skull is traumatic for tissue that is already injured, and the trials that compared it with medical management found no functional benefit.
 
-A trial reported in the *New England Journal of Medicine* on 10 April revisited the question with a minimally invasive technique. Patients with a lobar or anterior basal ganglia haemorrhage of 30 to 80 millilitres were randomized within 24 hours of last being well to surgical evacuation plus medical care or to medical care alone. Patients with a lobar or anterior basal ganglia haemorrhage of 30 to 80 millilitres were randomized within 24 hours of last being well.
+A trial reported in the *New England Journal of Medicine* on 10 April revisited the question with a minimally invasive technique. Patients with a lobar or anterior basal ganglia haemorrhage of 30 to 80 millilitres were randomized within 24 hours of last being well to surgical evacuation plus medical care or to medical care alone.
 
 Three hundred patients were enrolled, and the trial included a pre-specified rule that allowed enrolment to be restricted by haemorrhage location after an interim look. The rule triggered after 175 patients, and only lobar haemorrhages were enrolled thereafter, which is why 69.3 per cent of the cohort had a lobar bleed and 30.7 per cent a basal ganglia bleed. An interim look allowed enrolment to be restricted by location, which is a design that protects patients and complicates interpretation.
 

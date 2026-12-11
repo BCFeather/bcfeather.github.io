@@ -14,7 +14,7 @@ The endotoxin reached the immune system in a packaged form, carried on lipid par
 
 Germ-free mice colonized with a defined community reproduced the effect only when the diet contained the endotoxin, which separates the bacterial signal from the dietary one. The defined community gave the same result in two different mouse facilities, which is the sort of replication that husbandry differences usually destroy. An antibody repertoire is also a memory, and a mouse that never met the signal has no memory of the bacteria it covers.
 
-Diet therefore has a role in immune development that is not about nutrition. What an animal eats carries a signal about the microbial world, and the gut uses that signal to decide which bacteria to cover. Diet therefore has a role in immune development that is not about nutrition, and it works by carrying a message about the microbial world.
+What an animal eats carries a signal about the microbial world, and the gut uses that signal to decide which bacteria to cover. Diet therefore has a role in immune development that is not about nutrition, and it works by carrying a message about the microbial world.
 
 Endotoxin is also the molecule that causes septic shock, so a result that makes a small dose instructive sits close to a result that makes a large dose lethal, and dose and packaging are what separate them. A dose that instructs and a dose that kills differ by a factor of a thousand, and the packaging narrows the window between them still further.
 

@@ -6,7 +6,7 @@ categories: [essay]
 description: "A note on turning a patch of grass into a bed."
 ---
 
-Six barrowloads went to the corner, and the trench took three days. The work was slow. My back ached in a way that felt honest. I found a bottle cap, a marble, and half a brick. Each one went into a jam jar on the shelf, and the jar began to fill. The soil was dark, and the worms came up with every spade. A dry week had been forecast, and four days came. The neighbour said the plot had been grass for 20 years.
+Six barrowloads went to the corner, and the trench took three days. The work was slow. My back ached in a way that felt honest. Each one went into a jam jar on the shelf, and the jar began to fill. The soil was dark, and the worms came up with every spade. A dry week had been forecast, and four days came. The neighbour said the plot had been grass for 20 years.
 
 Rain came on the fourth day, and the ground closed up again. The weather turned. I stood under the apple tree and watched the water run off the bed. It found the lowest corner and made a small pool. I cut a channel with the hoe, and the pool drained by evening. A bottle cap, a marble and half a brick went into a jam jar.
 
@@ -14,6 +14,6 @@ Broad beans, onions, and a row of radish that the children chose. The seeds went
 
 Waiting began. Nothing showed for 12 days. Then the radish came up in a line, thin and red stemmed. The children checked every morning before school, and they counted the leaves out loud. A slug had eaten three, and we put down ash from the stove. Broad beans, onions and a row of radish went in late. The row markers were sticks, and the pencil names smudged. The children chose the radish, and they wrote the names in pencil.
 
-It was small and peppery, and it went into a salad that tasted of the garden. The first radish came on 20 May. The broad beans came in July, and the onions in August. By then the bed had changed shape twice, and the jar of finds had 14 things in it. Radish showed on the twelfth day, thin and red stemmed. A slug ate three seedlings, and ash from the stove went down. The children counted the leaves out loud before school.
+It was small and peppery, and it went into a salad that tasted of the garden. The broad beans came in July, and the onions in August. By then the bed had changed shape twice, and the jar of finds had 14 things in it. Radish showed on the twelfth day, thin and red stemmed. A slug ate three seedlings, and ash from the stove went down. The children counted the leaves out loud before school.
 
-Every April the spade goes in again, and every April the soil is a little easier. The plot is still there. The grass has not come back, and the jar sits on the shelf by the window. The first radish came on 20 May, small and peppery. Broad beans came in July and onions in August. The jar of finds held 14 things by the autumn. The salad tasted of the garden. Every April the spade goes in again.
+Every April the spade goes in again, and every April the soil is a little easier. The plot is still there. The grass has not come back, and the jar sits on the shelf by the window. The first radish came on 20 May, small and peppery. The jar of finds held 14 things by the autumn. The salad tasted of the garden.

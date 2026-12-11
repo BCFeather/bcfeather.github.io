@@ -12,7 +12,7 @@ The velum interpositum is a thin membrane that roofs the third ventricle, and im
 
 Cells from the niche entered the parenchyma, and entry increased in a mouse model of Alzheimer's disease. The cells had a myeloid profile and a transcriptional state distinct from the cells already resident in the tissue. The cells were tracked with imaging and with genetic labels, and a label that persists in the parenchyma is what distinguishes entry from a cell that was already there. A cell that has crossed a membrane is not yet a cell in the tissue, and the paper follows the cells far enough to show that they arrive.
 
-Anatomy matters as much as the cells. The membrane lies against a region with a permeable barrier, and a cell that reaches the niche is a short distance from the tissue it enters. Anatomy matters as much as the cells, since a niche pressed against a permeable barrier is a different proposition from one surrounded by a vessel wall.
+The membrane lies against a region with a permeable barrier, and a cell that reaches the niche is a short distance from the tissue it enters. Anatomy matters as much as the cells, since a niche pressed against a permeable barrier is a different proposition from one surrounded by a vessel wall.
 
 Whether the arriving cells help or harm is a question a route cannot answer. A myeloid cell that clears debris is protective, and the same cell releasing cytokines is not, and the paper reports entry rather than outcome. A myeloid cell that enters and then dies leaves debris, and debris is itself a signal that recruits the next cell, so a route can become a loop.
 
