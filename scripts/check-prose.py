@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the coordination, What-clause and sentence-length ceilings of EDITORIAL 5.7, 5.8 and 5.9.
+"""Check the definite-article, coordination, What-clause and sentence-length ceilings of EDITORIAL 5.1, 5.7, 5.8 and 5.9.
 
 usage: check-prose.py [file ...]     audit the named posts, or the whole archive
        check-prose.py --top N        rank the archive by `, and ` rate
@@ -50,10 +50,12 @@ def measure(path):
         first = SENT.split(p.strip())[0]
         if wc(first) <= SHORT:
             short_open += 1
+    the_open = sum(1 for p in paras if p.strip().startswith("The "))
     return {
         "mean_len": sum(lens) / len(lens) if lens else 0.0,
         "short_run": best,
         "short_open": short_open,
+        "the_open": the_open,
         "path": path,
         "words": words,
         "chain": chain,
@@ -73,6 +75,8 @@ def faults(m):
         out.append("%d consecutive sentences under %d words" % (m["short_run"], SHORT))
     if m["short_open"] > 2:
         out.append("%d paragraph openers under %d words" % (m["short_open"], SHORT))
+    if m["the_open"] > 2:
+        out.append("%d paragraphs open on `The`" % m["the_open"])
     if m["doubled"]:
         out.append("%d sentence(s) carrying two `, and `" % len(m["doubled"]))
     if m["per_para"] > 2:
