@@ -1,5 +1,5 @@
 ---
-slug: "2026-09-10-ventura-county-votes-to-end-emergency-care-at-santa-paula-hospital-by-2030"
+slug: "ventura-county-votes-to-end-emergency-care-at-santa-paula-hospital-by-2030"
 title: "Ventura County votes to end emergency care at Santa Paula Hospital by 2030"
 date: "2026-09-10T21:40:00+08:00"
 categories: [news]

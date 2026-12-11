@@ -1,5 +1,5 @@
 ---
-slug: "2026-09-25-three-days-of-raids-remove-104-workers-from-a-kansas-meatpacking-corridor"
+slug: "three-days-of-raids-remove-104-workers-from-a-kansas-meatpacking-corridor"
 title: "Three days of raids remove 104 workers from a Kansas meatpacking corridor"
 date: "2026-09-25T22:15:00+08:00"
 categories: [news]
