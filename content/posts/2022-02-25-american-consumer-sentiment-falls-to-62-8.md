@@ -1,14 +1,9 @@
----
-slug: "american-consumer-sentiment-falls-to-62-8"
-title: "American consumer sentiment falls to 62.8"
-date: "2022-02-25T09:30:00+08:00"
-categories: [economy]
-description: "The survey on 25 February showed the lowest reading in a decade."
+--- slug: "american-consumer-sentiment-falls-to-62-8" title: "American consumer sentiment falls to 62.8" date: "2022-02-25T09:30:00+08:00" categories: [economy] description: "The survey on 25 February showed the lowest reading in a decade."
 ---
 
 Inflation was the concern. The survey said the consumers had reported paying 20 per cent more for food, and 40 per cent more for petrol. It said the buying plans for cars and for homes had fallen to their lowest since 1980. The university's economist said the confidence had fallen with the inflation, and that the war would cut it further. The index fell to 62.8 from 67.2, the lowest since November 2011. Expectations fell to 57.4, current conditions rose to 68.2, and consumers expected 4.3 per cent inflation. The reading was the lowest since November 2011, and above the 61.7 forecast.
 
-Incomes were rising. The survey said the consumers expected their income to rise 3 per cent, and that the labour market was strong. It said the confidence of the lowest income group had fallen most, and that the confidence of the highest had held up. The gap between them was the widest on record. Buying plans for cars and homes fell to their lowest since 1980. The university's economist said confidence fell with inflation, and the war would cut it further.
+Incomes were rising. The survey said the consumers expected their income to rise 3 per cent, and that the labour market was strong. It said the confidence of the lowest income group had fallen most, and that the confidence of the highest had held up. The gap between them was the widest on record.
 
 A fall to 50 in June came as petrol reached 5 dollars a gallon, the lowest reading on record. The survey said the consumers expected inflation of 5.3 per cent, and that the buying plans had fallen further. The bank raised rates by 75 basis points in June. Consumers expected income to rise 3 per cent, and the lowest income group lost most confidence. The gap between the highest and lowest income groups was the widest on record.
 

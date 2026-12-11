@@ -1,14 +1,9 @@
----
-slug: "apple-posts-a-record-quarter"
-title: "Apple posts a record quarter"
-date: "2022-01-27T09:20:00+08:00"
-categories: [technology]
-description: "The company reported on 27 January its best revenue as phones sold well."
+--- slug: "apple-posts-a-record-quarter" title: "Apple posts a record quarter" date: "2022-01-27T09:20:00+08:00" categories: [technology] description: "The company reported on 27 January its best revenue as phones sold well."
 ---
 
 Phones carried the quarter. The revenue from the iPhone rose 9 per cent, and it accounted for 58 per cent of the total. The services rose 24 per cent, and the wearables rose 13. The company said the supply of chips had limited the sales, and that the demand was stronger than the supply. Revenue was 11 per cent above a year earlier, and profit 34.6 billion dollars. The margin was 43 per cent, and shares rose 5 per cent after the report. The company's cash reached 200 billion dollars, and it said demand in China held up.
 
-Active devices reached 1.8 billion, up 8 per cent. Its chief executive said the customers had bought more services, and that the margin had held. The company returned 27 billion dollars to shareholders in the quarter. The iPhone accounted for 58 per cent of revenue, services rose 24 per cent and wearables 13. Chip supply limited sales, and demand was stronger than supply. Wearables rose 13 per cent, and the services margin was 72 per cent.
+Active devices reached 1.8 billion, up 8 per cent. Its chief executive said the customers had bought more services, and that the margin had held. The company returned 27 billion dollars to shareholders in the quarter. The iPhone accounted for 58 per cent of revenue, and the services for 24. Wearables rose 13 per cent, and the services margin was 72 per cent.
 
 A warning about the quarter to March pointed to a 4 per cent fall in revenue as supply improved. Its chief financial officer said the strong dollar had cut revenue by 5 per cent. The company said the demand in China had held up. Customers bought more services, and 27 billion dollars went back to shareholders. The strong dollar cut revenue by 5 per cent, and demand in China held up. Its finance chief said supply would improve in the quarter to March.
 

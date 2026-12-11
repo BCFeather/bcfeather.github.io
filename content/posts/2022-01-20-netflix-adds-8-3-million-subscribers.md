@@ -16,4 +16,4 @@ A loss of 970,000 subscribers in the second quarter sent the shares down 40 per 
 
 Adding 7.6 million subscribers in the fourth quarter of 2022 brought the year's gain to 8.9 million. It said the password sharing had been cut, and that the advertising plan had 5 million users.
 
-Additions of 13 million subscribers in 2023 came with a 12 per cent rise in revenue. Its shares rose 60 per cent in the year, and it bought back 6 billion dollars of stock. The company said it would stop reporting subscriber numbers in 2025, and that it would focus on revenue. Password sharing was cut, and the advertising plan reached 5 million users. The advertising plan reached 100 million users in 2024, and subscriber reporting ends in 2025.
+Additions of 13 million subscribers in 2023 came with a 12 per cent rise in revenue. Its shares rose 60 per cent in the year, and it bought back 6 billion dollars of stock. The company said it would stop reporting subscriber numbers in 2025, and that it would focus on revenue. The advertising plan reached 100 million users in 2024, and subscriber reporting ends in 2025.

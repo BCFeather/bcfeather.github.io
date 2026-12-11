@@ -1,14 +1,9 @@
----
-slug: "softbanks-vision-fund-loses-3-billion-dollars"
-title: "SoftBanks Vision Fund loses 3 billion dollars"
-date: "2022-02-08T09:20:00+08:00"
-categories: [business]
-description: "The company reported on 8 February a loss as tech valuations fell."
+--- slug: "softbanks-vision-fund-loses-3-billion-dollars" title: "SoftBanks Vision Fund loses 3 billion dollars" date: "2022-02-08T09:20:00+08:00" categories: [business] description: "The company reported on 8 February a loss as tech valuations fell."
 ---
 
 Tech valuations fell. The company said the value of its stakes in Didi and in Grab had fallen 40 per cent, and that the value of its stake in Coupang had fallen 30. The fund marked down 10 of its largest holdings, and the company said the losses would continue. The fund had invested 140 billion dollars in 500 companies, and net profit fell 99 per cent to 59 million. The loss followed a gain of 300 million a year earlier, and shares fell 5 per cent.
 
-Asset sales followed. It said it would sell its stake in T-Mobile, and that it would sell its French office business. It said it would raise 40 billion dollars, and that it would cut costs. The company said it would keep its stake in Arm, and that it would list it in 2023. Stakes in Didi and Grab were marked down 40 per cent, and Coupang 30. Ten of the largest holdings were written down, and the chief executive said the market had turned. The company said the losses would continue, and the market had turned.
+Asset sales followed. It said it would sell its stake in T-Mobile, and that it would sell its French office business. It said it would raise 40 billion dollars, and that it would cut costs. The company said it would keep its stake in Arm, that it would list it in 2023, and that the market had turned. The company said the losses would continue, and the market had turned.
 
 He said the fund had been too aggressive, and that it would invest less. The founder returned. Its chief executive said he would step back from the fund, and that he would focus on the chip business. The company said it would cut 10 per cent of its staff. Stakes in T-Mobile and the French office business were to be sold, raising 40 billion dollars. Costs were cut, and the Arm stake was kept for a listing in 2023.
 
