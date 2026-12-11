@@ -1,0 +1,19 @@
+---
+slug: "washington-puts-fifty-per-cent-on-brazil-and-cites-a-trial-in-brasilia"
+title: "Washington puts fifty per cent on Brazil and cites a trial in Brasília"
+date: "2025-07-10T10:05:00+08:00"
+categories: [news]
+description: "Washington announced a fifty per cent duty on Brazilian goods from 1 August and justified it by a criminal case in Brasília, leaving exporters, courts and a surplus in America's favour to work out what the rate is for."
+---
+
+A letter posted on 9 July announced a fifty per cent duty on goods from Brazil from 1 August. The reason it gave was a criminal trial in Brasília rather than any trade grievance, since the text described the proceedings against Jair Bolsonaro as a hunt against a man who had won 58 million votes. Brazilian officials answered within hours that the country would not negotiate under threat, and the real fell before the week was out. What the letter does not contain is an economic case, which is why the measure now has to be defended in courtrooms rather than in trade talks.
+
+Figures for 2024 run against the measure, since the United States sold Brazil more in goods than it bought and carried a surplus of roughly $7 billion. The categories a fifty per cent duty would hit hardest are ones American buyers depend on: coffee, orange juice concentrate, beef and aircraft parts. A tariff justified as reciprocity therefore lands on a surplus, an outcome rare enough in the past year's announcements that Brazilian exporters initially read the number as a misprint.
+
+Brazil's answer was drafted in April, when Congress passed a reciprocity statute authorising countermeasures against any country that raises barriers for environmental or political reasons. The law permits higher tariffs, the suspension of intellectual property concessions and the suspension of obligations under trade agreements, and it was written with the United States in mind. Using it is a political decision rather than a legal one, since retaliation would raise input costs for Brazilian industry, while a first counter-list is held back until the government knows whether the duty is negotiable.
+
+Pricing the duty has begun at the firms that would pay it, and the answers differ by product. Embraer builds executive jets with a large share of American content, so a duty on the finished aircraft taxes the same supply chain twice. Orange juice is starker, because Brazil supplies most of the concentrate that American bottlers blend and no alternative source can replace it within a season. Coffee roasters in the United States hold stocks measured in weeks, which is why the futures curve moved before the diplomatic statements did.
+
+Exchange rates absorb part of any tariff, and the real's slide since the letter has already cut the dollar cost of Brazilian goods by a fraction of the new duty. Absorption differs from adjustment, because a weaker currency also raises the price of imported fuel and fertiliser in a country that buys both, and the offset lasts only as long as the slide does.
+
+Whether the duty survives depends on how far a statute written for emergencies can be read. The International Emergency Economic Powers Act lets a president set tariffs in response to a threat, and a judge who asks what emergency a dispute over coffee and orange juice describes will find little in the record. Watch the exemptions for aircraft and juice that Brazilian negotiators are asking for, the size of the counter-list that Brasília eventually publishes, and the first hearing in the Court of International Trade, where importers have challenged earlier rounds of the same tariff programme.
