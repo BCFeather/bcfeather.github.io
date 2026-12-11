@@ -1,9 +1,4 @@
----
-slug: "american-existing-home-sales-fall-for-a-seventh-month"
-title: "American existing home sales fall for a seventh month"
-date: "2022-08-18T09:23:00+08:00"
-categories: [economy]
-description: "The report published on 18 August showed sales at 4.8 million, the lowest since 2020."
+--- slug: "american-existing-home-sales-fall-for-a-seventh-month" title: "American existing home sales fall for a seventh month" date: "2022-08-18T09:23:00+08:00" categories: [economy] description: "The report published on 18 August showed sales at 4.8 million, the lowest since 2020."
 ---
 
 Sales of existing homes fell 5.9 per cent in July to an annual rate of 4.81 million, the National Association of Realtors reported on 18 August. The figure was the lowest since November 2015, and it was the sixth consecutive monthly fall. Sales were 22 per cent below a year earlier, and the median price was 403,800 dollars, up 10.8 per cent. The figure was the lowest since November 2015, and sales were 22 per cent below a year earlier.
@@ -16,4 +11,4 @@ Prices were still rising, because supply was low. The median rose 10.8 per cent 
 
 Sales fell 8 per cent in the West, 6 in the South, 5 in the Northeast and 3 in the Midwest. The regional pattern was uniform. The South had the most sales, and it had the most building. The realtors said the market would stay slow until the rates fell. The new home market was stronger. Sales of new homes rose 4.4 per cent in July, and the median price was 439,000 dollars. Builders offered incentives, and the share of homes sold before completion was 30 per cent. The inventory was 10 months of sales.
 
-Sales fell to 4 million in December, which is the lowest since 2010. The median price peaked at 413,000 in June, and it fell 1 per cent in the second half. The rate reached 7.1 per cent in October, and the sales for the year were 5 million, down 18 per cent. Sales recovered in 2023 as the rates fell. They reached 4.1 million in January, and they rose to 4.3 in the summer. The median price fell 2 per cent in the year, and the shortage of homes kept it from falling further. New home sales rose 4.4 per cent, and the median price was 439,000 dollars.
+Sales fell to 4 million in December, which is the lowest since 2010. The median price peaked at 413,000 in June, and it fell 1 per cent in the second half. The rate reached 7.1 per cent in October, and the sales for the year were 5 million, down 18 per cent. Sales recovered in 2023 as the rates fell. They reached 4.1 million in January, and they rose to 4.3 in the summer. The median price fell 2 per cent in the year, and the shortage of homes kept it from falling further. The median price of a new home was 439,000 dollars, which is below the price of an existing one.
