@@ -14,6 +14,6 @@ Guidance was raised. The company said revenue would grow 18 to 20 per cent for t
 
 A health records business had been bought in June for 28 billion dollars. The deal closed in June and added 1.4 billion dollars of revenue in the quarter. The company said the business was profitable and that it would invest in it, and the acquisition was the largest in its history. The acquisition added 1.4 billion dollars of revenue, and it was the largest in the company's history.
 
-Shares had fallen 20 per cent in the year before the results, and they rose 15 per cent in the following two weeks. The company's value was 220 billion dollars, and it was the largest software company after Microsoft. The chief executive owned 40 per cent of the shares, which limited the free float. The chief executive owned 40 per cent of the shares, and the free float was 10 per cent.
+Shares had fallen 20 per cent in the year before the results, and they rose 15 per cent in the following two weeks. The company's value was 220 billion dollars, and it was the largest software company after Microsoft. The chief executive owned 40 per cent of the shares, which limited the free float. The free float was 10 per cent, and the chief executive held the rest.
 
 Revenue rose 30 per cent in the year to May, and the backlog reached 80 billion dollars. The cloud business kept growing through 2023. The company announced a data centre in Saudi Arabia and one in Israel, and it said it would build 20 more regions in two years.

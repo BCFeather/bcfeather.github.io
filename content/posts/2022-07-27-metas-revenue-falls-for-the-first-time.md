@@ -6,7 +6,7 @@ categories: [technology]
 description: "The company reported on 27 July a 1 per cent decline and guided lower for the next quarter."
 ---
 
-Meta reported results for the quarter to June on 27 July, and revenue fell 1 per cent to 28.8 billion dollars. It was the first annual decline in the company's history, and it was below the 28.9 billion forecast. Its profit fell 36 per cent to 6.7 billion, and its margin was 29 per cent. Revenue fell 1 per cent to 28.8 billion dollars.
+Meta reported results for the quarter to June on 27 July, and revenue fell 1 per cent to 28.8 billion dollars. It was the first annual decline in the company's history, and it was below the 28.9 billion forecast. Its profit fell 36 per cent to 6.7 billion, and its margin was 29 per cent.
 
 Advertising had weakened. The company said the advertisers had cut spending, and that the changes to Apple's privacy rules had cost it 10 billion dollars in the year. It said its tools had not adapted, and that it would rebuild its measurement. Privacy changes at Apple had cost 10 billion dollars in the year, and measurement tools needed rebuilding.
 

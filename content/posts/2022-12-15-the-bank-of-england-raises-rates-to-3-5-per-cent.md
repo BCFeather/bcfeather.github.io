@@ -14,6 +14,6 @@ Output had fallen 0.3 per cent in the third quarter, and the bank said it expect
 
 Mortgage rates had begun to fall from their autumn peak. The average two-year fix was 6.1 per cent, down from 6.6 in October, and the number of products had recovered. The bank said the effect of higher rates would still be felt by 1.8 million households refinancing in the next two years.
 
-Its next meeting was on 2 February, at which the committee raised by 50 points to 4 per cent. It then raised by 25 points in March and in May, and it paused in September at 5.25. The bank said in August 2023 that it expected inflation to fall to 5 per cent by the end of the year, and that forecast was met.
+Its next meeting was on 2 February, at which the committee raised by 50 points to 4 per cent. It then raised by 25 points in March and in May, and it paused in September at 5.25.
 
 Two members wanted to stop in February, and one wanted 75 points in March. The split on the committee widened in 2023. The governor said the disagreements were about the pace and not the direction, and he said the committee would keep watching the labour market.

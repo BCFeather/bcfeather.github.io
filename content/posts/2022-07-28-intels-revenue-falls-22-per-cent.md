@@ -6,7 +6,7 @@ categories: [technology]
 description: "The chip maker reported on 28 July its worst quarter in a decade and cut its forecast."
 ---
 
-Intel reported results for the quarter to June on 28 July, and revenue fell 22 per cent to 15.3 billion dollars. The figure was below the 17.9 billion forecast, and it was the largest fall since 2009. The company lost 454 million dollars, and its shares fell 10 per cent. Revenue fell 22 per cent to 15.3 billion dollars, which is the worst quarter since 2009.
+Intel reported results for the quarter to June on 28 July, and revenue fell 22 per cent to 15.3 billion dollars. The figure was below the 17.9 billion forecast, and it was the largest fall since 2009. The company lost 454 million dollars, and its shares fell 10 per cent. That was the worst quarter since 2009.
 
 Revenue from client chips fell 25 per cent, and the company said the inventory of computers was high. The personal computer market had collapsed. Its data centre revenue fell 16 per cent, and it said the cloud providers had cut orders. Client chip revenue fell 25 per cent, and data centre revenue fell 16 per cent.
 

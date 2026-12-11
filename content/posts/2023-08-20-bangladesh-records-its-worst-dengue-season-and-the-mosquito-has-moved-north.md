@@ -2,7 +2,7 @@
 slug: "bangladesh-records-its-worst-dengue-season-and-the-mosquito-has-moved-north"
 title: "Bangladesh records its worst dengue season and the mosquito has moved north"
 date: "2023-08-20T22:00:00+08:00"
-categories: [health]
+categories: [science]
 description: "More than 300,000 people were diagnosed and over 1,700 died in a year when cases appeared in districts that had never recorded them, and the vector's range is expanding with the temperature."
 ---
 
