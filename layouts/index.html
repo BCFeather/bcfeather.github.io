@@ -144,10 +144,12 @@
     paint(false);
     startAuto();
   }
-  fetch(src, { cache: 'force-cache' })
+  fetch(src, { cache: 'no-cache' })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (payload) {
-      if (payload && payload.p && payload.p.length) { render(payload.p); }
+      if (payload && payload.p && payload.p.length) { render(payload.p); return; }
+      var block = wrap.closest('.home-block');
+      if (block) { block.style.display = 'none'; }
     })
     .catch(function () {});
 })();

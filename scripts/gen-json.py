@@ -12,8 +12,23 @@ def month_abbr(iso):
     return iso  # replaced below
 
 import datetime
+import calendar
 def parse(iso):
     return datetime.datetime.fromisoformat(iso)
+
+def months_before(dt, months):
+    y, m = dt.year, dt.month - months
+    while m <= 0:
+        m += 12
+        y -= 1
+    day = min(dt.day, calendar.monthrange(y, m)[1])
+    return dt.replace(year=y, month=m, day=day)
+
+# The featured carousel draws only from the last two months of publishing, so a
+# post from 2022 cannot surface on the home page. The window ends at the newest
+# post rather than at build time, which keeps a quiet week from emptying it.
+FEATURED_WINDOW = 2
+cutoff = months_before(parse(posts[0]['d']), FEATURED_WINDOW) if posts else None
 
 search = []
 featured = []
@@ -28,13 +43,14 @@ for p in posts:
         'date': dt.strftime('%Y-%m-%d %H:%M:%S %z'),
         'content': p['x'],
     })
-    featured.append({
-        'u': p['u'],
-        't': p['t'],
-        'd': '%d %s %d' % (dt.day, dt.strftime('%b'), dt.year),
-        's': p['s'],
-        'e': p.get('e', ''),
-    })
+    if cutoff is None or dt >= cutoff:
+        featured.append({
+            'u': p['u'],
+            't': p['t'],
+            'd': '%d %s %d' % (dt.day, dt.strftime('%b'), dt.year),
+            's': p['s'],
+            'e': p.get('e', ''),
+        })
     index.append({'t': p['t'], 'u': p['u'], 'd': dt.strftime('%Y%m%d')})
 
 os.makedirs(os.path.join(PUB, 'assets/js/data'), exist_ok=True)
@@ -54,4 +70,5 @@ dump(os.path.join(PUB, 'assets/data/posts-index.json'), {
     'p': index,
 })
 os.remove(src)
-print('search %d | featured %d | index %d | categories %d' % (len(search), len(featured), len(index), data['c']))
+print('search %d | featured %d (from %s) | index %d | categories %d' % (
+    len(search), len(featured), cutoff.strftime('%Y-%m-%d') if cutoff else '-', len(index), data['c']))
