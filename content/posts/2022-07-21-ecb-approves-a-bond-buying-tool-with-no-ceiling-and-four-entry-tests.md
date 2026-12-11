@@ -1,0 +1,19 @@
+---
+slug: "ecb-approves-a-bond-buying-tool-with-no-ceiling-and-four-entry-tests"
+title: "ECB approves a bond-buying tool with no ceiling and four entry tests"
+date: "2022-07-21T22:10:00+08:00"
+categories: [economy]
+description: "The Governing Council approved a new bond-buying programme alongside its first rate rise in eleven years, with no ceiling on the size and four budget tests deciding which country can use it."
+---
+
+On 21 July the Governing Council raised its three policy rates by half a point and approved a purchase programme, the Transmission Protection Instrument, in the same sitting. The rate decision reached the wire at 14:15 local time, the press conference opened half an hour later, and the instrument's own terms were published at 15:45. Lagarde used the interval to say that the larger rise rested on the inflation picture and on 'the reinforced support provided by the TPI for the effective transmission of monetary policy'. A tool that had bought no bond had already changed the size of a rate move.
+
+The instrument buys in the secondary market, and it buys public sector debt: central and regional government bonds and agency paper with a remaining maturity of between one and ten years, with private sector securities left open 'if appropriate'. Scale is the part the Council declined to fix. Purchases are 'not restricted ex ante', the release says, and their size is to follow 'the severity of the risks facing monetary policy transmission'.
+
+Eligibility runs through four criteria, applied cumulatively. A jurisdiction must sit outside an excessive deficit procedure, or be judged to have taken effective action under the relevant Council recommendation. The same test covers an excessive imbalance procedure. Its debt trajectory must pass a sustainability assessment drawing on the Commission, the ESM, the IMF and the ECB's own analysis. Its budget must comply with the recovery plan commitments and with the European Semester's country-specific recommendations. The Council keeps the list 'dynamically adjusted', which is the release's phrase for a gate that can be moved.
+
+Read against the Outright Monetary Transactions of 2012, the programme widens one band and rewrites another. OMT was confined to sovereign paper of one to three years; the TPI reaches ten, the maturity at which the Italian and Spanish spreads are usually read. Conditionality moves as well. OMT required an EFSF or ESM programme, negotiated by a government and monitored from outside. The TPI ties eligibility to procedures the union already runs, so the fiscal rules and the recovery fund become the price of admission without a new programme being signed.
+
+The purchases are built to leave the policy stance where it was. The Eurosystem accepts the same treatment as private creditors on the bonds it holds, and it commits to buy in a way that leaves no persistent mark on the overall balance sheet or on the stock of excess liquidity, which is the sterilization promise OMT made in another form. Exit has two doors: a durable improvement in transmission, or a Council judgement that the tensions reflect fundamentals, which sends the country back to the ESM.
+
+Before any of this is used, flexible reinvestment of redemptions in the pandemic emergency purchase programme remains the first line of defence, and the statement and the release both say so. The TPI adds a second line whose trigger carries no published threshold. A spread is measured against 'country-specific fundamentals', a judgement the Council makes case by case, and the proportionality test gives it a further reason to wait. Whether an option of that shape deters without being exercised is the question the document leaves open. Nothing in the release fixes a spread level at which the Council would have to act.
