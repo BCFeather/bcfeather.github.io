@@ -1,0 +1,19 @@
+---
+slug: "malawi-turns-out-an-incumbent-and-returns-a-president-it-removed-in-2020"
+title: "Malawi turns out an incumbent and returns a president it removed in 2020"
+date: "2025-09-25T19:20:00+08:00"
+categories: [news]
+description: "Peter Mutharika took 56.8 per cent to Lazarus Chakwera's 33.0 per cent in a first-round win, on a turnout of 76.4 per cent, five years after a court annulled his previous re-election."
+---
+
+Malawi's electoral commission declared on 24 September that Peter Mutharika of the Democratic Progressive Party had won the presidential election of 16 September with 3,035,249 votes, or 56.8 per cent, against 1,765,170 and 33.0 per cent for the incumbent, Lazarus Chakwera of the Malawi Congress Party. The margin of 23.8 points cleared the 50 per cent plus one threshold in a single round, which no Malawian presidential candidate had done since the current constitution took effect, and turnout was 76.4 per cent of 7,203,390 registered voters, up from 64.8 per cent in 2020.
+
+Reversal of the last two results is the headline, since Mutharika had won in 2019 and the constitutional court annulled that victory in February 2020, finding irregularities in the count and in the use of correction fluid on the result sheets. Chakwera won the rerun in June 2020 as the candidate of a nine-party alliance. Mutharika is 85 and campaigned on the record of his first term, and his return makes him the first Malawian president to win a second non-consecutive term.
+
+Parliamentary results point the other way, since with results declared in 224 of 229 constituencies the Democratic Progressive Party held about 78 seats, the Malawi Congress Party about 52 and independent candidates about 71, which makes the independents the second-largest bloc and leaves the president's party short of a majority in a 229-seat chamber. Malawi's constituencies are single-member and first-past-the-post, so a presidential landslide and a fragmented parliament are compatible, and the negotiations that will produce a working majority have barely started.
+
+Campaigning turned on the cost of living, with inflation above 30 per cent for much of the past two years after the kwacha was devalued by 44 per cent in November 2023, fuel queues reappeared in the cities, and a drought driven by El Niño cut the maize harvest in 2024, which matters in a country where maize is the wage good. Chakwera's government had also accepted a four-year credit facility with the International Monetary Fund in 2023 whose conditions required subsidy reform, while the removal of the fuel subsidy was cited by the government's critics more often than any single budget line.
+
+The institutional question is the one the rerun of 2020 raised and did not settle, because the court that annulled the 2019 result did so on the narrow ground of the count's integrity rather than on the conduct of the campaign, and it set a standard for evidence that later petitions have struggled to meet. The Electoral Commission's declaration came six days after the close of voting with results from five constituencies still outstanding, and the losing party has not said whether it will petition. A first-round win of this size is hard to challenge on arithmetic.
+
+Across the region incumbents are being removed for prices rather than for ideology, and a party can be punished in one election and returned in the next without any change in the rules. Malawi's next budget will arrive with a president whose party cannot pass it alone, a parliament in which a third of the members owe nothing to a party, and a fiscal position that the campaign promised to improve without saying how.

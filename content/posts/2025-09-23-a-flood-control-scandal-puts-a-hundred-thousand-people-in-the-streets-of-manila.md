@@ -1,0 +1,19 @@
+---
+slug: "a-flood-control-scandal-puts-a-hundred-thousand-people-in-the-streets-of-manila"
+title: "A flood control scandal puts a hundred thousand people in the streets of Manila"
+date: "2025-09-23T21:15:00+08:00"
+categories: [society]
+description: "Rallies on the anniversary of martial law drew a crowd the police put at 84,000 nationwide, and the clashes at Mendiola left 216 arrested, 205 injured and one man dead."
+---
+
+Rallies across the Philippines on 21 September 2025, the fifty-third anniversary of the declaration of martial law, drew a crowd that the police estimated at 84,000 nationwide, with the Manila disaster office counting about 50,000 at Luneta Park and organizers putting 70,000 at the EDSA monument in Quezon City. The demonstrations were called against the theft of public money from flood control projects, and the trigger was a set of investigations into works that had been paid for and either never built or built to a fraction of the specification.
+
+Violence on the day was confined to a few hundred metres of street, where at the Ayala Bridge and then on Mendiola Street, groups of masked young men threw stones and bottles and set tyres and motorcycles alight, before police answered with water cannon and tear gas. The interior secretary said the rioters had thrown a Molotov cocktail at officers, while organizers denied that the groups were theirs. By the next morning the health department reported 205 injured, among them 129 police officers and 76 civilians, and the interior ministry reported 216 arrests, of which 89 were minors and 24 were aged 14 or under. A man died of a stab wound.
+
+The scandal behind the rallies has a machinery rather than a villain, since flood control in the Philippines is built by the Department of Public Works and Highways through district engineering offices, funded by line items that legislators can amend, and audited after the fact by the Commission on Audit. A project enters the budget as a program of works with a cost and a schedule, and payment follows progress reports rather than an independent inspection. Where a district office and a contractor agree, a project can exist on paper for years, while the structures that fail in a typhoon are the ones that were never built.
+
+Two resignations had marked the month before the marches, the first being that of the Senate president, removed by a vote of the chamber on 8 September over allegations connected to the same spending, and the Speaker of the House resigned on 17 September, having been named in the inquiries. He is a cousin of the president, which is why the case has been read as a test of whether the executive can investigate its own coalition. Neither resignation has produced a prosecution, and the president's answer has been a promised review rather than a list of contractors.
+
+Turnout of that size on a Sunday, in cities from Manila to Cebu to Davao, suggests that the issue has moved past the committee stage into the register of household grievance, where a flood is a personal memory and a ghost project is an insult. The composition of the marches, with students, riders, flood victims and church groups in the same streets, is the shape Philippine politics has taken at previous moments of scandal, and the crowd on 21 September was larger than any single organization could assemble.
+
+Whether the mobilization converts into legal consequence is unsettled, because the arrests will be tested in the courts, the audit reports will go to the ombudsman, and the budget for 2026 is being drafted in the same committees that inserted the items for 2025. The rallies have made the cost of the scandal visible to the people who vote, a political fact of its own, while recovery of the money and any conviction depend on institutions that have processed similar cases slowly before.
