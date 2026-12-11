@@ -10,7 +10,7 @@ Prices carried the market. The group said the buyers had paid 15 per cent more, 
 
 Rates cut the sales. The group said the mortgage rate had reached 4.2 per cent in March from 3.8 in February, and that the buyers had rushed to complete. The group said the sales had fallen 10 per cent in the year, and that the west had fallen 15. First time buyers were 30 per cent of sales, cash buyers 28 and investors 18. Demand was strong and supply was the limit, the group's economist said. The group said homes were selling in 17 days.
 
-It said the permits had risen in March, and that the completions had fallen 5 per cent. The group said the builders could not add supply. It said the homes for sale would reach 1 million in the spring, and that the buyers would face more competition. Mortgage rates rose to 4.2 per cent from 3.8, and buyers rushed to complete. Sales were 10 per cent lower than a year earlier, and the west fell 15 per cent. The west led the fall as rates rose.
+It said the permits had risen in March, and that the completions had fallen 5 per cent. The group said the builders could not add supply. It said the homes for sale would reach 1 million in the spring, and that the buyers would face more competition. Sales were 10 per cent lower than a year earlier, and the west fell 15 per cent. The west led the fall as rates rose.
 
 A fall to 5.6 million in April, and to 4.7 million in December. The group said the rate had reached 6.3 per cent in October, and that the sales had fallen 35 per cent in the year. The median price fell 3 per cent from its peak in June. Permits rose in March, and completions fell 5 per cent. Homes for sale were expected to reach 1 million in the spring.
 

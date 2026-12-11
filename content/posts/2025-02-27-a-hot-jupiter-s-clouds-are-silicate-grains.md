@@ -12,7 +12,7 @@ Work in *Science* uses a transmission spectrum across 0.4 to 5 micrometres, take
 
 The feature is a broad absorption rising from 1.5 to 4 micrometres with a shoulder at 2.7, which matches silicate grains of 1.2 micrometres radius rather than of 0.1 or of 10. Grain size matters because a small grain scatters in a Rayleigh regime and a large one behaves like a grey absorber, and the two produce different slopes. A shoulder at 2.7 micrometres is where a silicate grain's absorption changes character.
 
-Condensation temperature sets where the cloud sits. Silicate condenses at 1,500 kelvins, and the model puts the cloud deck at 0.4 bar on the day side and lower on the terminator, which is where the transit spectrum samples. A deck at that pressure is visible in transmission and a deeper one is not. Condensation at 1,500 kelvins puts the deck where the pressure is 0.4 bar on the day side.
+Condensation temperature sets where the cloud sits. Silicate condenses at 1,500 kelvins, and the model puts the cloud deck at 0.4 bar on the day side and lower on the terminator, which is where the transit spectrum samples. A deck at that pressure is visible in transmission and a deeper one is not.
 
 Vertical mixing is what keeps the grains aloft. A cloud of micron-sized grains falls at 1 metre per second and the atmosphere mixes upward at 10 metres per second, so the grains are carried and the cloud persists. A slower mixing would produce a thinner cloud and a weaker feature. Fall speed of 1 metre per second against mixing of 10 is the balance that keeps a cloud up.
 

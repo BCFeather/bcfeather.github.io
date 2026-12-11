@@ -14,6 +14,6 @@ Mercedes struggled. Hamilton finished third, and he said the car had bounced. Ru
 
 New rules changed the cars. The cars carried ground effect floors, and the teams said the racing had improved. The cars were 50 kilograms heavier, and the tyres had grown. The governing body said the new rules had cut the cost 20 per cent. Hamilton finished third and complained of bouncing. Russell finished fourth, and a new floor was promised for April.
 
-Leclerc won two of the first three races, and Ferrari led the standings in April. The team then lost ground, and Red Bull won 12 of the last 15 races. Leclerc finished second in the standings, and the team finished second. Ground effect floors returned, and teams said racing had improved.
+Leclerc won two of the first three races, and Ferrari led the standings in April. The team then lost ground, and Red Bull won 12 of the last 15 races. Leclerc finished second in the standings, and the team finished second.
 
 Its principal said the team had learned from the losses, and that it would fight for the title in 2023. The team won 4 races in 2022, and it had won 2 in 2020. The team finished third in 2023, and it won 5 races. It won the constructors' title in 2024, and Leclerc won 3 races. Leclerc won two of the first three races, then Red Bull won 12 of the last 15. Leclerc finished second in the standings, and Ferrari second among the teams. Ferrari won 4 races in 2022, against 2 in 2020. The team finished third in 2023, with 5 wins.

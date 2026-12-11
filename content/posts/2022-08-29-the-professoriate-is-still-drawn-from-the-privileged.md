@@ -10,7 +10,7 @@ A profession that claims to select on merit is a profession whose selection can 
 
 National data on education, income and rankings were combined on education, income and university rankings with a 2017 to 2020 survey of 7,204 US-based tenure-track faculty across eight disciplines in the sciences, social sciences and humanities. The paper appeared in *Nature Human Behaviour*, 29 August 2022. A survey of 7,204 faculty across eight disciplines is broad enough to describe the profession and not one field, and the breadth is what the claim needs.
 
-Faculty were up to 25 times more likely to have a parent with a doctorate than the general population, the rate nearly doubled at prestigious universities, and it was stable across the past 50 years. A rate that does not move across five decades is a rate that the selection process reproduces rather than reduces. A rate that does not move across five decades is one that the selection process reproduces, and the reproduction is the finding rather than the level.
+Faculty were up to 25 times more likely to have a parent with a doctorate than the general population, the rate nearly doubled at prestigious universities, and it was stable across the past 50 years. A rate that does not move across five decades is a rate that the selection process reproduces rather than reduces.
 
 A ratio of 25 is a measure of access and not of ability, and the paper is careful to make the distinction, because the question is not whether faculty are talented but who had the chance to become one. A chance that is unequally distributed is an inequality that the profession inherits. A ratio of 25 measures access and not ability, and the question is who had the chance to become a professor.
 
