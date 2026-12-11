@@ -1,0 +1,19 @@
+---
+slug: "metal-nanoclusters-print-tough-nanolattices-at-speeds-organic-initiators-cannot-match"
+title: "Metal nanoclusters print tough nanolattices at speeds organic initiators cannot match"
+date: "2022-11-17T11:10:00+08:00"
+categories: [science]
+description: "Gold and silver-platinum nanoclusters act as efficient two-photon initiators for 3D printing, producing pillars that fail at 1.0 gigapascal with 70 per cent recovery, the study reports in *Science*."
+---
+
+Two-photon 3D printing can fabricate structures at the micrometre scale, but the photoresists used to initiate polymerization often limit speed and mechanical strength. A study published in *Science* on 17 November reported metal nanoclusters as a new class of initiator that combines high printing speed with strong printed composites. Two-photon polymerization uses focused laser light to solidify resin at a precise voxel, and the initiator determines how efficiently the process absorbs light and cures.
+
+The team used silver-platinum and gold nanoclusters, ultrasmall quantum-confined metal particles containing 28 and 25 metal atoms respectively, as two-photon absorbers in a polymer resin. The nanocluster photoresists reached a dimensionless figure of merit of at least 100 at printing velocities up to 100 millimetres per second, whereas only six organic initiator types had reached that threshold at velocities of 10 millimetres per second or higher. The nanoclusters combine the optical absorption of metal particles with the processability of molecular initiators, and their small size allows dispersion at low concentration.
+
+The minimum nanocluster concentration in the resin ranged from 0.47 to 2.75 micromoles per gram, among the lowest required by any two-photon initiator, and the approach worked across more than one class of monomer. The low required concentration reduces material cost and limits interference with the polymer matrix, and the initiators worked with several monomer chemistries rather than a single resin. The researchers printed cylindrical pillars 2.5 micrometres in radius and 10 micrometres in height from an 8 weight per cent gold-cluster resin.
+
+In situ scanning-electron-microscope compression tests showed nonlinear loading with strain hardening above about 20 per cent strain. The pillars failed at a stress of 1.0 plus or minus 0.2 gigapascal and a strain near 50 per cent, with an elastic modulus of 3.7 plus or minus 0.2 gigapascal. Cyclic loading to 30 per cent strain produced 70 per cent recovery, and the structures absorbed 110 plus or minus 50 megajoules per cubic metre before initial cracking. The pillars showed strain hardening above 20 per cent strain, and the recovery after cyclic loading indicated that the lattice retained elasticity despite the high failure stress.
+
+Mechanical performance reflects the nanocomposite architecture, in which metal clusters reinforce the polymer matrix and the printed lattice geometry distributes load. The results were measured on small pillars under controlled compression, so they do not directly predict the behaviour of large, complex lattices under fatigue or impact. Long-term stability, scalability and biocompatibility were not established. The energy absorption before cracking was measured in small compression tests, and the authors noted that lattice geometry and strut design would strongly affect performance at larger scale.
+
+This route offers a way to print high-quality nanocomposites rapidly, and the authors suggested that the same initiators could be combined with hydrogels, self-healing elastomers and photoresists. The next step would be to scale the process beyond laboratory pillars and test whether the strength and recovery survive in larger structures. Potential applications include lightweight structural materials, flexible electronics and tissue scaffolds, and the authors planned to test fatigue and scalability in follow-up work.

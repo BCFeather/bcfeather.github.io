@@ -1,0 +1,19 @@
+---
+slug: "stable-diffusion-2-trains-on-a-filtered-image-set-and-raises-the-default-resolution"
+title: "Stable Diffusion 2 trains on a filtered image set and raises the default resolution"
+date: "2022-11-25T10:15:00+08:00"
+categories: [technology]
+description: "Stability AI released Stable Diffusion 2.0 on 24 November, trained from scratch on a filtered LAION-5B subset, with 768-pixel default output, a fourfold upscaler and a depth-conditioned image-to-image model."
+---
+
+Open-source text-to-image models moved quickly through 2022, and Stability AI released Stable Diffusion 2.0 on 24 November as the first major revision of the model that had spread through the developer community. The release came three months after version 1.5 and added higher-resolution output, an upscaler and stronger editing tools. The first Stable Diffusion release, led by CompVis at LMU Munich, had accumulated tens of thousands of GitHub stars within weeks and spawned hundreds of community fine-tunes.
+
+The new model was trained from scratch on a filtered subset of the LAION-5B image dataset rather than fine-tuned on the earlier weights. The default output resolution rose from 512 by 512 pixels to 768 by 768, and the release included an upscaler diffusion model that enlarges images by a factor of four. An updated inpainting model fills masked regions, and a depth-conditioned image-to-image model preserves spatial structure while restyling an input image. The 768-pixel model was trained on a filtered subset of the five-billion-image LAION-5B corpus. The upscaler can raise an image to 2,048 pixels or beyond.
+
+The filtering removed material judged unsuitable for the model, including adult content, and the release shipped with a safety classifier intended to block explicit generations. The company also introduced a depth-estimation capability that lets the model retain the geometry of a source image during transformation, and it added an optional digital watermark to generated images. The weights were published openly. The models were made available through the Stability AI API and DreamStudio. The safety classifier was designed to block sexual and violent content before an image was returned. The watermark was intended to help identify generated material.
+
+Two technical changes address complaints about the first generation. Higher default resolution reduces the need for external upscaling, and the depth-conditioned model gives users more control over composition than a plain text prompt. The filtered training set also reflects a shift in how open models are released, with curation and safety filters built into the training pipeline from the start. The depth-conditioned model uses a depth map from the input image to guide composition, allowing users to preserve foreground and background relationships while changing style.
+
+Criticism from parts of the community followed the release over the filtered data and the removal of some artist styles, and the safety filter was reported to block benign prompts. The model card and independent evaluations did not settle questions of bias, copyright or the accuracy of the depth estimates, and the open weights did not include a full audit of the training data. Some artists argued that the filtered training set removed their work without consent. Developers reported that the safety filter sometimes rejected harmless prompts.
+
+Stability AI said a 2.1 update would follow later in December, with refinements to stability and further editing controls. The broader question for open generative models remained whether curated training data and safety filters could coexist with the openness that made the first version widely adopted. The next months would show whether developers moved to the new weights or stayed with the older community fine-tunes, and whether the debate over training data and artist consent would settle into a standard for open releases.
