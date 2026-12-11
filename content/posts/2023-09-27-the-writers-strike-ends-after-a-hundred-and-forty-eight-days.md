@@ -6,7 +6,7 @@ categories: [business]
 description: "The Writers Guild of America accepts a deal with the studios that pays the residuals on the streaming audiences and sets the first rules for the use of the artificial intelligence in the writing rooms."
 ---
 
-A hundred and forty-eight days after the walkout began, the Writers Guild of America ended its strike on 27 September. The Writers Guild of America ended its strike on 27 September after a hundred and forty-eight days, and the members of the two branches voted to accept the tentative agreement that the negotiators had reached with the studios on the evening of the twenty-fourth. The members of the two branches voted to accept the tentative agreement that the negotiators had reached on the twenty-fourth, and the picket lines came down the next morning.
+A hundred and forty-eight days after the walkout began, the Writers Guild of America ended its strike on 27 September. The members of the two branches voted to accept the tentative agreement that the negotiators had reached with the studios on the evening of the twenty-fourth. The members of the two branches voted to accept the tentative agreement that the negotiators had reached on the twenty-fourth, and the picket lines came down the next morning.
 
 The strike had begun on 2 May and had stopped the late-night shows and the writers' rooms of the series and the films, and it had closed the studios to the scripts while the actors went on strike in July and shut down the sets as well. The actors went on strike in July and shut down the sets, and the two unions walked the lines together through the summer, and the production of the autumn season was postponed.
 
