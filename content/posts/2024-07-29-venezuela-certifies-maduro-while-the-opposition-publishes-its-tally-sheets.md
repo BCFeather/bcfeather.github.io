@@ -1,0 +1,19 @@
+---
+slug: "venezuela-certifies-maduro-while-the-opposition-publishes-its-tally-sheets"
+title: "Venezuela certifies Maduro while the opposition publishes its tally sheets"
+date: "2024-07-29T20:40:00+08:00"
+categories: [news]
+description: "The electoral council declared 51.2 per cent with 80 per cent of the vote counted, and the opposition released machine receipts from two thirds of the polling stations showing a two to one margin."
+---
+
+Shortly after midnight on 29 July the National Electoral Council announced that Nicolás Maduro had won 51.2 per cent to 44.2 per cent, on a count it described as covering 80 per cent of the vote. It did not publish the tally sheets from individual polling stations, which Venezuelan law requires it to do, and it did not explain how a margin of seven points had been produced by a count that its own rapid transmission system had shown, in the hours after polls closed, to be much narrower. By dawn, the opposition had published receipts from about two thirds of the country's 30,000 polling stations, obtained by the witnesses each campaign is entitled to appoint, showing its candidate with roughly twice the president's vote.
+
+Receipts are the substance of the dispute. Each voting machine prints a paper record of its tally, the witnesses from each campaign receive a copy, and the totals are transmitted to a central server. The opposition's count, assembled from those copies and published on a public website, covers more than 80 per cent of the vote in its later version and puts the margin above three million votes. The government's case rests on the council's authority, on a claim of a cyberattack on the transmission system and on the arrest of about 1,000 people in the days that followed, including opposition organizers and journalists.
+
+The regional reaction split along lines that had been forming for a decade. Brazil, Colombia and Chile asked for the tally sheets to be published before they would recognize a result, a position that stopped short of calling the election fraudulent and that put the three governments between the opposition and the government. The United States recognized the opposition candidate as the winner. Mexico, whose president had been close to the government, waited. The Organisation of American States called an emergency session and produced no consensus.
+
+Oil makes the stakes concrete. Venezuela produces about 900,000 barrels of oil a day, up from 400,000 in 2020, and the licences that allow foreign companies to lift and sell that oil were issued by the United States on the understanding that the government would hold a competitive election. Those licences expire in November, and the sanctions relief that the country's economy has begun to feel since 2023 sits on the same condition. A government that cannot show a count it is willing to publish will find the next set of licences harder to obtain.
+
+The internal politics are the harder constraint. The government's coalition rests on the armed forces, on the state oil company and on the food subsidy networks, and a presidential election that the opposition wins by three million votes would put every one of those arrangements up for renegotiation. That is why the count was never going to be conceded on the night, and why the opposition's strategy since has been to make the receipts public rather than to call people into the street, a choice its leaders have explained as an attempt to avoid the casualties that would justify a state of emergency.
+
+What the next month will show is whether the publication of the receipts can be converted into recognition. The Brazilian and Colombian governments have offered to mediate on condition that both sides release their records, and the government has refused. The military has said nothing publicly. The opposition has said it will keep publishing, and its website has been blocked inside the country since the count.
