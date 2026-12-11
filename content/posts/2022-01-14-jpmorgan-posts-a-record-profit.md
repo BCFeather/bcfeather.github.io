@@ -1,6 +1,6 @@
 ---
 slug: "jpmorgan-posts-a-record-profit"
-title: "JPMorgan posts a record profit"
+title: "Trading and lending carry JPMorgan to its best year on record"
 date: "2022-01-14T09:20:00+08:00"
 categories: [business]
 description: "The bank reported on 14 January its best year as trading and lending grew."

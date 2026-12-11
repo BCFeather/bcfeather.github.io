@@ -1,19 +1,19 @@
 ---
 slug: "france-beat-morocco-2-0-to-reach-the-final"
-title: "France beat Morocco 2-0 to reach the final"
+title: "Theo Hernandez scores after five minutes and France reach a second straight final"
 date: "2022-12-18T09:20:00+08:00"
 categories: [sport]
-description: "The semi-final on 14 December ended the first African run to the last four."
+description: "The semi-final on 14 December ended Morocco's run as the first African side in the last four, with France defending a fifth-minute lead for eighty-five minutes."
 ---
 
-France scored from a deflected shot, and it defended the lead. The early goal shaped the game. Morocco lost its captain to injury in the first half, and it brought on two forwards. The keeper made six saves, and he kept the side in the match. The win sent France to a second straight final. Morocco had 60 per cent of the ball after the break, and 13 shots. Theo Hernandez scored after five minutes. Morocco had never reached the semi-finals before.
+Theo Hernandez scored after five minutes in the semi-final of 14 December, and France spent the rest of the evening defending that goal before adding a second in the closing minutes. The shot took a deflection on its way in, which is the sort of detail that decides a match played at this temperature of noise, and the lead it gave France was never surrendered.
 
-Morocco had beaten Belgium and Spain. It had conceded 1 goal in 5 games, and it had become the first African side to reach the last four. Its coach said the team had run out of luck, and that the crowd had been behind it. France scored from a deflected shot and then defended the lead. Morocco lost its captain to injury and brought on two forwards. The Moroccan keeper made six saves to keep the tie alive. Morocco's best chance came from a header in the second half. France made few chances after the break. Morocco pushed forward in the last half hour.
+Morocco lost its captain to injury in the first half and answered by bringing on two forwards before the hour, which is a manager choosing to chase the game rather than protect the shape that had carried his side through the tournament. The Moroccan keeper made six saves to keep the tie alive, and the best chance of the second half came from a header that went close enough for the crowd to rise before it cleared the bar.
 
-France had injuries. Two midfielders had stayed at home, and the side had lost a defender in the quarter final. Its coach said the team had defended as a block, and that the final would be hard. Morocco had conceded one goal in five games before the semi-final. Its coach said luck had run out and the crowd had carried the side. Belgium and Spain had both fallen to Morocco earlier in the tournament.
+The statistics describe a side that had the ball and not the goal. Morocco held 60 per cent of possession after the break and took 13 shots, which against a French block that had decided to sit deep is volume without a way through, and the last half hour was played almost entirely in front of the French penalty area.
 
-France lost to Argentina on penalties after a 3-3 draw, and Kylian Mbappe scored three. The final came on 18 December. The match had gone to extra time, and the shootout had ended 4-2. Two French midfielders had stayed home injured. Its coach said the side had defended as a block.
+That block is what France has become in this tournament. Two midfielders stayed at home injured before the squad flew, a defender was lost in the quarter final, and the coach said afterwards that the side had defended as a block and that the final would be hard, which is the language of a team that knows its attack will get one chance and its defence will have to protect it.
 
-Morocco lost the third place match to Croatia 2-1, and it finished fourth. Its coach said the run had changed the country, and that the players had made history. Mbappe scored three in the final, and the shootout ended 4-2. Argentina led twice, and France came back both times.
+Morocco leaves with more than a defeat. It had beaten Belgium and Spain on the way, it had conceded one goal in five matches before this one, and it became the first African side to reach the last four, which is a run that will be remembered longer than the scoreline that ended it. Its coach said the luck had run out and that the crowd had carried the team.
 
-France reached the final for the fourth time in seven tournaments, and it had won in 2018. Its coach said the side had been the best in the tournament. The tournament drew 3.4 billion viewers, and FIFA said the final had been the most watched match ever. France had reached four finals in seven tournaments. The final drew a record television audience. Morocco returned home to a crowd in Rabat. Croatia took third place for the second time. France had won the title in 2018.
+For France the final is the fourth in seven tournaments and the second in a row, and the side that won in 2018 has been rebuilt around a forward who was 19 then. The opponent will be Argentina, and the question the semi-final leaves is whether a team that defends this deep can win a match in which it may need two goals.

@@ -1,19 +1,21 @@
 ---
 slug: "digging-the-first-trench-in-april"
-title: "Digging the first trench in April"
+title: "The first trench takes three days and the fourth day's rain undoes it"
 date: "2022-05-20T09:20:00+08:00"
 categories: [essay]
-description: "A note on turning a patch of grass into a bed."
+description: "A patch of lawn becomes a bed over one wet April, with a jar of finds on the shelf and a row of radish the children chose."
 ---
 
-Six barrowloads went to the corner, and the trench took three days. The work was slow. My back ached in a way that felt honest. Each one went into a jam jar on the shelf, and the jar began to fill. The soil was dark, and the worms came up with every spade. A dry week had been forecast, and four days came. The neighbour said the plot had been grass for 20 years.
+Six barrowloads of turf went to the corner before the trench itself took three days. The soil underneath was darker than the grass had suggested, and the worms came up with every spade, which is the kind of detail that makes a person believe the ground has been waiting. My back ached in a way that felt honest.
 
-Rain came on the fourth day, and the ground closed up again. The weather turned. I stood under the apple tree and watched the water run off the bed. It found the lowest corner and made a small pool. I cut a channel with the hoe, and the pool drained by evening. A bottle cap, a marble and half a brick went into a jam jar.
+The neighbour leaned over the fence on the second afternoon to say that the plot had been grass for 20 years, that before it had been a bed, and that he could not remember who worked it. The jar on the shelf began to fill the same week, with a bottle cap, a marble and half a brick, which is what a garden gives back when it has been a garden before.
 
-Broad beans, onions, and a row of radish that the children chose. The seeds went in late. We marked the rows with sticks and wrote the names in pencil. The pencil smudged in the rain, and the names became guesses. Rain on the fourth day closed the ground again. A channel cut with the hoe drained the pool by evening. The apple tree in the corner held its blossom for a week.
+A dry week had been forecast and four days of it arrived before the rain. Rain arrived on the fourth day and closed the ground up again; the trench, which had been a neat channel with straight sides, became a shallow pond with a slope at one end. I stood under the apple tree and watched the water run off the bed and gather at the lowest corner.
 
-Waiting began. Nothing showed for 12 days. Then the radish came up in a line, thin and red stemmed. The children checked every morning before school, and they counted the leaves out loud. A slug had eaten three, and we put down ash from the stove. Broad beans, onions and a row of radish went in late. The row markers were sticks, and the pencil names smudged. The children chose the radish, and they wrote the names in pencil.
+Cutting a channel with the hoe drained the pool by evening, leaving a line of silt that marked where the water had stood. That is the lesson the first trench teaches, that a bed is a piece of drainage before it is a piece of planting, and that the lowest corner decides where everything else goes.
 
-It was small and peppery, and it went into a salad that tasted of the garden. The broad beans came in July, and the onions in August. By then the bed had changed shape twice, and the jar of finds had 14 things in it. Radish showed on the twelfth day, thin and red stemmed. A slug ate three seedlings, and ash from the stove went down. The children counted the leaves out loud before school.
+The seeds went in late, because the ground took a week longer than the packet assumes. Broad beans, onions and a row of radish that the children chose, marked with sticks and named in pencil that smudged in the next rain until the labels were guesses. Nothing showed for 12 days; then the radish came up in a line, thin and red stemmed, and the children counted the leaves out loud before school.
 
-Every April the spade goes in again, and every April the soil is a little easier. The plot is still there. The grass has not come back, and the jar sits on the shelf by the window. The first radish came on 20 May, small and peppery. The jar of finds held 14 things by the autumn. The salad tasted of the garden.
+A slug ate three seedlings, and ash from the stove went round the rest. The first radish came on 20 May, small and peppery, and went into a salad that tasted of the garden rather than of the shop. Broad beans followed in July and onions in August, by which time the bed had changed shape twice and the jar of finds held 14 things.
+
+Every April the spade goes in again, and the soil is a little easier each time than it was the last. The grass has not come back. The jar sits on the shelf by the window. The trench that filled with water in its first week is now the path that the beans are planted along.

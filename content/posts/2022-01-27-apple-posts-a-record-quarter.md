@@ -1,19 +1,19 @@
 ---
 slug: "apple-posts-a-record-quarter"
-title: "Apple posts a record quarter"
+title: "Apple earns 34.6 billion dollars and warns that the March quarter shrinks"
 date: "2022-01-27T09:20:00+08:00"
 categories: [technology]
-description: "The company reported on 27 January its best revenue as phones sold well."
+description: "The company reported its best revenue on 27 January, with phones at 58 per cent of it, and guided the quarter to March 4 per cent lower as chip supply improved."
 ---
 
-Phones carried the quarter. The revenue from the iPhone rose 9 per cent, and it accounted for 58 per cent of the total. The services rose 24 per cent, and the wearables rose 13. The company said the supply of chips had limited the sales, and that the demand was stronger than the supply. Revenue was 11 per cent above a year earlier, and profit 34.6 billion dollars. The margin was 43 per cent, and shares rose 5 per cent after the report. The company's cash reached 200 billion dollars, and it said demand in China held up.
+Apple reported its largest quarter on 27 January, with revenue 11 per cent above a year earlier and a profit of 34.6 billion dollars. The iPhone carried 58 per cent of the revenue after a 9 per cent rise, the services grew 24 per cent, and the wearables added 13 per cent, which is a mix that has held for several years and that the company now treats as its base case rather than its ambition.
 
-Active devices reached 1.8 billion, up 8 per cent. Its chief executive said the customers had bought more services, and that the margin had held. The company returned 27 billion dollars to shareholders in the quarter. The iPhone accounted for 58 per cent of revenue, and the services for 24. Wearables rose 13 per cent, and the services margin was 72 per cent.
+The services line is where the arithmetic changes, because a 72 per cent margin on software and subscriptions earns more per dollar than a phone that costs several hundred to build. Apple said 1.8 billion devices were active, 8 per cent more than a year earlier, and that installing base is the asset the services are sold into, since a customer who replaces a phone keeps the account and the subscriptions that come with it.
 
-A warning about the quarter to March pointed to a 4 per cent fall in revenue as supply improved. Its chief financial officer said the strong dollar had cut revenue by 5 per cent. The company said the demand in China had held up. Customers bought more services, and 27 billion dollars went back to shareholders. The strong dollar cut revenue by 5 per cent, and demand in China held up. Its finance chief said supply would improve in the quarter to March.
+Cash remains the other half of the story. The company held 200 billion dollars at the close of the quarter and returned 27 billion dollars to shareholders in it, a rate of return that makes the buyback a larger line than most of its product divisions and that gives the shares a floor the operating business does not have to defend.
 
-Revenue rose 8 per cent for the year, and profit 5. The shares fell 27 per cent in 2022 as the demand for phones slowed. The company said the supply of chips had cut sales by 6 billion dollars in the quarter to December. Shares fell 27 per cent in 2022, and chip supply cut sales by 6 billion dollars. The chief executive blamed restrictions in China, and supply recovered late in the year. The company's shares fell 27 per cent in 2022, and it raised prices in Japan and in Europe.
+Supply was the constraint the company kept naming. The shortage of chips cut sales by 6 billion dollars in the quarter to December, and the guidance for the quarter to March assumed the shortage would improve rather than disappear, which is why the forecast was for a fall of 4 per cent in revenue against a year earlier.
 
-A 5 per cent fall in the quarter to December 2022 was the first in four years. Its chief executive blamed the restrictions in China, and the company said the supply had recovered. It reached 3 trillion dollars in December 2023, and services reached 100 billion dollars in 2024. The company said the quarter to December 2022 was hit by restrictions at a plant in Zhengzhou.
+A stronger dollar took another 5 per cent off revenue, and the two effects together explain a guidance that reads worse than the demand behind it. The company said demand in China had held up and that customers had bought more services, and management expected supply to improve through the spring, which is the sort of forecast that is easy to make in a quarter when everything sold.
 
-Revenue fell 3 per cent for the year, and shares rose 48 per cent in 2023. It became the first company worth 3 trillion dollars in 2023? It reached it in December 2023. The company's revenue rose 2 per cent in 2024, and its services reached 100 billion dollars. The company said it would buy back 110 billion dollars of stock. It agreed to buy back 110 billion dollars of stock in 2024, and revenue rose 2 per cent.
+What the quarter establishes is the shape of the business rather than its growth rate. A record set on phones and services, a buyback larger than the profit of most companies, a March quarter that falls because the chips are not there: demand was never the problem in this quarter, and the guidance is a statement about factories.

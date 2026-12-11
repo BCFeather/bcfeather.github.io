@@ -1,6 +1,6 @@
 ---
 slug: "home-depot-posts-a-falling-revenue-as-the-big-projects-wait"
-title: "Home Depot posts a falling revenue as the big projects wait"
+title: "Home Depot holds its guidance as comparable sales fall 2 per cent"
 date: "2023-08-15T09:20:00+08:00"
 categories: [business]
 description: "The quarter to July fell by 2 per cent on the comparable sales, and the company held the guidance for the year as the customers postponed the renovations."

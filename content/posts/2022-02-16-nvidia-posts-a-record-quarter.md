@@ -1,6 +1,6 @@
 ---
 slug: "nvidia-posts-a-record-quarter"
-title: "NVIDIA posts a record quarter"
+title: "Gaming and data centres give NVIDIA its best quarter"
 date: "2022-02-16T09:20:00+08:00"
 categories: [technology]
 description: "The company reported on 16 February its best revenue as gaming and data centres grew."

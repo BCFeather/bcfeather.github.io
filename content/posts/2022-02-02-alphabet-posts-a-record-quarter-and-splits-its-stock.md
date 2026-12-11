@@ -1,6 +1,6 @@
 ---
 slug: "alphabet-posts-a-record-quarter-and-splits-its-stock"
-title: "Alphabet posts a record quarter and splits its stock"
+title: "Alphabet's 75.3 billion dollar quarter comes with a 20-for-1 split"
 date: "2022-02-02T09:23:00+08:00"
 categories: [technology]
 description: "The company reported revenue of 75.3 billion dollars for the fourth quarter and said a 20-for-1 split would take effect in July."

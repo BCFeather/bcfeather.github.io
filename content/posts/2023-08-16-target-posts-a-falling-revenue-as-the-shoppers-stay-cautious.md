@@ -1,6 +1,6 @@
 ---
 slug: "target-posts-a-falling-revenue-as-the-shoppers-stay-cautious"
-title: "Target posts a falling revenue as the shoppers stay cautious"
+title: "Target's discretionary goods stay weak and comparable sales fall 5 per cent"
 date: "2023-08-16T09:20:00+08:00"
 categories: [business]
 description: "The quarter to July fell by about 5 per cent on the comparable sales, and the company said the discretionary goods were still the weak part."

@@ -1,6 +1,6 @@
 ---
 slug: "tsmc-posts-a-record-quarter-and-trims-its-capital-spending"
-title: "TSMC posts a record quarter and trims its capital spending for next year"
+title: "TSMC's profit rises 80 per cent and its capital budget falls to 36 billion dollars"
 date: "2022-10-13T20:03:00+08:00"
 categories: [technology]
 description: "Net profit rose 80 per cent to 280.9 billion New Taiwan dollars, and the company cut its 2022 investment plan to 36 billion dollars as phone and PC demand fell."

@@ -1,6 +1,6 @@
 ---
 slug: "microsoft-posts-a-profit-of-22-billion-dollars-as-the-ai-demand-rises"
-title: "Microsoft posts a profit of 22 billion dollars as the AI demand rises"
+title: "Microsoft beats forecasts and says AI data-centre spending keeps rising"
 date: "2023-10-25T09:20:00+08:00"
 categories: [business]
 description: "The first quarter of the fiscal year beat the forecasts, and the company said the spending on the data centres for the AI services would keep rising."

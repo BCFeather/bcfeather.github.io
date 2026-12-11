@@ -1,6 +1,6 @@
 ---
 slug: "intel-posts-a-record-year"
-title: "Intel posts record revenue of 79 billion dollars as data centres grow"
+title: "Intel's data centres grow 20 per cent and lift revenue to 79 billion dollars"
 date: "2022-01-26T09:30:00+08:00"
 categories: [technology]
 description: "The chip maker reported on 26 January record revenue for 2021 as data centres grew 20 per cent."

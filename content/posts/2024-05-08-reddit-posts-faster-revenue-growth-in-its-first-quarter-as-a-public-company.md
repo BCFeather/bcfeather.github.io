@@ -1,6 +1,6 @@
 ---
 slug: "reddit-posts-faster-revenue-growth-in-its-first-quarter-as-a-public-company"
-title: "Reddit posts faster revenue growth in its first quarter as a public company"
+title: "Reddit's first public quarter brings 48 per cent revenue growth"
 date: "2024-05-08T15:10:00+08:00"
 categories: [technology]
 description: "Reddit's first post-IPO quarter brought 48 per cent revenue growth to 243.0 million dollars, with advertising up 39 per cent and data-licensing revenue surging, though IPO stock compensation widened the GAAP net loss."

@@ -1,6 +1,6 @@
 ---
 slug: "tsmc-posts-a-record-quarter-on-ai-demand-and-raises-its-outlook"
-title: "TSMC posts a record quarter on AI demand and raises its outlook"
+title: "AI demand lifts TSMC's revenue 39 per cent and advanced packaging stays short"
 date: "2024-10-17T09:20:00+08:00"
 categories: [business]
 description: "Revenue rose thirty-nine per cent to NT$759.69bn and net profit to NT$325.26bn, and the company said the demand for advanced packaging still exceeded what it could build."

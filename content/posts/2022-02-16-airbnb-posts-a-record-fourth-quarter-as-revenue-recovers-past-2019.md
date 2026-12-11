@@ -1,6 +1,6 @@
 ---
 slug: "airbnb-posts-a-record-fourth-quarter-as-revenue-recovers-past-2019"
-title: "Airbnb posts a record fourth quarter as revenue recovers past 2019"
+title: "Airbnb's nights booked come within 3 per cent of 2019 as revenue rises 78 per cent"
 date: "2022-02-16T07:30:00+08:00"
 categories: [technology]
 description: "Airbnb revenue rose 78 per cent year on year to 1.5 billion dollars in the fourth quarter, with net income of 55 million dollars and nights booked only 3 per cent below 2019."

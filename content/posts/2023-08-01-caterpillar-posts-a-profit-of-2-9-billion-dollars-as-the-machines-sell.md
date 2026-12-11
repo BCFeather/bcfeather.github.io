@@ -1,6 +1,6 @@
 ---
 slug: "caterpillar-posts-a-profit-of-2-9-billion-dollars-as-the-machines-sell"
-title: "Caterpillar posts a profit of 2.9 billion dollars as the machines sell"
+title: "Dealers rebuilding stock help Caterpillar to 2.9 billion dollars of profit"
 date: "2023-08-01T09:20:00+08:00"
 categories: [business]
 description: "The quarter to June grew by 12 per cent on the construction and the energy equipment, and the company said the dealers had been rebuilding the stock."

@@ -1,6 +1,6 @@
 ---
 slug: "micron-posts-a-loss-as-the-memory-prices-bottom"
-title: "Micron posts a loss as the memory prices bottom"
+title: "Memory prices bottom and cost Micron 1.9 billion dollars"
 date: "2023-06-28T09:20:00+08:00"
 categories: [business]
 description: "The quarter to June produced a loss of 1.9 billion dollars on the weak prices, and the company said the demand had reached the trough."

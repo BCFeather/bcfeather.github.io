@@ -1,6 +1,6 @@
 ---
 slug: "tesla-posts-a-profit-of-2-5-billion-dollars-as-the-price-cuts-bite"
-title: "Tesla posts a profit of 2.5 billion dollars as the price cuts bite"
+title: "Price cuts take Tesla's margin to 19 per cent and the quarter misses"
 date: "2023-04-19T09:20:00+08:00"
 categories: [business]
 description: "The first quarter missed the estimates on the profit as the margins fell to about 19 per cent, and the company said the demand was stronger than the deliveries."

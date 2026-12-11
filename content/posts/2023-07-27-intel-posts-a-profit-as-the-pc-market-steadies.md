@@ -1,6 +1,6 @@
 ---
 slug: "intel-posts-a-profit-as-the-pc-market-steadies"
-title: "Intel posts a profit as the PC market steadies"
+title: "Intel returns to profit as PC demand stops falling"
 date: "2023-07-27T09:20:00+08:00"
 categories: [business]
 description: "The quarter to June returned to a profit after two quarters of losses, and the company said the personal computer demand had stopped falling."

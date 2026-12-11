@@ -1,19 +1,19 @@
 ---
 slug: "tsmc-posts-a-record-quarter"
-title: "TSMC posts a record quarter"
+title: "TSMC will raise prices again and put 40 billion dollars into capacity"
 date: "2022-01-13T09:20:00+08:00"
 categories: [technology]
-description: "The chip maker reported on 13 January its best quarter as prices rose."
+description: "The chip maker reported its best quarter on 13 January, said demand would outrun supply into 2023 and lifted its capital spending to 40 billion dollars."
 ---
 
-Prices carried the quarter. The company had raised its prices by 20 per cent in 2021, and it said it would raise them again. The advanced chips accounted for half of the revenue, and the company said the demand was stronger than the supply. Its customers include Apple and NVIDIA. The figure was 21 per cent above a year earlier, and the margin was 50 per cent. The company said it would spend 40 billion dollars on new plants in 2022. The company said the demand was stronger than supply, and margins would hold.
+Prices did the work in the quarter, with TSMC having raised them 20 per cent through 2021 before saying on 13 January that it would raise them again. Revenue came in 21 per cent above a year earlier, the margin reached 50 per cent, and the advanced nodes accounted for half of the revenue, which is the mix a fab wants when it is selling everything it can make.
 
-He said the company would build plants in Arizona and in Japan. The company said the shortage would last into 2023. Its chief executive said the demand for cars and for phones had held up, and that the inventory was low. Prices had risen 20 per cent in 2021, and the advanced chips were half of revenue.
+Capacity is where the price rise comes from, since a queue longer than the output is what lets a foundry charge more each year. The company said demand was stronger than supply, that the inventories at its customers were low, and that the shortage would run into 2023. Its answer is to build, with 40 billion dollars of capital spending planned for 2022 and new plants in Arizona and in Japan alongside the Taiwanese fabs that carry most of the output.
 
-Industry spending on capacity reached 150 billion dollars in 2022, a quarter of it by the company. The company's shares rose 8 per cent in the year, and they fell 40 per cent in 2022 as the demand for phones weakened. Its customers included Apple and NVIDIA, and the inventory was low. The company said it would build plants in Arizona and in Japan. Its customers had raised their orders for advanced chips, and the supply remained short.
+Two customers explain most of the order book, both of them buying at the most advanced node, where Apple and NVIDIA had raised their orders for chips that no other foundry can pattern at that density. Demand for cars and for phones held up through the quarter, which matters because those two markets were supposed to be the ones that wobbled first; low inventory means a carmaker who loses an allocation cannot simply buy elsewhere.
 
-Revenue rose 36 per cent in 2022 to 75.9 billion dollars, and the company raised its prices again. The company said the demand for data centres had held up, and that the phones had slowed.
+The scale of the bet shows up in the industry total, where spending on capacity across the chip industry reached 150 billion dollars in 2022 and a quarter of it went through this one company. A foundry that spends at that rate is betting that the shortage outlives the boom that caused it.
 
-Spending was cut to 36 billion dollars in 2023, and revenue fell 4 per cent. The company said the customers had cut orders, and that the inventory would take two quarters to clear. The company said demand for data centres held up, and its margin was 59 per cent in the fourth quarter.
+That bet carries the usual risk, because capacity arrives years after the decision and demand does not wait for it. A fab ordered in 2022 begins to produce in 2024, by which time the phones that drive the volume business may have peaked, and the 40 billion dollars becomes depreciation whether or not the orders arrive.
 
-Revenue rose 30 per cent in 2024 as the demand for artificial intelligence chips grew. The company said its advanced packaging was the limit, and that it would double its capacity. Its shares rose 80 per cent in the year. The company became the most valuable in Asia in 2024, at 1 trillion dollars. It said the demand for its chips would hold through 2025.
+What the quarter settles is narrower than the headline, and it separates facts from forecast. Prices rose, the mix moved towards the most advanced chips, and the company told its customers that the shortage would last another year, which is a supplier speaking from a position of strength rather than one asking for patience.

@@ -1,6 +1,6 @@
 ---
 slug: "microsoft-posts-a-profit-of-20-billion-dollars-as-the-ai-orders-build"
-title: "Microsoft posts a profit of 20 billion dollars as the AI orders build"
+title: "Microsoft's cloud passes 30 billion dollars as AI orders build"
 date: "2023-07-25T09:20:00+08:00"
 categories: [business]
 description: "The quarter to June grew by 8 per cent, with the cloud above 30 billion dollars for the first time and the capital spending rising on the data centres."

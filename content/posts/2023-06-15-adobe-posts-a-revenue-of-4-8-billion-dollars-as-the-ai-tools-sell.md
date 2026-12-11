@@ -1,6 +1,6 @@
 ---
 slug: "adobe-posts-a-revenue-of-4-8-billion-dollars-as-the-ai-tools-sell"
-title: "Adobe posts a revenue of 4.8 billion dollars as the AI tools sell"
+title: "Subscriptions to the generative tools lift Adobe's revenue 10 per cent"
 date: "2023-06-15T09:23:00+08:00"
 categories: [business]
 description: "The quarter to June grew by 10 per cent, and the company raised the forecast for the year as the subscriptions to the generative tools expanded."

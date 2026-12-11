@@ -1,6 +1,6 @@
 ---
 slug: "meta-posts-a-profit-of-7-8-billion-dollars-as-the-ad-market-recovers"
-title: "Meta posts a profit of 7.8 billion dollars as the ad market recovers"
+title: "Meta grows 11 per cent, its fastest in a year, and raises the expense forecast"
 date: "2023-07-26T09:20:00+08:00"
 categories: [business]
 description: "The quarter to June grew by 11 per cent, the fastest in a year, and the company raised the forecast for the expenses as it rebuilds the advertising system."

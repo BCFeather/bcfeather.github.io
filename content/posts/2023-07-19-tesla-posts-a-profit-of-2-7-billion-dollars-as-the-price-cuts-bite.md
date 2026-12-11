@@ -1,6 +1,6 @@
 ---
 slug: "tesla-posts-a-profit-of-2-7-billion-dollars-as-the-price-cuts-bite"
-title: "Tesla posts a profit of 2.7 billion dollars as the price cuts bite"
+title: "Tesla's deliveries lift revenue by half and the margin falls to 18 per cent"
 date: "2023-07-19T09:20:00+08:00"
 categories: [business]
 description: "The quarter to June grew the revenue by nearly half on the deliveries, while the automotive margin fell to about 18 per cent after the discounts."

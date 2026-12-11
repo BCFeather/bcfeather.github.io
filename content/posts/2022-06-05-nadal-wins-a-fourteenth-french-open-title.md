@@ -1,19 +1,19 @@
 ---
 slug: "nadal-wins-a-fourteenth-french-open-title"
-title: "Nadal wins a fourteenth French Open title"
+title: "Nadal wins a 22nd major on a foot numbed before every match"
 date: "2022-06-05T09:20:00+08:00"
 categories: [sport]
-description: "The final on 5 June made him the oldest winner at Roland Garros."
+description: "The final on 5 June gave him a fourteenth French Open and a 22nd major, two clear of Djokovic and Federer, with a numbed foot carrying him through it."
 ---
 
-Nadal lost the first three games, and then he won 12 of the next 13. The final turned quickly. He made 21 winners, and he made 14 errors. Ruud made 30 errors, and he said the occasion had been too big. The clay had been slow, and the rallies had lasted 8 shots on average. He beat Casper Ruud 6-3 6-3 6-0 in 2 hours and 18 minutes. The crowd of 15,000 saw him take a 22nd major title. Clay made the rallies long and the points slow.
+Rafael Nadal won his fourteenth French Open on 5 June, beating Casper Ruud 6-3 6-3 6-0 in two hours and 18 minutes and taking a 22nd major title, which puts him two clear of Novak Djokovic and Roger Federer. At 36 he is the oldest winner at Roland Garros, and the crowd of 15,000 watched a final that turned in the space of twenty minutes.
 
-His foot had worried him. He had been injured in Rome, and he had said he might not play. His doctor had numbed the foot before each match, and he said the pain had been there every day. He said the title had been the hardest of the 14. He made 21 winners and 14 errors, while Ruud made 30 errors. He served 6 aces and won 78 per cent of his first serve points.
+Three games went against him before the match turned, and Nadal then won 12 of the next 13, which turned a contest into an exhibition on a slow clay that gave the rallies an average of eight shots. He struck 21 winners against 14 errors, served six aces, and won 78 per cent of the points on his first serve, which on this surface is enough to hold without ever looking hurried.
 
-Novak Djokovic lost to Nadal in the quarter final, and Carlos Alcaraz lost to Zverev. The draw had opened. Alexander Zverev injured his ankle in the semi final, and he left on crutches. The organizers said the tournament had drawn 500,000 people. His doctor numbed the foot before each match. He called the title the hardest of the 14.
+Ruud made 30 errors and said afterwards that the occasion had been too big for him, which is the honest version of what a first major final does to a player who has spent the fortnight beating people he was expected to beat. The clay that made the rallies long also made the misses expensive, and a final against Nadal asks for patience that a younger man does not yet have.
 
-He said he would play Wimbledon, and that the foot would decide. The title took him to 22 majors, two clear of Djokovic and Federer. He withdrew before the semi final, and the tournament lost its draw. Djokovic lost in the quarter final, and Alcaraz to Zverev. Zverev injured an ankle in the semi final and left on crutches. The tournament drew 500,000 people. The organizers moved the night sessions to 9 pm.
+A foot that had to be numbed before every match is the part of the story the scoreline hides. Nadal had been injured in Rome, he had said he might not play at all, and his doctor numbed the foot before each match, with the pain present every day in between. He called the title the hardest of the fourteen, which is a large claim from a man who has won this tournament through a stress fracture and a wrist injury.
 
-He returned in 2023, and he won the title for the third time in four years. He said the foot had healed, and that the crowd had helped him. He won the Australian Open in 2022 and 2023. The title left him two clear of Djokovic and Federer. He withdrew before Wimbledon, and the tournament lost its draw. He said the foot would decide his summer.
+Djokovic went out to Nadal in the quarter final, Carlos Alcaraz lost to Alexander Zverev, and Zverev injured an ankle in the semi final and left on crutches, which took the last of the younger contenders out of a tournament that had drawn 500,000 people and had already moved its night sessions to 9 pm to escape the heat.
 
-Ruud reached three finals in 2022, and he lost all of them. He said the season had been the best of his career, and that he would keep working. The 2023 final drew 15,000 people, and Nadal beat Ruud again in the semi final. The tournament moved to a night session in 2024, and the organizers said the tickets had sold out. He won again in 2023, and took the Australian Open twice. The 2023 draw was the strongest in a decade.
+Wimbledon was the next question, and the answer came with a condition attached. Nadal said he would play it and that the foot would decide, which is the least reassuring sentence a champion can offer in the week after a title, since a numbed foot is a treatment and not a cure.

@@ -1,6 +1,6 @@
 ---
 slug: "disney-posts-a-profit-and-promises-7-5-billion-dollars-of-cost-cuts"
-title: "Disney posts a profit and promises 7.5 billion dollars of cost cuts"
+title: "Disney's parks carry the quarter and the company promises 7.5 billion dollars of cuts"
 date: "2023-11-08T09:20:00+08:00"
 categories: [business]
 description: "The quarter to September beat the forecasts on the parks and the streaming losses narrowed, and the company said it would cut more than it had promised in the spring."

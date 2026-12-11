@@ -1,6 +1,6 @@
 ---
 slug: "nvidia-posts-a-record-quarter-in-data-centre-chips"
-title: "NVIDIA posts a record quarter in data centre chips"
+title: "Data centre chips reach 3.61 billion dollars and carry NVIDIA to 6.05 billion"
 date: "2023-02-22T09:20:00+08:00"
 categories: [technology]
 description: "Revenue in the three months to January was 6.05 billion dollars, with the data centre line at a record 3.61 billion."

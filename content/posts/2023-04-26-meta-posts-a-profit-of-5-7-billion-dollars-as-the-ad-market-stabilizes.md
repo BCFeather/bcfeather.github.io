@@ -1,6 +1,6 @@
 ---
 slug: "meta-posts-a-profit-of-5-7-billion-dollars-as-the-ad-market-stabilizes"
-title: "Meta posts a profit of 5.7 billion dollars as the ad market stabilizes"
+title: "Meta's revenue rises for the first time in a year and the shares jump 12 per cent"
 date: "2023-04-26T09:20:00+08:00"
 categories: [business]
 description: "The revenue rose for the first time in a year, and the company cut its spending forecast, which lifted the shares by about 12 per cent."

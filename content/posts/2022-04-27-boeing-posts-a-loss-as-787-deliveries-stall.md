@@ -1,6 +1,6 @@
 ---
 slug: "boeing-posts-a-loss-as-787-deliveries-stall"
-title: "Boeing posts a loss as 787 deliveries stall"
+title: "Stalled 787 deliveries push Boeing back into a loss"
 date: "2022-04-27T09:20:00+08:00"
 categories: [business]
 description: "The company reported on 27 April a loss and a weaker cash flow."

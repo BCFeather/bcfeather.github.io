@@ -1,6 +1,6 @@
 ---
 slug: "meta-posts-a-profit-of-11-6-billion-dollars-as-the-ad-market-recovers"
-title: "Meta posts a profit of 11.6 billion dollars as the ad market recovers"
+title: "Meta beats on advertising and warns of higher AI and headset spending"
 date: "2023-10-26T09:37:00+08:00"
 categories: [business]
 description: "The third quarter beat the forecasts on the advertising revenue and the costs, and the company warned that the spending on the AI and the headsets would rise next year."

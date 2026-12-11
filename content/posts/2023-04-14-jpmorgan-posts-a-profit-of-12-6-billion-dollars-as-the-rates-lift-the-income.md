@@ -1,6 +1,6 @@
 ---
 slug: "jpmorgan-posts-a-profit-of-12-6-billion-dollars-as-the-rates-lift-the-income"
-title: "JPMorgan posts a profit of 12.6 billion dollars as the rates lift the income"
+title: "Rates lift JPMorgan's net interest income past the estimate to 12.6 billion dollars"
 date: "2023-04-14T09:20:00+08:00"
 categories: [business]
 description: "The first quarter beat the estimates as the net interest income rose, and the bank added about 1.1 billion dollars to the reserves for the coming losses."

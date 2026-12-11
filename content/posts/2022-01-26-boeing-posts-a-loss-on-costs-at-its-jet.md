@@ -1,19 +1,21 @@
 ---
 slug: "boeing-posts-a-loss-on-costs-at-its-jet"
-title: "Boeing posts a loss on costs at its jet"
+title: "Boeing pushes the 777X to 2025 and books a 3.5 billion dollar charge"
 date: "2022-01-26T09:23:00+08:00"
 categories: [business]
-description: "The company reported on 26 January a charge of 3.5 billion dollars for delays."
+description: "The company said on 26 January that certification would take until 2025, took a charge of 3.5 billion dollars, and reported a loss of 4.3 billion dollars for 2021."
 ---
 
-Delays to the 777X pushed the jet to 2025. The company said the certification had taken longer than expected, and that it would take a charge of 1.5 billion. It said the delays had cost it orders, and that it had 300 orders for the jet. Revenue was 14.8 billion dollars, and the year's loss 4.3 billion, with shares down 4 per cent.
+Boeing told investors on 26 January that the 777X would not enter service until 2025, which is a slip of two years on a programme that was already late and one that arrives with a charge of 3.5 billion dollars. Certification took longer than the company had promised, and 1.5 billion dollars of that charge belongs to the certification alone, which is the part of the bill that no airline pays for.
 
-Losses of 12 billion dollars in 2020 were followed by 4.2 in 2021. It said the deliveries of the 737 Max had resumed, and that it had delivered 340 planes in the year. It said it would deliver 500 in 2023. Certification took longer than expected, and 1.5 billion dollars of the charge was for that. The delays cost orders, and 300 orders for the jet remained.
+The quarter that carried the charge was thin on the top line, with revenue of 14.8 billion dollars, a loss of 4.3 billion dollars for the year, and shares down 4 per cent on the day, which is a mild response for a writedown of this size and says how much of the delay the market had already priced.
 
-Cash flow was negative 3.4 billion dollars for the year, and was expected to turn positive in 2023. The company had borrowed 60 billion dollars in 2020, and its debt was 60 billion. Deliveries of the 737 Max had resumed, and 340 planes were delivered in 2021. The company expected 500 deliveries in 2023, and debt stood at 60 billion dollars. Its order book stood at 4,000 planes, and the company said it would deliver 20 per cent more in 2023.
+Deliveries of the 737 Max resumed, and the company handed over 340 planes in 2021 against a target of 500 for 2023. The order book stands at about 4,000 aircraft, and the plan is to deliver 20 per cent more in 2023 than in the year just closed, which would put output back near the rate the factories carried before the grounding.
 
-Shares fell 13 per cent in 2022, a year in which 480 planes were delivered. It said the demand for travel had recovered, and that the airlines had ordered 1,000 planes. Its credit rating was one notch above junk, and borrowing had reached 60 billion in 2020. Airlines had ordered 1,000 planes, and the chief executive said the supply chain was the limit.
+Cash is where the slip hurts first, since free cash flow was negative 3.4 billion dollars for the year and the company expects it to turn positive in 2023, a date that assumes the Max keeps its pace and the 777X stops costing money rather than starting to. Debt stood at 60 billion dollars, most of it borrowed in 2020 when the pandemic closed the travel market and the company raised money against future deliveries.
 
-A loss of 5 billion dollars in 2023 came with 528 deliveries. It said the delays to the 737 had cost it 2 billion dollars, and that it would cut 4,000 jobs. Its shares rose 40 per cent in the year. Shares rose 40 per cent in 2023, and output reached 528 planes.
+The larger hole is the one 2020 left, and a loss of 12 billion dollars that year was followed by this smaller one, a pattern of a manufacturer that writes down a programme every few years and that a buyer now discounts when signing for an aircraft that arrives in 2025 with an engine and a certification both still moving.
 
-A panel blew off a 737 Max in January 2024, and the company cut production. Its shares fell 30 per cent in the year, and its chief executive resigned. The company agreed to plead guilty to a charge of fraud in 2024. The company lost 11.8 billion dollars in 2024, and it delivered 348 planes. It said it would raise 20 billion dollars, and that it would cut 17,000 jobs. The chief executive resigned, and the company agreed to plead guilty to fraud in 2024. A loss of 11.8 billion dollars in 2024 came with 348 deliveries, and 17,000 jobs were cut.
+What the results settle is the shape of the recovery rather than its speed. A 4,000 plane backlog is a decade of work at the current rate, the Max is flying again, and the 777X has a date that the company will be judged on; between the backlog and the cash, the backlog is the stronger of the two.
+
+That backlog also carries the risk, because a customer who ordered a widebody in 2013 has waited long enough to reconsider, and 300 orders for a jet that keeps slipping is a number that can shrink without anyone cancelling in public. Boeing's year now rests on delivering what it has already sold, on the schedule it has just published.

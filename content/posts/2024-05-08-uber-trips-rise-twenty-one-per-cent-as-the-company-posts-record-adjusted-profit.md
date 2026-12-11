@@ -1,6 +1,6 @@
 ---
 slug: "uber-trips-rise-twenty-one-per-cent-as-the-company-posts-record-adjusted-profit"
-title: "Uber trips rise twenty-one per cent as the company posts record adjusted profit"
+title: "Uber's trips grow 21 per cent and adjusted profit reaches a record 1.4 billion dollars"
 date: "2024-05-08T11:35:00+08:00"
 categories: [technology]
 description: "Uber's first-quarter revenue rose 15 per cent to 10.131 billion dollars, trips grew 21 per cent to 2.6 billion and adjusted EBITDA reached a record 1.4 billion dollars, with mobility revenue up 30 per cent."

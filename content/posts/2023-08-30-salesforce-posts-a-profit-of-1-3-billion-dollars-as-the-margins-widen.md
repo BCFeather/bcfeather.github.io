@@ -1,6 +1,6 @@
 ---
 slug: "salesforce-posts-a-profit-of-1-3-billion-dollars-as-the-margins-widen"
-title: "Salesforce posts a profit of 1.3 billion dollars as the margins widen"
+title: "Cost cuts widen Salesforce's operating margin and lift the year's forecast"
 date: "2023-08-30T09:20:00+08:00"
 categories: [business]
 description: "The quarter to July grew by 11 per cent, and the company raised the forecast for the year as the cost cuts lifted the operating margin."

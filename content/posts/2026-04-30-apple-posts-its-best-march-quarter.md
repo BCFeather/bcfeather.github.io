@@ -1,6 +1,6 @@
 ---
 slug: "apple-posts-its-best-march-quarter"
-title: "Apple posts its best March quarter"
+title: "Apple's March quarter sets an iPhone record and services reach an all-time high"
 date: "2026-04-30T14:15:00+08:00"
 categories: [business]
 description: "Apple reported fiscal second-quarter revenue of 111.2 billion dollars, up 17 per cent, with a March-quarter record for the iPhone and an all-time high for services."

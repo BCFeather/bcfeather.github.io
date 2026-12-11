@@ -1,6 +1,6 @@
 ---
 slug: "airbnb-posts-a-record-quarter-as-bookings-recover"
-title: "Airbnb posts a record quarter as bookings recover"
+title: "Airbnb books 103 million nights in its largest quarter"
 date: "2022-05-03T09:23:00+08:00"
 categories: [business]
 description: "The company reported 103 million nights booked on 3 May, the highest in its history."

@@ -1,6 +1,6 @@
 ---
 slug: "oracle-posts-a-revenue-of-13-8-billion-dollars-as-the-cloud-accelerates"
-title: "Oracle posts a revenue of 13.8 billion dollars as the cloud accelerates"
+title: "Oracle's infrastructure business grows 55 per cent and lifts the guidance"
 date: "2023-06-12T09:20:00+08:00"
 categories: [business]
 description: "The quarter to May grew by 17 per cent, with the infrastructure business up 55 per cent and the guidance for the next year above the estimate."

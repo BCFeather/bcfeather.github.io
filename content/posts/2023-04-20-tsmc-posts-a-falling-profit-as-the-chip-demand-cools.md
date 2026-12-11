@@ -1,6 +1,6 @@
 ---
 slug: "tsmc-posts-a-falling-profit-as-the-chip-demand-cools"
-title: "TSMC posts a falling profit as the chip demand cools"
+title: "Consumer chip orders cool and TSMC's profit falls 15 per cent"
 date: "2023-04-20T09:20:00+08:00"
 categories: [business]
 description: "The first quarter profit fell by about 15 per cent as the customers cut the orders for the consumer chips, while the advanced nodes held up."

@@ -1,6 +1,6 @@
 ---
 slug: "broadcom-posts-a-revenue-of-8-9-billion-dollars-as-the-ai-orders-grow"
-title: "Broadcom posts a revenue of 8.9 billion dollars as the AI orders grow"
+title: "AI networking doubles at Broadcom while enterprise demand stays soft"
 date: "2023-08-31T09:30:00+08:00"
 categories: [business]
 description: "The quarter to July grew by 5 per cent, and the company said the AI networking had doubled while the enterprise demand stayed soft."

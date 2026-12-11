@@ -1,6 +1,6 @@
 ---
 slug: "microsoft-posts-a-profit-of-18-billion-dollars-as-the-cloud-holds"
-title: "Microsoft posts a profit of 18 billion dollars as the cloud holds"
+title: "Azure grows 27 per cent and holds Microsoft's profit at 18 billion dollars"
 date: "2023-04-25T09:20:00+08:00"
 categories: [business]
 description: "The quarter to March beat the estimates on the revenue and the profit, with the Azure growth about 27 per cent and the AI work adding to the pipeline."

@@ -1,6 +1,6 @@
 ---
 slug: "disney-posts-a-narrower-streaming-loss-as-the-parks-hold"
-title: "Disney posts a narrower streaming loss as the parks hold"
+title: "Disney's streaming loss narrows as the parks outearn the film studio"
 date: "2023-05-10T09:20:00+08:00"
 categories: [business]
 description: "The quarter to March missed the estimate on the revenue, while the streaming loss fell and the parks earned more than the film studio."

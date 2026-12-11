@@ -1,6 +1,6 @@
 ---
 slug: "apple-posts-a-revenue-of-81-8-billion-dollars-as-the-services-set-a-record"
-title: "Apple posts a revenue of 81.8 billion dollars as the services set a record"
+title: "Apple's services reach an all-time high as hardware slips 1 per cent"
 date: "2023-08-03T09:23:00+08:00"
 categories: [business]
 description: "The quarter to June fell by 1 per cent on the hardware, while the services reached an all-time high and the iPhone held in the largest market."

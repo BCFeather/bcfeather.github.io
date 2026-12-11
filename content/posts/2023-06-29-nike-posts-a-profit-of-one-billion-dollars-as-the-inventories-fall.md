@@ -1,6 +1,6 @@
 ---
 slug: "nike-posts-a-profit-of-one-billion-dollars-as-the-inventories-fall"
-title: "Nike posts a profit of one billion dollars as the inventories fall"
+title: "Nike earns a billion dollars as inventories fall and China recovers"
 date: "2023-06-29T09:20:00+08:00"
 categories: [business]
 description: "The quarter to May beat the estimates on the profit, with the stock down and the Chinese sales recovering, while the margin stayed under pressure."
