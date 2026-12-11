@@ -1,7 +1,7 @@
 ---
 slug: "two-teenagers-face-murder-charges-after-a-brooklyn-chef-dies-of-a-subway-beating"
 title: "Two teenagers face murder charges after a Brooklyn chef dies of a subway beating"
-date: "2026-12-11T00:18:00+08:00"
+date: "2026-12-08T10:05:00+08:00"
 categories: [news]
 description: "Liang Jiecai, a 42-year-old cook from Guangdong who went by Jacky Liang, died nine days after being beaten on a Brooklyn subway platform, and New York's age thresholds split the two murder cases between an adult court and a family court."
 ---

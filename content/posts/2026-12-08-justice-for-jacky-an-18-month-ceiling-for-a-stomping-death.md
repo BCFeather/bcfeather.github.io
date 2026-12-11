@@ -1,7 +1,7 @@
 ---
 slug: "justice-for-jacky-an-18-month-ceiling-for-a-stomping-death"
 title: "Justice for Jacky: an 18-month ceiling for a stomping death"
-date: "2026-12-11T22:15:00+08:00"
+date: "2026-12-08T14:10:00+08:00"
 categories: [essay]
 description: "Three youths set on a Brooklyn cook known as Jacky Liang and one of them may never see a prison cell for it, because New York's age threshold fixes the maximum at 18 months."
 ---
