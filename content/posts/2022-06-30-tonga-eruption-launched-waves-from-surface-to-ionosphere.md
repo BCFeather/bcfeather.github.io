@@ -1,9 +1,4 @@
----
-slug: "tonga-eruption-launched-waves-from-surface-to-ionosphere"
-title: "Tonga eruption launched waves from the surface to the ionosphere"
-date: "2022-06-30T10:20:00+08:00"
-categories: [science]
-description: "Satellite and ground-based instruments tracked the global wave response to Hunga Tonga-Hunga Ha'apai, with Lamb waves at 318 metres per second at the surface and gravity waves at 238 to 269 metres per second in the stratosphere, speeds never before seen at those heights."
+--- slug: "tonga-eruption-launched-waves-from-surface-to-ionosphere" title: "Tonga eruption launched waves from the surface to the ionosphere" date: "2022-06-30T10:20:00+08:00" categories: [science] description: "Satellite and ground-based instruments tracked the global wave response to Hunga Tonga-Hunga Ha'apai, with Lamb waves at 318 metres per second at the surface and gravity waves at 238 to 269 metres per second in the stratosphere, speeds never before seen at those heights."
 ---
 
 The eruption of Hunga Tonga-Hunga Ha'apai in January 2022 was the largest explosive event in the atmosphere since Krakatoa, and the waves it launched circled the planet several times. An instrument network that did not exist in 1883 recorded the response from the sea surface to the ionosphere. The event also injected water vapour into the stratosphere, and that injection is a separate story, but the wave response is what the instruments recorded with the most precision.
@@ -12,7 +7,7 @@ Combined satellite observations from a network, barometers on the ground and ion
 
 Lamb waves propagated at 318.2 metres per second at the surface, with an uncertainty of 6, and at 308 to 319 metres per second in the stratosphere. Gravity waves propagated at 238 to 269 metres per second in the stratosphere, which is faster than any previously observed gravity wave from a single source at sub-ionospheric heights. A separation by propagation speed is a separation by the restoring force of the wave, and the two branches are distinguished by whether gravity or compressibility provides it.
 
-Latent heat release from the plume remained the most significant individual gravity wave source worldwide for more than twelve hours, and the circular wavefronts were visible across the Pacific basin in satellite images. A single source dominating a region of that size is without precedent in the observational record. Latent heat release from the plume remained the most significant individual gravity wave source worldwide for more than twelve hours, and that duration is what makes the event a natural experiment rather than a curiosity.
+Latent heat release from the plume remained the most significant individual gravity wave source worldwide for more than twelve hours, which is what makes the event a natural experiment rather than a curiosity, and the circular wavefronts were visible across the Pacific basin in satellite images. A single source dominating a region of that size is without precedent in the observational record.
 
 A distinction between the two wave types matters because they couple different layers. A Lamb wave is an acoustic mode that travels horizontally and reaches the ionosphere, while a gravity wave transports momentum vertically and can alter the circulation of the stratosphere and the mesosphere. Momentum deposited by a gravity wave changes the wind in the layer where it breaks, and a wave that crosses a whole ocean deposits momentum across a whole hemisphere.
 

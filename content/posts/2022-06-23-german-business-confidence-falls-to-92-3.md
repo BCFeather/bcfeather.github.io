@@ -1,14 +1,9 @@
----
-slug: "german-business-confidence-falls-to-92-3"
-title: "German business confidence falls to 92.3"
-date: "2022-06-23T09:20:00+08:00"
-categories: [economy]
-description: "The survey published on 23 June showed firms expecting a recession as gas supplies tightened."
+--- slug: "german-business-confidence-falls-to-92-3" title: "German business confidence falls to 92.3" date: "2022-06-23T09:20:00+08:00" categories: [economy] description: "The survey published on 23 June showed firms expecting a recession as gas supplies tightened."
 ---
 
 Its index fell to 92.3 in June from 93 in May, the institute reported on 23 June. The reading was the lowest since the first lockdown of 2020, and it was below the 92.9 forecast. The index for expectations was 85.8, and it had been 86.9. The index for current conditions was 99.3. The expectations index was 85.8, and it was the lowest since 2020.
 
-Industry was the weakest. The index for manufacturing fell to minus 6, and it had been minus 3. Firms said the orders from abroad had fallen, and that the price of gas had made production unprofitable. The chemical industry said it might close plants. Trade was hit by the war. The index for retail fell to minus 12, and for wholesaling to minus 9. Firms said the customers had cut spending, and that the price of energy had cut their margins. Construction fell to minus 14. The manufacturing index was minus 6, and the orders from abroad had fallen.
+Industry was the weakest. The index for manufacturing fell to minus 6, and it had been minus 3. Firms said the orders from abroad had fallen, and that the price of gas had made production unprofitable. The chemical industry said it might close plants. Trade was hit by the war. The index for retail fell to minus 12, and for wholesaling to minus 9. Firms said the customers had cut spending, and that the price of energy had cut their margins. Construction fell to minus 14, deeper than manufacturing.
 
 Institute economists said the economy was heading for a recession. It forecast growth of 2.3 per cent for the year, and it said the second half would be weaker than the first. Its economist said the gas supply was the largest risk, and that a stoppage would cost 3 points of output.
 

@@ -1,9 +1,4 @@
----
-slug: "aflibercept-first-and-bevacizumab-first-converge"
-title: "Aflibercept first and bevacizumab first converge"
-date: "2022-07-14T09:25:00+08:00"
-categories: [science]
-description: "In 312 eyes with diabetic macular oedema, two years of aflibercept monotherapy gained 15.0 letters against 14.0 for a bevacizumab-first strategy that switched 70 per cent of eyes to aflibercept, with more serious adverse events on monotherapy."
+--- slug: "aflibercept-first-and-bevacizumab-first-converge" title: "Aflibercept first and bevacizumab first converge" date: "2022-07-14T09:25:00+08:00" categories: [science] description: "In 312 eyes with diabetic macular oedema, two years of aflibercept monotherapy gained 15.0 letters against 14.0 for a bevacizumab-first strategy that switched 70 per cent of eyes to aflibercept, with more serious adverse events on monotherapy."
 ---
 
 Diabetic macular oedema is treated with an injection into the eye, and the two drugs that ophthalmologists use differ by a factor of thirty in price. The trial that compared them with a treat-and-switch protocol is a study of cost as much as of efficacy. A factor of thirty in price is the reason the trial exists, and the trial is a comparison of strategies and not of molecules.
@@ -12,7 +7,7 @@ Randomization covered 312 eyes of 270 adults with centre-involving oedema and a 
 
 Over two years the bevacizumab-first group gained 14.0 letters and the aflibercept monotherapy group gained 15.0, an adjusted difference of 0.8 letters with an interval from minus 0.9 to 2.5. Seventy per cent of the bevacizumab-first eyes were switched. A difference of one letter is below the threshold that a patient can perceive, and the interval excludes a difference that would matter clinically.
 
-A cheaper drug followed by an escalation is therefore a strategy that produces the same vision at a lower cost. A cheaper drug followed by an escalation produces the same vision at a lower cost, and the saving is the result that a payer will act on.
+A cheaper drug followed by an escalation is therefore a strategy that produces the same vision at a lower cost, and the saving is the result a payer will act on.
 
 Serious adverse events occurred in 52 per cent of patients on aflibercept monotherapy and 36 per cent of those on the bevacizumab-first strategy, and hospitalizations in 48 and 32 per cent. A difference in serious adverse events in a trial of 270 patients is not a safety signal, and the direction is the one that a clinician would note without acting on it.
 

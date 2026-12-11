@@ -1,9 +1,4 @@
----
-slug: "american-job-openings-fall-to-11-25-million"
-title: "American job openings fall to 11.25 million"
-date: "2022-07-06T09:20:00+08:00"
-categories: [economy]
-description: "The May survey published on 6 July showed vacancies easing from the record of March."
+--- slug: "american-job-openings-fall-to-11-25-million" title: "American job openings fall to 11.25 million" date: "2022-07-06T09:20:00+08:00" categories: [economy] description: "The May survey published on 6 July showed vacancies easing from the record of March."
 ---
 
 There were 11.25 million job openings at the end of May, the Bureau of Labor Statistics reported on 6 July. The figure was below the 11.5 million of April and below the record of 11.9 in March. The ratio of openings to unemployed people was 1.9, and it had been 2 in March. The quits rate was 2.8 per cent, and 4.3 million people left their jobs. The figure was below the record of 11.9 million in March, and the ratio had fallen.
@@ -16,4 +11,4 @@ Wages were rising in the sectors with the most vacancies. Pay in leisure and hos
 
 Published a month later than the payroll report, the survey counts vacancies rather than jobs filled. It covers 100,000 firms, and its response rate is 60 per cent. Its author said the data showed a gradual normalization rather than a collapse. The Fed was watching the ratio. Its chairman said the imbalance between openings and workers was the reason for the wage pressure, and that he wanted the ratio to fall to 1.2. The committee raised rates by 75 basis points in July, and it said the labour market was still tight.
 
-Openings fell through the autumn. The figure was 10.3 million in August and 10.7 in September, and it reached 8.9 million in 2023. Layoffs rose in the technology sector, and the ratio of openings to unemployed people fell to 1.6 in December. Openings reached 8.9 million in 2023, and layoffs rose in the technology sector.
+Openings fell through the autumn. The figure was 10.3 million in August and 10.7 in September, and it reached 8.9 million in 2023. Layoffs rose in the technology sector, and the ratio of openings to unemployed people fell to 1.6 in December.
