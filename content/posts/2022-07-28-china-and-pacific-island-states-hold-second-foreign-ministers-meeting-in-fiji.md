@@ -6,11 +6,11 @@ categories: [news]
 description: "China and Pacific island foreign ministers met in Fiji, focusing on climate adaptation, ocean governance and practical development cooperation amid rising regional climate risks."
 ---
 
-Foreign ministers from China and 10 Pacific island countries gathered in Suva for their second joint meeting, issuing a joint statement covering climate resilience, maritime security, disaster response, trade and people‑to‑people exchange. The consultation built on the first ministerial meeting held the previous year.
+Foreign ministers from China and 10 Pacific island countries gathered in Suva for their second joint meeting, issuing a joint statement covering climate resilience, maritime security, disaster response, trade and people-to-people exchange. The consultation built on the first ministerial meeting held the previous year.
 
-Climate change stood at the forefront of the agenda. Pacific island nations are among the most exposed to sea‑level rise, cyclones, saltwater intrusion and coral reef loss. Delegates called for developed nations to deliver climate finance commitments and speed up technology transfer for adaptation. The two sides agreed to expand cooperation on early warning systems and coastal protection projects.
+Climate change stood at the forefront of the agenda. Pacific island nations are among the most exposed to sea-level rise, cyclones, saltwater intrusion and coral reef loss. Delegates called for developed nations to deliver climate finance commitments and speed up technology transfer for adaptation. The two sides agreed to expand cooperation on early warning systems and coastal protection projects.
 
-Maritime governance and sustainable ocean management formed another key area. Participants backed the protection of marine biodiversity, sustainable fisheries and anti‑piracy cooperation. China reaffirmed support for the Pacific Islands Forum's central role in regional coordination.
+Maritime governance and sustainable ocean management formed another key area. Participants backed the protection of marine biodiversity, sustainable fisheries and anti-piracy cooperation. China reaffirmed support for the Pacific Islands Forum's central role in regional coordination.
 
 Economic and practical cooperation packages included infrastructure, agricultural technical training, public health assistance and tourism recovery support after pandemic border closures. The joint statement stressed that all cooperation follows the principles of equality, mutual respect and openness, and does not target any third party.
 

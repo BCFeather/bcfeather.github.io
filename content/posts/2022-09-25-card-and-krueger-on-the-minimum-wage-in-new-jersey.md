@@ -3,7 +3,7 @@ slug: "card-and-krueger-on-the-minimum-wage-in-new-jersey"
 title: "Card and Krueger found that a higher minimum wage did not cost jobs in New Jersey"
 date: "2022-09-25T21:40:00+08:00"
 categories: [economy]
-description: "Card and Krueger's famous natural experiment compared fast‑food work after New Jersey raised its minimum wage. The work challenged standard competitive labour market theory, drew sharp criticism and helped establish natural experiments as a core research tool in economics."
+description: "Card and Krueger's famous natural experiment compared fast-food work after New Jersey raised its minimum wage. The work challenged standard competitive labour market theory, drew sharp criticism and helped establish natural experiments as a core research tool in economics."
 ---
 
 New Jersey raised its minimum wage from four dollars and twenty-five cents to five dollars and five cents on 1 April 1992, and Pennsylvania left its rate where it was. David Card and Alan Krueger published the comparison in the *American Economic Review* two years later, under the title 'Minimum wages and employment: a case study of the fast-food industry in New Jersey and Pennsylvania'. Two states share a border, a labour market and a set of restaurant chains, which is what makes the design possible. The method is the one the textbooks now call a natural experiment.
