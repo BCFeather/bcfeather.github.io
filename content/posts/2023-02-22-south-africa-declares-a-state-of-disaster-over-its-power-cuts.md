@@ -1,0 +1,19 @@
+---
+slug: "south-africa-declares-a-state-of-disaster-over-its-power-cuts"
+title: "South Africa declares a state of disaster over load-shedding and takes on Eskom's debt"
+date: "2023-02-22T18:00:00+08:00"
+categories: [business]
+description: "Cyril Ramaphosa declared a national state of disaster on 9 February, and the budget twelve days later took 254 billion rand of Eskom's debt onto the government's books."
+---
+
+Cyril Ramaphosa declared a national state of disaster over electricity on 9 February, in a State of the Nation Address that had been moved to a convention centre after the usual venue was judged unable to keep the lights on. The instrument allows the government to bypass ordinary procurement rules, to shift money between budgets without a fresh appropriation, and to appoint an official to coordinate the response across departments. Ramaphosa also said a minister of electricity would sit in the presidency and report to him, leaving the department of public enterprises with the utility but not with the crisis.
+
+Load-shedding had reached stage 6 twice in the preceding months, most recently in the first week of February. Stage 6 removes 6,000 megawatts from a grid whose peak demand is about 32,000, which means most households lose power for four to ten hours a day in blocks that rotate. Eskom's energy availability factor, the share of its installed capacity that is actually available, fell to about 58 per cent in 2022 from 65 the year before, and the utility shed load on more than 200 days, the worst year it has recorded.
+
+Costs accumulate in places that the tariff does not reach. Small firms without generators close for the hours they are dark, and the ones that buy diesel carry a cost that has risen with the fuel price. The central bank cut its forecast for growth in 2023 to 0.3 per cent in January and named the grid among the reasons. Mining houses have rerouted shifts around the schedule, and the smelters that consume electricity in bulk have been the first to lose it, which shows up in exports of ferrochrome and aluminium rather than in the retail price.
+
+Enoch Godongwana, the finance minister, took over 254 billion rand of Eskom's 423 billion rand of debt in the budget on 22 February: 184 billion in capital and 70 billion in interest, spread over three years and paid from the public enterprises vote. The conditions attached are that the utility does not borrow further during the period, that it publishes quarterly reports on its coal fleet, and that any sale of assets goes through Treasury. The transfer does not add to the utility's generating capacity. It moves the interest bill to the state, which borrows more cheaply than Eskom does, and it leaves the utility with a balance sheet that can be lent to again.
+
+Civil society groups objected to the emergency powers before the gazette was published. Procurement under a state of disaster is exempt from the Public Finance Management Act's competitive bidding rules, and the country's record with the Covid instrument, where personal protective equipment contracts ran to billions of rand and are still being investigated by the special investigating unit, is the reason the objection carries weight. The Democratic Alliance said it would challenge the declaration in court, and the rules were published on 10 February with a sunset date of April, extendable by the minister.
+
+Winter is the test, since demand peaks in June and July when the evenings are cold and the coal stockpiles are low. Rooftop solar has grown faster than the utility's own additions, largely among households and businesses that can afford the capital, which relieves the peak without appearing in Eskom's accounts. Whether stage 6 returns will depend on the diesel that the open-cycle turbines burn and on how many of the units under repair come back before June.
