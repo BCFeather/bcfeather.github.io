@@ -1,0 +1,19 @@
+---
+slug: "two-liner-operators-stop-calling-at-cuba-and-the-cover-goes-with-them"
+title: "Two liner operators stop calling at Cuba and the cover goes with them"
+date: "2026-05-19T20:35:00+08:00"
+categories: [news]
+description: "Two European shipping lines that handle most of Cuba's seaborne imports suspended their services on 17 May, days before Washington designated eleven officials and three security bodies."
+---
+
+Two European liner operators that together carry a large share of Cuba's seaborne imports told clients on 17 May that they would stop calling at the island's ports, and the notices put the reason in the same place. Cover had been withdrawn, not cargo: the protection and indemnity clubs that insure a vessel against pollution, wreck removal and crew claims had declined to write the voyage, and a ship that cannot be insured does not sail whatever its manifest says.
+
+The legal chain that reaches a ship runs through several links, and none of them mentions the ship. An executive order of 29 January authorized additional tariffs on imports from any country that supplied oil to Cuba, directly or indirectly. A second order of 1 May created the authority under which the State Department and the Treasury can designate Cuban officials, agencies and the companies that deal with them, and it carried the standard extension that treats any entity half-owned by a designated party as designated too. Because reinsurance is priced in dollars and cleared through London and New York, a single designation can remove cover from a hull that never touches the United States.
+
+Designations issued on 18 May named eleven people and three bodies: the interior ministry, the national revolutionary police and the directorate of intelligence. The individuals include the chief of the police, the chief of the political directorate of the interior ministry, the justice and energy ministers and two army commanders. Their practical effect is on travel and on any property held in the United States, which for officials of a state that holds none is close to nothing. The effect that matters to a household arrives through the shipping notice instead, because it is the private insurer's risk calculation, and not the designation, that decides whether the rice and the diesel come.
+
+Cuban figures put the damage in physical units, which is the form a state can document when its banks are cut off. The energy and mines minister said on 13 May that stocks of diesel and fuel oil were exhausted and that the grid was running on domestic crude, gas and renewables, and the president said in the same period that the island needed about forty fuel cargoes between January and May and had received one, a Russian shipment of 100,000 tonnes in late March. Power cuts reported by the government have run to twenty hours a day in some provinces, and tourist arrivals in the first quarter fell by 48 per cent against the same quarter of 2025.
+
+The causal story is not clean, and the government's own numbers show why. Cuba's thermal plants had gone years without full maintenance before this year, several units were out of service for mechanical reasons rather than for lack of fuel, and a grid that loses 40 per cent of its generation in transmission will fail on days when the tanks are full. Sanctions have removed the fuel, the foreign exchange and the insurance; they did not build the plants.
+
+Separating the two effects requires a test that the island can run, and the shipping channel supplies one. If the suspended services resume when cover returns, the shipping channel was the binding constraint and the designations were the instrument. If they do not resume while the plants remain unrepaired, the constraint sits inside the island's own system, where no waiver reaches. The hurricane season opens in June, and the answer will arrive with the first storm that requires a port to work at capacity.

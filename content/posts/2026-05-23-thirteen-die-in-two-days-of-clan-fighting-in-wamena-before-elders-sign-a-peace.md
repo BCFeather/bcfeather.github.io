@@ -1,0 +1,19 @@
+---
+slug: "thirteen-die-in-two-days-of-clan-fighting-in-wamena-before-elders-sign-a-peace"
+title: "Thirteen die in two days of clan fighting in Wamena before elders sign a peace"
+date: "2026-05-23T16:50:00+08:00"
+categories: [news]
+description: "Clashes between clan groups in Wamena on 15 and 16 May killed at least thirteen people, injured dozens and displaced more than eight hundred, and a customary agreement was signed on 23 May."
+---
+
+Fighting between clan groups in Wamena, the capital of Jayawijaya regency in Indonesia's Highland Papua province, ran through 15 and 16 May and left at least thirteen people dead, dozens injured and more than eight hundred displaced, figures the authorities released on 18 May. Elders from the groups involved signed a customary peace agreement on 23 May, the second such instrument in three years, and the security presence in the town was reduced over the following days.
+
+Wamena concentrates the conditions for this kind of violence in a single built-up area, which is why the fighting reached a market town rather than staying in the valleys. It is the market town and the airstrip for the Baliem valley, so several groups that live in separate highland settlements occupy the same few streets, compete for the same stalls, transport contracts and building sites, and settle disputes in the same customary arena. A quarrel over a boundary, a debt or a road accident therefore starts between men who see each other daily, and a fight that would end with a compensation payment in the villages can escalate in a town where reinforcements arrive by road within an hour.
+
+Customary settlement is the mechanism the state relies on, and the record it has built is patchy. The agreement signed on 23 May follows the pattern of earlier ones: a meeting of elders, an agreed compensation, a prohibition on reprisal, and the provincial and regency governments standing as witnesses. Such an agreement cannot bind men who were not in the room. The payments it schedules also require money that the parties to a fight over land or contracts rarely have, which is why agreements here have expired in months rather than years.
+
+A separate file from the same week is counted differently, and it belongs to a different ministry. On 17 May an aerial strike hit the compound of a Catholic church in Mbamogo village, Intan Jaya regency, during a gathering after Mass, and at least two civilians were killed and four injured; the military denied involvement. On 21 May the military said separatist fighters had killed eight civilians in Yahukimo regency. The armed wing of the Free Papua Organisation claimed the attack, saying the victims were intelligence officers working as gold miners, a claim the authorities rejected.
+
+The two files are kept apart for a reason that is administrative rather than analytical. Clan fighting is recorded by the regency as a public order matter, prosecuted, if at all, under the criminal code, and closed with a customary agreement that is not a court judgment. Separatist violence is recorded by the police and the military as a security matter and enters a national count that carries its own budget line. The result is that the only number shared by both files is displacement, which is collected by the same social agency whoever did the killing.
+
+Whether the Wamena agreement holds will be known quickly, since the next test is the coffee harvest and the school term, both of which draw the same groups back into the town. Whether the Intan Jaya strike is explained will be known more slowly, because it depends on an investigation that the military has said it will conduct into its own aircraft, and no finding has been published.

@@ -1,0 +1,19 @@
+---
+slug: "a-car-bomb-at-a-bannu-checkpoint-kills-fifteen-police-officers"
+title: "A car bomb at a Bannu checkpoint kills fifteen police officers"
+date: "2026-05-18T19:45:00+08:00"
+categories: [news]
+description: "A suicide vehicle bomb struck a police post in Bannu district on 9 May, and further attacks in Lakki Marwat and Charsadda kept Khyber Pakhtunkhwa's police the target of the spring's campaign."
+---
+
+Nine days into May a suicide car bomb destroyed a checkpost in Bannu district of Khyber Pakhtunkhwa and killed fifteen police officers, the largest single loss the province's force has taken this year. Two lesser attacks in the same stretch of the border belt followed within the week. A constable was shot in Lakki Marwat district on 3 May, a bomb in the same district on 12 May killed nine people including two traffic police, and a prominent cleric was shot dead in Charsadda district on 5 May.
+
+The pattern is not new, and its shape explains why the toll keeps landing on the same institution. A checkpoint is fixed, signposted and lightly built; the officers who man it carry small arms and no protected mobility, and they are, by the terms of the deployment, the first thing an approaching vehicle meets. An army convoy can vary its route and a political meeting can be cancelled, while a post that exists to be seen cannot move, which makes the constabulary the cheapest target in the province and the one whose losses are most visible to the public it is meant to reassure.
+
+Provincial control sharpens the difficulty, because policing in Khyber Pakhtunkhwa sits with a provincial government that has been in dispute with the federal interior ministry over funding and over the arming of the force, while the counter-insurgency campaign in the districts bordering Afghanistan is run by the army with the police in support. That division of labour leaves the checkposts and the protection of civilian campaigns to a service that is trained for ordinary crime, and the attacks of the past three weeks have fallen almost entirely on that service rather than on the military.
+
+Civilian programmes have become part of the same target set. In Bajaur district on 18 May two officers guarding polio vaccination teams were killed in separate attacks, a pattern that recurs whenever the campaign resumes, because a vaccination round requires pairs of officers to stand at fixed points for days on end and the schedule is published in advance. Protecting a health programme with static guards converts a public good into a predictable appointment.
+
+Islamabad's account of the campaign locates its command across the border, and the government has said repeatedly that the Afghan authorities shelter the groups that mount these attacks, a charge Kabul rejects. Attribution of individual bombings is slower: a claim of responsibility establishes who wants the credit, while the investigation establishes who built the device. The two have diverged often enough in this province that the gap is now part of how the violence is read.
+
+The month's arithmetic shows something narrower than either account, and it is worth putting in units rather than in blame. Fifteen officers at one post, nine people at another, two at a vaccination point, one constable on a road: the campaign is being fought against the state's visibility rather than its strength, and the force that carries the visibility has neither the mobility to avoid the contact nor the armour to survive it. Whether the province re-equips the constabulary, folds the checkposts into army positions, or accepts the losses as the price of presence is a decision the federal and provincial governments have deferred through three provincial administrations.

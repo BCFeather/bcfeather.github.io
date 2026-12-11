@@ -90,3 +90,19 @@ Preview before pushing: `hugo server --buildFuture` serves the site at
 If you would rather build locally and publish by hand, `scripts/build-and-publish.sh` (bash,
 needs `hugo`, `python3` and `GITHUB_TOKEN`) does the same build, pushes `gh-pages` and
 dispatches the deployment.
+
+## Build performance
+
+The build is bounded by rendering roughly 7,100 pages, about 2 ms each on two cores, and it
+grows linearly with the archive rather than in steps. Two rules keep it from creeping:
+
+* never call `markdownify` inside a loop that runs per page; each call starts a fresh Goldmark
+  renderer. `partials/desc-map.html` renders every description once and callers look the string
+  up by `RelPermalink` through `partialCached "desc-map.html" site "all"`;
+* heavy list work belongs in a `partialCached` keyed on the category or on a constant, as
+  `post-pool.html` and `posts-by-category.html` already do, so 7,000 calls collapse to nine.
+
+`hugo --templateMetrics --templateMetricsHints` reports per-template cost; anything above a few
+seconds of cumulative time with a cache potential in the double digits is a loop that should be
+cached. Running two builds in the same checkout at once doubles the wall clock, since each one
+saturates both cores and writes about 250 MB.

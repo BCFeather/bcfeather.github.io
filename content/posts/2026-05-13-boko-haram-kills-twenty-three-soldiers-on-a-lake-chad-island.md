@@ -1,0 +1,19 @@
+---
+slug: "boko-haram-kills-twenty-three-soldiers-on-a-lake-chad-island"
+title: "Boko Haram kills twenty-three soldiers on a Lake Chad island"
+date: "2026-05-13T17:20:00+08:00"
+categories: [news]
+description: "Fighters from the Boko Haram faction known as JAS overran an army position on Barka Tolorom Island on 4 and 5 May, prompting a state of emergency in Lake Province and air strikes that a UN rights official said killed fishermen in Nigeria."
+---
+
+Standing on Barka Tolorom, one of the low islands where the lake's water and the marsh's channels meet, the position was taken in two days. Fighters of the Boko Haram faction known as Jama'atu Ahlis Sunna Lidda'awati wal-Jihad attacked on 4 and 5 May, killed twenty-three soldiers, and withdrew with weapons and vehicles, which makes the raid the heaviest loss the Chadian army has recorded since October 2024 and a direct answer to its claim that the group no longer holds ground on Chadian territory.
+
+N'Djamena answered within the week with an emergency decree, air strikes and a reconciliation in another province. A twenty-day state of emergency and night curfew were imposed on Lake Province on 7 May, which puts the provincial governor above the ordinary courts for the duration and restricts movement after dark. The air force struck targets in the province on 10 May and, in coordination with Abuja, in north-eastern Nigeria. The president, Mahamat Idriss Déby, used the same week to settle a communal dispute in Wadi Fira, brokering an agreement between Zaghawa and Tama leaders after a quarrel over a well turned into killings around Igot village.
+
+Air strikes across a border raise the question this kind of campaign always raises, which is where the bomb was aimed rather than whom it hit. On 13 May the UN human rights chief, Volker Türk, said he was saddened by reports that dozens of fishermen had been killed in recent Chadian air strikes inside Nigeria, a statement that identifies the cost of hot pursuit without resolving the facts of any single raid. A marsh that straddles four countries offers no clean line for a bomb, and the group's practice of moving between islands and shore villages means that a strike on a position and a strike on a fishing camp can look identical from the air.
+
+The garrison on the island was the weak point in a line the army had described as closed. Positions on the lake are supplied by boat, reinforced by road only in the dry season, and held in company strength, which makes them expensive to keep and cheap to overrun if the attacker accepts casualties. Chadian operations since late 2024 cleared the lake's Chadian shore and pushed the group towards the islands and the Nigerian side, and the effect of that push was to concentrate the fighters in exactly the terrain where a garrison is hardest to support.
+
+Sudan's war adds a second front that the emergency decree does not cover. A drone that crossed from Sudan struck Oundour village near Tine on 7 May and killed three civilians, one of a series of incidents in Wadi Fira since the fighting next door began, and the reconciliation Déby brokered at Igot is fragile precisely because the two communities sit on opposite sides of that war, with Tama youths feeling backed by the government's alignment and Zaghawa leaders, including the president's own family, holding the older claim to power.
+
+Whether the emergency changes the military picture depends on things the decree does not address: the supply line to the islands, the number of troops the army can keep forward through the rainy season, and whether the air campaign can be aimed at targets rather than at terrain. The twenty-three dead are the measure of the gap between the claim that the group has no sanctuary and the fact that it can still take a position in a night.

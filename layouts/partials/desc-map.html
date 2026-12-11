@@ -1,0 +1,21 @@
+{{- /*
+  Rendered description HTML for every page that has one, keyed by RelPermalink.
+
+  markdownify starts a fresh Goldmark renderer on each call, so calling it once
+  per card in a template that runs on thousands of pages costs seconds. This
+  partial runs it once per page instead; callers look the string up in the
+  returned map. Always reach it through partialCached with a global key:
+
+    {{ $dm := partialCached "desc-map.html" site "all" }}
+    {{ with index $dm .RelPermalink }}{{ . | safeHTML }}{{ end }}
+*/ -}}
+{{- $s := newScratch -}}
+{{- range $p := site.RegularPages -}}
+  {{- with $p.Description -}}
+    {{- $h := . | markdownify -}}
+    {{- $h = replaceRE `^<p>` "" $h -}}
+    {{- $h = replaceRE `</p>$` "" $h -}}
+    {{- $s.SetInMap "d" $p.RelPermalink $h -}}
+  {{- end -}}
+{{- end -}}
+{{- return ($s.Get "d") -}}

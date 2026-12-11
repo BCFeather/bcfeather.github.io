@@ -1,0 +1,19 @@
+---
+slug: "tanzanias-high-court-stops-the-registrar-from-suspending-chadema"
+title: "Tanzania's high court stops the registrar from suspending Chadema"
+date: "2026-05-25T18:15:00+08:00"
+categories: [news]
+description: "A temporary injunction barred the registrar of political parties from fining or suspending Chadema over remarks by its officials, four days after the party began nationwide rallies."
+---
+
+Four days after Chadema opened a nationwide campaign for constitutional reform and the release of its imprisoned leader, Tundu Lissu, the high court in Dar es Salaam granted the party a temporary injunction on 25 May that bars the registrar of political parties from fining or suspending it. The registrar had written to the party on 7 May warning that remarks by its officials, including a description of President Samia Suluhu Hassan as an unelected authoritarian, amounted to a violation of the Political Parties Act.
+
+The registrar is the hinge on which party competition in Tanzania turns, and the design is administrative rather than judicial. Registration, the allocation of the subvention from public funds, the vetting of candidate lists and the power to suspend an entire party for a stated period all sit in one office answerable to the president, and the remedies against its decisions run through courts that hear them months after the political season in which they were meant to bite. Chadema's ban on political activity, lifted in April, had been imposed by the same office.
+
+Public funding gives the machinery its bite, since a suspension interrupts the party's share of the subvention as well as its ability to field candidates. The interruption matters more than a fine in a country where campaigns are financed from the candidate's own pocket and the party's organisational costs are met from the state allocation. That is why the party's lawyers asked for an injunction rather than a review. The court's order is also time-limited: it holds the registrar still until the substantive case is heard, and it decides nothing about the merits.
+
+The legal sequence has run alongside a wider one that the same month produced. On 18 May the president appointed a new commission of inquiry into the violence that followed the late-2025 election, with a mandate to assess criminal responsibility; the opposition said it doubted that members of the security forces would be held to account. The European Union said on 7 May that its human rights subcommittee had been refused entry to investigate the same unrest, and the United States sanctioned the police chief, Faustine Jackson Mafwele, on 21 May over the alleged torture of Kenyan and Ugandan activists in 2025.
+
+Pressure on individuals has run alongside the institutional fight, and it is harder to litigate. On 20 May men who identified themselves as police attempted to abduct David Djumbe, Lissu's personal assistant, in Dar es Salaam and beat him before he escaped. The prime minister, Mwigulu Nchemba, said on 23 May that a series of attacks on government critics amounted to a scheme to divide Tanzanians and suggested a foreign hand, which is the first ministerial acknowledgment that the attacks exist.
+
+An injunction of this kind does not settle the question it interrupts. If the registrar proceeds in defiance of the order the case becomes one about the office's obedience; if the office waits, the substantive hearing will decide whether criticizing a president falls inside the Political Parties Act at all, and that ruling will govern every party in the country rather than the one in court. The court has scheduled the hearing for a date after the budget session, which means the campaign will be under way while the question is open.

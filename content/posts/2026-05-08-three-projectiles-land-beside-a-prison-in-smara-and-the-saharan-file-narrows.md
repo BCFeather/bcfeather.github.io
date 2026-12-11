@@ -1,0 +1,19 @@
+---
+slug: "three-projectiles-land-beside-a-prison-in-smara-and-the-saharan-file-narrows"
+title: "Three projectiles land beside a prison in Smara and the Saharan file narrows"
+date: "2026-05-08T07:15:00+08:00"
+categories: [news]
+description: "Rockets fired on 5 May fell near the prison and the cemetery of Smara, wounding one woman, as the Polisario Front claimed a strike on rear bases and MINURSO reported firing into civilian areas."
+---
+
+Late on 5 May three projectiles came down around Smara, the largest town in the Moroccan-controlled part of Western Sahara. None of them hit a military installation. One landed at the entrance to the local prison. A second fell behind the same compound, and a third in the Aguiz area behind the town cemetery. A woman in her forties was wounded in the shoulder and leg by shrapnel. A parked vehicle was damaged, and the local authorities sealed the impact sites while investigators collected fragments.
+
+Responsibility was claimed the same night by the Polisario Front, whose defence ministry described the fire as focused shelling of rear bases on the outskirts of the city and reported heavy losses among Moroccan forces. Local officials and the UN mission in the territory read the pattern differently, noting that the three impacts fell in separate civilian-adjacent locations rather than on a single position, and that no military site was struck.
+
+Verification in a territory with two authorities has limits that the crater makes visible, and they begin with what a monitoring mission can measure. MINURSO, the UN operation for the referendum in Western Sahara, can inspect the impact sites and measure the scatter of a salvo, which it did, and it can state that firing occurred in civilian areas, which it also did. It cannot establish from a crater who gave the order or what the intended target was, so the question of whether the salvo was aimed at the prison, at a position near it, or at the town as a whole remains a matter of inference for everyone outside the two commands.
+
+Diplomatically the response came faster, and in more uniform language, than this file usually produces. The United States mission to the United Nations condemned the attack on 6 May and tied its statement to Resolution 2797, adopted in October 2025, which framed Morocco's autonomy proposal as the basis for a settlement and extended the mission's mandate to October 2026. France followed on 7 May, the European Union's ambassador to Rabat on 8 May, and the Secretary-General's personal envoy, Staffan de Mistura, said through a spokesperson that this was a time for dialogue and negotiation rather than military escalation. Each statement named the same instrument, which is what makes the sequence more than routine condemnation.
+
+Timing explains part of the choice: the salvo fell during African Lion, the annual exercise that US Africa Command runs with Morocco's armed forces, and in the middle of a diplomatic push that has narrowed the negotiation to one proposal. A movement that has lost recognition at successive UN sessions has little to gain from hitting sand, and something to gain from demonstrating that a settlement reached without it would carry a cost inside the territory.
+
+What the episode does not settle is whether the front can translate that demonstration into leverage. MINURSO's mandate expires in October, the Security Council will not reopen the text before then, and the two bills before the US Congress that would designate the front a foreign terrorist organization would, if passed, remove the argument that it is a party to talk to. The count of craters is four in this sector since June 2025; the count that matters to the file is how many of the council's fifteen members still treat the front as a participant.

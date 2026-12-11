@@ -1,0 +1,19 @@
+---
+slug: "federal-troops-and-laftagareens-militia-fight-in-baidoa-after-the-new-parliament-is-sworn-in"
+title: "Federal troops and Laftagareen's militia fight in Baidoa after the new parliament is sworn in"
+date: "2026-05-30T23:05:00+08:00"
+categories: [news]
+description: "Forces loyal to the ousted South West president fought federal troops in Baidoa on 30 May, hours after members elected under a new model were sworn in, with Mogadishu's four-year mandate expiring on 15 May."
+---
+
+Fighting broke out in Baidoa on 30 May between federal troops and militia loyal to Abdiaziz Laftagareen, whom the federal government removed as president of South West state in March, and reports from the city said his fighters briefly held parts of it before the army regained the centre. The clash came as members elected under a new federal model were sworn into the regional parliament, which is the outcome Laftagareen's camp had refused to accept.
+
+The electoral design turned a removal into a battle, because under the model rolled out in South West the district councils and the state parliament were chosen together on 10 May, and the Supreme Court certified the results on 25 May, giving President Hassan Sheikh Mohamud's Justice and Solidarity Party a majority in the chamber. Because the state president is chosen by that chamber, a majority secured at the district level determines who governs the region, and a former incumbent who cannot contest the count has no route back except through the streets.
+
+Mogadishu's own clock made the dispute urgent, since the federal government's original four-year mandate expired on 15 May and talks with the opposition coalition, the Somali Future Council, held in the capital from 13 to 15 May reported some progress without an agreement on how the remaining term would be legitimized. A government whose mandate has run out has a strong interest in demonstrating that it can still install a regional administration, and a federal member state that disputes the count has an equally strong interest in showing that it cannot.
+
+Al-Shabaab has been the third party in the room without ever being invited into it. On 14 May fighters aligned with Laftagareen and insurgents attacked federal forces in the same area, an alignment of convenience that both sides would deny and neither can prevent, since a local quarrel over who controls a road offers the group access it does not otherwise have. South West hosts the largest concentration of displaced people in the country and the roads to Baidoa are the ones the aid convoys use.
+
+The institutional question is older than this month's fighting and will survive it. Somalia's federal settlement leaves the member states to choose their own presidents while the federal government sets the electoral rules. Every state that has changed hands since 2019 has produced the same sequence: a disputed count, a militia, a negotiation brokered from Mogadishu, and an outcome that depends on who is paying the soldiers. What is different now is that the federal government is operating past its mandate, which weakens the broker's authority at the moment it is most needed.
+
+Whether Baidoa settles depends on whether the certified chamber can convene with Laftagareen's constituents inside it. A parliament that seats only the winning side will produce a regional administration that governs half the state; a settlement that brings the losing faction into the chamber would require the federal government to reopen a result it has already had certified. Neither has been offered, and the troops in the city are the interim answer.
