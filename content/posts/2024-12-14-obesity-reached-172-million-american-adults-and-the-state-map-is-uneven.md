@@ -14,7 +14,7 @@ In 2021 an estimated 15.1 million children of 5 to 14, 21.4 million people of 15
 
 Adolescent prevalence ranged widely. Texas had the highest age-standardized prevalence for male adolescents at 52.4 per cent, and Mississippi the highest for female adolescents at 63.0 per cent, which are places with different demographics and the same direction. A 10 point gap between the highest and lowest state for adolescent girls is larger than the gap between many countries.
 
-Among adults the highest prevalence was in North Dakota for men, at 80.6 per cent. A prevalence above 80 per cent means that overweight and obesity are the normal state of the population and that a clinical definition built around a threshold describes almost everyone. An adult prevalence above 80 per cent means that a threshold definition describes almost everyone, and a clinical category that includes four fifths of a population stops discriminating.
+Among adults the highest prevalence was in North Dakota for men, at 80.6 per cent. A prevalence above 80 per cent means that overweight and obesity are the normal state of the population and that a clinical definition built around a threshold describes almost everyone.
 
 Projections to 2050 assume continuity, and continuity is the assumption that policy exists to break. A forecast that is right about the past and wrong about the future is the only kind a health ministry can use, because it identifies where the curve has to bend. The projection assumes the past continues, and a forecast that is right about the past is useful because it shows where an intervention has to break the trend. The model does not attribute the trend to a cause, and the states at the top of the range are not the ones with the least money.
 

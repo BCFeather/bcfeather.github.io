@@ -18,4 +18,4 @@ Size matters for delivery, since a small nucleus loses its volatiles quickly and
 
 The sample remains small, and the classification will be revised as more objects are found. The value of the paper is that it supplies a testable division rather than a descriptive list. A small sample is a real limit, and the paper states it instead of extrapolating from it.
 
-Whether either group can be sampled by a spacecraft is the question a mission designer would ask, and the answer depends on the orbits the division identifies. Standardized astrometry is the resource the field needs, and a survey with consistent reduction is what would enlarge the sample.
+Whether either group can be sampled by a spacecraft is the question a mission designer would ask, and the answer depends on the orbits the division identifies.

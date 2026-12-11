@@ -14,8 +14,8 @@ Incidence is the justification. Breast cancer is the second most common cancer a
 
 Race enters the calculation through mortality rather than incidence. Non-Hispanic White women have the highest incidence, and non-Hispanic Black women have the highest death rate, a gap that reflects access, stage at diagnosis and tumour biology in proportions nobody has fully separated.
 
-Two extensions were left out. For women 75 and older the evidence is insufficient to weigh benefit against harm, and for women with dense breasts the evidence is insufficient for supplemental ultrasound or MRI after a negative mammogram, both graded as I statements. Dense breast notification laws exist in most states, and they push women towards imaging the panel says has not been shown to help.
+Two extensions were left out. For women 75 and older the evidence is insufficient to weigh benefit against harm, and for women with dense breasts the evidence is insufficient for supplemental ultrasound or MRI after a negative mammogram, both graded as I statements.
 
 Those two gaps are where the argument will continue. Dense breast notification laws exist in most American states, and they push women towards supplemental imaging that the panel says has not been shown to help, which leaves clinicians explaining a recommendation that contradicts a legal requirement. Annual screening finds more cancers and produces more false positives, and biennial screening is the compromise judged to have moderate net benefit.
 
-Interval is the other contested number. A woman who wants annual screening can have it, and her insurer may or may not pay.
+Interval is the other contested number, and it is the one that divides the profession most evenly. A woman who wants annual screening can have it, and her insurer may or may not pay. The two settings act on the same policy, and the panel moved one of them, so a woman at average risk who begins at forty and comes every two years will have about eighteen mammograms before she reaches seventy-five.
