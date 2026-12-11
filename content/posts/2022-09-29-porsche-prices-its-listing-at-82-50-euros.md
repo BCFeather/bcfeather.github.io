@@ -1,6 +1,6 @@
 ---
 slug: "porsche-prices-its-listing-at-82-50-euros"
-title: "Porsche prices its listing at 82.50 euros"
+title: "Porsche gains 3 per cent on its first day of trading"
 date: "2022-09-29T09:20:00+08:00"
 categories: [business]
 description: "The sports car maker set the top of its range on 20 September, valuing the company at 75 billion euros."
@@ -14,6 +14,6 @@ Analysts estimated that Porsche earned about half of the group's profit before t
 
 Qatari and Norwegian sovereign funds took large allocations, and several German institutions said they had been given less than they asked for. The order book was covered multiple times on the first day, and the retail tranche was 20 times oversubscribed. The shares started trading on 29 September at 84 euros. Investors had questioned the governance. The family holding controls the company through the ordinary shares, and the free float is small enough to limit liquidity. The company also has a supply agreement with Volkswagen that gives the parent control over some production decisions. The prospectus disclosed the arrangement and the risk. The first day's turnover was 1.8 billion euros, and the stock closed 3 per cent above its issue price.
 
-Two other large flotations in Europe had been postponed in the spring, and the Porsche deal was seen as a signal that the window had reopened. The listing was a test of the market for new issues in a year when volumes had fallen by 80 per cent. The market took two more deals before the end of the year.
+Two other large flotations in Europe had been postponed in the spring, and the Porsche deal was seen as a signal that the window had reopened. The listing was a test of the market for new issues in a year when volumes had fallen by 80 per cent.
 
-Porsche's first results as a public company were published in March and beat the forecast. Its operating margin was 18 per cent, which is the highest in the industry, and it said it would raise prices. The shares rose 30 per cent in the first six months and fell back with the rest of the sector in 2023. The flotation changed the ownership of German industry. The families that had been forced to sell Volkswagen's shares to the public in 2009 bought back a stake in the sports car maker, and the two companies became separate again. Volkswagen's own market value fell below Porsche's within a year.
+Whether the price holds depends on how much of the stock can change hands. The preference shares in public hands are 12.5 per cent of the company, and much of that went to long-term holders who are unlikely to sell, which leaves thin liquidity for anyone building a position. The first quarterly report as a listed company was due before the end of the year, and until then investors had the prospectus and the order book to work from. Volkswagen's own shares had traded at a discount to the sum of their parts for most of the year, and the listing was meant to close that gap. On the first day the gap was still there.
