@@ -1,0 +1,19 @@
+---
+slug: "police-ban-the-marches-as-odingas-protests-begin-in-nairobi"
+title: "Police ban the marches as Odinga's protests begin in Nairobi"
+date: "2023-03-20T20:00:00+08:00"
+categories: [news]
+description: "The inspector general declared the opposition's demonstrations unlawful before they began on 20 March, and the crowds that came out in Nairobi, Kisumu and Mombasa met tear gas and roadblocks rather than a permitted route."
+---
+
+Raila Odinga's coalition called for demonstrations on 20 March against the cost of living and against the outcome of the 2022 election. The inspector general of police declared them unlawful two days earlier, so the crowds in Nairobi, Kisumu and Mombasa met cordons rather than an agreed route. Tear gas was fired in the capital's central business district and outside the offices of the electoral commission, and police arrested organisers along with several members of parliament. Schools in Nairobi closed for the day; shops in the centre shut as the canisters landed.
+
+Economic grievance came before the electoral one, and the numbers behind it are not in dispute. Inflation ran near 9 per cent through the first quarter while food prices rose faster, and the finance act passed in 2022 raised levies on fuel and on mobile money transfers, which are how most households in the informal economy save and pay. Debt service absorbed more than half of revenue in the year, while the programme with the International Monetary Fund commits the government to raising revenue instead of cutting the levies the protests named. A march about the price of maize flour is therefore also a march about a budget that cannot easily be reopened.
+
+Underneath the prices sits a result the opposition never accepted. Odinga lost in August 2022 by about 233,000 votes and rejected the tally, and four of the seven electoral commissioners disowned it in a statement that gave the rejection a procedural hook. The coalition's demand has moved from a rerun to the opening of the servers and to the resignation of the commissioners who oversaw the count; the government answers that the courts, which upheld the result, have settled the matter.
+
+Ruto has treated the demonstrations as a contest of authority rather than a negotiation. He said in public that the constitution protects picketing and does not protect the disruption of other people's business, and his deputy described the coalition as a group seeking through the streets what it could not win at the ballot. The ban rests on a provision of the public order act requiring notification, which the coalition says it gave and the inspector general says was insufficient; litigation has not resolved the difference because each case outlives the demonstration it concerns.
+
+Cost is the part that neither side accounts for, and the business lobby has put a number on it. The Kenya Private Sector Alliance estimated that each protest day cost about 3 billion shillings in lost output, concentrated in Nairobi's transport and retail trades, and its members asked for a negotiated settlement. Matatu operators withdrew from the centre on the protest days; the loss fell on drivers and conductors paid by the trip rather than by the day, which is the constituency the coalition claims to speak for.
+
+Kenya has run this pattern before: the comparison is the 2018 handshake between Kenyatta and Odinga, which ended a similar cycle by creating a position and a share of the executive for the opposition. That arrangement also produced the constitutional amendment the courts struck down in 2021, which is why Ruto has ruled out repeating it. That leaves the streets and the courts as the only channels, and both were occupied in March.

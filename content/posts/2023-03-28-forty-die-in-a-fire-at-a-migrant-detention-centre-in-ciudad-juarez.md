@@ -1,0 +1,19 @@
+---
+slug: "forty-die-in-a-fire-at-a-migrant-detention-centre-in-ciudad-juarez"
+title: "Forty die in a fire at a migrant detention centre in Ciudad Juárez"
+date: "2023-03-28T22:00:00+08:00"
+categories: [news]
+description: "A fire in a migration station on the night of 27 March killed forty men and injured twenty-eight, and the surveillance footage that showed guards walking away while the cell filled with smoke turned a disaster into a criminal case."
+---
+
+Fire broke out in a cell at the provisional migration station in Ciudad Juárez on the night of 27 March and killed forty men, most of them from Guatemala, Honduras, El Salvador and Venezuela, with twenty-eight more taken to hospital. The station held about sixty-eight people, above the capacity it had been built for, and many of the dead were locked inside the dormitory when the fire started. The surveillance recording that the authorities released showed two officials walking away from the door while smoke filled the room, and it turned a disaster into a homicide investigation within a week.
+
+Migrants had been sleeping outside the station for days before the fire, because appointments to enter the United States were available only through an application that required a phone and a stable connection. Numbers at the crossings had risen in anticipation of the end of the public health order that had allowed expulsions since 2020, which was set to expire in May, and Ciudad Juárez held several thousand people waiting for a slot. The station was one of the few buildings in the city where they could be processed, and it was under the federal migration institute rather than under the state government.
+
+The federal government's first account put the fire down to a protest by the detainees, which the president repeated at a morning press conference before the video was released. The recording showed otherwise, and the prosecutor's office for the state of Chihuahua opened a homicide case against the officials on duty and against the private security firm that supplied the guards. Arrest warrants were issued for six people, including a former head of the migration institute in the state, and the federal government suspended the official in charge of the station.
+
+Authority over the station was divided among three bodies, in the way that had produced the conditions. The migration institute answers to the federal interior ministry, the building belongs to the municipality, and the guards were contracted by a company. A report by the national human rights commission published in 2022 had described overcrowding in migration stations in the north and had recommended that the institute publish its capacity figures, which it had not done. The commission's own inspectors had visited the Juárez station the month before the fire and had noted the number held without recording a violation.
+
+Grief and litigation travelled across borders. The foreign ministries of the four countries arranged for the identification of the dead; the bodies were returned over the following month, in several cases after identification through DNA because the documents had burnt. Families in Guatemala and Honduras filed complaints with the Mexican attorney general, and a group of relatives brought a case at the inter-American commission, arguing that the state had failed in its duty to protect people in its custody.
+
+The fire did not change the policy that had produced the queue. The health order expired in May, the asylum restrictions were replaced by a rule that required applications to be made from outside the country, and the numbers waiting in northern Mexican cities rose through the year. The station reopened with a new capacity figure, and the prosecutions moved slowly through state and federal courts, which is the pattern that the human rights commission had documented after earlier fires in migration detention.

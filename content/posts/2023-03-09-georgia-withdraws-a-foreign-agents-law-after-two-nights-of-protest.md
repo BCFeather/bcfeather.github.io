@@ -1,0 +1,19 @@
+---
+slug: "georgia-withdraws-a-foreign-agents-law-after-two-nights-of-protest"
+title: "Georgia withdraws a foreign agents law after two nights of protest in Tbilisi"
+date: "2023-03-09T23:00:00+08:00"
+categories: [news]
+description: "The governing party withdrew a bill requiring organisations funded from abroad to register as agents of foreign influence, two days after police met the crowds outside parliament with tear gas and water cannon."
+---
+
+Georgia's governing party withdrew a bill on 9 March that would have required organisations receiving more than a fifth of their funding from abroad to register as agents of foreign influence, two days after police used tear gas and water cannon against crowds outside the parliament building in Tbilisi. The bill had passed its first reading on 7 March, and the withdrawal came once the interior ministry had reported dozens of arrests and the European Union's delegation had called the text incompatible with the candidacy Georgia was seeking. What the crowd objected to was less the paperwork than the label, which in Georgian politics carries the connotation of an enemy of the state.
+
+The text borrowed the language of the American Foreign Agents Registration Act, which the governing party named as its model, and aimed it at civil society instead of at lobbyists. Organisations on the register would have filed annual disclosures, labelled their publications and submitted to inspections, while the justice ministry would have held the power to enter them without a court order. Polling in 2022 put support for European Union membership above 75 per cent, and the bill was read by the crowds in that light rather than as a statute transplanted from Washington.
+
+Protest built through the week instead of at a single rally, with the second night the larger. Students came out on the evening of 7 March; the crowd on 8 March filled the streets behind the parliament, where the police line held the steps before moving into the crowd. Water cannon were used in freezing weather, and the ombudsman's office recorded injuries among journalists as well as demonstrators. The president, whose role in this area is largely ceremonial, said she would veto the bill, and the speaker announced the withdrawal on the morning of 9 March.
+
+Division inside the governing party is what the episode exposed, since the law pressed an argument its own voters associate with Moscow. Georgia fought a five-day war with Russia in 2008 and lost territory that Russian forces still hold, and the party's founder has spent a year arguing that sanctions on Russia should not be routed through Georgian territory. The bill offered the opposition an issue on which the government's two claims, that it was defending the country from foreign interference and that it was preserving the peace with its neighbour, could not both be made at once.
+
+Withdrawal settled the immediate question and left the machinery that produced the bill in place. A second text on the registration of foreign-funded organisations remained before parliament, and the justice ministry kept the drafting unit that wrote the first. The conditions the European Commission set in June 2022 for candidate status, which include judicial reform and the depoliticisation of the civil service, went unaddressed by either version of the bill.
+
+Attention now moves to the courts that would have enforced the register, and to the judges who staff them. Georgia's judiciary has drawn criticism from the European Commission and the Venice Commission for the concentration of appointments in a small group of judges, and the register would have given the executive a second route into the organisations that monitor those appointments. The protests did not settle that question; the organisations that would have been registered said they would keep publishing the disclosures they already file voluntarily.

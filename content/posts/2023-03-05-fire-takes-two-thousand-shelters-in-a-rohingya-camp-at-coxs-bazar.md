@@ -1,0 +1,19 @@
+---
+slug: "fire-takes-two-thousand-shelters-in-a-rohingya-camp-at-coxs-bazar"
+title: "Fire takes two thousand shelters in a Rohingya camp at Cox's Bazar"
+date: "2023-03-05T21:00:00+08:00"
+categories: [news]
+description: "A fire that began in the afternoon of 5 March in Camp 11 at Kutupalong-Balukhali destroyed about 2,000 shelters and left around 12,000 people without a place to sleep."
+---
+
+Fire moved through Camp 11 at Kutupalong-Balukhali on the afternoon of 5 March and burnt about 2,000 shelters before it was brought under control, leaving roughly 12,000 people without a place to sleep. No deaths were reported and about a dozen people were injured, most of them while carrying belongings out of the path of the flames. The complex is the largest settlement of Rohingya refugees anywhere, a sprawl of bamboo and tarpaulin on hillsides above Cox's Bazar that houses close to a million people inside about thirteen square kilometres.
+
+Shelters there are built of bamboo frames, plastic sheeting and dried matting, with cooking fires and fuel stored indoors and lanes between the blocks too narrow for a vehicle to enter. A fire in March 2021 killed fifteen people and destroyed about 10,000 shelters in the same complex, and the standards written afterwards, for fire breaks, water points and the spacing of blocks, were applied unevenly as new arrivals were accommodated. Wind on the ridges carries embers from one block to the next, which is why these fires arrive in waves instead of as a single front.
+
+Relief ran through the refugee programme rather than through the district administration. The Office of the United Nations High Commissioner for Refugees and the International Organization for Migration moved families into transit sites and community facilities, while the World Food Programme distributed hot meals for the first days. Family tracing took the first week, since a shelter holds an extended household and the fire separated children from relatives in the confusion. Bangladesh's disaster management ministry sent assessment teams, and the army's engineering corps cleared lanes so that water tankers could reach the burnt blocks.
+
+Rebuilding is shaped by the camp's legal status, which Bangladesh has kept temporary since 2017, when about 740,000 people crossed from Rakhine State after a military campaign that the United Nations described as ethnic cleansing. Bamboo is permitted where concrete is not, and the fire breaks that would slow a blaze need land the settlement does not have. Attempts at repatriation in 2018 and 2019 produced no volunteers, and the camps have grown denser with each new arrival placed inside the existing perimeter.
+
+March is also the month before the monsoon, when slopes of unconsolidated earth begin to move and the cyclone season that follows brings wind that no tarpaulin roof survives. Agencies had planned to replace the shelters in the highest-risk blocks before June, and the fire has consumed part of that stock along with the household goods that families had accumulated over five years. The loss is heaviest for households without a male member registered as a refugee, who cannot earn the bamboo and sheeting that the camp's labour schemes pay for.
+
+Funding decides how quickly the burnt blocks are rebuilt. The joint response plan for 2023 asked for about 876 million dollars for the refugees and the host community, and it was less than half funded when the fire began. A shelter can be replaced within a week where bamboo and sheeting sit in the warehouse, and the agencies said the stock on hand covered the first thousand families only.

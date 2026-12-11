@@ -1,0 +1,19 @@
+---
+slug: "a-court-convicts-rahul-gandhi-and-parliament-expels-him-the-next-day"
+title: "A court convicts Rahul Gandhi and parliament expels him the next day"
+date: "2023-03-24T22:00:00+08:00"
+categories: [news]
+description: "A magistrate in Surat sentenced the Congress leader to two years for a remark about the prime minister's surname, and the disqualification that followed removed him from the Lok Sabha and put his seat in Kerala to a by-election."
+---
+
+A chief judicial magistrate in Surat convicted Rahul Gandhi of criminal defamation on 23 March over a remark he made in 2019 that asked why every thief in the country seemed to carry the surname Modi, and sentenced him to two years in prison. Parliament's secretariat notified his disqualification the next day, because the representation of the people act removes a legislator sentenced to two years or more, and the notification declared his seat in Wayanad in Kerala vacant. He was granted bail the same afternoon and the sentence was suspended on appeal in April, which did not restore the seat.
+
+The case was brought by a minister in the Gujarat government, a member of the Bharatiya Janata Party whose surname is also Modi, and it turned on whether a remark about a category of people could be read as defaming an individual. The magistrate held that it could, and held that the sentence of two years was warranted because the accused was a public figure whose words carried weight. Criminal defamation in India carries up to two years, so the sentence sat at the top of the range, which is what made the disqualification automatic rather than discretionary.
+
+Opposition leaders fastened on the arithmetic of the disqualification: Gandhi was the leading figure of the Congress campaign for the 2024 election, and the loss of the seat removed his immunity from prosecution in the other cases pending against him, several of which concern remarks made in speeches. The Congress and twelve other parties wrote to the election commission alleging that the government was using the courts and the investigating agencies against its opponents, and the commission did not act on the complaint before the state elections later in the year.
+
+Members of parliament from the opposition disrupted the budget session over the disqualification and demanded a joint parliamentary committee inquiry into the Adani group, which had been the subject of a short seller's report in January. The two issues ran together because the opposition's argument was procedural rather than personal: a legislator removed by a magistrate's order, in a case that the appellate court had not heard, had lost his seat before any review of the conviction.
+
+Only a narrow legal route back was open, which is why the case mattered beyond the individual. A conviction can be stayed by a higher court, and the Supreme Court stayed this one on 4 August 2023, holding that the magistrate had not given reasons for the maximum sentence and that the disqualification would otherwise deprive the constituency of representation for the life of the parliament. The stay allowed Gandhi to return to the house in August, five months after he had been removed, and it left the conviction in place for the appeal that followed.
+
+The effect on the campaign was the opposite of what the government might have wanted. Gandhi's speeches after the disqualification drew larger crowds, and the Congress's alliance with regional parties, which had stalled for a year, was concluded in the months that followed. Whether a defamation case decided by a magistrate in Gujarat changed the result of a national election is not something the results can show, and the party's own analysis attributed its recovery to the alliance and to welfare transfers rather than to the case.
