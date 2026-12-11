@@ -6,7 +6,7 @@ categories: [economy]
 description: "The bank kept the deposit rate at 4 per cent for a second meeting, lowered the projections for the prices and the growth, and said the cuts had not been discussed."
 ---
 
-Deposit rate stayed at 4 per cent after the European Central Bank meeting on 14 December, the second consecutive hold, and the staff cut its forecast for inflation next year to 2.7 per cent from 3.2. The decision was unanimous, and the statement repeated that the rates would stay at the restrictive levels for as long as necessary. The decision was unanimous, and the statement repeated that the rates would stay at the restrictive levels for as long as it takes.
+Deposit rate stayed at 4 per cent after the European Central Bank meeting on 14 December, the second consecutive hold, and the staff cut its forecast for inflation next year to 2.7 per cent from 3.2. The decision was unanimous, and the statement repeated that the rates would stay at the restrictive levels for as long as it takes.
 
 Its forecast carries the signal. The bank now expects the inflation to be near the target in 2025, and the revision is the largest it has made in a year. A forecast that falls is a cut that moves closer. The projection for the inflation of this year was cut to 5.4 per cent, and the one for 2025 was left at about 2.1. The projection is the one the staff prepares for the meeting, and it has been wrong in both directions over the last two years.
 

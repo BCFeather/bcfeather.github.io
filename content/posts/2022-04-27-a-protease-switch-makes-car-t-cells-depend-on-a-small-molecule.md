@@ -14,9 +14,8 @@ In the first version, the leak came from the protease cutting the site without t
 
 In a mouse model of leukaemia, the efficacy is preserved. In a mouse model of leukaemia, the switched-on cells cleared the tumour as well as a conventional CAR, and the switched-off cells did not. The authors also show that a dose of the drug can be withdrawn and the cells turn off within hours, which is the timing that a toxicity would require.
 
-The safety test is the one that a regulator would ask for. The authors show that the cells can be turned off after they have caused a cytokine response, and that the response resolves. A switch that only works before the cells are engaged is not a safety device, and the paper demonstrates the harder case. A switch that only works before the cells engage is not a safety device, and the paper demonstrates the harder case.
+The safety test is the one that a regulator would ask for. The authors show that the cells can be turned off after they have caused a cytokine response, and that the response resolves. A switch that only works before the cells are engaged is not a safety device, and the paper demonstrates the harder case.
 
 For a clinical team, an approved molecule has a known pharmacokinetics, the choice of drug is a practical advantage. An approved molecule has a known pharmacokinetics and a known safety profile, and a switch that depends on it does not require a new drug to be developed alongside the cell therapy. The authors note that the drug has other effects, and that the dose required for switching is lower than the dose used for its original indication.
 
 The remaining problem is immunogenicity of the switch itself. The protease and the holding domains are foreign proteins, and a patient who receives the cells may raise antibodies against them, which would disable the switch. The authors report that the domains they chose are low in immunogenicity, and they have not tested the question in patients. An immune response against the switch would disable it, and the domains were chosen with that risk in mind.
-

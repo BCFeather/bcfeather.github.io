@@ -14,6 +14,6 @@ Heat does not break at night in July. A night that falls below 26 degrees allows
 
 The season's structure is visible in the calendar. July is the month of the monsoon and the peak load, August is the month of the typhoons and the school holidays, and September is the month when the heat begins to lose. A person who has lived through a summer in the Yangtze delta can tell the three apart by the smell of the air. Air conditioners run until the small hours, and the sound of them is the sound of the season.
 
-Insects are the soundtrack. Cicadas in the day, crickets at night, and the mosquitoes that arrive at dusk with a persistence that no repellent defeats. A window left open for the air is a window that lets in the noise, and the choice between the two is the choice that everyone makes. A window left open for the air is a window that lets in the noise, and the choice is the one everyone makes.
+Insects are the soundtrack. Cicadas in the day, crickets at night, and the mosquitoes that arrive at dusk with a persistence that no repellent defeats. A window left open for the air is a window that lets in the noise, and the choice between the two is the choice that everyone makes.
 
 What the first night of August does is mark a boundary that nobody has drawn. The month begins with the same heat that ended July, and the change is only in the name. A season is a way of dividing a continuous thing into parts that can be discussed, and the discussion begins again at midnight. A month is a convention, and the heat does not read calendars.

@@ -12,7 +12,7 @@ Costs rose. It said it had hired 2,000 staff, and that the research spending had
 
 Shares fell 70 per cent in 2022 as demand for vaccines fell. It said the revenue would fall to 18 billion dollars in 2023, and that it had written off 1 billion dollars of doses. Its chief executive said the company would focus on other vaccines. Two thousand staff were hired, and research spending rose 40 per cent. A plant in Kenya was bought, and one in Britain was planned. The company said it had 5 billion dollars of cash, and that it would buy back stock.
 
-An RSV vaccine was ready for approval in 2022. It said the vaccine had cut the disease by 84 per cent in older people. The company said the market was worth 10 billion dollars. Revenue was guided to 18 billion dollars for 2023, and 1 billion of doses were written off. The company said it would focus on other vaccines. The company said the market for RSV was worth 10 billion dollars.
+An RSV vaccine was ready for approval in 2022. It said the vaccine had cut the disease by 84 per cent in older people. Revenue was guided to 18 billion dollars for 2023, and 1 billion of doses were written off. The company said it would focus on other vaccines. The company said the market for RSV was worth 10 billion dollars.
 
 Revenue fell 30 per cent in 2023, and profit 60. It said the vaccine sales had fallen to 6 billion dollars, and that it had cut 500 jobs. Its shares fell 20 per cent in the year. The RSV vaccine cut disease by 84 per cent in older people, in a market worth 10 billion dollars. Shares fell 20 per cent in 2023 as vaccine sales fell.
 

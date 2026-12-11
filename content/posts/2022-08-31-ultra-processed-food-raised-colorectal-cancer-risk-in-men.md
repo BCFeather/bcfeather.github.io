@@ -6,7 +6,7 @@ categories: [science]
 description: "Across three US cohorts with 3,216 colorectal cancers over up to 28 years, men in the highest fifth of ultra-processed food intake had a 29 per cent higher risk, concentrated in distal colon cancer at 72 per cent, and no overall association appeared in women."
 ---
 
-A dietary category that a food industry invented for convenience has become an exposure that epidemiology treats as a risk factor, and the definition of the category is the weakest part of the argument. A pooled analysis of three cohorts is the best test that the definition has had. A category that a food industry invented has become an exposure that epidemiology treats as a risk factor, and the definition of the category is the weakest part of the argument.
+A dietary category that a food industry invented for convenience has become an exposure that epidemiology treats as a risk factor, and the definition of the category is the weakest part of the argument. A pooled analysis of three cohorts is the best test that the definition has had.
 
 The study followed 46,341 men in the Health Professionals Follow-up Study and 159,907 women in the Nurses' Health Study and the Nurses' Health Study II, with dietary intake measured repeatedly and colorectal cancer as the outcome. The paper appeared in *The BMJ*, 31 August 2022. A dietary measurement repeated over decades is what distinguishes a cohort from a snapshot, and the repetition is the strength of the design.
 

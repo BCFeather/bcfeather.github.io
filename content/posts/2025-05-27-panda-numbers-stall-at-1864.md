@@ -8,7 +8,7 @@ description: "The fourth national survey found 1,864 wild giant pandas, a number
 
 The most recent national survey of giant pandas, published in 2015, counted 1,864 animals in the wild, up from 1,596 in the survey before it. The figure is old enough that a new count is overdue, and the delay is itself a fact about how the animal is monitored: a national survey takes years, costs a great deal, and involves walking transects through forests that few people visit. The figure is old enough that a new count is overdue, and the delay is itself a fact about how the animal is monitored.
 
-Growth is real but slow. A population that grows at a few per cent a year doubles in a generation, and the pandas have not done that, because the habitat they live in has not grown with them. Protection has stopped the decline; it has not reversed the geography. Protection has stopped the decline without reversing the geography.
+Growth is real but slow. A population that grows at a few per cent a year doubles in a generation, and the pandas have not done that, because the habitat they live in has not grown with them. Protection has stopped the decline; it has not reversed the geography.
 
 Habitat is fragmented. A panda needs bamboo, and bamboo needs a forest at the right altitude with the right rainfall, and the forests of the Qinling and Minshan mountains are cut by roads, by villages and by the valleys that farming occupies. Each of those cuts is small; together they divide a mountain range into islands. A panda needs bamboo, and bamboo needs a forest at the right altitude with the right rainfall.
 

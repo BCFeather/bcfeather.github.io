@@ -12,7 +12,7 @@ School began again on the first day of February, which meant that January had be
 
 On the first morning the classroom was colder than it had been in December, because the heating had been off for a month and the building had taken the cold into its walls. We sat in the coats we had worn in the examinations and waited for the radiator to do its work, and the teacher came in with a stack of papers and a sentence about the term.
 
-Every term in the last year begins with a sentence about June, and the sentence gets shorter as the year goes on. Every term in the last year begins with a sentence about June, and the sentence gets shorter as the year goes on. In January it was a paragraph with dates in it; by the spring it would be a number written on the corner of the board.
+Every term in the last year begins with a sentence about June, and the sentence gets shorter as the year goes on. In January it was a paragraph with dates in it; by the spring it would be a number written on the corner of the board.
 
 I had put the new books in the desk and arranged the pens in the order I liked, which is a ritual that has no function and which I performed every term. The desk itself had a mark on the surface that I had made in the first year, and the mark was still there, and the fact that it was still there was the closest thing the room had to a record. The pens were in a row and the books were stacked in the order of the timetable, and the order lasted until the first break.
 

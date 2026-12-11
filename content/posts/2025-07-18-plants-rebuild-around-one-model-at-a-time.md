@@ -12,7 +12,7 @@ The conversion is happening across the Chinese industry, because the market has 
 
 Physical work is modest. Conveyors, robots and paint shops are already flexible enough for a single model, and the change is in the tooling and the fixtures, which are specific to a body shell. A line that runs one model can invest in fixtures that are heavier and more precise, because they will not be swapped next month.
 
-The organizational work is larger. A dedicated line needs fewer engineers and more planners, because the problem shifts from coordinating a mix to predicting demand. A plant that builds one car has to forecast that car's sales a year ahead, and a forecast that is wrong by 30 per cent produces either idle capacity or a queue. A plant that builds one car has to forecast that car's sales a year ahead, and a forecast wrong by 30 per cent produces idle capacity. A worker who fits the same part eight hundred times a shift learns where the tolerance is.
+The organizational work is larger. A dedicated line needs fewer engineers and more planners, because the problem shifts from coordinating a mix to predicting demand. A plant that builds one car has to forecast that car's sales a year ahead, and a forecast that is wrong by 30 per cent produces either idle capacity or a queue. A worker who fits the same part eight hundred times a shift learns where the tolerance is.
 
 Workers prefer the single model. A line that runs one car is repetitive and predictable, and the pay is tied to output rather than to changeovers. The engineers prefer the mixed line, because the problems are more interesting, and the two preferences are a real constraint on how fast a plant can be converted.
 

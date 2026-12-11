@@ -6,9 +6,9 @@ categories: [economy]
 description: "The bank lowered the five-year rate on 22 August by 15 basis points to support the property market."
 ---
 
-A cut of 15 basis points on 22 August took the five-year loan prime rate to 4.3 per cent from 4.45. The one-year rate was cut to 3.65 from 3.7, and the cut was 5 points. It was the second cut of the five-year rate in the year, and the first cut of the one-year rate since January. The one-year rate was cut to 3.65 from 3.7, and the cut was 5 points.
+A cut of 15 basis points on 22 August took the five-year loan prime rate to 4.3 per cent from 4.45. The one-year rate was cut to 3.65 from 3.7, and the cut was 5 points. It was the second cut of the five-year rate in the year, and the first cut of the one-year rate since January.
 
-Mortgage costs follow the five-year rate, and a household with a 1 million yuan loan would save 1,000 yuan a year. The rate had been cut in May by 15 points, and the banks had cut their own rates in August. The average mortgage rate was 4.4 per cent, and it had been 5.5 in 2021. The rate had been cut in May by 15 points, and banks had cut their own rates in August.
+Mortgage costs follow the five-year rate, and a household with a 1 million yuan loan would save 1,000 yuan a year. The rate had been cut in May by 15 points, and the banks had cut their own rates in August. The average mortgage rate was 4.4 per cent, and it had been 5.5 in 2021.
 
 Sales of floor space fell 27 per cent in the first seven months, and investment fell 6.4. The property market was in crisis. Thirty developers had defaulted, and the buyers had stopped paying for homes that were not finished. The government had promised to finish the projects, and it had set up a fund of 200 billion yuan. Thirty developers had defaulted, and buyers had stopped paying for unfinished homes.
 

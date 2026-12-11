@@ -6,7 +6,7 @@ categories: [economy]
 description: "The figures on 4 April showed prices rising as the lira fell."
 ---
 
-Food and transport carried the rise. The office said the bread had risen 80 per cent, and that the eggs had risen 60. It said the petrol had risen 90 per cent, and that the fares had risen 70. The office said the furniture had risen 80 per cent, and that the rents had risen 60. Prices were the highest since 2002, after 54.4 per cent in February. The monthly gain was 5.5 per cent, and producer prices rose 115 per cent. Transport rose 99 per cent, and food 70.
+Food and transport carried the rise. The office said the bread had risen 80 per cent, and that the eggs had risen 60. It said the petrol had risen 90 per cent, and that the fares had risen 70. Prices were the highest since 2002, after 54.4 per cent in February. The monthly gain was 5.5 per cent, and producer prices rose 115 per cent. Transport rose 99 per cent, and food 70.
 
 It said the central bank had cut rates to 14 per cent in December, and that it had kept them there. The lira had fallen. The office said the currency had lost 40 per cent in the year, and that the imports had become dearer. The bank said the inflation would fall to 20 per cent in the year, and that the market did not believe it. Bread rose 80 per cent, eggs 60, petrol 90 and fares 70. Furniture rose 80 per cent, and rents 60. The office said the prices had risen fastest in the cities.
 

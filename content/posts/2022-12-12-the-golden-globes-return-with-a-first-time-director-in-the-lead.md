@@ -6,7 +6,7 @@ categories: [culture]
 description: "Nominations announced on 12 December put a debut film in the most categories, and the ceremony was sold to a new broadcaster."
 ---
 
-Announcing the nominations on 12 December, the Hollywood Foreign Press Association gave the most to a film directed by a first-time film maker. It received eight nominations, including best drama, best director and best actress. The association had 105 members, and it had been criticized for the lack of diversity among them. The association had 105 members, and it had been criticized for the lack of diversity among them.
+Announcing the nominations on 12 December, the Hollywood Foreign Press Association gave the most to a film directed by a first-time film maker. It received eight nominations, including best drama, best director and best actress. The association had 105 members, and it had been criticized for the lack of diversity among them.
 
 Scheduled for 10 January, the ceremony was the first since the association was bought by a private investor. The broadcast had been dropped by NBC after a report in 2021 about the association's practices, and it was picked up by a rival network for one year. The association said it had reformed its membership and had added 100 voters. The broadcaster had dropped the show in 2022 after a report about the association's practices.
 

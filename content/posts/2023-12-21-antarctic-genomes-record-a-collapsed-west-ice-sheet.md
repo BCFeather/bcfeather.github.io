@@ -6,7 +6,7 @@ categories: [science]
 description: "Sedimentary DNA from the Antarctic seafloor shows that the West Antarctic Ice Sheet retreated during the Last Interglacial, a collapse that current models place near the upper end of their projections."
 ---
 
-Ice in West Antarctica rests on bedrock below sea level, and its marine margins are exposed to warm water. The configuration makes it vulnerable, and the question is how much of it disappeared the last time the planet was as warm as it is now. Ice in West Antarctica rests on bedrock below sea level, and its marine margins are exposed to warm water. The question is whether the sheet lost mass at a rate that kept pace with the warming of the ocean around it.
+Ice in West Antarctica rests on bedrock below sea level, and its marine margins are exposed to warm water. The configuration makes it vulnerable, and the question is how much of it disappeared the last time the planet was as warm as it is now. The question is whether the sheet lost mass at a rate that kept pace with the warming of the ocean around it.
 
 Direct evidence is scarce. Ice cores record the interior, and the marine record is compressed by the ice that has overridden it, so the retreat has been reconstructed from sea-level budgets and from geological proxies that are indirect. Sea-level reconstructions allow a collapse and they do not localize it, so the evidence has to come from the continent. Marine sediment beneath the ice is sampled through a drill hole, and the record is short.
 
