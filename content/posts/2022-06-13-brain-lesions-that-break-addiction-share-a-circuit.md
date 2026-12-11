@@ -14,7 +14,7 @@ Lesions that disrupted smoking addiction occurred in many different places, but 
 
 An independent cohort of 186 patients with focal damage and alcohol addiction risk scores confirmed the generalizability, and a comparison against 37 other neuropsychological variables showed that the pattern was specific to addiction. A comparison against 37 other neuropsychological variables is the test of specificity, and a pattern that predicts addiction but not depression or memory is a pattern that has a target.
 
-The hubs that best matched the profile were the paracingulate gyrus, the left frontal operculum and the medial fronto-polar cortex. A hub is a node whose removal disrupts many paths, which is why a lesion in an unrelated location can produce the effect through the network it belongs to. A hub is a node whose removal disrupts many paths, which is why a lesion in an unrelated location can produce the effect through the network it belongs to.
+The hubs that best matched the profile were the paracingulate gyrus, the left frontal operculum and the medial fronto-polar cortex. A hub is a node whose removal disrupts many paths, which is why a lesion in an unrelated location can produce the effect through the network it belongs to.
 
 Network mapping is a method with assumptions, and the connectome average is not the connectome of any individual patient. The replication across cohorts is the evidence that the average is informative for this question. The connectome average is not the connectome of any individual patient, and the replication across cohorts is the evidence that the average is informative for this question.
 

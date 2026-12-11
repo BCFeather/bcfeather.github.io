@@ -6,7 +6,7 @@ categories: [culture]
 description: "Loans between museums are routine, and a loan to a county institution is the part of the system that decides whether a national collection is a national one."
 ---
 
-A loan between museums is a contract: the lender specifies the climate, the lighting, the security and the insurance, and the borrower agrees to them or does not get the objects. The contract is the reason that a county museum with a new building and an old collection can borrow from a provincial one, and it is the reason many cannot. The contract is the reason that a county museum with a new building can borrow from a provincial one, and it is the reason many cannot. The county museum has two rooms, a photocopier and a curator who is also the ticket seller.
+A loan between museums is a contract: the lender specifies the climate, the lighting, the security and the insurance, and the borrower agrees to them or does not get the objects. The contract is the reason that a county museum with a new building and an old collection can borrow from a provincial one, and it is the reason many cannot. The county museum has two rooms, a photocopier and a curator who is also the ticket seller.
 
 The county museums have been building. A county with a population of a few hundred thousand has acquired a building with a display hall and a storage room, and the building is usually better than the collection inside it. The objects are local: pottery from a nearby kiln site, documents from a lineage hall, photographs from the 1950s. A county with a population of a few hundred thousand has acquired a building with a display hall and a storage room. A provincial museum sent forty objects, a conservator and a condition report.
 

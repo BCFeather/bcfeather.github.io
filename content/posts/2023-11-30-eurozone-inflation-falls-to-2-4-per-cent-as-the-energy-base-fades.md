@@ -6,7 +6,7 @@ categories: [economy]
 description: "The November flash estimate was the lowest in two years, and the core measure fell to 3.6 per cent."
 ---
 
-Eurozone consumer prices rose 2.4 per cent in the year to November, the flash estimate said on 30 November, down from 2.9 per cent in October and below the forecast of 2.7. The figure was the lowest since the summer of 2021, and the measure has fallen in seven of the last nine months. The figure was the lowest since the summer of 2021, and the measure has fallen in six of the last eight months.
+Eurozone consumer prices rose 2.4 per cent in the year to November, the flash estimate said on 30 November, down from 2.9 per cent in October and below the forecast of 2.7. The figure was the lowest since the summer of 2021, and the measure has fallen in seven of the last nine months.
 
 An energy base effect did most of it. The prices fell by about 12 per cent over the year, and the comparison is with the month when the gas contracts for the winter were signed. A base that passes is a headline that drops. The electricity prices are about 20 per cent below the level of last year, and the gas is about 35 below. The energy prices are now about a third below the peak of the autumn of last year, and the effect will fade out of the index by the spring.
 

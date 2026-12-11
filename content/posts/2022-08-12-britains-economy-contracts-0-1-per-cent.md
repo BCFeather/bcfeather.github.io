@@ -6,7 +6,7 @@ categories: [economy]
 description: "The figures published on 12 August showed a second quarter fall as household spending dropped."
 ---
 
-Output fell 0.1 per cent in the second quarter, the statistics office reported on 12 August. The forecast had been a fall of 0.2, and the first quarter was revised to a rise of 0.8. The annual rate was 1.9 per cent, and the country was the weakest of the large economies. The forecast had been a fall of 0.2 per cent, and the first quarter was revised to a rise of 0.8.
+Output fell 0.1 per cent in the second quarter, the statistics office reported on 12 August. The annual rate was 1.9 per cent, and the country was the weakest of the large economies. The forecast had been a fall of 0.2 per cent, and the first quarter was revised to a rise of 0.8.
 
 Household spending fell 0.2 per cent, and it was the first fall since 2021. Real incomes had fallen 3 per cent, and the price of gas had risen 10 times. The office said the cost of living had cut the demand for goods, and that the services had held up. Real incomes fell 3 per cent, and household spending fell for the first time since 2021.
 

@@ -6,7 +6,7 @@ categories: [sport]
 description: "The French Open final lasted five sets and more than five hours, and the man who saved three match points ended up holding the trophy."
 ---
 
-Carlos Alcaraz won the French Open on 8 June, beating Jannik Sinner in five sets after losing the first two and saving three match points in the fourth. The match lasted more than five hours, which makes it one of the longest finals at Roland Garros in the open era. Carlos Alcaraz won the French Open on 8 June, beating Jannik Sinner after losing the first two sets and saving three match points in the fourth. Two sets down and three match points against him, he won the fourth set on a tie-break and the fifth by a single break.
+Carlos Alcaraz won the French Open on 8 June, beating Jannik Sinner in five sets after losing the first two and saving three match points in the fourth. The match lasted more than five hours, which makes it one of the longest finals at Roland Garros in the open era. Two sets down and three match points against him, he won the fourth set on a tie-break and the fifth by a single break.
 
 The tennis was unusual for a clay-court final. Both players served at a level that clay usually discourages, and the rallies were shorter than the surface would predict, because both men were willing to come forward. The fifth set was decided by a single break, and by Alcaraz's drop shot, which he used more often as the match went on. Both men served at a level that clay usually discourages, and both were willing to come forward on the big points. The drop shot he used in the fifth set was a shot he had barely played in the first two.
 

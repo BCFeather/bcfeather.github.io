@@ -6,9 +6,9 @@ categories: [sport]
 description: "The Spaniard won 7-6, 6-1 in an hour and eleven minutes and became the first player to keep the title here since 2016."
 ---
 
-Carlos Alcaraz beat Daniil Medvedev 7-6, 6-1 on 17 March to win the tournament at Indian Wells for the second year in a row. The match lasted an hour and eleven minutes, and he did not drop a set in the event. The event is the largest outside the four majors, and the winner took about 1.1 million dollars in prize money. The event is the largest outside the four majors, and the winner took about 1.1 million dollars in prize money.
+Carlos Alcaraz beat Daniil Medvedev 7-6, 6-1 on 17 March to win the tournament at Indian Wells for the second year in a row. The match lasted an hour and eleven minutes, and he did not drop a set in the event. The event is the largest outside the four majors, and the winner took about 1.1 million dollars in prize money.
 
-First set was the contest. The tie-break went to the Spaniard after he saved two set points, and the second set was over in half an hour as the opponent's serve broke down. A set that is decided by a tie-break is a match that turns on a handful of points. The tie-break lasted twelve points, and the winner won four of the last five, which the commentators described as the turning point. The tie-break lasted twelve points, and the winner took four of the last five, which the commentators called the turning point.
+First set was the contest. The tie-break went to the Spaniard after he saved two set points, and the second set was over in half an hour as the opponent's serve broke down. A set that is decided by a tie-break is a match that turns on a handful of points. The tie-break lasted twelve points, and the winner won four of the last five, which the commentators described as the turning point.
 
 Surface suits him. The court in the desert is slower than the grass and faster than the clay, and the ball bounces high, which gives him the time to run around the backhand. A surface that rewards the movement is a surface that the fittest players own. The court was resurfaced last year, and the players have said it plays faster than it did before, which helps the servers. The altitude in the desert makes the ball travel faster, and the players who train at height have an advantage in the first week.
 

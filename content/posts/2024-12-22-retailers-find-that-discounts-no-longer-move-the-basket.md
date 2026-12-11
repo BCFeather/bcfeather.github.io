@@ -6,7 +6,7 @@ categories: [business]
 description: "Stores entered the holiday season with promotions already running and discovered that the customer who waited for a sale was waiting for a bigger one."
 ---
 
-Retailers entered December with discounts that had started in October, and the season's results show a customer who has learned to wait. A promotion that runs for six weeks is a promotion that trains a shopper to expect the price to fall again, and the shopper who waits is a shopper who buys less at full price. A season that starts in October is a season that has no opening day. A season that begins in October is a season with no opening day.
+Retailers entered December with discounts that had started in October, and the season's results show a customer who has learned to wait. A promotion that runs for six weeks is a promotion that trains a shopper to expect the price to fall again, and the shopper who waits is a shopper who buys less at full price. A season that starts in October is a season that has no opening day.
 
 Inventory is the reason the discounts began early. A supply chain that normalized after several disrupted years left stores with stock they had ordered when they expected shortages, and a store with excess stock cuts the price before the season rather than after it. A discount in October is a discount that protects a margin in December. A store that ordered for a shortage is a store that owns the mistake.
 

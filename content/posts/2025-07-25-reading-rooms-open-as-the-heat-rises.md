@@ -6,9 +6,9 @@ categories: [society]
 description: "Public cooling centres are a small part of a heat plan, and the ones that work are the ones that offer something to do as well as somewhere to sit."
 ---
 
-A cooling centre is a room with air conditioning that is open to anyone during a heat warning. The ones that work are not the ones with the best air conditioning; they are the ones where people have a reason to stay for hours, and a library has that reason. The ones that work are not the ones with the best air conditioning; they are the ones where people have a reason to stay for hours.
+A cooling centre is a room with air conditioning that is open to anyone during a heat warning. The ones that work are not the ones with the best air conditioning; they are the ones where people have a reason to stay for hours, and a library has that reason.
 
-The district library in a southern city opened its reading room as a cooling centre in July, with extended hours, free water and a nurse on call during the afternoon. The room holds about eighty people, and most of them are elderly residents who live alone in apartments without air conditioning. The room holds about eighty people, and most of them are elderly residents who live alone without air conditioning. The district library opened its reading room as a cooling centre in July, with extended hours, free water and a nurse on call.
+The district library in a southern city opened its reading room as a cooling centre in July, with extended hours, free water and a nurse on call during the afternoon. The room holds about eighty people, and most of them are elderly residents who live alone in apartments without air conditioning.
 
 Design matters. A gymnasium or a community hall can be opened as a centre, and people come, sit for twenty minutes and leave, because there is nothing to do. A library offers newspapers, a table, a power socket and the quiet that makes it acceptable to stay, and the staying is what protects against heat. A library offers newspapers, a table, a power socket and the quiet that makes it acceptable to stay.
 

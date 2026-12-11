@@ -16,4 +16,4 @@ Claims stayed below 200,000 until June, and then they rose to 260,000 in July. T
 
 Claims rose to 300,000 in June 2023, and to 220,000 in December 2023. The report said the layoffs had risen in the tech and the finance, and that the hiring had slowed. Tech firms cut 20,000 jobs, and housing 30,000, by July. Claims reached 240,000 in December, still low by historical standards.
 
-Claims of 210,000 in December 2024, and the report said the market had cooled. The claims rose to 250,000 in 2025 as the federal cuts began. The report said the continuing claims had risen to 1.9 million in 2024, and that the unemployed had taken longer to find work. Layoffs rose in tech and finance, and hiring slowed. Claims rose to 250,000 in 2025 as federal cuts began. Continuing claims rose to 1.9 million in 2024.
+Claims of 210,000 in December 2024, and the report said the market had cooled. The claims rose to 250,000 in 2025 as the federal cuts began. The report said the continuing claims had risen to 1.9 million in 2024, and that the unemployed had taken longer to find work. Layoffs rose in tech and finance, and hiring slowed. Continuing claims rose to 1.9 million in 2024.

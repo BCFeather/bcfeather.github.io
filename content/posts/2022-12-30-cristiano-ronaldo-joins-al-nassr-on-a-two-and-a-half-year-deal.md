@@ -12,7 +12,7 @@ He had been dropped from the squad in October after refusing to come on as a sub
 
 Saudi club football had never been a major competition. It had 18 clubs, average crowds of 10,000 and a salary cap that the state-owned clubs did not observe. The government had begun a programme in 2021 to attract foreign players, and it had signed 100 of them by 2023. The aim was to improve the national team before the 2034 World Cup bid. The government had begun a programme in 2021 to attract foreign players, and it had signed 100 of them.
 
-Al Nassr is owned by the Public Investment Fund, which had 600 billion dollars of assets. The money behind the deal was the state. The fund paid for the contract, and it also paid for the marketing. The club said the deal would bring 100 million followers, and its social media following rose from 1 million to 10 in a month. The fund paid for the contract, and it also paid for the marketing.
+Al Nassr is owned by the Public Investment Fund, which had 600 billion dollars of assets. The money behind the deal was the state. The fund paid for the contract, and it also paid for the marketing. The club said the deal would bring 100 million followers, and its social media following rose from 1 million to 10 in a month.
 
 He scored 14 goals in his first half season, and he said the standard was better than he had expected. The sporting question was whether he would play at a high level. The league's defenders were slower, and the climate was hot. The club finished second in the league. The climate was hot, and the league's season ran through the summer.
 

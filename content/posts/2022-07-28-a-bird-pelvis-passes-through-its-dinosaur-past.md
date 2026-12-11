@@ -6,9 +6,7 @@ categories: [science]
 description: "Three-dimensional imaging of avian pelvic morphogenesis shows that a forward-facing pubis, a short ilium and a pubic boot appear transiently in embryos before the avian form, and the sequence mirrors the non-avian dinosaur-to-bird transition."
 ---
 
-An embryo that recapitulates the anatomy of its ancestors is the oldest idea in evolutionary developmental biology, and the idea has been hard to test because the intermediate stages are inside an egg. Three-dimensional imaging of a chick pelvis is the test. An embryo that recapitulates the anatomy of its ancestors is the oldest idea in evolutionary developmental biology, and the idea has been hard to test because the stages are inside a shell.
-
-Embryological imaging examined the morphogenesis of avian pelvic tissues in three dimensions, which allows a direct comparison with the fossil record. The paper appeared in *Nature*, 27 July 2022. A three-dimensional reconstruction is what lets a palaeontologist compare an embryo with a fossil in the same terms, and the terms are the shapes of bones.
+An embryo that recapitulates the anatomy of its ancestors is the oldest idea in evolutionary developmental biology, and the idea has been hard to test because the intermediate stages are inside an egg. Three-dimensional imaging of a chick pelvis is the test. Embryological imaging examined the morphogenesis of avian pelvic tissues in three dimensions, which allows a direct comparison with the fossil record. The paper appeared in *Nature*, 27 July 2022. A three-dimensional reconstruction is what lets a palaeontologist compare an embryo with a fossil in the same terms, and the terms are the shapes of bones.
 
 Many ancestral dinosaurian features, among them a forward-facing pubis, a short ilium and a pubic boot, are transiently present in early avian morphogenesis, and the avian form is reached after a sequence that mirrors the phylogenetic order of character acquisition. A feature that appears and then disappears is a feature that a developmental sequence produces without a final instruction to keep it, and the disappearance is the interesting part.
 

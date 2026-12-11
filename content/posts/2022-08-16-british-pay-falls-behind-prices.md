@@ -10,7 +10,7 @@ Average pay rose 4.7 per cent in the three months to June, the statistics office
 
 Employment rose 40,000, and the unemployment rate was 3.8 per cent. The labour market was still tight. Vacancies were 1.27 million, and they had fallen for two quarters. The number of people who were not looking for work rose 200,000, and it was 5.9 million. Employment rose 40,000, and vacancies were 1.27 million.
 
-Nurses had been offered 4 per cent, and the union said it would strike. The public sector pay was the problem. The rail workers had voted for a strike, and the postal workers had voted for one. The government said it could not raise pay without cutting other spending. Nurses had been offered 4 per cent, and the unions said they would strike.
+Nurses had been offered 4 per cent, and the union said it would strike. The public sector pay was the problem. The rail workers had voted for a strike, and the postal workers had voted for one. The government said it could not raise pay without cutting other spending.
 
 Her plan was to cut 45 billion pounds of taxes, and the market said it would add to inflation. The bank had raised rates in August, and it said it expected pay to rise 6 per cent in the year. Its governor said the bank was watching the settlements, and that it would act if the pay became embedded. The market priced a peak of 3 per cent. The government said it would cut taxes, and the new prime minister took office in September. The pound fell to a record low of 1.03 dollars in September. The bank expected pay to rise 6 per cent, and the market priced a peak of 3.
 

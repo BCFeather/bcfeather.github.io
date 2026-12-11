@@ -8,7 +8,7 @@ description: "Repeated cycles of pore narrowing give monolayer graphene membrane
 
 A nanopore in graphene is a hole one atom thick, and its size decides what passes through. Membranes for ion separation, for osmotic power and for molecular filtration all depend on pores of a chosen diameter, and the performance falls away when the pores are a mixture of sizes, because the largest ones leak.
 
-Top-down fabrication produces that mixture. Etching, ion bombardment and electron-beam drilling all give distributions that are log-normal, with a long tail towards large diameters, and the problem gets worse below a nanometre where the beam cannot be focused precisely. Pore density and pore size are also coupled, so making more pores usually widens them. Etching, ion bombardment and electron-beam drilling all give distributions that are log-normal, with a long tail towards large diameters, and the problem gets worse below a nanometre where the beam cannot be focused precisely enough to set the size.
+Top-down fabrication produces that mixture. Pore density and pore size are also coupled, so making more pores usually widens them. Etching, ion bombardment and electron-beam drilling all give distributions that are log-normal, with a long tail towards large diameters, and the problem gets worse below a nanometre where the beam cannot be focused precisely enough to set the size.
 
 The approach reported in *Nature* on 29 October decouples the two by compressing the distribution in stages. Successive cycles narrow the pores that are too large more than they narrow the ones that are already right, so the tail is cut off rather than shifted. The result is a left-skewed distribution with an ultrasmall deviation in the tail and a density that stays high.
 

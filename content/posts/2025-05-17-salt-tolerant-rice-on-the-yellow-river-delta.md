@@ -6,7 +6,7 @@ categories: [science]
 description: "Breeding rice that yields on saline soil is one of the quiet projects of Chinese agriculture, and the delta near Dongying is where the trials are visible."
 ---
 
-The Yellow River delta near Dongying is flat, green in patches and white in others, and the white is salt. The soil there was formed by sediment deposited at the river's mouth, and when the river changed course or the sea intruded, the salt stayed. Farmers have fought it for a century with drainage ditches and gypsum, and the fight is never finished. Farmers there have fought the salt for a century with drainage ditches and gypsum, and the fight is never finished.
+The Yellow River delta near Dongying is flat, green in patches and white in others, and the white is salt. The soil there was formed by sediment deposited at the river's mouth, and when the river changed course or the sea intruded, the salt stayed. Farmers there have fought the salt for a century with drainage ditches and gypsum, and the fight is never finished.
 
 Rice is the crop that tolerates the problem best, because it is grown in standing water, and flooding leaches salt from the topsoil. The varieties that do well on saline land are not the ones that yield most on good land: they are the ones that keep a reasonable yield when the electrical conductivity of the soil is high, and breeding for that trait is a specialist business. The trait is not a single gene but a set of responses: the plant excludes sodium at the root, sequesters it in older leaves, and keeps its stomata working when the osmotic pressure rises.
 

@@ -12,7 +12,7 @@ A pooled analysis in *The Lancet* on 29 February assembled 3,663 population-repr
 
 The combined prevalence of underweight and obesity fell in 11 countries for women and 17 for men, and rose in 162 countries for women and 140 for men, using a posterior probability threshold of 0.8. In most of the world the double burden is now increasing, and the increase is driven by obesity rather than by hunger.
 
-Obesity exceeded underweight in 177 countries for women and 145 for men in 2022, while the reverse held in 16 and 39 countries. The places where thinness still dominates are concentrated in south Asia and in parts of sub-Saharan Africa, and India and Pakistan are the largest examples. The countries where thinness still dominates are concentrated in south Asia and parts of sub-Saharan Africa, and India and Pakistan are the largest examples.
+Obesity exceeded underweight in 177 countries for women and 145 for men in 2022, while the reverse held in 16 and 39 countries. The places where thinness still dominates are concentrated in south Asia and in parts of sub-Saharan Africa, and India and Pakistan are the largest examples.
 
 Geographically the combined burden clusters among islands. Island nations in the Caribbean, Polynesia and Micronesia report the highest combined prevalence for adults and for school-aged children, and the Middle East and north Africa follow. Small populations with imported food and limited land produce a distinctive pattern. Island economies import most of their food, which keeps prices high and quality low at the same time.
 

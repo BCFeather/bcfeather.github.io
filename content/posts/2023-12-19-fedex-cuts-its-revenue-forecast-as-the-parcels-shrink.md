@@ -6,7 +6,7 @@ categories: [business]
 description: "The quarter to November missed the estimates on the express and the freight, and the company lowered the outlook for the year."
 ---
 
-FedEx reported a revenue of 22.2 billion dollars for the quarter to November on 19 December, down 2.6 per cent, and cut its forecast for the year. The shares fell about 10 per cent. The revenue was below the forecast of 22.4 billion, and the company now expects the year to be about 1 to 2 per cent lower than last year. The revenue was below the forecast of 22.4 billion, and the company now expects the year to be about 1 to 2 per cent lower than last year.
+FedEx reported a revenue of 22.2 billion dollars for the quarter to November on 19 December, down 2.6 per cent, and cut its forecast for the year. The shares fell about 10 per cent. The revenue was below the forecast of 22.4 billion, and the company now expects the year to be about 1 to 2 per cent lower than last year.
 
 Express did the damage. The revenue of the unit fell by about 6 per cent, and the volumes were weak as the shippers moved the parcels to the cheaper services. A parcel that is sent slowly is a price that is lower. The volumes fell by about 5 per cent, and the revenue per parcel rose by about 2 per cent as the fuel surcharge was added. The air network has been cut by about 10 per cent this year, and the company has retired about 20 of the older planes.
 

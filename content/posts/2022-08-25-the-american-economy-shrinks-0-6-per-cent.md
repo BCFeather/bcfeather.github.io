@@ -6,7 +6,7 @@ categories: [economy]
 description: "The revision published on 25 August showed a second quarterly fall driven by inventories."
 ---
 
-Output fell 0.6 per cent in the second quarter, the Commerce Department reported on 25 August. The first estimate had been a fall of 0.9, and the revision was smaller. It was the second consecutive quarterly fall, and the figure for the first quarter was minus 1.6. Output fell 0.6 per cent in the second quarter, after a fall of 1.6 in the first. It was the second consecutive quarterly fall, and the first quarter was minus 1.6.
+Output fell 0.6 per cent in the second quarter, the Commerce Department reported on 25 August. The first estimate had been a fall of 0.9, and the revision was smaller. It was the second consecutive quarterly fall, and the figure for the first quarter was minus 1.6. Output fell 0.6 per cent in the second quarter, after a fall of 1.6 in the first.
 
 Inventories fell 1.8 billion dollars, and they had fallen 1.4 in the first estimate. The revision came from inventories and from trade. Exports rose 18 per cent, and imports rose 3. The office said the trade deficit had narrowed, and that it had added to growth. Consumer spending rose 1.5 per cent, and it had risen 1.8 in the first quarter. Services rose 4.6, and goods fell 2.3. The office said the household had shifted back to services, and that the spending on cars had fallen. Inventories fell 1.8 billion dollars, and exports rose 18 per cent.
 

@@ -6,7 +6,7 @@ categories: [economy]
 description: "Hiring in January nearly doubled the forecast and the previous two months were revised up, while wages rose faster than at any time since 2021."
 ---
 
-American employers added 353,000 jobs in January, almost twice the 185,000 that forecasters expected, and the unemployment rate held at 3.7 per cent. The report published on 2 February also revised the previous two months up by 126,000. The figure was the largest in a year, and the revisions added to a picture in which the employment has grown faster than the population for six months. The figure was the largest in a year, and the revisions added to a picture in which employment has grown faster than the population for six months.
+American employers added 353,000 jobs in January, almost twice the 185,000 that forecasters expected, and the unemployment rate held at 3.7 per cent. The report published on 2 February also revised the previous two months up by 126,000. The figure was the largest in a year, and the revisions added to a picture in which the employment has grown faster than the population for six months.
 
 Hiring at this pace is not what a slowing economy produces. The gains were spread across health care, professional services and government, and the leisure sector added staff for a ninth month. A labour market that broadens is one that is still absorbing people rather than replacing them. The participation rate held, and the share of prime-age workers in work stayed near its highest since 2001, which leaves little room for further gains.
 

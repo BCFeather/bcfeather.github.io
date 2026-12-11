@@ -16,4 +16,4 @@ Negotiated pay rose 2.8 per cent in the first quarter, and the bank said it expe
 
 Measurement comes from a labour force survey of 30,000 households. It counts people who worked at least one hour in the reference week, and it excludes those who were not looking for work. The measure had fallen from 12 per cent in 2013. The numbers were revised in the autumn. The rate stayed at 6.7 per cent through the summer, and it reached 6.1 per cent in 2023. The bank said the market was still tight, and that it would keep raising rates until it loosened.
 
-It rose to 6.5 per cent in 2024, as growth slowed. The bank cut rates in June and in September, and it said the labour market had cooled. The rate for young people stayed above 14 per cent, and it was the highest in the region. The bank cut rates in June and in September, and it said the market had cooled.
+It rose to 6.5 per cent in 2024, as growth slowed. The bank cut rates in June and in September, and it said the labour market had cooled. The rate for young people stayed above 14 per cent, and it was the highest in the region.

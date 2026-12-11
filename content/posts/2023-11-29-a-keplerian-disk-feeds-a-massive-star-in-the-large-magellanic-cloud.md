@@ -10,7 +10,7 @@ Stars build up by accretion through a disk, and the evidence for that picture co
 
 Rotating structures and Keplerian disks have been detected around several massive young stars in the Milky Way, including systems with jets. Every one of them is embedded, which means the surrounding material hides the star and limits what can be measured about the disk that feeds it.
 
-An object reported in *Nature* on 29 October sits in the Large Magellanic Cloud and is optically visible, which is unusual for a star of its mass. Observations of gas motion around it show material falling inward from larger scales onto a central disk-like structure, and the velocity field of that structure is consistent with Keplerian rotation. Observations of gas motion around it show material falling inward from larger scales onto a central disk-like structure, and the velocity field of that structure matches the pattern of Keplerian rotation.
+An object reported in *Nature* on 29 October sits in the Large Magellanic Cloud and is optically visible, which is unusual for a star of its mass. Observations of gas motion around it show material falling inward from larger scales onto a central disk-like structure, and the velocity field of that structure matches the pattern of Keplerian rotation.
 
 Geometry is a toroid feeding a disk. Gas arrives from the envelope, settles into a rotating ring, and the ring supplies the accretion disk, which in turn supplies the star. Each stage appears in the data as a distinct kinematic component, and together they describe a flow that runs from cloud scales down to the star.
 

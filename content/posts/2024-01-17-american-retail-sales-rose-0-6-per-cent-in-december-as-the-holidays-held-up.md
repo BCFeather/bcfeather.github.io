@@ -6,7 +6,7 @@ categories: [economy]
 description: "The gain was stronger than forecast and was led by the online stores and the restaurants, while the sales of the furniture and the electronics fell."
 ---
 
-Retail sales rose 0.6 per cent in December from the month before, according to the report published on 17 January, and the figure for November was revised up. The gain was about twice what the forecasters expected. The revision to November added about a tenth, which means the fourth quarter as a whole was stronger than the first reports suggested. The revision to November added about a tenth, which means the fourth quarter was stronger than the first reports suggested.
+Retail sales rose 0.6 per cent in December from the month before, according to the report published on 17 January, and the figure for November was revised up. The gain was about twice what the forecasters expected. The revision to November added about a tenth, which means the fourth quarter as a whole was stronger than the first reports suggested.
 
 Composition is the interesting part. The online stores and the restaurants added the most, and the furniture and the electronics fell, which is the pattern of a household that is buying experiences and replacing the goods less often. A basket that shifts towards the services is a basket that the goods producers notice. The petrol stations reported a fall in the value of their sales as the price at the pump declined, and the volume was little changed.
 

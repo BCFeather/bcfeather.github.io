@@ -6,7 +6,7 @@ categories: [science]
 description: "On 21 June the noon sun stands 83 degrees above the horizon in the Yangtze delta, which is why the shadows at midday are shorter than a person's foot."
 ---
 
-The summer solstice falls on 21 June this year, and at noon the sun stands at its highest point of the year. The height depends on latitude: in Guangzhou it is within a few degrees of vertical, in Shanghai it is about 83 degrees, and in Beijing about 73. The geometry is the tilt of the earth's axis, which is 23.4 degrees, and the latitude of the observer. The height depends on latitude: in Guangzhou it is within a few degrees of vertical, in Shanghai about 83, and in Beijing about 73. In Shanghai the noon sun stands about 83 degrees above the horizon, and in Beijing about 73.
+The summer solstice falls on 21 June this year, and at noon the sun stands at its highest point of the year. The height depends on latitude: in Guangzhou it is within a few degrees of vertical, in Shanghai it is about 83 degrees, and in Beijing about 73. The geometry is the tilt of the earth's axis, which is 23.4 degrees, and the latitude of the observer. In Shanghai the noon sun stands about 83 degrees above the horizon, and in Beijing about 73.
 
 Shadows nearly disappear as a consequence. A pole at noon casts a shadow shorter than a tenth of its height in the south of the country, and the light arrives almost from directly above, which is why photographs taken at midday in June look flat and why photographers wait for the afternoon. The light arrives almost from directly above, which is why photographs taken at midday in June look flat.
 

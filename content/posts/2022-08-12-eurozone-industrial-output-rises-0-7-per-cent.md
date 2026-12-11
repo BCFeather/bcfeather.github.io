@@ -6,7 +6,7 @@ categories: [economy]
 description: "The figures published on 12 August showed a June rebound that masked a weak quarter."
 ---
 
-Output rose 0.7 per cent in June from May, the statistics office reported on 12 August. The figure was above the 0.2 forecast, and the May figure was revised to a rise of 0.1. Output was 3.2 per cent above a year earlier, and it had fallen 0.3 in the second quarter. Output was 3.2 per cent above a year earlier, after a fall of 0.3 in the second quarter.
+Output rose 0.7 per cent in June from May, the statistics office reported on 12 August. The figure was above the 0.2 forecast, and the May figure was revised to a rise of 0.1. Output was 3.2 per cent above a year earlier, and it had fallen 0.3 in the second quarter.
 
 Output of machines rose 2.7 per cent, and of consumer goods 1.2. The gain was driven by capital goods. Energy output fell 1.5, and intermediate goods fell 0.4. The office said the factories had worked through their backlogs, and that the orders were falling. The differences between countries were wide. Ireland's output rose 12 per cent, and Germany's 0.4. France's fell 1.6, and Italy's fell 0.3. Spain's rose 1.2, and the Netherlands 0.8. The office said Ireland's figure was distorted by the chemical sector. Machines rose 2.7 per cent and consumer goods 1.2, while energy fell 1.5.
 

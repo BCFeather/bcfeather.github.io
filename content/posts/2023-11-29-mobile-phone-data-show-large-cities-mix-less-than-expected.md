@@ -8,7 +8,7 @@ description: "A measure built from 1.6 billion real-world encounters among 9.6 m
 
 A long-standing expectation holds that large, dense and cosmopolitan places bring different kinds of people into contact. Cities are celebrated for exactly that, and the assumption has shaped policy about transport, housing and public space, even though the evidence behind it has been thin. Cities are celebrated for exactly that, and the assumption has shaped policy about transport, housing and public space.
 
-The evidence has been thin because mixing was measured from where people live. Residential segregation is a well-developed field, and it describes the separation of neighbours, which is a different quantity from the diversity of the people someone actually meets at work, at a restaurant or on a commute. Residential segregation is a well-developed field, and it describes the separation of neighbours, which is a different quantity from the diversity of the people someone actually meets.
+The evidence has been thin because mixing was measured from where people live. Residential segregation is a well-developed field, and it describes the separation of neighbours, which is a different quantity from the diversity of the people someone actually meets at work, at a restaurant or on a commute.
 
 The measure reported in *Nature* on 29 November captures the encounters. Mobile phone mobility data were used to represent 1.6 billion real-world exposures among 9.6 million people across 382 metropolitan statistical areas and 2,829 counties in the United States, and the resulting index describes the socioeconomic diversity of everyday contact.
 

@@ -14,7 +14,7 @@ The eruption lasted about six hours on the flank and produced deadly lava flows,
 
 A dyke propagated southwards at very shallow depth, less than 500 metres, beneath the cities of Goma and Gisenyi and beneath Lake Kivu, and the intrusion reached 25 kilometres. A dyke at that depth beneath a city is a hazard that a seismic network can detect and cannot stop. A dyke at that depth beneath a city is a hazard that a seismic network can detect and cannot stop, and the detection is the only defence.
 
-Edifice rupture is the mechanism that the authors propose as the trigger, and the rupture is a mechanical event rather than a magmatic one. A flank that fails is a flank that releases the pressure that the lake was containing, and the release is the eruption. A flank that fails is a flank that releases the pressure that the lake was containing, and the release is the eruption in mechanical terms.
+Edifice rupture is the mechanism that the authors propose as the trigger, and the rupture is a mechanical event rather than a magmatic one. A flank that fails is a flank that releases the pressure that the lake was containing, and the release is the eruption in mechanical terms.
 
 An open-vent volcano with magma stored close to the surface is a volcano where the precursors may be absent, and the absence is the challenge that the paper describes for monitoring and early warning. A signal that does not appear is a signal that a network cannot rely on. A signal that does not appear is a signal that a network cannot rely on, and the absence is the challenge that the paper names for early warning.
 

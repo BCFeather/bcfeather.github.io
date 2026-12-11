@@ -16,4 +16,4 @@ War cut the gain. The report said the survey had been taken in the week of 12 Ma
 
 A revision put the gain at 398,000 in the spring, and the February gain to 714,000. The report said the hiring had held up, and that the unemployment rate had stayed at 3.6 per cent in April. The bank raised by a half point in May. February's gain was revised to 714,000, and unemployment stayed at 3.6 per cent in April. A half point rise followed in May.
 
-Staying at 3.6 per cent for four months, and the report said the market had cooled in the autumn. The gain slowed to 260,000 in September, and to 200,000 in December. The report said the wages had risen 4.7 per cent in March 2023, and that the hiring had slowed to 180,000 a month. Hiring slowed to 260,000 in September and 200,000 in December. Wages were 4.7 per cent higher in March 2023.
+Staying at 3.6 per cent for four months, and the report said the market had cooled in the autumn. The gain slowed to 260,000 in September, and to 200,000 in December. The report said the wages had risen 4.7 per cent in March 2023, and that the hiring had slowed to 180,000 a month. Wages were 4.7 per cent higher in March 2023.

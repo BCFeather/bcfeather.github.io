@@ -8,7 +8,7 @@ description: "The report published on 17 August showed spending unchanged as pet
 
 Retail sales were unchanged in July, the Commerce Department reported on 17 August, and the forecast had been a rise of 0.1 per cent. The June figure was revised to a rise of 0.8 from 1. Sales were 10 per cent above a year earlier, and the volume had fallen 1 per cent. The June figure was revised to a rise of 0.8, and sales were 10 per cent above a year earlier.
 
-Petrol stations fell 1.8 per cent, and the price of petrol fell 8 per cent in the month. The average price was 4.3 dollars a gallon, and it had been 5 in June. Car dealers rose 1.5, and they had risen 2 in June. The two categories account for a fifth of the total. Petrol stations fell 1.8 per cent, and the price of petrol fell 8 per cent.
+Petrol stations fell 1.8 per cent, and the price of petrol fell 8 per cent in the month. The average price was 4.3 dollars a gallon, and it had been 5 in June. Car dealers rose 1.5, and they had risen 2 in June. The two categories account for a fifth of the total.
 
 Online sales rose 2.7 per cent, and the share was 14.6 per cent. The control group, which excludes cars, petrol and building materials, rose 0.8 per cent. The figure feeds into the GDP estimate, and economists said it showed the consumer was still spending. The Atlanta Fed raised its estimate for the third quarter to 2.5 per cent. Restaurants rose 1.3, and they had risen for seven months. Furniture fell 1.1, and electronics fell 0.7, as households cut spending on goods and bought services instead. The control group rose 0.8 per cent, and the Atlanta Fed raised its estimate to 2.5.
 

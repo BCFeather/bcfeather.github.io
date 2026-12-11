@@ -12,7 +12,7 @@ A warning came from the figures, which lead consumer prices by about two months 
 
 Output rose 0.9 per cent in the fourth quarter, and industry 1 per cent. The chemical industry cut output 3 per cent as the gas prices rose, and the car makers cut 5 per cent. The bank raised in July for the first time in 11 years. Chemical output fell 3 per cent and car output 5 per cent as gas costs rose. The office said the prices lead consumer prices by about two months.
 
-Producer prices rose 33.6 per cent in March, and 38.5 in August. The office said the energy had risen 140 per cent, and that the gas had risen 200. The government announced a gas price cap in October, and the prices fell in 2023. Producer prices reached 33.6 per cent in March and 38.5 in August. Energy rose 140 per cent, and gas 200, before the October cap. The chemical industry cut output 3 per cent as gas prices rose, and car makers cut 5. The government announced a gas price cap in October, and prices fell in 2023.
+Producer prices rose 33.6 per cent in March, and 38.5 in August. The office said the energy had risen 140 per cent, and that the gas had risen 200. The government announced a gas price cap in October, and the prices fell in 2023. Energy rose 140 per cent, and gas 200, before the October cap. The chemical industry cut output 3 per cent as gas prices rose, and car makers cut 5.
 
 A rate of 22 per cent in December fell to 3.5 by March 2023. The office said the energy had fallen 20 per cent, and that the food had risen 10. The bank raised to 4 per cent in September 2023. Energy fell 20 per cent, food rose 10, and the bank reached 4 per cent in September 2023.
 

@@ -6,9 +6,7 @@ categories: [science]
 description: "YAP and TAZ activity declines in stromal cells during ageing, and inactivating them accelerates ageing by unleashing cGAS-STING signalling, while inhibiting STING prevents the senescence and degeneration that follow."
 ---
 
-Ageing is usually described as the accumulation of damage, and a paper describes it as the loss of a mechanical signal that keeps a damage sensor quiet. The signal is YAP and TAZ, and the sensor is cGAS-STING. Ageing is usually described as the accumulation of damage, and the paper describes it as the loss of a mechanical signal that keeps a damage sensor quiet.
-
-The study found that YAP and TAZ activity declines during physiological ageing in stromal cells, and that genetic inactivation of the two effectors in those cells accelerates ageing. The paper appeared in *Nature*, 29 June 2022. A decline that precedes the traits is a decline that could be a cause, and the experiment that inactivates the effectors tests the direction of the arrow.
+Ageing is usually described as the accumulation of damage, and a paper describes it as the loss of a mechanical signal that keeps a damage sensor quiet. The signal is YAP and TAZ, and the sensor is cGAS-STING. The study found that YAP and TAZ activity declines during physiological ageing in stromal cells, and that genetic inactivation of the two effectors in those cells accelerates ageing. The paper appeared in *Nature*, 29 June 2022. A decline that precedes the traits is a decline that could be a cause, and the experiment that inactivates the effectors tests the direction of the arrow.
 
 Sustaining YAP function rejuvenated old cells and opposed the emergence of ageing-related traits, both in physiological ageing and in accelerated ageing triggered by a mechano-defective extracellular matrix. The rescue works in both directions, which is the evidence that the pathway is a lever rather than a correlate. A rescue that works in both directions is the evidence that the pathway is a lever rather than a correlate, because a lever moves the outcome when it is pushed either way.
 

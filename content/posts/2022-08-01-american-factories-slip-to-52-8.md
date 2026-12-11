@@ -8,7 +8,7 @@ description: "The survey published on 1 August showed orders falling for a secon
 
 New orders were 48, which is below 50 for the first time since May 2020, and they had fallen for two months. The manufacturing index was 52.8 in July, the Institute for Supply Management reported on 1 August. The reading was down from 53 in June and it was the lowest since August 2020. Production was 53.5, and employment 49.6. New orders were 48, below 50 for the first time since May 2020.
 
-Firms were working through the orders they had. The backlog index was 51, and it had been 56 in May. The delivery index was 55.4, and it had been 65 in January, so the ports had cleared their queues. The price index was 60, down from 78.5 in June, and it was the lowest since 2020. The price index was 60 in July, down from 78.5 in June, the lowest since 2020.
+Firms were working through the orders they had. The backlog index was 51, and it had been 56 in May. The delivery index was 55.4, and it had been 65 in January, so the ports had cleared their queues. The price index was 60, down from 78.5 in June, and it was the lowest since 2020.
 
 Firms said the price of freight from Asia had fallen to 4,000 dollars a container from 12,000. The price of steel had fallen 30 per cent from its peak, and the price of copper 25. They said they expected the price of components to keep falling in the autumn. Freight from Asia cost 4,000 dollars a container, down from 12,000 a year earlier.
 

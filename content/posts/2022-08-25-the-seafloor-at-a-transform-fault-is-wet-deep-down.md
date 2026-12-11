@@ -6,7 +6,7 @@ categories: [science]
 description: "Ultra-long offset seismic data from the Romanche transform fault reveal a low-velocity anomaly to about 60 kilometres depth, interpreted as serpentinization to 16 kilometres and a hydrated mylonite zone to 32 kilometres, with water-induced melting thinning the lithosphere beneath."
 ---
 
-A transform fault is where two plates slide past each other, and the rock that slides is expected to be dry because it is mantle. Seismic data from one of the largest transform faults in the Atlantic show that it is wet to a depth that the models did not allow. A transform fault is where two plates slide past each other, and the rock that slides was expected to be dry because it is mantle.
+A transform fault is where two plates slide past each other, and the rock that slides is expected to be dry because it is mantle. Seismic data from one of the largest transform faults in the Atlantic show that it is wet to a depth that the models did not allow.
 
 Ultra-long offset seismic data from the Romanche transform fault in the equatorial Atlantic and combined them with three-dimensional thermal modelling. The paper appeared in *Nature Geoscience*, 25 August 2022. An ultra-long offset survey is what reaches the depth where the signal returns, and the offset is the technical requirement, because the deep arrivals are only recorded far from the source.
 

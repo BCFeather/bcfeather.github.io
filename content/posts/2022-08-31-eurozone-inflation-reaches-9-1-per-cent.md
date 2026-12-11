@@ -16,4 +16,4 @@ Economies were slowing. The survey of factories showed the orders falling, and t
 
 By October the rate had reached 10.6 per cent, the highest since the currency began. It fell to 10.1 in November and to 9.2 in December, and it fell to 8.5 in January. The bank raised to 2 per cent in October and to 4 in 2023. Governments had spent 500 billion euros on relief by the end of August. A survey of factories showed orders falling, and gas had risen tenfold.
 
-By October 2023 the rate had fallen to 2.9 per cent, and the bank paused in September. The economy stagnated for the year, and the bank cut rates in June 2024. The inflation reached the target of 2 per cent in 2024. The rate was 10.6 per cent in October, and the bank raised to 2 per cent. The economy stagnated for the year, and the bank cut rates in June 2024.
+By October 2023 the rate had fallen to 2.9 per cent, and the bank paused in September. The economy stagnated for the year, and the bank cut rates in June 2024. The inflation reached the target of 2 per cent in 2024. The rate was 10.6 per cent in October, and the bank raised to 2 per cent.
