@@ -3,10 +3,10 @@ slug: "justice-for-jacky-an-18-month-ceiling-for-a-stomping-death"
 title: "Justice for Jacky: an 18-month ceiling for a stomping death"
 date: "2026-12-11T22:15:00+08:00"
 categories: [essay]
-description: "Three youths set on a Brooklyn cook and one of them may never see a prison cell for it, because New York's age threshold fixes the maximum at 18 months."
+description: "Three youths set on a Brooklyn cook known as Jacky Liang and one of them may never see a prison cell for it, because New York's age threshold fixes the maximum at 18 months."
 ---
 
-Nine days passed between the beating and the death. Liang Jiecai, 42, had come from Guangdong in 2022 and was cooking in a Cantonese restaurant in Brooklyn; on the evening of 25 November he finished an 11-hour shift and took the D train home. Three youths confronted him in the car, he stepped out at Fort Hamilton Parkway, two of them followed, and the punches, kicks and stomps went on until he lay still. He never woke. The medical examiner ruled the death a homicide on 5 December, from complications of blunt-force injury to the head.
+Nine days passed between the beating and the death. Liang Jiecai, 42, who went by Jacky Liang, had come from Guangdong in 2022 and was cooking in a Cantonese restaurant in Brooklyn; on the evening of 25 November he finished an 11-hour shift and took the D train home. Three youths confronted him in the car, he stepped out at Fort Hamilton Parkway, two of them followed, and the punches, kicks and stomps went on until he lay still. He never woke. The medical examiner ruled the death a homicide on 5 December, from complications of blunt-force injury to the head.
 
 What followed is a study in how a death gets priced. A grand jury indicted the 17-year-old on 7 December for intentional murder, depraved indifference murder, manslaughter and assault; he will be tried as an adult, and the top count carries life. The boy who was 12 at the time faces the same killing in family court, where the harshest outcome available is 18 months in juvenile detention. The 15-year-old girl who was with them now answers to attempted assault, theft of services and third-degree menacing.
 
