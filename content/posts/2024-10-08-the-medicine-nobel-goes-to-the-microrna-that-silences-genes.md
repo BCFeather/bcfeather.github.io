@@ -6,7 +6,7 @@ categories: [science]
 description: "Victor Ambros and Gary Ruvkun share the 2024 Nobel Prize in Physiology or Medicine for the discovery of microRNA and its role in post-transcriptional gene regulation, work that began with a mutant worm in 1993."
 ---
 
-The announcement came from the Karolinska Institute on 7 October: the 2024 Nobel Prize in Physiology or Medicine went to Victor Ambros and Gary Ruvkun, for the discovery of microRNA and its role in post-transcriptional gene regulation. The prize opened a week of announcements in Stockholm, and its citation named a mechanism that few outside molecular biology could have explained in 1993.
+The announcement came from Karolinska Institutet on 7 October: the 2024 Nobel Prize in Physiology or Medicine went to Victor Ambros and Gary Ruvkun, for the discovery of microRNA and its role in post-transcriptional gene regulation. The prize opened a week of announcements in Stockholm, and its citation named a mechanism that few outside molecular biology could have explained in 1993.
 
 The discovery began with a worm that would not develop properly. In the late 1980s Ambros, then at Harvard, was studying *Caenorhabditis elegans* mutants that failed to control the timing of their larval stages, and he cloned the gene responsible, *lin-4*. It turned out to encode not a protein but a short RNA of 22 nucleotides, and Ruvkun, working in the same organism, showed that this RNA recognized a complementary sequence in the messenger RNA of *lin-14*, a gene that controls developmental timing, and suppressed it.
 
