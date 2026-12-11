@@ -12,7 +12,7 @@ The arrangement took shape over two weeks. On 4 November the foreign ministry sa
 
 In his remarks the host set the common ground in institutional terms: the three are founding members of the United Nations and permanent members of the Security Council, and carry a responsibility the other economies at the forum do not. The two relationships already in place were named as the tracks, a comprehensive strategic partnership with Russia and a constructive strategic stability relationship with the United States.
 
-The bilaterals carried the paper. On 18 November the host met the Russian president for the fourth time this year, and the readout listed record bilateral trade, visa-free travel and an education exchange year. On the 19th he met the American president, and the two agreed to draw up an action plan for the constructive strategic stability relationship, a document with a name and a date still to be set.
+The bilaterals carried the paper. On 18 November, the host met the Russian president for the fourth time this year, and the readout listed record bilateral trade, visa-free travel and an education exchange year. On the 19th he met the American president, and the two agreed to draw up an action plan for the constructive strategic stability relationship, a document with a name and a date still to be set.
 
 A table of three has a lighter frame than a forum of twenty-one. There is no trilateral secretariat, no agenda document circulated in advance, no draft for the three to initial, and no panel to hear a complaint. What such a table can produce is a shared reading of the moment and an instruction to officials, which is why the sentence worth watching in any readout is the one that names a follow-up.
 
