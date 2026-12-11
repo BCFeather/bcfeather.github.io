@@ -10,7 +10,7 @@ Meta published results for the third quarter on 26 October, and revenue fell 4 p
 
 Advertising impressions rose 17 per cent, and the average price per ad fell 18 per cent. That pattern had held for three quarters, and it reflects the shift of advertising towards short videos, which carry lower prices. The company said Reels, its video product, had reached 140 billion daily views but was not yet earning as much as the feed. Daily active users reached 2.04 billion, and the company said the figure had grown in every region.
 
-Reality Labs, the unit that makes the headset and the software, lost 3.7 billion dollars in the quarter and had lost 9.4 billion in the year to that point. The costs came from the bet on virtual reality. The company said losses would increase in 2023, and the shares fell 24 per cent the next day. The headset it sells cost 1,500 dollars, and the company said it had sold fewer than expected.
+Reality Labs, the unit that makes the headset and the software, lost 3.7 billion dollars in the quarter and had lost 9.4 billion in the year to that point. The costs came from the bet on virtual reality. The company said losses would increase in 2023, and the shares fell sharply in after-hours trading. The headset it sells cost 1,500 dollars, and the company said it had sold fewer than expected.
 
 Headcount was 87,000, up 28 per cent over the year. The company said it would keep hiring in 2023 but at a slower rate, and it said it would reduce some teams. The chief executive told investors that the company had overinvested in some areas and that he took responsibility for it. The company said it would slow the pace of hiring and would review every team's budget.
 
