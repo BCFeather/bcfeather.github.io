@@ -14,6 +14,7 @@ Exit status is 1 when anything is flagged.
 import collections
 import difflib
 import glob
+import os
 import re
 import sys
 
@@ -63,7 +64,9 @@ def main(argv):
     targets = argv[1:] or ["content/posts"]
     files = []
     for target in targets:
-        if any(ch in target for ch in "*?["):
+        if os.path.isdir(target):
+            files.extend(sorted(glob.glob(os.path.join(target, "*.md"))))
+        elif any(ch in target for ch in "*?["):
             files.extend(sorted(glob.glob(target)))
         else:
             files.append(target)
