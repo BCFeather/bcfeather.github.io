@@ -6,14 +6,14 @@ categories: [sport]
 description: "Los Angeles took the title after a fifth game in which New York led by five runs and then gave up the lead in a single inning."
 ---
 
-Los Angeles won the World Series on 30 October, beating the Yankees in five games, in a final that turned on a fifth inning in which New York led by five runs and then conceded the lead. It was the club's first full-season title since 1988.
+Los Angeles won the World Series on 30 October, beating the Yankees in five games, in a final that turned on a fifth inning in which New York led by five runs and then conceded the lead. It was the club's first full-season title since 1988. New York had not reached a final since 2009, and the wait showed in the fielding.
 
-Inning was the series. Three defensive mistakes and a pair of hits produced five unearned runs, and the lead that the Yankees had built with home runs disappeared within twenty minutes. A game that is lost by fielding is a game that the box score records as an error.
+Inning was the series. Three defensive mistakes and a pair of hits produced five unearned runs, and the lead that the Yankees had built with home runs disappeared within twenty minutes. A game that is lost by fielding is a game that the box score records as an error, and the scorecard will carry that inning for as long as the record lasts.
 
-Most valuable player was a first baseman who had been with the club for a decade and who had never played in a final. His grand slam in the first game of the series was the walk-off that set the tone, and his average across the five games was the highest on either team. A player who waits ten years is a player who appreciates the week. A first baseman who had been with the club for a decade and had never played in a final hit a grand slam in the first game, and his average across the five games was the highest on either team.
+Most valuable player was a first baseman who had been with the club for a decade and who had never played in a final. His grand slam in the first game of the series was the walk-off that set the tone, and his average across the five games was the highest on either team. A player who waits ten years is a player who appreciates the week. The deferral in that contract has become the argument about competitive balance, since a wage bill paid later is a wage bill a rival cannot match in the present. The league has been asked whether the arrangement meets the spirit of its rules, and the answer will come as a negotiation rather than a ruling.
 
 Payroll is the background. The club carries one of the largest wage bills in the sport and has deferred a large part of its most famous contract, which is an arrangement that the other clubs have criticized. A deferred salary is a salary that a later owner pays.
 
-Opponent's season is the contrast. New York had won its division and had beaten the teams that were expected to stop it, and it arrived at the final with a bullpen that had been used heavily. A bullpen that is tired is a bullpen that loses the fifth inning.
+Opponent's season is the contrast. New York had won its division and had beaten the teams that were expected to stop it, and it arrived at the final with a bullpen that had been used heavily. A bullpen that is tired is a bullpen that loses the fifth inning, which is the inning this series turned on.
 
 What the series shows is that a title can be decided by a single inning of fielding, and the club that makes the fewest mistakes in October is usually the one that is still playing in November.

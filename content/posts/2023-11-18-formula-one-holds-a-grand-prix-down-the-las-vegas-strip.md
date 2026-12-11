@@ -10,11 +10,11 @@ Formula One held the Las Vegas Grand Prix on the night of 18 November, and the c
 
 The track ran for the six kilometres past the casinos and the hotels, and the organizers had taken the permit to close the roads for the months of the construction, and the surface had been laid on the public streets at the cost of the millions.
 
-Max Verstappen won the race from the second place on the grid, and the champion had complained about the ceremony and about the temperature, and the officials of the series said that the criticisms had not spoiled the show.
+Max Verstappen won the race from the second place on the grid, and the champion had complained about the ceremony and about the temperature, and the officials of the series said that the criticisms had not spoiled the show, which is a claim the ratings will settle.
 
-The event was the project that the owners of the series had promoted since the purchase of the sport, and the government of Nevada said that the visitor spending had passed the hundreds of millions, and the hotels reported the occupancy that the weeks of the tickets had filled.
+The event was the project that the owners of the series had promoted since the purchase of the sport, and the government of Nevada said that the visitor spending had passed the hundreds of millions, and the hotels reported the occupancy that the weeks of the tickets had filled. A figure that a government announces is a figure the promoter supplied, and the receipts that would test it are the hotel taxes, which the state publishes later.
 
-The tickets were the part that the public disputed. The promoter sold the packages that included the concerts and the access to the clubs, and the fans who had bought the cheaper seats said that the barriers had put the track out of the view, and the lawyers opened the class action against the organizer.
+The tickets were the part that the public disputed. The promoter sold the packages that included the concerts and the access to the clubs, and the fans who had bought the cheaper seats said that the barriers had put the track out of the view, and the lawyers opened the class action against the organizer, arguing that the ticket had promised a view the barriers removed.
 
 The race had the delay of the practice that the first session caused, and the cars stopped on the track that a loose cover had damaged, and the stewards cancelled the session, and the organizers said that the drain cover would be replaced and that the schedule would continue.
 

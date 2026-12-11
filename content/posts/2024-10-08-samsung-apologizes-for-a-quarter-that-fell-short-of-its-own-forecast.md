@@ -12,8 +12,8 @@ Shortfall is about the newest product. The high-bandwidth memory that AI acceler
 
 Competitor is the contrast. A smaller rival has been supplying the newest memory to the same customer for a year, and its profits have risen while the larger company's have not, which is a ranking change that the industry has not seen in a decade. A market that rewards qualification is a market that punishes scale.
 
-Apology is a governance signal. A company whose executives feel obliged to apologize is a company that has decided the reputational cost of silence is higher than the cost of an admission, and Korean investors have begun to ask about the board's oversight. An apology is a disclosure.
+Apology is a governance signal. A company whose executives feel obliged to apologize is a company that has decided the reputational cost of silence is higher than the cost of an admission, and Korean investors have begun to ask about the board's oversight. An apology is a disclosure, and it is the only one the company volunteered this quarter.
 
-Turnaround is expensive. The company is building capacity for the next generation and is converting older lines, and the capital spending will depress returns before it raises them. A fab that is being converted is a fab that produces nothing while it is being converted.
+Turnaround is expensive. The company is building capacity for the next generation and is converting older lines, and the capital spending will depress returns before it raises them. A fab that is being converted is a fab that produces nothing while it is being converted. The conversion also fixes the schedule, because a line cannot be qualified for a new product while it is being rebuilt, and the years lost to the work are the years in which the rival takes the customers.
 
 What the quarter shows is that a memory maker's fortune depends on the qualification schedule of one customer, and the schedule is not something a balance sheet can control. The board has been asked why the qualification took so long, and the answer will be part of the case that the executives make to the investors at the full results.
