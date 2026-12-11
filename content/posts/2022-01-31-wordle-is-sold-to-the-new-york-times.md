@@ -1,9 +1,9 @@
 ---
 slug: "wordle-is-sold-to-the-new-york-times"
-title: "Wordle is sold to the New York Times"
+title: "Wordle sells for a low seven-figure sum and stays free to play"
 date: "2022-01-31T09:20:00+08:00"
 categories: [culture]
-description: "The newspaper reported on 31 January that it had bought the game for a low seven-figure sum."
+description: "*The New York Times* bought Wordle for a price in the low seven figures on 31 January and said the game would stay free."
 ---
 
 Josh Wardle made Wordle for his partner and released it in October. He said he had not expected the game to spread, and that he had built it in a week. *The New York Times* bought it in January for a price in the low seven figures, and 11 million plays a day were counted that month. Wardle said he would give some of the money to charity, and the paper said the game would stay free.
