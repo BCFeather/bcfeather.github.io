@@ -285,9 +285,9 @@ A unit as a modifier stays singular, which is why a panel is described as `a 1,0
 **13.1a Institutions whose own name is in another language.** Ownership still decides, and the official English rendering is still checked first. Where that official rendering turns out to be the foreign form itself, the name the institution is known by in English prose is used, because a reader of an English sentence needs the body they would recognize rather than a transliteration of its letterhead. Where English usage has settled on the foreign form, that form stands.
 
 * *Official English name is the foreign one, common English form used*: `Laval University` for Université Laval, `Grenoble Alpes University` for Université Grenoble Alpes, `Andrés Bello University` for Universidad Andrés Bello
-* *Foreign name carried by English usage*: `École Polytechnique`, `Institut Pierre-Simon Laplace`, `Helmholtz-Zentrum Dresden-Rossendorf`
+* *Foreign name carried by English usage*: `École Polytechnique`, `Institut Pierre-Simon Laplace`, `Helmholtz-Zentrum Dresden-Rossendorf`, `Karolinska Institutet`, whose own style guide rules out the translation into English
 * *Diacritics kept in the English form*: `Andrés Bello University`, `São Paulo State University`
-* *Rejected*: `Université Laval` in running prose where `Laval University` is meant
+* *Rejected*: `Université Laval` in running prose where `Laval University` is meant, and `Karolinska Institute` for `Karolinska Institutet`
 
 **13.2 Naming bodies.** Where a discipline's own body has settled an English form, that form overrides British and American habit alike, and the outcome is not a drift towards American spelling since several bodies chose the British form. Enzymes follow IUBMB, gene and protein symbols follow HGNC or the relevant species database, viruses follow ICTV, astronomical designations follow the IAU, and organisms follow the nomenclature codes. Where no body has ruled, the question returns to §12 and British vocabulary decides.
 
