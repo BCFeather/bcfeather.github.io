@@ -1,0 +1,18 @@
+---
+slug: "a-directive-to-collect-on-greenland-turns-an-acquisition-into-an-intelligence-problem"
+title: "A directive to collect on Greenland turns an acquisition into an intelligence problem"
+date: "2025-05-06T18:30:00+08:00"
+categories: [news]
+description: "Reports that American intelligence agencies were ordered to focus on Greenland pushed Copenhagen to summon Washington's envoy and Greenland's government to restate that the island is not for sale."
+---
+
+Reports on 5 May that American intelligence agencies had been directed to concentrate on Greenland, including on Danish officials and on the island's infrastructure, turned a territorial ambition into a collection problem. The directive was reported to cover signals and human intelligence and to name targets such as ports, airports and mineral sites; the office of the director of national intelligence criticised the disclosure, and Denmark's foreign ministry summoned the American charge d'affaires.
+
+Greenland is not a colony in the sense the word had in 1953, when it became a county of Denmark, nor a sovereign state in the sense its 56,000 people have been promised. The self-rule act of 2009 gives the Naalakkersuisut control over most domestic affairs, leaves foreign and security policy in Copenhagen's hands, and sets out a procedure by which Greenland may open negotiations on independence, subject to a referendum and to Danish consent.
+
+American interest in the island is old, physical and written into agreements that predate the climate debate. The air base at Pituffik, known before 2023 as Thule, sits on the island's north-west coast and hosts missile warning radars and a satellite station; the GIUK gap, the sea lane between Greenland, Iceland and Britain, is the passage Russian submarines must cross to reach the Atlantic. The island also holds rare earths, graphite and uranium, none of them easy to mine in a climate where a road is a seasonal track. A defence agreement signed in 1951 gives the United States broad access and notification rights over major changes at the base. A further agreement in 2004 folded that arrangement into the self-rule settlement without settling the question of sovereignty.
+
+The political sequence matters because each step in it narrowed the room for a quiet settlement. In March, Greenland held an election in which independence dominated and the winning party, Demokraatit, campaigned on a gradual approach. In April, the Danish government began rearming in the Arctic and announced new surveillance capabilities. Trump had said in his address to Congress that the United States would get the island one way or the other, and the White House had refused to rule out coercion, which is why a collection directive reads differently from a purchase offer. In Copenhagen the March election left Mette Frederiksen's Social Democrats strongest and coalition talks unresolved for weeks, while the island's own government, led by Demokraatit, repeated that mining licences and any move towards independence belong to Nuuk.
+
+The episode exposes a gap between the assumptions the two governments bring to the same island. Copenhagen treats it as a territory whose future is decided by its inhabitants and by Denmark. Washington treats it as real estate with a security value that does not depend on either. The gap is not new, and until this spring it had been managed by treating the question as theoretical, which is what a purchase offer allowed both sides to do. Neither position has an obvious negotiating route, and the intelligence directive suggests that one of them has stopped waiting for a route to appear.
+
