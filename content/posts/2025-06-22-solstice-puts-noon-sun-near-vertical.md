@@ -10,7 +10,7 @@ The summer solstice falls on 21 June this year, and at noon the sun stands at it
 
 Shadows nearly disappear as a consequence. A pole at noon casts a shadow shorter than a tenth of its height in the south of the country, and the light arrives almost from directly above, which is why photographs taken at midday in June look flat and why photographers wait for the afternoon.
 
-Solstice also marks the longest day. In Shanghai the sun is above the horizon for about fourteen hours, and in the far north-east of the country for more than sixteen hours, which is why the residents of Mohe describe white nights in June. The difference between the longest and shortest day is a function of latitude, and it grows as you go north. A pole at noon casts a shadow shorter than a tenth of its height in the south of the country.
+Solstice also marks the longest day. In Shanghai the sun is above the horizon for about fourteen hours, and in the far north-east of the country for more than sixteen hours, which is why the residents of Mohe describe white nights in June. The difference between the longest and shortest day is a function of latitude, and it grows as you go north.
 
 Peak heat does not fall on this date. The ground and the oceans take time to warm, and the peak of the summer heat comes four to six weeks after the solstice, which is why July is hotter than June almost everywhere in the country. The lag is the heat capacity of water, and it is the reason the monsoon arrives after the sun rather than with it.
 

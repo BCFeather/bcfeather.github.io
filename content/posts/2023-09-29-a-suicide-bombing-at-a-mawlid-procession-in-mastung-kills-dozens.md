@@ -12,7 +12,7 @@ The procession was moving towards the mosque for the evening prayers when the bo
 
 A second blast at a mosque in the province hours later killed five people, and the police said that the two attacks were the work of the same network, and the officials said that the toll would rise because the hospitals were full and the roads to the district were long. The officials said that the hospitals were full and the roads to the district were long, and the ambulances carried the wounded to Quetta on the road that the trucks use.
 
-No group claimed the attacks at once, and the police have blamed the separatist groups of Balochistan and the sectarian organizations that have struck the processions in the past, and the investigations have not concluded. The investigators have looked at the separatist groups of Balochistan and at the sectarian organizations that have struck the processions in the past, and no group claimed the two attacks at once.
+No group claimed the attacks at once, and the police have blamed the separatist groups of Balochistan and the sectarian organizations that have struck the processions in the past, and the investigations have not concluded.
 
 The processions of the Mawlid are the largest gatherings of the year for the Sunni communities of the province, and the police had deployed the units along the routes, and the organizers had asked for the checks at the entrances, and the bomber passed them.
 

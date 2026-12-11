@@ -6,7 +6,7 @@ categories: [economy]
 description: "The bank lowered its rate on 18 August even as inflation ran at 80 per cent."
 ---
 
-Consumer prices rose 79.6 per cent in the year to July, the highest since 1998. A cut to 13 per cent from 14 on 18 August followed a 1 point cut in July. The president had said the bank should cut rates, and he had fired three governors in three years. The rate went to 13 per cent from 14, and inflation was 79.6 per cent in July. Inflation was 79.6 per cent in July, the highest since 1998.
+Consumer prices rose 79.6 per cent in the year to July, the highest since 1998. A cut to 13 per cent from 14 on 18 August followed a 1 point cut in July. The president had said the bank should cut rates, and he had fired three governors in three years. The rate went to 13 per cent from 14, and inflation was 79.6 per cent in July.
 
 Economists said the statement did not explain the cut, and that the policy was not orthodox. The bank said it expected inflation to fall, and that the cut would support growth. Its statement said the share of lira deposits had risen, and that the current account was in surplus. Three governors had been dismissed in three years, and the president wanted lower rates.
 

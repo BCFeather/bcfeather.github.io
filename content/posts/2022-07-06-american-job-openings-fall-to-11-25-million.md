@@ -10,7 +10,7 @@ There were 11.25 million job openings at the end of May, the Bureau of Labor Sta
 
 Hiring was 6.5 million, and separations were 6 million. The survey said firms had withdrawn some postings because the demand had slowed, and that the postings that remained were for skilled work. The decline was broad. Openings fell in retail, in health care and in professional services. They rose in manufacturing, where firms said they could not find machinists. The figure for small firms was 2.5 million, and it had fallen 10 per cent in the year. The difference added to employment, and payrolls rose 390,000 in the same month.
 
-Layoffs were 1.4 million, which is low by historical standards. The rate was 0.9 per cent, and it had been 1.5 in 2019. Firms said they were holding on to workers because hiring was difficult, and that they would cut hours rather than jobs. The layoff rate was 0.9 per cent, and firms said they would cut hours rather than jobs.
+Layoffs were 1.4 million, which is low by historical standards. The rate was 0.9 per cent, and it had been 1.5 in 2019. Firms said they were holding on to workers because hiring was difficult, and that they would cut hours rather than jobs.
 
 Wages were rising in the sectors with the most vacancies. Pay in leisure and hospitality rose 10 per cent in the year, and in retail 6. The figure for the private sector was 5.2 per cent, and it had been 5.5 in April. Economists said the market was cooling from a very high level.
 

@@ -12,7 +12,7 @@ A paper in *Nature* on 19 June builds that signal from statistics. The authors c
 
 Distinction matters because a model can be confident about wording and uncertain about content. Sampling several answers and clustering them by meaning gives a distribution whose width is a measure of whether the model knows, and the clustering is done with a model rather than with a fixed list.
 
-No task-specific data is needed. It works across datasets and tasks without knowing what the task is, and it generalizes to questions that were not in any training set, which is the case where a human annotator also cannot check the answer. The method works on questions that were not in any training set, which is the case where an annotator cannot check the answer either.
+No task-specific data is needed. It works across datasets and tasks without knowing what the task is, and it generalizes to questions that were not in any training set, which is the case where a human annotator also cannot check the answer.
 
 Confabulations are the subset of hallucinations targeted here, arbitrary and incorrect generations rather than deliberate inventions. A confabulation is what a model produces when it has no relevant knowledge and answers anyway, and that is the failure a deployed system most needs to flag. Practical use is a warning. A prompt that is likely to produce a confabulation can be marked before the user acts on the answer, and a system that says it is unsure is more useful than one that is confidently wrong.
 

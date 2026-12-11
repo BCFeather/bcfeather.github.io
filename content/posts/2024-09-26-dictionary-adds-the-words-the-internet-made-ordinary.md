@@ -12,7 +12,7 @@ Criteria are the interesting part. An editor has to show that a word has been in
 
 Words themselves describe new habits. Terms for the exaggerated aesthetic of a social feed, for the way a message is left unanswered, and for the practice of working from a place that is not an office have all entered the book, and each one names a behaviour that did not need a name a decade ago. A vocabulary is a record of what a society has started doing.
 
-Objection is that the dictionary is chasing fashion. Editors reply that the book has always been a record of usage rather than a guardian of it, and that the entries that fail the test are the ones that disappear within a year. A dictionary that refuses to record change is a dictionary that stops being read. Editors reply that the book records usage rather than guarding it, and that the entries which fail the test disappear within a year.
+Objection is that the dictionary is chasing fashion. Editors reply that the book has always been a record of usage rather than a guardian of it, and that the entries that fail the test are the ones that disappear within a year. A dictionary that refuses to record change is a dictionary that stops being read.
 
 Commercial dimension is real. A dictionary sells subscriptions and licences its data to software, and an entry that is current is an entry that a search engine will surface. A reference work that is updated annually is a reference work that is competing with the corpus it describes.
 

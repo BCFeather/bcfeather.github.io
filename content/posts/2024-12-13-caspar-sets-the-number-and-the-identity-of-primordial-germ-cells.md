@@ -10,7 +10,7 @@ Primordial germ cells are set aside early, and the number set aside is a life-hi
 
 Caspar is a pleiotropic factor studied for other roles, and its reuse in germline specification is the repurposing the paper emphasizes. Reuse is economical for an embryo with a small genome. Repurposing is the economical strategy, and economy in a small genome is a constraint rather than a preference. A mechanism paper about dose and timing is what the field needs before it can ask whether number is optimized.
 
-The number of germ cells is set by Caspar's dose and the identity by its timing. Two properties from one factor is a mechanism a single mutation can shift in either direction. Dose and timing are separable axes, and separable axes are what allow a mutation to change number without changing identity. Reagents are what other laboratories need, and a reagent published with a phenotype is a reagent that gets used.
+The number of germ cells is set by Caspar's dose and the identity by its timing. Two properties from one factor is a mechanism a single mutation can shift in either direction. Reagents are what other laboratories need, and a reagent published with a phenotype is a reagent that gets used.
 
 Identity means the transcriptional programme that separates a germ cell from a somatic neighbour. A factor setting both number and programme couples quantity to quality. Coupling quantity to programme is unusual enough to be worth a mechanism paper, and the mechanism is what the dose and timing experiments describe. A local solution and a general one look identical from the inside, and only a comparison can tell them apart.
 

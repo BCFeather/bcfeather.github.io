@@ -12,7 +12,7 @@ A study in *Lancet Oncology* on 12 June compares an artificial intelligence syst
 
 A reader study put 400 paired examinations in front of 62 radiologists from 45 centres in 20 countries, with a median of seven years of experience. Each reader scored the images with the standard reporting system, and the comparison was pre-specified as non-inferiority with a margin of 0.05. Sixty-two radiologists from 45 centres in 20 countries read the same 400 cases, with a median of seven years of experience.
 
-Area under the curve was 0.91 for the system against 0.86 for the pooled readers. At the readers' average operating point, it found 6.8 per cent more cancers of grade group 2 or higher at the same specificity, or 50.4 per cent fewer false positives at the same sensitivity, and 20 per cent fewer grade 1 cancers, which are the ones that lead to overdiagnosis. At the readers' average operating point the system found 6.8 per cent more significant cancers at the same specificity.
+Area under the curve was 0.91 for the system against 0.86 for the pooled readers. At the readers' average operating point, it found 6.8 per cent more cancers of grade group 2 or higher at the same specificity, or 50.4 per cent fewer false positives at the same sensitivity, and 20 per cent fewer grade 1 cancers, which are the ones that lead to overdiagnosis.
 
 Routine practice is a less favourable and more honest comparison. Against the readings made in multidisciplinary meetings, where a radiologist has the patient's history and a colleague's opinion, non-inferiority was not confirmed, with specificity of 68.9 per cent against 69.0 per cent at a sensitivity of 96.1 per cent.
 

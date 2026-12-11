@@ -8,7 +8,7 @@ description: "An integrated photonic processor built from diffractive and interf
 
 Light is the fastest way to move a number and one of the worst ways to store it, which is why optical computing has promised much and delivered little. The obstacle is the accumulation of error rather than the physics of a laser, since an analogue optical circuit cannot correct itself the way a transistor can. An analogue optical circuit cannot correct itself the way a transistor can, and error accumulates with every layer of a network.
 
-A paper in *Science* on 11 April presents a processor that works around the problem at the scale of a chiplet. Taichi combines diffractive optics with interferometric meshes in a hybrid design, and it distributes the computation across units rather than routing every operation through one large array. Taichi combines diffractive optics with interferometric meshes and distributes computation across units instead of routing everything through one array.
+A paper in *Science* on 11 April presents a processor that works around the problem at the scale of a chiplet. Taichi combines diffractive optics with interferometric meshes in a hybrid design, and it distributes the computation across units rather than routing every operation through one large array.
 
 Architecture supports millions of neurons in principle, and the measured efficiency is 160 tera-operations per second per watt. That figure is the one that matters for a data centre, where the electricity bill for inference has become a line item that rivals the hardware. Millions of neurons on one chiplet is a claim about scale, and scale is what separates a laboratory demonstration from a product.
 

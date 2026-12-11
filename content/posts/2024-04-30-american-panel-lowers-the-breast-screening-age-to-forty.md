@@ -18,4 +18,4 @@ Two extensions were left out. For women 75 and older the evidence is insufficien
 
 Those two gaps are where the argument will continue. Dense breast notification laws exist in most American states, and they push women towards supplemental imaging that the panel says has not been shown to help, which leaves clinicians explaining a recommendation that contradicts a legal requirement. Annual screening finds more cancers and produces more false positives, and biennial screening is the compromise judged to have moderate net benefit.
 
-Interval is the other contested number. Annual screening finds more cancers and produces more false positives, and biennial screening is the compromise the panel judged to have a moderate net benefit. A woman who wants annual screening can have it, and her insurer may or may not pay.
+Interval is the other contested number. A woman who wants annual screening can have it, and her insurer may or may not pay.

@@ -12,7 +12,7 @@ Pushback against the market was the message. The governor said the market had mo
 
 Inflation is falling. The measure was 4.6 per cent in October, and the bank expects it to reach about 4.5 by the end of the year and about 2 in two years. A fall that is fast is a cut that is tempting. The core measure was 5.1 per cent in November, and the services was about 6.3, which is the number the bank watches.
 
-Wages are the constraint. The private sector pay has been rising by about 7 per cent, and the bank said it needed about 5 before it could relax. A wage that is firm is a service that is expensive. The bank said the labour market was loosening but slowly, and the vacancies have fallen from the peak by about a fifth. The vacancies have fallen from the peak by about a fifth, and the bank said the loosening was slower than it had expected.
+Wages are the constraint. The private sector pay has been rising by about 7 per cent, and the bank said it needed about 5 before it could relax. A wage that is firm is a service that is expensive. The bank said the labour market was loosening but slowly, and the vacancies have fallen from the peak by about a fifth.
 
 Growth is flat. The economy has stagnated for a year, and the bank expects a small rise next year as the real incomes recover. A flat that persists is a slack that builds. The unemployment rate is about 4.2 per cent, and the bank expects it to reach 5.1 by the end of 2025.
 

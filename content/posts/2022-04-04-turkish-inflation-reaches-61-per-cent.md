@@ -10,7 +10,7 @@ Food and transport carried the rise. The office said the bread had risen 80 per 
 
 It said the central bank had cut rates to 14 per cent in December, and that it had kept them there. The lira had fallen. The office said the currency had lost 40 per cent in the year, and that the imports had become dearer. The bank said the inflation would fall to 20 per cent in the year, and that the market did not believe it. Bread rose 80 per cent, eggs 60, petrol 90 and fares 70. Furniture rose 80 per cent, and rents 60. The office said the prices had risen fastest in the cities.
 
-Unorthodox policy followed. The president had said the rates were the cause of the inflation, and that the bank should cut them. The bank cut four times in 2021, and the lira fell 44 per cent. The office said the wages had risen 50 per cent, and that the households had lost a third of their purchasing power. The lira lost 40 per cent in the year, making imports dearer. The bank said inflation would fall to 20 per cent, and the market did not believe it.
+Unorthodox policy followed. The president had said the rates were the cause of the inflation, and that the bank should cut them. The bank cut four times in 2021, and the lira fell 44 per cent. The office said the wages had risen 50 per cent, and that the households had lost a third of their purchasing power. The lira lost 40 per cent in the year, making imports dearer.
 
 A peak of 70 per cent came in April, and 78 in June. The office said the food had risen 90 per cent, and that the energy had risen 150. The bank held rates at 14 per cent until August, and then it cut to 13. The president had said rates caused inflation, and the bank cut four times in 2021.
 

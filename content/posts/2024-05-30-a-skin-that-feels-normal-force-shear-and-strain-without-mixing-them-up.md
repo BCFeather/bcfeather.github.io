@@ -6,9 +6,9 @@ categories: [technology]
 description: "A three-dimensional arrangement of sensing elements that mimics Merkel cells and Ruffini endings separated normal force, shear and strain in one patch, and let a robot judge the ripeness of fruit by touch."
 ---
 
-A robot hand that grips a tomato must know three things at once: how hard it is pressing, which way the object is sliding and how much its own skin is stretching. A flat array of sensors reports a single lumped signal, and the three quantities cannot be recovered from it. A robot hand that grips a tomato must know how hard it presses, which way the object slides and how much its own skin stretches.
+A robot hand that grips a tomato must know three things at once: how hard it is pressing, which way the object is sliding and how much its own skin is stretching. A flat array of sensors reports a single lumped signal, and the three quantities cannot be recovered from it.
 
-A paper in *Science* on 30 May arranges the sensing elements in three dimensions rather than in a plane. The layout mimics the positions of Merkel cells and Ruffini endings in human skin, where receptors sit at different depths and orientations and therefore respond to different components of a deformation. A flat array reports one lumped signal, and three quantities cannot be recovered from it. A three-dimensional layout gives each component a different projection onto the same deformation, and the projections can be inverted.
+A paper in *Science* on 30 May arranges the sensing elements in three dimensions rather than in a plane. The layout mimics the positions of Merkel cells and Ruffini endings in human skin, where receptors sit at different depths and orientations and therefore respond to different components of a deformation. A three-dimensional layout gives each component a different projection onto the same deformation, and the projections can be inverted.
 
 Decoupling is the result. Normal force, shear force and strain each produce a distinguishable pattern across the array, so a single patch can report the three without a calibration that changes when the object changes. Merkel cells sit near the surface and Ruffini endings sit deeper, and their depths are why skin separates pressure from stretch.
 

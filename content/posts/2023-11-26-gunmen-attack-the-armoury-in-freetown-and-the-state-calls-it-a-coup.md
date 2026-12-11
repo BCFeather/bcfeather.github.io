@@ -8,7 +8,7 @@ description: "The soldiers who storm the barracks and free the prisoners of the 
 
 The gunmen attacked the armoury at the Wilberforce barracks in Freetown in the early hours of 26 November, and the shooting lasted through the morning, and the government declared the curfew and called the attempt a coup. The government declared the curfew and called the attempt a coup, and the officials said that the group had come with the trucks and the weapons.
 
-The men freed the prisoners of the Pademba Road prison and of the Central prison, and the videos showed the hundreds who walked out of the gates, and the police said that the officers had been killed at the posts and that the weapons had been taken. The police said that the officers had been killed at the posts and that the weapons had been taken, and the guards at the prison had fled.
+The men freed the prisoners of the Pademba Road prison and of the Central prison, and the videos showed the hundreds who walked out of the gates, and the police said that the officers had been killed at the posts and that the weapons had been taken.
 
 The army and the police pushed the group back in the afternoon, and the officials said that the twenty people had died in the fighting, and the curfew stayed in force for the days, and the airports reopened with the screening.
 

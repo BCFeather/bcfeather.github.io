@@ -14,6 +14,6 @@ Online sales rose 2.7 per cent, and the share was 14.6 per cent. The control gro
 
 Revolving credit rose 12 per cent in the year, and the delinquency rate on credit cards began to rise. The saving rate was 4.4 per cent in June, which is the lowest since 2008. Economists said households were borrowing to keep up, and that it could not last.
 
-Another large rise from the Fed was supported by the report. The bank had raised by 75 basis points in July, and traders priced a 75 point rise in September with 60 per cent probability. The rate reached 3 per cent in September and 4 per cent in November. Revolving credit rose 12 per cent in the year, and card delinquencies began to rise.
+Another large rise from the Fed was supported by the report. The bank had raised by 75 basis points in July, and traders priced a 75 point rise in September with 60 per cent probability. The rate reached 3 per cent in September and 4 per cent in November.
 
 Sales fell in the autumn. They fell 0.4 per cent in November and 0.8 in December, and the holiday season was weaker than expected. The volume fell 1 per cent for the year, and the rate reached 4.5 per cent in December. Sales recovered in the spring of 2023. They rose 0.6 per cent in March and 1 per cent in April, and the volume turned positive in the summer. The rate reached 5.25 per cent, and the consumer held up as wages rose. The holiday season was weaker than expected, and the volume fell 1 per cent.

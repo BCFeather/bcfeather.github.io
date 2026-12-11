@@ -6,7 +6,7 @@ categories: [business]
 description: "Battery swapping survived as a business where charging could not: in taxi fleets, in heavy trucks, and now along the highways that connect them."
 ---
 
-A battery swap takes three minutes, about the time it takes to fill a petrol tank, and it is the only way to sell an electric car to someone who drives for a living. A taxi that is charging for forty minutes is not earning, and a driver who does two shifts a day cannot afford the pause. A swap takes about three minutes, roughly the time a petrol tank needs.
+A battery swap takes three minutes, about the time it takes to fill a petrol tank, and it is the only way to sell an electric car to someone who drives for a living. A taxi that is charging for forty minutes is not earning, and a driver who does two shifts a day cannot afford the pause.
 
 The business model is different from charging. A charging station sells electricity; a swap station owns the batteries and rents them out. That means the operator carries the capital cost of the packs, and it means the packs have to be standardized across the vehicles that use the station. Standardization is the hard part, and it is why the technology works in fleets before it works for the public.
 

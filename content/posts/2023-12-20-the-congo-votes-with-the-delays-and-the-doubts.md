@@ -10,7 +10,7 @@ The voters of the Democratic Republic of the Congo went to the polls on 20 Decem
 
 The president, Felix Tshisekedi, ran for the second term, and the opposition fielded the businessman Moise Katumbi and the former governor of Katanga and the other candidates, and the nine of them had the names on the ballot. The nine of them had the names on the ballot, and the rallies of the incumbent had filled the stadiums of the capital.
 
-The election had the observers of the church and of the civil society, and the missions of the region sent the teams, and the officials of the opposition said that the vote had been the one that the commission had organized for the incumbent. The officials of the opposition said that the vote had been the one that the commission had organized for the incumbent, and the observers said that the turnout had been the high one.
+The election had the observers of the church and of the civil society, and the missions of the region sent the teams, and the officials of the opposition said that the vote had been the one that the commission had organized for the incumbent.
 
 The east of the country has the war of the M23 and of the other groups, and the millions had no station in the zones that the rebels hold, and the officials said that the voting would be held in the parts that the army controls. The officials said that the voting would be held in the parts that the army controls, and the agencies said that the displacement had taken the millions from the lists.
 

@@ -14,4 +14,4 @@ Because the electronics are merged into a miniature fibre, fabrication scales wi
 
 Durability is the question a textile engineer will ask first. A fibre that survives weaving also has to survive washing, abrasion and the stretching that a knee or an elbow imposes a thousand times a day, and the paper reports the mechanical characterization rather than a laundry trial.
 
-Energy budget is modest by design. Harvesting ambient electromagnetic fields yields microwatts to milliwatts, which is enough for a display that updates occasionally and not enough for a radio that transmits continuously, so the applications are the ones where a garment reacts rather than computes. Harvesting ambient fields yields microwatts to milliwatts, enough for an occasional display and not enough for a radio that transmits continuously.
+Energy budget is modest by design. Harvesting ambient electromagnetic fields yields microwatts to milliwatts, which is enough for a display that updates occasionally and not enough for a radio that transmits continuously, so the applications are the ones where a garment reacts rather than computes.

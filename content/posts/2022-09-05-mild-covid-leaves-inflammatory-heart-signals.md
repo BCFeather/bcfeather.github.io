@@ -12,7 +12,7 @@ Serial cardiac assessments in 346 individuals with COVID-19 and no previous card
 
 At baseline, 73 per cent reported cardiac symptoms, including exertional dyspnea in 62 per cent, palpitations in 28 per cent, atypical chest pain in 27 per cent and syncope in 3 per cent, and symptomatic individuals had higher heart rates and higher imaging values or contrast accumulation. A rare structural finding in a symptomatic group redirects attention to function and to inflammation, and the redirection is the interpretable result.
 
-Structural heart disease and high levels of injury or dysfunction biomarkers were rare, which is the result that separates this cohort from myocarditis. A rare structural finding in a symptomatic group is a finding that redirects attention to function and to inflammation. A diffuse signal is one that a focal reading would miss, and a biopsy cannot sample an organ-wide pattern.
+Structural heart disease and high levels of injury or dysfunction biomarkers were rare, which is the result that separates this cohort from myocarditis. A diffuse signal is one that a focal reading would miss, and a biopsy cannot sample an organ-wide pattern.
 
 At follow-up, 57 per cent still had symptoms, and diffuse myocardial oedema was more pronounced in those who remained symptomatic than in those who improved. Female sex and diffuse myocardial involvement at baseline independently predicted symptoms at follow-up. A hypothesis that explains a correlation is the best an observational imaging study can produce, and the paper presents it as one.
 

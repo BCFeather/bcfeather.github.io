@@ -10,7 +10,7 @@ The Security Council voted on 18 October on the resolution that Brazil had draft
 
 The vote was the first that the council held on the war that began on 7 October, and the draft had been weakened twice to keep the American delegation at the table, and the final text dropped the demand for the ceasefire and kept the language of the pauses.
 
-The British delegation abstained, and so did the Russian one, and the ambassador of Brazil said after the vote that the silence of the council would be read as the licence for the operations, and the ambassador of the United States said that the text did not mention the right of the country to defend itself. The ambassador of the United States said that the text did not mention the right of the country to defend itself, and the council stood for a minute of silence.
+The British delegation abstained, and so did the Russian one, and the ambassador of Brazil said after the vote that the silence of the council would be read as the licence for the operations, and the ambassador of the United States said that the text did not mention the right of the country to defend itself.
 
 The veto came the day after the strike on the hospital in Gaza that the two sides blamed on each other, and the meeting was postponed after the delegates learned of the blast, and the council stood for a minute of silence. The General Assembly met on the following days, and the resolution that the Jordanian delegation put forward asked for the truce and won a hundred and twenty votes against fourteen, and the Israeli government said that the assembly had passed a text that did not condemn the attackers.
 

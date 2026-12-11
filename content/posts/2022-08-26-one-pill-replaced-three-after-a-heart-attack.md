@@ -18,4 +18,4 @@ A reduction of three percentage points in a composite over three years is the si
 
 The benefit works through adherence, because the individual components are the ones that guidelines already recommend at the same doses. A trial that changes the packaging and not the molecules is a trial that isolates the behavioural component of a pharmacological therapy, and the isolation is the design.
 
-A fixed dose, which means that titration is replaced by a choice among three strengths, and the simplification is the part that a prescriber has to accept. A simpler regimen that works better is an argument that a health system can act on, because the cost of the pill is lower than the cost of the three. A simpler regimen that works better is an argument a health system can act on, because the pill costs less than the three it replaces.
+A fixed dose, which means that titration is replaced by a choice among three strengths, and the simplification is the part that a prescriber has to accept. A simpler regimen that works better is an argument that a health system can act on, because the cost of the pill is lower than the cost of the three.

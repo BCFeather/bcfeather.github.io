@@ -10,7 +10,7 @@ Yibin sits where the Min and the Jinsha rivers meet to form the Yangtze, and for
 
 The something else is batteries. The city's industrial zone now holds plants that make cathode material, separators, electrolyte and cells, and the cluster employs tens of thousands of people. It began when a large battery manufacturer chose the site in 2019, drawn by the hydropower, the river transport and the empty industrial land. Cathode material, separators, electrolyte and cells are all made inside one zone, which shortens the supply chain to a few kilometres.
 
-Conversion was deliberate. The provincial government designated the zone, the city assembled land, and the grid built a transmission corridor to bring the hydropower from the Jinsha cascades. A battery plant is an electricity-intensive factory, and a region with surplus hydroelectricity has an advantage that a region without it cannot match. An industrial zone was designated, land was assembled, and a transmission corridor was built to the cascades.
+Conversion was deliberate. The provincial government designated the zone, the city assembled land, and the grid built a transmission corridor to bring the hydropower from the Jinsha cascades. A battery plant is an electricity-intensive factory, and a region with surplus hydroelectricity has an advantage that a region without it cannot match.
 
 The workforce came from the coal economy. Miners and paper-mill workers were retrained, and the average age of the new workforce is younger than the old one, because the plants recruited from the vocational schools that the city expanded at the same time. A production line needs people who can follow a protocol, and a coal town has people who can.
 

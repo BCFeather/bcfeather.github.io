@@ -12,7 +12,7 @@ The fencing is now being reconsidered in a few cities. A reservoir with a protec
 
 Change is about the value of water as landscape. A reservoir that nobody can see is a piece of infrastructure; one that people can walk beside becomes a park, and a park raises the value of the land around it. The municipalities have noticed, and the notices are the reason the fences are coming down. A park raises the value of the land around it, and the municipalities have noticed.
 
-The risk is real and manageable. The pollution that matters is not the litter but the nutrients, and a buffer strip of reeds between the path and the water removes most of them. The buffer costs money to plant and to maintain, and it is cheaper than a fence. A buffer strip of reeds between the path and the water removes most of the nutrients, and it is cheaper than a fence. A fishing ban and a building ban upstream were accepted by the county because the reservoir now has visitors.
+The risk is real and manageable. The pollution that matters is not the litter but the nutrients, and a buffer strip of reeds between the path and the water removes most of them. The buffer costs money to plant and to maintain, and it is cheaper than a fence. A fishing ban and a building ban upstream were accepted by the county because the reservoir now has visitors.
 
 Access also changes the politics. A reservoir that is closed is a facility that the city's residents pay for and never see; one that is open is a facility they will defend. A community that walks beside a reservoir is a community that objects when a factory proposes to build upstream.
 

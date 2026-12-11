@@ -16,6 +16,6 @@ Primary outcome was the utility-weighted modified Rankin score at 180 days, a sc
 
 Splitting by location gives the finding a clinician will use. Patients with a lobar haemorrhage had a difference of 0.127, while those with a basal ganglia haemorrhage had a difference of minus 0.013. Death within 30 days was 9.3 per cent with surgery and 18.0 per cent without, and five surgical patients, 3.3 per cent, had postoperative rebleeding with neurological deterioration.
 
-Anatomy offers a reason. A lobar clot sits near the cortex, where a catheter can reach it through a small corridor and where the tissue it displaces is less eloquent. A basal ganglia clot sits among motor fibres, and a device that passes through them can cost more than the clot does. A lobar clot sits near the cortex, where a catheter reaches it through a short corridor and displaces less eloquent tissue.
+Anatomy offers a reason. A lobar clot sits near the cortex, where a catheter can reach it through a small corridor and where the tissue it displaces is less eloquent. A basal ganglia clot sits among motor fibres, and a device that passes through them can cost more than the clot does.
 
 Practice will change unevenly. Centres that already run a minimally invasive programme have a new indication, and centres without one have to decide whether the lobar benefit justifies the equipment and the learning curve. The trial's own answer is that the operation is worth it for one location and unproven for the other.

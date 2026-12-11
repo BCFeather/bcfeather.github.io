@@ -12,7 +12,7 @@ Industry was the weakest. The index for manufacturing fell to minus 6, and it ha
 
 Institute economists said the economy was heading for a recession. It forecast growth of 2.3 per cent for the year, and it said the second half would be weaker than the first. Its economist said the gas supply was the largest risk, and that a stoppage would cost 3 points of output.
 
-Gas was the reason. The flow through the Nord Stream pipeline had fallen to 40 per cent of capacity in June, and it was cut to 20 per cent in July. The government had begun to fill its storage, and it reached 80 per cent in September. Gas through the Nord Stream pipeline fell to 40 per cent of capacity in June, and to 20 in July.
+Gas was the reason. The flow through the Nord Stream pipeline had fallen to 40 per cent of capacity in June, and it was cut to 20 per cent in July. The government had begun to fill its storage, and it reached 80 per cent in September.
 
 Measures to cut demand included a 9 euro monthly transport ticket and a three month cut in fuel tax. It also said it would restart coal plants, and that it would extend the life of three nuclear ones. The survey covers 9,000 firms, and it is published in the last week of each month. Its reading is watched as a sign of the industrial cycle, because it asks firms about their expectations and their current conditions. It has been published since 1949. Coal plants would be restarted, and the life of three nuclear ones would be extended. The measures cost 30 billion euros, and the government said it would extend them if needed.
 

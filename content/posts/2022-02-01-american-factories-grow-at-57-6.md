@@ -12,7 +12,7 @@ Prices kept climbing. The price index was 76.1, and it had been 77.5. Firms repo
 
 Deliveries were slow. The supplier deliveries index was 64.4, and the order backlog had grown for seven months. Firms said they had 60 days of parts on hand, and that they wanted 90. One machinery maker said it had rented warehouse space to store unfinished goods while it waited for motors. The price index was 76.1 against 77.5, and firms reported paying 12,000 dollars for a container.
 
-Employment was firm. The index was 54.5, and firms said they had added staff for a fifth month. The survey said 4 per cent of the workforce had been absent in January, and that the Omicron wave had cut shifts. Wages rose for a tenth month, and the index for prices paid by service firms had also risen. Deliveries were slow, and the backlog had grown for seven months. One machinery maker rented warehouse space to store goods while it waited for motors.
+Employment was firm. The index was 54.5, and firms said they had added staff for a fifth month. The survey said 4 per cent of the workforce had been absent in January, and that the Omicron wave had cut shifts. Wages rose for a tenth month, and the index for prices paid by service firms had also risen. Deliveries were slow, and the backlog had grown for seven months.
 
 Economists said the rebuilding of inventories would carry the year, and that the shortage of chips would ease in the second half. The sector added 300,000 jobs in 2021, and output rose 5 per cent. The Federal Reserve had signalled a rate rise in March, and the survey's author said demand would hold. Four per cent of the workforce was absent in January, and wages rose for a tenth month.
 

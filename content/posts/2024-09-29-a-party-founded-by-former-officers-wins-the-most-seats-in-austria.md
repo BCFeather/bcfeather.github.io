@@ -12,7 +12,7 @@ Campaign was about migration and about the economy. The party's posters promised
 
 Governing coalition paid for its record. The two parties that had shared power for five years were divided on fiscal policy and on the pandemic, and the inflation that followed the war in Ukraine hit the households that the coalition had promised to protect. A coalition that governs through a crisis is a coalition that owns the crisis.
 
-Arithmetic is the puzzle. A majority requires at least two parties, and the two that lost have said they will not enter a government with the winner, which means the alternative is a coalition of three that would be fragile. A party that wins and cannot govern is a party that has won a mandate without winning the office. A majority requires at least two parties, and the two that lost have said they will not enter a government with the winner, which leaves a coalition of three as the only alternative.
+Arithmetic is the puzzle. A majority requires at least two parties, and the two that lost have said they will not enter a government with the winner, which means the alternative is a coalition of three that would be fragile. A party that wins and cannot govern is a party that has won a mandate without winning the office.
 
 Presidency is the other institution. An office that is ceremonial in normal times is an office that decides in abnormal ones. The federal president has said that he will not appoint a chancellor who cannot find a majority, and the constitution gives him latitude in a situation the framers did not anticipate.
 
