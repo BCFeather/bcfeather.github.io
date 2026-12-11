@@ -6,7 +6,7 @@ categories: [news]
 description: "The report of the European executive gives the two countries the green light for the accession negotiations and Georgia the candidate status, and the leaders will decide in December."
 ---
 
-European Commission published its report on the enlargement on 8 November, and recommended that the council open the accession negotiations with Ukraine and with Moldova. The European Commission published its report on the enlargement on 8 November and recommended that the council open the accession negotiations with Ukraine and with Moldova, and it recommended the candidate status for Georgia. The report recommended the candidate status for Georgia, and it said that the work on the remaining conditions would continue through the next year.
+The European Commission published its report on the enlargement on 8 November and recommended that the council open the accession negotiations with Ukraine and with Moldova, and it recommended the candidate status for Georgia. The report recommended the candidate status for Georgia, and it said that the work on the remaining conditions would continue through the next year.
 
 Report said that Ukraine had completed the four of the seven conditions that the commission had set, and it named the reform of the courts and the fight against the corruption. The report said that Ukraine had completed the four of the seven conditions that the commission had set, and it named the reform of the courts and the fight against the corruption and the law on the national minorities, and it said that the work on the remaining three would continue.
 

@@ -14,7 +14,7 @@ Selectivity is the trick. A broadband emitter radiates across the whole infrared
 
 Structure handles the solar side. A nano-micro hybrid fibrous architecture produces strong Mie scattering, and the fabric reflects 0.97 of the solar spectrum, which is the figure that keeps a wearer from being heated by the sun in the first place. Mie scattering from a nano-micro fibrous structure reflects 0.97 of the solar spectrum.
 
-Placed vertically in a simulated outdoor urban scenario during the day, the fabric ran 2.3 degrees Celsius cooler than a solar-reflecting broadband emitter. A vertical orientation is the realistic one for clothing, and a simulation of an urban canyon is a harder test than a rooftop under an open sky. A vertical orientation is the realistic one for clothing, and an urban canyon is a harder test than a rooftop under open sky.
+Placed vertically in a simulated outdoor urban scenario during the day, the fabric ran 2.3 degrees Celsius cooler than a solar-reflecting broadband emitter. A vertical orientation is the realistic one for clothing, and a simulation of an urban canyon is a harder test than a rooftop under an open sky.
 
 Wearability is the constraint that separates a textile from a coating. The fabric has to drape, breathe and survive washing, and the paper reports mechanical and comfort properties alongside the optical ones. A textile has to drape, breathe and survive washing, and the paper reports those properties alongside the optical ones. Washing removes the surface chemistry that sets the emissivity, and a coating that survives a hundred cycles is the version a manufacturer needs.
 
