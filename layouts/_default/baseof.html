@@ -12,7 +12,7 @@
           </main>
           <aside aria-label="Panel" id="panel-wrapper" class="col-xl-3 ps-2 text-muted">
             <div class="access">
-              {{ partial "update-list.html" . }}
+              {{ partialCached "update-list.html" . "all" }}
             </div>
             {{ block "panel" . }}{{ end }}
           </aside>
