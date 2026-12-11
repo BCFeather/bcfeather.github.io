@@ -14,6 +14,6 @@ War cut confidence. The survey said the consumers had reported the invasion as a
 
 A fall to 95.7 in June as petrol reached 5 dollars a gallon, and it was the lowest since 2021. The survey said the expectations had fallen 15 points, and that the buying plans had fallen. The bank raised rates by 75 basis points in June. Expectations fell 15 points, and buying plans fell, by June. The index was the lowest since 2021.
 
-A rise to 103.2 in August as petrol fell, and it fell to 95.3 in July. The survey said the consumers expected the inflation to fall, and that the buying plans had risen 5 points. The index was 109 in December 2023, and 112 in November 2024. The survey said the inflation had fallen to 2.9 per cent, and that the consumers were the most confident since 2021. Consumers expected inflation to fall, and buying plans rose 5 points.
+A rise to 103.2 in August as petrol fell, and it fell to 95.3 in July. The survey said the consumers expected the inflation to fall, and that the buying plans had risen 5 points. The index was 109 in December 2023, and 112 in November 2024. The survey said the inflation had fallen to 2.9 per cent, and that the consumers were the most confident since 2021.
 
 Expectations rose 20 points in 2024, and that the buying plans for homes had risen. The group said the consumers had spent more in 2024, and that the savings rate had fallen. Inflation fell to 2.9 per cent, and confidence reached its best since 2021. Buying plans for homes rose, and the savings rate fell in 2024.

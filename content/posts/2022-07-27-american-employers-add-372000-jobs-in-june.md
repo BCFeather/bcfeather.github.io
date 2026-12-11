@@ -6,7 +6,7 @@ categories: [economy]
 description: "The report published on 8 July showed hiring holding up and unemployment at 3.6 per cent."
 ---
 
-Employers added 372,000 jobs in June, the government reported on 8 July, and the figure was above the 268,000 forecast. The unemployment rate stayed at 3.6 per cent, and it had been there for four months. The previous two months were revised down by 74,000 in total, and the three-month average was 375,000. The three-month average was 375,000, and the previous months were revised down by 74,000.
+Employers added 372,000 jobs in June, the government reported on 8 July, and the figure was above the 268,000 forecast. The unemployment rate stayed at 3.6 per cent, and it had been there for four months. The previous two months were revised down by 74,000 in total, and the three-month average was 375,000.
 
 Hiring was broad. Professional services added 74,000 jobs, and health care 57,000. Leisure and hospitality added 67,000, and the sector was still 1 million below its level of 2020. Construction added 13,000, and manufacturing 29,000. Government added 8,000, and retail lost 4,000. Wages rose 5.1 per cent in the year, and they had risen 5.3 in May. The monthly gain was 0.3 per cent, and it had been 0.4. Economists said the figure showed that pay was not chasing prices, and that the market was cooling slowly. Its measure of employment, adjusted to the payroll concept, showed a gain of 288,000.
 

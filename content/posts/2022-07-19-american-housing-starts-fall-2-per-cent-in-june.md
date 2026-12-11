@@ -6,7 +6,7 @@ categories: [economy]
 description: "The report published on 19 July showed builders pulling back as rates rose above 5.5 per cent."
 ---
 
-Housing starts fell 2 per cent in June to an annual rate of 1.56 million, the Commerce Department reported on 19 July. The figure was above the 1.48 million forecast, and the May figure was revised up to 1.59 million. Permits fell 0.6 per cent to 1.69 million, and they were 14 per cent below their peak. The figure was above the forecast, and the May number was revised up to 1.59 million.
+Housing starts fell 2 per cent in June to an annual rate of 1.56 million, the Commerce Department reported on 19 July. The figure was above the 1.48 million forecast, and the May figure was revised up to 1.59 million. Permits fell 0.6 per cent to 1.69 million, and they were 14 per cent below their peak.
 
 Single family starts fell 8 per cent, and multi family rose 10. The multi family figure reached 600,000, which is the highest since 1986, because builders had started apartments before the rates rose. Completions fell 4 per cent to 1.36 million, and they were below starts. The gap meant the pipeline was growing, and economists said the completions would rise in the autumn. The average time to build had risen to 9 months from 7. Units under construction were 1.7 million, a record, because builders had started before the rates rose.
 

@@ -12,7 +12,7 @@ The tennis was unusual for a clay-court final. Both players served at a level th
 
 Sinner had the match on his racket. Three match points in the fourth set, all on his serve, all lost, and the fourth set went to a tie-break that Alcaraz won. Sports psychology has a name for what happens after that, and the name is not flattering to the player who let it slip. A fourth set that lasts seventy minutes and ends in a tie-break is a set that changes who believes what.
 
-The result rebalances a rivalry. Sinner had won the previous three meetings, including a final, and the question before the tournament was whether Alcaraz could still beat him on a surface where the Italian's flat hitting is most dangerous. The answer took five hours to arrive, and it arrived with a forehand that landed on the line. Sinner had won the previous three meetings, including a final, and the question was whether the Spaniard could still beat him.
+The result rebalances a rivalry. Sinner had won the previous three meetings, including a final, and the question before the tournament was whether Alcaraz could still beat him on a surface where the Italian's flat hitting is most dangerous. The answer took five hours to arrive, and it arrived with a forehand that landed on the line.
 
 For the tour, the match is a commercial asset. Two players in their early twenties, from Spain and Italy, playing a final that lasts five hours, is the kind of event that a sport with an ageing audience needs. The broadcast numbers in Europe were the highest for a clay final in a decade.
 

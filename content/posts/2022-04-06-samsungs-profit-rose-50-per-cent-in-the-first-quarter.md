@@ -16,4 +16,4 @@ It said the memory prices had fallen 20 per cent, and that the phones had sold 6
 
 It said it would cut output 20 per cent, and that the demand would recover in the second half. The company's profit fell 80 per cent in the first quarter of 2023, and it said the memory prices had fallen 50 per cent. Memory prices fell 20 per cent, and phones sold 60 million units.
 
-The company's profit rose 10 per cent in 2024 as the artificial intelligence demand grew. The company said it would invest 30 billion dollars in 2025, and that the chips would grow 20 per cent. Profit fell 80 per cent in early 2023 as memory prices halved. Output was cut 20 per cent, and demand was expected to recover. Profit rose 10 per cent in 2024 on artificial intelligence demand.
+The company's profit rose 10 per cent in 2024 as the artificial intelligence demand grew. The company said it would invest 30 billion dollars in 2025, and that the chips would grow 20 per cent. Profit fell 80 per cent in early 2023 as memory prices halved. Output was cut 20 per cent, and demand was expected to recover.

@@ -6,7 +6,7 @@ categories: [news]
 description: "The third attempt of the year succeeds, and the launch after the failures of May and August gives the country the eye that Kim promised, and the neighbours answer by suspending the military pact."
 ---
 
-North Korea launched a rocket that put a satellite into orbit on 21 November, and the state media said that the military reconnaissance satellite had reached the orbit and had begun the transmissions, and the launch was the third attempt of the year. The state media said that the military reconnaissance satellite had reached the orbit and had begun the transmissions, and the launch was the third attempt of the year.
+North Korea launched a rocket that put a satellite into orbit on 21 November, and the state media said that the military reconnaissance satellite had reached the orbit and had begun the transmissions, and the launch was the third attempt of the year.
 
 Two earlier launches had failed in May and in August, and the engineers had blamed the engines and the stage separation. The two earlier launches had failed in May and in August, and the engineers had blamed the engines and the stage separation, and the officials said that the Russian help had been the part of the third mission that worked.
 
@@ -16,6 +16,6 @@ The launch came after the summit with the Russian president at the cosmodrome, a
 
 South Korean government suspended the part of the military agreement of 2018 that had limited the surveillance along the border. The South Korean government suspended the part of the military agreement of 2018 that had limited the surveillance along the border, and it said that the step was the answer to the launch, and the North said that it would rebuild the posts that the pact had removed.
 
-Security Council met in the week and the American delegation said that the launch had violated the resolutions. The Security Council met in the week and the American delegation said that the launch had violated the resolutions, and the Russian and the Chinese delegations blocked the statement, and the diplomats said that the panel of the sanctions had ended the work in the year. The Russian and the Chinese delegations blocked the statement, and the diplomats said that the panel of the sanctions had ended the work in the year.
+Security Council met in the week and the American delegation said that the launch had violated the resolutions. The Security Council met in the week and the American delegation said that the launch had violated the resolutions, and the Russian and the Chinese delegations blocked the statement, and the diplomats said that the panel of the sanctions had ended the work in the year.
 
-What the launch has done is to give the country the eye that the leader had promised at the congress, and the analysts said that the images would test the intelligence of the neighbours, and the officials said that the satellite would be the part of the arsenal that the talks of the next year would address. The analysts said that the images would test the intelligence of the neighbours, and the officials said that the satellite would be the part of the arsenal that the talks of the next year would address.
+What the launch has done is to give the country the eye that the leader had promised at the congress, and the analysts said that the images would test the intelligence of the neighbours, and the officials said that the satellite would be the part of the arsenal that the talks of the next year would address.

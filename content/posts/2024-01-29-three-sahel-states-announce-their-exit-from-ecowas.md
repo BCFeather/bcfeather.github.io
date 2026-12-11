@@ -14,7 +14,7 @@ Sanctions were the measure the juntas answered. The borders were closed after th
 
 Russia is the partner the capitals name in the communiqués. The mercenary units have been in Mali since 2021, the deals on the mineral rights have followed, and the foreign ministers have been received in Moscow. A rupture with the bloc is one that the alternative partners have been preparing for.
 
-The economics is what the exit costs the region. The three states hold about 70 million of the 400 million people in the bloc, the corridor through Ghana and Togo carries the fuel, and the currency union in the west has been the anchor for the trade. A landlocked state outside the community is one where the ports become the foreign policy. The corridor through Togo and Ghana carries the fuel for the three.
+The economics is what the exit costs the region. The three states hold about 70 million of the 400 million people in the bloc, the corridor through Ghana and Togo carries the fuel, and the currency union in the west has been the anchor for the trade. A landlocked state outside the community is one where the ports become the foreign policy.
 
 Migration is what the European capitals will count. The routes north have been run through Niger, the camps have been funded by the European Union, and the border management has been the contract with the bloc. A withdrawal is one that the agreements on the migration will need to be rewritten. The European funds for the border posts run to 2026.
 

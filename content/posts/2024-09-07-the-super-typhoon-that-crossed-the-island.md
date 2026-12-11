@@ -10,7 +10,7 @@ Typhoon Yagi formed in the South China Sea in the first week of September and st
 
 The island closed before the wind arrived. Schools shut, flights were cancelled, the bridge to the mainland was closed. Fishing fleet was ordered into harbour two days ahead. The power went out in the counties. A grid that carries a storm load loses lines to fallen trees and to the salt that the wind carries. A county that is repaired in a day is a county with a small population.
 
-Across the gulf the storm hit the mainland, then crossed the border into Vietnam. A plantation of areca and banana on the eastern coast was flattened in an afternoon. Trees that produce the fruit take four years to grow back. The storm crossed the gulf and hit the mainland, then crossed the border into Vietnam. Damage there was worse, because the storm met a coast that was lower and a population that was less prepared.
+Across the gulf the storm hit the mainland, then crossed the border into Vietnam. A plantation of areca and banana on the eastern coast was flattened in an afternoon. Trees that produce the fruit take four years to grow back. Damage there was worse, because the storm met a coast that was lower and a population that was less prepared.
 
 Rainfall was the second hazard. A storm that has slowed over land drops five hundred millimetres in two days. A hillside that loses its cover sends a flood down a valley that has a village in it. The evacuations worked better than the buildings. A programme that moves people out of the low-lying districts before a storm has been run for a decade. Death toll in the province was lower than in a comparable storm ten years ago.
 

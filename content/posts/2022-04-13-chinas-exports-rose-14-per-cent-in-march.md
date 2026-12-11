@@ -16,4 +16,4 @@ A rise of 3.9 per cent came in April, and they rose 16 in May. The office said t
 
 Exports rose 10 per cent in 2022, and the surplus reached 870 billion dollars. The office said the cars had risen 80 per cent, and that the electronics had risen 5. The April figure was cut by 5 points by the Shanghai lockdown. The office said the ports recovered in June.
 
-A fall of 8.7 per cent came in November, and the surplus fell to 70 billion dollars. The office said the demand from Europe had fallen, and that the lockdowns had cut the output. The office said the exports had fallen 5 per cent in 2023, and that the cars had risen 60 per cent. The surplus reached 870 billion dollars in 2022. The office said demand from Europe had fallen.
+A fall of 8.7 per cent came in November, and the surplus fell to 70 billion dollars. The office said the demand from Europe had fallen, and that the lockdowns had cut the output. The office said the exports had fallen 5 per cent in 2023, and that the cars had risen 60 per cent. The surplus reached 870 billion dollars in 2022.

@@ -16,4 +16,4 @@ The monsoon matters beyond the coast. The moisture that enters over the South Ch
 
 Year-to-year variability is large. El Niño years tend to delay the burst, La Niña years to advance it, and the Indian Ocean dipole adds another influence that forecasters are still learning to weight. A seasonal forecast that gets the burst wrong is wrong about everything downstream, which is why the date is watched so closely.
 
-What the burst does to the coast is produce a rhythm. The afternoon showers, the humidity that does not lift, the mould on the walls, and the towels that never dry: these are the ordinary consequences of a wind change over a sea a thousand kilometres away. The afternoon showers, the humidity that does not lift and the towels that never dry are its ordinary consequences.
+What the burst does to the coast is produce a rhythm. The afternoon showers, the humidity that does not lift, the mould on the walls, and the towels that never dry: these are the ordinary consequences of a wind change over a sea a thousand kilometres away.

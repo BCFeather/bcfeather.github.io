@@ -6,7 +6,7 @@ categories: [economy]
 description: "The prize went to three researchers who used the way colonial institutions were imposed to argue that the rules a society lives under decide its prosperity."
 ---
 
-Economics prize was awarded on 14 October to three researchers whose work links the quality of a country's institutions to its income, and whose central method was to compare regions where a colonial power imposed different systems within the same territory. The prize recognizes an argument that has become the mainstream explanation of divergence. The economics prize was awarded on 14 October to three researchers whose work links the quality of a country's institutions to its income.
+Economics prize was awarded on 14 October to three researchers whose work links the quality of a country's institutions to its income, and whose central method was to compare regions where a colonial power imposed different systems within the same territory. The prize recognizes an argument that has become the mainstream explanation of divergence.
 
 Method is the contribution. A comparison between countries is confounded by geography, culture and history, and the researchers used cases in which the same colonizer drew different boundaries or set different rules to isolate the effect of the rules themselves. A natural experiment is a comparison that the world has already run.
 

@@ -16,4 +16,4 @@ Producer prices rose 33.6 per cent in March, and 38.5 in August. The office said
 
 A rate of 22 per cent in December fell to 3.5 by March 2023. The office said the energy had fallen 20 per cent, and that the food had risen 10. The bank raised to 4 per cent in September 2023. Energy fell 20 per cent, food rose 10, and the bank reached 4 per cent in September 2023.
 
-A rate of 1.4 per cent in December 2023 fell to 0.2 in 2024. The office said the prices had fallen for six months, and that the gas had fallen 50 per cent. The office said the producer prices had risen 2 per cent in 2024, and that the energy had risen 5 per cent. Prices fell for six months, and gas fell 50 per cent. Producer prices rose 2 per cent in 2024, and energy 5.
+A rate of 1.4 per cent in December 2023 fell to 0.2 in 2024. The office said the prices had fallen for six months, and that the gas had fallen 50 per cent. The office said the producer prices had risen 2 per cent in 2024, and that the energy had risen 5 per cent.

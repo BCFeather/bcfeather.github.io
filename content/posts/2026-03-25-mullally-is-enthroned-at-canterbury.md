@@ -12,7 +12,7 @@ The appointment is the one the crown made on the advice of the commission. The v
 
 Career came from the NHS wards. Mullally trained as the nurse, she ran the cancer services in the London trusts, and she was the chief nursing officer before the ordination in 2001. A primate from the wards is one whose priorities have been the hospitals and the care of the dying. She was ordained in 2001.
 
-The church is the one she inherits divided. The communion has been split over the sexuality since 2023, the Anglican provinces of the global south have been refusing the communion with the provinces that ordain the gay clergy, and the general synod has been deadlocked on the prayers of the blessing. A primate of a divided communion is one whose first work is the table. The synod has been deadlocked since 2023. The global south provinces number 25.
+The church is the one she inherits divided. The communion has been split over the sexuality since 2023, the Anglican provinces of the global south have been refusing the communion with the provinces that ordain the gay clergy, and the general synod has been deadlocked on the prayers of the blessing. A primate of a divided communion is one whose first work is the table. The global south provinces number 25.
 
 Establishment is what the office still carries. The archbishop sits in the House of Lords, crowns the monarch, and speaks for the church in the national debate, and the disestablishment has been the argument of the secularists at each vacancy. An office of the state and the church is one that the two constituencies read differently. The lords sit with the bishops.
 

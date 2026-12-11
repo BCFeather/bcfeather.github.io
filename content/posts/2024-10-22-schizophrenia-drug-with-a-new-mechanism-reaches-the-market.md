@@ -16,4 +16,4 @@ Cost is the problem. The list price is high and the insurers have begun to requi
 
 Supply is the second constraint. The combination requires a controlled manufacturing process, and the company has said that it expects a gradual launch. A launch that is gradual is a launch that the pharmacies will experience as a shortage. The combination requires a controlled manufacturing process, and the company has said it expects a gradual launch, which the pharmacies will experience as a shortage.
 
-What the approval shows is that psychiatry has been treating its most common serious illness with the same mechanism since the 1950s, and the arrival of a different one is the kind of change that a field takes years to absorb. Psychiatry has treated its most common serious illness with the same mechanism since the 1950s, and a different one is the kind of change a field takes years to absorb.
+What the approval shows is that psychiatry has been treating its most common serious illness with the same mechanism since the 1950s, and the arrival of a different one is the kind of change that a field takes years to absorb.

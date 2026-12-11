@@ -6,9 +6,9 @@ categories: [business]
 description: "The chipmaker reported revenue of 6.8 billion dollars and doubled its accelerator sales, and the market marked the stock down because the guidance was not the biggest number on the page."
 ---
 
-AMD reported revenue of 6.8 billion dollars for the third quarter, up eighteen per cent from a year earlier, and said its data-centre business had reached 3.5 billion, driven by the accelerators it sells for artificial intelligence. The shares fell after the release. The chipmaker said its data-centre business had reached 3.5 billion, driven by the accelerators it sells for artificial intelligence.
+AMD reported revenue of 6.8 billion dollars for the third quarter, up eighteen per cent from a year earlier, and said its data-centre business had reached 3.5 billion, driven by the accelerators it sells for artificial intelligence. The shares fell after the release.
 
-Expectations were the problem. A company whose stock has doubled during the year is a company that has to beat the highest estimate rather than the average one, and the guidance for the next quarter was above consensus but below the most bullish forecast. A valuation that assumes a beat is a valuation that a good quarter disappoints. A company whose stock has doubled during the year has to beat the highest estimate rather than the average one, and the guidance for the next quarter was above consensus but below the most bullish forecast.
+Expectations were the problem. A company whose stock has doubled during the year is a company that has to beat the highest estimate rather than the average one, and the guidance for the next quarter was above consensus but below the most bullish forecast. A valuation that assumes a beat is a valuation that a good quarter disappoints.
 
 Comparison is unavoidable. The larger competitor in the same market reported revenue several times larger from the same segment, and the analysts asked on the call why the gap had not narrowed. A market that is dominated by one supplier is a market in which the second is judged against the first.
 

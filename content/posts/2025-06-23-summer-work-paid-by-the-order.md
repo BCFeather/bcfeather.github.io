@@ -6,11 +6,11 @@ categories: [society]
 description: "Students who take summer work in delivery, retail and hospitality earn by the hour, and the hours are the part that the contracts never quite specify."
 ---
 
-Summer work for students is mostly in three sectors: food delivery, retail and hospitality. The pay is hourly or per order, the contracts are short, and the hours are the part that nobody specifies precisely, because the employers want flexibility and the students want money. The pay is hourly or per order, the contracts are short, and the hours are the part that nobody specifies precisely.
+Summer work for students is mostly in three sectors: food delivery, retail and hospitality. The pay is hourly or per order, the contracts are short, and the hours are the part that nobody specifies precisely, because the employers want flexibility and the students want money.
 
 Delivery is the largest. A student rider signs up through an app, receives a uniform and a box, and is paid per order with a subsidy for bad weather and for late-night shifts. The work is physically hard and the pay is better than a shop assistant's, which is why the platforms attract students who are willing to ride in the heat.
 
-Retail and hospitality pay less and are more predictable. A convenience store needs a night shift covered, a restaurant needs a dishwasher for the lunch rush, and the arrangement is a verbal agreement with a shift pattern written on a whiteboard. The student learns the pattern in a week and the manager learns which students will not turn up. A convenience store needs a night shift covered, and the arrangement is a verbal agreement with a shift pattern on a whiteboard.
+Retail and hospitality pay less and are more predictable. A convenience store needs a night shift covered, a restaurant needs a dishwasher for the lunch rush, and the arrangement is a verbal agreement with a shift pattern written on a whiteboard. The student learns the pattern in a week and the manager learns which students will not turn up.
 
 The legal position is ambiguous. A student who is not a full-time employee is usually treated as an intern or as a casual worker, and the labour contract that would guarantee minimum wage, overtime and injury cover does not apply. The platforms have insurance for riders, and the shops do not, which is why a fall from a scooter is the risk that everyone discusses.
 

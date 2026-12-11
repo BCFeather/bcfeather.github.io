@@ -10,7 +10,7 @@ Prices carried the profit. The company had raised the price of its cheapest car 
 
 Two plants opened in 2022, one near Berlin in March and one in Texas in April. The company said the plants would double capacity, and that the output would reach 2 million cars in 2023. Its shares fell 65 per cent in 2022 as the demand slowed. Prices of the cheapest car had risen 20 per cent in 2021, and again in 2022. The waiting list ran to six months, and the chief executive promised a cheaper model.
 
-Deliveries fell in the second quarter, and the company cut prices in China. It delivered 1.3 million cars in 2022, and it missed its target of 1.5. Its margin fell to 25 per cent in the fourth quarter, and its profit fell 40 per cent in 2023. Output was expected to reach 2 million cars in 2023, and shares fell 65 per cent in 2022. Deliveries fell in the second quarter, and prices were cut in China.
+Deliveries fell in the second quarter, and the company cut prices in China. It delivered 1.3 million cars in 2022, and it missed its target of 1.5. Its margin fell to 25 per cent in the fourth quarter, and its profit fell 40 per cent in 2023. Output was expected to reach 2 million cars in 2023, and shares fell 65 per cent in 2022.
 
 Further price cuts in 2023 brought the margin down to 18 per cent. It delivered 1.8 million cars, and it became the largest seller of electric cars. Deliveries of 1.3 million in 2022 missed the 1.5 million target, and the margin fell to 25 per cent. Profit fell 40 per cent in 2023, and the company became the largest seller of electric cars.
 

@@ -10,7 +10,7 @@ A cut of 15 basis points on 22 August took the five-year loan prime rate to 4.3 
 
 Mortgage costs follow the five-year rate, and a household with a 1 million yuan loan would save 1,000 yuan a year. The rate had been cut in May by 15 points, and the banks had cut their own rates in August. The average mortgage rate was 4.4 per cent, and it had been 5.5 in 2021.
 
-Sales of floor space fell 27 per cent in the first seven months, and investment fell 6.4. The property market was in crisis. Thirty developers had defaulted, and the buyers had stopped paying for homes that were not finished. The government had promised to finish the projects, and it had set up a fund of 200 billion yuan. Thirty developers had defaulted, and buyers had stopped paying for unfinished homes.
+Sales of floor space fell 27 per cent in the first seven months, and investment fell 6.4. The property market was in crisis. Thirty developers had defaulted, and the buyers had stopped paying for homes that were not finished. The government had promised to finish the projects, and it had set up a fund of 200 billion yuan.
 
 Economists said the bank was cautious because the property market could not be revived by cheap credit, and that the problem was confidence. The cut was smaller than the market had expected. The bank said it would keep the policy supportive, and that it would not flood the market with money. The bank had cut the one-year rate in January and in August, and it had cut the reserve ratio in April and in December. Its balance sheet had grown 10 per cent, and it said it would use the tools it had. Its governor said the economy faced headwinds, and that the policy would be targeted. The problem was confidence, and cheap credit could not revive it.
 
