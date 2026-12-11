@@ -6,7 +6,7 @@ categories: [news]
 description: "The nurse Lucy Letby was convicted at Manchester Crown Court on 18 August 2023 of murdering seven babies and attempting to murder six more in the neonatal unit of the Countess of Chester Hospital between 2015 and 2016."
 ---
 
-The jury at Manchester Crown Court convicted Lucy Letby on 18 August of murdering seven babies and attempting to murder six others, after a trial that lasted ten months and produced a verdict on most of the charges against her. She was thirty-three, a neonatal nurse who had trained at the hospital where she worked, and she is the most prolific female serial killer in modern British history. The judge sentenced her to a whole-life order three days later, which means she will never be released.
+The jury at Manchester Crown Court convicted Lucy Letby on 18 August of murdering seven babies and attempting to murder six others, after a trial that lasted ten months and produced a verdict on most of the charges against her. She was thirty-three, a neonatal nurse who had trained at the hospital where she worked, and she is the most prolific female serial killer in modern British history. Sentencing was set for the following week, and the judge had already indicated that a whole-life order was the starting point.
 
 A chart built the case. Consultants at the Countess of Chester noticed that deaths and collapses on the unit had risen sharply in 2015 and 2016, and that a single nurse was on duty for most of them. Prosecutors used the unit's own records, the insulin results in the blood of two twins, and the testimony of colleagues who described a nurse who stood watching when a baby's alarm sounded and told a doctor that the child was dying.
 
