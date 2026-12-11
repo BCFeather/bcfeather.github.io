@@ -1,0 +1,19 @@
+---
+slug: "four-years-of-the-emirate-leave-afghanistan-recognised-by-nobody"
+title: "Four years of the emirate leave Afghanistan recognised by nobody"
+date: "2025-08-15T10:00:00+08:00"
+categories: [news]
+description: "The anniversary of the Taliban's return finds a government that has stabilised the currency and the customs, closed secondary school to girls, and lost the aid that used to pay for the clinics."
+---
+
+Four years after the Taliban walked into Kabul on 15 August 2021, no state recognises the emirate, yet the movement governs a country of about forty million people through decrees that its ministry describes as Islamic law and its critics describe as a system of supervision. The anniversary is marked by aid agencies without money, by girls who finished primary school and went no further, and by a government that calls the bans matters of religion.
+
+Rules governing women have tightened in each of the four years rather than settling into a code that aid agencies could work with. Secondary school has been closed to girls since 2021 and universities since 2022, a law published in 2024 obliges women to cover themselves and to travel only with a male guardian, and a decree in December 2024 barred midwifery and nursing training, which removed the last route into paid work in health care. Aid agencies have kept clinics open where they could, and several have withdrawn from districts where they could not.
+
+Prices and revenue have stabilised at a low level, which the government counts as an achievement and its critics count as the new normal. The currency has held its value against the dollar for two years, customs revenue covers most of the running costs of the state, and the opium ban has cut a crop that once financed half the countryside, which shifted incomes towards the methamphetamine trade that replaced it. Humanitarian funding has fallen sharply, and the agencies that run clinics and food distributions have cut rations and staff.
+
+Returning refugees now carry the demographic weight of the anniversary, since the neighbours send back more people each year than the economy absorbs. Iran has pushed back or deported more than a million Afghans since 2023, Pakistan has expelled hundreds of thousands over the same period, and the returnees arrive in a country with no housing programme and little work. The western provinces have absorbed most of them, and the agencies that might have helped are the ones whose budgets were cut first.
+
+Violence has changed shape rather than disappeared, since the attacks that matter now come from inside the country as much as from its borders. Attacks claimed by Islamic State Khorasan have killed worshippers at mosques and travellers at checkpoints, the crossing with Pakistan has been shut for weeks at a time after clashes at Torkham, and Taliban forces have fought Pakistani troops along a line that Kabul refuses to recognise as a border. Internal dissent has been managed by detention, which is why the movement's own disputes surface as arrests of commanders rather than as debate.
+
+Recognition is the question the anniversary raises, and it is the one that no government with an embassy in the region has answered. The United Nations has set conditions that include an inclusive government and schooling for girls, the Taliban has rejected them as interference, and the states that engage through humanitarian channels have settled for a relationship without recognition. The arrangement holds because no government wants to own the collapse that disengagement would risk while the emirate has learned to run on the revenue it collects rather than the aid it once received.

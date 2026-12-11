@@ -1,0 +1,19 @@
+---
+slug: "washington-opens-a-corridor-across-armenia-and-leaves-the-treaty-unsigned"
+title: "Washington opens a corridor across Armenia and leaves the treaty unsigned"
+date: "2025-08-08T22:10:00+08:00"
+categories: [news]
+description: "A joint declaration signed in Washington gives an American consortium the rights to a road and rail link through Armenian territory to Nakhchivan, while the peace treaty that was supposed to accompany it remains unwritten."
+---
+
+Aliyev and Pashinyan signed a joint declaration in Washington on 8 August that opens a route across Armenian territory to the Azerbaijani exclave of Nakhchivan, and the corridor carries an American name. The text gives a consortium led by the United States the development rights over the road and its rail line, while Armenia keeps sovereignty over the ground it crosses. What each government received is asymmetric, since Baku got the link it has demanded since the 2020 war and Yerevan got a guarantor with an interest in keeping the arrangement alive.
+
+Geography explains why the route matters more than its length. The corridor would run through Syunik, the Armenian province that separates Azerbaijan from Nakhchivan and that borders Iran along its whole southern edge, so a road built there changes the map Tehran has defended since the Soviet collapse. Iran's foreign ministry has said it opposes any change to the region's borders, a formulation broad enough to cover a lease as well as an annexation. Armenia's own negotiators describe the arrangement as a transit route under Armenian law, which is the distinction that keeps the deal inside the constitution.
+
+The constitutional argument that delayed the treaty has been deferred rather than resolved. Baku had made a settlement conditional on Armenia removing from its constitution a reference to the 1990 declaration of independence, which it reads as a claim on Nagorno-Karabakh, and Yerevan offered a clarification of the text instead of an amendment. The declaration therefore records agreement on transport and leaves the legal language for later, which is why no peace treaty was signed in Washington and why both foreign ministries described the ceremony as a beginning.
+
+Inside Armenia the agreement has become the government's central vulnerability. The opposition parties that face Pashinyan in parliament call the corridor a surrender of sovereignty, the families displaced from Karabakh in 2023 have no return to point to, and the deal arrived without the border demarcation that was supposed to accompany it. An election is due in 2026, which gives the argument a deadline and gives the opposition a reason to keep it alive through the winter.
+
+Several things the ceremony left open are the ones that decide whether the route exists. The Armenian constitutional court has yet to rule on the declaration's compatibility with the constitution, the lease's terms have not been published in full, and Turkey has not opened its border with Armenia, which was the diplomatic prize Yerevan wanted most. Construction across that terrain takes years in any case, and no contractor has been named. A corridor that exists in a communiqué and not on a hillside is still a bargaining position.
+
+Tracking the corridor's progress has become a way of measuring the region's balance, since the two questions now run together. Should the road be built and operated under American supervision, Azerbaijan's connection to Nakhchivan stops depending on Iran, while Armenia gains a Western stake in its own territorial integrity. If the legal challenges stall it, the declaration joins the list of agreements that changed the rhetoric without changing the ground, and the next attempt will start from a lower level of trust.
