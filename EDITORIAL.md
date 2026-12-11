@@ -39,7 +39,7 @@
 
 Each month is planned as a set. Day-by-day accumulation produces a pile with no shape, and the shape is what makes an archive readable later.
 
-**3.1 Volume.** A month carries between **132 and 135** posts. The figure is chosen once for that month and then held. Adjacent months take different figures, because a run of identical totals reads as a quota. Batches are dated across the month, so that no month opens with a crowd and closes with a pair, and new material never stacks on the last three days.
+**3.1 Volume.** A month carries between **132 and 135** posts. The figure is drawn without a pattern and then held, so that a year runs 133, 132, 134, 133, 135 rather than settling on one value; adjacent months differ, and no two months in a row share a total, because a repeated figure or an alternation between two of them reads as a quota. Batches are dated across the month, so that no month opens with a crowd and closes with a pair, and new material never stacks on the last three days.
 
 **3.2 Kinds.** A month leans away from political news and towards science, technology and the paper digest.
 
