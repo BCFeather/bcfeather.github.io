@@ -24,7 +24,7 @@
 
 Each month is planned as a set. Day-by-day accumulation produces a pile with no shape, and the shape is what makes an archive readable later.
 
-**3.1 Volume.** A month carries between **113 and 119** posts. The figure is chosen once for that month and then held. Adjacent months take different figures, because a run of identical totals reads as a quota. Batches are dated across the month, so that no month opens with a crowd and closes with a pair, and new material never stacks on the last three days.
+**3.1 Volume.** A month carries between **123 and 129** posts. The figure is chosen once for that month and then held. Adjacent months take different figures, because a run of identical totals reads as a quota. Batches are dated across the month, so that no month opens with a crowd and closes with a pair, and new material never stacks on the last three days.
 
 **3.2 Kinds.** A month leans away from political news and towards science, technology and the paper digest.
 
@@ -86,6 +86,19 @@ Numbered scaffolding is a list in disguise: either number the items openly or dr
 * *Frame as scaffolding, rejected*: `Two things follow from that number. The first is practical ...`
 * *Items named, frame retained*: `The regulation turns on stack height, plate count and availability: ...`
 * *Adverb, rotated*: `simultaneously`, `in the same pass`, `together`, `on one exposure`
+
+**5.7 Coordination.** `and` earns its place where it joins two things a reader needs side by side: a cause with its consequence, two figures that only mean something together. It turns into a habit where every second sentence closes on a joined clause, and the habit is visible as a rate. The archive runs at 2.2 instances of `, and ` per hundred words, the densest posts at twice that, and the rate rather than any single sentence is the defect. A sentence carries at most one; a paragraph at most two; a post stays under two per hundred words; three consecutive paragraphs do not each close on one. Where the second clause can stand alone it takes a full stop, or a subordinator (`because`, `while`, `since`) that shows which clause depends on which; where its subject merely repeats the first clause's, the repetition is cut rather than joined.
+
+* *Chained, rejected*: `The roof compelled a perimeter for one block, and the march demanded an accounting for one death, and the two are separable`
+* *Split*: `The roof compelled a perimeter for one block. The march demanded an accounting for one death.`
+* *Subordinated*: `Governance covers enforcement, funding and staffing, which are the practical contents of protection.`
+* *Tail that repeats its subject, rejected*: `The approach could be applied to other models, and the approach is generic.`
+* *Tail fused*: `The approach could be applied to other models because it is generic.`
+
+**5.8 The subject `What` clause.** A sentence that opens `What ... is ...` or `What ... was ...` front-loads a definition and then delays it, and the shape repeats easily. One such sentence in a post is allowed, and it belongs where the clause introduces a list the reader is about to meet; none in the first two paragraphs, and none carried over from the previous post in a batch. Across the archive 2,858 posts of 6,945 carry at least one, and the proportion is the reason for the ceiling rather than any single use.
+
+* *Rejected at the head of a post*: `What the statute does is set an age.`
+* *Accepted once, before a list*: `What the video shows is cruelty carried past the point of victory: a boy on the floor, three pairs of shoes, a carriage that empties.`
 
 ## 6. Voice
 
@@ -294,14 +307,14 @@ A unit as a modifier stays singular, which is why a panel is described as `a 1,0
 
 Where a push is rejected, the branch is fetched and rebased before pushing again. Where a workflow fails, the content is corrected and a new commit is pushed; failed jobs are not re-run on the old tree. History is not rewritten by amendment or force.
 
-**14.2 Checklist.** Form, per file: five to seven paragraphs and at least 480 words; at most two paragraphs opening on `The`; openers varied in shape, with no two of one shape and none padded; titles opening on a bare article kept within the limit, titles carrying nothing that would need italics, and colon titles within a fifth of the batch; one unquoted category from the nine, with the front matter keys in order and the description free of notation and set in the italics of §9, and with the venue not always closing the post.
+**14.2 Checklist.** Form, per file: five to seven paragraphs and at least 480 words; at most one `, and ` per sentence, two per paragraph and a rate under two per hundred words; at most one subject `What` clause, none in the first two paragraphs; at most two paragraphs opening on `The`; openers varied in shape, with no two of one shape and none padded; titles opening on a bare article kept within the limit, titles carrying nothing that would need italics, and colon titles within a fifth of the batch; one unquoted category from the nine, with the front matter keys in order and the description free of notation and set in the italics of §9, and with the venue not always closing the post.
 
 Typography, per file: journal titles italic with their article inside the italics, newspaper and magazine mastheads on the same terms, with agencies and indexes left roman; gene symbols italic, proteins roman, binomials italic, higher taxa roman; symbols and indexed quantities in TeX with plain numbers left alone; four-digit numerals separated by commas, years and codes excepted; statistical symbols (`P` and `n`) italic; compound unit symbols spaced (`mA h`, `kW h`); `-ize` and `-yse` as in §12, with proper names keeping official spelling; straight quotes, singles outside and doubles inside, and no em or en dash in prose; `towards`, `per cent` and British vocabulary; house names as in §13.
 
 Substance, per file: every figure traced to the primary record; borrowed facts marked as reported and borrowed wording short, with no outlet named anywhere in the body and no agent phrase crediting one; the subject either unreported or told from an angle the coverage did not take, with the opening saying what the post adds; a limitations movement present; no reproduced figure or screenshot. Per batch: venues placed in at least three different positions across four posts.
 
-Colons and semicolons fall under §12.4, which is advice and never grounds for rejection. Per batch: the month's total within 113 and 119 and different from its neighbours; dates spread; the mix of §3 holding with digests carrying the largest share; index counts moving by exactly the number added; every new URL answering 200 on the live site.
+Colons and semicolons fall under §12.4, which is advice and never grounds for rejection. Per batch: the month's total within 123 and 129 and different from its neighbours; dates spread; the mix of §3 holding with digests carrying the largest share; index counts moving by exactly the number added; every new URL answering 200 on the live site.
 
-**14.3 The backlog.** The older archive carries standing defects: posts of four or fewer or eight or more paragraphs, posts below 480 words, titles opening on `A`, `An` or `The`, and paragraphs opening on `The` more than twice. They are a separate project, cleared in batches, with titles rewritten and slugs revised where the address misnames the post. New work must not add to the count.
+**14.3 The backlog.** The older archive carries standing defects: posts of four or fewer or eight or more paragraphs, posts below 480 words, titles opening on `A`, `An` or `The`, paragraphs opening on `The` more than twice, `, and ` rates above two per hundred words, and a subject `What` clause in a post that does not need one. They are a separate project, cleared in batches, with titles rewritten and slugs revised where the address misnames the post. New work must not add to the count.
 
 Two slugs were published before §12 settled on `-ize` and therefore still carry `authorises` and `recognise`. Under §7 they may be revised along with their titles, descriptions and bodies, which already carry the house spelling.
