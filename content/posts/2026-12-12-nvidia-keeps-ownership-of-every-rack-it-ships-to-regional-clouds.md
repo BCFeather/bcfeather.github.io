@@ -1,0 +1,19 @@
+---
+slug: "nvidia-keeps-ownership-of-every-rack-it-ships-to-regional-clouds"
+title: "NVIDIA keeps ownership of every rack it ships to regional clouds"
+date: "2026-12-12T01:23:00+08:00"
+categories: [technology]
+description: "NVIDIA will keep title to the Vera Rubin racks it supplies to regional cloud providers, inspect them on site and require the name of every end user before a customer is given access."
+---
+
+Ten days, three appearances before Congress, and on the third the terms of sale changed. Jensen Huang told the House Permanent Select Committee on Intelligence on 10 December, in written testimony prepared for a closed hearing that ran close to three hours, that NVIDIA would keep ownership of the computing systems it supplies to regional cloud providers for the life of the machine. Those providers may run the racks and rent out the capacity, and they may not resell what they do not own. The arrangement starts with Vera Rubin, which is already in production.
+
+Title is only the first half of the arrangement, with the rest a check that keeps working after delivery. A single Vera Rubin rack holds 72 GPUs, 36 Vera CPUs and the networking that joins them, and the whole assembly stays NVIDIA's until it is retired. Fleet Intelligence covers the electronic half of the check: it reads hardware identifiers from a GPU while the chip is running, signs the reading with the device's own certificate and returns it for verification. Engineers walk the halls at intervals to confirm that the machines sit where the paperwork says. Handing a customer access requires the provider to name that customer first.
+
+The occasion was a question the committee had already put twice, about chips that had travelled further than their paperwork. Chips supplied to a Singapore cloud provider, Megaspeed, sat at the centre of the inquiry into where they ended up, and a week earlier Huang had told a Senate panel that tracking silicon in software was hard because some customers declined to cooperate. Ownership answers that complaint in the contract itself. A system that is not yours cannot be resold, and a rack that must be inspected can be found.
+
+For the accounts, the change reaches further than the wording of the testimony suggests. Hardware sold once becomes hardware rented, so revenue arrives in instalments across a life that Huang put at eight years or more in October, and depreciation moves onto NVIDIA's own balance sheet with maintenance and with the cost of proving where every rack sits. The buyers in scope sit outside the American hyperscalers: AI cloud, industrial and enterprise customers took $47.5 billion of the $107.6 billion in data-centre revenue last quarter, a share near 44 per cent. The shares fell 5.46 per cent on the day of the hearing, to $125.57.
+
+Cloud providers gain capacity without raising the purchase price, and they give up the asset they used to borrow against. A GPU fleet on the books supports project finance, while a rented one does not, and the smaller operators at whom the model is aimed may find lenders harder to satisfy even as the hardware comes closer. Nscale, which NVIDIA backs, has already staggered construction at a West Virginia site while its project financing is completed.
+
+What the testimony left unsettled is where the arrangement stops, since the boundary runs through the product line. Blackwell and older parts went unmentioned, and the large American buyers keep the old terms, so the new arrangement covers the newest silicon and the customers furthest from Washington's view. Committee members said afterwards that some questions went unanswered, and the details are still to be agreed with the Commerce Department and the intelligence services. The compliance chain is being written while it runs.
