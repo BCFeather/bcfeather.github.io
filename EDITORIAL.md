@@ -102,6 +102,16 @@ The comma after a fronted time phrase is optional and belongs to the variety bud
 * *Rejected at the head of a post*: `What the statute does is set an age.`
 * *Accepted once, before a list*: `What the video shows is cruelty carried past the point of victory: a boy on the floor, three pairs of shoes, a carriage that empties.`
 
+**5.9 Sentence length.** Prose holds a reader by alternating: a sentence that carries a clause and a qualification, then one that lands in eight words. The fault this rule addresses is the flood, where the short declarative stops being a beat and becomes the metre, and a paragraph turns into a row of them. Nothing here forbids the short sentence; what it forbids is a post built out of them, and a batch in which the same beat opens paragraph after paragraph.
+
+`scripts/check-prose.py` measures three things per post: mean sentence length of at least **20 words**; no run of **three consecutive sentences under 12 words**; no more than **two paragraph openers under 12 words in six**. Across a month, short declaratives open no more than **30 per cent** of paragraphs. The archive sits at 43 per cent, with 86 per cent of posts opening at least one paragraph that way and only 25 of 1,816 posts running three short sentences together: the habit is a share of the prose, not an occasional beat, and the share is what a new month is meant to bring down.
+
+* *Flooded, rejected*: `Money went out through three channels. Everything else depends on the programme with the fund. Friendly deposits have kept the country afloat.`
+* *Merged, the beat kept once*: `The current account, the debt service and the flight into dollars each took their share, and only the programme with the fund stands between the reserves and the letters of credit that importers need.`
+* *Beat set against a long sentence*: `Politics delayed the aid before logistics did. Nine days passed before the second and third crossings were agreed, and the convoys that used them carried tents rather than the search equipment the first week needed.`
+
+A revision that cuts length is checked the same way as one that cuts `, and `: the sentence carrying the number or the caveat survives, and the merged sentence must still say what the short ones said between them.
+
 ## 6. Voice
 
 **6.1 Register.** Formal, declarative, unexcited. The model is a departmental seminar note rather than a newsletter: statements are complete, verbs are active where the actor is known, and the tense is the present or the simple past unless the sequence requires otherwise. The first person appears where a judgement is genuinely the author's, and then once.

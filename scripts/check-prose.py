@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the coordination and What-clause ceilings of EDITORIAL 5.7 and 5.8.
+"""Check the coordination, What-clause and sentence-length ceilings of EDITORIAL 5.7, 5.8 and 5.9.
 
 usage: check-prose.py [file ...]     audit the named posts, or the whole archive
        check-prose.py --top N        rank the archive by `, and ` rate
@@ -11,6 +11,21 @@ import sys
 
 CHAIN = re.compile(r",\s+and\s")
 WHAT = re.compile(r"(?:^|[.!?]\s+)What\s[^.!?]{3,80}?\s(?:is|was)\s", re.M)
+SENT = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9'\"]|What\b|The\b)")
+SHORT = 12
+
+
+def wc(s):
+    return len(s.split())
+
+
+def sentence_lengths(text):
+    out = []
+    for s in SENT.split(text):
+        s = s.strip()
+        if s:
+            out.append(wc(s))
+    return out
 
 
 def body(path):
@@ -25,7 +40,20 @@ def measure(path):
     paras = [p for p in text.split("\n\n") if p.strip()]
     sentences = re.split(r"(?<=[.!?])\s+", text)
     chain = len(CHAIN.findall(text))
+    lens = sentence_lengths(text)
+    run = best = 0
+    for n in lens:
+        run = run + 1 if n <= SHORT else 0
+        best = max(best, run)
+    short_open = 0
+    for p in paras:
+        first = SENT.split(p.strip())[0]
+        if wc(first) <= SHORT:
+            short_open += 1
     return {
+        "mean_len": sum(lens) / len(lens) if lens else 0.0,
+        "short_run": best,
+        "short_open": short_open,
         "path": path,
         "words": words,
         "chain": chain,
@@ -39,6 +67,12 @@ def measure(path):
 
 def faults(m):
     out = []
+    if m["mean_len"] < 20.0:
+        out.append("mean sentence %.1f words" % m["mean_len"])
+    if m["short_run"] >= 3:
+        out.append("%d consecutive sentences under %d words" % (m["short_run"], SHORT))
+    if m["short_open"] > 2:
+        out.append("%d paragraph openers under %d words" % (m["short_open"], SHORT))
     if m["doubled"]:
         out.append("%d sentence(s) carrying two `, and `" % len(m["doubled"]))
     if m["per_para"] > 2:
