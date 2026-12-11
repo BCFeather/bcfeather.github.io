@@ -1,0 +1,19 @@
+---
+slug: "eu-energy-ministers-agree-a-windfall-levy-and-a-cap-on-generator-revenue"
+title: "EU energy ministers agree a windfall levy and a cap on generator revenue"
+date: "2022-09-30T19:50:00+08:00"
+categories: [economy]
+description: "The package takes surplus profits from fossil fuel firms, caps the revenue of nuclear, hydro and renewable generators at 180 euros a megawatt hour, and asks for a five per cent cut in peak demand."
+---
+
+Energy ministers agreed on 30 September to a package that taxes the surplus profits of fossil fuel companies and caps the revenue that nuclear, hydro, wind and solar generators can earn, with the proceeds intended for households and firms facing winter bills. The cap on inframarginal revenue was set at 180 euros per megawatt hour, applied to output sold above that level, and the levy on fossil fuel profits was left to each member state to implement on a common definition. Ministers also endorsed a mandatory 5 per cent reduction in electricity demand during peak hours and a 10 per cent reduction overall.
+
+The cap addresses a feature of the wholesale market rather than a failure in it. Prices are set by the most expensive plant needed to meet demand, which in September was usually gas, and every generator selling at that price receives it regardless of its own cost. The result is that nuclear and renewable plants have earned multiples of their operating costs, and the cap recovers part of that difference for national budgets. Producers argued that the cap penalises the investments that the transition needs, and governments replied that the same units are being paid for power they would have generated anyway.
+
+The levy on oil, gas, coal and refining profits is the more contested instrument because it touches companies whose earnings are reported globally and whose investments are decided centrally. The Commission's proposal allowed governments to add a national top-up, and several had already done so, which means the effective rate will differ across the union. The legal basis was chosen to survive a challenge at the Court of Justice, and the drafting leaves the definition of surplus profit to a formula rather than to a negotiation.
+
+The demand targets are the part with the weakest enforcement. A 5 per cent cut in peak hours is measured against a forecast, and the choice of hours is left to each country, so the comparison across borders will be approximate. The Commission wanted a mandatory overall cut too, and the ministers settled on a voluntary target for the total, which reflects the reluctance of governments to impose rationing before a winter that might not need it.
+
+Spain and Portugal had argued for a cap on the price of gas used in electricity generation, a measure they had already applied on the Iberian peninsula with the Commission's permission, and other states resisted because a low cap would divert liquefied gas cargoes to Asia. The compromise keeps the Iberian exception in place until the end of the year and asks the Commission to study a union-wide mechanism, which is a way of deferring the argument rather than settling it.
+
+The package was adopted by written procedure in the days that followed, and the first money is expected to reach consumers before the end of the year. Its effect on prices is small compared with the effect of the weather and of what Russia does with its remaining pipelines, and its effect on politics is larger, because it lets governments say that the union acted. That is what the ministers needed from the meeting, and the market's judgement was visible in the price of gas, which barely moved.

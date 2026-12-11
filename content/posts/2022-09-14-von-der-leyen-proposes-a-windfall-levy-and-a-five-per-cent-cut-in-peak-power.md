@@ -1,0 +1,19 @@
+---
+slug: "von-der-leyen-proposes-a-windfall-levy-and-a-five-per-cent-cut-in-peak-power"
+title: "Von der Leyen proposes a windfall levy and a five per cent cut in peak power demand"
+date: "2022-09-14T18:50:00+08:00"
+categories: [economy]
+description: "The president of the European Commission used her state of the union address to put the energy bill on the member states, with a solidarity contribution from fossil fuel profits."
+---
+
+Ursula von der Leyen used her state of the union address on 14 September to propose a levy on the profits that fossil fuel companies have made from the energy crisis, and to set a mandatory target for cutting electricity demand in the hours when the grid is tightest. The measures were presented as the answer to a bill that has risen by more than a half in a year, and they were addressed as much to member states as to the parliament in Strasbourg, since taxation and demand measures need national agreement. She said the money raised would be redirected to households and firms facing the winter.
+
+The solidarity contribution is designed to take a share of the profits that oil, gas, coal and refining companies have earned on volumes and prices that the war in Ukraine pushed up. The Commission put the potential take at around 140 billion euros, a figure that depends on how each government defines the base and on how much of it is retained nationally. The mechanism is similar to the windfall taxes that Spain, Italy and the United Kingdom had already introduced, and its purpose is to prevent a patchwork of national measures from distorting the single market.
+
+The demand target is the more novel part. Electricity consumption across the union would have to fall by at least 5 per cent in peak hours, and by 10 per cent overall, with the choice of instruments left to governments. The Commission's argument is that a modest cut at the peak displaces the most expensive generation, which in September was gas, and that the saving in gas is larger than the saving in electricity. Critics pointed out that a target is easier to set than to measure, and that households facing high bills had already cut consumption.
+
+Von der Leyen also proposed a cap on the revenues of generators that sell at prices set by gas rather than by their own costs, which would apply to nuclear, hydro, wind and solar plants. The measure is the one that changes the internal market most, because it intervenes in the way wholesale prices are formed rather than in the profits that follow from them. Several member states had argued for a cap on gas imports instead, and the Commission kept that option open while warning that a cap set too low would divert cargoes to Asia.
+
+On Ukraine she promised to keep the union's support at the pace of the war, and she announced that the Commission would work on a reconstruction facility and on continued access for Ukrainian goods to the single market. She also set out a European hydrogen bank and a law on critical raw materials, both of which are responses to the same dependence that the gas crisis exposed. The parliament applauded the passages on Ukraine, and the chamber's groups divided on the energy measures along lines that do not always follow party.
+
+What the address did was set a deadline. Energy ministers were due to meet at the end of the month, and the Commission wanted the levy and the demand target agreed before the heating season began in earnest. The measures that emerged from that meeting were close to what she proposed, and the gap between the two tells you how much of the speech was negotiation and how much was government.

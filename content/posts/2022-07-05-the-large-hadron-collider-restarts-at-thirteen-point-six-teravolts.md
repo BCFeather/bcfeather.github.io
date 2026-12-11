@@ -1,0 +1,19 @@
+---
+slug: "the-large-hadron-collider-restarts-at-thirteen-point-six-teravolts"
+title: "The Large Hadron Collider restarts at 13.6 teravolts after three years of rebuilding the injectors"
+date: "2022-07-05T14:25:00+08:00"
+categories: [science]
+description: "CERN brought proton beams into collision at the highest energy the machine has reached, after a shutdown that replaced the injector chain and upgraded three of the four detectors."
+---
+
+CERN's operators brought two proton beams into collision at 13.6 teravolts on 5 July, the third run of the Large Hadron Collider and the first data-taking campaign since 2018. The energy is a small step above the 13 teravolts of the second run, and the larger change sits behind the beams, in the chain of accelerators that feed the 27-kilometre ring. Work on that chain took most of the three-year shutdown, and the machine came back with a new linear injector and a rebuilt booster synchrotron, both of which determine how many protons arrive and how tightly they are bunched.
+
+A collider produces rare events in proportion to the number of collisions, and the number of collisions depends on how densely the bunches are packed and how sharply they are focused at the interaction points. The injector upgrade raises the brightness of the beam before it enters the main ring, which is why the run is expected to deliver markedly more collisions than its predecessor at slightly higher energy. Physics results over the next three years will come from that increase in statistics rather than from the energy step, and the experiments have rebuilt their readout electronics to survive the higher rate.
+
+ATLAS and CMS, the two general-purpose detectors that discovered the Higgs boson a decade ago, are now measuring its couplings to fermions and to vector bosons with a precision that turns a discovery into a test of the standard model. Their programme also covers rare decays of bottom quarks, searches for heavy partners of known particles and the behaviour of the top quark, all of which need enormous samples to separate a signal from the background. The third run gives them those samples at the energy where the earlier searches were designed to work.
+
+LHCb, which looks forward along the beam line rather than around the whole collision, was rebuilt during the shutdown and will record a much larger share of the particles produced in each bunch crossing. Its subject is the asymmetry between matter and antimatter in the decays of beauty hadrons, where the standard model predicts small differences and where new particles could add to them. ALICE, the ion experiment, will take proton data in this run and lead the heavy-ion campaign that follows it.
+
+The machine runs on a schedule that has to leave room for maintenance, and the planned third run lasts until the end of 2025, after which the collider enters a longer shutdown for the high-luminosity upgrade. That upgrade replaces magnets and shielding and aims at a tenfold increase in delivered collisions, and it will take most of a decade to complete. The data now being collected therefore set the reference against which the upgraded machine will be judged, and the analysts who understand the detectors today are the ones who will interpret what comes next.
+
+One result of the shutdown is invisible in the physics: the collaborations shed people during the pause, and the skill of running a detector is learned on the detector. The restart puts those skills back to work, and the first months of a run are spent calibrating rather than discovering. Collisions at a new energy are the easy part; knowing what the detector saw is the work that follows.

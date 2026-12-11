@@ -1,0 +1,19 @@
+---
+slug: "beyonce-releases-renaissance-as-the-first-act-of-a-three-part-project"
+title: "Beyoncé releases Renaissance as act one of a project built on house and ballroom records"
+date: "2022-07-30T13:30:00+08:00"
+categories: [culture]
+description: "The sixteen-track album arrived two days after a leak, credits a long list of dance producers, and reached number one with the largest opening week of her career."
+---
+
+Beyoncé released Renaissance on 29 July, a sixteen-track album subtitled act i and the first part of a project she has said will run to three. The record is built from the dance music that came out of Chicago, Detroit and New York between the late 1970s and the early 1990s, and it credits a list of producers and writers who work in those traditions alongside the pop writers she has used for a decade. The album leaked in Europe two days before its release, and she thanked listeners who waited in a note posted the morning it came out.
+
+The lead single Break My Soul arrived in June and signalled the direction, interpolating Robin S's Show Me Love over a four-to-the-floor kick and a bass line that owes more to New Jersey garage than to contemporary radio. Grace Jones and Tems appear on Move, and the record's second half moves through disco and boogie with the same tempo range, so that the album plays as a set rather than as a collection. The arrangements leave long stretches without a vocal, which is unusual for a pop album at this budget and is the part that has drawn most comment from dance producers.
+
+Her voice is treated as one instrument among many. On several tracks the lead sits behind the beat, doubled by a synth or a choir, and the choruses arrive through a filter rather than a key change. The production credits include The-Dream, Hit-Boy, No I.D., Mike Dean and Nova Wav, and the combinations shift from track to track in a way that keeps the album from settling into a single sound. The result is a record that sounds like a compilation curated by one person, which is what a dance album with a star at the centre tends to be.
+
+The release strategy was conventional and the timing was not. A Friday release with a physical edition to follow, a single six weeks ahead, and no interview circuit beyond a British Vogue cover published in June, which is a lighter promotional load than her previous albums carried. The leak forced her to move the conversation forward by a day, and the note she posted treated it as an inconvenience rather than a crisis. Streaming numbers in the first week were large enough to give her the biggest opening of her career.
+
+Renaissance arrived at a moment when the charts were being reorganised around catalogue and around algorithms, and its commercial performance was read as evidence that a legacy artist can still produce an event. The album's samples and interpolations also made it a document of the records it draws on, and several of the original artists saw streaming increases in the weeks after release. That effect is the one the industry watches most closely, because it turns a star's taste into revenue for the people she grew up listening to.
+
+The subtitle act i is the promise that matters for the rest of the project. A first act that establishes a sound rather than a story leaves the second and third free to change it, and the collaborators on this record have said in interviews that the material was recorded across several years. What the next acts contain is unknown, and what this one does is establish that a singer who has been the centre of pop for two decades can move to a genre's margin and bring the audience with her.
