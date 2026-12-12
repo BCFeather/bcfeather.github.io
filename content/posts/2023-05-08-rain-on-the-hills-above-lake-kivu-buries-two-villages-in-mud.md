@@ -1,7 +1,7 @@
 ---
 slug: "rain-on-the-hills-above-lake-kivu-buries-two-villages-in-mud"
 title: "Rain on the hills above Lake Kivu buries two villages in mud"
-date: "2023-05-05T23:00:00+08:00"
+date: "2023-05-08T23:00:00+08:00"
 categories: [news]
 description: "Rivers carrying boulders came off the escarpment at Kalehe in the night, and by the following week the provincial health division counted more than four hundred dead with two and a half thousand missing."
 ---

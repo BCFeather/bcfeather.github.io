@@ -1,7 +1,7 @@
 ---
 slug: "formula-one-tests-in-bahrain-with-a-new-floor-and-old-rivals"
 title: "Formula One tests in Bahrain with a new floor and old rivals"
-date: "2023-02-23T09:20:00+08:00"
+date: "2023-02-25T09:20:00+08:00"
 categories: [sport]
 description: "Three days at Sakhir in late February gave the ten teams their only long run before the season, and Red Bull looked quickest."
 ---

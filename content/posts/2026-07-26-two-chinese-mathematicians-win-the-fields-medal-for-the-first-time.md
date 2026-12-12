@@ -1,7 +1,7 @@
 ---
 slug: "two-chinese-mathematicians-win-the-fields-medal-for-the-first-time"
 title: "Two Chinese mathematicians win the Fields Medal: a first for the country"
-date: "2026-07-23T23:40:00+08:00"
+date: "2026-07-26T23:40:00+08:00"
 categories: [science]
 description: "Deng Yu and Wang Hong received the prize at the opening of the International Congress of Mathematicians in Philadelphia, alongside John Pardon and Jacob Tsimerman, and no Chinese national had won it before."
 ---

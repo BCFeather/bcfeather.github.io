@@ -1,7 +1,7 @@
 ---
 slug: "steel-and-aluminium-tariffs-double-to-fifty-per-cent"
 title: "Steel and aluminium tariffs double to fifty per cent"
-date: "2025-05-30T23:45:00+08:00"
+date: "2025-06-04T23:45:00+08:00"
 categories: [economy]
 description: "The duties rose from 25 to 50 per cent and now apply to derivatives from dishwashers to wind turbine parts, a change that reaches manufacturers in Canada and Europe."
 ---

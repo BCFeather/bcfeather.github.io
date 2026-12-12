@@ -1,7 +1,7 @@
 ---
 slug: "typhoon-haikui-lands-on-taiwan-and-turns-towards-the-mainland"
 title: "Typhoon Haikui lands on Taiwan and turns towards the mainland"
-date: "2023-09-03T21:10:00+08:00"
+date: "2023-09-04T21:10:00+08:00"
 categories: [news]
 description: "The eleventh typhoon of the year came ashore at Taitung at 15:30 with winds of 50 metres a second, the first landfall on the island since 2019 and the strongest since 2016."
 ---

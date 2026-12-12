@@ -1,7 +1,7 @@
 ---
 slug: "bangladeshs-hasina-resigns-and-flies-to-india-as-a-crowd-enters-her-palace"
 title: "Bangladesh's Hasina resigns and flies to India as a crowd enters her palace"
-date: "2024-08-06T10:15:00+08:00"
+date: "2024-08-08T10:15:00+08:00"
 categories: [news]
 description: "Sheikh Hasina left Dhaka by helicopter on 5 August after fifteen years in power, and an interim government under Muhammad Yunus takes over a police force that has collapsed."
 ---

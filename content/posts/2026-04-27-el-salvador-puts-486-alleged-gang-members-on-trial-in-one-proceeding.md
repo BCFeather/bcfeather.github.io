@@ -1,7 +1,7 @@
 ---
 slug: "el-salvador-puts-486-alleged-gang-members-on-trial-in-one-proceeding"
 title: "El Salvador puts 486 alleged gang members on trial in one proceeding"
-date: "2026-04-20T18:45:00+08:00"
+date: "2026-04-27T18:45:00+08:00"
 categories: [news]
 description: "Courts opened a collective trial covering 47,000 crimes, including some 29,000 homicides, while the state of exception was renewed for the fiftieth time."
 ---

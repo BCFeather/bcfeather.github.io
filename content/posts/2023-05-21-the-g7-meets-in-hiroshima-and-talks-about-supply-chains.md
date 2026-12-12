@@ -1,7 +1,7 @@
 ---
 slug: "the-g7-meets-in-hiroshima-and-talks-about-supply-chains"
 title: "The G7 meets in Hiroshima and talks about supply chains"
-date: "2023-05-19T22:45:00+08:00"
+date: "2023-05-21T22:45:00+08:00"
 categories: [news]
 description: "The leaders of the seven largest western economies gathered in Hiroshima from 19 to 21 May, with Ukraine, China and the resilience of supply chains at the centre of an agenda that also included sanctions and a new statement on economic coercion."
 ---

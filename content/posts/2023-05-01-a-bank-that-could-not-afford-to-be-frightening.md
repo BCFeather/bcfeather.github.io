@@ -1,7 +1,7 @@
 ---
 slug: "a-bank-that-could-not-afford-to-be-frightening"
 title: "A bank that could not afford to be frightening"
-date: "2023-04-28T23:20:00+08:00"
+date: "2023-05-01T23:20:00+08:00"
 categories: [business]
 description: "First Republic reported on 24 April 2023 that its deposits had fallen 40.8 per cent in the first quarter, to 104.5 billion dollars, and the disclosure turned a bank that had survived March into one that could not survive April."
 ---

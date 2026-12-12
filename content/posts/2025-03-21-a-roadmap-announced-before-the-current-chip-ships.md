@@ -1,7 +1,7 @@
 ---
 slug: "a-roadmap-announced-before-the-current-chip-ships"
 title: "Roadmap announced before the current chip ships"
-date: "2025-03-20T09:20:00+08:00"
+date: "2025-03-21T09:20:00+08:00"
 categories: [technology]
 description: "NVIDIA used its developer conference to announce three future platforms while the current one is still ramping, a cadence that depends on packaging capacity."
 ---

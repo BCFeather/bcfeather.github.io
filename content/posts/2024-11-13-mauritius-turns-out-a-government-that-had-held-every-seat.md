@@ -1,7 +1,7 @@
 ---
 slug: "mauritius-turns-out-a-government-that-had-held-every-seat"
 title: "Mauritius turns out a government that had held every seat"
-date: "2024-11-12T10:20:00+08:00"
+date: "2024-11-13T10:20:00+08:00"
 categories: [news]
 description: "The opposition alliance took 60 of 62 seats on 10 November, and the prime minister who had won all of them in 2019 lost his own constituency."
 ---

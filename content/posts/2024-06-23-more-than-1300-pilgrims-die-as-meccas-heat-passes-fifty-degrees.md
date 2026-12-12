@@ -1,7 +1,7 @@
 ---
 slug: "more-than-1300-pilgrims-die-as-meccas-heat-passes-fifty-degrees"
 title: "More than 1,300 pilgrims die as Mecca's heat passes 50 degrees"
-date: "2024-06-18T18:20:00+08:00"
+date: "2024-06-23T18:20:00+08:00"
 categories: [news]
 description: "Saudi authorities reported 1,301 deaths during the hajj, most of them pilgrims who had walked without permits in temperatures above 50 C."
 ---
