@@ -13,7 +13,7 @@ The authors matched 14 months of night-time radiance from a low-light satellite 
 Light detections coincided with 70 per cent of the fleet's fishing hours within 2 kilometres, and the false positive rate was 4 per cent, mostly from research vessels and one cargo ship. The match improves to 88 per cent when a vessel is stationary for more than six hours.
 
 Fishing effort concentrates in the same three patches each season, and the satellite record shows a fourth patch in 2023 that no vessel reported. The authors cannot say whether that reflects a reporting gap or a licensed but unrecorded haul.
-A vessel's light signature is stable across a season, since the lamps are fixed and the deck layout does not change, so an unregistered ship can be re-identified on a later night by its own brightness pattern.
+A vessel's light signature is stable across a season, since the lamps are fixed and the deck layout does not change, so an unregistered ship can be re-identified on a later night by its own brightness pattern. The fourth patch sat inside a licensed area that had reported no catch for two seasons, which the authors present as the clearest case of a haul that the logbook does not contain.
 
 Management is the application, since the Commission for the Antarctic Marine Living Resources sets catch limits by small area and depends on reported effort. A sensor that sees effort independently would let the commission check a claim rather than accept it.
 
