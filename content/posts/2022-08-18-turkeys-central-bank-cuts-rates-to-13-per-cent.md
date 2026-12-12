@@ -1,6 +1,6 @@
 ---
 slug: "turkeys-central-bank-cuts-rates-to-13-per-cent"
-title: "Turkey's central bank cuts rates to 13 per cent"
+title: "Türkiye's central bank cuts rates to 13 per cent"
 date: "2022-08-18T09:20:00+08:00"
 categories: [economy]
 description: "The bank lowered its rate on 18 August even as inflation ran at 80 per cent."

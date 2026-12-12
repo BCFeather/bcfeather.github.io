@@ -3,10 +3,10 @@ slug: "syria-opens-two-more-border-crossings-for-earthquake-aid"
 title: "Syria opens two more border crossings for earthquake aid"
 date: "2023-02-14T16:45:00+08:00"
 categories: [news]
-description: "After a week in which only one crossing was open from Turkey, the government agreed on 13 February to allow aid through two more for three months, and the first convoy crossed the next day."
+description: "After a week in which only one crossing was open from Türkiye, the government agreed on 13 February to allow aid through two more for three months, and the first convoy crossed the next day."
 ---
 
-At 4:17 on the morning of 6 February the earthquake struck the Syrian provinces of Idlib and Aleppo, where about 4 million people live outside government control. For the first week the only route for international aid was the Bab al-Hawa crossing from Turkey. On 13 February the government in Damascus agreed to open two more crossings, at Bab al-Salameh and al-Rai, for three months, and the first lorries passed the following day. The United Nations welcomed the decision and said the deliveries had to be repeated daily to matter.
+At 4:17 on the morning of 6 February the earthquake struck the Syrian provinces of Idlib and Aleppo, where about 4 million people live outside government control. For the first week the only route for international aid was the Bab al-Hawa crossing from Türkiye. On 13 February the government in Damascus agreed to open two more crossings, at Bab al-Salameh and al-Rai, for three months, and the first lorries passed the following day. The United Nations welcomed the decision and said the deliveries had to be repeated daily to matter.
 
 Politics delayed the aid before logistics did. The Security Council's mandate for cross-border aid had been reduced in July 2022 to a single crossing and renewed for six months, against the objections of Russia, which argued that aid should be delivered through Damascus. The renewal in January 2023 extended Bab al-Hawa again, and the earthquake found a system designed for one crossing with a mandate that expires in July.
 

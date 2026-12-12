@@ -14,7 +14,7 @@ Second element of the proposal was a shift in coordination. American officials h
 
 Political context of the anniversary is the American election. Stoltenberg was asked repeatedly about the possibility that the United States would reduce its commitment, and he said the alliance had survived disagreements before and that the answer was to spend more on European defence. European members have increased spending since 2022, and about two thirds of them now meet the target of two per cent of economic output, which was agreed in 2014 and which the alliance has cited as evidence that burden sharing is working.
 
-Members with objections made themselves heard. Hungary's foreign minister repeated his government's opposition to sending weapons and said the alliance should seek a ceasefire. Slovakia's new government had stopped arms deliveries from its own stocks before the meeting and said it would not support the fund. Turkey linked its approval of various NATO measures to its own requests, which is a pattern that has held since Sweden's accession.
+Members with objections made themselves heard. Hungary's foreign minister repeated his government's opposition to sending weapons and said the alliance should seek a ceasefire. Slovakia's new government had stopped arms deliveries from its own stocks before the meeting and said it would not support the fund. Türkiye linked its approval of various NATO measures to its own requests, which is a pattern that has held since Sweden's accession.
 
 What has stayed the same is the difficulty of persuading democracies to pay for a defence they hope never to use. Officials said the fund would be reviewed at the summit in Washington in July, and that no decision would be taken before then.
 

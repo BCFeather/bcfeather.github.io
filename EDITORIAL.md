@@ -301,6 +301,7 @@ A unit as a modifier stays singular, which is why a panel is described as `a 1,0
 * *Platform and company*: `bilibili` for the platform, `Bilibili Inc.` for the listed company, never `Bilibili` alone
 * *Index operator*: `Nasdaq`, never `NASDAQ`
 * *Companies and country*: `China's`, with the apostrophe, then `Huawei`, `Tencent`, `Alibaba Group`, `TSMC`, `ASML`
+* *Country renamed by its own government*: `Türkiye` for the state, umlaut kept, while the adjective, the language and the nationality remain `Turkish`; a slug already filed under `turkey` keeps that slug, because slugs are ASCII, and only the running text and the title change
 * *Institutions, two spellings*: `Kennedy Space Center` for the American body, `European Centre for Disease Prevention and Control` for the British one
 
 **13.1a Institutions whose own name is in another language.** Ownership still decides, and the official English rendering is still checked first. Where that official rendering turns out to be the foreign form itself, the name the institution is known by in English prose is used, because a reader of an English sentence needs the body they would recognize rather than a transliteration of its letterhead. Where English usage has settled on the foreign form, that form stands.

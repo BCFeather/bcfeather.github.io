@@ -6,7 +6,7 @@ categories: [news]
 description: "The victims were found near the village of Alexandroupoli on 22 August, in a region where the fire had burned for days, and the identification was slow because the remains had been in the open."
 ---
 
-Eighteen bodies were found in the burned area near Alexandroupoli on 22 August, and the fire service said that the victims appeared to be migrants who had crossed the border from Turkey. The remains were in the open, in a place that the flames had passed, and the identification has depended on the samples that the forensic teams took.
+Eighteen bodies were found in the burned area near Alexandroupoli on 22 August, and the fire service said that the victims appeared to be migrants who had crossed the border from Türkiye. The remains were in the open, in a place that the flames had passed, and the identification has depended on the samples that the forensic teams took.
 
 Fire had burned for days in the Evros region. It began in the middle of the month, and the wind took it through the pine forest of Dadia, which is one of the protected areas of the country, and the villages were evacuated, and the fire crossed the motorway. The European Union sent the planes that it keeps for the season, and the Greek service said that the front was the largest that it had fought.
 

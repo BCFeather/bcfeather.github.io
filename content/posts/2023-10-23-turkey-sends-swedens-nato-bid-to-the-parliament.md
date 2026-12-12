@@ -1,6 +1,6 @@
 ---
 slug: "turkey-sends-swedens-nato-bid-to-the-parliament"
-title: "Turkey sends Sweden's NATO bid to the parliament"
+title: "Türkiye sends Sweden's NATO bid to the parliament"
 date: "2023-10-23T22:03:00+08:00"
 categories: [news]
 description: "Erdogan forwards the protocol that he had held for a year, and the vote in the chamber comes only after the promises on the fighters and on the Kurdish groups, and the delay has already reshaped the alliance."
