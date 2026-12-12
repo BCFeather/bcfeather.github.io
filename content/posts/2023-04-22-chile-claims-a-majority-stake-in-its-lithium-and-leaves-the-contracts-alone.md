@@ -1,7 +1,7 @@
 ---
 slug: "chile-claims-a-majority-stake-in-its-lithium-and-leaves-the-contracts-alone"
 title: "Chile claims a majority stake in its lithium and leaves the contracts alone"
-date: "2023-04-21T10:10:00+08:00"
+date: "2023-04-22T09:45:00+08:00"
 categories: [economy]
 description: "Gabriel Boric assigns the Atacama salt flat to Codelco and makes a majority state stake the condition for new lithium partnerships, leaving the two contracts that produce the metal in place until they expire."
 ---

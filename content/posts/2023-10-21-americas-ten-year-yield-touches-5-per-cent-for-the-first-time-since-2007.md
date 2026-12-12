@@ -1,7 +1,7 @@
 ---
 slug: "americas-ten-year-yield-touches-5-per-cent-for-the-first-time-since-2007"
 title: "America's ten-year yield touches 5 per cent for the first time since 2007"
-date: "2023-10-20T09:30:00+08:00"
+date: "2023-10-21T09:30:00+08:00"
 categories: [economy]
 description: "The ten-year note reached a level last seen in July 2007 as strong data, heavy issuance and a wider term premium pushed borrowing costs up along the curve."
 ---

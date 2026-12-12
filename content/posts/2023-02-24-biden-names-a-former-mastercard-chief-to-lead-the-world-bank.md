@@ -1,12 +1,12 @@
 ---
 slug: "biden-names-a-former-mastercard-chief-to-lead-the-world-bank"
 title: "Biden names a former Mastercard chief to lead the World Bank"
-date: "2023-02-24T09:40:00+08:00"
+date: "2023-02-24T09:55:00+08:00"
 categories: [news]
 description: "The White House nominates Ajay Banga, who ran Mastercard for a decade, to succeed David Malpass at a bank whose shareholders are arguing about its size and its climate mandate."
 ---
 
-On 23 February the White House put forward Ajay Banga, who ran Mastercard for a decade, as its candidate to lead the World Bank, three weeks after David Malpass said he would step down on 30 June, a year before his term expired. The bank's governors were then arguing over how much risk it should take onto its balance sheet and how far its climate mandate should reach, and the vacancy had revived a question that shareholders had begun to ask in public, which is whether an American should hold the post by right.
+On 23 February the White House put forward Ajay Banga, who ran Mastercard for a decade, as its candidate to lead the World Bank, eight days after David Malpass said he would step down on 30 June, a year before his term expired. The bank's governors were then arguing over how much risk it should take onto its balance sheet and how far its climate mandate should reach, and the vacancy had revived a question that shareholders had begun to ask in public, which is whether an American should hold the post by right.
 
 Custom has settled that question at every previous vacancy without a written rule. Each of the bank's thirteen presidents has been an American, and the arrangement has a mirror at the International Monetary Fund, where a European has always been managing director. Voting weights make the custom close to self-enforcing: the United States holds about 16 per cent of the bank's shares, more than twice Japan's holding, and the board of governors has never rejected a candidate nominated by its largest shareholder.
 
