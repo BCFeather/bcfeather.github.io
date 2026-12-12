@@ -3,7 +3,7 @@ slug: "ribosome-profiling-finds-1400-small-proteins-in-one-bacterium"
 title: "Ribosome profiling finds 1,400 small proteins in one bacterium"
 date: "2025-12-13T10:15:00+08:00"
 categories: [science]
-description: "A survey of translation in E. coli identifies 1,400 short open reading frames, of which 200 are conserved and 40 have a measurable phenotype when deleted."
+description: "A survey of translation in *E. coli* identifies 1,400 short open reading frames, of which 200 are conserved and 40 have a measurable phenotype when deleted."
 ---
 
 A bacterial genome is annotated by open reading frames longer than about 100 codons, because shorter ones were assumed to be noise. The assumption has been eroded by ribosome profiling, which sequences the fragments protected by translating ribosomes and so reports what is actually being made.
@@ -18,4 +18,4 @@ Interpretation turns on whether these proteins are regulators or remnants, which
 
 Method is where the main caveat sits: ribosome profiling cannot always tell where a protein starts, and a footprint inside a longer gene's 3' end can look like a small open reading frame of its own. The authors use a drug that stalls initiation to define start sites, which reduces the ambiguity for 80 per cent of their calls and leaves the rest as likely but unconfirmed.
 
-Annotation is where the work lands, with a concrete number attached to the recommendation. A genome browser that omits these entries gives a wrong protein count, and the paper proposes a threshold of conservation across 10 genomes for inclusion, which would add 200 entries to the E. coli reference annotation and remove 40 that the data do not support.
+Annotation is where the work lands, with a concrete number attached to the recommendation. A genome browser that omits these entries gives a wrong protein count, and the paper proposes a threshold of conservation across 10 genomes for inclusion, which would add 200 entries to the *E. coli* reference annotation and remove 40 that the data do not support.

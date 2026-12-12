@@ -3,7 +3,7 @@ slug: "a-soil-bacterium-carries-a-four-drug-arsenal-aimed-at-vitamin-b7"
 title: "A soil bacterium carries a four-drug arsenal aimed at vitamin B7"
 date: "2026-06-24T20:10:00+08:00"
 categories: [science]
-description: "A single stretch of DNA in Streptomyces encodes four antibiotics and a biotin-binding protein that all attack bacterial biotin metabolism, and two of the compounds beat multidrug-resistant E. coli in mice when given together."
+description: "A single stretch of DNA in Streptomyces encodes four antibiotics and a biotin-binding protein that all attack bacterial biotin metabolism, and two of the compounds beat multidrug-resistant *E. coli* in mice when given together."
 ---
 
 Bacteria have been mining each other for chemical weapons for a billion years, and drug hunters have spent a century pulling single molecules out of those arsenals. A paper in *Nature* on 24 June argues that the accounting has been too tidy: some of the genes come in packages that make several compounds at once, and the package is the real weapon. That matters for a field that has spent decades finding fewer and fewer new scaffolds.
