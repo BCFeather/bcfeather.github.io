@@ -6,13 +6,13 @@ categories: [culture]
 description: "The actor who played Chandler Bing is found unresponsive in the water at his home in Los Angeles, and the tributes come from the cast and from the people who read his book about the addiction."
 ---
 
-Matthew Perry was found dead at his home in the district of Pacific Palisades in Los Angeles on 28 October, and the actor who had played Chandler Bing in the comedy of the nineties was fifty-four. The actor who had played Chandler Bing in the comedy of the nineties was fifty-four, and the news reached the studios in the afternoon, and the tributes began within the hour.
+Matthew Perry was found dead at his home in the district of Pacific Palisades in Los Angeles on 28 October, and the actor who had played Chandler Bing in the comedy of the nineties was fifty-four. The news reached the studios in the afternoon, and the tributes began within the hour, from the cast and from the writers who had built the character.
 
 The emergency services said that the man had been found unresponsive in the water of the hot tub, and the police said that the death was not the result of a crime, and the coroner opened the examination that would give the cause in the weeks that followed.
 
 The cast of the series that had made him famous published the joint statement, and the five actors said that they were the family that the show had made, and the studios and the networks that broadcast the series changed the schedules of the evening.
 
-Perry had written the memoir in 2022 about the addiction that had run through the years of the series, and he said in the interviews that he had spent the half of the filming in the treatment, and the book sold the millions of the copies. He said in the interviews that he had spent the half of the filming in the treatment, and the book sold the millions of the copies, and the readers wrote about the passages on the sobriety.
+Perry had written the memoir in 2022 about the addiction that had run through the years of the series, and he said in the interviews that he had spent the half of the filming in the treatment, and the book sold the millions of the copies. The book described the years of the filming and the treatment that ran alongside them, and the readers responded to the passages on the sobriety.
 
 The tributes came from the comedians who had worked with him and from the people who had followed the story of the recovery, and the fans left the flowers at the gate of the house, and the foundation that he had set up for the people who cannot pay for the treatment received the donations in the following week.
 

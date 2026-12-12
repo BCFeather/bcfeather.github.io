@@ -6,15 +6,15 @@ categories: [news]
 description: "The men who have been trapped behind the debris since 12 November are carried out on stretchers through a pipe that the miners dug by hand, and the country watches the last hour of the rescue."
 ---
 
-The forty-one workers who had been trapped in the tunnel at Silkyara in the state of Uttarakhand came out on 28 November, and the rescue ended the seventeen days that the men had spent behind the debris of the collapse. The rescue ended the seventeen days that the men had spent behind the debris of the collapse, and the country watched the last hour on the television.
+The forty-one workers who had been trapped in the tunnel at Silkyara in the state of Uttarakhand came out on 28 November, and the rescue ended the seventeen days that the men had spent behind the debris of the collapse. The country watched the last hour on the television, and the crowds at the gate set off the fireworks.
 
 The tunnel was the part of the road that the government was building to the shrine of the Himalayas, and the landslide of 12 November had brought down the section and had cut the men from the entrance, and the air had come through the pipe that the rescuers had drilled.
 
 The teams tried the machines and the drills and the cables, and the drill broke in the rock, and the engineers turned to the men who dig the narrow shafts by hand, and the twelve of them worked through the debris of the metres with the spades and the cutters.
 
-The men came out on the wheeled stretchers through the pipe that the miners had widened, and the doctors checked them at the camp that the agencies had built, and the ambulances took them to the hospital of Rishikesh, and the officials said that the workers were in the stable condition. The ambulances took them to the hospital of Rishikesh, and the officials said that the workers were in the stable condition, and the families met them at the gates.
+The men came out on the wheeled stretchers through the pipe that the miners had widened, and the doctors checked them at the camp that the agencies had built, and the ambulances took them to the hospital of Rishikesh, and the officials said that the workers were in the stable condition. The families met them at the gates of the hospital, and the officials said that the men would stay for the observation.
 
-The rescue was the work of the national and the state agencies and of the army, and the agencies of the disaster response sent the equipment, and the officials said that the men had been fed through the pipe and had spoken to the families through the camera.
+The rescue was the work of the national and the state agencies and of the army, and the agencies of the disaster response sent the equipment, and the officials said that the men had been fed through the pipe and had spoken to the families through the camera. Doctors at the hospital said the men had been kept on a liquid diet through the pipe and had lost no more than two kilograms during the seventeen days.
 
 The prime minister spoke to the workers on the telephone and said that the country had prayed for them, and the officials said that the tunnel would be inspected before the work resumes, and the engineers said that the design of the stretch would be revised.
 
