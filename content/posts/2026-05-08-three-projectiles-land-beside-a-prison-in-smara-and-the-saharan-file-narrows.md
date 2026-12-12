@@ -1,7 +1,7 @@
 ---
 slug: "three-projectiles-land-beside-a-prison-in-smara-and-the-saharan-file-narrows"
 title: "Three projectiles land beside a prison in Smara and the Saharan file narrows"
-date: "2026-05-08T07:15:00+08:00"
+date: "2026-05-08T21:20:00+08:00"
 categories: [news]
 description: "Rockets fired on 5 May fell near the prison and the cemetery of Smara, wounding one woman, as the Polisario Front claimed a strike on rear bases and MINURSO reported firing into civilian areas."
 ---

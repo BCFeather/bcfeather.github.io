@@ -1,7 +1,7 @@
 ---
 slug: "exports-carried-august-trade-as-the-import-bill-shrank"
 title: "Exports carried August trade as the year's import bill shrank"
-date: "2025-09-08T07:30:00+08:00"
+date: "2025-09-08T12:40:00+08:00"
 categories: [economy]
 description: "Customs data put August goods trade at 3.87 trillion yuan, up 3.5 per cent, with exports growing and imports nearly flat."
 ---

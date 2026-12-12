@@ -1,7 +1,7 @@
 ---
 slug: "pb2-m631l-and-pa-k497r-adapt-h5n1-polymerase-to-cattle-and-human-airway-cells"
 title: "PB2 M631L and PA K497R adapt H5N1 polymerase to cattle and human airway cells"
-date: "2026-01-16T07:45:00+08:00"
+date: "2026-01-16T19:00:00+08:00"
 categories: [science]
 description: "The cattle H5N1 strain carries two polymerase substitutions that adapt it to bovine ANP32A and raise replication in mammary and human airway cells, according to *Nature Communications*."
 ---

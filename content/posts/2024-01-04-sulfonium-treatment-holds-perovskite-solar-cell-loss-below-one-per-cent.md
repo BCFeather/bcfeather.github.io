@@ -1,7 +1,7 @@
 ---
 slug: "sulfonium-treatment-holds-perovskite-solar-cell-loss-below-one-per-cent"
 title: "Sulfonium treatment holds perovskite solar-cell loss below 1 per cent over 4,500 hours"
-date: "2024-01-04T06:55:00+08:00"
+date: "2024-01-04T18:20:00+08:00"
 categories: [technology]
 description: "A sulfonium post-treatment keeps formamidinium lead iodide perovskite cells below 1 per cent loss after more than 4,500 hours of tracking, the group reports in *Nature Energy*."
 ---

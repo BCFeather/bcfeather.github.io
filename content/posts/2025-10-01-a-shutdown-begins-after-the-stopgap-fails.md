@@ -1,7 +1,7 @@
 ---
 slug: "a-shutdown-begins-after-the-stopgap-fails"
 title: "A shutdown begins after the stopgap fails"
-date: "2025-10-01T00:20:00+08:00"
+date: "2025-10-01T20:15:00+08:00"
 categories: [economy]
 description: "The fiscal year opened without appropriations on 1 October after the Senate fell five votes short on a seven-week stopgap, and the budget office told agencies to prepare permanent reductions in place of furloughs."
 ---
