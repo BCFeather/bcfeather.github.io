@@ -6,7 +6,7 @@ categories: [science]
 description: "An imaging spectrometer at 30-metre resolution logged 1,100 methane plumes in 14 months, with 60 per cent of the emissions traced to 12 per cent of the sites."
 ---
 
-Methane leaks from wells, pipelines and landfills at rates operators underestimate, and a satellite that can see a plume of 100 kilograms an hour changes what a regulator can prove. A paper in *Nature* on 25 August reports an instrument that detected 1,100 plumes in 14 months over 60 countries.
+Methane leaks from wells, pipelines and landfills at rates operators underestimate, and a satellite that can see a plume of 100 kilograms an hour changes what a regulator can prove. A paper in *Nature* on 19 August reports an instrument that detected 1,100 plumes in 14 months over 60 countries.
 
 The instrument is a spectrometer with 30-metre resolution and a 200-kilometre swath, retrieving the methane column by differencing two absorption bands. Detection at 100 kilograms an hour is four times better than the previous operational sensor. The retrieval runs on a neural network trained on 40,000 simulated plumes, with a 12 per cent bias low at the detection limit.
 

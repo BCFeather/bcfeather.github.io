@@ -6,7 +6,7 @@ categories: [science]
 description: "A 30-centimetre module with a caesium-formamidinium absorber and a sputtered barrier passes 1,000 hours of damp heat at 85 per cent humidity and keeps 92 per cent of its 21.4 per cent efficiency."
 ---
 
-Perovskite modules have reached efficiencies that compete with silicon and a stability that does not, and the standard failure in damp heat is the edge. Water enters a module through the laminate, reaches the absorber, and the absorber decomposes from the outside in. A paper in *Science* on 14 April reports a 30-centimetre module that passes 1,000 hours at 85 degrees and 85 per cent relative humidity with no edge seal at all.
+Perovskite modules have reached efficiencies that compete with silicon and a stability that does not, and the standard failure in damp heat is the edge. Water enters a module through the laminate, reaches the absorber, and the absorber decomposes from the outside in. A paper in *Science* on 9 April reports a 30-centimetre module that passes 1,000 hours at 85 degrees and 85 per cent relative humidity with no edge seal at all.
 
 Absorber chemistry is a caesium-formamidinium lead iodide with a bromide fraction that sets the band gap at 1.63 electronvolts, deposited by a two-step spin and dip process onto glass. The barrier is 80 nanometres of aluminium oxide sputtered at 60 degrees, followed by 200 nanometres of silicon nitride, and the deposition temperature is low enough that the perovskite underneath is unchanged.
 

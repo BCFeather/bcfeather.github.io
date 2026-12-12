@@ -6,7 +6,7 @@ categories: [science]
 description: "The first year of Euclid imaging yielded 4,800 strong lens candidates, against 2,100 known before launch, with 1,200 confirmed by follow-up spectroscopy."
 ---
 
-A galaxy cluster bends the light of what lies behind it into arcs, and the number of such lenses is a count of how mass is distributed in the universe at a given distance. A paper in *Astronomy and Astrophysics* on 22 July reports 4,800 strong lens candidates from Euclid's first year, against 2,100 known before launch, with 1,200 confirmed by follow-up.
+A galaxy cluster bends the light of what lies behind it into arcs, and the number of such lenses is a count of how mass is distributed in the universe at a given distance. A paper in *Astronomy and Astrophysics* on 22 July reports 4,800 strong lens candidates from Euclid's first data release, against 2,100 known before launch, with 1,200 confirmed by follow-up.
 
 The survey covers 2,000 square degrees at a resolution of 0.16 arcseconds in the visible band, which is sharp enough to separate an arc from a spiral arm. The candidates came from a convolutional network trained on simulated lenses and then inspected by 12 people, and the paper reports a purity of 92 per cent on the inspected subsample. Confirmation spectra came from a 300-line grating covering 400 to 900 nanometres.
 

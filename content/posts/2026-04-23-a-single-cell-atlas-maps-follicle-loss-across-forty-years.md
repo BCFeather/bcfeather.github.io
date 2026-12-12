@@ -6,7 +6,7 @@ categories: [science]
 description: "Profiling 380,000 ovarian cells from donors aged 16 to 56 identifies a granulosa state that appears before follicles are lost and marks the steep phase of depletion."
 ---
 
-Follicle loss in the ovary runs decades ahead of menopause, and the schedule of that loss has been known from histology for fifty years without a molecular account of why it accelerates in the late thirties. A paper in *Cell* on 21 April profiles 380,000 cells from 42 donors between 16 and 56 and puts a cell state at the centre of the curve.
+Follicle loss in the ovary runs decades ahead of menopause, and the schedule of that loss has been known from histology for fifty years without a molecular account of why it accelerates in the late thirties. A paper in *Cell* on 16 April profiles 380,000 cells from 42 donors between 16 and 56 and puts a cell state at the centre of the curve.
 
 Donors were biopsy and oophorectomy samples, and the analysis separates oocytes, granulosa cells, theca cells, stroma and immune cells. Granulosa cells dominate the change: a state marked by two transcription factors and a senescence programme rises from 3 per cent of the granulosa pool at 20 to 41 per cent at 45.
 

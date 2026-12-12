@@ -6,7 +6,7 @@ categories: [science]
 description: "An iron porphyrin anchored to carbon converts carbon dioxide to formate at 90 per cent faradaic efficiency and 200 milliamperes per square centimetre at 1.9 volts, for 300 hours."
 ---
 
-Converting captured carbon dioxide into a chemical feedstock needs a catalyst that runs at low voltage, and the metals that do it well, such as iridium and silver, are why the process has stayed in laboratories. A paper in *Science* on 29 July reports an iron porphyrin anchored to carbon that reduces carbon dioxide to formate at 90 per cent faradaic efficiency.
+Converting captured carbon dioxide into a chemical feedstock needs a catalyst that runs at low voltage, and the metals that do it well, such as iridium and silver, are why the process has stayed in laboratories. A paper in *Science* on 30 July reports an iron porphyrin anchored to carbon that reduces carbon dioxide to formate at 90 per cent faradaic efficiency.
 
 The complex is held on the carbon by a pyrene group rather than a covalent bond, which keeps it from dissolving into the electrolyte as the cell runs. Turnover frequency reached 12,000 per hour at 1.9 volts against a reversible hydrogen electrode, while the catalyst ran 300 hours without a drop in selectivity.
 

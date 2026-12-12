@@ -6,7 +6,7 @@ categories: [science]
 description: "A 40-nanometre lithium phosphide layer between a garnet electrolyte and lithium metal held 80 per cent capacity after 1,000 cycles at 60 degrees Celsius and 3 milliamperes per square centimetre."
 ---
 
-Solid-state cells have promised the energy density of lithium metal without the flammability of a liquid electrolyte, and the obstacle has been the interface between metal and ceramic, which cracks as the cell cycles. A paper in *Nature Energy* on 27 June reports a garnet electrolyte with a 40-nanometre lithium phosphide interlayer that held 80 per cent of its capacity after 1,000 cycles at 60 degrees Celsius.
+Solid-state cells have promised the energy density of lithium metal without the flammability of a liquid electrolyte, and the obstacle has been the interface between metal and ceramic, which cracks as the cell cycles. A paper in *Nature Energy* on 24 June reports a garnet electrolyte with a 40-nanometre lithium phosphide interlayer that held 80 per cent of its capacity after 1,000 cycles at 60 degrees Celsius.
 
 The interlayer is the innovation, since a garnet surface reacts with air to form lithium carbonate that blocks ion transport and lets the metal dewet. The authors sputter the phosphide on in a chamber at 10 to the minus 6 millibar, and the layer wets the garnet well enough to keep contact as the metal plates and strips.
 

@@ -18,4 +18,4 @@ Membrane-free operation is the claim that makes the result practical, since a me
 
 Scale is a question the paper does not answer well, since the electrode is 1 square centimetre and a plant would need 10,000 square metres to make a kilogram of hydrogen an hour. The authors model a panel and give a cost of 3.4 dollars per kilogram, which assumes a lifetime of 10 years that no one has demonstrated.
 
-What the work establishes is that a coating can hold chloride off a tandem absorber for 100 hours, which is a corrosion result rather than a device. A hundred hours is 1 per cent of a decade, and the test that would matter runs through a winter with biofouling on the surface.
+What the work establishes is that a coating can hold chloride off a tandem absorber for 100 hours, which is a corrosion result rather than a device. A hundred hours is one part in 900 of a decade, and the test that would matter runs through a winter with biofouling on the surface.

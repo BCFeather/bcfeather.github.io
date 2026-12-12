@@ -6,7 +6,7 @@ categories: [science]
 description: "Strontium isotope ratios in the enamel of 42 skeletons from a battlefield show that 31 of the dead grew up 300 kilometres north, which places the campaign in one season rather than one century."
 ---
 
-A battlefield fought over in a single afternoon leaves a layer of bones and weapons that archaeology can date only as loosely as the pottery in the same trench. A paper in *Nature* on 3 August reports strontium isotope ratios in the tooth enamel of 42 skeletons that place most of the dead 300 kilometres away, which fixes the campaign to a single season.
+A battlefield fought over in a single afternoon leaves a layer of bones and weapons that archaeology can date only as loosely as the pottery in the same trench. A paper in *Nature* on 29 July reports strontium isotope ratios in the tooth enamel of 42 skeletons that place most of the dead 300 kilometres away, which fixes the campaign to a single season.
 
 Strontium follows local geology into plants and then into teeth, where it is fixed during childhood and does not exchange afterwards. Enamel from the 42 individuals gives ratios between 0.7098 and 0.7121, and the soil water at the site sits at 0.7089, which puts most of the dead elsewhere. The measurement costs 300 dollars a sample and destroys 20 milligrams of enamel.
 

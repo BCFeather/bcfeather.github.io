@@ -6,7 +6,7 @@ categories: [science]
 description: "Sulphur and strontium in a stalagmite from a Chinese cave record twelve volcanic eruptions over 2,000 years, dated to within 4 years by uranium-thorium methods."
 ---
 
-Ice cores and tree rings carry the record of past eruptions, and both are scarce in the tropics, where the largest volcanic signals are produced. A paper in *Nature* on 13 October reports a stalagmite from a cave in southern China whose sulphur and strontium record twelve eruptions over 2,000 years, dated to within 4 years.
+Ice cores and tree rings carry the record of past eruptions, and both are scarce in the tropics, where the largest volcanic signals are produced. A paper in *Nature* on 14 October reports a stalagmite from a cave in southern China whose sulphur and strontium record twelve eruptions over 2,000 years, dated to within 4 years.
 
 The stalagmite grew continuously for 2,400 years at a rate of 0.1 millimetre a year, which gives a sample every 2 years at the resolution the authors analysed. Sulphur arrives as sulphate dissolved in the drip water, and a volcanic signal appears as a spike that lasts 3 to 5 years as the sulphate works through the soil.
 

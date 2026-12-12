@@ -6,7 +6,7 @@ categories: [science]
 description: "A laser-printed nickel-cobalt superalloy with a high density of stacking faults retained 620 megapascals of yield strength at 800 degrees Celsius, against 380 for the cast alloy."
 ---
 
-Turbine blades are the component where a hundred degrees of operating temperature is worth a percentage point of efficiency, and nickel superalloys have been pushed to their limit by casting single crystals with expensive directional solidification. A paper in *Science* on 10 July reports a laser-printed nickel-cobalt alloy that keeps 620 megapascals of yield strength at 800 degrees Celsius.
+Turbine blades are the component where a hundred degrees of operating temperature is worth a percentage point of efficiency, and nickel superalloys have been pushed to their limit by casting single crystals with expensive directional solidification. A paper in *Science* on 9 July reports a laser-printed nickel-cobalt alloy that keeps 620 megapascals of yield strength at 800 degrees Celsius.
 
 The strengthening comes from stacking faults rather than from precipitates, which is the inversion the paper claims. Printing at a scan speed of 800 millimetres a second leaves a cellular dislocation network, and annealing at 900 degrees for 1 hour converts it into a dense array of faults that obstructs dislocation motion at temperature.
 

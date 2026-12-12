@@ -6,7 +6,7 @@ categories: [science]
 description: "A Mortierella endophyte isolated from an unfertilised field fixed nitrogen inside wheat roots and lifted yields to 6.8 tonnes per hectare, two thirds of the gain from 150 kilograms of fertiliser."
 ---
 
-Cereals depend on nitrogen that a factory fixes, and the Haber-Bosch process consumes 1 per cent of the world's energy to supply it. A paper in *Science* on 21 August reports a soil fungus that colonises wheat roots and supplies 30 per cent of the crop's nitrogen from the air.
+Cereals depend on nitrogen that a factory fixes, and the Haber-Bosch process consumes 1 per cent of the world's energy to supply it. A paper in *Science* on 20 August reports a soil fungus that colonises wheat roots and supplies 30 per cent of the crop's nitrogen from the air.
 
 The fungus is an endophyte isolated from a field that had gone 40 years without fertiliser, identified as a strain of *Mortierella* carrying a nitrogenase gene cluster. Labelling with the heavy isotope of nitrogen showed the element moving from fungal hyphae into the plant. The gene cluster sits on a 40-kilobase region that the paper moves into a laboratory strain of the same genus, which then fixes nitrogen in culture.
 

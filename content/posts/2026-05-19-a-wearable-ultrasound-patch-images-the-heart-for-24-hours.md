@@ -6,7 +6,7 @@ categories: [science]
 description: "A stretchable array of 400 transducers holds contact with the chest wall for a day and records cardiac volumes continuously, in a study of 18 volunteers and 6 patients."
 ---
 
-An echocardiogram is a snapshot taken by a trained operator in a clinic, so the physiology that matters, such as how a heart behaves during exertion or sleep, happens between snapshots. A paper in *Science* on 15 May reports a wearable array that images the heart for 24 hours, and the technical problem it solves is contact rather than acoustics.
+An echocardiogram is a snapshot taken by a trained operator in a clinic, so the physiology that matters, such as how a heart behaves during exertion or sleep, happens between snapshots. A paper in *Science* on 14 May reports a wearable array that images the heart for 24 hours, and the technical problem it solves is contact rather than acoustics.
 
 Contact is the whole difficulty, because a rigid probe loses acoustic coupling as the chest moves and a soft patch loses it as the skin stretches. The device is a 6 by 8 array of piezoelectric transducers on a serpentine interconnect in silicone, 400 elements at 0.9 millimetres, wired to a recorder on a belt.
 

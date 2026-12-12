@@ -6,7 +6,7 @@ categories: [science]
 description: "An iron atom isolated in a zeolite framework oxidises methane to methanol at 70 degrees Celsius with 82 per cent selectivity, using hydrogen peroxide generated on the same site."
 ---
 
-Methane is the easiest fossil fuel to burn and the hardest to convert into a liquid, since the bond that makes it stable needs 439 kilojoules per mole to break. A paper in *Nature* on 27 August reports a single-atom iron catalyst on a zeolite that oxidises methane to methanol at 70 degrees Celsius with 82 per cent selectivity. The oxidant is hydrogen peroxide, which the zeolite makes from oxygen and hydrogen on the same site.
+Methane is the easiest fossil fuel to burn and the hardest to convert into a liquid, since the bond that makes it stable needs 439 kilojoules per mole to break. A paper in *Nature* on 26 August reports a single-atom iron catalyst on a zeolite that oxidises methane to methanol at 70 degrees Celsius with 82 per cent selectivity. The oxidant is hydrogen peroxide, which the zeolite makes from oxygen and hydrogen on the same site.
 
 Site isolation is the point, since an iron atom alone in a framework cannot form the iron-oxo dimer that burns methanol to carbon dioxide. The authors place the atoms by treating the zeolite with ferric chloride vapour and washing the excess away, and electron microscopy shows 96 per cent of the iron as isolated atoms.
 

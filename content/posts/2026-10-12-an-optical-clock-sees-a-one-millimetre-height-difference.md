@@ -6,7 +6,7 @@ categories: [science]
 description: "Two strontium optical clocks compared over a fibre link resolved a gravitational redshift from a 1-millimetre height difference, a fractional frequency shift of 1.1 times 10 to the minus 19."
 ---
 
-General relativity predicts that a clock ticks faster the higher it sits in a gravitational field, and the effect for a metre of height is one part in 10 to the 16, which was at the edge of what clocks could resolve a decade ago. A paper in *Nature* on 8 October reports two strontium optical clocks that resolved the shift from a 1-millimetre height difference.
+General relativity predicts that a clock ticks faster the higher it sits in a gravitational field, and the effect for a metre of height is one part in 10 to the 16, which was at the edge of what clocks could resolve a decade ago. A paper in *Nature* on 7 October reports two strontium optical clocks that resolved the shift from a 1-millimetre height difference.
 
 The clocks hold 10,000 strontium atoms in an optical lattice and probe a transition at 429 terahertz with a linewidth of 1 millihertz. Comparison ran over a 3-kilometre fibre with a phase-stabilised link, and the fractional uncertainty of the comparison was 4 times 10 to the minus 19. Side by side, the clocks agree to within 3 millihertz, which sets the floor for any comparison.
 

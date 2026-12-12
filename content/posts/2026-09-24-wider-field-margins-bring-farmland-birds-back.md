@@ -6,7 +6,7 @@ categories: [science]
 description: "A 40-year survey of 600 farms found 34 per cent more breeding territories where field margins reached 6 metres, with wheat yields 1 per cent below the regional average."
 ---
 
-Farmland bird populations in Europe have fallen by 57 per cent since 1980, and the decline tracks the loss of the hedges, margins and fallows that arable intensification removed. A paper in *Nature* on 21 September reports a 40-year survey of 600 farms in which bird numbers recovered where field margins were widened beyond 6 metres.
+Farmland bird populations in Europe have fallen by 57 per cent since 1980, and the decline tracks the loss of the hedges, margins and fallows that arable intensification removed. A paper in *Nature* on 16 September reports a 40-year survey of 600 farms in which bird numbers recovered where field margins were widened beyond 6 metres.
 
 Counts come from transects walked three times a season and cover 1979 to 2019, with the margin width recorded for each field. It is the longest continuous count of its kind in the region, which is why a 40-year trend can be read from it. Fields with margins of 6 metres or more held 34 per cent more territories than fields with 2 metres, and the gap was widest for yellowhammer and linnet.
 

@@ -6,7 +6,7 @@ categories: [science]
 description: "Genomes from 74 ancient canids place the divergence of dogs from wolves at 23,000 years ago in Siberia, with a second influx of wolf ancestry after the last glacial maximum."
 ---
 
-When dogs became dogs is a question that archaeology and genetics have answered differently for thirty years, with fossils pointing to something recent and mitochondrial DNA to something older. A paper in *Nature* on 8 May reports 74 canid genomes, 42 of them new, and puts the split at 23,000 years ago in northern Siberia.
+When dogs became dogs is a question that archaeology and genetics have answered differently for thirty years, with fossils pointing to something recent and mitochondrial DNA to something older. A paper in *Nature* on 6 May reports 74 canid genomes, 42 of them new, and puts the split at 23,000 years ago in northern Siberia.
 
 The samples span 30,000 to 2,000 years before present and come from Siberia, Europe and the Near East, with 31 of them dated by radiocarbon and the rest by stratigraphy. Four modern wolves and eleven modern dogs sit in the tree as roots for the ancient branches. The oldest dog-like individual is 23,000 years old, from the Yana site, and its genome sits closer to modern dogs than to any wolf in the dataset, which makes it the anchor for the date.
 
