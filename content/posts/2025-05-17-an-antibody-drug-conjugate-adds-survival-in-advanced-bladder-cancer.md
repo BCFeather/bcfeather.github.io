@@ -2,7 +2,7 @@
 slug: "an-antibody-drug-conjugate-adds-survival-in-advanced-bladder-cancer"
 title: "An antibody-drug conjugate adds survival in advanced bladder cancer"
 date: "2025-05-17T10:05:00+08:00"
-categories: [medicine]
+categories: [science]
 description: "A nectin-4 conjugate extended median survival in previously treated bladder cancer from 9 to 13 months, with neuropathy rather than marrow suppression as the dose-limiting toxicity."
 ---
 
