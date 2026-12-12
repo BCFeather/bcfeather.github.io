@@ -1,14 +1,14 @@
 ---
 slug: "a-crispr-effector-ribonuclease-binds-the-ribosome-stalk"
 title: "A CRISPR effector ribonuclease binds the ribosome stalk"
-date: "2023-11-30T23:40:00+08:00"
+date: "2023-11-30T11:05:00+08:00"
 categories: [science]
 description: "Cami1, a type III CRISPR effector, is switched on by cyclic tetra-adenylate and then cuts messenger RNA at the ribosomal A-site after docking on the ribosomal stalk, which halts translation and arrests growth."
 ---
 
 Bacteria defend themselves with CRISPR systems that recognize foreign nucleic acids, and the type III variants add a signalling layer. Recognition of a target RNA triggers synthesis of cyclic oligoadenylates, small messenger molecules that activate auxiliary proteins, and those effectors then carry out the actual defence through mechanisms that vary from one system to the next. The signal is a cyclic oligoadenylate, and its concentration is the switch that decides whether the auxiliary protein is active.
 
-The protein described in *Science* on 30 November is one of them, and it comes with a domain architecture that explains its job. Cami1 has a CRISPR-associated Rossmann fold sensor that binds the cyclic signal, a winged helix-turn-helix module that targets nucleic acid, and a RelE-family interferase domain that cuts RNA. Activation by cyclic tetra-adenylate releases the last of those activities.
+The protein described in *Science* on 23 November is one of them, and it comes with a domain architecture that explains its job. Cami1 has a CRISPR-associated Rossmann fold sensor that binds the cyclic signal, a winged helix-turn-helix module that targets nucleic acid, and a RelE-family interferase domain that cuts RNA. Activation by cyclic tetra-adenylate releases the last of those activities.
 
 Cutting happens at a specific place. Once activated, Cami1 cleaves messenger RNA that is exposed at the A-site of a bacterial ribosome, which is the position where the next codon waits for its transfer RNA. Cutting there removes the template before it can be read, so the cell stops translating and stops growing, which is a blunt response that a bacterium under phage attack can afford.
 

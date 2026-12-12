@@ -1,14 +1,14 @@
 ---
 slug: "a-neptune-mass-planet-orbits-a-star-nine-times-lighter-than-the-sun"
 title: "A Neptune-mass planet orbits a star nine times lighter than the Sun"
-date: "2023-11-30T23:40:00+08:00"
+date: "2023-11-30T12:20:00+08:00"
 categories: [science]
 description: "Radial velocity measurements find a planet of at least 13.2 Earth masses on a 3.7-day orbit around LHS 3154, a star with about a ninth of the Sun's mass, and simulations say that neither core accretion nor gravitational instability should have produced it."
 ---
 
 Planet formation theory is calibrated on the Sun. A star with a ninth of the solar mass has a much smaller disc, and the expectation has been that such stars host small rocky planets or none at all, because the dust reservoir cannot build a core large enough to capture gas before the disc disperses. The minimum mass of a disc that can build a core is set by the solid surface density, which falls with stellar mass.
 
-The object reported in *Science* on 30 November breaks that expectation. Radial velocity observations of LHS 3154 reveal a companion on a 3.7-day orbit with a minimum mass of 13.2 Earth masses, which puts it in the Neptune class and makes the planet-to-star mass ratio larger than 3.5 parts in 10,000.
+The object reported in *Science* on 23 November breaks that expectation. Radial velocity observations of LHS 3154 reveal a companion on a 3.7-day orbit with a minimum mass of 13.2 Earth masses, which puts it in the Neptune class and makes the planet-to-star mass ratio larger than 3.5 parts in 10,000.
 
 That ratio is the problem. Core accretion builds giants by assembling a solid core and then accreting gas, and the process needs a dust mass that very low-mass stars rarely have. Gravitational instability, the alternative, needs a disc massive enough to fragment, and a disc around such a star is usually too light and too stable for that. A period this short means the planet completes about a hundred orbits a year, which is what makes the radial velocity signal detectable.
 

@@ -1,14 +1,14 @@
 ---
 slug: "processed-meat-raises-diabetes-risk-by-at-least-11-per-cent-in-a-burden-model"
 title: "Processed meat raises diabetes risk by at least 11 per cent in a burden model"
-date: "2025-06-30T23:40:00+08:00"
+date: "2025-06-30T11:15:00+08:00"
 categories: [science]
 description: "A dose-response reanalysis put the minimum average increase in type 2 diabetes risk at 11 per cent for processed meat and 8 per cent for sugary drinks, and rated the evidence weak in both cases."
 ---
 
 Dietary advice about processed food rests on cohorts that disagree about magnitude. One study reports a hazard ratio near 1.2 for a serving of processed meat, another near 1.05, and a policy that wants to price or label a food needs a number with an uncertainty attached rather than a direction. A food category is also not a substance. Processed meat covers ham, sausage and salami, and the nitrite content differs by an order of magnitude between them.
 
-Burden of Proof meta-regression was applied to the published cohorts linking processed meat, sugar-sweetened beverages and trans fatty acids to type 2 diabetes, ischaemic heart disease and colorectal cancer, and each dose-response curve was graded for the strength of the evidence behind it. The work appeared in *Nature Medicine* on 30 June 2025.
+Burden of Proof meta-regression was applied to the published cohorts linking processed meat, sugar-sweetened beverages and trans fatty acids to type 2 diabetes, ischaemic heart disease and colorectal cancer, and each dose-response curve was graded for the strength of the evidence behind it. The work appeared in *Nature Medicine* on 27 June 2025.
 
 Relative to no consumption, processed meat across a range from 0.6 to 57 grams a day was associated with at least an 11 per cent average increase in type 2 diabetes risk and a 7 per cent increase in colorectal cancer risk. Sugar-sweetened drinks across 1.5 to 390 grams a day carried at least an 8 per cent increase in diabetes risk and a 2 per cent increase in heart disease. The lower bound is what the method exists to report, and a lower bound that survives every bias analysis is a stronger claim than a point estimate that does not.
 

@@ -1,14 +1,14 @@
 ---
 slug: "pain-neurons-instruct-the-immune-cells-that-patrol-the-skin"
 title: "Pain neurons instruct the immune cells that patrol the skin"
-date: "2023-03-31T23:40:00+08:00"
+date: "2023-03-31T10:45:00+08:00"
 categories: [science]
 description: "Sensory neurons that signal pain also direct dendritic cells, attracting them with a chemokine, tuning their inflammatory programme with a neuropeptide and coupling to them electrically."
 ---
 
 Nerves and immunity meet in the skin, and the meeting has been treated as a coincidence of location. A nerve ending and a dendritic cell occupy the same tissue, and the assumption has been that they act in parallel rather than in conversation.
 
-In *Science* on 31 March 2023, the conversation is documented. The authors show that nociceptors, the neurons that carry pain signals, control dendritic cells in at least three ways, each with its own molecular channel.
+In *Science* on 30 March 2023, the conversation is documented. The authors show that nociceptors, the neurons that carry pain signals, control dendritic cells in at least three ways, each with its own molecular channel.
 
 Recruitment is the first. A nociceptor releases the chemokine CCL21, which attracts dendritic cells to the tissue and holds them there, so a nerve that is active sets the density of immune cells around it. Programming is the second, because the neuron releases the neuropeptide CGRP when triggered and induces a poised gene programme in the dendritic cell, a state in which the cell is ready to respond but not yet responding.
 

@@ -1,14 +1,14 @@
 ---
 slug: "apalutamide-before-surgery-changes-the-pathology"
 title: "Apalutamide before surgery changes the pathology"
-date: "2026-05-31T23:40:00+08:00"
+date: "2026-05-31T10:30:00+08:00"
 categories: [science]
 description: "Adding apalutamide to androgen deprivation before prostatectomy raised pathological complete response and improved metastasis-free survival, a phase 3 trial in *The New England Journal of Medicine* reports."
 ---
 
 Surgery for high-risk prostate cancer removes the gland and then finds, in the pathology report, that disease had already spread beyond the capsule. Adjuvant radiotherapy and hormone therapy follow, but the operation has by then delivered its verdict without having changed the outcome. Neoadjuvant strategies have failed in this disease before, and the failures were usually explained by the trial being too short or the drug too weak rather than by the idea being wrong.
 
-Perioperative androgen deprivation has been tried for decades with mixed results. The trial reported in *The New England Journal of Medicine* on 31 May added apalutamide, an androgen receptor antagonist, to deprivation around radical prostatectomy in high-risk localized disease, and compared it with deprivation plus placebo. Apolutamide is already used in non-metastatic castration-resistant disease, and the trial moves it into an earlier, potentially curative setting.
+Perioperative androgen deprivation has been tried for decades with mixed results. The trial reported in *The New England Journal of Medicine* on 28 May added apalutamide, an androgen receptor antagonist, to deprivation around radical prostatectomy in high-risk localized disease, and compared it with deprivation plus placebo. Apolutamide is already used in non-metastatic castration-resistant disease, and the trial moves it into an earlier, potentially curative setting.
 
 Pathological complete response or minimal residual disease was 8.9 per cent with apalutamide against 1.0 per cent with placebo, an odds ratio of 10.17. That endpoint is a measure of what the drug does to the tumour before the knife arrives, and it is a proxy rather than a patient outcome, which is why the survival data carry the weight. A pathological response also tells the surgeon something the imaging did not, which is that the tumour was sensitive to androgen blockade and may respond again if it returns. The endpoint is also cheap to measure, which is why it became the first readout and why it should not become the last.
 

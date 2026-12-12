@@ -1,14 +1,14 @@
 ---
 slug: "engineered-gut-probiotic-ameliorates-mash-after-a-single-dose"
 title: "Engineered gut probiotic ameliorates MASH after a single dose"
-date: "2026-11-30T23:40:00+08:00"
+date: "2026-11-30T14:55:00+08:00"
 categories: [science]
 description: "A probiotic engineered to make stercobilinogen in the gut relieves metabolic steatohepatitis after one dose in two mouse models, the authors report in *Cell*."
 ---
 
 For the gut microbiota, converting bilirubin to stercobilinogen is a core function, the chemistry that ends in the pigment of faeces, and the pathway had remained unclear despite its ubiquity. The pathway's ubiquity made its obscurity surprising: every gut runs it, and the enzymes were unassigned. The clinical hint was a correlation: lower abundance of the producing bacterium and its enzyme tracks more severe metabolic liver disease, and the direction of the association suggested the molecule might be protective instead of merely present.
 
-Activity-guided purification, function prediction and biochemical assays, reported in *Cell* on 30 November, delineate the pathway. A prevalent gut bacterium, proposed as *Fastidiosymbionella stercobilinogena*, produces stercobilinogen through I-urobilinogen reductase, and the full bilirubin-to-stercobilinogen route is a four-step, four-enzyme cooperation across bacterial phyla. The pathway is a community product, which is why a single organism had not been credited with it before. Each step belongs to a different enzyme, and the four together span phyla that rarely share one host, so the route exists only where the community does.
+Activity-guided purification, function prediction and biochemical assays, reported in *Cell* on 26 November, delineate the pathway. A prevalent gut bacterium, proposed as *Fastidiosymbionella stercobilinogena*, produces stercobilinogen through I-urobilinogen reductase, and the full bilirubin-to-stercobilinogen route is a four-step, four-enzyme cooperation across bacterial phyla. The pathway is a community product, which is why a single organism had not been credited with it before. Each step belongs to a different enzyme, and the four together span phyla that rarely share one host, so the route exists only where the community does.
 
 What the cohorts and animals add is the direction. Lower *F. stercobilinogena* and I-uroR gene abundances associate with greater steatotic liver disease severity, and animal experiments confirm stercobilinogen ameliorates metabolic dysfunction-associated steatohepatitis, MASH. The animal experiments confirm the molecule's effect, moving the correlation towards causation, and the enzymes give patient cohorts a measurable marker. The molecule is protective, and the producing bacterium is the delivery system nature uses, so the therapeutic question becomes how to keep that system running in a patient.
 

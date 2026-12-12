@@ -1,14 +1,14 @@
 ---
 slug: "broad-ras-blockade-doubles-survival-in-pancreatic-cancer"
 title: "Broad RAS blockade doubles survival in pancreatic cancer"
-date: "2026-05-31T23:40:00+08:00"
+date: "2026-05-31T15:45:00+08:00"
 categories: [science]
 description: "Daraxonrasib, an oral inhibitor that blocks active RAS regardless of the mutation, doubled median survival in previously treated metastatic pancreatic cancer, *The New England Journal of Medicine* reports."
 ---
 
 Pancreatic cancer has been the graveyard of targeted therapy. *KRAS* is mutated in more than nine in ten cases, and for thirty years the protein was considered undruggable because it has no deep pocket to bind. Covalent inhibitors for the G12C substitution worked in lung cancer and had almost no application here, because pancreatic tumours carry G12D and G12V far more often. That history is why the result reads as a departure rather than an increment, and why the same question is now being asked of every RAS-driven tumour.
 
-The trial reported in *The New England Journal of Medicine* on 31 May took a different route. Daraxonrasib binds cyclophilin A and blocks the active, GTP-bound state of RAS, which means it does not require a particular mutation and can act on wild-type RAS as well as mutant forms. Five hundred patients with previously treated metastatic ductal adenocarcinoma were randomized to the drug or to chemotherapy, and 91.8 per cent carried a RAS G12 mutation. Pancreatic tumours are also poorly vascularized and densely stromal, which is why so many agents that work in a dish fail in the pancreas, and a systemic inhibitor has to reach cells through that barrier.
+The trial reported in *The New England Journal of Medicine* on 28 May took a different route. Daraxonrasib binds cyclophilin A and blocks the active, GTP-bound state of RAS, which means it does not require a particular mutation and can act on wild-type RAS as well as mutant forms. Five hundred patients with previously treated metastatic ductal adenocarcinoma were randomized to the drug or to chemotherapy, and 91.8 per cent carried a RAS G12 mutation. Pancreatic tumours are also poorly vascularized and densely stromal, which is why so many agents that work in a dish fail in the pancreas, and a systemic inhibitor has to reach cells through that barrier.
 
 Median overall survival was 13.2 months with daraxonrasib against 6.7 months with chemotherapy in the overall population, and 13.2 against 6.6 in the RAS G12 subgroup. The hazard ratio was 0.40 in both, which is a 60 per cent reduction in the risk of death and a result that pancreatic oncology has not seen before.
 
