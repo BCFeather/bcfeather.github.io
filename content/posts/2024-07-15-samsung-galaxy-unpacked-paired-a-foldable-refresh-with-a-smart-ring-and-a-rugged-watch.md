@@ -1,0 +1,19 @@
+---
+slug: "samsung-galaxy-unpacked-paired-a-foldable-refresh-with-a-smart-ring-and-a-rugged-watch"
+title: "Samsung's Galaxy Unpacked paired a foldable refresh with a smart ring and a rugged watch"
+date: "2024-07-15T10:12:00+08:00"
+categories: [technology]
+description: "Samsung's Paris Unpacked paired the Z Fold6 and Z Flip6 foldables with the first Galaxy Ring, the rugged Galaxy Watch Ultra and the Buds3 series, all built around Galaxy AI features."
+---
+
+Samsung's summer Unpacked event in Paris on 10 July arrived with the usual foldable refresh and an unusually broad wearable line-up. The company used the venue ahead of the Paris Olympics to show the Galaxy Z Fold6 and Z Flip6, the first Galaxy Ring, two new watches and a redesigned pair of earbuds. The event also pushed Galaxy AI features into the foldable form factor, where the larger inner screen and the cover display can split translation and reply tasks across two panels.
+
+Seven products launched together. The Z Fold6 keeps a 7.6-inch inner display and grows the cover screen to 6.3 inches, while the Z Flip6 uses a 6.7-inch inner panel; both run the Snapdragon 8 Gen 3 for Galaxy and ship with seven years of software support in Samsung's stated plan. The Galaxy Ring weighs between 2.3 and 3.0 grams in grade-five titanium, comes in nine sizes and three finishes, and carries a 10 ATM water rating with up to seven days of battery life. The Galaxy Watch Ultra adds a 47-millimetre titanium case, a 3,000-nit display and a 590 mA h battery, while the Watch7 and Buds3 series fill the mid-range.
+
+The foldables' hardware changes are incremental but targeted. A dual-rail hinge lets the Z Fold6 close flatter and hold any angle within 180 degrees, and the device became the first foldable with an IP48 dust-and-water rating, a step beyond the splash resistance of earlier models. The ring uses three sensors for sleep, heart rate and movement, and its charging case adds a 361 mA h cell that refills the ring to 40 per cent in 30 minutes. The Watch Ultra targets endurance athletes with a quick button for workouts, dual-frequency GPS and a four-minute cycling power estimate.
+
+Galaxy AI supplied the software angle that Samsung used to differentiate the foldables from ordinary smartphones. The Interpreter feature uses the foldable's two screens to show a translation on the cover while the inner display shows the conversation, and Reply Suggestions can draft a message without unfolding the phone. The Note Assist tool translates PDFs and transcribes audio, while the Writer tool generates posts and emails from keywords. Samsung also positioned the ring as a health device with no recurring subscription for its data, a direct contrast with the subscription model used by some rival rings.
+
+The keynote supplied launch prices and design claims rather than independent battery or durability tests, and the foldables' improved hinge and IP48 rating still need long-term use to validate. The ring lacks a display and notifications, so its value depends on sleep and recovery metrics that third-party reviews had not yet settled. The AI features depend on Samsung's cloud and on supported languages, and the seven-year support promise is a company commitment rather than a measured lifespan. Prices varied by market, with the Z Fold6 starting at 1,899 dollars in the United States and 1,999 euros in Europe.
+
+Hands-on reviews and long-term fold tests will show whether the hinge and dust rating survive daily pockets, and the ring's sleep accuracy will be judged against dedicated wearables. The Watch Ultra's endurance claims and the Buds3 Pro's sound quality arrive with the devices in late July. For Samsung, the event broadened the Galaxy ecosystem around the foldables, and the ring is the piece that tests whether users will wear a screenless health sensor alongside a phone and a watch.
