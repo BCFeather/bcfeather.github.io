@@ -1,0 +1,19 @@
+---
+slug: "anthropic-claude-3-5-sonnet-beat-opus-on-benchmarks-at-twice-the-speed-and-a-fifth-of-the-price"
+title: "Claude 3.5 Sonnet beat Claude 3 Opus on benchmarks at twice the speed and a fifth of the price"
+date: "2024-06-22T10:42:00+08:00"
+categories: [technology]
+description: "Anthropic released Claude 3.5 Sonnet on 20 June, a 200k-context model that the company said outscored Opus on GPQA, MMLU and HumanEval while running about twice as fast at one fifth of the input and output price."
+---
+
+Frontier model releases in 2024 have increasingly competed on speed and cost as well as benchmark scores, and Anthropic used its 20 June announcement to reposition the middle tier of its Claude family. Claude 3.5 Sonnet arrived with a 200,000-token context window and a claim that it matched or exceeded the larger Claude 3 Opus on several reasoning and coding tests, while running roughly twice as fast. The model launched across the Claude.ai interface, the Anthropic API and major cloud marketplaces, with a new Artifacts feature for building and editing content alongside the conversation.
+
+The pricing placed Sonnet well below Opus. Input tokens cost three dollars per million and output tokens fifteen dollars per million, against fifteen and seventy-five dollars respectively for Opus, a fifth of the list price on both sides. Anthropic reported GPQA Diamond accuracy of 59.4 per cent in a zero-shot chain-of-thought setting, compared with 50.4 per cent for Opus, and MMLU of 88.7 per cent against 86.8. On HumanEval the company reported 92.0 per cent, and on SWE-bench Verified it reached 49 per cent, the first model below twenty dollars per million output to cross that threshold.
+
+The gains span reasoning, coding and vision. Sonnet uses the same 200,000-token context window as the earlier Sonnet and Opus models, and Anthropic said its training improved instruction following, code generation and visual interpretation. The internal agentic coding evaluation put Sonnet at 64 per cent success against 38 per cent for Opus, and the model can analyse screenshots, charts and diagrams in addition to text. Artifacts let users create and iterate on documents, code and visual designs inside the chat, with the model editing a shared workspace rather than returning a single answer.
+
+Anthropic said Sonnet passed its ASL-2 safety evaluation and was released under the company's responsible scaling policy, with safeguards for misuse and a system for monitoring deployment. The model is available through Claude.ai, the API, Amazon Bedrock and Google Vertex AI, and the company said Claude 3.5 Haiku and Claude 3.5 Opus would follow later in 2024. The launch also included updated tool use and a faster response mode for interactive work.
+
+Benchmark figures are vendor-reported and depend on prompting, scoring and the version of each test, and independent replication had not yet appeared at launch. GPQA and MMLU measure narrow question answering, while SWE-bench Verified uses a curated set of real GitHub issues and does not cover every software task. The speed and cost comparisons use Anthropic's own deployment configuration, and the 200,000-token window still carries latency and cost for very long inputs. Safety evaluations at ASL-2 are internal to the company and do not replace external red-teaming.
+
+Independent evaluations and real coding deployments will test whether Sonnet's reported gains hold outside Anthropic's harness, especially on long-context and agentic tasks. Developers should compare latency, cost and tool-use reliability against Opus and rival models before shifting production workloads. The arrival of Artifacts and the lower price point make the middle tier the natural default for many teams, while the later Haiku and Opus releases will complete the family.
