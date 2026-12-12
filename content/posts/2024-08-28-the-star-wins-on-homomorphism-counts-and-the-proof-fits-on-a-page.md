@@ -12,7 +12,7 @@ The reason a star should win is visible in the count. A homomorphism from a star
 
 Lüchtrath and Mönch, who posted their argument to arXiv on 2 August 2024, do not improve the theorem; they strip it back. Their proof is described as elementary, and the point of the exercise is that the result no longer needs the heavier machinery that has usually accompanied it.
 
-Elementary proofs change what a result can be used for. A statement that occupies two pages of analysis is a specialist's tool, while one that follows from counting and a convexity step can be taught in a lecture and adapted by readers who work in other areas. The authors add a second variant of the argument as well, so the same idea is shown to survive a small change of presentation, and a revision posted in February 2025 added exposition around both.
+Elementary proofs change what a result can be used for. A statement that occupies two pages of analysis is a specialist's tool, while one that follows from counting and a convexity step can be taught in a lecture and adapted by readers who work in other areas. The authors add a second variant of the argument as well, so the same idea is shown to survive a small change of presentation, and the paper carries exposition for both.
 
 What the paper does not do is map the boundary of the statement. Equality, the hosts and graphs for which the count matches the star's, is not its subject, and nothing in the preprint extends the comparison to disconnected G or to counts other than homomorphisms. No new numerical bound appears either: the value the star achieves is not computed in general form, since the theorem is about which graph attains it and not about how large it is.
 
