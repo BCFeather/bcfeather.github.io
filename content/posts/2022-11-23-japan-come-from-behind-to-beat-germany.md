@@ -5,6 +5,7 @@ date: "2022-11-23T23:30:00+08:00"
 categories: [sport]
 description: "Japan come from behind to beat Germany 2-1, one day after Argentina had lost to Saudi Arabia."
 ---
+
 Germany controlled the first half in the way that a much larger team controls a smaller one, with the ball moving from side to side and Japan chasing it. The lead came from a penalty, converted by İlkay Gündoğan after the referee had been called to the screen by the video assistant. The Germans had chances to double it before the break, and the goalkeeper made two saves that kept the score at one. The German midfield kept the ball for long stretches, and the Japanese goalkeeper was called into action twice before the interval.
 
 Japan changed its approach at half time. The coach brought on players who could run at defenders, pushed the wing-backs higher and told the midfield to press the moment the ball arrived at a German centre-back. The equalizer came in the seventy-fifth minute, when a loose ball fell to Ritsu Dōan inside the area and he finished low past the goalkeeper. Eight minutes later Takuma Asano ran in behind the defence and hit the near post from a narrow angle. The substitutions were made with a purpose that the starting eleven had lacked, and the crowd noticed the change before the goals arrived.

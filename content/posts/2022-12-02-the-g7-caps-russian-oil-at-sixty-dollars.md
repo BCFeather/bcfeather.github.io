@@ -5,6 +5,7 @@ date: "2022-12-02T22:30:00+08:00"
 categories: [economy]
 description: "The European Union and the G7 agree a price cap on Russian seaborne oil at sixty dollars a barrel, three days before an embargo begins."
 ---
+
 The number was agreed in Brussels on 2 December, after weeks in which the member states had argued about where to set it. Sixty dollars a barrel was above the price that Russia had been getting for its Urals blend in recent weeks and below the level at which the budget in Moscow was written. Officials described the figure as a compromise between countries that wanted a hard ceiling and countries that feared a shock to the market. The agreement came late in the evening, and the figure appeared in the final text without any note about when it would be reviewed.
 
 The mechanism is unusual, because it does not control the price at which Russia sells. Instead it controls the services that make a sale possible, since the insurers, shipowners, brokers and banks that move most of the world's oil are European or allied. Anyone who wants those services for Russian crude has to promise that the cargo was bought at or below the cap, and the promise is backed by a record of the price on each voyage. A shipper who signs the attestation and then sells above the cap risk losing the insurance, and the biggest underwriters have said they will check the numbers on the bills of lading.

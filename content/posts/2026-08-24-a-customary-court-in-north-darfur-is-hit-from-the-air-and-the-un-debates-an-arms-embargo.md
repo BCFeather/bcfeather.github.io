@@ -5,6 +5,7 @@ date: "2026-08-24T22:30:00+08:00"
 categories: [news]
 description: "A strike on a village court near Kabkabiya killed more than forty people in session, including tribal leaders, while Washington pushed a draft resolution that would extend the Darfur arms embargo to the whole country and name drones as weapons."
 ---
+
 A strike on the customary court at Gharaa Al-Zawiya near Kabkabiya in North Darfur on 2 August killed more than forty people who had gathered for a hearing, among them about twenty residents of the village, eleven from Kabkabiya, seven from Qarqo and four tribal leaders, according to a human rights monitor that documented the attack. Sudanese army aircraft carried out the strike, the monitor reported, and the target was a court that settles land, grazing and inheritance disputes, which is the institution that holds rural Darfur together when the state does not.
 
 Courts of this kind have mattered because they were working, keeping quarrels over wells and migration routes out of the hands of armed men in areas where neither side of the war can provide a judge, and a strike that kills the elders who sit on them removes the only forum that villagers trust. Whether the pilots knew what they were hitting is a question the monitor cannot answer, and the effect is the same either way: after 2 August, the disputes that the court would have heard have nowhere to go.

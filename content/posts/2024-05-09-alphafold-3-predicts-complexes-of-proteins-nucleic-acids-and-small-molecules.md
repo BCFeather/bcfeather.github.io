@@ -5,6 +5,7 @@ date: "2024-05-09T10:30:00+08:00"
 categories: [technology]
 description: "Google DeepMind and Isomorphic Labs published AlphaFold 3 in *Nature*, a diffusion-based model that predicts joint structures of proteins, DNA, RNA, ligands, ions and modified residues, with a free research server."
 ---
+
 AlphaFold 3, developed by Google DeepMind and Isomorphic Labs, predicts the joint structure of complexes that include proteins, nucleic acids, small molecules, ions and modified residues, a step beyond the protein-only focus of earlier versions. The model was described in *Nature* on 8 May 2024.
 
 The architecture replaces the earlier evoformer module with a simpler pairformer and uses a diffusion module to predict raw atom coordinates directly. The change allows the system to handle the broader chemical diversity of molecular complexes rather than only amino-acid chains.

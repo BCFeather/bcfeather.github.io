@@ -5,6 +5,7 @@ date: "2026-06-30T22:25:00+08:00"
 categories: [news]
 description: "The Rapid Support Forces gathered fighters and allied militias around El Obeid in North Kordofan, prompting the secretary-general to warn against a repetition of El Fasher, while drones cut water and electricity and the war's diplomacy produced a declaration that some of the signatories' own peers refused to sign."
 ---
+
 The Rapid Support Forces spent June massing fighters and allied militias around El Obeid, the besieged capital of North Kordofan, and the build-up was heavy enough that the secretary-general of the United Nations, António Guterres, said on 18 June that the world must not allow the horrors of El Fasher to be repeated. El Fasher is the comparison every official in the file reaches for, because the city's fall last year was followed by atrocities that the UN has documented at length, and a second siege that ends the same way would settle the question of whether anyone learned from the first.
 
 What distinguishes El Obeid from a village is the junction it occupies. The city sits where the road from Khartoum meets the roads west towards Darfur, which makes it the last army-held junction between the capital and the western theatre, and it is already ringed by the paramilitary's positions and cut off from the supply routes that once fed it. A garrison that cannot be reinforced can still be defended for months, and the civilian population inside absorbs the difference between a siege that is tightened and one that is assaulted.

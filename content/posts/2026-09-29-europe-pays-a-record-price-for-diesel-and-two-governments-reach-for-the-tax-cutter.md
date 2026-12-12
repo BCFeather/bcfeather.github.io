@@ -5,6 +5,7 @@ date: "2026-09-29T22:50:00+08:00"
 categories: [news]
 description: "Germany agreed a fuel tax cut worth about 17 cents a litre and France a 450 million euro package in the same week, as diesel set records from Paris to Berlin and Brent crossed 100 dollars."
 ---
+
 Diesel set records in Germany and France within five days of each other in September, and both governments answered with money taken off the pump rather than with supply, which is the shape that European fuel policy takes when a war has moved the price and the tax is the only lever a finance ministry holds. German diesel reached 2.471 euros a litre on 17 September, the highest daily average the motoring club ADAC has recorded. French diesel reached 2.41 euros on 22 September, a record by the count of the French press working from official data.
 
 Berlin moved first, agreeing with the federal states on 18 September to cut energy tax so that petrol and diesel fall by about 17 cents a litre, at a cost of roughly 2.5 billion euros, running to the end of the year. The same package sets a temporary cap on fuel prices, with the mechanism due by 1 January 2027, and it repeats a temporary cut from May and June that had already reduced tax revenue by an estimated 1.6 billion euros.

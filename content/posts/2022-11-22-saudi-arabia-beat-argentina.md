@@ -5,6 +5,7 @@ date: "2022-11-22T23:30:00+08:00"
 categories: [sport]
 description: "Saudi Arabia beat Argentina 2-1 at the World Cup, ending a thirty-six match unbeaten run and turning the group upside down."
 ---
+
 Argentina arrived at Lusail as one of the favourites and left it with a defeat that nobody in the stadium had planned to see. The first half went as the form book suggested it would, with the ball spent almost entirely in the Saudi half and a penalty converted by Lionel Messi after ten minutes. The goal was his fourth in the tournament's opening round across his career, and it made him the first Argentine to score in four different World Cups. The Argentine supporters had travelled in numbers, and by kick-off the stands were a wall of pale blue shirts.
 
 Changes came at half time, and they came from the Saudi bench. The team that returned pushed its line higher up the pitch, closed the space in midfield and refused to sit in front of its own penalty area. Two goals arrived within eight minutes of the restart, the first from Saleh Al-Shehri at the near post and the second from Salem Al-Dawsari, who cut inside two defenders and curled the ball into the far corner. The stadium, which had been overwhelmingly Argentine, went quiet in a way that could be heard on the broadcast. Al-Dawsari's goal was the kind that players rehearse in training and rarely reproduce in a match of that size.

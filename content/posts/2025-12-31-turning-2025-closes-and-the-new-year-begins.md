@@ -5,6 +5,7 @@ date: "2025-12-31T23:58:00+08:00"
 categories: [culture]
 description: "The year turned in the final minutes of the last day, and the turning carried the record that 2025 has produced into the new year that the calendar will open: the conflicts and the settlements, the decisions and the deferrals, the records and the rituals that the seasons have assembled. The turning is the year's final act, and the final act's keeping is the new year's first ceremony."
 ---
+
 Final minutes of the last day turned the year, carrying the record 2025 had produced into the new year the calendar will open. The conflicts and the settlements, the decisions and the deferrals, the records and the rituals that the seasons have assembled, all of it was held in the turning that the midnight marked; the turning is the year's final act, and the final act's keeping is the new year's first ceremony. The year was closed with the particular combination of the reflection and the expectation that the turnings always carry, and the closing is the calendar's oldest ritual.
 
 Held in the turning, the year's record is what the seasons have assembled: the tariff era's conflicts and the agreements that followed, the war's ceasefire and its fragile course, the elections and the transitions, the summits and the verdicts, the science and the rituals that the year held. The record is the year's own, and the record's carrying into the new year is the turning's work; the year's events will be the new year's context, and the context is the agenda that the new year will conduct.

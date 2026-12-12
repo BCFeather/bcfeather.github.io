@@ -5,6 +5,7 @@ date: "2024-05-29T11:45:00+08:00"
 categories: [science]
 description: "In a Nicaraguan paediatric cohort, primary Zika infection increased the risk of symptomatic dengue caused by serotypes 3 and 4 but not serotype 1, with serotype-specific relative risks reported in *Science Translational Medicine*."
 ---
+
 Prior infection with one flavivirus can protect against or enhance a later infection with another, and the relationship between Zika virus and the four dengue serotypes has been difficult to disentangle. A study in *Science Translational Medicine* on 29 May 2024 uses a long-running paediatric cohort in Nicaragua to measure serotype-specific risk.
 
 Of 3,412 participants in 2022, 10.6 per cent experienced dengue, with DENV1 accounting for 139 cases, DENV4 for 133, DENV3 for 54, DENV2 for 9 and an undetermined serotype for 39. Longitudinal clinical and serological data were used to reconstruct infection histories, and generalized linear and additive models adjusted for age, sex, time since the last infection, year and repeated measurements.

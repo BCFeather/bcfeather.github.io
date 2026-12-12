@@ -5,6 +5,7 @@ date: "2026-06-30T20:40:00+08:00"
 categories: [news]
 description: "Jama'at Nusrat al-Islam wal-Muslimin attacked Niamey's international airport on 18 June and killed thirteen people, according to the defence ministry, while Islamic State Sahel Province struck two army bases the day before and both franchises pressed their competition for the Sahel's jihadist market."
 ---
+
 Gunmen attacked Diori-Hamani International Airport in Niamey on 18 June, and the fighting lasted about two hours before security forces regained control of a site that had been reinforced after a previous assault on the same compound in January. Jama'at Nusrat al-Islam wal-Muslimin claimed the operation, and the defence minister, General Salifou Mody, said eleven security personnel and two civilians had been killed.
 
 The January attack, claimed by Islamic State Sahel Province, had hit both the airport and the adjacent Airbase 101, and the reinforcement that followed was the visible part of a wider effort to protect the capital's approaches. A raid that reaches the same perimeter five months later therefore says less about the guards than about the intelligence behind the raid, since a group that can rehearse a two-hour assault inside a capital has usually bought, coerced or recruited someone who knows the shift pattern.

@@ -5,6 +5,7 @@ date: "2024-05-25T11:08:00+08:00"
 categories: [science]
 description: "A copper sulfide mineral drives non-enzymatic anaerobic ammonium oxidation through a copper-nitrosonium complex and a hydrazine intermediate, linking six oxidation states of the abiotic nitrogen cycle, as reported in *Nature Chemistry*."
 ---
+
 Anaerobic ammonium oxidation, or anammox, is a major source of nitrogen gas in the oceans, carried out by bacteria that activate ammonium with nitrite through a sequence of metalloenzymes. Decades of biochemical work had not produced a synthetic model of the full pathway, leaving open whether the chemistry depends on enzymes or can arise from mineral surfaces. A study in *Nature Chemistry* on 24 May 2024 reports that a copper sulfide mineral replicates the entire biological anammox route without enzymes, offering an abiotic analogue for a reaction usually described as microbial.
 
 Mineral surfaces mediated the reaction between nitrite and ammonium, producing nitrogen gas. The authors identified a copper-nitrosonium complex, written \(\{\mathrm{CuNO}\}^{10}\), formed by reduction of nitrite, which acts as the oxidant for ammonium oxidation. This complex enables heterolytic nitrogen-nitrogen bond formation between nitrite-derived and ammonium-derived nitrogen atoms, the key coupling step that biological anammox performs with enzyme-bound intermediates.

@@ -5,6 +5,7 @@ date: "2026-08-28T22:10:00+08:00"
 categories: [news]
 description: "Fighters attacked the army camp at San before dawn on 9 August, entered it in captured uniforms and held it for hours, and the group's August tempo of ninety-three attacks across three countries shows an organisation that can take ground without keeping it."
 ---
+
 Fighters attacked the Malian army's camp at San, in the centre of the country, at about five in the morning on 9 August, arriving on motorcycles and on foot with some of them dressed in uniforms close enough to the army's to be mistaken for allies, and they held parts of the base for roughly two hours. The army said it killed about forty assailants and acknowledged a temporary withdrawal, while the Group for the Support of Islam and Muslims claimed it had overrun the position and carried off equipment, which is the version of events that a garrison town hears first.
 
 San sits on the road between Bamako and Mopti, which is the corridor that connects the capital to the Niger bend and the one that the army has been trying to keep open since 2012. A group that can walk into a regimental headquarters on that road has demonstrated something more useful to it than a victory, which is that the government's presence along the corridor is a series of isolated posts rather than a line. The army's answer, air strikes on JNIM and Azawad Liberation Front positions in Kidal, Timbuktu and Koutiala, describes the same weakness from the other side.

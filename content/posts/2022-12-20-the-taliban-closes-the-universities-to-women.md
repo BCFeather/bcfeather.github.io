@@ -5,6 +5,7 @@ date: "2022-12-20T23:03:00+08:00"
 categories: [news]
 description: "The Taliban ministry of higher education suspends university education for women, closing the last partially open door."
 ---
+
 The decision was issued by the ministry of higher education on 20 December and reported by the news agencies the same day. It suspended university education for women until further notice, and it instructed institutions to stop admitting them from that moment. Students who were sitting examinations that week were told to go home. The decree was short, and it carried no explanation beyond a line about the need to protect the national interest. The ministry's letter was circulated to universities by email, and several of them posted it on their notice boards the same afternoon.
 
 Bans of this kind had come in a series that had been issued since the movement returned to power in August of the previous year. Secondary schooling for girls had been closed in the spring, and women had been barred from most government jobs, from parks and gyms, and from travelling without a male relative. Universities had been left partly open, with segregated classes and a limited set of subjects, and that partial opening was what the new decree closed. The earlier decrees had been issued by the same ministry and had been enforced through letters to provincial governors.

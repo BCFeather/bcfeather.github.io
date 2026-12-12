@@ -5,6 +5,7 @@ date: "2024-05-24T15:40:00+08:00"
 categories: [science]
 description: "During starvation, bacterial plasmolysis is an active, ATP-consuming ion-homeostasis state whose energy cost dominates the starvation budget and predicts survival, the group reports in *Nature Physics*."
 ---
+
 When bacteria run out of nutrients, many shrink and separate their membrane from the cell wall in a process called plasmolysis. The phenomenon has often been treated as a passive consequence of water loss, but a study in *Nature Physics* on 23 May 2024 shows that it is an active, energy-consuming state tied to ion homeostasis and that its cost determines how long starving cells survive.
 
 The researchers found that ion homeostasis needed to maintain plasmolysis consumes most of the energy budget of starving bacteria. Using a combination of microscopy, ATP measurements and biophysical modelling, they showed that cells actively pump ions and retain a compressed cytoplasm rather than simply collapsing under osmotic pressure, and that the magnitude of this maintenance cost directly predicts mortality during starvation.

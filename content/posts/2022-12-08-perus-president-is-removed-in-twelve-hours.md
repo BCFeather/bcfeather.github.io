@@ -5,6 +5,7 @@ date: "2022-12-08T23:30:00+08:00"
 categories: [news]
 description: "Peru's president dissolves congress, is removed within hours, and is sworn out of office as his vice president takes the oath."
 ---
+
 The crisis began shortly before noon on 7 December, when the president appeared on television and announced that he was dissolving congress. He said he would rule by decree until a new constitution could be written, and he called on the armed forces to support him. The broadcast lasted a few minutes, and by the time it ended the country's institutions had begun to move against him. The speech began at half past eleven in the morning and lasted fewer than ten minutes.
 
 Congress met within the hour in a building a few blocks away, and it voted to remove him for moral incapacity, the same ground it had used twice before. The vote was swift and large enough to be called unanimous by the television channels, and the resolution was published while the president was still in the palace. Ministers resigned in a stream of statements, and the ones who did not resign were sacked or simply stopped answering their telephones. The constitutional court rejected the dissolution within hours, and the congress had already scheduled a session for the afternoon.

@@ -5,6 +5,7 @@ date: "2026-04-25T21:03:00+08:00"
 categories: [technology]
 description: "A TypeScript repository with no description crosses ten thousand GitHub stars seventy days after it was created."
 ---
+
 A repository called t3code appeared on GitHub on 14 February with no stars, no description and a TypeScript codebase. By 25 April it had ten thousand stars, and the curve that produced them kept its slope. By the first week of November the count stood above forty-six thousand, with more than nine thousand forks and a single week that added over sixteen thousand stars. Very few projects move that fast, and almost none of them do it while saying nothing about what they are.
 
 The account behind it belongs to a developer who is well known for streaming and for opinionated software takes, and an audience that size can move a star count in a way that a good README cannot. Stars are bookmarks rather than reviews, and a mention to several hundred thousand followers converts at a rate that ordinary open-source projects never see. That explains the first thousand. It does not explain the forks, and it does not explain a growth rate that accelerated in the autumn rather than decaying. The conversion rate is worth measuring, because it sets the ceiling for every project that launches without a front page.

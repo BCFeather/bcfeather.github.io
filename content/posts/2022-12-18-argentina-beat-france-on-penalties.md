@@ -5,6 +5,7 @@ date: "2022-12-18T23:30:00+08:00"
 categories: [sport]
 description: "Argentina beat France on penalties in the World Cup final in Lusail, after a match that finished three goals each."
 ---
+
 The match finished three goals each after extra time, and Argentina won the shootout four two. Messi had scored the first from the penalty spot and the third in the hundred and eighth minute, and Mbappé had scored all three for France. Nobody who watched the last half hour will forget the sequence of it. The stadium held nearly ninety thousand people, and the noise after the equalizer was the loudest of the tournament.
 
 Argentina controlled the first hour without much difficulty. Di María won the penalty that Messi converted and then scored the second himself after a move that began on the right and ended with a cut-back. France had not had a shot on target until the final minutes of normal time, and its midfield was chasing shadows for long stretches. The Argentine supporters had begun to sing about the trophy before half time. Argentine midfield pressed in a shape that France could not break, and the full-backs pushed high on both sides of the pitch.

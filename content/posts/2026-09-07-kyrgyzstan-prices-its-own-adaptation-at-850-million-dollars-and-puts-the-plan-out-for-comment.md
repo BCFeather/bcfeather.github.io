@@ -5,6 +5,7 @@ date: "2026-09-07T21:10:00+08:00"
 categories: [news]
 description: "Bishkek has published a draft adaptation plan to 2035 that costs out climate-risk mapping, monitoring and mudflow warnings, in a country whose rivers supply four neighbours before they reach a meter."
 ---
+
 Glaciers in the Tien Shan and the Pamir have been losing mass for four decades. The rivers they feed cross three borders before anyone can measure what is left, which turns a domestic planning document published in Bishkek into a regional one. Kyrgyzstan put its draft national adaptation plan to 2035 out for public consultation on 3 September, with a cost attached of about 850 million dollars across the period and a list of measures that reads as an inventory of what the country cannot currently do.
 
 Climate-risk mapping, denser monitoring of snow and glacier cover and warning systems for drought, flood and mudflow carry most of the money in the draft. The ordering is deliberate. An upstream state that melts earlier in the season has less water in July and more in April. The difference arrives as a schedule rather than a volume, which is why the plan spends on measurement before it spends on concrete.

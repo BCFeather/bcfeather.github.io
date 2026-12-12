@@ -5,6 +5,7 @@ date: "2026-06-30T21:10:00+08:00"
 categories: [news]
 description: "Mozambique said five of its nationals were killed in attacks on foreigners around Mossel Bay, South African police counted two, and the month that followed ended in nationwide marches on 30 June that were large, angry and, by the police account, largely peaceful."
 ---
+
 Mozambique's government said on 2 June that five of its nationals had been killed in attacks on foreigners around Mossel Bay in the Western Cape, and South African police acknowledged on the same day that two of the dead were Mozambican. The gap between the two counts is the ordinary arithmetic of a mob killing, in which the dockets open faster than the identities arrive. The discrepancy is also the reason the case will be argued over long after the funerals, because a killing that cannot be counted cannot be prosecuted as a pattern.
 
 The deaths belong to a month of mobilization that ran through Gauteng, KwaZulu-Natal, the Free State and the Western Cape, where crowds moved through neighbourhoods and shops and the police opened cases in each province. On 9 June a coalition of civil society organizations launched the Siyafana Sonke Action Campaign to press the government for an urgent intervention, which is a demand that the state treat the violence as a pattern rather than as a series of public order incidents in four provinces.

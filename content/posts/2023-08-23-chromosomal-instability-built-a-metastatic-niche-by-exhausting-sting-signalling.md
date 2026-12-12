@@ -5,6 +5,7 @@ date: "2023-08-23T09:35:00+08:00"
 categories: [science]
 description: "Chronic cGAS-STING activation in chromosomally unstable cancer cells produced interferon tachyphylaxis and endoplasmic reticulum stress that promoted metastasis in an immune-dependent way, *Nature* reports."
 ---
+
 Chromosomal instability, the constant gain and loss of whole chromosomes or chromosome fragments during division, is common in aggressive tumours and predicts metastasis. Why it should spread cancer has been attributed to the genetic diversity it generates, which is part of the answer and leaves the rest unexplained. Aneuploidy is present in most epithelial cancers and is associated with poor outcome independently of stage and treatment.
 
 What remains is immunological, and a study in *Nature* on 23 August traces it step by step. Chromosomally unstable cells leak DNA into the cytosol, which activates cGAS and STING, and the activation is chronic. Chronic activation of this pathway does not produce chronic interferon. It produces the opposite. The inference tool was built for this study and benchmarked against existing methods, a claim the reader has to accept on the authors' terms.

@@ -5,6 +5,7 @@ date: "2024-05-07T21:10:00+08:00"
 categories: [culture]
 description: "The 2024 Met Gala paired the dress code 'The Garden of Time' with the Costume Institute exhibition 'Sleeping Beauties: Reawakening Fashion', co-chaired by Bad Bunny, Zendaya, Jennifer Lopez and Chris Hemsworth."
 ---
+
 The 2024 Met Gala opened on 6 May at the Metropolitan Museum of Art in New York, with the dress code 'The Garden of Time' and the Costume Institute exhibition 'Sleeping Beauties: Reawakening Fashion'. The annual fundraiser marks the opening of the institute's spring show and draws a curated list of guests from film, music, fashion and sport.
 
 The theme drew on J.G. Ballard's 1962 short story of the same name, in which a garden symbolizes cycles of creation and decay, and guests interpreted it through florals, dark backgrounds and gothic garden silhouettes. The dress code gave designers a literary frame rather than a single prescribed look.

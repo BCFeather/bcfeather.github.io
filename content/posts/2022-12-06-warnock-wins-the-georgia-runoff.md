@@ -5,6 +5,7 @@ date: "2022-12-06T23:30:00+08:00"
 categories: [news]
 description: "Raphael Warnock wins the Georgia runoff, and the Senate settles at fifty-one seats for the Democratic caucus."
 ---
+
 Georgia's runoff was a four-week campaign grafted onto a general election, and it ended on the evening of 6 December. Raphael Warnock, the pastor who had first won the seat in another runoff two years earlier, beat Herschel Walker, the former football player who had been persuaded to run by the previous president. The margin was close by the standards of a statewide race and comfortable by the standards of the polls that had preceded it. Both candidates had spent the four weeks of the runoff raising money in other states and buying television time in Atlanta.
 
 The state's rules required the runoff because neither candidate had reached fifty per cent in November. A third-party candidate had taken enough votes to keep both men below the line, and the law does not allow a plurality to settle the matter. Georgia had written that rule into its code decades earlier, with a history of white primary elections behind it, and the runoff has since become the state's most unreliable political instrument. The state's runoff law exists so that a winner can claim a majority, and in practice it has usually produced one.

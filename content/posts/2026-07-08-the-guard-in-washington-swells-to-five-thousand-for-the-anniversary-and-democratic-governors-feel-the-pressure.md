@@ -5,6 +5,7 @@ date: "2026-07-08T22:10:00+08:00"
 categories: [news]
 description: "The District's National Guard deployment rose from a standing level of about 2,500 to roughly 5,000 for the 250th anniversary, Michigan and Minnesota sent contingents, and a coalition of civic groups asked their governors to bring the troops home."
 ---
+
 The National Guard presence in Washington rose to roughly 5,000 service members for the independence anniversary, up from a standing level that had run between 2,300 and 2,600 for most of the past year, and the surge was assembled partly from contingents sent by states whose governors belong to the opposition party. Michigan contributed about 160 troops and Minnesota just over 100, both for a celebration that the Pentagon described as crowd-intensive and that the District's police described as a security requirement.
 
 Signed in March 2025 as part of an executive order on safety and public order, the mission is older than the anniversary by a year and sits under a joint task force that coordinates with local law enforcement on crime reduction, immigration enforcement and the upkeep of public spaces. The order carries the name Make D.C. Safe and Beautiful, and it predates the anniversary by sixteen months. The secretary of war, Pete Hegseth, thanked several hundred guardsmen at Meridian Hill Park on 2 July and cited a 22 per cent fall in crime in the District against 2025, a figure that the mission's supporters treat as its justification and its critics treat as a coincidence of the city's own policing.

@@ -5,6 +5,7 @@ date: "2026-05-23T21:03:00+08:00"
 categories: [technology]
 description: "Scrapling passes fifty thousand GitHub stars eighteen months after its first commit, as demand for crawling catches up with the tool."
 ---
+
 Scrapling is a web scraping framework written in Python, and its repository has existed since October 2024 with very little attention for most of that time. It sat at forty-five stars in its first days and grew slowly through 2025, the way most libraries do. On 23 May this year it passed fifty thousand stars, and by early November the count had reached ninety-seven thousand, with a single week adding six thousand more. The curve is one of the steepest of any tool in its category.
 
 The pitch is breadth. One library handles a single request through to a full crawl, with the parsing, the retries, the browser handling and the concurrency in the same place. Most scraping stacks force a choice between a light client that cannot survive a modern page and a browser automation framework that costs a machine per worker. Scrapling's answer is a selector engine and a fetcher layer that decide how much machinery a given request actually needs, and a crawler that scales the same code up.

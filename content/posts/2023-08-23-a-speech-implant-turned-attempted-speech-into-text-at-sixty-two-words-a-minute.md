@@ -5,6 +5,7 @@ date: "2023-08-23T17:03:00+08:00"
 categories: [science]
 description: "Intracortical recordings decoded attempted speech in a man with ALS at 62 words per minute and a 23.8 per cent word error rate across a 125,000-word vocabulary, *Nature* reports."
 ---
+
 For a person who can no longer speak, communication by eye movement or by spelling one letter at a time runs at a few words a minute, which is slow enough to change what a conversation is and to make the effort of a sentence visible to everyone in the room. Augmentative devices that track gaze and select letters do work, and they cost the user a minute for a short sentence.
 
 Speech brain-computer interfaces have promised a faster route. The early demonstrations decoded small sets of words with error rates too high for unconstrained use, and the field needed a jump on both measures at once. A new study supplies one, from intracortical microelectrode arrays implanted in the speech cortex of a single participant with amyotrophic lateral sclerosis. The arrays were placed in the ventral precentral gyrus, the region that carries articulation, rather than in areas that plan language.

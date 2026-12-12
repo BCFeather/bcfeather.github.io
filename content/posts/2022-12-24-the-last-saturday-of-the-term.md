@@ -5,6 +5,7 @@ date: "2022-12-24T21:03:00+08:00"
 categories: [essay]
 description: "A last school Saturday before the holidays, with a short paper, a class photograph and a building that empties room by room."
 ---
+
 The last week of the term began with a test that nobody had revised for, because the notice had come on Friday afternoon. Teachers said the paper would be short, and it was short in the way that a short paper is still an hour of writing. The classroom was cold in the morning and warm by the third period, because the heating in the building came on late and then stayed on. Windows were opened at the break, and the cold came back in through them. The paper had two questions that nobody could answer and one that everybody could, and the marks would be published after the holidays.
 
 Saturday was a school day that month, because the holidays had been rearranged to give a longer break at the new year. The timetable had been rewritten twice, and the copy pinned to the door of the staff room had corrections in three colours of ink. Half the class arrived with the wrong books, and the teacher lent out the spare set that she kept in the cupboard. Nobody minded very much, because the week was already running on the understanding that it would end. The staff room door carried a second notice about the arrangements for the new year, and somebody had drawn a face beside it.

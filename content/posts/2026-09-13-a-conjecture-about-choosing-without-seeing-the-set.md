@@ -5,6 +5,7 @@ date: "2026-09-13T21:03:00+08:00"
 categories: [science]
 description: "A nine-page paper proves the matroid secretary conjecture with an online algorithm that accepts each element of the optimum with probability one quarter."
 ---
+
 A nine-page paper posted to arXiv on 13 September settles a question that has been open since the early 2010s. Its single author, Sahil Singla, gives an online algorithm that accepts each element of the offline optimum with probability at least one quarter. The problem is the matroid secretary conjecture, and the claim in the title is that the conjecture is true. The result is theoretical, has no experiment in it, and is the kind of thing that changes how a family of problems is taught.
 
 The setting comes from the secretary problem, in which candidates arrive one at a time and a decision must be made immediately. In the classic version the goal is to pick the best applicant with a constant probability, and the known answer is one over e. The matroid version adds a feasibility constraint: the chosen set must be independent in a matroid, which is the structure that encodes spanning trees, matching constraints, partitions and a dozen other combinatorial rules. Any subset of the optimum has to remain feasible, and that is what makes the problem hard. Every such structure admits a family of independent sets, and the algorithm has to respect the family it is given.

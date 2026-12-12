@@ -5,6 +5,7 @@ date: "2026-08-17T23:00:00+08:00"
 categories: [news]
 description: "Sustained rain from the enhanced southwest monsoon and tropical cyclones Luis and Maymay flooded Luzon, displaced more than five million people across ten regions, shut schools in the capital and put at least fifty towns under a state of calamity."
 ---
+
 The Philippines civil defence office reported on 17 August that 5.08 million people had been affected by weeks of rain, with 1.45 million families hit, at least twenty-three dead and more than fifty municipalities placed under a state of calamity. The rain came from the enhanced southwest monsoon combined with tropical cyclone Luis, which formed on 1 August east of Infanta in Quezon, and Maymay, which made landfall near Magsingal in Ilocos Sur on 6 August before crossing northern Luzon and weakening over the Philippine Sea.
 
 Metro Manila received the highest warning the weather service issues on 17 August, a red rainfall alert that told residents of low-lying and riverside districts to leave, and the presidential palace suspended in-person schooling across the capital and twelve provinces while ordering government offices and factories to adjust their schedules. More than five hundred evacuation centres took in some 24,000 people, a figure that looks small beside the five million affected and reflects how many families shelter with relatives rather than in a gymnasium.

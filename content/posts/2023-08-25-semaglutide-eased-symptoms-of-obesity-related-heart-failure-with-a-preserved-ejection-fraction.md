@@ -5,6 +5,7 @@ date: "2023-08-25T09:20:00+08:00"
 categories: [science]
 description: "Weekly semaglutide at 2.4 mg improved symptom scores by 16.6 points against 8.7 on placebo in patients with heart failure with preserved ejection fraction and obesity, STEP-HFpEF reports in *The New England Journal of Medicine*."
 ---
+
 Roughly half of all heart failure arrives with a normal ejection fraction, and not one of the drugs that transformed the treatment of the other half has worked in it. Patients with the preserved-fraction phenotype are often obese, breathless on modest exertion, and limited less by their heart's pumping than by the reserves that obesity has taken away from them. The phenotype accounts for a growing share of admissions among older adults, and its mortality is close to that of the reduced-fraction form.
 
 STEP-HFpEF selected exactly that group and asked whether a drug designed for weight would help the heart. The trial randomized 529 patients with heart failure with a preserved ejection fraction and a body-mass index of 30 or above to weekly subcutaneous semaglutide at 2.4 mg or to placebo for 52 weeks, with background therapy left to the investigator. Neither group received a structured exercise programme, so the walking endpoint reflects the drug and whatever activity the participants managed on their own.

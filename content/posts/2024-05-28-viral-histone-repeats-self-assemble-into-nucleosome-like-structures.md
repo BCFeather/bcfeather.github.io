@@ -5,6 +5,7 @@ date: "2024-05-28T14:20:00+08:00"
 categories: [science]
 description: "Histones encoded by giant viruses branch between archaea and eukaryotes and assemble into eukaryotic-like nucleosomes in *Escherichia coli*, supporting a repeat-intermediate route for nucleosome evolution, the group reports in *Nature Microbiology*."
 ---
+
 Nucleosomes, the DNA-protein complexes built from histone proteins, form the basis of eukaryotic chromatin, but the transition from the simpler histone homologues found in archaea remains poorly understood. Viral histone repeats, in which several histone paralogues are fused into one protein, may preserve an intermediate state. A study in *Nature Microbiology* on 28 May 2024 surveys this diversity across giant viruses and tests the assembly behaviour of the viral proteins in a bacterial host.
 
 The authors examined histones encoded by viruses in the phylum Nucleocytoviricota and identified 258 histones across 168 viral metagenomes. The proteins showed variable domain configurations, including singlets, doublets, triplets and quadruplets, with the quadruplet form arranging the four core histones in series within a single polypeptide.

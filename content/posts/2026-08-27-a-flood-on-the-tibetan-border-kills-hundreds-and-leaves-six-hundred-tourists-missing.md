@@ -5,6 +5,7 @@ date: "2026-08-27T23:20:00+08:00"
 categories: [news]
 description: "An ice and rock avalanche on the Nepal-China border sent a wall of water and debris down the Lhende, Bhote Koshi and Trishuli rivers, killing at least 270 people in Rasuwa and Nuwakot and leaving 644 missing, most of them foreign trekkers."
 ---
+
 An ice and rock avalanche high on the Nepal-China border on 26 August sent a surge of water, mud and debris down the Lhende river and into the Bhote Koshi and Trishuli systems, and by the following evening Nepal's police put the death toll at 270 with 644 people still missing. The missing include 517 foreign tourists from about thirty countries along with 127 Nepalis, which makes this one of the deadliest disasters to hit the trekking economy in a generation and the first in years to kill so many visitors at once.
 
 Damage concentrated in two districts north of Kathmandu, where riverside settlements in Rasuwa and Nuwakot, including Trishuli Bazaar, Devighat and Betrawati, were swept away with their roads, bridges and vehicles. Hydropower plants along the river were damaged or buried, which cut electricity to the valley above the flood. Access to several of the affected wards remained impossible for days because the roads that would carry rescuers were themselves part of the debris field.

@@ -5,6 +5,7 @@ date: "2022-07-21T10:30:00+08:00"
 categories: [science]
 description: "In 19 adults with residual or recurrent glioblastoma, repeated intratumoral G47Δ produced a one-year survival rate of 84.2 per cent, a median overall survival of 20.2 months from initiation and 28.8 months from first surgery, and the trial met its endpoint and stopped early."
 ---
+
 A virus that infects a tumour and kills it is an old idea that has repeatedly failed in the clinic, and the product that became the first approved oncolytic virus did so in a disease where nothing else works. The phase 2 trial behind that approval enrolled 19 adults, and an estimate from 19 patients is the kind of evidence that a desperate indication can accept.
 
 Enrolment covered adults with residual or recurrent glioblastoma after standard therapy and administered G47Δ, a third-generation herpes simplex virus, intratumorally and repeatedly for up to six doses. The paper appeared in *Nature Medicine*, 21 July 2022. A third-generation herpes virus with deletions that remove its neurovirulence is a virus engineered to be safe in the brain, and the engineering is the reason it could be given repeatedly without the encephalitis that a wild-type herpes virus would risk.

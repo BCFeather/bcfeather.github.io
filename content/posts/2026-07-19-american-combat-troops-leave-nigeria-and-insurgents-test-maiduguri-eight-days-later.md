@@ -5,6 +5,7 @@ date: "2026-07-19T22:40:00+08:00"
 categories: [news]
 description: "AFRICOM announced on 2 July that most of the combat troops sent to Nigeria earlier in the year had completed their mission, about two hundred trainers stayed on, and Islamic State West Africa Province tried to enter Maiduguri eight days after the announcement."
 ---
+
 The United States Africa Command announced on 2 July that most of the combat troops deployed to Nigeria earlier in the year had completed their objectives and were leaving, with about two hundred trainers and technical specialists staying behind in non-combat roles. The deployment had run joint operations with the Nigerian army against Boko Haram factions in the north-east since the spring, killing fighters and breaking up networks, and the command's statement described the campaign as a success on the terms it had set for itself.
 
 Islamic State West Africa Province tested the handover eight days later, when government forces repelled an attempt to infiltrate Maiduguri on 10 July, the capital of Borno state and the city the insurgency has tried to enter for fifteen years. On 19 July fighters tried to abduct students in Monguno and killed three people in the attempt, which ended without the students being taken. Neither attack succeeded, and both were mounted inside a fortnight of an American departure, which is the kind of timing that shapes how a withdrawal is remembered.

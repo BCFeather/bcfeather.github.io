@@ -5,6 +5,7 @@ date: "2024-05-06T12:25:00+08:00"
 categories: [society]
 description: "China's five-day May Day holiday produced 295 million domestic trips and 166.89 billion yuan in spending, with cross-border travel up 35.1 per cent and transport handling more than 1.3 billion passenger trips."
 ---
+
 China's five-day May Day holiday drew 295 million domestic tourist trips, the Ministry of Culture and Tourism said on 6 May 2024, up 7.6 per cent from a year earlier and 28.2 per cent above the comparable 2019 level. Domestic tourist spending reached 166.89 billion yuan, up 12.7 per cent year on year and 13.5 per cent above 2019.
 
 The ministry's data centre measured trips and spending across the holiday from 1 to 5 May, and the figures show consumption recovering faster in spending than in trip volume. The comparison with 2019 uses a comparable-calibre basis that adjusts for changes in how trips and expenditure are counted.

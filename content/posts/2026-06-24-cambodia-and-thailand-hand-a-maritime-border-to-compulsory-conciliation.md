@@ -5,6 +5,7 @@ date: "2026-06-24T19:45:00+08:00"
 categories: [news]
 description: "Cambodia opened a compulsory conciliation under the law of the sea over its maritime boundary with Thailand, Bangkok agreed to join and paused its other bilateral channels, and both sides appointed foreign experts to a process that will recommend a line neither government has been willing to draw."
 ---
+
 Cambodia announced on 2 June that it had initiated a compulsory conciliation process under the United Nations Convention on the Law of the Sea to settle its maritime boundary dispute with Thailand, and it appointed a Danish and a French expert as conciliators. Thailand's foreign minister, Sihasak Phuangketkeow, said on 5 June that Bangkok would take part, while the prime minister, Anutin Charnvirakul, paused every other bilateral channel with Cambodia, and Thailand named a South African and a German expert on 16 June.
 
 Compulsory conciliation is the least dramatic instrument in the convention and the one most likely to produce a line. It is not arbitration: the commission hears the parties, produces a report with recommendations, and leaves the governments to accept or reject it, which means the process buys a reasoned document rather than a judgment. For two states that have spent two decades failing to negotiate an overlapping claims area in the Gulf of Thailand, a document with four foreign names on it is a way of moving the argument out of domestic politics without surrendering the claim.

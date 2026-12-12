@@ -5,6 +5,7 @@ date: "2024-05-08T15:10:00+08:00"
 categories: [technology]
 description: "Reddit's first post-IPO quarter brought 48 per cent revenue growth to 243.0 million dollars, with advertising up 39 per cent and data-licensing revenue surging, though IPO stock compensation widened the GAAP net loss."
 ---
+
 Reddit reported its first quarterly results as a public company on 7 May 2024, showing revenue growth of 48 per cent to 243.0 million dollars in the first quarter. The figure beat analyst expectations and sent shares up about 11 per cent in after-hours trading. Advertising revenue rose 39 per cent to 222.7 million dollars, while other revenue jumped more than 450 per cent to about 20 million dollars, driven by data-licensing agreements signed in the quarter. The licensing business, which supplies training data to AI companies, is a new and fast-growing line for the platform.
 
 The company reported 82.7 million daily active users and average revenue per user of 2.94 dollars, up 8 per cent from a year earlier. US revenue grew 53 per cent to 199.8 million dollars, while international revenue rose 30 per cent to 43.2 million dollars, with international markets accounting for 18 per cent of the total.

@@ -5,6 +5,7 @@ date: "2024-05-21T13:40:00+08:00"
 categories: [technology]
 description: "Microsoft introduced the Copilot+ PC category with 40-plus-TOPS neural processors, new Surface devices and OEM partners, plus Recall, Cocreator and live caption translation for launch on 18 June."
 ---
+
 Microsoft introduced a new PC category on 20 May 2024, called Copilot+ PC, built around a local neural processing unit of more than 40 trillion operations per second and continuous on-device AI. The announcement came ahead of the Build developer conference and tied the category to new Surface hardware and six original-equipment manufacturers.
 
 The first devices include a redesigned Surface Pro and Surface Laptop, with Acer, ASUS, Dell, HP, Lenovo and Samsung also committed to Copilot+ PCs. Microsoft said the machines would begin shipping on 18 June, starting at 999 dollars, and would run local models that reason over data from text to pixels.

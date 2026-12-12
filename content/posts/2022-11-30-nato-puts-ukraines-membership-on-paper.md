@@ -5,6 +5,7 @@ date: "2022-11-30T23:03:00+08:00"
 categories: [news]
 description: "NATO foreign ministers meet in Bucharest and repeat that Ukraine will join the alliance, without saying when or on what terms."
 ---
+
 The meeting was held in the same city where, in 2008, the alliance had declared that Ukraine and Georgia would one day be members. That declaration had no membership action plan attached to it, and in the fourteen years since, the sentence had been quoted in every argument about what the West had promised and when. Bucharest had been chosen for this meeting partly for that reason, and the symbolism was discussed in the corridors before the first session began. Foreign ministers had met in Bucharest once before, in April 2008, and the communique of that summit is the sentence everyone still quotes.
 
 Ministers came together on 29 and 30 November, and their statement began with the war. It condemned the missile attacks on Ukraine's power grid, repeated the pledge of air defence systems, and said that Russia's attacks on civilian infrastructure were an attempt to freeze the country into submission. The text also promised generators, transformers and fuel for the winter, and money for repairs that would have to be done under fire. Vilnius was already being mentioned as the venue for the next full summit, where the question would come back with a different answer or none.

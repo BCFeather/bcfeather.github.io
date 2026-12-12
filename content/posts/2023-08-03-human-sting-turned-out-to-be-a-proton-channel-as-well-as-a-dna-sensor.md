@@ -5,6 +5,7 @@ date: "2023-08-03T14:30:00+08:00"
 categories: [science]
 description: "STING activation raised Golgi pH and the protein transported protons when reconstituted in liposomes, and blocking the channel separated interferon induction from LC3B lipidation and inflammasome activation, *Science* reports."
 ---
+
 STING is taught as a scaffold. It binds cyclic dinucleotides, moves from the endoplasmic reticulum to the Golgi, and there recruits the kinase that switches on interferon. That account explains antiviral defence and explains why gain-of-function mutations cause a severe interferonopathy, and it does not explain everything the protein does. The canonical pathway is well mapped, and the non-canonical outputs had been treated as downstream consequences of the same activation rather than as separate functions.
 
 It also triggers non-canonical light chain 3B lipidation and inflammasome activation, and both of those processes are normally provoked by proton leakage from organelles. The coincidence suggested a structural possibility that the authors tested directly, namely that the protein forms a proton channel in the Golgi membrane. The structural analysis identified a conserved pore-lining residue, and mutating it abolished proton transport without affecting cyclic dinucleotide binding.

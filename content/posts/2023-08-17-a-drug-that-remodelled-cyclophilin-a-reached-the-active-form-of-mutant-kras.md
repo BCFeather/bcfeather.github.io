@@ -5,6 +5,7 @@ date: "2023-08-17T16:15:00+08:00"
 categories: [science]
 description: "A natural-product-inspired compound turned cyclophilin A into a chaperone that bound active KRASG12C, inactivating signalling and shrinking tumours in several models, *Science* reports."
 ---
+
 KRAS was called undruggable for thirty years, and the covalent inhibitors that changed that verdict bind the inactive form of the G12C mutant and depend on the protein cycling through it. The active, GTP-bound state has remained out of reach, and it is the state that signals. The covalent inhibitors also require the mutant cysteine, which exists in about one in eight lung adenocarcinomas and in far fewer pancreatic tumours.
 
 Geometry is the obstacle here. The active conformation presents a smooth surface with no pocket deep enough for a small molecule, and the switch regions that would be obvious handles are shallow and flexible. A compound that grips this surface has to bring something with it. The compound came from a library built around a natural product scaffold, and its optimization was guided by the structure of the ternary complex.

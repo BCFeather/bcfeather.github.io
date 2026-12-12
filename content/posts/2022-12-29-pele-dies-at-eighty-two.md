@@ -5,6 +5,7 @@ date: "2022-12-29T23:03:00+08:00"
 categories: [sport]
 description: "Pelé dies at eighty-two, and the shirt he wore becomes a position rather than a number."
 ---
+
 He died on 29 December in a hospital in São Paulo, where he had been treated for colon cancer and for the infections that followed. He was eighty-two, and his family had gathered at the hospital through Christmas. The government declared three days of mourning, and the football confederation changed the colour of its emblem within hours. His daughter posted a photograph of the family holding him, and the caption said that everything they were had come from him. The hospital did not say what had caused the failure of his organs, and his family asked the press to leave the ward quietly.
 
 Records are the part that can be counted. He was the only player to win three World Cups, in 1958, in 1962 and in 1970, and he scored in the first of them at seventeen. He played most of his club football for Santos, and he finished his career in the United States, at a time when the country was learning the game. The tally of his goals is disputed, because it includes matches against local teams and friendlies, and the number that his admirers use is one thousand two hundred and eighty-three.

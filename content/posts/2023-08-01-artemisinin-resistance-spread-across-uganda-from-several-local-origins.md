@@ -5,6 +5,7 @@ date: "2023-08-01T15:03:00+08:00"
 categories: [science]
 description: "By 2021-22 more than 20 per cent of parasites carried resistance markers in 11 of 16 Ugandan districts surveyed, with mutations arising locally rather than imported, *The New England Journal of Medicine* reports."
 ---
+
 Artemisinin combination therapy is the backbone of malaria treatment in Africa, and the component that clears parasites fastest is the one that failed first in Southeast Asia. Partial resistance there took a decade to become visible, manifested as delayed clearance rather than outright treatment failure, and was traced to mutations in the kelch protein K13. The combination partner, usually lumefantrine or amodiaquine, decides whether a delayed clearance becomes a treatment failure, and partner resistance is now the larger worry.
 
 Uganda has been watched since the first reports of the 561H mutation in Rwanda, because the Great Lakes region shares parasite populations and human movement across it. Annual surveillance ran from 2016 through 2022 at 10 to 16 sites, sequencing pfk13 in patients with uncomplicated malaria and analysing relatedness by molecular methods. Sampling was cross-sectional at each site in each year, and the molecular analysis used microsatellite markers flanking the gene to establish local ancestry.

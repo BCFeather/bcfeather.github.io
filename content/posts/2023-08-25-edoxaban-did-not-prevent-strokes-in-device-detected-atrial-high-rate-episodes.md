@@ -5,6 +5,7 @@ date: "2023-08-25T14:20:00+08:00"
 categories: [science]
 description: "In NOAH-AFNET 6, edoxaban left the composite of cardiovascular death, stroke and embolism unchanged at 3.2 against 4.0 per cent a year while raising death or major bleeding, *The New England Journal of Medicine* reports."
 ---
+
 Pacemakers and implanted defibrillators record atrial rates, and they have been recording brief, fast atrial episodes in a large minority of the patients who carry them. The episodes resemble atrial fibrillation on an intracardiac electrogram, they last minutes rather than hours, and whether they justify an anticoagulant has been an open question since the devices became common. The devices also record atrial rates during exercise, during infection and during sleep, and distinguishing a pathological episode from a physiological one is part of the difficulty.
 
 NOAH-AFNET 6 enrolled patients of 65 years or older who had episodes lasting at least six minutes and at least one additional risk factor for stroke, and randomized 2,536 of them to edoxaban or placebo in a double-blind, double-dummy design. The mean age was 78, 37.4 per cent were women, and the median episode duration was 2.8 hours. Patients with a previously documented episode of atrial fibrillation were excluded, so the trial addressed the question in the population where it is genuinely uncertain.

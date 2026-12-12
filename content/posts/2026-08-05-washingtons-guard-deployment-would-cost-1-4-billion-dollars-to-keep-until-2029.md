@@ -5,6 +5,7 @@ date: "2026-08-05T22:20:00+08:00"
 categories: [news]
 description: "The defence department told congress that holding about 2,500 National Guard members in the capital until inauguration day in 2029 would cost roughly 1.4 billion dollars, which turns a summer surge into a standing budget line."
 ---
+
 Defence department figures given to congress put the cost of keeping about 2,500 National Guard members in Washington until the presidential inauguration of January 2029 at roughly 1.4 billion dollars, which converts a seasonal surge into a multi-year commitment. That number covers pay, housing, transport and the support staff that a force of that size requires, and it arrives at a moment when the anniversary surge has already shown how quickly the total can double.
 
 The mission began in March 2025 under an executive order called Make D.C. Safe and Beautiful, and its size has drifted upward through each justification it has been given. A standing force of 2,300 to 2,600 became roughly 5,000 for the independence anniversary in July, with a share of that number drawn from state contingents, and the cost of the anniversary weeks is folded into the same account that now runs to 2029. A deployment that is priced by the year is a deployment that has stopped being an emergency.

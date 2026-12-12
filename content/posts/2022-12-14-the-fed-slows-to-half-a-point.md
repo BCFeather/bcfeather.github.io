@@ -5,6 +5,7 @@ date: "2022-12-14T22:03:00+08:00"
 categories: [economy]
 description: "The Federal Reserve raises rates by half a point, taking the policy rate to 4.25-4.5 per cent, and signals more to come."
 ---
+
 Half a percentage point was announced at two in the afternoon, and it was the seventh increase of the year. The target range moved to four and a quarter to four and a half per cent, up from near zero in March. The four previous meetings had produced increases of three quarters of a point, so the smaller step was itself the news. Officials described it in the statement as a way of allowing the effects of earlier moves to work through the economy.
 
 Arithmetic of the year is startling when it is written in one line. Seven increases, four hundred and twenty-five basis points, and the fastest sequence of rises since the early 1980s. Mortgage rates doubled, the dollar reached parity with the euro, and the cost of borrowing for a company with a middling credit rating rose by more than the models had allowed. None of it had yet shown up in the unemployment rate, which remained near a fifty-year low.

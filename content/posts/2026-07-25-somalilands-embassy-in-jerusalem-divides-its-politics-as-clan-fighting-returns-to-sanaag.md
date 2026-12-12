@@ -5,6 +5,7 @@ date: "2026-07-25T21:30:00+08:00"
 categories: [news]
 description: "President Cirro's decision to open an embassy in Jerusalem drew criticism from the opposition and from his predecessor, a Houthi threat followed, and inter-clan fighting over water and grazing resumed in the contested Sanaag region."
 ---
+
 President Abdirahman Mohamed Abdullahi Cirro inaugurated an embassy in Jerusalem during an official visit to Israel in June, and the decision has been contested at home ever since, with the chairman of the opposition Kaah Party, Mahmoud Hashi Abdi, arguing on 2 July that it violates Somaliland's constitution, Islamic principles and the long-standing Arab position on the city. The former president, Muse Bihi Abdi, criticised the choice of Jerusalem on the same day, which is unusual in a political culture where predecessors usually stay quiet about a successor's foreign policy.
 
 Diplomatic gain from the recognition has been real and narrow, since Israel recognised Somaliland late in 2025 and an embassy in Jerusalem is the strongest form that recognition can take, which is why Hargeisa took the step despite the cost. A Houthi official had repeated before the visit that any Israeli presence in Somaliland would be attacked, and the threat matters because the coastline faces the shipping lanes the Houthis have been disrupting, which turns a diplomatic statement into a security exposure.

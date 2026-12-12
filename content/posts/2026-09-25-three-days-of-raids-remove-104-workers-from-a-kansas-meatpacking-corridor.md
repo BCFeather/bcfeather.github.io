@@ -5,6 +5,7 @@ date: "2026-09-25T22:15:00+08:00"
 categories: [news]
 description: "Federal agents detained 104 people across Dodge City, Garden City and Liberal in late September, and the absentee lists at two schools measured the effect before any official statement did."
 ---
+
 Federal immigration agents ran operations across three towns in southwest Kansas over three days from 22 September, and the local United States Attorney put the number detained at 104, in a corner of the state where meatpacking employs a large share of the working population and where city officials say they were told nothing in advance. Masked officers knocked on doors before dawn, stopped cars in the street and waited near plant gates, according to residents and local reporting. The towns found out the way their neighbours did, through social media and a line of unmarked vehicles.
 
 The packing plants are the reason the operation landed in this corner of the state rather than another. Dodge City and Liberal hold National Beef facilities, the Dodge City site with more than 2,500 union members, and the surrounding county is one of the densest beef-processing corridors in the country, so a workforce that stays home for a day is felt in a kill schedule rather than in a spreadsheet. Workers who learned of the agents mid-shift stayed inside the plants for hours, according to a National Beef employee, and the union local that represents them called the operation chaos in a statement issued while it was still running.

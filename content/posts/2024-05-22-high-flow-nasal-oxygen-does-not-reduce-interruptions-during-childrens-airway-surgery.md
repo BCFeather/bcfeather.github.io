@@ -5,6 +5,7 @@ date: "2024-05-22T09:08:00+08:00"
 categories: [science]
 description: "A randomized trial of 528 paediatric airway procedures found identical 88 per cent success without interruption for high-flow nasal oxygen and standard oxygen, with no difference in hypoxaemic events, the group reports in *The Lancet Respiratory Medicine*."
 ---
+
 Tubeless upper airway surgery in children forces surgeons and anaesthetists to share the operating field, and rescue oxygen therapy often interrupts the procedure. A randomized trial in *The Lancet Respiratory Medicine* on 21 May 2024 tests whether nasal high-flow oxygen reduces those interruptions.
 
 The trial enrolled children aged 0 to 16 years at five tertiary hospitals in Australia and randomized 581 procedures in 487 children, 297 to high-flow oxygen and 284 to standard oxygen at flows of up to 6 L/min. Randomization was stratified by site and age, and the primary outcome was successful anaesthesia without interruption for tubeless surgery.

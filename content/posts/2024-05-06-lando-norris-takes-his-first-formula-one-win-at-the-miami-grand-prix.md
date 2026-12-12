@@ -5,6 +5,7 @@ date: "2024-05-06T08:50:00+08:00"
 categories: [sport]
 description: "Lando Norris won the 2024 Miami Grand Prix on his 110th start after a safety-car restart, finishing about seven seconds ahead of Max Verstappen for McLaren's first victory since 2021."
 ---
+
 Lando Norris took his first Formula One victory at the Miami Grand Prix on 5 May 2024, winning on his 110th start after a mid-race safety car reshuffled the field. The McLaren driver finished about seven seconds clear of championship leader Max Verstappen, with Charles Leclerc third for Ferrari.
 
 Verstappen had started from pole and led the early laps, but the race turned on lap 29 when a safety car was deployed after an incident involving Kevin Magnussen and Logan Sargeant. The interruption came at a moment when the leading cars were due to pit, and the restart reordered the running order.

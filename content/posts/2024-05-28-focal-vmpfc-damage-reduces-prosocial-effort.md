@@ -5,6 +5,7 @@ date: "2024-05-28T10:15:00+08:00"
 categories: [science]
 description: "Patients with focal ventromedial prefrontal cortex lesions exerted less effort to earn rewards for others, with medial and lateral subregions showing opposite effects, the group reports in *Nature Human Behaviour*."
 ---
+
 The ventromedial prefrontal cortex, or vmPFC, is central to decision-making, and functional imaging links it to reward and effort processing as well as prosocial behaviour. Whether the region is actually necessary for prosocial motivation had remained untested in humans, because imaging alone cannot establish causality. A study in *Nature Human Behaviour* on 27 May 2024 turns to patients with rare focal lesions to address that gap, using effort expenditure as a behavioural measure rather than a questionnaire.
 
 The study compared 25 patients with focal vmPFC damage, 15 patients with lesions elsewhere and 40 healthy controls. Participants chose between resting and exerting effort to earn rewards either for themselves or for another person, a design that separates effort cost from the recipient of the reward and allows the same physical effort to be compared across self-directed and other-directed choices.

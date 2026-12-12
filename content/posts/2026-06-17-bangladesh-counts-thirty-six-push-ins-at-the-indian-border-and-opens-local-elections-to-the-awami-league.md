@@ -5,6 +5,7 @@ date: "2026-06-17T20:50:00+08:00"
 categories: [news]
 description: "Border guards turned back attempts to push people across the frontier from West Bengal, the home minister told parliament that thirty-six such attempts had been prevented, and the government meanwhile announced local elections from September and allowed Awami League members to contest them as individuals."
 ---
+
 Border guards said on 4 June that they had thwarted several attempts by India's Border Security Force to push people across the frontier, and that dozens of people were left stranded in the strip of land between the two fences. The push-ins began after the new chief minister of West Bengal, the Indian state that shares most of the border, announced a campaign to deport undocumented Bangladeshis and Rohingya, and they turned a state-level promise into a bilateral incident within days.
 
 Officers of the two border forces met for their annual director-general-level talks from 8 to 11 June, where Bangladesh asked India to stop the practice, and Dhaka lodged a formal protest in mid-June against India's construction of barbed-wire fencing along stretches of the frontier. On 17 June the home minister told parliament that the Border Guard had prevented thirty-six push-in attempts since the West Bengal election, which is a count that converts a diplomatic complaint into a statistic the opposition can quote back at him.

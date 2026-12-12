@@ -5,6 +5,7 @@ date: "2026-08-19T22:40:00+08:00"
 categories: [news]
 description: "Volodymyr Zelensky met Aleksandar Vucic in Belgrade in early August, Serbia said afterwards that it had lost nothing and had not joined Ukraine's side, and the visit exposed a policy built on collecting favours from both camps."
 ---
+
 Volodymyr Zelensky visited Belgrade in the first half of August and met President Aleksandar Vucic, who said afterwards that Serbia had lost nothing from the visit and had not taken Ukraine's side in the war with Russia, while the Ukrainian president confirmed Kyiv's refusal to recognise Kosovo's declaration of independence. The exchange is the clearest public statement of a foreign policy that has been running on two tracks since 2022, buying something from each side and promising nothing to either.
 
 Serbia has refused to join European sanctions on Russia for four years, a position it justifies with its dependence on Russian gas and with the Kosovo question at the United Nations, where Moscow's veto protects Belgrade's claim. It also sells ammunition that reaches Ukraine through third countries, has endorsed some European statements against the invasion and holds candidate status in the European Union, which is a set of commitments that would be contradictory in any other capital.

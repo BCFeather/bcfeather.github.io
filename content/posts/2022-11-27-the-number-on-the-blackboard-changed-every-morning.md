@@ -5,6 +5,7 @@ date: "2022-11-27T21:40:00+08:00"
 categories: [essay]
 description: "Late November in the last year of middle school, when the number on the board was changed every morning and the walk home happened in the dark."
 ---
+
 The board at the front of the classroom had two panels. The left one carried the day's lessons, written in the small careful hand of the duty monitor. The right one carried a number, and that number was changed every morning by whoever arrived first. It had started in September, when the number was still above two hundred and fifty, and by the end of November it had fallen below two hundred.
 
 Nobody had told us to keep it. A boy in the second row had started it with yellow chalk, and when the chalk ran out somebody bought a new box with money collected at the back of the room. Teachers ignored the panel, except for one who looked at it in the middle of a lesson and said that counting the days would make them pass more slowly.

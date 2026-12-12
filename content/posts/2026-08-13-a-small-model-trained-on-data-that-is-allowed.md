@@ -5,6 +5,7 @@ date: "2026-08-13T22:03:00+08:00"
 categories: [science]
 description: "Mimir reaches the top of the sub-two-billion class using a curated mixture of permissible data rather than a web-scale corpus."
 ---
+
 A paper posted to arXiv on 13 August describes a language model of one point seven eight billion parameters that was trained without a web-scale corpus. The constraint was governance rather than compute, because the data had to satisfy explicit permissibility rules, and most of the open web does not. The authors built a curated mixture from a hundred and sixty-one datasets, with synthetic replacements wherever a source failed the criteria. The model is called Mimir, and its architecture is the unusual part.
 
 Mimir uses the Hierarchical Reasoning Model Text architecture, a recurrent-depth transformer whose layers are split into two stacks. One stack handles low-level processing, the other handles the abstract work, and the two are applied repeatedly in an interleaved schedule rather than once in a fixed order. Computation therefore scales with the number of applications rather than with the number of layers. The first version trained on seventy point five billion tokens per epoch, and a continuation called v1.5 used a hundred and three billion.

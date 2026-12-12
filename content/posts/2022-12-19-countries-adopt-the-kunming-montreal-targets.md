@@ -5,6 +5,7 @@ date: "2022-12-19T20:03:00+08:00"
 categories: [science]
 description: "Nearly two hundred parties adopt the Kunming-Montreal framework, with twenty-three targets for 2030 and a long argument about money."
 ---
+
 The gavel came down at three in the morning in Montreal, after two weeks of negotiation and a final night that nearly ended without an agreement. Nearly two hundred parties adopted a framework that had been drafted in China and negotiated in Canada, because the first half of the conference could not be held in Kunming during the pandemic. The text carries four long-term goals and twenty-three targets, most of them dated 2030. Delegates from the countries that had blocked language about consumption applauded the adoption and then complained about it in the corridor.
 
 One target has been quoted more than the rest: thirty per cent. By 2030 the parties are meant to protect at least thirty per cent of land and thirty per cent of the ocean, and to restore thirty per cent of degraded ecosystems. At the moment about seventeen per cent of the land and eight per cent of the sea are protected in some form. The gap is large, and the money to close it was discussed in the same document.

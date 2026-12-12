@@ -5,6 +5,7 @@ date: "2026-08-29T22:50:00+08:00"
 categories: [news]
 description: "About 150 armed men attacked the hillside town above Port-au-Prince on 23 August, killing at least 47 people including five children and executing 34 captives in a church courtyard, then abducted 52 residents and threatened to kill them if the police moved."
 ---
+
 About 150 armed men attacked Kenscoff on the evening of 23 August, and the United Nations human rights office has verified at least 47 deaths, including three boys and two girls, along with 22 wounded and more than 52 people abducted. The gang, led locally by a commander known as Izo 2 and operating in coordination with larger groups in the capital, stormed several neighbourhoods near the town centre, shot residents as they tried to flee and then pursued more than fifty people who had taken refuge in a Protestant church.
 
 Inside the church the count becomes a massacre rather than a firefight, since the attackers forced the group out of the building and executed 22 of them in the courtyard and another 12 behind it, which is the sequence that turns a raid on a town into a deliberate killing of captives. Thirteen people had already been shot in the streets as they ran, and the gang left with 52 hostages, including a boy and four girls, while warning in an audio message that they would be killed if security operations continued.

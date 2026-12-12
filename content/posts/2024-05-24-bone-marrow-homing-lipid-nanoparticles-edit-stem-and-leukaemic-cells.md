@@ -5,6 +5,7 @@ date: "2024-05-24T09:25:00+08:00"
 categories: [science]
 description: "Lipid nanoparticles engineered to home to bone marrow delivered mRNA to at least 14 marrow cell types and enabled CRISPR and base editing in sickle-cell and leukaemic mouse models, as reported in *Nature Nanotechnology*."
 ---
+
 Delivering gene-editing machinery to bone marrow cells is difficult because the marrow is a protected, heterogeneous niche containing haematopoietic stem cells, immune cells and malignant cells. Most lipid nanoparticles, or LNPs, accumulate in the liver, leaving the marrow underserved. A study in *Nature Nanotechnology* on 23 May 2024 reports a bone-marrow-homing LNP platform that reaches a broad range of marrow cell types and supports both therapeutic and malignant-cell editing in mice.
 
 A series of bone-marrow-homing lipid nanoparticles was designed and screened by the authors for uptake across marrow populations. The lead formulation delivered messenger RNA to at least 14 cell types in the bone marrow, including healthy and diseased haematopoietic stem cells, leukaemic stem cells, B and T lymphocytes and macrophages, broadening the reach beyond the stem-cell target that most marrow delivery studies emphasize.

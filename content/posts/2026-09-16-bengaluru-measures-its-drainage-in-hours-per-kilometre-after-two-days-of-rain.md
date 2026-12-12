@@ -5,6 +5,7 @@ date: "2026-09-16T20:40:00+08:00"
 categories: [news]
 description: "Forty-four millimetres in an evening left more than 25 waterlogged stretches in the central corporation area, and one commuter needed two hours and 45 minutes to cover twelve kilometres."
 ---
+
 Two consecutive evenings of rain over Bengaluru on 14 and 15 September left more than 25 waterlogged stretches in the central city corporation area alone, and the measurement residents reached for was not the rainfall but the time it took to cross the city. One commuter who left his office at 5:30 in the evening covered twelve kilometres from MG Road to Hebbal in about two hours and 45 minutes, which is a speed of roughly four and a half kilometres an hour, or a brisk walk with the engine off.
 
 Rainfall at the India Meteorological Department's city observatory reached 44 millimetres by 8:30 that evening, a figure well inside what the monsoon delivers in a normal week and enough to stop the centre. Water stood on Kamaraj Road for hours after the rain eased, where residents pointed to culvert work under way, and they raised the question that follows every flood in the city: whether what was standing in the street had come out of the drain.

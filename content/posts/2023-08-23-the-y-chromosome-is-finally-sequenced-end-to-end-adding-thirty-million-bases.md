@@ -5,6 +5,7 @@ date: "2023-08-23T15:10:00+08:00"
 categories: [science]
 description: "The Telomere-to-Telomere consortium finished the 62,460,029-base-pair Y chromosome from one genome, correcting the reference and adding more than 30 million bases, *Nature* reports."
 ---
+
 The Y chromosome has been the last gap in the human reference for two decades. Its long palindromes, tandem repeats and segmental duplications defeat short sequencing reads, and more than half of it was missing from the sequence that geneticists have used as a standard since 2013. Its repeat structure evolved for reasons that remain debated, and the same structure makes it the most polymorphic chromosome in the complement.
 
 Finishing it fell to the Telomere-to-Telomere consortium. The assembly covers 62,460,029 base pairs from the HG002 genome, corrects a series of errors in the existing reference and adds more than 30 million base pairs of sequence, as the group reports in *Nature* on 23 August. The reads came from a complete hydatidiform mole cell line and from long-read platforms that can traverse a palindrome a hundred kilobases long.

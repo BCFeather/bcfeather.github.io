@@ -5,6 +5,7 @@ date: "2022-12-19T21:03:00+08:00"
 categories: [economy]
 description: "European Union energy ministers agree a gas price cap of 180 euros per megawatt hour, with a trigger that few expect to be hit."
 ---
+
 The cap was agreed in Brussels on 19 December, after a meeting that ran into the evening and a series of drafts that had been rewritten for weeks. It sets a ceiling of 180 euros per megawatt hour for month-ahead contracts on the Dutch exchange, which is the reference price for gas across the continent. The mechanism is called a market correction, and it is designed to switch on rather than to stay on. Fifteen member states voted for the text, and the ones that opposed it were outnumbered in a qualified majority. Ministers had been arguing since October, and the text had been rewritten four times on the day itself, and two earlier meetings had ended without a text at all.
 
 Its trigger was the part that mattered most, and it was loosened twice before it passed. The cap applies when the front-month price stays above 180 euros for three working days and, at the same time, sits more than thirty-five euros above a reference price for liquefied natural gas. Once it is triggered, trades are limited for twenty working days, and the mechanism ends if the conditions stop being met. That second condition was added because several governments feared a cap that would leave Europe unable to attract cargoes.

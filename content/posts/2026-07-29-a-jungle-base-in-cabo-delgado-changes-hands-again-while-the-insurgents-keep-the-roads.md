@@ -5,6 +5,7 @@ date: "2026-07-29T21:50:00+08:00"
 categories: [news]
 description: "Mozambican and Rwandan forces retook a forward base in the Catupa forest that insurgents had held since January, the base changed hands more than once in three weeks, and attacks on the roads kept the districts around it cut off."
 ---
+
 Mozambican troops and their Rwandan allies launched an offensive in late June and early July to retake a forward operating base in the Catupa forest of Macomia district, which Islamic State Mozambique had overrun in January, and the position changed hands more than once in three weeks of fighting. Casualties were reported on both sides, and on 6 July the insurgents claimed to have killed eleven soldiers in the course of the back-and-forth, a claim that the army has not confirmed.
 
 The base matters because of where it sits rather than what it contains. Catupa is the wooded ground from which the insurgents stage the ambushes that have closed the N380, the road that links the coastal districts to the provincial capital, and a government position inside the forest is supposed to make those ambushes harder to plan. Three changes of hands in three weeks describe a position that neither side can hold, and a road that stays unusable whichever flag is flying over the base.

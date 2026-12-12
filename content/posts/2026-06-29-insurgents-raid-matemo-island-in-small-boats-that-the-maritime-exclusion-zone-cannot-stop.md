@@ -5,6 +5,7 @@ date: "2026-06-29T18:30:00+08:00"
 categories: [news]
 description: "Islamic State Mozambique raided Matemo island, clashed with a navy patrol off Quiterajo and hijacked a dozen fishing vessels, showing that a maritime exclusion zone built around the coast of Cabo Delgado does not reach the boats that use it, while attacks inland displaced more than 27,000 people in Ancuabe district."
 ---
+
 Insurgents raided Matemo island in Ibo district on 3 June, looting food and medicines, and the next day they clashed with a navy patrol off Quiterajo in Macomia district, which is the sequence that shows how the war in Cabo Delgado has moved onto the water without a navy to meet it. The group, Islamic State Mozambique, had hijacked at least twelve fishing vessels off Macomia and Mocímboa da Praia in the last days of May, and those boats are the transport that carries fighters between the islands and the mainland.
 
 The maritime exclusion zone covers parts of the water off Macomia and Mocímboa da Praia and the mouth of the Messalo river, which the insurgents use to reach their inland bases in the Catupa forest. A zone drawn to protect shipping from armed craft is poorly suited to stopping a skiff with four men and two outboards, and enforcing it hard enough to matter would mean stopping the fishing fleet that the zone is meant to protect, which is why the measure risks turning a livelihood into a grievance.

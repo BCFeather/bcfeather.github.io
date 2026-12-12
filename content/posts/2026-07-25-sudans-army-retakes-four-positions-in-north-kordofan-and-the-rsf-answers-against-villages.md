@@ -5,6 +5,7 @@ date: "2026-07-25T22:30:00+08:00"
 categories: [news]
 description: "Government forces broke out of El Obeid in a counter-offensive that recovered Bara, Um-Sayala, Um-Garfa and a stretch of the Al Sadarat road, while the Rapid Support Forces retaliated against civilians and held their ground in West Darfur."
 ---
+
 Government forces pushed out of El Obeid in the second half of July and recovered Bara, Um-Sayala, Um-Garfa and a section of the Al Sadarat road, which is the first time in more than a year that the army has retaken ground in North Kordofan rather than held a perimeter. The advance matters less for the territory than for the road, since El Obeid has been supplied through a single corridor that the Rapid Support Forces have been cutting at intervals since the spring.
 
 The Rapid Support Forces answered in the way they have answered every reverse since 2023, by attacking the population that the army has just left behind. Villages along the recovered road reported reprisal killings and displacement within days of the army's arrival, and the pattern has become the predictable half of these operations, in which a town changes hands before the force withdraws a few kilometres and the people who stayed pay for the change.

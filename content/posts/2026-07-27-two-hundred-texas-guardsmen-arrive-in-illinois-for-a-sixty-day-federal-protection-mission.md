@@ -5,6 +5,7 @@ date: "2026-07-27T23:20:00+08:00"
 categories: [news]
 description: "About two hundred Texas National Guard members began a sixty-day deployment in Illinois to protect federal personnel and property around Chicago, a mission the state did not request and that follows weeks of protests outside an immigration processing centre."
 ---
+
 About two hundred Texas National Guard members began a sixty-day deployment in Illinois to protect federal personnel and property, with most of the force working around Chicago, and the governor of Texas said publicly that his state's troops were ready for the assignment. Illinois officials said they had not asked for the force and did not want it, which makes the deployment the second this month in which troops from one state have been sent to another without the receiving governor's consent.
 
 Texas has framed the mission as federal protection rather than policing, and its service members are assigned to guard federal buildings, vehicles and staff involved in immigration enforcement, which keeps them one step behind the agents who make arrests. That distance is the legal point on which the sending state relies, while also being the reason the force is visible without being in charge. The federal department that requested the troops has described the work as protective support for personnel who have been obstructed, and it has sent its own tactical teams on the same reasoning.

@@ -5,6 +5,7 @@ date: "2024-05-29T09:30:00+08:00"
 categories: [science]
 description: "Across 24,944 terrestrial and marine species, roughly half show ecological niches contiguous with current climatic limits, and most of those could expand beyond those limits under warming scenarios, the group reports in *Nature Ecology & Evolution*."
 ---
+
 Climatic niche models predict where species may persist under warming, but their extinction forecasts can be biased when a niche is estimated only from conditions currently available. A species may occupy only part of its fundamental niche because the rest of the suitable climate is geographically inaccessible today, and climate change can open those locked portions. A study in *Nature Ecology & Evolution* on 29 May 2024 measures how widespread this truncation is across the tree of life, covering both land and sea.
 
 Covering 24,944 species across land and sea, the analysis asked whether the limits of a species' current niche coincide with the boundaries of the climate available to it. The authors introduced a metric that asks whether the limits of a species' current ecological niche are contiguous with the boundaries of the climatic conditions currently available to it. Contiguity means the niche reaches the edge of the available climate space, so the species is not simply missing suitable conditions that lie beyond a geographic or dispersal barrier.

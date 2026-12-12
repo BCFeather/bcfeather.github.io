@@ -5,6 +5,7 @@ date: "2023-08-27T11:45:00+08:00"
 categories: [science]
 description: "In ADVENT, 73.3 per cent of patients given pulsed field ablation were free of atrial arrhythmia at a year against 71.3 per cent after thermal ablation, meeting noninferiority, *The New England Journal of Medicine* reports."
 ---
+
 Pulmonary vein isolation works for paroxysmal atrial fibrillation, and the way it is done has not changed fundamentally in fifteen years. Radiofrequency and cryoballoon ablation both destroy tissue by heat or by cold, and both damage whatever lies near the vein, which is why the oesophagus, the phrenic nerve and the pulmonary veins themselves appear in the complication lists. The oesophagus lies directly behind the left atrium, and the fistula that forms when thermal energy reaches it is rare, delayed and usually fatal.
 
 Pulsed field ablation delivers microsecond high-voltage fields that open pores in cell membranes and kill cardiomyocytes while sparing the fibrous and neural tissue around them, a selectivity that comes from differences in cell size and membrane composition. The technique has been adopted quickly on the strength of that rationale, and the evidence for it has been thin. Preclinical work showed that the field threshold for cardiomyocytes is lower than for oesophageal smooth muscle and for the phrenic nerve, which is the basis of the selectivity claim.

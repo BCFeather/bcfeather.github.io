@@ -5,6 +5,7 @@ date: "2026-06-25T21:30:00+08:00"
 categories: [news]
 description: "Police arrested the Tamil rapper Ganeshkumar Sangeethsan under the Prevention of Terrorism Act, the attorney general replaced the charge with one that allowed bail, and a government elected on a promise to repeal the act spent the rest of the month explaining when the repeal would reach parliament."
 ---
+
 Police arrested the Tamil rapper Ganeshkumar Sangeethsan on 2 June under the Prevention of Terrorism Act, accusing him of promoting a banned organization through his lyrics, and the case became the test that the government's reform promises had been waiting for. The attorney general withdrew the terrorism charge on 12 June and filed new charges under section 120 of the penal code, which allowed a magistrate to grant bail, and Sangeethsan was released.
 
 The switch is the substance of the story, because a charge filed under a statute written for insurgency is easy to bring and almost impossible to contest, since a suspect can be held for long periods without being produced before a judge. The attorney general's decision to move the same facts into the ordinary criminal code concedes that the case was never about terrorism. Prosecutors rarely retreat on their own initiative, and the retreat arrived after two weeks of public argument about a rapper.

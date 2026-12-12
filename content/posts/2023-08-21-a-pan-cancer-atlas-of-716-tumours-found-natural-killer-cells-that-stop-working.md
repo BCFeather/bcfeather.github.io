@@ -5,6 +5,7 @@ date: "2023-08-21T16:40:00+08:00"
 categories: [science]
 description: "Single-cell analysis of natural killer cells from 716 patients across 24 cancers identified a tumour-associated state with impaired function, poor prognosis and resistance to immunotherapy, *Cell* reports."
 ---
+
 Natural killer cells were the first lymphocytes recognized for killing without prior sensitization, and they have been the neglected arm of cancer immunology for as long as T cells have been the fashionable one. Their receptors are harder to engineer, their states are harder to define, and the field's tools were built for T cells. Their activity is governed by a balance of activating and inhibitory receptors rather than by a single antigen receptor, which makes them harder to type.
 
 A pan-cancer atlas gives them a map. The authors integrated single-cell RNA sequencing of natural killer cells from 716 patients with cancer across 24 tumour types, and reported the result in *Cell* on 21 August, with the largest collection of such profiles assembled so far. The integration required harmonizing platforms and batches across studies, and the authors report the procedure in enough detail to be repeated.

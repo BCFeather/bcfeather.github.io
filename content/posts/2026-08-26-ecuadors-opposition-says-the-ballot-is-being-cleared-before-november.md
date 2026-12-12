@@ -5,6 +5,7 @@ date: "2026-08-26T22:20:00+08:00"
 categories: [news]
 description: "Four parties backing the Quito mayor's re-election accused the government of removing its strongest rivals from the November local ballot, after the suspension of two movements, a rewritten electoral law and a string of disqualifications."
 ---
+
 Four opposition parties in Ecuador said at a press conference on 24 August that the government of President Daniel Noboa is trying to take its strongest rivals off the ballot for the local elections of 29 November, citing a recent reform of the electoral law, the suspension of two political movements and a series of disqualifications. The parties were speaking for the alliance behind the re-election campaign of Quito's mayor, Pabel Muñoz, and their charge was that the process has been arranged so that the parties most likely to win cannot stand.
 
 Their record reads as a sequence rather than a single decision, since the electoral law was amended in a way the parties say squeezes their finances, the movement of former president Rafael Correa was suspended in March and the smaller Movimiento Amigo was suspended a day before the July deadline for registering alliances. Several officeholders who intended to run again have been barred. Requests have also been filed against the registration of Correa's former presidential candidate, Luisa González, as a candidate for the prefecture of Manabí.

@@ -5,6 +5,7 @@ date: "2024-05-30T10:08:00+08:00"
 categories: [science]
 description: "A chemical-genetic control at matched N-myc levels shows that 97 per cent of N-myc-regulated genes respond independently of condensate formation, with soluble complexes sufficient for activation, as reported in *Nature Structural & Molecular Biology*."
 ---
+
 The transcription factor N-myc drives aggressive cancers, and recent work has suggested that its activity may depend on liquid-like condensates formed through phase separation. Testing that idea is difficult because perturbations that disrupt condensates often also change protein abundance or binding, confounding the comparison. A study in *Nature Structural & Molecular Biology* on 29 May 2024 uses a chemical-genetic system to separate condensate formation from N-myc level and asks how many target genes actually require it.
 
 Phase behaviour characterization showed that N-myc can form dynamic condensates in cells. They then built a chemical-genetic control that allowed condensate disruption while holding N-myc protein levels constant, removing the abundance confound that has limited earlier experiments.

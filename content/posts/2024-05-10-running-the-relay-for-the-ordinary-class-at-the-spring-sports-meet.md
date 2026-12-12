@@ -5,6 +5,7 @@ date: "2024-05-10T22:03:00+08:00"
 categories: [essay]
 description: "A first-person account of the spring sports meet at Chizhou No. 1 Middle School, where a student in the ordinary class ran the 4x100-metre relay and found a different kind of class pride on the flat playground."
 ---
+
 The spring sports meet arrived in early May on the flat playground of Chizhou No. 1 Middle School, with class flags, a brass band and the long red track laid out under a sky that was already warm at eight in the morning. The opening ceremony passed in a blur of uniforms and announcements, and then the events began, one after another, through the two days of the meet.
 
 After the January placement exam sent me to the ordinary class, I had spent the semester thinking about grades and the gap between my class and the key classes. When the relay team needed a fourth runner, I raised my hand mainly because no one else did, and because running had always been the one thing at school that did not depend on a test score.

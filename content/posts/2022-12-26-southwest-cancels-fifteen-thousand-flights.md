@@ -5,6 +5,7 @@ date: "2022-12-26T23:30:00+08:00"
 categories: [business]
 description: "Southwest cancels more than fifteen thousand flights in a week as its crew scheduling system fails under the volume of a winter storm."
 ---
+
 By the morning of 26 December the storm had moved east and the airports in the Midwest were open again. Southwest had cancelled more than two thirds of its flights that day, and the count kept rising through the week. Other carriers had recovered within a day of the weather clearing. The airline that had built its reputation on point-to-point flying was the one that could not put its schedule back together. Passengers who had been rebooked twice found that the second cancellation arrived by text message at four in the morning.
 
 Weather started the problem, and the storm was severe enough to close airports in several states for days. Crews were stranded where they had diverted, and aircraft were parked where they could not be used. Every airline suffered cancellations on the worst day of the storm. What separated Southwest was what happened afterwards, when the weather had gone and the schedule still could not be flown. Airlines that run through hubs cancelled a few hundred flights each and resumed within thirty-six hours, while Southwest cancelled flights in cities that had not seen snow, because crews and aircraft stood nowhere near where the schedule put them.

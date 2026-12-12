@@ -5,6 +5,7 @@ date: "2024-05-06T21:30:00+08:00"
 categories: [essay]
 description: "A first-person account of the five-day May Day break in Chizhou, where travel crowds and family visits competed with a stack of review papers and the quiet discipline of the rented-room desk."
 ---
+
 The five-day May Day holiday arrived with the whole city talking about travel, and my class received a stack of review papers before the break. Classmates compared train tickets and scenic spots, while I stayed in Chizhou, partly because the family could not afford a long trip and partly because the papers would not finish themselves. The holiday looked generous on the calendar and shorter once the homework was counted.
 
 My family spent the first two days at home. My mother cooked the usual dishes in the rented kitchen, and my father read the news on his phone while I spread the mathematics and physics papers across the table. The apartment was quiet in the mornings, and the traffic on Shengjinhu Road sounded farther away than usual, as if the city had slowed down for the break.

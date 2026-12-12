@@ -5,6 +5,7 @@ date: "2022-11-24T23:03:00+08:00"
 categories: [news]
 description: "Anwar Ibrahim is sworn in as Malaysia's tenth prime minister, twenty-five years after he was dismissed as deputy prime minister."
 ---
+
 The royal palace announced the decision at midday, and the ceremony followed at five in the afternoon. Anwar Ibrahim took the oath in front of the king, in a hall that had seen four prime ministers in four years. He was seventy-five years old, and the appointment came twenty-five years after he had been removed from the deputy prime ministership and jailed on charges he always said were political.
 
 Election day on 19 November had produced no majority, and for five days the country had no government. The largest bloc was led by Anwar's coalition, and the second was led by the party of the former prime minister, and neither could reach one hundred and twelve seats on its own. The king then exercised a discretion that the constitution gives him, and he called the party leaders to the palace one after another. The palace had asked for calm while the negotiations continued, and the streets of Kuala Lumpur stayed quiet through the weekend.

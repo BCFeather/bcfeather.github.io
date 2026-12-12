@@ -5,6 +5,7 @@ date: "2023-08-04T11:03:00+08:00"
 categories: [science]
 description: "Polarity measured by CXCL9 and SPP1 expression, rather than by the conventional M1 and M2 markers, predicted outcome across 52 head and neck tumours and organized a coordinated network of immune programmes, *Science* reports."
 ---
+
 The M1 and M2 classification of macrophages has been useful for describing inflammation in a dish and unreliable for describing a tumour. Real tumours contain macrophages that express mixtures of both programmes, and the labels say little about what the cells are doing to the cancer around them. Single-cell studies have made the mismatch worse by showing that individual macrophages co-express markers of both states inside the same tumour.
 
 A study of 52 head and neck squamous cell carcinomas took a different cut. Instead of scoring the classical markers, the authors described each tumour by the balance between CXCL9 and SPP1 expression in its macrophages, a polarity they call CS, and then asked whether that single variable carried prognostic weight. Expression was measured in bulk tissue and in spatial sections, so the polarity score describes the tumour as a whole rather than a handful of dissociated cells.

@@ -5,6 +5,7 @@ date: "2022-12-20T22:03:00+08:00"
 categories: [economy]
 description: "The Bank of Japan widens its yield band from plus or minus 0.25 per cent to 0.5 per cent while leaving its policy rate alone."
 ---
+
 The decision came at the end of a two-day meeting that most analysts had expected to pass without a change. The policy rate stayed at minus one tenth of one per cent, and the bank kept buying bonds, so the headline setting did not move. What changed was the band around the ten-year yield, which widened from a quarter of a percentage point to half of one. The bank described it as an improvement in the way the policy works rather than a tightening, and the markets read it as a tightening anyway. Officials had said for months that the band was a tool rather than a target, and the statement repeated that phrase verbatim.
 
 Reaction was violent by the standards of a currency market. The yen, which had been falling all year, strengthened by several per cent within minutes of the announcement. The ten-year yield rose towards the top of the new band, and the bank had to buy bonds on both of the following days to keep it there. Japanese equities fell, and the shares of the banks rose, which is the pattern that appears when a long period of low rates is expected to end.

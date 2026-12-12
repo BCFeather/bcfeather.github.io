@@ -5,6 +5,7 @@ date: "2023-08-02T10:40:00+08:00"
 categories: [science]
 description: "The cGAS-STING pathway transduced mitochondrial DNA into chronic inflammation in ageing mice, and blocking it improved tissue function and cognition, *Nature* reports."
 ---
+
 Old tissue is inflamed tissue. The chronic, low-grade elevation of circulating cytokines that accompanies age, often called inflammageing, predicts frailty, dementia and death, and the pathways that sustain it have been studied mostly one cytokine at a time rather than as a system with an upstream switch. Tissue-resident macrophages, microglia and senescent fibroblasts all contribute to that cytokine load, and the field has lacked a single node that could be inhibited to quiet them together.
 
 The cGAS-STING axis is an innate immune sensor of misplaced DNA, built to detect viral genomes and ruptured nuclei. A study in mice now places it at the centre of the ageing programme, reporting in *Nature* on 2 August that pharmacological and genetic blockade of the pathway improves function in several organs, the brain among them. The sensor had been studied chiefly in infection and in autoinflammatory disease, where gain-of-function alleles cause a type I interferonopathy that begins in infancy.

@@ -5,6 +5,7 @@ date: "2026-12-11T16:05:00+08:00"
 categories: [news]
 description: "Gadi Eisenkot takes office at the head of Israel's thirty-eighth government after the Knesset approves a five-party coalition by 58 votes to 50, with eight of those votes supplied from outside the coalition."
 ---
+
 The mandate Isaac Herzog handed over on 8 November carried 67 recommendations and a 28-day clock. Five weeks of bargaining produced a government with 58 votes in the Knesset, nine short of what those recommendations had promised. Portfolios and policy pulled the bloc apart in the interval, and the two Arab lists settled on backing the government from outside it. What emerged on 10 December was a cabinet of five parties with a working arrangement that reaches beyond them for its majority.
 
 Late in the evening of 10 December, after a debate that ran about four hours, the vote carried 58 to 50, with twelve members abstaining or absent. Eisenkot took the oath at about half past ten and his ministers followed him, which made this the 38th government in the country's history and him its 15th prime minister. Benjamin Netanyahu, who had held the office for 19 of the past 30 years and had stayed at the head of a caretaker administration since the election, crossed to the opposition benches as leader of Likud.

@@ -5,6 +5,7 @@ date: "2026-08-12T21:40:00+08:00"
 categories: [news]
 description: "Eighty hours a month of work, school or service becomes a condition of Medicaid eligibility for most adults on 1 January, verification systems are still being built, and the rules for non-citizens begin on 1 October."
 ---
+
 Medicaid will require most adults aged nineteen to sixty-four to document eighty hours a month of work, schooling, a work programme or community service from 1 January 2027, or to show household earnings of at least 580 dollars a month, and the states are still building the systems that will check it. The requirement comes from the budget law signed in July 2025 and from an interim final rule issued by the Medicare and Medicaid agency on 1 June, which left states seven months to write notices, train staff and connect the wage records that the checks depend on.
 
 Verification is the part that decides who loses coverage, since states must confirm compliance at application, at renewal and at any additional interval they choose, while a month that cannot be verified earns a notice of noncompliance and thirty days to respond. After that window the application can be denied or the person disenrolled, and the people most likely to fail the test are those whose hours are irregular by definition. A hospital discharge, a seasonal job or a payroll system that reports a quarter late is enough to fail that test, and the people most likely to fail are the ones whose hours are irregular by definition.

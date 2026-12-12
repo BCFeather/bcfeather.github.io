@@ -5,6 +5,7 @@ date: "2026-07-31T23:10:00+08:00"
 categories: [news]
 description: "Constitutional Amendment Bill No. 3 became law on 7 July, extending presidential and parliamentary terms to seven years and removing direct presidential elections, while the nationwide demonstrations called for 31 July failed to materialise under a heavy security deployment."
 ---
+
 President Emmerson Mnangagwa signed Constitutional Amendment Bill Number 3 into law on 7 July, four weeks after parliament approved it, and the text extends presidential and parliamentary terms from five years to seven while removing the direct election of the president. The practical effect is to keep Mnangagwa in office until 2030 instead of 2028, and the constitutional effect is larger, since a president chosen by parliament rather than by voters changes what an election in Zimbabwe is for.
 
 Opposition to the bill consolidated faster than its supporters expected, with a coalition of civil society groups, churches and parties launching a campaign called Sungano Yevanhu, which means let the people decide, on 3 July and demanding a referendum before the amendment took effect. The retired air marshal Henry Muchena urged Zimbabweans on 8 July to use every lawful method available to oppose the text. Several challenges were filed at the Constitutional Court, including one on 9 July, and the court's handling of them will determine whether the amendment is tested on procedure or on substance.

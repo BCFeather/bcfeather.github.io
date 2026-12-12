@@ -5,6 +5,7 @@ date: "2026-03-16T22:03:00+08:00"
 categories: [technology]
 description: "The PokeAgent Challenge turns Pokemon battles and speedruns into an evaluation suite with twenty million trajectories and a hundred competing teams."
 ---
+
 A benchmark posted to arXiv on 16 March proposes that the fastest way to measure an agent is to make it play a game that millions of people already understand. The PokeAgent Challenge is built on the battle system of Pokemon and on the role-playing games that surround it. Its authors come from several universities and from industry, and the paper runs to forty-one pages. The competition that produced the data ran at NeurIPS in 2025, and more than a hundred teams entered it. Its baselines are published with the scripts that produced them, so a later submission can be scored against the same numbers.
 
 Two tracks carry the benchmark. The Battling Track supplies more than twenty million battle trajectories and a set of baselines from heuristics, from reinforcement learning and from language models. Battles are partially observable, because a player sees one active creature and has to infer the rest of the opponent's team from what appears. The Speedrunning Track asks for long-horizon planning in the role-playing game, where progress depends on a sequence of thousands of small decisions. It comes with an open-source orchestration system so that different harnesses can be compared on the same footing.

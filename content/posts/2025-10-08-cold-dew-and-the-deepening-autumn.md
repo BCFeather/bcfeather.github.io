@@ -5,6 +5,7 @@ date: "2025-10-08T20:40:00+08:00"
 categories: [essay]
 description: "On 8 October the solar term of Cold Dew arrives, the seventeenth station of the old calendar, and the autumn crosses the threshold from pleasant to cold: the dew that gathered in September now carries the weight of the season's end. A short essay on the term, the chrysanthemums it brings out, and the year's long turn towards winter."
 ---
+
 Solar terms tend to arrive exactly when the season changes its mood, and Cold Dew, falling this year on 8 October, is among the most accurate. The name marks the next step in the sequence that White Dew began a month earlier: the nights have grown cold enough that the morning dew feels genuinely cold to the touch, and the word carries the season's next grade of chill. The autumn that began in September as a pleasant relief from summer has crossed a line; from Cold Dew onward, the season's business is the approach of winter.
 
 The placement on the calendar is worth noting. Cold Dew follows the autumn equinox, whose promise of cooling has now been kept, and it precedes the descent into the deep autumn that ends with frost and the beginning of winter. The old calendar was precise about the year's graduations, and the term is its marker of the moment when the country's vast middle latitudes begin to turn seriously cool, when the evenings shorten, the mornings sharpen, and the clothes come out of the back of the wardrobe.

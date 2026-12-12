@@ -5,6 +5,7 @@ date: "2026-09-21T20:50:00+08:00"
 categories: [news]
 description: "The statistics bureau put the over-65 population at 36.24 million ahead of Respect for the Aged Day, a record share of 29.6 per cent, while the number of elderly people in work rose for a twenty-second year."
 ---
+
 Ahead of Respect for the Aged Day on 21 September, the statistics bureau estimated that 36.24 million people in Japan were 65 or older on 15 September, two hundred thousand more than a year earlier and 29.6 per cent of the population, the highest share since the series began in 1950. The total population in the same release was 122.65 million on 1 September, down 540,000 on the year, so the share rose for two reasons at once. The bureau has recorded a rise in every year since the series began in 1950.
 
 Inside the total, the two oldest cohorts carry most of the arithmetic behind the share. People aged 70 or over number 29.11 million, or 23.7 per cent of the population, those at 75 or over 21.68 million and 17.7 per cent, and those at 80 or over 12.88 million and 10.5 per cent, the only band in the release that shrank, by 30,000. Women outnumber men by 4.83 million above 65, where the sex ratio is 76.5 men per 100 women, against 105.0 below 15.

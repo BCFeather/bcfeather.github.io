@@ -5,6 +5,7 @@ date: "2024-05-27T09:45:00+08:00"
 categories: [technology]
 description: "Elon Musk's xAI closed a six-billion-dollar Series B round at a 24-billion-dollar post-money valuation, with Andreessen Horowitz, Sequoia Capital and Fidelity among the investors."
 ---
+
 Elon Musk's artificial-intelligence startup xAI raised six billion dollars in Series B funding, the company said on 26 May 2024, valuing it at 24 billion dollars after the investment. The round values the company at 18 billion dollars before the cash, according to Musk.
 
 The investors include Andreessen Horowitz, Sequoia Capital, Valor Equity Partners, Vy Capital, Fidelity Management and Research, Prince Alwaleed Bin Talal and Kingdom Holding. The mix of venture firms, a mutual-fund manager and Middle Eastern investors reflects the broad demand for stakes in a challenger to the leading model labs.

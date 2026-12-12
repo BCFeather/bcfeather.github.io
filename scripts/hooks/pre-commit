@@ -1,0 +1,16 @@
+#!/bin/sh
+# Block a commit whose posts break the four format rules in scripts/check-format.py.
+# Install with scripts/install-hooks.sh; bypass with git commit --no-verify.
+
+cd "$(git rev-parse --show-toplevel)" || exit 1
+
+if ! command -v python3 >/dev/null 2>&1; then
+    echo "pre-commit: python3 not found, skipping the format check" >&2
+    exit 0
+fi
+
+python3 scripts/check-format.py --staged || {
+    echo "" >&2
+    echo "pre-commit: fix the errors above, or use git commit --no-verify to skip." >&2
+    exit 1
+}

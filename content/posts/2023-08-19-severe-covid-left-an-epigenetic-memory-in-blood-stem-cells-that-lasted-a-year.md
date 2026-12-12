@@ -5,6 +5,7 @@ date: "2023-08-19T10:15:00+08:00"
 categories: [science]
 description: "Haematopoietic stem and progenitor cells from patients who had severe COVID-19 carried altered chromatin programmes for up to a year that were inherited by their immune progeny, *Cell* reports."
 ---
+
 The innate immune system was long thought to have no memory, and the past decade has shown that it does. Monocytes and their precursors can be reprogrammed by an encounter with a pathogen or a vaccine, and the reprogramming persists through chromatin changes rather than through antibody or a clone of expanded cells. The evidence for trained immunity in people comes largely from vaccination with BCG or with yellow fever, where the effect was measured in monocytes rather than in their ancestors.
 
 Whether a human infection reprograms the stem cells that produce those monocytes has been harder to establish, because the relevant cells live in bone marrow and are not sampled in ordinary studies. The authors worked around that by enriching haematopoietic stem and progenitor cells from peripheral blood, and showed that the circulating population captures the diversity of the marrow compartment. Circulating progenitors are a small fraction of the blood, and the enrichment step is what makes the comparison possible at all.

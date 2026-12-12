@@ -5,6 +5,7 @@ date: "2024-05-30T16:10:00+08:00"
 categories: [science]
 description: "A bioinspired vision system with an artificial fovea and vertically stacked perovskite photodetector arrays detects remote coloured objects across visible and ultraviolet bands, the group reports in *Science Robotics*."
 ---
+
 Birds detect and track distant objects with eyes that combine a deep central fovea for magnification with sensitivity across visible and ultraviolet light. A study in *Science Robotics* on 29 May 2024 translates those two features into an artificial vision system built from perovskite photodetectors.
 
 The system pairs an artificial fovea with vertically stacked perovskite photodetector arrays whose design was optimized through theoretical simulations. The stacked architecture allows different spectral bands to be sampled at the same spatial location, while the foveal geometry concentrates resolution on the central field of view. Foveated and multispectral imaging were both demonstrated by the device. The combination of spatial magnification and broad spectral response mirrors the two advantages that avian eyes exploit in complex backgrounds.

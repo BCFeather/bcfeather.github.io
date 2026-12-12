@@ -5,6 +5,7 @@ date: "2026-06-16T20:15:00+08:00"
 categories: [news]
 description: "The migration agency put Haiti's displaced population at nearly 1.5 million with more than 300,000 inside Port-au-Prince, and the secretary-general used a one-day visit to the capital to open a gang suppression force that has fewer than a thousand troops and no record yet."
 ---
+
 The International Organization for Migration reported on 5 June that nearly 1.5 million people were displaced inside Haiti, more than half of them women and girls, and that the figure for Port-au-Prince alone had passed 300,000 for the first time since the agency began counting. More than 18,000 people had left Cité Soleil within days in May, and about 5,000 had fled the South-East Department in the preceding weeks, which is the detail that matters most because that department had been treated as a refuge.
 
 Displacement that moves towards the places people once fled to is the signature of a war without a front. The capital's gangs have been pushed out of some neighbourhoods by police operations and have reappeared in others, and each push sends a wave of households into districts that were already absorbing relatives, which is how a count of displaced people becomes a count of failed hosting arrangements rather than of journeys.

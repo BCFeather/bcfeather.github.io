@@ -5,6 +5,7 @@ date: "2026-07-12T21:40:00+08:00"
 categories: [news]
 description: "A heat dome pushed temperatures past 37.8 degrees Celsius in more than twenty states, set at least 148 daily records in six days, killed twenty-nine people in New Jersey alone and left the deaths concentrated in homes that had no air conditioning to switch on."
 ---
+
 New Jersey's health department attributed twenty-nine deaths to the heat wave that covered the anniversary weekend, spread across ten counties, and the state's health commissioner said at a press conference that most of the victims had been found in homes without air conditioning. The commissioner, Raynard Washington, added that the dead were not only elderly, which is the detail that changes how a heat wave is counted, because a healthy adult in a top-floor apartment without a working air conditioner is exposed to the same afternoon as an eighty-year-old.
 
 More than twenty states recorded temperatures of at least 37.8 degrees Celsius, at least 148 daily records fell between 30 June and 5 July, and Washington marked its warmest Independence Day with 39.4 degrees, which broke a mark that had stood for more than a century. New York's mayor described the stretch as the hottest holiday since 2010, declared a heat emergency and kept it in place into the weekend, while hospitals in the city reported hundreds of heat-related emergency visits and Philadelphia and Boston ran their own warnings into the same four days.

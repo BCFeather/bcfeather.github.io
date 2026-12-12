@@ -5,6 +5,7 @@ date: "2022-12-13T21:10:00+08:00"
 categories: [economy]
 description: "United States inflation falls to 7.1 per cent in November, the smallest monthly rise in nearly a year."
 ---
+
 Figures from the labour department were published at half past eight in the morning, and the markets had finished pricing them before nine. Consumer prices rose seven point one per cent over the year to November, down from seven point seven per cent in October, and by one tenth of one per cent during the month itself. The monthly figure was the smallest since December of the previous year, and it was small enough to be described as flat in the first paragraphs of the wire copy. Traders had expected something closer to half a per cent, and the gap between the forecast and the number set the tone for the day.
 
 Core prices, which exclude food and energy, rose six per cent over the year and four tenths of one per cent during the month. That number mattered more to the officials who set interest rates, because it strips out the items that swing about and leaves the ones that reflect wages, rents and services. Core inflation had been the stubborn part of the problem all year, and in November it finally moved down. Economists had been waiting for that turn since the spring, and several of them had predicted it for each of the previous three months.

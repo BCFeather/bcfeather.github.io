@@ -5,6 +5,7 @@ date: "2022-12-30T23:30:00+08:00"
 categories: [culture]
 description: "Barbara Walters dies at ninety-three, after a career that made the television interview a form of news."
 ---
+
 She died at her home in New York on 30 December, at ninety-three, and the announcement came from her publicist. She had retired in 2014, after a career that began in the 1950s and that had been conducted mostly in front of a camera. In 1976 she became the first woman to anchor a network evening news programme, at a salary that the newspapers reported at a million dollars a year. The number was repeated for decades, because it was the first time such a number had been paid to a woman in television.
 
 Interviews are what she is remembered for. She asked heads of state and film stars the questions that their handlers had forbidden, and she did it in a voice that sounded interested rather than hostile. Her conversation with a prime minister of India, and her joint interview with a president and his wife, were watched by audiences that had not seen anything like them. She prepared obsessively, and the preparation is the part of the craft that her colleagues described most often. She had begun as a writer for a morning programme, and the camera work came later, when a producer noticed that she asked better questions than the men who were paid to ask them.

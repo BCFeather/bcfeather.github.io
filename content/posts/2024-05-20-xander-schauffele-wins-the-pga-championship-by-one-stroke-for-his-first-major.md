@@ -5,6 +5,7 @@ date: "2024-05-20T09:35:00+08:00"
 categories: [sport]
 description: "Xander Schauffele closed with a 65 at Valhalla to finish at 21 under par and beat Bryson DeChambeau by one stroke, claiming his first major championship at the 106th PGA Championship."
 ---
+
 Xander Schauffele won the 106th PGA Championship at Valhalla Golf Club in Louisville, Kentucky, on 19 May 2024, claiming his first major title by one stroke over Bryson DeChambeau. The 30-year-old closed with a six-under-par 65 and birdied the final hole to finish at 21 under par.
 
 Schauffele led wire-to-wire, though he lost the outright lead briefly after a bogey at the tenth hole in the final round before birdies at the 11th and 12th restored control. He held his nerve over the closing holes as DeChambeau mounted a late charge.

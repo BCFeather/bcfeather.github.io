@@ -5,6 +5,7 @@ date: "2026-09-09T22:30:00+08:00"
 categories: [news]
 description: "Hurricane Lowell cut power to almost every customer on Kauai and tore a coastal road apart, while swell from Hurricane Marie took 96 feet of sand from Santa Monica's beach three thousand miles away."
 ---
+
 Hurricane Lowell crossed the western Hawaiian islands on Tuesday with winds that took down trees, tore a stretch of coastal road apart on Kauai and left almost the whole island without electricity. The same week a second storm in the same ocean basin removed sand from a beach in Los Angeles County. Two landfalls, one grid and one shoreline: the damage in each case was decided less by the wind speed than by what stood in the way of the water.
 
 On Kauai, home to about 73,000 people, the island's cooperative reported that nearly all of its roughly 35,000 members had lost power early on Tuesday, while county crews used heavy equipment to push trees off the roads. About 300 people were in shelters, and officials asked residents to conserve water while they assessed the system, which is the part of an island storm that lasts after the wind drops.

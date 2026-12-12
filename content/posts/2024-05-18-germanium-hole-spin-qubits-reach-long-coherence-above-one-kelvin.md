@@ -5,6 +5,7 @@ date: "2024-05-18T09:50:00+08:00"
 categories: [science]
 description: "A heavy-hole qubit in germanium shows a dephasing time of 17.6 microseconds and gate fidelities above 99 per cent at temperatures above one kelvin, with charge noise identified as the limiting source, as reported in *Nature Materials*."
 ---
+
 Hole spins in germanium are attractive for quantum information because valence-band states couple strongly to electric fields, enabling fast and scalable control, but the mechanisms behind qubit driving and decoherence have remained partly obscure. A study in *Nature Materials* on 17 May 2024 characterizes a heavy-hole qubit and identifies the noise source that ultimately limits coherence, combining device measurements with a model of the anisotropic response.
 
 Strong anisotropy in the heavy-hole \(g\)-tensor emerged from the measurement. Electric modulation of the \(g\)-tensor explains both how the qubit is driven and how it loses phase coherence, and the measurements confirm the predicted Ising-type hyperfine interaction between the hole spin and nuclear spins in the host lattice.

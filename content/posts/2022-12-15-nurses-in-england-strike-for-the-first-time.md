@@ -5,6 +5,7 @@ date: "2022-12-15T23:30:00+08:00"
 categories: [news]
 description: "Nurses in England, Wales and Northern Ireland walk out for the first time in the history of the Royal College of Nursing."
 ---
+
 Picket lines went up before dawn on 15 December, outside hospitals that had been told which services would be exempt. Members of the Royal College of Nursing left their posts for the day, and the college said that around a hundred thousand of them had voted to take part. It was the first national strike in the college's history, which dates from 1916, and the first of two days that month. Banners were printed with the names of wards rather than slogans, and the queues at the hospital gates were photographed from the road.
 
 The dispute is about pay, and the argument about the number is as much about arithmetic as about principle. The college asked for a rise of five per cent above inflation, which at the time would have meant something close to nineteen per cent. The government had awarded a rise of roughly four per cent through the pay review body, and it said that anything more would have to come out of the health budget itself. Both sides used the word fair, and the word meant different things in each of their sentences.

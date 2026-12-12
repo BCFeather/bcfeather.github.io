@@ -5,6 +5,7 @@ date: "2026-06-26T19:20:00+08:00"
 categories: [news]
 description: "Both chambers passed the constitutional amendment that extends President Emmerson Mnangagwa's term to 2030 and abolishes direct presidential elections, and the weeks around the vote produced anonymous pamphlets in Harare barracks, a retired air marshal's delegation and a police raid on the group that called the bill a constitutional coup."
 ---
+
 The National Assembly passed Constitutional Amendment Bill No. 3 on 18 June by 216 votes to 42, and the Senate followed on 24 June by 75 to four, which puts the amendment one signature away from extending President Emmerson Mnangagwa's term from 2028 to 2030 and removing direct presidential elections from the constitution. The margins are the story as much as the text, because a ruling party that holds a two-thirds majority does not need to buy votes, and reports of vote-buying during the debate suggest that it did.
 
 Mechanics matter more than the slogan, because under the amendment the president would be chosen by the legislature rather than by voters, which converts every future presidential contest into an internal party negotiation and gives the chamber's arithmetic the weight that a national ballot used to carry. For a party that has governed since independence, that is a smaller gamble than an open election in a country where the currency has failed twice in fifteen years.

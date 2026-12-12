@@ -5,6 +5,7 @@ date: "2022-12-29T22:03:00+08:00"
 categories: [news]
 description: "Israel swears in a coalition of sixty-four seats, with Ben-Gvir at national security and Smotrich at the treasury."
 ---
+
 Knesset approval came on the evening of 29 December, after a session that ran for hours and a vote that fell along the coalition's narrow majority. Netanyahu returned to the office he had held for twelve years, less than eighteen months after he had lost it. The government is the thirty-seventh in the country's history, and it was assembled from four lists that had campaigned separately. The ceremony was held late, and the ministers took their oaths in a chamber that was half full.
 
 Arithmetic is sixty-four seats out of one hundred and twenty. Likud holds thirty-two of them, and the rest belong to Religious Zionism, Shas and United Torah Judaism. The partners were given ministries that matter to them: the police and the ministry of national security went to Itamar Ben-Gvir, the treasury went to Bezalel Smotrich, and the interior ministry went to Shas. In return, the coalition agreed to a set of understandings on religion, on the courts and on the settlements.

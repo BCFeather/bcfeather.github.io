@@ -5,6 +5,7 @@ date: "2026-09-28T21:20:00+08:00"
 categories: [news]
 description: "Attacks in the Waza and Makary districts pushed more than 11,300 people into host villages in September, while flooding and a cholera outbreak above 2,000 cases pressed the same clinics."
 ---
+
 Two emergencies arrived in Cameroon's Far North in the same month, and they met in the same health centres: attacks by armed groups in the Waza and Makary border districts displaced more than 11,300 people into host villages during September, while seasonal rains flooded the Logone-et-Chari and Mayo-Tsanaga divisions and a cholera outbreak passed 2,000 reported cases. The United Nations Population Fund's September situation report puts both inside one funding appeal of four million dollars, of which 1.6 million was still unfunded at the end of the month.
 
 Displacement is concentrated where the border is closest, in the Waza and Makary districts, and the reports describe violence that included sexual attacks on civilians, which is the part of a displacement crisis that outlasts the movement itself. Families arriving in host villages add to households that were already sharing water points and farmland, and the agency's response in September consisted of dignity kits, clinical care and referrals rather than shelter, because the host villages are the shelter.

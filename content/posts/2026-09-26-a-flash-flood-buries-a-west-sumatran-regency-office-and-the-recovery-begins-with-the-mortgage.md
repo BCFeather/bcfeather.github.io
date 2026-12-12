@@ -5,6 +5,7 @@ date: "2026-09-26T21:30:00+08:00"
 categories: [news]
 description: "Two people died and about 480 were displaced when a hillside gave way above Arosuka on 21 September, and the vice-president's visit four days later put bank instalments at the centre of the relief plan."
 ---
+
 Rain that fell through the afternoon of 21 September on the hills above Arosuka turned into a debris flow shortly before eight in the evening, when the Batang Laso and the slopes beside it released sand, boulders, timber and mud onto the government complex of Solok regency in West Sumatra. Two people died, a 21-year-old and a 59-year-old, four were injured with one taken to hospital in Padang, and by the end of the week the national disaster agency counted 98 houses and 12 government buildings damaged. Power failed at about 7:45 that evening and debris closed the roads in and out, which is why the first vehicles through were excavators.
 
 Material from the flow did not stop at the government offices themselves. Six of the government buildings were badly damaged, the parliament building took about 60 centimetres of mud, and the regency's revenue, planning, inspectorate and health offices were buried to between 20 and 40 centimetres, which is a detail that matters because a local government that loses its records loses the list of who is entitled to what. A bridge on the main road into Arosuka was wrecked, five road sections were affected, and the Solok to Padang highway closed, sending traffic the long way round through Padang Panjang.

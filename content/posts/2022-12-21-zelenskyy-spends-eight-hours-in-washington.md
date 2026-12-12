@@ -5,6 +5,7 @@ date: "2022-12-21T23:30:00+08:00"
 categories: [news]
 description: "Zelenskyy leaves Ukraine for the first time since the invasion, meets Biden and addresses a joint session of Congress."
 ---
+
 Arrangements were made in secret and confirmed only when he was on his way. Zelenskyy had not left the country since the invasion began in February, and his journey began with a train to Poland and continued on an American aircraft. He arrived in Washington on the morning of 21 December, and the White House had announced the schedule a few hours before he landed. The trip had been discussed for weeks and kept quiet until the security arrangements were settled, and the itinerary was released while he was in the air.
 
 At the White House the two presidents held a joint press conference in the East Room, and Biden restated the commitment that the United States would support Ukraine for as long as it took. He announced a further package of security assistance worth one point eight five billion dollars, which included a Patriot air defence battery and munitions for the systems already delivered. That package was the twenty-eighth drawn from American stocks since the war began. Two men exchanged a tie pin and a challenge coin, and they were photographed in the Oval Office before the cameras were cleared.

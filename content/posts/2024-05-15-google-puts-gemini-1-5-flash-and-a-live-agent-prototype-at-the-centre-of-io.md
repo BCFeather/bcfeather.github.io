@@ -5,6 +5,7 @@ date: "2024-05-15T09:15:00+08:00"
 categories: [technology]
 description: "At Google I/O 2024, Gemini 1.5 Flash arrived as a fast low-cost model, Project Astra demonstrated a multimodal conversational agent, and AI Overviews and new image and video models rounded out the keynote."
 ---
+
 Google used its I/O keynote on 14 May 2024 to position Gemini as the centre of its consumer and developer stack, pairing a cheaper fast model with a prototype agent that responds to live video and speech. The announcements spanned models, search, hardware accelerators and open weights, but the two most consequential were Gemini 1.5 Flash and Project Astra.
 
 Gemini 1.5 Flash is a lightweight model built for low latency and cost, and Google said it was the fastest Gemini model served through its application programming interface. The model targets tasks where speed and unit cost matter more than maximum reasoning depth, and it was made available in AI Studio and Vertex AI. Both Flash and an improved 1.5 Pro entered public preview with a one-million-token context window in AI Studio and Vertex AI, while a two-million-token version of 1.5 Pro opened to developers on a waitlist. The long context allows documents and codebases of unusual length to be analysed in a single pass.

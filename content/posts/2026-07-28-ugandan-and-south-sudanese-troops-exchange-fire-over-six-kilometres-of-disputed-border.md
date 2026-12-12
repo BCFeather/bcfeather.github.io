@@ -5,6 +5,7 @@ date: "2026-07-28T22:15:00+08:00"
 categories: [news]
 description: "A firefight at Nandejo in South Sudan's Kajo-Keji county killed at least four soldiers from the two armies and displaced about ten thousand civilians, reviving a border dispute that has resisted a dozen agreements."
 ---
+
 Ugandan and South Sudanese soldiers exchanged fire near Nandejo village in South Sudan's Kajo-Keji county on 14 July, killing at least four soldiers across the two forces and displacing an estimated ten thousand civilians from the surrounding settlements. The two governments held what they called a high-level reconciliation meeting in Kampala on 25 July and promised closer security cooperation along the frontier, which is the eleventh or twelfth such promise in a dispute that has outlasted the governments that made the earlier ones.
 
 The quarrel is about a strip of land roughly six kilometres long between Uganda's Yumbe district and Kajo-Keji county, and about the fact that the strip contains water, grazing and a road that both sides use. Colonial maps drew the line twice, the two readings were never reconciled at independence, and each decade adds a settlement that makes the abstract line concrete: a school on one interpretation, a market on the other, a grave that a family will not move.

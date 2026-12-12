@@ -5,6 +5,7 @@ date: "2022-12-11T23:03:00+08:00"
 categories: [science]
 description: "Orion splashes down after twenty-five and a half days, and the Artemis I mission ends with a heat shield that did its work."
 ---
+
 The capsule entered the atmosphere shortly before ten in the morning local time and hit the water about six minutes later. It came down off the coast of Baja California, within a few kilometres of the target point that the recovery teams had chosen months earlier. Parachutes deployed in the last minutes, and the splashdown was photographed from a ship that had been waiting since dawn. Divers were alongside within an hour, and the capsule was lifted onto the deck by the following morning.
 
 Re-entry was the part the engineers had worried about most. The heat shield met the atmosphere at nearly twenty-five thousand miles an hour, close to Mach thirty-two, and the temperatures on its surface rose above anything a capsule built for people had experienced. The shield is designed to char and to shed material rather than to conduct heat inwards, and the sensors behind it recorded temperatures that the team will spend months analysing. The capsule had spent twenty-five days in space, and the last of them were spent waiting for weather that would allow a landing.

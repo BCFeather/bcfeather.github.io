@@ -5,6 +5,7 @@ date: "2026-07-29T23:40:00+08:00"
 categories: [news]
 description: "Attacks killed 112 security personnel and 74 civilians in July, the highest toll for the security forces in three and a half years, with checkpoints and police convoys bearing most of the losses across Khyber Pakhtunkhwa and Balochistan."
 ---
+
 Attacks killed 112 security personnel in July, the highest monthly toll since January 2023 and the second highest in more than a decade, along with 74 civilians, according to counts compiled from official statements and local reporting. The losses fall into two categories that the government treats as one war and that are in fact two: a jihadist campaign in the north-west that targets police and military posts, and a separatist insurgency in Balochistan that targets the state's infrastructure and the people guarding it.
 
 Khyber Pakhtunkhwa carried the heaviest share of the losses, with ten police officers killed in an ambush in Hangu on 29 July, fourteen people dead at a checkpoint in Tank on 24 July and nine police killed in Ziarat on 6 July. Eighteen officers who had been abducted earlier in the month were found dead, which is the detail that explains why units have been reluctant to move on the side roads. Each of those incidents follows the same tactical pattern, in which a small unit is isolated on a road it has to use and attacked with heavier weapons than a police station is built to resist.

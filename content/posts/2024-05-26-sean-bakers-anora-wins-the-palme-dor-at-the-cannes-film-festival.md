@@ -5,6 +5,7 @@ date: "2024-05-26T10:50:00+08:00"
 categories: [culture]
 description: "Sean Baker's Anora won the Palme d'Or at the 77th Cannes Film Festival, making him the first American director to take the prize since 2011, while Emilia Pérez took two acting awards and George Lucas received an honorary Palme."
 ---
+
 Sean Baker's *Anora* won the Palme d'Or at the 77th Cannes Film Festival on 25 May 2024, making the American director the first from the United States to take the top prize since Terrence Malick's *The Tree of Life* in 2011. The jury was presided over by Greta Gerwig.
 
 The film, a screwball drama about a young sex worker who marries the son of a Russian oligarch, premiered on 21 May and received a ten-minute standing ovation. Baker, who began his career making low-budget features, dedicated the award to sex workers past, present and future.

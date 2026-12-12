@@ -5,6 +5,7 @@ date: "2023-08-30T10:08:00+08:00"
 categories: [science]
 description: "Faecal monosaccharides were raised in people with insulin resistance and tracked with microbial carbohydrate metabolism and inflammatory cytokines, and bacteria from insulin-sensitive donors improved the phenotype in mice, *Nature* reports."
 ---
+
 Insulin resistance is the lesion underneath metabolic syndrome and type 2 diabetes, and it has been studied mostly from the side of the muscle, the liver and the fat cell. The gut has been the other candidate for two decades, with germ-free animals and antibiotic experiments pointing at the community without ever identifying what it does that matters. The germ-free work established that the community matters and could not say which members or which reactions, which is the gap a human multi-omics design can narrow.
 
 Carbohydrate fermentation by commensals was estimated to supply up to a tenth of the host's energy extraction, which is a large number for a process that happens in the colon and a plausible link to obesity. The mechanism connecting that fermentation to insulin signalling in the liver and muscle had not been traced in people, only inferred from animal models. Participants were characterized by clamp-derived measures rather than by fasting glucose alone, which matters because the two define overlapping but distinct populations.

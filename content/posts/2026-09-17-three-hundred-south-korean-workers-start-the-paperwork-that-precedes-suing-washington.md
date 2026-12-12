@@ -5,6 +5,7 @@ date: "2026-09-17T22:20:00+08:00"
 categories: [news]
 description: "Workers detained in the September 2025 raid on a Georgia battery plant have filed administrative claims with nine federal agencies, the mandatory step before a damages suit against the United States."
 ---
+
 More than three hundred South Korean workers detained during an immigration raid at a battery plant construction site in Georgia a year ago have begun filing administrative claims against nine federal agencies, their lawyers said this week, which is the step American law requires before a citizen or a foreign national can sue the federal government for damages. The claims go to the Department of Homeland Security, Immigration and Customs Enforcement, Customs and Border Protection, the Federal Bureau of Investigation, the departments of Justice and Labor and three others, and the lawyers expect to file for the whole group by the end of the year.
 
 The raid took place on 4 September 2025 at the site near Ellabell, west of Savannah, where Hyundai Motor Group and LG Energy Solution were building a battery plant, and agents detained 475 people, most of them South Korean nationals. It was described at the time as the largest single-site enforcement operation in the history of the investigative arm of Homeland Security, and the search warrant that authorised it named four individuals, none of whom was among the South Korean workers taken into custody, according to reporting on the filings.
