@@ -1,7 +1,7 @@
 ---
 slug: "alternating-chirality-gives-a-superconductor-two-kinds-of-field-response"
 title: "Alternating chirality gives a superconductor two kinds of field response"
-date: "2026-12-13T15:05:00+08:00"
+date: "2026-12-13T01:30:00+08:00"
 categories: [science]
 description: "A minimal model in which neighbouring chains carry opposite chirality keeps the crystal centrosymmetric while breaking it locally, and its phase diagram splits according to which way the magnetic field points."
 ---
