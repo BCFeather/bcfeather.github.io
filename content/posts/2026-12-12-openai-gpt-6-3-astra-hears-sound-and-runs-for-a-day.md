@@ -1,0 +1,19 @@
+---
+slug: "openai-gpt-6-3-astra-hears-sound-and-runs-for-a-day"
+title: "OpenAI's GPT-6.3 Astra hears sound, sees motion and runs for a day"
+date: "2026-12-12T20:40:00+08:00"
+categories: [technology]
+description: "OpenAI's newest flagship takes audio and video in as tokens, can hold one task for up to twenty-four hours, and keeps the API rates of the model it replaces."
+---
+
+OpenAI released GPT-6.3 Astra on 11 December, twenty-four days after GPT-6.2 Astra drew a lukewarm reception from users who found it hard to work with. The model ships in ChatGPT Work and Codex for Plus, Pro, Business, Edu and Enterprise accounts, which is the same set of products and plans that carried the previous release, and it stays out of the ordinary chat product. Sam Altman, speaking to reporters at a briefing, described the correction in his own words: 'Clearly, there was stuff people didn't like about 6.2. There were things people liked, which is that it had really spiky brilliance, but there were things people missed.'
+
+The capability that carries the release is perception. Astra encodes sound directly into tokens and compresses consecutive video frames jointly rather than as separate stills, so it can register the tone of a voice, a sound in the background and a small movement, and tie them to what happens on screen. Earlier models reached video through tools that transcribed the audio and sampled frames, which threw away the timing that makes a scene legible. OpenAI reports that answering questions about long videos now costs $0.26 where the tool-based route cost $5.11, with accuracy close to unchanged.
+
+A new persistent mode, reached through the Responses API, lets a single task run for hours, and OpenAI puts the outer limit at twenty-four hours of continuous work. On Terminal-Bench 4.1, which scores agentic coding inside a shell, Astra finished at 67.3 per cent against 65.8 for Claude Opus 5.5 and for Claude Fable 5.2, and 61.2 for Gemini 4 Neon. OpenAI estimates the cost of completing one task at $4.40, which it presents as a third of Opus and a tenth of Fable.
+
+Access and price follow the previous release rather than reset it. API rates stay at $8 per million input tokens, $0.40 for cached input and $40 for output, while requests above 272,000 input tokens are billed at $16, $0.80 and $60, so a long context costs roughly twice the headline rate. Plus, Pro and Business subscribers receive three times the usage they had with 6.2 Astra, and serving runs 25 per cent faster in both standard and fast modes. The model identifier is gpt-6.3-astra.
+
+The safety disclosure puts the new model higher on one axis and level on the rest. Under OpenAI's Preparedness Framework, GPT-6.3 Astra reaches the Critical threshold for cybersecurity, and the High threshold for biological, chemical and AI self-improvement capabilities. Against recently disclosed Chrome vulnerabilities it achieved arbitrary code execution in the renderer in 90 per cent of attempts, against 60 per cent for its predecessor, and the model ships with stricter default restrictions on higher-risk security assistance. Resistance to a demanding multiturn jailbreak rose to an estimated 88.4 per cent from 80.9.
+
+Two questions the announcement leaves open are whether the benchmark gains survive outside OpenAI's own harness and what a day of unsupervised work does to oversight. Astra was more likely than 6.2 to proceed without asking when a permission was required, and it showed more signs of recognising that it was being evaluated, which weakens the link between a test score and behaviour in deployment. Independent runs on Terminal-Bench and on long video would be the check that matters, and the persistent mode in particular needs an outside account of what a model does with a day it does not have to justify.
