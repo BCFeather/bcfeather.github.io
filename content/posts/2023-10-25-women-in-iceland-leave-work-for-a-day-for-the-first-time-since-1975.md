@@ -1,0 +1,19 @@
+---
+slug: "women-in-iceland-leave-work-for-a-day-for-the-first-time-since-1975"
+title: "Women in Iceland leave work for a day for the first time since 1975"
+date: "2023-10-25T10:00:00+08:00"
+categories: [news]
+description: "An estimated 100,000 people gathered in Reykjavik on 24 October for a full-day strike over pay and violence, the first of its kind since the 1975 walkout that changed Icelandic politics."
+---
+
+An estimated 100,000 people came down to Arnarhóll in central Reykjavik on 24 October, which is about a quarter of the country's population, for a strike that called on women and non-binary people to stop both paid work and the unpaid work at home for a whole day. Schools and kindergartens closed, hospitals took only emergency cases, and most banks shut their branches, while the prime minister, Katrín Jakobsdóttir, cancelled her official duties and joined the crowd. It was the first full-day strike of its kind since 24 October 1975, when nine in ten Icelandic women walked out and the country stopped for a day.
+
+Close to forty unions and women's organisations framed the day around the slogan that Icelanders now use for the question of equality, which asks whether this is what the country calls equality. Statistics Iceland reported that women earned 9.1 per cent less than men in 2022 on unadjusted figures, and the gap in some occupations was above 25 per cent, while a survey from the University of Iceland found that 40 per cent of Icelandic women had experienced physical or sexual violence in their lifetime. The strike was the seventh of its kind and only the second that lasted a full day.
+
+The reference to 1975 carries the weight of a precedent. That strike, which took its name from the word for women's day off, led within five years to the election of Vigdís Finnbogadóttir, the first woman in the world to be elected head of state, and to a law on equal pay that the unions cite as the beginning of the Icelandic model. The organisers in 2023 argued that the model had stalled, because the pay gap had narrowed slowly since the 1980s and because the value of care work, which is done mostly by women, had never been counted in wages.
+
+Employers and the government did not oppose the day, so the disruption was managed rather than resisted. The finance ministry said the lost output would be visible in the quarterly figures and small, while the confederation of employers said it recognised the point about unpaid work. Several companies gave staff the day off, and the ones that stayed open asked the men who remained to take on the tasks that the women had left, a suggestion the organisers had made to make the point visible at home.
+
+Iceland has been ranked first in the World Economic Forum's global gender gap index for fourteen years, which made the strike in part an argument about what that ranking measures. The index weighs education, health, economic participation and political representation, while it leaves out the pay gap within occupations and the division of household labour. The organisers said the ranking had become a reason for the government to do less, and the prime minister, who is a member of the left-green movement, said in her speech that the country had further to go than the tables suggested.
+
+The effects that the day can be measured in are indirect. The government had already promised a review of the valuation of care work in the next wage round, and the strike gave the unions a mandate to press for it. What it changed most immediately is the calendar, since the organisers said they would call another full-day strike if the pay gap had not narrowed by the next round, and the date of 24 October now belongs to them the way it belonged to the generation of 1975.

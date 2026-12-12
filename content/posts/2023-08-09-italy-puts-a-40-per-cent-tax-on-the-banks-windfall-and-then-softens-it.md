@@ -1,0 +1,19 @@
+---
+slug: "italy-puts-a-40-per-cent-tax-on-the-banks-windfall-and-then-softens-it"
+title: "Italy puts a 40 per cent tax on the banks' windfall and then softens it"
+date: "2023-08-09T10:15:00+08:00"
+categories: [news]
+description: "A cabinet decree on 7 August levied 40 per cent of the extra interest income that Italian banks earned as rates rose, capped at a tenth of their assets, and lost the lenders about 10 billion euros of market value in a day."
+---
+
+A cabinet meeting on 7 August approved a levy of 40 per cent on the extra interest income that Italian banks have earned since the European Central Bank began raising rates, and the deputy prime minister, Matteo Salvini, announced it at a press conference that evening without a draft of the text in circulation. The measure was capped at 0.1 per cent of each bank's total assets, which converts the percentage into a ceiling that the largest lenders can calculate in a morning. The following day the shares of the two biggest banks fell by close to 9 per cent, and about 10 billion euros of market value disappeared from the sector.
+
+Written as a charge on the difference between net interest income in the current year and the same figure in the year before the tightening began, the tax targets the part of bank earnings that rose most obviously when the deposit rate stayed near zero and the loan rate followed the policy rate. Italian lenders had reported record profits for the first half of 2023, and the spread between what they charge and what they pay had widened more than in most other euro-area countries, because a large share of their deposits are current accounts that pay nothing.
+
+The cap matters more than the headline rate. For a bank with assets of 1 trillion euros, 0.1 per cent is 1 billion euros, and the levy cannot exceed that sum whatever the interest income shows, which is why the treasury's early estimate of the revenue came in below 3 billion euros rather than the 4 or 5 billion that a pure 40 per cent reading would produce. The government said the money would go to a fund for mortgage relief and to cuts in the tax wedge on low incomes, both of which had been promised in the coalition agreement.
+
+Credibility was the second problem, because Italy has levied windfall taxes before, on energy companies in 2022, and the revenue from that one came in far below the forecast as firms found the exemptions. Banks and their advisers began work on the same evening, the treasury published clarifications over the following weeks, and by September the government had added an alternative under which a lender could set aside two and a half times the tax in reserves instead of paying it, which most of them chose.
+
+The European Central Bank had warned in the preceding weeks that a tax on bank profits could weaken capital at a moment when supervisors were asking lenders to hold more of it. The Italian banks are among the best capitalised in the union, and the levy is small enough that none of them needed to change a plan. The argument the government made is that the profits came from a policy the banks did not choose, and the argument the banks made is that the same policy is what keeps the system stable.
+
+What the episode shows is how quickly a tax announced in a press conference becomes a negotiation. The rate in the decree is 40 per cent, the rate that the banks will pay is closer to the option they were given in September, and the difference between the two is the price of a measure that was designed for a headline. The treasury kept the revenue, the government kept the announcement, and the banks kept most of the profit.

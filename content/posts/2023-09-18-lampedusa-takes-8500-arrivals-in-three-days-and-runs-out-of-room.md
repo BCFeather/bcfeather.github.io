@@ -1,0 +1,19 @@
+---
+slug: "lampedusa-takes-8500-arrivals-in-three-days-and-runs-out-of-room"
+title: "Lampedusa takes 8,500 arrivals in three days and runs out of room"
+date: "2023-09-18T10:20:00+08:00"
+categories: [news]
+description: "Between 11 and 13 September more than 8,500 people reached the island in boats from Tunisia, the reception centre built for 400 held several times that number, and the European Commission promised a plan rather than places."
+---
+
+Between 11 and 13 September more than 8,500 people reached Lampedusa in boats that had left Tunisia and Libya, and on 12 September alone the count passed 4,800, which is the largest number to land on the island in a single day. The reception centre at the harbour was built for about 400 people and held more than 1,700 by the middle of the week, so the overflow slept in the streets, on the rocks by the port and in the square where the ferries dock. The island's 6,000 residents watched the arrivals from their windows, and the mayor declared that the local services had stopped functioning.
+
+The crossing that produced the surge had been building since the spring, as Italy recorded about 124,000 arrivals by mid-September, nearly twice the figure for the same period of 2022, with most of the boats leaving from the Tunisian coast around Sfax, about 145 kilometres away. The Tunisian economy was in a bad year, with inflation and shortages of flour and fuel, and the agreement that the European Commission signed with Tunis in July, which promised money for border management and economic support, had not yet changed the departures.
+
+Transfers were the bottleneck rather than the landings, because Italy moves arrivals off the island by ferry and by military ship to Sicily and to the mainland, where the processing centres were also full, so Lampedusa filled faster than it emptied. The interior ministry sent extra ferries and chartered a ship, and by the weekend the number on the island had fallen, though the pressure returned with the next weather window.
+
+The political response divided along the lines that have held since 2015. Germany and France said they would not take people directly from the island, and the French interior minister said his country would help return those who had no claim rather than receive them. The Italian prime minister, Giorgia Meloni, asked for a naval mission to block the departures and for the union to treat the Mediterranean as a common border, and she reopened the argument about relocating asylum seekers among member states, which the migration pact agreed in October was designed to settle.
+
+Ursula von der Leyen visited the island on 17 September with a ten-point plan that included faster transfers, more money for the Tunisian coastguard and a humanitarian mission run by the red cross, and she said that the union would decide who arrives rather than the smugglers. The plan contained no relocation commitments, because the member states had not offered any, and the Italian government said the measures were useful but insufficient. The commission's own figures show that about half of those who land in Italy move on to other member states within a year.
+
+For the people on the quay the argument in Brussels is distant, because the centre on Lampedusa is a first reception point that registers arrivals and holds them until a bed is found elsewhere. The holding has no legal limit, so the queue is measured in days rather than hours, and the island has been the first landing point for as long as the central Mediterranean route has existed. The week of 11 September was the week in which the number of people on it exceeded the number of people who live there.

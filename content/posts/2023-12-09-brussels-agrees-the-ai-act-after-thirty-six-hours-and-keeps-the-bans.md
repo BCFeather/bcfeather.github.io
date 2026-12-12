@@ -1,0 +1,21 @@
+---
+slug: "brussels-agrees-the-ai-act-after-thirty-six-hours-and-keeps-the-bans"
+title: "Brussels agrees the AI Act after thirty-six hours and keeps the bans"
+date: "2023-12-09T10:40:00+08:00"
+categories: [news]
+description: "Negotiators from the Parliament and the member states reached a political agreement on 8 December, keeping prohibitions on social scoring and on scraping faces without consent, and setting the first binding rules for general-purpose models."
+---
+
+Negotiators from the European Parliament and the member states reached a political agreement on the AI Act shortly before eleven on the evening of 8 December, after a session that had run for thirty-six hours and had been suspended twice. The regulation sorts artificial intelligence by risk, bans a short list of uses outright, and imposes obligations on the providers of the large models that sit underneath the applications. Formal adoption by the Parliament and the Council is expected in the spring, with the prohibitions applying six months after the law enters into force.
+
+What survived the final night were the bans the Parliament had insisted on, including social scoring by public authorities, the untargeted scraping of facial images from the internet to build databases, emotion recognition in workplaces and schools, and most real-time remote biometric identification in public places. Member states kept narrow exceptions for the last of these, covering the search for missing children, the prevention of a specific terrorist threat and the prosecution of serious crimes, each subject to judicial authorisation.
+
+General-purpose models, the systems behind chatbots and image generators, got a regime of their own. Providers must publish a summary of the training data, keep technical documentation and respect copyright opt-outs, and those judged to carry systemic risk, a category defined at a computing threshold of 10 to the 25 floating-point operations, must run model evaluations and report serious incidents. The threshold was one of the last items on the table, because France and Germany wanted obligations that fell on the applications rather than on the models.
+
+Penalties run to 35 million euros or 7 per cent of global turnover for the prohibited practices, 15 million euros or 3 per cent for most other breaches and 7.5 million euros or 1 per cent for supplying false information. Small firms face lower caps, and the fines fall on providers rather than on the users of a system, which matters because a hospital that deploys a diagnostic tool is a user. The Commission will enforce the rules for the largest models, while national authorities supervise the rest.
+
+The political compromise left the treatment of open-source models loose. Providers that release weights freely are exempt from most obligations unless their model is judged systemic, and they must still publish a summary of the data and respect copyright. Researchers had argued that the exemption keeps the European open-source community alive, and the Parliament's negotiators accepted it on the condition that a free model can be pulled into the strict regime if it is fine-tuned into a high-risk application.
+
+The timetable is staggered, with the bans applying after six months, the obligations for general-purpose models after twelve, and most of the high-risk rules after twenty-four, with the standards bodies expected to publish the technical specifications that the law relies on. The European Commission has said it will publish guidelines on what counts as a high-risk system before the deadlines bite, and the member states have to name the supervisory authorities that will police them.
+
+For Brussels the agreement is the first binding law on artificial intelligence anywhere, and its influence will be felt through the compliance work that firms do for the European market. For the companies the practical question is the calendar, because a model released in 2024 will be covered by rules written in 2023 and standards that do not yet exist. The text agreed on 8 December is a political one, and the drafting that turns it into a regulation begins in January.

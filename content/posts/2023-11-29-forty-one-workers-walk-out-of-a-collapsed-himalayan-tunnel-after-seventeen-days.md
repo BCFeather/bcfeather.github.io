@@ -1,0 +1,19 @@
+---
+slug: "forty-one-workers-walk-out-of-a-collapsed-himalayan-tunnel-after-seventeen-days"
+title: "Forty-one workers walk out of a collapsed Himalayan tunnel after seventeen days"
+date: "2023-11-29T10:30:00+08:00"
+categories: [news]
+description: "The men trapped by a cave-in on the Char Dham road in Uttarakhand were brought out through a steel pipe on the evening of 28 November, after drilling machines failed and rat-hole miners finished the last stretch by hand."
+---
+
+Forty-one men walked out of the Silkyara tunnel on the evening of 28 November, seventeen days after a section of the roof came down about 200 metres inside the entrance and sealed them in. The workers had been on the night shift of a construction site on the Char Dham road in Uttarkashi district, Uttarakhand, and the collapse trapped them in a stretch of finished tunnel with air, water and a growing stock of food sent through a pipe. The first images of the rescue showed them wearing hard hats and garlands, carried on stretchers to ambulances that took them to a hospital in Chinyalisaur.
+
+Improvisation carried the rescue from the first days, when a pipe of 800 millimetres was driven through the debris so that food, medicines, oxygen and a camera could reach the men, while an auger was brought from Delhi to bore an escape passage of 900 millimetres. The machine broke down twice, once against a steel girder and once when its gearbox failed, and the drilling was suspended while a new machine was flown in and the platform was reinforced.
+
+Six miners from Assam and Jharkhand, who work in the small rat-hole mines that are banned in much of the country, dug the last stretch by hand once the machines were abandoned. They were lowered into the pipe to cut through rock and twisted metal with hand tools, in pairs for short spells because the space was too narrow to stand, and they cleared about twelve metres on the final day. The pipe broke through into the chamber where the men were waiting, after which a wheeled stretcher was fitted inside and the workers were pulled out one at a time.
+
+This tunnel is part of the 890-kilometre Char Dham project, which is meant to connect four Hindu shrines in the Himalayas with two-lane roads, and the stretch under construction runs through a zone of fractured rock and water-bearing seams. Geologists had warned for years that the widening and the tunnelling were being pushed through terrain that had not been surveyed in enough detail, and the state government had set deadlines that the contractors said left no time for the probes. The collapse gave those warnings a national hearing, with the Supreme Court asking for a report on the project's safety reviews.
+
+In Delhi the response was a promise to review the project and praise for the agencies that ran the rescue. The prime minister spoke to the workers by telephone while they were still underground and visited the site after they came out, and the chief minister of Uttarakhand said the state would pay compensation to the men and their families. The agencies involved gave differing accounts of who had ordered the last phase of drilling, and the inquiry that the state appointed has not published its findings.
+
+Most of the men were contract labourers from Bihar, Jharkhand, Uttar Pradesh and Odisha, hired through labour contractors on the pattern that prevails on most public works in India. Their relatives waited at the site for the whole seventeen days, and the reunions were filmed by the same cameras that had filmed the drills. The tunnel is now closed, the debris is being cleared, and the road that was meant to shorten the pilgrimage to Kedarnath will be built to a design that the geologists will be asked to approve before the boring resumes.

@@ -1,0 +1,19 @@
+---
+slug: "india-raises-capital-spending-by-a-third-and-keeps-the-deficit-at-5-9-per-cent"
+title: "India raises capital spending by a third and keeps the deficit at 5.9 per cent"
+date: "2023-02-02T10:00:00+08:00"
+categories: [news]
+description: "The budget for the year from April put 10 lakh crore rupees into public investment, cut the fiscal deficit target to 5.9 per cent of output and rewrote the income tax slabs that most salaried Indians now use."
+---
+
+Nirmala Sitharaman presented her fifth budget on 1 February with the election eighteen months away, and the arithmetic she chose was to spend on construction while promising that the borrowing would fall. Capital expenditure was raised by a third to 10 lakh crore rupees, which is 3.3 per cent of output, and total spending was set at 45.03 lakh crore rupees against receipts that leave a fiscal deficit of 5.9 per cent of gross domestic product. The deficit for the year then ending was put at 6.4 per cent, with the finance ministry repeating its intention to reach 4.5 per cent by the year after next.
+
+Railways received 2.40 lakh crore rupees, the largest allocation the network has had, and the roads ministry was given a similar increase for a programme that now runs to the last stretches of the national highway grid. States were offered 1.3 lakh crore rupees of fifty-year interest-free loans for their own capital works, a device that keeps the borrowing on the federal books while the spending happens locally. A hundred transport projects were named for completion, mostly last-mile links to ports, coal fields and industrial parks.
+
+Tax changes were aimed at the personal side rather than the corporate one. The rebate under the new income tax regime, which has no exemptions and is now the default, was lifted so that income up to 7 lakh rupees carries no tax, and the slabs beneath it were widened. The surcharge on the highest incomes was cut from 37 per cent to 25 per cent, while the exemption limit under the older regime stayed where it was, a design that nudges taxpayers towards the simpler system without forcing them into it.
+
+The budget was read against a background that the finance ministry did not mention. Adani group shares had lost about half their value since a short seller's report on 24 January, the Reserve Bank had been raising rates, and private investment had been slow to recover from the pandemic. Officials argued that public capital spending was the instrument available to a government that wanted growth without a wider deficit, because a rupee spent on a road is counted once in the year it is spent and does not recur.
+
+Customs duties were trimmed on several inputs for electronics and on some agricultural machinery, and the allocation for the production-linked incentives that have drawn investment into semiconductors and solar modules was left broadly in place. Defence received 5.94 lakh crore rupees, of which a larger share than before was set aside for domestic procurement, a shift that the ministry has been making since the border confrontation of 2020.
+
+The bond market read the numbers as a relief, because gross borrowing of 15.43 lakh crore rupees came in below the estimate that traders had carried into the morning, and the ten-year yield fell a few basis points before settling. The budget assumes nominal growth of 10.5 per cent, which is a forecast rather than a plan, and the deficit target depends on it. Sitharaman's last full budget before the general election thus rests on a single judgement, that public building can carry the economy through a year in which the rest of the world is slowing.
