@@ -1,7 +1,7 @@
 ---
 slug: "a-reef-that-recovered-after-bleaching-lost-its-fish-first"
 title: "A reef that recovered after bleaching lost its fish first"
-date: "2023-08-29T11:30:00+08:00"
+date: "2023-08-27T11:30:00+08:00"
 categories: [science]
 description: "Twenty years of surveys on one reef show that fish biomass fell by half within a year of the 2016 bleaching and stayed low for four years after the coral had regained its cover, because the branching structure took longer to return."
 ---
