@@ -8,7 +8,7 @@ description: "The two COMAC types took off together at the Nanchang flight conve
 
 A C919 and an ARJ21 took off together at the Nanchang flight convention on 2 November and flew a joint display, the first time the two Commercial Aircraft Corporation of China types have appeared in formation. The sequence included a formation assembly after take-off, coordinated turns and a low-level pass over the airfield, before the ARJ21 landed and the larger aircraft stayed airborne.
 
-The C919 then flew a solo routine of its own, with a low pass and a steep climb at high angle of attack, the kind of manoeuvre that shows thrust and control authority rather than passenger comfort. The convention, held at Nanchang Yaohu airport, is an annual industry gathering for the aviation supply chain in Jiangxi province, and this year's edition was built around the two domestically developed airliners.
+The C919 then flew a solo routine of its own, with a low pass and a steep climb at high angle of attack, the kind of manoeuvre that shows thrust and control authority. The convention, held at Nanchang Yaohu airport, is an annual industry gathering for the aviation supply chain in Jiangxi province, and this year's edition was built around the two domestically developed airliners.
 
 Between them the pair represent two stages of the same programme. The ARJ21 is a 90-seat regional jet that entered service in 2015 and has been sold mostly to Chinese carriers, while the C919 is a 158 to 192 seat narrowbody that began commercial flights with China Eastern in May 2023 and is intended to compete with the A320 and the 737 on short and medium routes. Both are assembled in Shanghai.
 

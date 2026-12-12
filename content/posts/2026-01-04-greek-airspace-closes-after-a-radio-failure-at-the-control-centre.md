@@ -3,10 +3,10 @@ slug: "greek-airspace-closes-after-a-radio-failure-at-the-control-centre"
 title: "Greek airspace closes after a radio failure at the control centre"
 date: "2026-01-04T22:20:00+08:00"
 categories: [news]
-description: "Traffic was suspended across the country from 09:35 local time when the central radio frequency system at the air traffic control centre failed, stranding passengers at the start of the winter season."
+description: "Traffic was suspended across the country from 9:35 local time when the central radio frequency system at the air traffic control centre failed, stranding passengers at the start of the winter season."
 ---
 
-Greece suspended take-offs and landings at airports across the country from about 09:35 local time on 4 January after the central radio frequency system at the air traffic control centre failed, the civil aviation authority said. Controllers lost the voice channels they use to talk to aircraft, and the authority ordered a nationwide stop rather than continue with reduced capacity.
+Greece suspended take-offs and landings at airports across the country from about 9:35 local time on 4 January after the central radio frequency system at the air traffic control centre failed, the civil aviation authority said. Controllers lost the voice channels they use to talk to aircraft, and the authority ordered a nationwide stop rather than continue with reduced capacity.
 
 Disruption was immediate at the two largest airports, with about 90 movements affected at Athens and about 75 at Thessaloniki, with flights already airborne diverted to airports in neighbouring countries and outbound aircraft held on the ground. Passengers were told to contact their airlines, and the authority said engineers were working on the fault. Aircraft already airborne when the order was issued had to divert, which is why the delays outlasted the outage itself and reached passengers who never entered Greek airspace.
 

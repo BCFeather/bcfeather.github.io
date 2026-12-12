@@ -8,7 +8,7 @@ description: "November was the second month of falling annual prices, with pork 
 
 China's consumer price index fell 0.5 per cent in the year to November, the National Bureau of Statistics reported on 9 December, a steeper decline than October's 0.2 per cent and the weakest reading since the autumn of 2020. Prices also fell 0.5 per cent in the month, and core inflation, which excludes food and energy, stayed at 0.6 per cent.
 
-Two components explain most of the drop, since food prices were 4.2 per cent lower than a year earlier and pork alone was down 31.8 per cent, subtracting 0.58 percentage points from the annual figure because the pig cycle has moved from shortage to surplus while farmers kept expanding herds through the year. Energy went from a 1.2 per cent annual increase in October to a 1.3 per cent decline, as crude prices fell.
+Food and fuel explain most of the drop, since food prices were 4.2 per cent lower than a year earlier and pork alone was down 31.8 per cent, subtracting 0.58 percentage points from the annual figure because the pig cycle has moved from shortage to surplus while farmers kept expanding herds through the year. Energy went from a 1.2 per cent annual increase in October to a 1.3 per cent decline, as crude prices fell.
 
 The monthly detail shows the same forces at work, with petrol prices down 2.8 per cent in November, the largest monthly fall of the year, fresh vegetables down 4.1 per cent as unusually warm weather brought supply forward, and airfares, hotel rooms and package tours down between 3 and 12 per cent as the travel season ended. Fruit was the exception, rising 1.9 per cent in the month on seasonal demand.
 
