@@ -1,6 +1,6 @@
 ---
 slug: "e-coli-o157-h7-survives-43-days-in-some-eastern-chinese-soils"
-title: "E. coli O157:H7 survives 43 days in some eastern Chinese soils"
+title: "The O157:H7 serotype survives 43 days in some eastern Chinese soils"
 date: "2025-07-15T14:50:00+08:00"
 categories: [science]
 description: "Eighty-one soils from eastern China kept the food-borne pathogen alive for between two days and six weeks, and available phosphorus was the strongest single predictor of which."

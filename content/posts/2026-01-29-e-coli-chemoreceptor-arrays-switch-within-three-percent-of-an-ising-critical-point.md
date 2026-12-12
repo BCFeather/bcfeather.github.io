@@ -1,6 +1,6 @@
 ---
 slug: "e-coli-chemoreceptor-arrays-switch-within-three-percent-of-an-ising-critical-point"
-title: "E. coli chemoreceptor arrays switch within three per cent of an Ising critical point"
+title: "Chemoreceptor arrays switch within three per cent of an Ising critical point"
 date: "2026-01-29T19:15:00+08:00"
 categories: [science]
 description: "In vivo FRET of the *E. coli* chemosensory array shows cooperative switching within 3% of the Ising critical point, and adaptation tempers the slowing that criticality brings, *Nature Physics* reports."

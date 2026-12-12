@@ -1,6 +1,6 @@
 ---
 slug: "confined-e-coli-spin-symmetric-discs-by-the-torque-dipole-that-force-dipole-models-ignore"
-title: "Confined E. coli spin symmetric discs by the torque dipole that force-dipole models ignore"
+title: "Confined bacteria spin symmetric discs by the torque dipole that force-dipole models ignore"
 date: "2026-03-27T16:40:00+08:00"
 categories: [science]
 description: "Swimming E. coli confined near a symmetric disc drive its persistent rotation, an effect that the standard pusher and puller description of bacteria cannot capture because it omits the hydrodynamic torque dipole, *Nature Physics* reports."

@@ -1,6 +1,6 @@
 ---
 slug: "amyloid-switch-executes-suicide-in-infected-escherichia-coli"
-title: "An amyloid switch executes suicide in infected E. coli"
+title: "An amyloid switch executes suicide in an infected bacterium"
 date: "2025-08-19T09:10:00+08:00"
 categories: [science]
 description: "Two adjacent genes in *Escherichia coli* build an amyloid that, once triggered by phage infection, kills the cell and takes the phage with it, a mechanism shared with fungal death proteins."

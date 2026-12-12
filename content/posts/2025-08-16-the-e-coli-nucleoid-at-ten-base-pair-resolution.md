@@ -1,6 +1,6 @@
 ---
 slug: "the-e-coli-nucleoid-at-ten-base-pair-resolution"
-title: "E. coli nucleoid resolved at ten base pairs"
+title: "A bacterial nucleoid resolved at ten base pairs"
 date: "2025-08-16T10:15:00+08:00"
 categories: [science]
 description: "A sharper chromosome-conformation method resolves hairpin structures in the bacterial nucleoid and shows how they silence genes imported from other species."
