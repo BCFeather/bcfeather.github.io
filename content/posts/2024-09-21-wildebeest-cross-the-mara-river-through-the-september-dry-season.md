@@ -1,0 +1,19 @@
+---
+slug: "wildebeest-cross-the-mara-river-through-the-september-dry-season"
+title: "Wildebeest cross the Mara River through the September dry season"
+date: "2024-09-21T08:30:00+08:00"
+categories: [essay]
+description: "In the Maasai Mara, September is the month when wildebeest and zebra gather at the Mara River and cross in sudden, unpredictable bursts, part of a year-round clockwise migration through the Serengeti-Mara ecosystem."
+---
+
+The Maasai Mara National Reserve lies in south-western Kenya, where the rolling grassland meets the border with Tanzania and the Serengeti beyond. September is the dry season, when the plains turn gold and the herds that have moved north through the summer spread across the open country. The great migration is often described as a single event, but it is a year-round clockwise loop in which wildebeest, zebra and gazelle follow rain and fresh grass across an ecosystem that crosses an international border. In the Mara, the month is defined less by arrival than by waiting at the river.
+
+The Mara River cuts through the reserve in a muddy channel with steep, eroded banks. Its crossings are the image most visitors come to see. Herds gather on one bank for hours or days, milling and testing the water, until a trigger animal enters and the rest follow in a sudden surge. The current can sweep animals downstream. The exit banks are slippery and crowded, and Nile crocodiles wait in the deep pools. A crossing may last only a few minutes after a long wait, and the same stretch of river can be quiet one morning and chaotic the next.
+
+Roughly 1.5 million wildebeest, about 350,000 zebra and hundreds of thousands of Thomson's gazelle take part in the loop. The herds calve on the southern Serengeti plains between January and March, move north through the western corridors and the Grumeti River in the middle of the year, and reach the Mara between July and October. They then turn south again as the short rains begin around November and December, completing a circuit of roughly 800 kilometres. The animals graze as they move, and the migration is driven by water and fresh grass rather than by a fixed destination.
+
+By September the herds have been in the Mara for several weeks, and the river crossings continue in both directions as the dry season progresses. The north-to-south movement begins as grass on the northern side is grazed down and rainfall shifts, so the spectacle does not end with the northward arrival. Guides read the behaviour of the herd, the direction of the wind and the state of the river, and vehicles wait at designated points instead of chasing the animals. Some days pass without a crossing. The patience required is part of the experience that the reserve sells.
+
+Around the reserve, Maasai communities and private conservancies manage land that borders the national park. Tourism revenue funds conservation and local services. The migration also supports a large predator population, with lions, leopards, cheetahs and hyenas following the herds, while vultures and marabou storks gather along the river after crossings. The river itself acts as a filter on the herds, and the carcasses and bones left on the banks feed scavengers and enrich the soil. Rainfall variation and drought can shift the timing of the loop, and a late dry season can keep the herds in the Mara into October.
+
+For visitors, September in the Mara is a lesson in unpredictability. The river does not perform on a schedule, and the most memorable crossings often come after a morning of waiting in a quiet vehicle. The month offers the scale of the migration, the sound of thousands of hooves and the sudden order of a herd committing to the water. The crossing is a survival event for the animals and a slow spectacle for the watchers, and the reserve remains one of the few places where a visitor can see a movement of this size unfold on its own terms.

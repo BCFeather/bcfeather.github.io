@@ -1,0 +1,19 @@
+---
+slug: "polaris-dawn-completed-the-first-commercial-spacewalk-from-a-dragon-capsule"
+title: "Polaris Dawn completed the first commercial spacewalk from a Dragon capsule"
+date: "2024-09-15T20:30:00+08:00"
+categories: [technology]
+description: "The four-person Polaris Dawn crew completed the first commercial spacewalk from a Dragon capsule, testing new SpaceX suits in an elliptical orbit before splashing down off Florida."
+---
+
+Commercial human spaceflight has spent its first years on tourism and low-orbit research, and the Polaris Dawn mission set out to add a capability that only government astronauts had held: a spacewalk from a commercially built spacecraft. The four-person crew launched on 10 September 2024 from Kennedy Space Center in Florida aboard a Falcon 9 rocket, and the mission reached an altitude of 1,408.1 kilometres, the highest Earth orbit flown by a crew since Apollo. The decisive test came on the third day, when the crew opened the Dragon hatch and exposed the cabin to vacuum.
+
+The spacewalk began early on 12 September and ran for about two hours, ending at 4:58 a.m. Eastern Daylight Time. Commander Jared Isaacman and mission specialist Sarah Gillis moved outside the hatch one at a time for roughly 20 minutes each, while pilot Scott Poteet and medical officer Anna Menon remained inside the depressurized Dragon to monitor life support. All four crew members were exposed to vacuum at the same time, a first, and the operation was the first extravehicular activity from a Dragon spacecraft and the first commercial spacewalk.
+
+The operation unfolded in an elliptical orbit of 190 by 700 kilometres, travelling at about 17,500 miles per hour. Isaacman and Gillis tested the mobility of the new SpaceX extravehicular suits, their thermal systems and a scaffold-like mobility aid called Skywalker, moving their arms and legs through a series of positions while keeping a hand or foot on the hatch structure. A tether about 3.6 metres long supplied oxygen, power and communications, so the two spacewalkers did not free-float away from the capsule. The crew completed the suit tests and repressurized the cabin before the mission continued toward splashdown.
+
+SpaceX designed the suits by evolving the intravehicular suit already worn inside Dragon, and the new version adds a helmet heads-up display, a helmet camera, improved thermal textiles and materials borrowed from the Falcon interstage and the Dragon trunk. The suits underwent hundreds of hours of testing in pressure and vacuum chambers, and the crew spent two days in a pre-breathe protocol that slowly lowered cabin pressure and raised oxygen levels to clear nitrogen from the blood before the cabin was vented. The design goal was a scalable suit for future commercial astronauts flying to the Moon or Mars, rather than a one-off garment for this mission.
+
+Limits are part of the record. The spacewalk was a controlled suit test, because the suits lacked their own oxygen supply and the crew remained tethered to the Dragon. Only two of the four astronauts went outside, the exposure lasted roughly two hours in total, and the orbit was low Earth orbit. The mission was developmental, funded by the crew commander and SpaceX, and its results are engineering data from a single flight rather than proof of a mature commercial EVA service.
+
+For SpaceX, the flight closed a loop that began with the first private crewed orbital mission in 2021 and moved commercial astronauts from passengers to operators of a spacewalk. The crew also ran about 36 experiments from 31 partner institutions and tested laser communications through Starlink, and the Dragon capsule splashed down on 15 September off the coast of Florida. The suit data, the pre-breathe procedure and the tethered mobility tests give engineers a baseline for the next generation of commercial spacesuits, and the first commercial EVA is best understood as a prototype step toward the Moon and Mars.
