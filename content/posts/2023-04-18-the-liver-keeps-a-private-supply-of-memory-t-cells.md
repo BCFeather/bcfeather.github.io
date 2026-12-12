@@ -1,7 +1,7 @@
 ---
 slug: "the-liver-keeps-a-private-supply-of-memory-t-cells"
 title: "Liver keeps a private supply of memory T cells"
-date: "2023-04-18T09:25:00+08:00"
+date: "2023-04-19T09:25:00+08:00"
 categories: [science]
 description: "Generating the liver's resident memory CD4 T cells requires two cytokines, interleukin-1 and interleukin-2, which separates a tissue's local immunity from the circulation's."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-lipid-nanoparticle-edits-blood-stem-cells-inside-the-body"
 title: "A lipid nanoparticle edits blood stem cells inside the body without chemotherapy"
-date: "2023-07-28T11:20:00+08:00"
+date: "2023-07-29T11:20:00+08:00"
 categories: [science]
 description: "Delivering editing cargo to CD117 on hematopoietic stem cells corrected sickle-cell mutations in mice, and a second mRNA opened a nongenotoxic route to transplantation."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "andes-virus-glycoprotein-tetramers-resolved-at-2-35-angstroms-in-a-virus-like-particle"
 title: "Andes virus glycoprotein tetramers resolved at 2.35 angstroms in a virus-like particle"
-date: "2026-02-27T09:55:00+08:00"
+date: "2026-02-28T09:55:00+08:00"
 categories: [science]
 description: "A cryo-electron microscopy workflow on virus-like particles yields the 2.35 angstrom structure of the Andes virus glycoprotein tetramer, its lattice and an antibody complex, *Cell* reports."
 ---

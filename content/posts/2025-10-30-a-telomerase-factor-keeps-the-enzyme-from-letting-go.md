@@ -1,7 +1,7 @@
 ---
 slug: "a-telomerase-factor-keeps-the-enzyme-from-letting-go"
 title: "A telomerase factor keeps the enzyme from letting go"
-date: "2025-10-30T11:20:00+08:00"
+date: "2025-10-31T11:20:00+08:00"
 categories: [science]
 description: "Replication protein A binds telomerase and raises its processivity, and the interaction is required for telomere maintenance in human cells."
 ---

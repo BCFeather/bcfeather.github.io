@@ -1,7 +1,7 @@
 ---
 slug: "defective-hiv-particles-suppress-the-virus"
 title: "Defective HIV particles suppress the virus by consuming its machinery"
-date: "2024-08-08T11:10:00+08:00"
+date: "2024-08-09T11:10:00+08:00"
 categories: [science]
 description: "Engineered defective interfering particles suppressed HIV in humanized mice by consuming the machinery the virus needs, a report in *Science* suggests."
 ---

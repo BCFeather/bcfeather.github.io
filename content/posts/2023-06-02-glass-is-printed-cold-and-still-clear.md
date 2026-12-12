@@ -1,7 +1,7 @@
 ---
 slug: "glass-is-printed-cold-and-still-clear"
 title: "Glass is printed cold and still clear"
-date: "2023-06-02T09:30:00+08:00"
+date: "2023-06-03T09:30:00+08:00"
 categories: [science]
 description: "A printing route that sinters a nanoparticle ink at low temperature produces optical-grade glass structures."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "trim11-dissolves-tau-fibrils-and-its-loss-tracks-alzheimers"
 title: "TRIM11 dissolves tau fibrils and its loss tracks with Alzheimer's disease"
-date: "2023-07-28T09:35:00+08:00"
+date: "2023-07-29T09:35:00+08:00"
 categories: [science]
 description: "A screen of human TRIM proteins found TRIM11 acting as both chaperone and disaggregase for tau, and delivering it by virus improved pathology and cognition in mouse models."
 ---

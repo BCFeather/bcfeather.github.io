@@ -1,7 +1,7 @@
 ---
 slug: "depression-looks-different-across-the-income-scale"
 title: "Depression looks different across the income scale"
-date: "2023-04-18T09:15:00+08:00"
+date: "2023-04-19T09:15:00+08:00"
 categories: [science]
 description: "Symptom patterns of depression vary with socioeconomic position, which argues for measuring the condition as a set of profiles rather than a single score."
 ---

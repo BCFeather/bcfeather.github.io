@@ -4,7 +4,9 @@ title: "Tromsø's polar night runs from late November and the sun returns in Jan
 date: "2026-12-08T09:30:00+08:00"
 categories: [essay]
 description: "Tromsø sits at sixty-nine degrees north, three hundred and fifty kilometres above the Arctic Circle, and the sun sets for the last time in late November and does not rise again until the middle of January."
----Tromsø sits at sixty-nine degrees north, three hundred and fifty kilometres above the Arctic Circle, and the sun sets for the last time in late November and does not rise again until the middle of January. The period is called the polar night. It is not dark all day, since the light that comes over the horizon at noon turns the sky blue and the snow the colour of a bruise. The temperature in December averages a few degrees below freezing, which is mild for the latitude, while the Gulf Stream is the reason.
+---
+
+Tromsø sits at sixty-nine degrees north, three hundred and fifty kilometres above the Arctic Circle, and the sun sets for the last time in late November and does not rise again until the middle of January. The period is called the polar night. It is not dark all day, since the light that comes over the horizon at noon turns the sky blue and the snow the colour of a bruise. The temperature in December averages a few degrees below freezing, which is mild for the latitude, while the Gulf Stream is the reason.
 
 The town was founded in 1794 as a trading post. It grew rich on the cod that came south from the Barents Sea to spawn and was caught, dried and shipped to Europe. The fishery is still the base of the economy along the coast. The boats that work out of the harbour in January do so in the dark. The Hurtigruten line that runs the coastal steamers began in 1893 as a mail service, and it still calls at the pier twice a day.
 

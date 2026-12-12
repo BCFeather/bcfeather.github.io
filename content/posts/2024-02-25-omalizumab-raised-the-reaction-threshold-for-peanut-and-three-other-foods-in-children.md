@@ -1,7 +1,7 @@
 ---
 slug: "omalizumab-raised-the-reaction-threshold-for-peanut-and-three-other-foods-in-children"
 title: "Omalizumab raised the reaction threshold for peanut and three other foods in children"
-date: "2024-02-25T09:15:00+08:00"
+date: "2024-02-26T09:15:00+08:00"
 categories: [science]
 description: "In 177 children and adolescents with allergy to peanut and at least two other foods, 16 weeks of omalizumab let 67 per cent tolerate 600 mg of peanut protein against 7 per cent with placebo, with similar gains for cashew, milk and egg, in *The New England Journal of Medicine*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-gq-biased-cck-receptor-agonist-restores-memory-in-a-mouse-model-of-alzheimer-disease"
 title: "A Gq-biased CCK receptor agonist restores memory in a mouse model of Alzheimer disease"
-date: "2025-11-20T11:15:00+08:00"
+date: "2025-11-21T11:15:00+08:00"
 categories: [science]
 description: "Cryo-EM structures of the cholecystokinin B receptor with different G proteins allowed the design of biased agonists, and the Gq-biased compound improved cognition, cut amyloid plaques and raised long-term potentiation in 5xFAD mice."
 ---

@@ -4,7 +4,9 @@ title: "The Curonian Spit buries villages under sand and holds them with pine ro
 date: "2025-09-27T09:30:00+08:00"
 categories: [essay]
 description: "A ridge of sand runs for ninety-eight kilometres between the Baltic Sea and the Curonian Lagoon, and its width varies from four hundred metres to nearly four kilometres."
----A ridge of sand runs for ninety-eight kilometres between the Baltic Sea and the Curonian Lagoon, and its width varies from four hundred metres to nearly four kilometres. The spit belongs to Lithuania in its northern half and to Russia in the south. The border falls a few kilometres short of the town of Nida. In September the wind comes off the sea with the first gales, the dunes move a little, while the pines that hold them stand in ranks that were planted by hand.
+---
+
+A ridge of sand runs for ninety-eight kilometres between the Baltic Sea and the Curonian Lagoon, and its width varies from four hundred metres to nearly four kilometres. The spit belongs to Lithuania in its northern half and to Russia in the south. The border falls a few kilometres short of the town of Nida. In September the wind comes off the sea with the first gales, the dunes move a little, while the pines that hold them stand in ranks that were planted by hand.
 
 The dunes were once covered with forest. The timber was cut for shipbuilding and for fuel until the sand began to move. The villages that stood in its path were buried in the eighteenth century. The church that the sand covered at Juodkrantė is still under the dune that took it. The Prussian authorities began a programme of planting in 1825, and the work was organised by Georg David Kuwert, who ran it for forty years and is buried on the spit.
 

@@ -1,7 +1,7 @@
 ---
 slug: "vinculin-and-actin-hold-tighter-when-pulled"
 title: "Vinculin and actin hold tighter when pulled"
-date: "2025-05-21T09:45:00+08:00"
+date: "2025-05-22T09:45:00+08:00"
 categories: [science]
 description: "A simulation in *PNAS* reproduces the catch bond between vinculin and actin, in which force lengthens the bond lifetime rather than shortening it."
 ---

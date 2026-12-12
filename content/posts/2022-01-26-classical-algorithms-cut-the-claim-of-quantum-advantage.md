@@ -1,7 +1,7 @@
 ---
 slug: "classical-algorithms-cut-the-claim-of-quantum-advantage"
 title: "Classical algorithms cut the claim of quantum advantage"
-date: "2022-01-26T09:44:00+08:00"
+date: "2022-01-27T09:44:00+08:00"
 categories: [science]
 description: "A faster way to compute loop hafnians lets a 100,000-core supercomputer emulate Gaussian boson sampling with up to 92 photons in months rather than the 600 million years previously estimated, and a classically samplable distribution passes the standard validation tests."
 ---

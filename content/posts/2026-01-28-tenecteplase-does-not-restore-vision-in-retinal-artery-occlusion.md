@@ -1,7 +1,7 @@
 ---
 slug: "tenecteplase-does-not-restore-vision-in-retinal-artery-occlusion"
 title: "Tenecteplase does not restore vision in retinal artery occlusion"
-date: "2026-01-28T09:20:00+08:00"
+date: "2026-01-29T09:20:00+08:00"
 categories: [science]
 description: "A trial of 78 patients with central retinal artery occlusion found visual recovery in 20 per cent of those given tenecteplase against 24 per cent given aspirin, with one fatal intracranial haemorrhage."
 ---

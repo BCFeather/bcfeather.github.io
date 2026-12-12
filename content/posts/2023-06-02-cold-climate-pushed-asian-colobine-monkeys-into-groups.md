@@ -1,7 +1,7 @@
 ---
 slug: "cold-climate-pushed-asian-colobine-monkeys-into-groups"
 title: "Cold climate pushed Asian colobine monkeys into groups"
-date: "2023-06-02T09:45:00+08:00"
+date: "2023-06-03T09:45:00+08:00"
 categories: [science]
 description: "Adaptations to cold climates are linked to the evolution of larger and more complex social groups in Asian colobine monkeys."
 ---

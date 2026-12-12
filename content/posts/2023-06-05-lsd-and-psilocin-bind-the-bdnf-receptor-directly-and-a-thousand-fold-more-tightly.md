@@ -1,7 +1,7 @@
 ---
 slug: "lsd-and-psilocin-bind-the-bdnf-receptor-directly-and-a-thousand-fold-more-tightly"
 title: "LSD and psilocin bind the BDNF receptor directly, and a thousandfold more tightly"
-date: "2023-06-05T09:40:00+08:00"
+date: "2023-06-06T09:40:00+08:00"
 categories: [science]
 description: "LSD and psilocin dock into the transmembrane domain of TrkB with affinities a thousand times higher than ordinary antidepressants, and their plasticity effects in mice depend on that binding rather than on serotonin 2A, *Nature Neuroscience* reports."
 ---

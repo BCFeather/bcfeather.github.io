@@ -1,7 +1,7 @@
 ---
 slug: "closed-loop-insulin-pump-type-2-diabetes"
 title: "Closed-loop insulin pumps double time in range for adults with type 2 diabetes"
-date: "2023-01-11T09:30:00+08:00"
+date: "2023-01-12T09:30:00+08:00"
 categories: [science]
 description: "A randomized crossover trial of the CamAPS HX fully closed-loop system in 26 adults with type 2 diabetes raised time in target glucose range from 32.3 to 66.3 per cent without more hypoglycaemia, in *Nature Medicine*."
 ---

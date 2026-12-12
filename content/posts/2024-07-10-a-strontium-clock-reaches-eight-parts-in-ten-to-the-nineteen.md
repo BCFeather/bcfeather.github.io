@@ -1,7 +1,7 @@
 ---
 slug: "a-strontium-clock-reaches-eight-parts-in-ten-to-the-nineteen"
 title: "A strontium clock reaches eight parts in ten to the nineteen"
-date: "2024-07-10T09:03:00+08:00"
+date: "2024-07-11T09:03:00+08:00"
 categories: [technology]
 description: "Careful control of collisions, lattice light and blackbody radiation brings a strontium optical lattice clock to the lowest systematic uncertainty yet reported."
 ---

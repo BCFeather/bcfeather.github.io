@@ -1,7 +1,7 @@
 ---
 slug: "ablation-first-beats-drugs-in-persistent-af"
 title: "Ablation first beats drugs in persistent atrial fibrillation"
-date: "2026-04-25T09:20:00+08:00"
+date: "2026-04-26T09:20:00+08:00"
 categories: [science]
 description: "In persistent atrial fibrillation, pulsed field ablation as first-line treatment achieved freedom from arrhythmia at twelve months in 56 per cent of patients against 30 per cent on antiarrhythmic drugs."
 ---

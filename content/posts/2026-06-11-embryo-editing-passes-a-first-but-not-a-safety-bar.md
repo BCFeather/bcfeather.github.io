@@ -1,7 +1,7 @@
 ---
 slug: "embryo-editing-passes-a-first-but-not-a-safety-bar"
 title: "Embryo editing passes a first, but not a safety bar"
-date: "2026-06-11T09:30:00+08:00"
+date: "2026-06-12T09:30:00+08:00"
 categories: [science]
 description: "*Science* reports that a gene-editing experiment in human embryos has produced a cleaner result than earlier attempts, while the safety questions that stopped the field remain unanswered."
 ---

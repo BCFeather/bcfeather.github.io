@@ -1,7 +1,7 @@
 ---
 slug: "sensing-holds-steady-at-three-hundred-per-cent-strain"
 title: "Sensing holds steady at three hundred per cent strain"
-date: "2026-05-28T09:35:00+08:00"
+date: "2026-05-29T09:35:00+08:00"
 categories: [science]
 description: "A *Science* paper combines liquid metals, carbon nanotube composites and soft coatings into an electrochemical sensor that keeps its readings while stretched to three times its length."
 ---

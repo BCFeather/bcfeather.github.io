@@ -1,7 +1,7 @@
 ---
 slug: "two-brakes-cut-in-engineered-t-cells-boost-solid-tumour-killing"
 title: "Two brakes cut in engineered T cells boost solid tumour killing"
-date: "2023-03-21T09:20:00+08:00"
+date: "2023-03-22T09:20:00+08:00"
 categories: [science]
 description: "Engineered T cells lacking both Regnase-1 and Roquin-1, two regulators of inflammatory transcripts, control solid tumours better than cells lacking either alone."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "crispr-edits-the-wood-not-the-tree"
 title: "CRISPR edits the wood, not the tree"
-date: "2023-07-14T09:45:00+08:00"
+date: "2023-07-15T09:45:00+08:00"
 categories: [science]
 description: "Multiplex editing of poplar alters lignin composition and polysaccharide accessibility while preserving growth, a trait aimed at the pulp mill rather than the field."
 ---

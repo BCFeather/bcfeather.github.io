@@ -1,7 +1,7 @@
 ---
 slug: "pcsk9-inhibition-now-has-a-primary-prevention-trial"
 title: "PCSK9 inhibition now has a primary prevention trial"
-date: "2026-01-08T09:20:00+08:00"
+date: "2026-01-09T09:20:00+08:00"
 categories: [science]
 description: "VESALIUS-CV randomized 12,257 patients with atherosclerosis or diabetes and no prior heart attack or stroke; evolocumab cut three-point MACE from 8.0 to 6.2 per cent over five years."
 ---

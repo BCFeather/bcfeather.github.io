@@ -1,7 +1,7 @@
 ---
 slug: "a-gate-flips-a-mote2-moire-bilayer-between-magnetic-orders"
 title: "A gate flips a MoTe2 moiré bilayer between ferromagnetic and antiferromagnetic order"
-date: "2023-07-21T10:08:00+08:00"
+date: "2023-07-22T10:08:00+08:00"
 categories: [science]
 description: "Rhombohedral MoTe2 bilayers switch lattice geometry under an applied displacement field, turning a ferromagnetic insulator into an antiferromagnetic half-filled triangular lattice."
 ---

@@ -4,7 +4,9 @@ title: "Lisbon's Alfama dries its laundry in November above the tram tracks"
 date: "2024-11-18T09:20:00+08:00"
 categories: [essay]
 description: "Alfama is the oldest quarter of Lisbon, built on the slope below the castle, and its streets are too narrow for anything larger than a delivery cart."
----Alfama is the oldest quarter of Lisbon, built on the slope below the castle, and its streets are too narrow for anything larger than a delivery cart. The tram that climbs through it runs on a track that passes within an arm's length of the doors. The washing that hangs from the windows above the line is the first thing a visitor notices. In November the rain comes in short bursts, the pavements are slick with the polished stone, while the quarter smells of wet laundry and of grilled fish.
+---
+
+Alfama is the oldest quarter of Lisbon, built on the slope below the castle, and its streets are too narrow for anything larger than a delivery cart. The tram that climbs through it runs on a track that passes within an arm's length of the doors. The washing that hangs from the windows above the line is the first thing a visitor notices. In November the rain comes in short bursts, the pavements are slick with the polished stone, while the quarter smells of wet laundry and of grilled fish.
 
 The earthquake of 1755 destroyed most of the city and left Alfama standing, which is why the quarter keeps a street plan that predates the Enlightenment. The rebuilding that followed was done on a grid in the Baixa, with prefabricated timber frames and a drainage system. The two districts now sit beside each other as a record of the disaster. The castle above the quarter was restored in the twentieth century, and the walls that remain are the ones that the Moors built and the Christians repaired.
 

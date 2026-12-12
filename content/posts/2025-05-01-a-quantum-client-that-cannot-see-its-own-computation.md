@@ -1,7 +1,7 @@
 ---
 slug: "a-quantum-client-that-cannot-see-its-own-computation"
 title: "A quantum client that cannot see its own computation"
-date: "2025-05-01T09:40:00+08:00"
+date: "2025-05-02T09:40:00+08:00"
 categories: [science]
 description: "Blind quantum computing lets a weak client delegate a calculation without revealing it, and a *Science* paper demonstrates the protocol on solid-state qubits across a network."
 ---

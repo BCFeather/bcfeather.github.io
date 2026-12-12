@@ -1,7 +1,7 @@
 ---
 slug: "wild-chimpanzees-at-ngogo-live-a-fifth-of-adult-life-past-childbearing"
 title: "Wild chimpanzees at Ngogo live a fifth of adult life past childbearing"
-date: "2023-10-27T10:20:00+08:00"
+date: "2023-10-28T10:20:00+08:00"
 categories: [science]
 description: "Long-term demographic records from the Ngogo community in Kibale National Park show that a female reaching adulthood spends about one fifth of her adult years post-reproductive, with gonadotropins rising sharply after 50."
 ---

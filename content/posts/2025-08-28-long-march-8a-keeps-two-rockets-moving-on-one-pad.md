@@ -6,7 +6,7 @@ categories: [news]
 description: "The tenth batch of low-orbit internet satellites left the Hainan commercial spaceport on 26 August, on a flight that also tested a parallel processing scheme for the pad."
 ---
 
-A Long March 8A lifted off from the Hainan commercial space launch site at 03:08 on 26 August and put the tenth group of low-orbit internet satellites into orbit. The mission was the 591st flight of the Long March family, and the fourth for this vehicle from the new commercial site on the island's north-east coast.
+A Long March 8A lifted off from the Hainan commercial space launch site at 3:08 on 26 August and put the tenth group of low-orbit internet satellites into orbit. The mission was the 591st flight of the Long March family, and the fourth for this vehicle from the new commercial site on the island's north-east coast.
 
 Long March 8A is the largest rocket designed for the commercial market. The vehicle is about 50.5 metres tall and weighs around 371 tonnes at liftoff, with a 3.35-metre kerosene core stage, a 3.35-metre hydrogen upper stage and two liquid boosters, and it can put about seven tonnes into a 700-kilometre sun-synchronous orbit. The five-point-two-metre fairing is wider than the core, which allows it to carry a stack of flat satellites without a dispenser taking up half the volume. That fairing size is a quiet advantage for constellation work, because a batch of flat satellites can be stacked directly rather than arranged around a central column.
 

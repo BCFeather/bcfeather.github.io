@@ -1,7 +1,7 @@
 ---
 slug: "flot-chemotherapy-beats-chemoradiotherapy-in-oesophageal-cancer"
 title: "FLOT chemotherapy beats chemoradiotherapy in oesophageal cancer"
-date: "2025-01-22T09:20:00+08:00"
+date: "2025-01-23T09:20:00+08:00"
 categories: [science]
 description: "Three-year progression-free survival was 51.6 per cent with perioperative FLOT and 35.0 per cent with preoperative chemoradiotherapy in a trial reported in *The New England Journal of Medicine*, a hazard ratio of 0.66 for progression or death."
 ---

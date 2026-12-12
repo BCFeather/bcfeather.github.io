@@ -1,7 +1,7 @@
 ---
 slug: "hominin-body-size-grew-in-steps-not-a-smooth-ramp"
 title: "Hominin body size grew in steps, not a smooth ramp"
-date: "2026-07-07T09:20:00+08:00"
+date: "2026-07-08T09:20:00+08:00"
 categories: [science]
 description: "A Bayesian analysis of 386 specimens across 21 hominin species finds body size moving in bursts tied to lineage splits."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "three-macrophage-subsets-recur-across-seventeen-tissues"
 title: "Three macrophage subsets recur across seventeen tissues"
-date: "2022-01-07T10:48:00+08:00"
+date: "2022-01-08T10:48:00+08:00"
 categories: [science]
 description: "Single-cell sequencing and fate mapping across seventeen mouse tissues show that resident macrophages fall into three subsets with distinct life cycles, defined by four genes that predict the same division in heart, liver, lung, kidney and brain."
 ---

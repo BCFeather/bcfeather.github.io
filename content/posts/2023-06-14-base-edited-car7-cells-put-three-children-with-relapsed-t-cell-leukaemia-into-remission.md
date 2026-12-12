@@ -1,7 +1,7 @@
 ---
 slug: "base-edited-car7-cells-put-three-children-with-relapsed-t-cell-leukaemia-into-remission"
 title: "Base-edited CAR7 cells put three children with relapsed T-cell leukaemia into remission"
-date: "2023-06-14T09:15:00+08:00"
+date: "2023-06-15T09:15:00+08:00"
 categories: [science]
 description: "Editing three genes in donor T cells produced an off-the-shelf CAR7 product that cleared leukaemia in a 13-year-old within 28 days, a phase 1 study in *The New England Journal of Medicine* reports."
 ---

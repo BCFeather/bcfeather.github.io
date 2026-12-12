@@ -1,7 +1,7 @@
 ---
 slug: "astrocytes-as-a-lever-on-depression"
 title: "Astrocytes as a lever on depression"
-date: "2025-05-20T09:35:00+08:00"
+date: "2025-05-21T09:35:00+08:00"
 categories: [science]
 description: "Work in *PNAS* argues that astrocytes, the glial cells that surround neurons, contribute to depressive states and can be manipulated to change them."
 ---

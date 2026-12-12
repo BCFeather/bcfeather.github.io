@@ -1,7 +1,7 @@
 ---
 slug: "a-catalogue-of-primate-genomes-puts-evolution-in-focus"
 title: "Catalogue of primate genomes puts evolution in focus"
-date: "2023-06-02T09:15:00+08:00"
+date: "2023-06-03T09:15:00+08:00"
 categories: [science]
 description: "Genomes from 233 primate species give a resource for studying speciation, hybridization and the genetic basis of traits across the order."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "z-form-mitochondrial-dna-and-two-sensors-drive-doxorubicin-heart-damage"
 title: "Z-form mitochondrial DNA and two sensors drive doxorubicin heart damage"
-date: "2023-06-22T09:25:00+08:00"
+date: "2023-06-23T09:25:00+08:00"
 categories: [science]
 description: "Leaked mitochondrial DNA in a left-handed Z conformation lets ZBP1 and cGAS sustain interferon signalling in heart muscle, and mice without either sensor escaped doxorubicin cardiotoxicity, *Cell* reports."
 ---

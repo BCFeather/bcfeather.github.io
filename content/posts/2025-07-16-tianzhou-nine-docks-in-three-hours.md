@@ -6,7 +6,7 @@ categories: [news]
 description: "The cargo ship lifted off from Wenchang before dawn on 15 July and arrived at the station in less than four hours, a routine the programme now treats as standard."
 ---
 
-A Long March 7 lifted off from Wenchang at 05:34 on 15 July carrying the Tianzhou-9 cargo ship, and the spacecraft separated about ten minutes later and docked with the rear port of the Tianhe module at 08:52. The whole journey took a little over three hours, which is the fast rendezvous that the programme has made routine. The cargo was about 6.5 tonnes, including propellant, food, experiments and a new spacesuit.
+A Long March 7 lifted off from Wenchang at 5:34 on 15 July carrying the Tianzhou-9 cargo ship, and the spacecraft separated about ten minutes later and docked with the rear port of the Tianhe module at 8:52. The whole journey took a little over three hours, which is the fast rendezvous that the programme has made routine. The cargo was about 6.5 tonnes, including propellant, food, experiments and a new spacesuit.
 
 The fast rendezvous is a control problem rather than a propulsion one. A spacecraft that takes two days to reach the station has many opportunities to correct its orbit; one that takes three hours has to arrive on the right trajectory from the first burn, and the guidance has to be accurate to a fraction of a metre per second.
 

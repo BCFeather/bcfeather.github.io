@@ -1,7 +1,7 @@
 ---
 slug: "counter-ion-confinement-reverses-ion-selectivity-in-subnanometre-channels"
 title: "Counter-ion confinement reverses ion selectivity in subnanometre channels"
-date: "2026-11-26T11:45:00+08:00"
+date: "2026-11-27T11:45:00+08:00"
 categories: [science]
 description: "Cationic covalent organic framework membranes with channels under one nanometre carry cations, a reversal of what the wall charge predicts that holds up in mixed salts, the team reports in *Science*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "cholinergic-pauses-in-the-striatum-sort-dopamine-signals-for-reward-and-for-movement"
 title: "Cholinergic pauses in the striatum sort dopamine signals for reward and for movement"
-date: "2026-03-25T09:35:00+08:00"
+date: "2026-03-26T09:35:00+08:00"
 categories: [science]
 description: "Simultaneous optical recording of dopamine and acetylcholine in the rat dorsomedial striatum shows that reward cues evoke cholinergic dips at different phases relative to dopamine, and the phase decides what the dopamine signal predicts, *Nature Neuroscience* reports."
 ---

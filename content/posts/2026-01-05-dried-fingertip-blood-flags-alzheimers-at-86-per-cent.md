@@ -1,7 +1,7 @@
 ---
 slug: "dried-fingertip-blood-flags-alzheimers-at-86-per-cent"
 title: "Dried fingertip blood spots flag Alzheimer's pathology at 86 per cent accuracy"
-date: "2026-01-05T09:14:00+08:00"
+date: "2026-01-06T09:14:00+08:00"
 categories: [science]
 description: "Spots of blood dried on a card from a fingertip match laboratory measurements of Alzheimer's proteins and classify the disease with 86 per cent accuracy, the group reports in *Nature Medicine*."
 ---

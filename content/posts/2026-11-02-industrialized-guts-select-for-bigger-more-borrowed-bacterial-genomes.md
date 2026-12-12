@@ -1,7 +1,7 @@
 ---
 slug: "industrialized-guts-select-for-bigger-more-borrowed-bacterial-genomes"
 title: "Industrialized guts select for bigger, more borrowed bacterial genomes"
-date: "2026-11-02T10:10:00+08:00"
+date: "2026-11-03T10:10:00+08:00"
 categories: [science]
 description: "Gut bacteria from industrialized hosts carry larger proteomes and more recently borrowed genes, with convergent selection on stress and envelope functions, the study in *Cell* shows."
 ---

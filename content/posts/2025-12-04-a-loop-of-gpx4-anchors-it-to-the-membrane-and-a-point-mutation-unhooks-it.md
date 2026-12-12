@@ -1,7 +1,7 @@
 ---
 slug: "a-loop-of-gpx4-anchors-it-to-the-membrane-and-a-point-mutation-unhooks-it"
 title: "A loop of GPX4 anchors it to the membrane, and a point mutation unhooks it"
-date: "2025-12-04T11:20:00+08:00"
+date: "2025-12-05T11:20:00+08:00"
 categories: [science]
 description: "The R152H variant that causes early-onset neurodegeneration leaves GPX4 catalysis intact but breaks its membrane anchoring, and mice and patient organoids show that the loss of that anchor is enough to let ferroptosis into neurons."
 ---

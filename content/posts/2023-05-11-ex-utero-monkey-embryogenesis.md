@@ -1,7 +1,7 @@
 ---
 slug: "ex-utero-monkey-embryogenesis"
 title: "Cultured monkey embryos reach early organogenesis outside the uterus"
-date: "2023-05-11T09:30:00+08:00"
+date: "2023-05-12T09:30:00+08:00"
 categories: [science]
 description: "An embedded three-dimensional culture system keeps cynomolgus monkey embryos developing for up to 25 days after fertilization and recapitulates gastrulation and early organ formation, the researchers report in *Cell*."
 ---

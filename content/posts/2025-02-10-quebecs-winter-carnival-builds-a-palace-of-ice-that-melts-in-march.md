@@ -4,7 +4,9 @@ title: "Québec's winter carnival builds a palace of ice that melts in March"
 date: "2025-02-10T12:20:00+08:00"
 categories: [essay]
 description: "Winter carnival in Québec City opens at the end of January and runs for seventeen days, and the palace that serves as its centre is built of ice blocks cut from a lake and stacked into a structure with towers and a courtyard."
----Winter carnival in Québec City opens at the end of January and runs for seventeen days. The palace that serves as its centre is built of ice blocks cut from a lake and stacked into a structure with towers and a courtyard. The blocks are joined with water that freezes into a mortar. The palace is lit from inside at night, which makes it the most photographed object in the city during the festival. The structure is designed to be temporary, while it is demolished when the thaw begins in March.
+---
+
+Winter carnival in Québec City opens at the end of January and runs for seventeen days. The palace that serves as its centre is built of ice blocks cut from a lake and stacked into a structure with towers and a courtyard. The blocks are joined with water that freezes into a mortar. The palace is lit from inside at night, which makes it the most photographed object in the city during the festival. The structure is designed to be temporary, while it is demolished when the thaw begins in March.
 
 The carnival began in 1894 and was revived in its present form in 1955. Its mascot is a snowman with a sash who appears at the opening and at the parade. The programme includes a canoe race across the St Lawrence, a snow bath in which people in swimwear roll in the snow. A night parade of floats pulled by trucks closes the streets and fills the hotels, while the schools take a holiday week that coincides with the festival.
 

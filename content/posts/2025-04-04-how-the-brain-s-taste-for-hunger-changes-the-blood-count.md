@@ -1,7 +1,7 @@
 ---
 slug: "how-the-brain-s-taste-for-hunger-changes-the-blood-count"
 title: "Hypothalamic hunger neurons lower circulating monocytes in mice"
-date: "2025-04-04T09:25:00+08:00"
+date: "2025-04-05T09:25:00+08:00"
 categories: [science]
 description: "A circuit in the hypothalamus that responds to fasting also lowers the number of circulating monocytes, a *Science Immunology* study reports."
 ---

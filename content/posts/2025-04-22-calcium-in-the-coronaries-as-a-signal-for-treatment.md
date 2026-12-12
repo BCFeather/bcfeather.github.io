@@ -1,7 +1,7 @@
 ---
 slug: "calcium-in-the-coronaries-as-a-signal-for-treatment"
 title: "A coronary calcium score used to steer prevention slows plaque growth"
-date: "2025-04-22T09:10:00+08:00"
+date: "2025-04-23T09:10:00+08:00"
 categories: [science]
 description: "Using a coronary calcium score to guide preventive treatment was tested against plaque progression in *JAMA*, with imaging as the outcome rather than events."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "obinutuzumab-holds-lupus-nephritis-in-remission"
 title: "Obinutuzumab raises complete renal response in active lupus nephritis"
-date: "2025-04-17T09:10:00+08:00"
+date: "2025-04-18T09:10:00+08:00"
 categories: [science]
 description: "A B-cell antibody added to standard immunosuppression improved renal response rates in active lupus nephritis, a trial in *The New England Journal of Medicine* finds."
 ---

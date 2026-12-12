@@ -1,7 +1,7 @@
 ---
 slug: "a-stem-like-immunity-hub-in-lung-tumours-predicted-who-would-answer-pd-1-blockade"
 title: "A stem-like immunity hub in lung tumours predicted who would answer PD-1 blockade"
-date: "2024-03-25T11:45:00+08:00"
+date: "2024-03-26T11:45:00+08:00"
 categories: [science]
 description: "A subtype of immune hub enriched for stem-like *TCF7* expressing CD8 T cells, activated dendritic cells and *CCL19* fibroblasts was associated with benefit from PD-1 blockade in lung cancer, the authors report in *Nature Immunology*."
 ---

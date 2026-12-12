@@ -1,7 +1,7 @@
 ---
 slug: "psychological-stress-raises-gut-indole-3-acetate-and-strips-secretory-cells-from-the-intestinal-lining"
 title: "Psychological stress raises gut indole-3-acetate and strips secretory cells from the intestinal lining"
-date: "2024-01-23T10:50:00+08:00"
+date: "2024-01-24T10:50:00+08:00"
 categories: [science]
 description: "Sympathetic signalling during stress expands *Lactobacillus murinus* in the mouse gut, and the indole-3-acetate it produces disrupts stem cell mitochondria and blocks secretory lineage commitment, the authors report in *Cell Metabolism*."
 ---

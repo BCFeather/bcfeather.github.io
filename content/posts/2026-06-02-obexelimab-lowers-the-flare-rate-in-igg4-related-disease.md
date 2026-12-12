@@ -1,7 +1,7 @@
 ---
 slug: "obexelimab-lowers-the-flare-rate-in-igg4-related-disease"
 title: "Obexelimab lowers the flare rate in IgG4-related disease"
-date: "2026-06-02T09:20:00+08:00"
+date: "2026-06-03T09:20:00+08:00"
 categories: [science]
 description: "INDIGO, reported in *The New England Journal of Medicine*, finds that weekly obexelimab reduced flares and glucocorticoid exposure in IgG4-related disease."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "cold-interstellar-ice-survives-in-the-disk-around-beta-pictoris"
 title: "Cold interstellar ice survives in the disk around Beta Pictoris"
-date: "2026-11-12T11:50:00+08:00"
+date: "2026-11-13T11:50:00+08:00"
 categories: [science]
 description: "Webb spectra show amorphous water ice and carbon dioxide ice inherited from cold interstellar conditions in the debris disk of Beta Pictoris, the team reports in *Science*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "chronic-metabolic-stress-primes-hepatocytes-for-tumours-before-they-die"
 title: "Chronic metabolic stress primes hepatocytes for tumours before they die"
-date: "2025-12-22T09:35:00+08:00"
+date: "2025-12-23T09:35:00+08:00"
 categories: [science]
 description: "Single-cell multi-omics across species showed that hepatocytes surviving chronic metabolic stress lose mature identity and acquire developmental and cancer programmes, and the master regulators identified were validated as tumour-priming."
 ---

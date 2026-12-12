@@ -1,7 +1,7 @@
 ---
 slug: "structures-catch-transcription-opening-the-double-helix"
 title: "Structures catch transcription opening the double helix"
-date: "2023-12-22T09:50:00+08:00"
+date: "2023-12-23T09:50:00+08:00"
 categories: [science]
 description: "Cryo-electron microscopy of the bacterial RNA polymerase in the act of initiation resolves the steps by which the enzyme melts the promoter and locks the template into its active site."
 ---

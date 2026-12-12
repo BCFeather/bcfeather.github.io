@@ -1,7 +1,7 @@
 ---
 slug: "terahertz-bursts-clock-hot-electrons-at-eleven-femtoseconds"
 title: "Terahertz bursts clock hot electrons at 11 femtoseconds"
-date: "2023-10-19T09:40:00+08:00"
+date: "2023-10-20T09:40:00+08:00"
 categories: [science]
 description: "Gold nano-antennas with broken symmetry emit coherent terahertz radiation when a plasmon ejects a hot carrier, and the waveform of that burst yields both the plasmon lifetime and the ballistic flight time of the electron."
 ---

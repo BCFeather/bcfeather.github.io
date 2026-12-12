@@ -1,7 +1,7 @@
 ---
 slug: "brazilian-trial-stops-aspirin-four-days-after-stenting"
 title: "Brazilian trial stops aspirin four days after stenting and continues a P2Y12 inhibitor alone"
-date: "2025-08-31T11:15:00+08:00"
+date: "2025-09-01T11:15:00+08:00"
 categories: [science]
 description: "A Brazilian trial randomized patients with acute coronary syndromes to stop aspirin within four days of successful stenting and continue a potent P2Y12 inhibitor alone, against twelve months of dual therapy."
 ---

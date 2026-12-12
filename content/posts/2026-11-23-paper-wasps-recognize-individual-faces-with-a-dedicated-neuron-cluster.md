@@ -1,7 +1,7 @@
 ---
 slug: "paper-wasps-recognize-individual-faces-with-a-dedicated-neuron-cluster"
 title: "Paper wasps recognize individual faces with a dedicated neuron cluster"
-date: "2026-11-23T11:15:00+08:00"
+date: "2026-11-24T11:15:00+08:00"
 categories: [science]
 description: "A localized population of face-selective neurons in the paper wasp brain encodes individual facial patterns, the team reports in *Cell*."
 ---

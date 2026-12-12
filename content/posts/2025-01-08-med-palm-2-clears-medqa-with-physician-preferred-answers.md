@@ -1,7 +1,7 @@
 ---
 slug: "med-palm-2-clears-medqa-with-physician-preferred-answers"
 title: "Med-PaLM 2 clears MedQA at 86.5 per cent and wins physician preference on eight axes"
-date: "2025-01-08T09:20:00+08:00"
+date: "2025-01-09T09:20:00+08:00"
 categories: [science]
 description: "Medical fine-tuning, ensemble refinement and chain of retrieval carry a language model past 86 per cent on MedQA, and physicians preferred its long-form answers to those written by other physicians on eight of nine clinical axes."
 ---

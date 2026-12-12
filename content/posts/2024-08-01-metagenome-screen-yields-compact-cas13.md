@@ -1,7 +1,7 @@
 ---
 slug: "metagenome-screen-yields-compact-cas13"
 title: "Metagenome screen yields compact Cas13 enzymes that edit RNA"
-date: "2024-08-01T09:45:00+08:00"
+date: "2024-08-02T09:45:00+08:00"
 categories: [science]
 description: "Screening of metagenomic sequences turns up small CRISPR-Cas13 enzymes that edit RNA in human cells, as reported in *Science*."
 ---

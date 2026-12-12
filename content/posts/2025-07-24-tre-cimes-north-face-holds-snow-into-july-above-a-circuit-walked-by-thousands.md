@@ -4,7 +4,9 @@ title: "Tre Cime's north face holds snow into July above a circuit walked by tho
 date: "2025-07-24T09:40:00+08:00"
 categories: [essay]
 description: "Cima Grande rises two thousand nine hundred and ninety-nine metres above sea level, and its north face drops six hundred metres from the summit in a wall of grey limestone that holds snow in its gullies until July."
----Cima Grande rises two thousand nine hundred and ninety-nine metres above sea level, and its north face drops six hundred metres from the summit in a wall of grey limestone that holds snow in its gullies until July. The three peaks that give the group its name stand in a row on the border between the provinces of Belluno and Bolzano. The road that reaches them ends at a toll gate below the Rifugio Auronzo. In summer the car park at the refuge fills before eight. The path that circles the massif carries a steady line of walkers in trainers and in boots.
+---
+
+Cima Grande rises two thousand nine hundred and ninety-nine metres above sea level, and its north face drops six hundred metres from the summit in a wall of grey limestone that holds snow in its gullies until July. The three peaks that give the group its name stand in a row on the border between the provinces of Belluno and Bolzano. The road that reaches them ends at a toll gate below the Rifugio Auronzo. In summer the car park at the refuge fills before eight. The path that circles the massif carries a steady line of walkers in trainers and in boots.
 
 The circuit is about ten kilometres long and it crosses the saddle on the north side at two thousand four hundred metres, where the ground is a rubble of flat stones and the wind comes through. The route was built for soldiers in the First World War, when the front ran along these ridges and the two armies dug tunnels into the rock within a hundred metres of each other. The galleries that they cut are still there, and the wooden walkways and the iron ladders that were installed for the walkers follow the lines of the trenches.
 

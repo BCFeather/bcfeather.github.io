@@ -1,7 +1,7 @@
 ---
 slug: "asp-caterpillar-venom-hgt"
 title: "A caterpillar's painful venom borrowed a pore-forming toxin from bacteria"
-date: "2023-07-10T11:20:00+08:00"
+date: "2023-07-11T11:20:00+08:00"
 categories: [science]
 description: "The asp caterpillar's venom contains aerolysin-like megalysins acquired by horizontal gene transfer from bacteria, which form pores and trigger pain and swelling in mice, a study in *PNAS* reports."
 ---

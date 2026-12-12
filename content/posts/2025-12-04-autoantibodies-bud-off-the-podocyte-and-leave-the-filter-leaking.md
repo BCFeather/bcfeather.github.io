@@ -1,7 +1,7 @@
 ---
 slug: "autoantibodies-bud-off-the-podocyte-and-leave-the-filter-leaking"
 title: "Autoantibodies bud off the podocyte and leave the filter leaking"
-date: "2025-12-04T10:15:00+08:00"
+date: "2025-12-05T10:15:00+08:00"
 categories: [science]
 description: "In membranous nephropathy autoantibody-antigen aggregates on the podocyte surface bud into stalked vesicles that appear in urine, a clearance mechanism that damages the foot process when it runs too hard."
 ---

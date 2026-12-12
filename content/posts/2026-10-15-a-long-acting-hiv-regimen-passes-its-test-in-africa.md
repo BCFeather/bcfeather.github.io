@@ -1,7 +1,7 @@
 ---
 slug: "a-long-acting-hiv-regimen-passes-its-test-in-africa"
 title: "A long-acting HIV regimen passes its test in Africa"
-date: "2026-10-15T09:20:00+08:00"
+date: "2026-10-16T09:20:00+08:00"
 categories: [science]
 description: "In adults with adherence challenges, injected long-acting therapy kept 91 per cent of participants suppressed at 48 weeks, matching daily pills and exposing a small gap in virologic failure."
 ---

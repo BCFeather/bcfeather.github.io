@@ -1,7 +1,7 @@
 ---
 slug: "printing-an-implant-through-tissue-with-ultrasound"
 title: "Printing an implant through tissue with ultrasound"
-date: "2025-05-08T09:45:00+08:00"
+date: "2025-05-09T09:45:00+08:00"
 categories: [science]
 description: "Focused ultrasound can deposit material inside the body, a *Science* report shows, so a structure can be printed where it is needed without opening the tissue above it."
 ---

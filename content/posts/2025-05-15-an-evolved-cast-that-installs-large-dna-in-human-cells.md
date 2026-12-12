@@ -1,7 +1,7 @@
 ---
 slug: "an-evolved-cast-that-installs-large-dna-in-human-cells"
 title: "An evolved CAST that installs large DNA in human cells"
-date: "2025-05-15T09:25:00+08:00"
+date: "2025-05-16T09:25:00+08:00"
 categories: [science]
 description: "Continuous evolution raises the activity of a CRISPR-associated transposase in human cells by more than two hundredfold, a *Science* paper reports."
 ---

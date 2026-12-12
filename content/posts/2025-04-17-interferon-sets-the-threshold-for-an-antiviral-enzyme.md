@@ -1,7 +1,7 @@
 ---
 slug: "interferon-sets-the-threshold-for-an-antiviral-enzyme"
 title: "Interferon primes AGO2 to cut viral RNA without inflaming the cell"
-date: "2025-04-17T09:20:00+08:00"
+date: "2025-04-18T09:20:00+08:00"
 categories: [science]
 description: "Type I interferon primes AGO2 so that its antiviral cutting is balanced against inflammatory damage, a *Science* study reports, tying the two costs to one switch."
 ---

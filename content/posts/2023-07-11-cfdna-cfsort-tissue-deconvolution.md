@@ -1,7 +1,7 @@
 ---
 slug: "cfdna-cfsort-tissue-deconvolution"
 title: "Deep learning reads the tissue origin of cell-free DNA from methylation patterns"
-date: "2023-07-11T09:35:00+08:00"
+date: "2023-07-12T09:35:00+08:00"
 categories: [science]
 description: "A methylation atlas from 521 tissue samples across 29 tissue types powers the supervised cfSort model for sensitive tissue deconvolution of cell-free DNA, a study in *PNAS* reports."
 ---

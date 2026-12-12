@@ -1,7 +1,7 @@
 ---
 slug: "an-archaeal-repressor-joins-a-zip-like-motif-to-a-metabolite-sensor"
 title: "An archaeal repressor joins a zip-like motif to a metabolite sensor"
-date: "2025-12-01T09:55:00+08:00"
+date: "2025-12-02T09:55:00+08:00"
 categories: [science]
 description: "A family of archaeal transcription factors found by an evolution-based screen binds DNA with paired basic helices like a eukaryotic zipper and senses methylamines directly, a one-component system wearing a eukaryotic motif."
 ---

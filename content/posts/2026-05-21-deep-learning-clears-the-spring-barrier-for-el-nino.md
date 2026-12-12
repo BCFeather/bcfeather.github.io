@@ -1,7 +1,7 @@
 ---
 slug: "deep-learning-clears-the-spring-barrier-for-el-nino"
 title: "Deep learning clears the spring barrier for El Niño"
-date: "2026-05-21T09:20:00+08:00"
+date: "2026-05-22T09:20:00+08:00"
 categories: [science]
 description: "A *Science* paper reports a model that tracks tropical winds and subsurface ocean heat and forecasts El Niño up to sixteen months ahead, past the spring predictability barrier."
 ---

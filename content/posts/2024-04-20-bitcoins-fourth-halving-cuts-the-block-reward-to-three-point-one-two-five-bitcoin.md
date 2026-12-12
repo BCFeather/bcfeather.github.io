@@ -6,7 +6,7 @@ categories: [technology]
 description: "The 840,000th Bitcoin block was mined on 20 April 2024, halving the subsidy from 6.25 to 3.125 bitcoin and daily new supply from 900 to 450 bitcoin, while the runes token standard launched alongside the event."
 ---
 
-Bitcoin's fourth halving occurred on 20 April 2024 at 00:09 UTC, when the ViaBTC pool mined block 840,000 and the network's block subsidy fell from 6.25 to 3.125 bitcoin. The event is programmed into the protocol and occurs roughly every four years, after 210,000 blocks, reducing the rate at which new coins enter circulation without any central decision.
+Bitcoin's fourth halving occurred on 20 April 2024 at 0:09 UTC, when the ViaBTC pool mined block 840,000 and the network's block subsidy fell from 6.25 to 3.125 bitcoin. The event is programmed into the protocol and occurs roughly every four years, after 210,000 blocks, reducing the rate at which new coins enter circulation without any central decision.
 
 The arithmetic is straightforward. At an average block time of about ten minutes, the daily supply of new bitcoin drops from roughly 900 to 450 coins, a 50 per cent reduction in the issuance rate. The previous halvings took place in 2012, 2016 and 2020, and each has been accompanied by discussion of miner revenue, network security and price cycles, though the halving itself does not set the market price.
 

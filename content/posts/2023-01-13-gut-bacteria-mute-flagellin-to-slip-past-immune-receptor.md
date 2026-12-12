@@ -1,7 +1,7 @@
 ---
 slug: "gut-bacteria-mute-flagellin-to-slip-past-immune-receptor"
 title: "Gut bacteria mute their flagellin to slip past an immune receptor"
-date: "2023-01-13T09:50:00+08:00"
+date: "2023-01-14T09:50:00+08:00"
 categories: [science]
 description: "Commensal gut bacteria produce flagellins that bind Toll-like receptor 5 but trigger only weak signalling through a distal interaction, a silent recognition mechanism described in *Science Immunology*."
 ---

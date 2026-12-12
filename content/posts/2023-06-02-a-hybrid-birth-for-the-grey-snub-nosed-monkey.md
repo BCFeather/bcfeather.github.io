@@ -1,7 +1,7 @@
 ---
 slug: "a-hybrid-birth-for-the-grey-snub-nosed-monkey"
 title: "A hybrid birth for the grey snub-nosed monkey"
-date: "2023-06-02T09:40:00+08:00"
+date: "2023-06-03T09:40:00+08:00"
 categories: [science]
 description: "Genome analysis shows that the grey snub-nosed monkey arose through hybridization between two lineages."
 ---

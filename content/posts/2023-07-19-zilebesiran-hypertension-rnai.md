@@ -1,7 +1,7 @@
 ---
 slug: "zilebesiran-hypertension-rnai"
 title: "A single RNAi dose lowers blood pressure for months in hypertensive patients"
-date: "2023-07-19T09:30:00+08:00"
+date: "2023-07-20T09:30:00+08:00"
 categories: [science]
 description: "A phase 1 trial of the liver-targeting RNA interference drug zilebesiran showed dose-dependent angiotensinogen suppression and sustained blood-pressure lowering for up to 24 weeks, reported in *The New England Journal of Medicine*."
 ---

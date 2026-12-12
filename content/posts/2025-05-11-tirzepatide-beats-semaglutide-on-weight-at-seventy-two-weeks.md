@@ -1,7 +1,7 @@
 ---
 slug: "tirzepatide-beats-semaglutide-on-weight-at-seventy-two-weeks"
 title: "Tirzepatide beats semaglutide on weight at seventy-two weeks"
-date: "2025-05-11T09:25:00+08:00"
+date: "2025-05-12T09:25:00+08:00"
 categories: [science]
 description: "A head-to-head trial in *The New England Journal of Medicine* reports a larger weight loss with tirzepatide than with semaglutide, a difference that separates two drugs of the same class."
 ---

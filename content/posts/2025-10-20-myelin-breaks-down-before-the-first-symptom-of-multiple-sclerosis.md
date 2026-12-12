@@ -1,7 +1,7 @@
 ---
 slug: "myelin-breaks-down-before-the-first-symptom-of-multiple-sclerosis"
 title: "Myelin breaks down before the first symptom of multiple sclerosis"
-date: "2025-10-20T11:10:00+08:00"
+date: "2025-10-21T11:10:00+08:00"
 categories: [science]
 description: "Proteomic analysis of blood from people who later developed multiple sclerosis found evidence of myelin injury years before any axonal damage or symptom."
 ---

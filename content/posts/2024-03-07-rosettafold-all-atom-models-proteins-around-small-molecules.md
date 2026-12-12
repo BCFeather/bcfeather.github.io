@@ -1,7 +1,7 @@
 ---
 slug: "rosettafold-all-atom-models-proteins-around-small-molecules"
 title: "RoseTTAFold All-Atom models proteins around small molecules"
-date: "2024-03-07T09:03:00+08:00"
+date: "2024-03-08T09:03:00+08:00"
 categories: [technology]
 description: "An extension of a protein structure network represents amino acids and DNA bases as residues and everything else atom by atom, and a diffusion version designed binders against digoxigenin, heme and bilin that crystallography confirmed."
 ---

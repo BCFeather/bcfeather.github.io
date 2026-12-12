@@ -1,7 +1,7 @@
 ---
 slug: "an-all-oral-regimen-for-aml-patients-who-cannot-take-intensive-chemotherapy"
 title: "An all-oral regimen for AML patients who cannot take intensive chemotherapy"
-date: "2026-06-03T09:25:00+08:00"
+date: "2026-06-04T09:25:00+08:00"
 categories: [science]
 description: "A phase 1/2 trial published in *The New England Journal of Medicine* reports that oral decitabine-cedazuridine combined with venetoclax produced durable responses in newly diagnosed acute myeloid leukaemia unsuitable for intensive induction."
 ---

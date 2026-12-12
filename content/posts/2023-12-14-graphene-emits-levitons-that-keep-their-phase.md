@@ -1,7 +1,7 @@
 ---
 slug: "graphene-emits-levitons-that-keep-their-phase"
 title: "Graphene emits Levitons that keep their phase"
-date: "2023-12-14T11:15:00+08:00"
+date: "2023-12-15T11:15:00+08:00"
 categories: [science]
 description: "A voltage pulse applied to a graphene contact emits single electrons with no excess noise, and the excitations retain phase coherence through a beam splitter, which makes graphene a platform for electron quantum optics."
 ---

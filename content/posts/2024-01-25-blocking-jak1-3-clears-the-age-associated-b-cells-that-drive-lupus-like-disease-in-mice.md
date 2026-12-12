@@ -1,7 +1,7 @@
 ---
 slug: "blocking-jak1-3-clears-the-age-associated-b-cells-that-drive-lupus-like-disease-in-mice"
 title: "Blocking JAK1/3 clears the age-associated B cells that drive lupus-like disease in mice"
-date: "2024-01-25T10:35:00+08:00"
+date: "2024-01-26T10:35:00+08:00"
 categories: [science]
 description: "A screen for transcription factors identifies ZEB2 as the driver of age-associated B cell formation in mice and people, and a JAK1/3 inhibitor reduces those cells in autoimmune mice and in patient samples, the authors report in *Science*."
 ---

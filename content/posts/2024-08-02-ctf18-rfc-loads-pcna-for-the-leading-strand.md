@@ -1,7 +1,7 @@
 ---
 slug: "ctf18-rfc-loads-pcna-for-the-leading-strand"
 title: "Ctf18-RFC loads PCNA to serve the leading strand"
-date: "2024-08-02T09:35:00+08:00"
+date: "2024-08-03T09:35:00+08:00"
 categories: [science]
 description: "Structures of the Ctf18-RFC complex show how a dedicated loader places the PCNA clamp on the leading strand of a replication fork, according to *Science*."
 ---

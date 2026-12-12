@@ -1,7 +1,7 @@
 ---
 slug: "ryugu-polycyclic-aromatics-formed-in-interstellar-space"
 title: "Ryugu polycyclic aromatics formed in interstellar space"
-date: "2023-12-21T10:40:00+08:00"
+date: "2023-12-22T10:40:00+08:00"
 categories: [science]
 description: "Isotopic analysis of polycyclic aromatic hydrocarbons returned from asteroid Ryugu places their formation in cold interstellar clouds and not in the warm region where the parent body accreted."
 ---

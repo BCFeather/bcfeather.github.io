@@ -1,7 +1,7 @@
 ---
 slug: "secukinumab-holds-remission-in-polymyalgia-rheumatica"
 title: "Secukinumab holds remission in polymyalgia rheumatica"
-date: "2026-06-03T09:20:00+08:00"
+date: "2026-06-04T09:20:00+08:00"
 categories: [science]
 description: "A phase 3 trial in *The New England Journal of Medicine* reports that secukinumab sustained remission in 41 per cent of patients with polymyalgia rheumatica at 52 weeks, a disease that has relied on steroids for sixty years."
 ---

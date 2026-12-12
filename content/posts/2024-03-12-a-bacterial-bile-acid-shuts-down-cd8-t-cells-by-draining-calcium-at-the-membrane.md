@@ -1,7 +1,7 @@
 ---
 slug: "a-bacterial-bile-acid-shuts-down-cd8-t-cells-by-draining-calcium-at-the-membrane"
 title: "A bacterial bile acid shuts down CD8 T cells by draining calcium at the membrane"
-date: "2024-03-12T10:15:00+08:00"
+date: "2024-03-13T10:15:00+08:00"
 categories: [science]
 description: "Deoxycholic acid, a secondary bile acid made by gut bacteria, suppressed CD8 T cell effector function by blocking the calcium pump that feeds nuclear factor of activated T cell signalling, the authors report in *Immunity*."
 ---

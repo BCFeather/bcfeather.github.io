@@ -3,10 +3,10 @@ slug: "dingri-quake-leaves-126-dead-on-a-winter-morning"
 title: "Dingri quake leaves 126 dead on a winter morning"
 date: "2025-01-08T09:23:00+08:00"
 categories: [news]
-description: "A magnitude 6.8 earthquake struck Tingri county in Tibet at 09:05 on 7 January, collapsing village houses built for a much gentler load."
+description: "A magnitude 6.8 earthquake struck Tingri county in Tibet at 9:05 on 7 January, collapsing village houses built for a much gentler load."
 ---
 
-Seismographs recorded a magnitude 6.8 event at 09:05 on 7 January, with the epicentre in Tingri county, Shigatse prefecture, at a depth of ten kilometres. By the following morning the count stood at 126 dead and 188 injured, with 3,609 houses collapsed and 27,248 damaged across five townships. More than 30,000 people were moved into tents and heated halls, and the search phase ended faster than the recovery of services. Road access was the second constraint, because the highway to the epicentre runs through passes that close in heavy snow.
+Seismographs recorded a magnitude 6.8 event at 9:05 on 7 January, with the epicentre in Tingri county, Shigatse prefecture, at a depth of ten kilometres. By the following morning the count stood at 126 dead and 188 injured, with 3,609 houses collapsed and 27,248 damaged across five townships. More than 30,000 people were moved into tents and heated halls, and the search phase ended faster than the recovery of services. Road access was the second constraint, because the highway to the epicentre runs through passes that close in heavy snow.
 
 Altitude is the constraint that shapes everything else. Tingri sits above 4,000 metres, the January night temperature falls well below freezing, and the oxygen is thin enough that rescue teams work in short rotations. Diesel generators, quilts and coal stoves arrived before field hospitals did, and the first priority the local government named was warm shelter rather than medical capacity. Tents were pitched in school yards and in the courtyards of monasteries, and the county moved its heating fuel to those sites first.
 

@@ -1,7 +1,7 @@
 ---
 slug: "umbrella-toxins-hedge-their-bets-with-six-lectins-and-three-warheads"
 title: "Umbrella toxins hedge their bets with six lectins and three warheads"
-date: "2025-12-02T10:25:00+08:00"
+date: "2025-12-03T10:25:00+08:00"
 categories: [science]
 description: "Streptomyces coelicolor packs three toxin domains and a diversified set of six lectins into umbrella particles, and a cryo-EM structure shows how glycan recognition gives the particles species specificity, a two-tiered bet-hedging strategy."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "rays-lost-more-species-than-sharks-at-the-end-of-the-cretaceous"
 title: "Rays lost more species than sharks at the end of the Cretaceous"
-date: "2023-02-23T09:15:00+08:00"
+date: "2023-02-24T09:15:00+08:00"
 categories: [science]
 description: "A global database of 675 elasmobranch species shows that sharks, skates and rays lost more than 62 per cent of their species at the Cretaceous-Paleogene boundary, with shell-crushing rays hit hardest."
 ---

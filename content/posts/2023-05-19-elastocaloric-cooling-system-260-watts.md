@@ -1,7 +1,7 @@
 ---
 slug: "elastocaloric-cooling-system-260-watts"
 title: "A nitinol tube elastocaloric cooler delivers 260 watts of cooling power"
-date: "2023-05-19T09:15:00+08:00"
+date: "2023-05-20T09:15:00+08:00"
 categories: [science]
 description: "A multimode heat-exchange architecture using fatigue-resistant nitinol tubes produces 260 watts of cooling power and a 22.5 kelvin temperature span, among the highest reported for a caloric system, the team reports in *Science*."
 ---

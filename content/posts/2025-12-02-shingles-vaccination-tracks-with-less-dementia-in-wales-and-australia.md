@@ -1,7 +1,7 @@
 ---
 slug: "shingles-vaccination-tracks-with-less-dementia-in-wales-and-australia"
 title: "Shingles vaccination tracks with less dementia in Wales and Australia"
-date: "2025-12-02T09:20:00+08:00"
+date: "2025-12-03T09:20:00+08:00"
 categories: [science]
 description: "A natural experiment that exploits the sharp age cut-off in the Welsh shingles vaccination programme found lower rates of mild cognitive impairment and of dementia deaths among vaccinated people, whatever the dementia type."
 ---

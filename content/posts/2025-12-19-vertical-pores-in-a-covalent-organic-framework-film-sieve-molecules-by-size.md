@@ -1,7 +1,7 @@
 ---
 slug: "vertical-pores-in-a-covalent-organic-framework-film-sieve-molecules-by-size"
 title: "Vertical pores in a covalent organic framework film sieve molecules by size"
-date: "2025-12-19T09:20:00+08:00"
+date: "2025-12-20T09:20:00+08:00"
 categories: [science]
 description: "A self-templating interfacial assembly grows covalent organic framework films with their channels vertical, and the sub-four-angstrom gaps reject salt ions, neutral small molecules and hazardous chemicals better than conventional films."
 ---

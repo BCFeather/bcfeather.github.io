@@ -1,7 +1,7 @@
 ---
 slug: "a-generative-model-produced-an-anti-fibrotic-kinase-inhibitor-in-eighteen-months"
 title: "Generative model nominated a fibrosis target and delivered its inhibitor in eighteen months"
-date: "2024-03-08T09:50:00+08:00"
+date: "2024-03-09T09:50:00+08:00"
 categories: [science]
 description: "An artificial intelligence pipeline nominated TNIK as an anti-fibrotic target and delivered a small molecule inhibitor that completed a phase 1 safety trial in 78 healthy volunteers, the authors report in *Nature Biotechnology*."
 ---

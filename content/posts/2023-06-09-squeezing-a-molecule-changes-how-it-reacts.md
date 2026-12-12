@@ -1,7 +1,7 @@
 ---
 slug: "squeezing-a-molecule-changes-how-it-reacts"
 title: "Squeezing a molecule changes how it reacts"
-date: "2023-06-09T09:20:00+08:00"
+date: "2023-06-10T09:20:00+08:00"
 categories: [science]
 description: "Applying a directional force to the right part of a molecule accelerates a Diels-Alder reaction, showing that mechanical distortion can substitute for heat."
 ---

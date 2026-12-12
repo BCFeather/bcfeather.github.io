@@ -1,7 +1,7 @@
 ---
 slug: "altermagnetic-order-in-ruo2-produces-a-large-anisotropic-crystal-nernst-effect"
 title: "Altermagnetic order in RuO2 produces a large anisotropic crystal Nernst effect"
-date: "2024-02-01T09:40:00+08:00"
+date: "2024-02-02T09:40:00+08:00"
 categories: [science]
 description: "Symmetry arguments and first-principles calculations for ruthenium dioxide find crystal Nernst and crystal thermal Hall responses that are large, strongly anisotropic in the Néel vector and linked to the electrical coefficients by an extended Wiedemann-Franz law, the authors report in *Physical Review Letters*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-genome-language-model-wrote-working-crispr-systems-and-transposons"
 title: "A genome language model wrote working CRISPR systems and transposons"
-date: "2024-11-15T09:03:00+08:00"
+date: "2024-11-16T09:03:00+08:00"
 categories: [science]
 description: "Evo, trained on millions of prokaryotic genomes, predicted function without training on the task and generated DNA, RNA and protein together at molecular and genome scale."
 ---

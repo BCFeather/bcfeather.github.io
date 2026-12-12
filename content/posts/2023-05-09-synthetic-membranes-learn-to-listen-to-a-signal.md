@@ -1,7 +1,7 @@
 ---
 slug: "synthetic-membranes-learn-to-listen-to-a-signal"
 title: "Synthetic membranes learn to listen to a signal"
-date: "2023-05-09T09:25:00+08:00"
+date: "2023-05-10T09:25:00+08:00"
 categories: [science]
 description: "A two-component signalling system rebuilt in an artificial membrane transmits a chemical signal across a lipid bilayer, which gives synthetic cells a route to sensing."
 ---

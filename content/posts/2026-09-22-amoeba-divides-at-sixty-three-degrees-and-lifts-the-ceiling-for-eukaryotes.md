@@ -1,7 +1,7 @@
 ---
 slug: "amoeba-divides-at-sixty-three-degrees-and-lifts-the-ceiling-for-eukaryotes"
 title: "Heat-loving amoeba divides at 63 degrees Celsius, past the eukaryotic ceiling"
-date: "2026-09-22T11:25:00+08:00"
+date: "2026-09-23T11:25:00+08:00"
 categories: [science]
 description: "A geothermal amoeba isolated from a hot spring divides at 63 degrees Celsius and stays motile a degree higher, raising the temperature limit for eukaryotic life, *Cell* reports."
 ---

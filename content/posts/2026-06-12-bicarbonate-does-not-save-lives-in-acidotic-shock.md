@@ -1,7 +1,7 @@
 ---
 slug: "bicarbonate-does-not-save-lives-in-acidotic-shock"
 title: "Bicarbonate does not save lives in acidotic shock"
-date: "2026-06-12T09:20:00+08:00"
+date: "2026-06-13T09:20:00+08:00"
 categories: [science]
 description: "The SODa-BIC trial, reported in *The New England Journal of Medicine*, finds no mortality benefit from sodium bicarbonate in critically ill adults with metabolic acidosis and shock."
 ---

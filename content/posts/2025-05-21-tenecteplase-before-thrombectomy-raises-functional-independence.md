@@ -1,7 +1,7 @@
 ---
 slug: "tenecteplase-before-thrombectomy-raises-functional-independence"
 title: "Tenecteplase before thrombectomy raises functional independence"
-date: "2025-05-21T09:20:00+08:00"
+date: "2025-05-22T09:20:00+08:00"
 categories: [science]
 description: "Giving tenecteplase before endovascular thrombectomy improved 90-day functional independence in a trial reported in *The New England Journal of Medicine*, at the cost of more intracranial bleeding."
 ---

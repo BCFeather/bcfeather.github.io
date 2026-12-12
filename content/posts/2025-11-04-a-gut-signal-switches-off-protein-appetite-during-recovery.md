@@ -1,7 +1,7 @@
 ---
 slug: "a-gut-signal-switches-off-protein-appetite-during-recovery"
 title: "A gut signal switches off protein appetite during recovery"
-date: "2025-11-04T11:40:00+08:00"
+date: "2025-11-05T11:40:00+08:00"
 categories: [science]
 description: "Mice recovering from a catabolic state avoided protein, and three amino acids, glutamine, lysine and threonine, were necessary and sufficient for the aversion, acting through gut ammoniagenesis, enterochromaffin cells and serotonin to the brainstem."
 ---

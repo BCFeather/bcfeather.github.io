@@ -1,7 +1,7 @@
 ---
 slug: "a-palmitoylation-cycle-moves-gasdermin-d-to-the-membrane-and-then-lets-it-assemble"
 title: "A palmitoylation cycle moves gasdermin D to the membrane and then lets it assemble"
-date: "2024-03-27T09:55:00+08:00"
+date: "2024-03-28T09:55:00+08:00"
 categories: [science]
 description: "Gasdermin D is palmitoylated on a single cysteine before cleavage and depalmitoylated after, and the cycle controls where the pore-forming fragment assembles, the authors report in *Nature Cell Biology*."
 ---

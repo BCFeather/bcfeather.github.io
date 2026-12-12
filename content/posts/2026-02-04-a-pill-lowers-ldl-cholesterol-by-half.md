@@ -1,7 +1,7 @@
 ---
 slug: "a-pill-lowers-ldl-cholesterol-by-half"
 title: "Oral pill lowers LDL cholesterol by half"
-date: "2026-02-04T09:20:00+08:00"
+date: "2026-02-05T09:20:00+08:00"
 categories: [science]
 description: "An oral PCSK9 inhibitor reduced LDL cholesterol by 57.1 per cent at 24 weeks against a rise of 3.0 per cent on placebo in 2,909 patients, with adverse events similar between the groups."
 ---

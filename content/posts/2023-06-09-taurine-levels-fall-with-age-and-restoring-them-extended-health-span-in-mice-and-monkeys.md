@@ -1,7 +1,7 @@
 ---
 slug: "taurine-levels-fall-with-age-and-restoring-them-extended-health-span-in-mice-and-monkeys"
 title: "Taurine levels fall with age, and restoring them extended health span in mice and monkeys"
-date: "2023-06-09T10:45:00+08:00"
+date: "2023-06-10T10:45:00+08:00"
 categories: [science]
 description: "Circulating taurine declined with age in mice, monkeys and people, and supplementation lengthened life span in mice and health span in both mammals, *Science* reports."
 ---

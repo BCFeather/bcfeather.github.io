@@ -1,7 +1,7 @@
 ---
 slug: "ptychography-looks-inside-a-zeolite-crystal"
 title: "Ptychography looks inside a zeolite crystal"
-date: "2023-05-12T09:20:00+08:00"
+date: "2023-05-13T09:20:00+08:00"
 categories: [science]
 description: "Electron ptychography resolves the three-dimensional distribution of framework atoms and guest species inside a zeolite crystal, revealing inhomogeneity that averaged measurements hide."
 ---

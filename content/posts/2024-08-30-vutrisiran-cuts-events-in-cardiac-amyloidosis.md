@@ -1,7 +1,7 @@
 ---
 slug: "vutrisiran-cuts-events-in-cardiac-amyloidosis"
 title: "Vutrisiran cuts deaths and cardiovascular events in cardiac amyloidosis"
-date: "2024-08-30T09:30:00+08:00"
+date: "2024-08-31T09:30:00+08:00"
 categories: [science]
 description: "Vutrisiran reduced deaths and cardiovascular events in transthyretin amyloidosis with cardiomyopathy, a trial in *The New England Journal of Medicine* reports."
 ---

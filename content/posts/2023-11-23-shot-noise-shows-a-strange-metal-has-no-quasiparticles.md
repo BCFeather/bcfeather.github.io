@@ -1,7 +1,7 @@
 ---
 slug: "shot-noise-shows-a-strange-metal-has-no-quasiparticles"
 title: "Shot noise shows a strange metal has no quasiparticles"
-date: "2023-11-23T09:30:00+08:00"
+date: "2023-11-24T09:30:00+08:00"
 categories: [science]
 description: "Current noise in nanowires of the heavy-fermion strange metal YbRh2Si2 is strongly suppressed relative to conventional metals, a suppression that neither electron-phonon nor electron-electron scattering in a Fermi liquid can explain."
 ---

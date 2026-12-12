@@ -1,7 +1,7 @@
 ---
 slug: "a-pathway-boost-keeps-ketamine-s-effect-from-fading"
 title: "A pathway boost keeps ketamine's effect from fading"
-date: "2025-05-08T09:50:00+08:00"
+date: "2025-05-09T09:50:00+08:00"
 categories: [science]
 description: "Boosting an intracellular pathway prolongs the antidepressant effect of ketamine in mice, a *Science* paper reports, separating the rapid response from its fade."
 ---

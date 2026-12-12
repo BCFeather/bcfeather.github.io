@@ -1,7 +1,7 @@
 ---
 slug: "apalutamide-before-surgery-changes-the-pathology"
 title: "Apalutamide before surgery changes the pathology"
-date: "2026-05-31T09:20:00+08:00"
+date: "2026-05-31T23:40:00+08:00"
 categories: [science]
 description: "Adding apalutamide to androgen deprivation before prostatectomy raised pathological complete response and improved metastasis-free survival, a phase 3 trial in *The New England Journal of Medicine* reports."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-shifting-pool-of-antigens-lets-a-mother-tolerate-her-child"
 title: "Shifting antigen pools let a mother tolerate her child"
-date: "2023-09-22T09:45:00+08:00"
+date: "2023-09-23T09:45:00+08:00"
 categories: [science]
 description: "The antigens the maternal immune system meets change as pregnancy advances, so tolerance behaves as a moving target rather than a single switch that is thrown once."
 ---

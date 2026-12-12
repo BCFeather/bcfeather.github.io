@@ -1,7 +1,7 @@
 ---
 slug: "a-pathology-model-trained-on-100-million-tissue-images-matched-specialist-systems-across-34-tasks"
 title: "Training on 100 million tissue images matched specialist pathology systems across 34 tasks"
-date: "2024-03-19T11:50:00+08:00"
+date: "2024-03-20T11:50:00+08:00"
 categories: [science]
 description: "A self-supervised vision model trained on more than 100 million images from diagnostic pathology slides performed at or above specialist level on 34 tasks, the authors report in *Nature Medicine*."
 ---

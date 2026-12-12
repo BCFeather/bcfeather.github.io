@@ -1,7 +1,7 @@
 ---
 slug: "two-enzymes-close-the-last-gap-in-the-paclitaxel-pathway"
 title: "Two enzymes close the last gap in the paclitaxel pathway"
-date: "2024-01-25T09:03:00+08:00"
+date: "2024-01-26T09:03:00+08:00"
 categories: [science]
 description: "A bifunctional cytochrome P450 that builds the oxetane ring and a second enzyme that oxidizes carbon nine complete the route to baccatin III, which the authors reconstituted in tobacco."
 ---

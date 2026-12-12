@@ -1,7 +1,7 @@
 ---
 slug: "pancreatic-cancer-begins-with-plasticity-not-a-single-mutation"
 title: "Pancreatic cancer begins with plasticity, not a single mutation"
-date: "2023-05-12T09:15:00+08:00"
+date: "2023-05-13T09:15:00+08:00"
 categories: [science]
 description: "Epigenetic plasticity in early progenitor-like cells, coupled to signals from the surrounding tissue, sets pancreatic cells on the path to cancer."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "nanoscale-mapping-catches-nickel-grains-rotating-as-they-unload"
 title: "Nanoscale mapping catches nickel grains rotating as they unload"
-date: "2023-11-30T11:40:00+08:00"
+date: "2023-11-30T23:40:00+08:00"
 categories: [science]
 description: "Three-dimensional orientation mapping in a transmission electron microscope, applied before and after nanomechanical testing of nickel, shows that many larger nanograins rotate during loading and rotate back on unloading because of a back stress that drives dislocation slip."
 ---

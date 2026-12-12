@@ -1,7 +1,7 @@
 ---
 slug: "a-second-kind-of-atlantic-nino-has-taken-over-the-link-to-el-nino"
 title: "A second kind of Atlantic Niño has taken over the link to El Niño"
-date: "2023-10-25T09:55:00+08:00"
+date: "2023-10-26T09:55:00+08:00"
 categories: [science]
 description: "Two patterns of equatorial Atlantic warming, central and eastern, have distinct effects on tropical climate, and the eastern type has weakened by about half since the 1970s, leaving the central type to dominate the remote influence on the Pacific."
 ---

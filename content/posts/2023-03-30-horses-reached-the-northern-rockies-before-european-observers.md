@@ -1,7 +1,7 @@
 ---
 slug: "horses-reached-the-northern-rockies-before-european-observers"
 title: "Horses reached the northern Rockies before European observers arrived"
-date: "2023-03-30T09:40:00+08:00"
+date: "2023-03-31T09:40:00+08:00"
 categories: [science]
 description: "Genomes, isotopes and radiocarbon dates from archaeological horse remains show that horses spread from the south into the Great Plains and the northern Rockies by the first half of the seventeenth century, through Indigenous exchange."
 ---

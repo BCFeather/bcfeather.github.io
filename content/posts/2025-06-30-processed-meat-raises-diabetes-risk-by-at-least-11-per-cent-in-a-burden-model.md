@@ -1,7 +1,7 @@
 ---
 slug: "processed-meat-raises-diabetes-risk-by-at-least-11-per-cent-in-a-burden-model"
 title: "Processed meat raises diabetes risk by at least 11 per cent in a burden model"
-date: "2025-06-30T11:25:00+08:00"
+date: "2025-06-30T23:40:00+08:00"
 categories: [science]
 description: "A dose-response reanalysis put the minimum average increase in type 2 diabetes risk at 11 per cent for processed meat and 8 per cent for sugary drinks, and rated the evidence weak in both cases."
 ---

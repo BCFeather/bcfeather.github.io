@@ -1,7 +1,7 @@
 ---
 slug: "a-stream-of-atomic-carbon-feeds-a-galaxy-at-redshift-3-8"
 title: "A stream of atomic carbon feeds a galaxy at redshift 3.8"
-date: "2023-03-30T11:20:00+08:00"
+date: "2023-03-31T11:20:00+08:00"
 categories: [science]
 description: "Submillimetre observations of the [C I] line reveal a hundred-kiloparsec filament of atomic carbon connecting to the radio galaxy 4C 41.17, direct evidence for the cold streams that simulations invoke to feed early galaxies."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-quadrivalent-mrna-mpox-vaccine-protected-macaques-against-lethal-clade-i-challenge"
 title: "A quadrivalent mRNA mpox vaccine protected macaques against lethal clade I challenge"
-date: "2024-02-15T11:20:00+08:00"
+date: "2024-02-16T11:20:00+08:00"
 categories: [science]
 description: "BNT166 combines four mRNA antigens from monkeypox virus and protected mice against vaccinia and both clades and macaques against a lethal clade I challenge, with a trivalent version lacking one antigen also protective, the authors report in *Cell*."
 ---

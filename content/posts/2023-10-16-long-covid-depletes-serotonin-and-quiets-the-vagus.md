@@ -1,7 +1,7 @@
 ---
 slug: "long-covid-depletes-serotonin-and-quiets-the-vagus"
 title: "Long Covid depletes serotonin and quiets the vagus"
-date: "2023-10-16T11:15:00+08:00"
+date: "2023-10-17T11:15:00+08:00"
 categories: [science]
 description: "A Cell study traces persistent viral infection and interferon signalling to a fall in serotonin, produced through reduced tryptophan uptake, platelet depletion and faster degradation, and links the drop to weaker vagal signalling and impaired memory."
 ---

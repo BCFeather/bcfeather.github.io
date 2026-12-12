@@ -1,7 +1,7 @@
 ---
 slug: "three-hundred-million-tests-show-menopause-arrives-as-a-cliff-not-a-slope"
 title: "Three hundred million tests find menopause arrives in a single step"
-date: "2026-10-12T10:20:00+08:00"
+date: "2026-10-13T10:20:00+08:00"
 categories: [science]
 description: "Reconstructing trajectories from laboratory data in *Nature Medicine* puts a step change in endocrine, bone, liver, kidney and lipid markers at the final menstrual period."
 ---

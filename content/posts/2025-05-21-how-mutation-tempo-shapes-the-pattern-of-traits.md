@@ -1,7 +1,7 @@
 ---
 slug: "how-mutation-tempo-shapes-the-pattern-of-traits"
 title: "How mutation tempo shapes the pattern of traits"
-date: "2025-05-21T09:35:00+08:00"
+date: "2025-05-22T09:35:00+08:00"
 categories: [science]
 description: "Eco-evolutionary feedback between mutation rate and community structure patterns the traits of a population, a *PNAS* model argues."
 ---

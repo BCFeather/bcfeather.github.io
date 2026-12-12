@@ -1,7 +1,7 @@
 ---
 slug: "collisions-counted-in-a-two-path-graphene-interferometer"
 title: "Collisions counted in a two-path graphene interferometer"
-date: "2025-05-01T09:30:00+08:00"
+date: "2025-05-02T09:30:00+08:00"
 categories: [science]
 description: "An electron interferometer built from graphene resolves how collisions between electrons wash out interference, work in *Science* reports."
 ---

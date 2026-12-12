@@ -4,7 +4,9 @@ title: "Mallorca's almond terraces flower in early March before the tourists arr
 date: "2025-03-03T09:20:00+08:00"
 categories: [essay]
 description: "Almond trees on the terraces of the Serra de Tramuntana flower in the first weeks of March, and the slopes above the villages turn white and pink for a fortnight before the leaves appear."
----Almond trees on the terraces of the Serra de Tramuntana flower in the first weeks of March, and the slopes above the villages turn white and pink for a fortnight before the leaves appear. The trees were planted on terraces of dry stone that hold the soil and drain it. The walls were built over centuries by farmers who had no other way to work a slope. The blossom is the first event of the island's year, while the villages hold a fair and a walk to see it.
+---
+
+Almond trees on the terraces of the Serra de Tramuntana flower in the first weeks of March, and the slopes above the villages turn white and pink for a fortnight before the leaves appear. The trees were planted on terraces of dry stone that hold the soil and drain it. The walls were built over centuries by farmers who had no other way to work a slope. The blossom is the first event of the island's year, while the villages hold a fair and a walk to see it.
 
 The terraces are the most visible piece of engineering on the island, since a wall of dry stone that holds a hillside has to be built without mortar and has to let the water through. The stones were laid by hand, the largest at the base. The wall is thicker at the bottom than at the top, which is the shape that resists the pressure of the earth behind it. The system carried olives, almonds, figs and vines, and the water that ran off the slope was collected in cisterns and in channels that fed the fields below.
 

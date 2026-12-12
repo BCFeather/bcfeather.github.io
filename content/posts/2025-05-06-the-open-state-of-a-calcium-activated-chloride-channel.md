@@ -1,7 +1,7 @@
 ---
 slug: "the-open-state-of-a-calcium-activated-chloride-channel"
 title: "The open state of a calcium-activated chloride channel"
-date: "2025-05-06T09:40:00+08:00"
+date: "2025-05-07T09:40:00+08:00"
 categories: [science]
 description: "Structures in *PNAS* show TMEM16A opening through a helical transition in one transmembrane segment, resolving how calcium gates the channel."
 ---

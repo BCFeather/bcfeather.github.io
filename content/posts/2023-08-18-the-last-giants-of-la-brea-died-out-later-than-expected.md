@@ -1,7 +1,7 @@
 ---
 slug: "the-last-giants-of-la-brea-died-out-later-than-expected"
 title: "Last giants of La Brea died out later than expected"
-date: "2023-08-18T09:20:00+08:00"
+date: "2023-08-19T09:20:00+08:00"
 categories: [science]
 description: "Carefully filtered radiocarbon dates on the youngest specimens from the tar pits compress the interval between the last megafauna and the arrival of people."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-supramolecular-thrombin-inhibitor-with-a-74-picomolar-affinity-reverses-on-demand"
 title: "A supramolecular thrombin inhibitor reverses on demand"
-date: "2024-04-30T10:15:00+08:00"
+date: "2024-05-01T10:15:00+08:00"
 categories: [science]
 description: "Two drug fragments assembled transiently through peptide nucleic acid hybridization formed a thrombin inhibitor with a 74-picomolar inhibition constant, worked in mouse thrombosis models, and could be competitively reversed by a PNA antidote."
 ---

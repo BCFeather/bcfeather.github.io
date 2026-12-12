@@ -1,7 +1,7 @@
 ---
 slug: "soft-electronics-heal-themselves-by-getting-out-of-their-own-way"
 title: "Soft electronics heal themselves by getting out of their own way"
-date: "2023-06-02T09:20:00+08:00"
+date: "2023-06-03T09:20:00+08:00"
 categories: [science]
 description: "Multilayer soft electronic devices made from immiscible dynamic polymers align and repair themselves after damage, an approach that keeps stacked functional layers working."
 ---

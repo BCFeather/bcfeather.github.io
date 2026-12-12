@@ -1,7 +1,7 @@
 ---
 slug: "the-charge-transfer-gap-explains-a-superconductor-s-ceiling"
 title: "Charge-transfer gap explains a superconductor's ceiling"
-date: "2023-07-14T09:55:00+08:00"
+date: "2023-07-15T09:55:00+08:00"
 categories: [science]
 description: "Compiling spectra across cuprate families links the energy needed to move an electron from oxygen to copper with the highest transition temperature each family reaches."
 ---

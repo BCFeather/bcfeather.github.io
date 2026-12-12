@@ -1,7 +1,7 @@
 ---
 slug: "indo-european-language-trees"
 title: "Sampled-ancestor language trees place Indo-European roots south of the Caucasus"
-date: "2023-07-28T10:40:00+08:00"
+date: "2023-07-29T10:40:00+08:00"
 categories: [science]
 description: "Ancestry-enabled Bayesian phylogenetic analysis of a large Indo-European core-vocabulary database estimates a root age of about 8,120 years before present and supports a hybrid homeland south of the Caucasus, reports *Science*."
 ---

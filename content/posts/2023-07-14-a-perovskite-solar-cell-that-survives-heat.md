@@ -1,7 +1,7 @@
 ---
 slug: "a-perovskite-solar-cell-that-survives-heat"
 title: "Perovskite solar cell that survives heat"
-date: "2023-07-14T09:25:00+08:00"
+date: "2023-07-15T09:25:00+08:00"
 categories: [science]
 description: "Engineering the reactivity of the ligands that passivate a perovskite surface produces solar cells that operate at high temperature without losing efficiency."
 ---

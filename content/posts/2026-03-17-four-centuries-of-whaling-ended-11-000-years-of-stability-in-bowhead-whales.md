@@ -1,7 +1,7 @@
 ---
 slug: "four-centuries-of-whaling-ended-11-000-years-of-stability-in-bowhead-whales"
 title: "Four centuries of whaling ended 11,000 years of stability in bowhead whales"
-date: "2026-03-17T09:55:00+08:00"
+date: "2026-03-18T09:55:00+08:00"
 categories: [science]
 description: "Paleogenomics and stable isotopes from 206 bowhead fossils, set against 823 radiocarbon-dated specimens, show that populations were stable for 11,000 years before commercial whaling removed that stability, *Cell* reports."
 ---

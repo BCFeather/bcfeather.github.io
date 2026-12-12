@@ -1,7 +1,7 @@
 ---
 slug: "pathology-images-and-captions-scraped-from-medical-twitter-trained-a-useful-vision-model"
 title: "Pathology images and captions from medical Twitter trained a useful vision model"
-date: "2023-08-17T09:40:00+08:00"
+date: "2023-08-18T09:40:00+08:00"
 categories: [science]
 description: "OpenPath paired 208,414 pathology images with natural language descriptions, and a model trained on it reached zero-shot F1 scores of 0.565 to 0.832 against 0.030 to 0.481 for a general vision-language model, *Nature Medicine* reports."
 ---

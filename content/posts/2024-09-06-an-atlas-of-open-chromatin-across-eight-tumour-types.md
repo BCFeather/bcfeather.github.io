@@ -1,7 +1,7 @@
 ---
 slug: "an-atlas-of-open-chromatin-across-eight-tumour-types"
 title: "An atlas of open chromatin across eight tumour types"
-date: "2024-09-06T09:25:00+08:00"
+date: "2024-09-07T09:25:00+08:00"
 categories: [science]
 description: "Single-cell chromatin accessibility mapped across eight cancer types gives a catalogue of regulatory elements that tumours use, a study in *Science* reports."
 ---

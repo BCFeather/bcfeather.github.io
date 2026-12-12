@@ -1,7 +1,7 @@
 ---
 slug: "blocking-dgat2-lowers-er-phospholipids-and-shuts-off-srebp-1-processing"
 title: "Blocking DGAT2 lowers ER phospholipids and shuts off SREBP-1 processing"
-date: "2024-02-09T11:30:00+08:00"
+date: "2024-02-10T11:30:00+08:00"
 categories: [science]
 description: "Inhibition of diacylglycerol acyltransferase 2 raised endoplasmic reticulum phosphatidylethanolamine and blocked the proteolytic cleavage that activates SREBP-1, independently of Insig proteins, the authors report in *Cell Metabolism*."
 ---

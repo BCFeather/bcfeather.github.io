@@ -1,7 +1,7 @@
 ---
 slug: "a-fixed-course-of-two-drugs-beats-chemoimmunotherapy-in-cll"
 title: "Fixed course of two drugs beats chemoimmunotherapy in CLL"
-date: "2025-02-05T09:20:00+08:00"
+date: "2025-02-06T09:20:00+08:00"
 categories: [science]
 description: "Three-year progression-free survival was 76.5 per cent with acalabrutinib plus venetoclax and 83.1 per cent with the same pair plus obinutuzumab, against 66.5 per cent with chemoimmunotherapy, the AMPLIFY trial reports in *The New England Journal of Medicine*."
 ---

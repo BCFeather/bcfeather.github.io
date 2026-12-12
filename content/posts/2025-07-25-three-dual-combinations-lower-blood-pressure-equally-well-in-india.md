@@ -1,7 +1,7 @@
 ---
 slug: "three-dual-combinations-lower-blood-pressure-equally-well-in-india"
 title: "Three dual combinations lower blood pressure equally well in India"
-date: "2025-07-25T09:40:00+08:00"
+date: "2025-07-26T09:40:00+08:00"
 categories: [science]
 description: "A trial of nearly 2,000 Indian adults found amlodipine with perindopril, perindopril with indapamide, and amlodipine with indapamide produced the same fall in ambulatory pressure and the same control rate."
 ---

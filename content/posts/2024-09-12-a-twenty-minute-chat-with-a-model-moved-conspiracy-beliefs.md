@@ -1,7 +1,7 @@
 ---
 slug: "a-twenty-minute-chat-with-a-model-moved-conspiracy-beliefs"
 title: "A twenty-minute chat with a model moved conspiracy beliefs"
-date: "2024-09-12T09:03:00+08:00"
+date: "2024-09-13T09:03:00+08:00"
 categories: [science]
 description: "In 2,190 believers, personalized dialogues with GPT-4 Turbo cut conspiracy belief by about a fifth, and the effect held two months later."
 ---

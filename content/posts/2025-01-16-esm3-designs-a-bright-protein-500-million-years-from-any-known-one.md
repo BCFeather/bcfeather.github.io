@@ -1,7 +1,7 @@
 ---
 slug: "esm3-designs-a-bright-protein-500-million-years-from-any-known-one"
 title: "A protein language model invents a glowing protein 500 million years from anything known"
-date: "2025-01-16T10:40:00+08:00"
+date: "2025-01-17T10:40:00+08:00"
 categories: [science]
 description: "ESM3 reasons over sequence, structure and function at once and produced a fluorescent protein only 58 per cent identical to known ones, a distance the authors equate with half a billion years of evolution."
 ---

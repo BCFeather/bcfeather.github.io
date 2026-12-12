@@ -1,7 +1,7 @@
 ---
 slug: "bird-beaks-diverge-by-reorienting-the-axis-of-change"
 title: "Bird beaks diverge by reorienting the axis of change"
-date: "2023-10-25T11:15:00+08:00"
+date: "2023-10-26T11:15:00+08:00"
 categories: [science]
 description: "Multivariate modelling of beak shape across the avian tree finds that elaboration along the main axis of variation is common at every scale, while innovation away from that axis concentrates at the largest evolutionary jumps and then redefines the axis itself."
 ---

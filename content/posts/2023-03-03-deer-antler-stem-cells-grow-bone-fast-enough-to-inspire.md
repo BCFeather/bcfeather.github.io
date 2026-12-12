@@ -1,7 +1,7 @@
 ---
 slug: "deer-antler-stem-cells-grow-bone-fast-enough-to-inspire"
 title: "Deer antler stem cells grow bone fast enough to inspire"
-date: "2023-03-03T09:25:00+08:00"
+date: "2023-03-04T09:25:00+08:00"
 categories: [science]
 description: "Stem cells from the growing tip of a deer antler build bone at a rate no other mammalian skeleton reaches, and the cells induce antler-like growth when placed in mice."
 ---

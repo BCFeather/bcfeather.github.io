@@ -1,7 +1,7 @@
 ---
 slug: "erythropoietin-as-a-tumour-s-off-switch-for-immune-attack"
 title: "Tumour erythropoietin quietens myeloid cells and blunts T cell attack"
-date: "2025-04-25T09:15:00+08:00"
+date: "2025-04-26T09:15:00+08:00"
 categories: [science]
 description: "Tumours that produce erythropoietin blunt the immune response against themselves, and blocking the signal restores it in mouse models, work in *Science* reports."
 ---

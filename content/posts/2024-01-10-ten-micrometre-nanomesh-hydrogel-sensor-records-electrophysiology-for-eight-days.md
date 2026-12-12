@@ -1,7 +1,7 @@
 ---
 slug: "ten-micrometre-nanomesh-hydrogel-sensor-records-electrophysiology-for-eight-days"
 title: "A ten-micrometre nanomesh hydrogel sensor records skin electrophysiology for eight days"
-date: "2024-01-10T08:45:00+08:00"
+date: "2024-01-11T08:45:00+08:00"
 categories: [technology]
 description: "A polyurethane nanomesh reinforces a ten-micrometre-thick gas-permeable hydrogel that self-adheres to skin and records electrophysiology for eight days, the group reports in *Science Advances*."
 ---

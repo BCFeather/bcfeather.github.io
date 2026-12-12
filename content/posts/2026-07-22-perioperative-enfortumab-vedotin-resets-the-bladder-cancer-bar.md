@@ -1,7 +1,7 @@
 ---
 slug: "perioperative-enfortumab-vedotin-resets-the-bladder-cancer-bar"
 title: "Perioperative enfortumab vedotin resets the bladder cancer bar"
-date: "2026-07-22T09:20:00+08:00"
+date: "2026-07-23T09:20:00+08:00"
 categories: [science]
 description: "Adding enfortumab vedotin to pembrolizumab before and after surgery beat cisplatin chemotherapy on every endpoint in muscle-invasive bladder cancer."
 ---

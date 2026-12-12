@@ -6,7 +6,7 @@ categories: [sport]
 description: "Chinese side recovered from a loss in the opening game to take the best-of-five final and end the LPL's five-year wait."
 ---
 
-BLG won the League of Legends world championship in New York on Saturday, beating Gen.G 3-1 after losing the opening game of the best-of-five final. The Chinese club, owned by the video platform bilibili, lifted the Summoner's Cup for the first time, and the win arrived shortly after 03:00 on Sunday in Beijing, when a large part of its support was still awake.
+BLG won the League of Legends world championship in New York on Saturday, beating Gen.G 3-1 after losing the opening game of the best-of-five final. The Chinese club, owned by the video platform bilibili, lifted the Summoner's Cup for the first time, and the win arrived shortly after 3:00 on Sunday in Beijing, when a large part of its support was still awake.
 
 LPL now holds a fourth world title, after Invictus Gaming in 2018, FunPlus Phoenix in 2019 and EDward Gaming in 2021. The league had waited five years for another, a stretch in which Korean sides won every edition and Chinese rosters were repeatedly rebuilt around imported players from Seoul. BLG itself was founded in December 2017, when bilibili bought a slot in the LPL, and the club had spent nine seasons trying to turn domestic form into a world title, with several roster overhauls along the way.
 

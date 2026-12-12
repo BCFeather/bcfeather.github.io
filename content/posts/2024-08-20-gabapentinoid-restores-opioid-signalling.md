@@ -1,7 +1,7 @@
 ---
 slug: "gabapentinoid-restores-opioid-signalling"
 title: "Gabapentinoid restores opioid signalling in injured sensory neurons"
-date: "2024-08-20T09:55:00+08:00"
+date: "2024-08-21T09:55:00+08:00"
 categories: [science]
 description: "A study in *PNAS* traces the synergy between gabapentinoids and opioids to a calcium-channel subunit that reorganizes signalling in pain-sensing neurons."
 ---

@@ -4,7 +4,9 @@ title: "Lavaux picks Chasselas in October on terraces held by walls since the mo
 date: "2025-10-10T09:30:00+08:00"
 categories: [essay]
 description: "Vine terraces run along the north shore of Lake Geneva for ten kilometres, from Lausanne to Château de Chillon, and the walls that hold them were built by monks and by the families that followed."
----Vine terraces run along the north shore of Lake Geneva for ten kilometres, from Lausanne to Château de Chillon, and the walls that hold them were built by monks and by the families that followed. The slope is steep enough that a row of vines above another gives the pickers a view of the lake over the top of the canopy, while the harvest of Chasselas runs from late September into October. The appellation is one of the smallest in Switzerland and its wines are drunk young.
+---
+
+Vine terraces run along the north shore of Lake Geneva for ten kilometres, from Lausanne to Château de Chillon, and the walls that hold them were built by monks and by the families that followed. The slope is steep enough that a row of vines above another gives the pickers a view of the lake over the top of the canopy, while the harvest of Chasselas runs from late September into October. The appellation is one of the smallest in Switzerland and its wines are drunk young.
 
 The terraces were laid out by the Benedictines of the abbey at Lutry and by the Cistercians who came after them. The documents that record the gifts of land go back to the eleventh century. The walls are built without mortar in the older sections. The stones were carried up by hand and fitted to the slope. The system of paths and stairs that connects the terraces is used by the pickers and by the walkers who come to see them, and the stairways are steep enough to make the walk a climb.
 

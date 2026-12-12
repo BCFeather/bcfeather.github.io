@@ -1,7 +1,7 @@
 ---
 slug: "exciton-polarons-carry-energy-micrometres-in-a-superatomic-crystal"
 title: "Exciton-polarons carry energy micrometres in a superatomic crystal"
-date: "2023-10-26T09:30:00+08:00"
+date: "2023-10-27T09:30:00+08:00"
 categories: [science]
 description: "In the van der Waals semiconductor Re6Se8Cl2, excitons dressed by acoustic phonons travel in a wavelike, quasi-ballistic fashion for a nanosecond across several micrometres at room temperature, far beyond the reach of ordinary diffusive transport."
 ---

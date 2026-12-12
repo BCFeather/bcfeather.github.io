@@ -1,7 +1,7 @@
 ---
 slug: "omicron-structures-show-how-the-spike-escapes-antibodies"
 title: "Omicron structures show how the spike escapes antibodies"
-date: "2022-01-25T10:32:00+08:00"
+date: "2022-01-26T10:32:00+08:00"
 categories: [science]
 description: "Cryo-electron microscopy of the Omicron spike and crystal structures of its receptor-binding domain with ACE2 and with the antibody S309 map where mutations remove antibody contacts and how the same mutations tighten the interaction with the receptor."
 ---

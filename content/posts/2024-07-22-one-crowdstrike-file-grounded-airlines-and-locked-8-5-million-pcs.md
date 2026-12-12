@@ -3,14 +3,14 @@ slug: "one-crowdstrike-file-grounded-airlines-and-locked-8-5-million-pcs"
 title: "One CrowdStrike file grounded airlines and locked 8.5 million Windows machines"
 date: "2024-07-22T18:35:00+08:00"
 categories: [technology]
-description: "A faulty configuration update pushed by CrowdStrike at 04:09 UTC on 19 July crashed Windows machines worldwide, grounding flights and closing hospitals, and recovery required manual access to each affected computer."
+description: "A faulty configuration update pushed by CrowdStrike at 4:09 UTC on 19 July crashed Windows machines worldwide, grounding flights and closing hospitals, and recovery required manual access to each affected computer."
 ---
 
-At 04:09 UTC on 19 July, CrowdStrike pushed a configuration update to the Falcon sensor running on Windows machines. Within an hour, computers at airlines, banks, hospitals, retailers and railway operators were rebooting into blue screens, and some of them could not finish booting at all. The timing put the failure into the European morning and the American small hours, so the first people to notice it were hospital night staff, airport check-in desks and warehouse controllers on the early shift.
+At 4:09 UTC on 19 July, CrowdStrike pushed a configuration update to the Falcon sensor running on Windows machines. Within an hour, computers at airlines, banks, hospitals, retailers and railway operators were rebooting into blue screens, and some of them could not finish booting at all. The timing put the failure into the European morning and the American small hours, so the first people to notice it were hospital night staff, airport check-in desks and warehouse controllers on the early shift.
 
 The faulty content was a channel file, numbered 291, that governs how the sensor evaluates the named pipes applications use to talk to one another. A logic error meant the sensor read more inputs than it was designed to handle, and the resulting out-of-bounds access happened inside kernel-mode code, where a mistake takes the whole operating system down with it.
 
-CrowdStrike withdrew the file at 05:27 UTC, about 78 minutes after it went out. By then the damage was distributed across every customer that had auto-update enabled, which is the default and the recommended setting. The company's remediation guidance told customers to delete a specific file through a boot-time sequence, which is a procedure for a technician at a keyboard and not for a fleet of thousands of machines.
+CrowdStrike withdrew the file at 5:27 UTC, about 78 minutes after it went out. By then the damage was distributed across every customer that had auto-update enabled, which is the default and the recommended setting. The company's remediation guidance told customers to delete a specific file through a boot-time sequence, which is a procedure for a technician at a keyboard and not for a fleet of thousands of machines.
 
 Microsoft estimated 8.5 million affected Windows devices, fewer than 1 per cent of the installed base. That fraction is small and the concentration is not: airlines run their departure systems, check-in and crew scheduling on Windows, so a small share of machines grounded a large share of flights. Delta Air Lines cancelled thousands of flights over several days, and hospitals in the United Kingdom and Germany postponed operations.
 

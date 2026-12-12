@@ -3,10 +3,10 @@ slug: "ethereum-turns-off-its-miners-in-the-merge-to-proof-of-stake"
 title: "Ethereum turns off its miners as the merge moves it to proof of stake"
 date: "2022-09-15T18:30:00+08:00"
 categories: [technology]
-description: "At about 06:00 UTC on Thursday the network's proof of work chain stopped and a chain of staked validators took over, cutting its electricity use by an estimated 99.9 per cent."
+description: "At about 6:00 UTC on Thursday the network's proof of work chain stopped and a chain of staked validators took over, cutting its electricity use by an estimated 99.9 per cent."
 ---
 
-Ethereum switched from proof of work to proof of stake on Thursday morning, when the network's miners reached a difficulty threshold its developers had fixed in advance and the chain they were extending stopped being the one the software followed. The event, called the merge, took effect at block 15,537,394, at about 06:00 UTC, and it ended seven years in which the second largest cryptocurrency was secured by machines burning electricity.
+Ethereum switched from proof of work to proof of stake on Thursday morning, when the network's miners reached a difficulty threshold its developers had fixed in advance and the chain they were extending stopped being the one the software followed. The event, called the merge, took effect at block 15,537,394, at about 6:00 UTC, and it ended seven years in which the second largest cryptocurrency was secured by machines burning electricity.
 
 What replaced them had been running since December 2020 on a separate chain, the beacon chain, where validators deposit 32 ether and are chosen to propose and attest blocks in proportion to their stake. Until the merge that chain had no transactions and no applications. On Thursday the execution layer, with all its accounts and contracts, was attached to it, and the miners who had been producing blocks lost the right to do so in a single block. The beacon chain had gathered about 200,000 validators by then, and its entry queue had been full for months, which meant the security budget was already paid for.
 

@@ -1,7 +1,7 @@
 ---
 slug: "one-t-cell-lymphoma-among-449-car-t-recipients-leaves-secondary-malignancy-at-3-6-per-cent"
 title: "One T cell lymphoma among 449 CAR T recipients leaves secondary malignancy at 3.6 per cent"
-date: "2024-01-24T11:30:00+08:00"
+date: "2024-01-25T11:30:00+08:00"
 categories: [science]
 description: "A single T cell lymphoma appeared three months after anti-CD19 CAR T therapy, and a review of 449 recipients at one centre found secondary primary malignancies in 3.6 per cent, the authors report in *Nature Medicine*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "antarctic-genomes-record-a-collapsed-west-ice-sheet"
 title: "Antarctic genomes record a collapsed West Ice Sheet"
-date: "2023-12-21T11:30:00+08:00"
+date: "2023-12-22T11:30:00+08:00"
 categories: [science]
 description: "Sedimentary DNA from the Antarctic seafloor shows that the West Antarctic Ice Sheet retreated during the Last Interglacial, a collapse that current models place near the upper end of their projections."
 ---

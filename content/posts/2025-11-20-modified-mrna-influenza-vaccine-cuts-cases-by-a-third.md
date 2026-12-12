@@ -1,7 +1,7 @@
 ---
 slug: "modified-mrna-influenza-vaccine-cuts-cases-by-a-third"
 title: "Modified mRNA influenza vaccine cuts confirmed cases by 34.5 per cent"
-date: "2025-11-20T09:50:00+08:00"
+date: "2025-11-21T09:50:00+08:00"
 categories: [science]
 description: "A phase 3 trial in 18,476 adults finds a modified mRNA influenza vaccine 34.5 per cent more effective than the licensed comparator against confirmed illness, with local reactions in 70.1 per cent of recipients, the authors report in *The New England Journal of Medicine*."
 ---

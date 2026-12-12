@@ -1,7 +1,7 @@
 ---
 slug: "exon-junction-complex-keeps-methyl-marks-from-splice-sites"
 title: "The exon junction complex keeps methyl marks away from splice sites"
-date: "2023-01-03T10:40:00+08:00"
+date: "2023-01-04T10:40:00+08:00"
 categories: [science]
 description: "A model of methylation deposition based only on motifs and exon-intron architecture shows that the exon junction complex excludes methyl marks near splice junctions, in *Molecular Cell*."
 ---

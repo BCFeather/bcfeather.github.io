@@ -1,7 +1,7 @@
 ---
 slug: "loneliness-lowers-the-starting-point-of-memory-not-its-slope"
 title: "Loneliness lowers the starting point of memory, not its slope"
-date: "2026-05-07T09:20:00+08:00"
+date: "2026-05-08T09:20:00+08:00"
 categories: [science]
 description: "Seven years of follow-up in more than ten thousand older Europeans finds that lonelier people begin with worse memory scores but decline at the same rate as everyone else."
 ---

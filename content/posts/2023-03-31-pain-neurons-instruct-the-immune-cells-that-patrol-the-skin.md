@@ -1,7 +1,7 @@
 ---
 slug: "pain-neurons-instruct-the-immune-cells-that-patrol-the-skin"
 title: "Pain neurons instruct the immune cells that patrol the skin"
-date: "2023-03-31T09:20:00+08:00"
+date: "2023-03-31T23:40:00+08:00"
 categories: [science]
 description: "Sensory neurons that signal pain also direct dendritic cells, attracting them with a chemokine, tuning their inflammatory programme with a neuropeptide and coupling to them electrically."
 ---

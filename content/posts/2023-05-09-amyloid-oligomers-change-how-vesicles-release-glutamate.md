@@ -1,7 +1,7 @@
 ---
 slug: "amyloid-oligomers-change-how-vesicles-release-glutamate"
 title: "Amyloid oligomers change how vesicles release glutamate"
-date: "2023-05-09T09:30:00+08:00"
+date: "2023-05-10T09:30:00+08:00"
 categories: [science]
 description: "Nanoelectrochemical measurements show that soluble oligomers of amyloid-beta-42 alter the storage and release of glutamate in single vesicles."
 ---

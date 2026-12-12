@@ -1,7 +1,7 @@
 ---
 slug: "radar-maps-of-sinking-coastlines-disagree-with-each-other"
 title: "Radar maps of sinking coastlines disagree with each other"
-date: "2026-06-11T09:35:00+08:00"
+date: "2026-06-12T09:35:00+08:00"
 categories: [science]
 description: "Satellite radar measurements of land subsidence produce contradictory results in several coastal cities, *Science* reports, and the discrepancy matters for flood planning."
 ---

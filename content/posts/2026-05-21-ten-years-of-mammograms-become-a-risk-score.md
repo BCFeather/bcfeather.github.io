@@ -1,7 +1,7 @@
 ---
 slug: "ten-years-of-mammograms-become-a-risk-score"
 title: "Ten years of mammograms become a risk score"
-date: "2026-05-21T09:25:00+08:00"
+date: "2026-05-22T09:25:00+08:00"
 categories: [science]
 description: "A *Science* paper builds a ten-year breast cancer risk model from digital mammograms alone, using image-derived features rather than questionnaires and family history."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "twisted-molybdenum-ditelluride-bilayers-host-fractional-chern-insulator"
 title: "Twisted molybdenum ditelluride bilayers host a fractional Chern insulator near 3.5 degrees"
-date: "2024-01-01T07:40:00+08:00"
+date: "2024-01-02T07:40:00+08:00"
 categories: [science]
 description: "Large-scale calculations show that lattice reconstruction in twisted molybdenum ditelluride creates the isolated flat band behind a zero-field fractional Chern insulator, with an optimum twist near 3.5 degrees, the group reports in *Physical Review Letters*."
 ---

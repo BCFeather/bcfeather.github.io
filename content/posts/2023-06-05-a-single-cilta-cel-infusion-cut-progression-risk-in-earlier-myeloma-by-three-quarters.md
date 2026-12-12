@@ -1,7 +1,7 @@
 ---
 slug: "a-single-cilta-cel-infusion-cut-progression-risk-in-earlier-myeloma-by-three-quarters"
 title: "A single cilta-cel infusion cut progression risk in earlier myeloma by three quarters"
-date: "2023-06-05T11:10:00+08:00"
+date: "2023-06-06T11:10:00+08:00"
 categories: [science]
 description: "One infusion of the BCMA-directed CAR T-cell therapy cilta-cel left median progression-free survival unreached in lenalidomide-refractory myeloma, against 11.8 months on standard care, CARTITUDE-4 reports in *The New England Journal of Medicine*."
 ---

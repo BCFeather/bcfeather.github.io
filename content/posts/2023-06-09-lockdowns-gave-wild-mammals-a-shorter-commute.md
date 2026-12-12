@@ -1,7 +1,7 @@
 ---
 slug: "lockdowns-gave-wild-mammals-a-shorter-commute"
 title: "Lockdowns gave wild mammals a shorter commute"
-date: "2023-06-09T09:25:00+08:00"
+date: "2023-06-10T09:25:00+08:00"
 categories: [science]
 description: "Tracking data from mammals around the world show that movement increased and journeys lengthened when human activity fell during COVID-19 lockdowns."
 ---

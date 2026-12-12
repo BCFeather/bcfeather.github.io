@@ -1,7 +1,7 @@
 ---
 slug: "obinutuzumab-beats-tacrolimus-in-membranous-nephropathy"
 title: "Obinutuzumab beats tacrolimus in membranous nephropathy"
-date: "2026-06-05T09:20:00+08:00"
+date: "2026-06-06T09:20:00+08:00"
 categories: [science]
 description: "A randomized trial in *The New England Journal of Medicine* reports complete remission in 37 per cent of patients given obinutuzumab against 6 per cent given tacrolimus at two years in primary membranous nephropathy."
 ---

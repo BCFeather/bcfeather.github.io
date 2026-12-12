@@ -1,7 +1,7 @@
 ---
 slug: "docking-a-billion-molecules-finds-calcium-sensor-modulators"
 title: "Docking a billion molecules finds calcium-sensor modulators"
-date: "2024-09-20T09:10:00+08:00"
+date: "2024-09-21T09:10:00+08:00"
 categories: [science]
 description: "A library of more than a billion compounds docked against the calcium-sensing receptor produced positive allosteric modulators with activity in animals, *Science* reports."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "azithromycin-clears-the-bacteria-and-leaves-the-wheeze"
 title: "Azithromycin clears the bacteria and leaves the wheeze"
-date: "2026-05-18T09:20:00+08:00"
+date: "2026-05-19T09:20:00+08:00"
 categories: [science]
 description: "A trial in *The New England Journal of Medicine* finds that azithromycin does not reduce wheezing severity in preschoolers in the emergency department, even when it clears the bacteria."
 ---

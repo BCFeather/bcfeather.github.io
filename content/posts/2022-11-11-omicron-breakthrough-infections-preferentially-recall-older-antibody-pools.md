@@ -1,7 +1,7 @@
 ---
 slug: "omicron-breakthrough-infections-preferentially-recall-older-antibody-pools"
 title: "Omicron breakthrough infections preferentially recall older antibody pools"
-date: "2022-11-11T12:00:00+08:00"
+date: "2022-11-12T12:00:00+08:00"
 categories: [science]
 description: "BA.1 breakthrough infections in vaccinated people mainly expanded memory B cells primed by earlier variants, a *Science* study finds, with weaker responses to Omicron-specific epitopes."
 ---

@@ -4,7 +4,9 @@ title: "Hallertau's hop cones are cut in September and dried within a day"
 date: "2025-09-11T09:30:00+08:00"
 categories: [essay]
 description: "Hop vines in the Hallertau reach seven metres on wires strung between poles, and by the first week of September the cones hang in clusters that weigh the wires down."
----Hop vines in the Hallertau reach seven metres on wires strung between poles. By the first week of September the cones hang in clusters that weigh the wires down, and the district north of Munich is the largest continuous hop-growing area in the world, with around seventeen thousand hectares under the crop. The harvest that begins in late August runs through the month. The pickers are machines now, while the crews that drive them work through the night while the cones are still cool.
+---
+
+Hop vines in the Hallertau reach seven metres on wires strung between poles. By the first week of September the cones hang in clusters that weigh the wires down, and the district north of Munich is the largest continuous hop-growing area in the world, with around seventeen thousand hectares under the crop. The harvest that begins in late August runs through the month. The pickers are machines now, while the crews that drive them work through the night while the cones are still cool.
 
 The plant is a perennial that dies back each winter and sends up new bines in spring. The grower trains three or four of them up each wire by hand in May. The work takes a fortnight and it is done from a platform that runs along the row. The bines that are not chosen are cut away. A hop yard produces for a decade or more before the yield falls, and the variety that is planted decides whether the beer will be bitter or aromatic.
 

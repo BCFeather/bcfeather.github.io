@@ -1,7 +1,7 @@
 ---
 slug: "skin-regenerates-whole-organs-before-birth-and-loses-the-ability-when-nerves-overgrow-the-wound"
 title: "Skin regenerates whole organs before birth and loses the ability when nerves overgrow the wound"
-date: "2026-03-20T11:45:00+08:00"
+date: "2026-03-21T11:45:00+08:00"
 categories: [science]
 description: "Late embryonic full-thickness skin injuries regenerate epithelium, mesenchyme, neurons and vasculature with proper connectivity, an ability lost soon after birth as hyperinnervation fills the wound bed and a postnatal fibroblast population appears, *Cell* reports."
 ---

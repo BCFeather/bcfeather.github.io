@@ -1,7 +1,7 @@
 ---
 slug: "mass-azithromycin-raised-macrolide-resistance-in-the-gut-but-not-in-the-nasopharynx"
 title: "Mass azithromycin raised macrolide resistance in the gut but not in the nasopharynx"
-date: "2026-03-17T10:30:00+08:00"
+date: "2026-03-18T10:30:00+08:00"
 categories: [science]
 description: "In the AVENIR cluster-randomized trial in Niger, 2 years of semiannual azithromycin distribution across 3,000 communities met its co-primary resistance endpoint for the gut but not for the nasopharynx, *Nature Medicine* reports."
 ---

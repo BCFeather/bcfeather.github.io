@@ -1,7 +1,7 @@
 ---
 slug: "extended-dual-antiplatelet-therapy-earns-a-small-real-gain"
 title: "Extended dual antiplatelet therapy earns a small, real gain"
-date: "2026-07-15T09:20:00+08:00"
+date: "2026-07-16T09:20:00+08:00"
 categories: [science]
 description: "Eight thousand patients with multivessel coronary disease show a modest benefit from continuing dual therapy beyond a year."
 ---

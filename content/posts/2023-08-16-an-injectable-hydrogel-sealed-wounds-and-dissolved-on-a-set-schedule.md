@@ -1,7 +1,7 @@
 ---
 slug: "an-injectable-hydrogel-sealed-wounds-and-dissolved-on-a-set-schedule"
 title: "An injectable hydrogel sealed wounds and dissolved on a set schedule"
-date: "2023-08-16T11:30:00+08:00"
+date: "2023-08-17T11:30:00+08:00"
 categories: [science]
 description: "A hydrogel cross-linked without a catalyst adhered firmly to liver, vessel and skin, stopped bleeding and degraded over six to twenty-two weeks, outperforming fibrin and cyanoacrylate glues in rats and rabbits, *Science Advances* reports."
 ---

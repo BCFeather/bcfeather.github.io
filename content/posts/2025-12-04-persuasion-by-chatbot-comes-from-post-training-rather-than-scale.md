@@ -1,7 +1,7 @@
 ---
 slug: "persuasion-by-chatbot-comes-from-post-training-rather-than-scale"
 title: "Persuasion by chatbot comes from post-training rather than scale"
-date: "2025-12-04T09:03:00+08:00"
+date: "2025-12-05T09:03:00+08:00"
 categories: [society]
 description: "Across three experiments with 76,977 participants and 19 models, post-training and prompting raised persuasiveness by up to 51 and 27 per cent, while personalization and model scale mattered less."
 ---

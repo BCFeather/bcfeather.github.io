@@ -1,7 +1,7 @@
 ---
 slug: "in-vivo-genome-editing-reached-dystrophin-in-duchenne-patients-and-cost-one-life"
 title: "Systemic editing restores dystrophin in Duchenne patients at the cost of one death"
-date: "2026-10-26T11:40:00+08:00"
+date: "2026-10-27T11:40:00+08:00"
 categories: [science]
 description: "A first-in-human study in *Cell* found molecular evidence of editing and dystrophin expression in Duchenne muscular dystrophy, and a fatal reaction at the high dose."
 ---

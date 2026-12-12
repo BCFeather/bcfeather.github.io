@@ -1,7 +1,7 @@
 ---
 slug: "ultrasound-shakes-biofilms-off-medical-devices"
 title: "Ultrasound shakes biofilms off medical devices"
-date: "2025-05-06T09:50:00+08:00"
+date: "2025-05-07T09:50:00+08:00"
 categories: [science]
 description: "Cilia-like structures driven by ultrasound disrupt biofilms on indwelling devices, a *PNAS* paper reports, offering a mechanical route to a problem that drugs handle poorly."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "obsidian-at-tenochtitlan-traced-to-its-sources"
 title: "Obsidian at Tenochtitlan traced to its sources"
-date: "2025-05-20T09:45:00+08:00"
+date: "2025-05-21T09:45:00+08:00"
 categories: [science]
 description: "Elemental fingerprints in *PNAS* tie obsidian artefacts at Tenochtitlan to particular quarries, reconstructing the trade that supplied the city."
 ---

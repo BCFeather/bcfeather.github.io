@@ -1,7 +1,7 @@
 ---
 slug: "subglacial-meltwater-brings-antarctic-retreat-forward-by-25-years"
 title: "Subglacial meltwater brings Antarctic retreat forward by 25 years"
-date: "2023-10-27T10:40:00+08:00"
+date: "2023-10-28T10:40:00+08:00"
 categories: [science]
 description: "A melt parameterization that includes fresh water discharged from beneath the ice sheet shows that the retreat of Denman and Scott Glaciers into the deepest continental trench starts 25 years earlier than it would otherwise, with Denman alone adding 0.33 millimetres a year to sea level during the retreat."
 ---

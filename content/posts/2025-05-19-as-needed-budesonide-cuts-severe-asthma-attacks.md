@@ -1,7 +1,7 @@
 ---
 slug: "as-needed-budesonide-cuts-severe-asthma-attacks"
 title: "As-needed budesonide cuts severe asthma attacks"
-date: "2025-05-19T09:25:00+08:00"
+date: "2025-05-20T09:25:00+08:00"
 categories: [science]
 description: "Using albuterol combined with budesonide as needed lowered severe exacerbations in mild asthma, a trial in *The New England Journal of Medicine* reports."
 ---

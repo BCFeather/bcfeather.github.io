@@ -1,7 +1,7 @@
 ---
 slug: "capivasertib-with-fulvestrant-stretched-progression-free-survival-in-advanced-breast-cancer-to-7-2-months"
 title: "Capivasertib with fulvestrant stretched progression-free survival in advanced breast cancer to 7.2 months"
-date: "2023-06-01T08:20:00+08:00"
+date: "2023-06-02T08:20:00+08:00"
 categories: [science]
 description: "Adding the AKT inhibitor capivasertib to fulvestrant doubled median progression-free survival in hormone receptor-positive advanced breast cancer, a phase 3 trial in *The New England Journal of Medicine* reports."
 ---

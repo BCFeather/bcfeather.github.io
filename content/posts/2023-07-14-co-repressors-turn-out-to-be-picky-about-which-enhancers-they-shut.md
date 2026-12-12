@@ -1,7 +1,7 @@
 ---
 slug: "co-repressors-turn-out-to-be-picky-about-which-enhancers-they-shut"
 title: "Co-repressors turn out to be picky about which enhancers they shut"
-date: "2023-07-14T09:40:00+08:00"
+date: "2023-07-15T09:40:00+08:00"
 categories: [science]
 description: "Perturbing each co-repressor in the fly shows that every brake is wired to a distinct set of enhancers rather than silencing genes indiscriminately."
 ---

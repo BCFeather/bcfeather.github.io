@@ -1,7 +1,7 @@
 ---
 slug: "vorasidenib-delayed-progression-in-idh-mutant-grade-2-glioma-by-sixteen-months"
 title: "Vorasidenib delayed progression in IDH-mutant grade 2 glioma by sixteen months"
-date: "2023-06-04T09:30:00+08:00"
+date: "2023-06-05T09:30:00+08:00"
 categories: [science]
 description: "In grade 2 gliomas carrying an IDH mutation, vorasidenib held imaging-defined progression at bay for 27.7 months against 11.1 on placebo, INDIGO reports in *The New England Journal of Medicine*."
 ---

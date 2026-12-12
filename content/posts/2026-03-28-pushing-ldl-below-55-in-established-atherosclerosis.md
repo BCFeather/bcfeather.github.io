@@ -1,7 +1,7 @@
 ---
 slug: "pushing-ldl-below-55-in-established-atherosclerosis"
 title: "Pushing LDL below 55 in established atherosclerosis"
-date: "2026-03-28T09:20:00+08:00"
+date: "2026-03-29T09:20:00+08:00"
 categories: [science]
 description: "A Korean trial of 3,048 patients with atherosclerotic disease found fewer cardiovascular events at a target below 55 milligrams of LDL cholesterol than at a target below 70, at three years."
 ---

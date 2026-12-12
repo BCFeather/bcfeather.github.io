@@ -1,7 +1,7 @@
 ---
 slug: "glial-cells-donate-mitochondria-to-keep-sensory-neurons-alive"
 title: "Glial cells donate mitochondria to keep sensory neurons alive"
-date: "2026-02-06T09:20:00+08:00"
+date: "2026-02-07T09:20:00+08:00"
 categories: [science]
 description: "Satellite glia wrap dorsal root ganglion neurons and pass their own mitochondria across tunnelling nanotubes, a supply line that is disrupted in diabetes and that restored nerve health in mice."
 ---

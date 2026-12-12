@@ -1,7 +1,7 @@
 ---
 slug: "apple-watch-data-predict-peak-oxygen-uptake-in-a-free-living-heart-failure-cohort"
 title: "Apple Watch data predict peak oxygen uptake in a free-living heart failure cohort"
-date: "2026-03-20T11:20:00+08:00"
+date: "2026-03-21T11:20:00+08:00"
 categories: [science]
 description: "A deep learning model trained on Apple Watch data from 154 free-living heart failure patients, and validated on 63 others over a median of 94.5 days, estimates peak oxygen uptake measured by cardiopulmonary exercise testing, *Nature Medicine* reports."
 ---

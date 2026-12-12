@@ -1,7 +1,7 @@
 ---
 slug: "fertilization-breaks-proteomic-symmetry-before-the-first-division"
 title: "Fertilization breaks proteomic symmetry before the first division"
-date: "2025-12-03T10:30:00+08:00"
+date: "2025-12-04T10:30:00+08:00"
 categories: [science]
 description: "Single-cell proteomics of mouse embryos found more than three hundred asymmetrically abundant proteins dividing two-cell blastomeres into alpha and beta clusters, detectable from the zygote and oriented by the sperm entry site."
 ---

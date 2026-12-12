@@ -1,7 +1,7 @@
 ---
 slug: "a-hidden-population-of-stripped-helium-stars-appears"
 title: "A hidden population of stripped helium stars appears"
-date: "2023-12-14T09:30:00+08:00"
+date: "2023-12-15T09:30:00+08:00"
 categories: [science]
 description: "A spectroscopic survey finds a population of intermediate-mass stars that have lost their hydrogen envelopes to a binary companion, filling a gap between helium stars and the Wolf-Rayet stars that were thought to succeed them."
 ---

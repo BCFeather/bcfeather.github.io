@@ -1,7 +1,7 @@
 ---
 slug: "dna-viruses-have-invaded-the-genomes-of-single-celled-eukaryotes"
 title: "DNA viruses have invaded the genomes of single-celled eukaryotes"
-date: "2023-05-23T09:20:00+08:00"
+date: "2023-05-24T09:20:00+08:00"
 categories: [science]
 description: "A survey of unicellular eukaryote genomes finds widespread integration of DNA virus sequences, which suggests that viral insertion has been a major force in their evolution."
 ---

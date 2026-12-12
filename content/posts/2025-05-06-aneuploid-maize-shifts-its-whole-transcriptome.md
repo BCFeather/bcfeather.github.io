@@ -1,7 +1,7 @@
 ---
 slug: "aneuploid-maize-shifts-its-whole-transcriptome"
 title: "Aneuploid maize shifts its whole transcriptome"
-date: "2025-05-06T09:30:00+08:00"
+date: "2025-05-07T09:30:00+08:00"
 categories: [science]
 description: "Adding or removing a chromosome changes gene expression across the maize genome and not at the affected chromosome, a *PNAS* study reports."
 ---

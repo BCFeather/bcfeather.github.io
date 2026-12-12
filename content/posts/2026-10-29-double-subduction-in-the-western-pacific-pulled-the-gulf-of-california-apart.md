@@ -1,7 +1,7 @@
 ---
 slug: "double-subduction-in-the-western-pacific-pulled-the-gulf-of-california-apart"
 title: "Double subduction in the western Pacific pulled the Gulf of California apart"
-date: "2026-10-29T09:45:00+08:00"
+date: "2026-10-30T09:45:00+08:00"
 categories: [science]
 description: "Geodynamic models in *Science* show that reorganization of western Pacific subduction transmitted five to fifteen megapascals of tension into the Gulf of California rift."
 ---

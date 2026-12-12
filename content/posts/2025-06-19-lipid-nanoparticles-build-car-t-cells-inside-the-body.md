@@ -1,7 +1,7 @@
 ---
 slug: "lipid-nanoparticles-build-car-t-cells-inside-the-body"
 title: "Lipid nanoparticles build CAR T cells inside the body"
-date: "2025-06-19T11:08:00+08:00"
+date: "2025-06-20T11:08:00+08:00"
 categories: [science]
 description: "Targeted lipid nanoparticles delivering messenger RNA reprogrammed CD8 T cells directly in mice and monkeys, controlling tumours in humanized mice and depleting B cells in cynomolgus monkeys without ex vivo manufacture."
 ---

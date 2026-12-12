@@ -1,7 +1,7 @@
 ---
 slug: "baltos-genome-shows-what-sled-dogs-lost-in-a-century"
 title: "Balto's genome shows what sled dogs lost in a century"
-date: "2023-04-28T09:30:00+08:00"
+date: "2023-04-29T09:30:00+08:00"
 categories: [science]
 description: "DNA from the famous 1925 serum-run dog, compared with 682 modern dogs and wolves and with the Zoonomia alignment of 240 mammals, shows that his population was more diverse and less inbred than the breeds that replaced it."
 ---

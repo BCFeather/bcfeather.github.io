@@ -1,7 +1,7 @@
 ---
 slug: "the-tongue-as-an-engine-of-animal-diversity"
 title: "Tongue as an engine of animal diversity"
-date: "2023-05-26T09:15:00+08:00"
+date: "2023-05-27T09:15:00+08:00"
 categories: [science]
 description: "A survey argues that the tongue, an organ usually treated as an accessory, has shaped how animals feed, breathe and sense, and that its variation tracks major evolutionary transitions."
 ---

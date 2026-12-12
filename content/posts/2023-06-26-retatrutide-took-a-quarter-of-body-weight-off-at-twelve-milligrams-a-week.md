@@ -1,7 +1,7 @@
 ---
 slug: "retatrutide-took-a-quarter-of-body-weight-off-at-twelve-milligrams-a-week"
 title: "Retatrutide took a quarter of body weight off at twelve milligrams a week"
-date: "2023-06-26T08:50:00+08:00"
+date: "2023-06-27T08:50:00+08:00"
 categories: [science]
 description: "The triple agonist retatrutide lowered body weight by 24.2 per cent at 48 weeks in adults with obesity, a phase 2 trial in *The New England Journal of Medicine* reports."
 ---

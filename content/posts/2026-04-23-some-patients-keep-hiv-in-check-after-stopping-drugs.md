@@ -1,7 +1,7 @@
 ---
 slug: "some-patients-keep-hiv-in-check-after-stopping-drugs"
 title: "Some patients keep HIV in check after stopping drugs"
-date: "2026-04-23T09:20:00+08:00"
+date: "2026-04-24T09:20:00+08:00"
 categories: [science]
 description: "People who control HIV after stopping antiretroviral therapy show broad expansion of stemlike CD8 T cells and a less diverse viral reservoir, pointing to what a functional cure would need to copy."
 ---

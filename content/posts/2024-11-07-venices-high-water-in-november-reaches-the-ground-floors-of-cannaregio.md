@@ -4,7 +4,9 @@ title: "Venice's high water in November reaches the ground floors of Cannaregio"
 date: "2024-11-07T09:55:00+08:00"
 categories: [essay]
 description: "High water in Venice arrives with the tide and the wind, and in November the two combine often enough that the sirens sound several times a week."
----High water in Venice arrives with the tide and the wind, and in November the two combine often enough that the sirens sound several times a week. The acqua alta is announced by a warning that rises through the city on a scale from sixty centimetres to a hundred and forty, while the shopkeepers along the canals put out their boards and their rubber boots when the forecast passes a hundred and ten. In Cannaregio the water comes up through the drains in the campi and stands in the calli for two or three hours before it drains again.
+---
+
+High water in Venice arrives with the tide and the wind, and in November the two combine often enough that the sirens sound several times a week. The acqua alta is announced by a warning that rises through the city on a scale from sixty centimetres to a hundred and forty, while the shopkeepers along the canals put out their boards and their rubber boots when the forecast passes a hundred and ten. In Cannaregio the water comes up through the drains in the campi and stands in the calli for two or three hours before it drains again.
 
 The barriers that were built to keep the lagoon out were used for the first time in October 2020. They have been raised more often in each year since. The MOSE works by inflating a row of yellow gates on the sea bed at the three inlets. The lagoon is closed to the tide when the forecast reaches a hundred and ten centimetres. The system protects the city from the kind of flood that filled St Mark's in 2019, when the water reached a hundred and eighty-seven centimetres, and it has been criticised for the cost of operating it.
 

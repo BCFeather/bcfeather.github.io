@@ -1,7 +1,7 @@
 ---
 slug: "extratropical-forest-fires-overtook-the-decline-in-the-tropics"
 title: "Extratropical forest fires overtook the decline in the tropics"
-date: "2024-10-18T09:40:00+08:00"
+date: "2024-10-19T09:40:00+08:00"
 categories: [science]
 description: "Grouping forest ecoregions into 12 pyromes showed fire emissions tripling in one extratropical zone and lifting global forest fire carbon by 60 per cent since 2001."
 ---

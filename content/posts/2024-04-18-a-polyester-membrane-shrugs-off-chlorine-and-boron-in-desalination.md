@@ -1,7 +1,7 @@
 ---
 slug: "a-polyester-membrane-shrugs-off-chlorine-and-boron-in-desalination"
 title: "A polyester membrane shrugs off chlorine and boron in desalination"
-date: "2024-04-18T09:03:00+08:00"
+date: "2024-04-19T09:03:00+08:00"
 categories: [technology]
 description: "Replacing the polyamide skin of a reverse osmosis membrane with a designed polyester produced complete chlorine resistance, high boron rejection and a smooth surface that resists fouling, without losing water permeability."
 ---

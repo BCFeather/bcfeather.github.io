@@ -1,7 +1,7 @@
 ---
 slug: "filling-in-the-metabolome-with-a-manifold"
 title: "Manifold fitting recovers metabolic subgroups from missing biobank values"
-date: "2025-04-22T09:50:00+08:00"
+date: "2025-04-23T09:50:00+08:00"
 categories: [science]
 description: "A method in *PNAS* fits the geometry of metabolic measurements across a biobank cohort, recovering structure that missing values would otherwise hide."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "teclistamab-moves-earlier-in-multiple-myeloma"
 title: "Teclistamab moves earlier in multiple myeloma"
-date: "2026-05-29T09:20:00+08:00"
+date: "2026-05-30T09:20:00+08:00"
 categories: [science]
 description: "A phase 3 trial reported in *The New England Journal of Medicine* finds that teclistamab beats standard combinations in patients with one to three previous lines of myeloma therapy."
 ---

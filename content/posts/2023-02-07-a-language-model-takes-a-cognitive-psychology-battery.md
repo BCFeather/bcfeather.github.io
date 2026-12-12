@@ -1,7 +1,7 @@
 ---
 slug: "a-language-model-takes-a-cognitive-psychology-battery"
 title: "A language model takes a cognitive psychology battery"
-date: "2023-02-07T09:15:00+08:00"
+date: "2023-02-08T09:15:00+08:00"
 categories: [science]
 description: "GPT-3 reproduces human-like patterns in some classic cognitive psychology experiments and fails in others, which tests whether language models can stand in for participants."
 ---

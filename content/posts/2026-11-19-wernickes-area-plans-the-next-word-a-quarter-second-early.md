@@ -1,7 +1,7 @@
 ---
 slug: "wernickes-area-plans-the-next-word-a-quarter-second-early"
 title: "Wernicke's area plans the next word a quarter second early"
-date: "2026-11-19T09:15:00+08:00"
+date: "2026-11-20T09:15:00+08:00"
 categories: [science]
 description: "A subzone of Wernicke's area activates a quarter of a second before speech and codes whole upcoming words, a San Francisco team reports in *Science*."
 ---

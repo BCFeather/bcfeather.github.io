@@ -1,7 +1,7 @@
 ---
 slug: "crispri-in-human-ipsc-neurons-finds-ufmylation-and-crl5socs4-controlling-tau-oligomers"
 title: "CRISPRi in human iPSC neurons finds UFMylation and CRL5SOCS4 controlling tau oligomers"
-date: "2026-01-28T09:10:00+08:00"
+date: "2026-01-29T09:10:00+08:00"
 categories: [science]
 description: "A genome-wide CRISPRi screen in iPSC-derived neurons identifies UFMylation, GPI anchor biosynthesis and the ligase CRL5SOCS4 as controls of tau oligomer levels, reported in *Cell*."
 ---

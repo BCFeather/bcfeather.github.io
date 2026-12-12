@@ -1,7 +1,7 @@
 ---
 slug: "a-91-amino-acid-miniprotein-inhibited-myc-in-a-22-patient-phase-1-cancer-trial"
 title: "A 91-amino-acid miniprotein inhibited MYC in a 22-patient phase 1 cancer trial"
-date: "2024-02-06T11:20:00+08:00"
+date: "2024-02-07T11:20:00+08:00"
 categories: [science]
 description: "OMO-103, a miniprotein designed to block the MYC transcription factor, was given weekly to 22 patients with advanced solid tumours, produced grade 1 infusion reactions in ten, one dose-limiting toxicity at the fifth dose level and a serum half-life of 40 hours, in *Nature Medicine*."
 ---

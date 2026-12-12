@@ -1,7 +1,7 @@
 ---
 slug: "enfortumab-vedotin-and-pembrolizumab-doubled-progression-free-survival-in-untreated-urothelial-cancer"
 title: "Enfortumab vedotin with pembrolizumab doubled progression-free survival in untreated urothelial cancer"
-date: "2024-03-01T08:40:00+08:00"
+date: "2024-03-02T08:40:00+08:00"
 categories: [science]
 description: "Enfortumab vedotin and pembrolizumab beat platinum chemotherapy on progression-free survival in a trial of 886 patients with untreated advanced urothelial cancer, the group reports in *The New England Journal of Medicine*."
 ---

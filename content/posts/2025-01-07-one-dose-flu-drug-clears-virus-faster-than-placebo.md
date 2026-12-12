@@ -1,7 +1,7 @@
 ---
 slug: "one-dose-flu-drug-clears-virus-faster-than-placebo"
 title: "One dose of a new flu drug clears virus faster than placebo"
-date: "2025-01-07T09:20:00+08:00"
+date: "2025-01-08T09:20:00+08:00"
 categories: [science]
 description: "A single oral dose of suraxavir marboxil shortened the time to symptom relief and cut viral shedding in adults and adolescents with uncomplicated influenza, a phase 3 trial in *Nature Medicine* finds."
 ---

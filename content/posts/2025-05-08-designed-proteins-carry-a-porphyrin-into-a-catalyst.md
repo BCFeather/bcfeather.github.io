@@ -1,7 +1,7 @@
 ---
 slug: "designed-proteins-carry-a-porphyrin-into-a-catalyst"
 title: "Designed proteins carry a porphyrin into a catalyst"
-date: "2025-05-08T09:55:00+08:00"
+date: "2025-05-09T09:55:00+08:00"
 categories: [science]
 description: "De novo proteins built around a porphyrin catalyse stereoselective reactions, a *Science* paper reports, showing that a cofactor can be designed into a scaffold."
 ---

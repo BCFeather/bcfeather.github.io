@@ -1,7 +1,7 @@
 ---
 slug: "adapted-language-models-write-better-clinical-summaries-than-doctors"
 title: "Adapted language models write better clinical summaries than doctors"
-date: "2024-02-27T09:03:00+08:00"
+date: "2024-02-28T09:03:00+08:00"
 categories: [technology]
 description: "Across six datasets and four clinical tasks, domain-adapted language models produced summaries that ten physicians preferred to human-written ones for completeness and correctness."
 ---

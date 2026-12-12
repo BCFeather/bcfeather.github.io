@@ -1,7 +1,7 @@
 ---
 slug: "bak-and-bax-open-a-second-exit-that-lets-mitochondrial-dna-out"
 title: "DNA leaves the mitochondrion through a second pore of its own"
-date: "2026-10-22T09:25:00+08:00"
+date: "2026-10-23T09:25:00+08:00"
 categories: [science]
 description: "Biochemistry in *Science* separates the pore that releases cytochrome c from a larger complex that releases mitochondrial DNA and kills cells without caspases."
 ---

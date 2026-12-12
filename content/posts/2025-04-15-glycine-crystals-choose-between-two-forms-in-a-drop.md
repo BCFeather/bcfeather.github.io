@@ -1,7 +1,7 @@
 ---
 slug: "glycine-crystals-choose-between-two-forms-in-a-drop"
 title: "A salt redirects glycine nucleation through a metastable form"
-date: "2025-04-15T09:55:00+08:00"
+date: "2025-04-16T09:55:00+08:00"
 categories: [science]
 description: "Which polymorph of glycine nucleates from a water and salt solution depends on a metastable phase, work in *PNAS* reports, with the salt acting on the pathway rather than on the product."
 ---

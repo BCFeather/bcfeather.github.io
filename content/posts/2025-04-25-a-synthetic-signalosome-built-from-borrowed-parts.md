@@ -1,7 +1,7 @@
 ---
 slug: "a-synthetic-signalosome-built-from-borrowed-parts"
 title: "Bacterial helices and amyloid peptides can replace the myddosome core"
-date: "2025-04-25T09:35:00+08:00"
+date: "2025-04-26T09:35:00+08:00"
 categories: [science]
 description: "Replacing the myddosome with bacterial sequences or amyloid peptides yields a signalling assembly that still works, work in *Science* reports, and the swap identifies what the structure was for."
 ---

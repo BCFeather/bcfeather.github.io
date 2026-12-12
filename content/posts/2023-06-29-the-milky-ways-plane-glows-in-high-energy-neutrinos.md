@@ -1,7 +1,7 @@
 ---
 slug: "the-milky-ways-plane-glows-in-high-energy-neutrinos"
 title: "The Milky Way's plane glows in high-energy neutrinos"
-date: "2023-06-29T09:35:00+08:00"
+date: "2023-06-30T09:35:00+08:00"
 categories: [science]
 description: "A machine-learning search of ten years of IceCube data finds neutrino emission from the Galactic plane at 4.5 sigma, the first evidence that the Milky Way itself produces high-energy neutrinos."
 ---

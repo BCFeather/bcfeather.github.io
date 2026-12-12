@@ -1,7 +1,7 @@
 ---
 slug: "deleting-astn2-shifts-social-behaviour-in-mice"
 title: "Deleting Astn2 shifts social behaviour and cerebellar anatomy in mice"
-date: "2024-08-20T09:30:00+08:00"
+date: "2024-08-21T09:30:00+08:00"
 categories: [science]
 description: "Mice lacking the gene *Astn2* show social and behavioural changes that resemble autism spectrum features, a study in *PNAS* reports."
 ---

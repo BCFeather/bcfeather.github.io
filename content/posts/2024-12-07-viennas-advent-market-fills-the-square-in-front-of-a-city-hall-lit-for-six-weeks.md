@@ -4,7 +4,9 @@ title: "Vienna's Advent market fills the square in front of a city hall lit for 
 date: "2024-12-07T09:20:00+08:00"
 categories: [essay]
 description: "The square in front of the Rathaus in Vienna is filled with wooden stalls from the middle of November, and the trees that line it are hung with lights that are switched on at dusk and left until ten."
----The square in front of the Rathaus in Vienna is filled with wooden stalls from the middle of November. The trees that line it are hung with lights that are switched on at dusk and left until ten. The market is one of a dozen that the city licenses. The one in front of the city hall is the largest, with an ice rink, a curling sheet and a stage that holds a choir every evening. The stalls sell punch, roasted chestnuts and ornaments. The smell of the punch carries across the ring road.
+---
+
+The square in front of the Rathaus in Vienna is filled with wooden stalls from the middle of November. The trees that line it are hung with lights that are switched on at dusk and left until ten. The market is one of a dozen that the city licenses. The one in front of the city hall is the largest, with an ice rink, a curling sheet and a stage that holds a choir every evening. The stalls sell punch, roasted chestnuts and ornaments. The smell of the punch carries across the ring road.
 
 Behind the market stands a building finished in 1883, when the emperor ordered the medieval walls demolished and a boulevard built around the inner city. The Ringstrasse that followed was lined with the parliament, the university, the opera and the city hall. The style that the architects chose was a Gothic revival that the emperor is said to have disliked. The square in front of it was laid out as a garden, and the market that occupies it now began as a small fair in the 1970s.
 

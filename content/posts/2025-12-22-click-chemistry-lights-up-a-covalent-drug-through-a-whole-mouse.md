@@ -1,7 +1,7 @@
 ---
 slug: "click-chemistry-lights-up-a-covalent-drug-through-a-whole-mouse"
 title: "Click chemistry lights up a covalent drug through a whole mouse"
-date: "2025-12-22T10:20:00+08:00"
+date: "2025-12-23T10:20:00+08:00"
 categories: [science]
 description: "A tissue-clearing method called vCATCH labels covalently bound cancer drugs throughout an intact adult mouse at cellular resolution, and it recovered the known targets of afatinib and ibrutinib plus sites that were not known."
 ---

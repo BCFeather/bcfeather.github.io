@@ -1,7 +1,7 @@
 ---
 slug: "watching-the-brain-s-oxygen-does-not-help-the-smallest-babies"
 title: "Watching the brain's oxygen does not help the smallest babies"
-date: "2023-04-20T09:25:00+08:00"
+date: "2023-04-21T09:25:00+08:00"
 categories: [science]
 description: "Guiding treatment by cerebral oximetry in the first three days after birth did not reduce death or severe brain injury in extremely preterm infants."
 ---

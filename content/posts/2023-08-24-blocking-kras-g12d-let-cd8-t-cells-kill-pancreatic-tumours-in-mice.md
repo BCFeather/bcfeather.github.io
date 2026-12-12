@@ -1,7 +1,7 @@
 ---
 slug: "blocking-kras-g12d-let-cd8-t-cells-kill-pancreatic-tumours-in-mice"
 title: "Blocking KRAS G12D let CD8 T cells kill pancreatic tumours in mice"
-date: "2023-08-24T10:50:00+08:00"
+date: "2023-08-25T10:50:00+08:00"
 categories: [science]
 description: "MRTX1133, a non-covalent KRASG12D inhibitor, shrank early and advanced pancreatic tumours across 16 models, and regression required CD8 T cells and was enhanced by checkpoint blockade, *Cancer Cell* reports."
 ---

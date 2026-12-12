@@ -1,7 +1,7 @@
 ---
 slug: "gene-therapy-holds-for-years-in-sickle-cell-disease-and-thalassaemia"
 title: "Gene therapy holds for years in sickle cell disease and thalassaemia"
-date: "2022-01-24T11:47:00+08:00"
+date: "2022-01-25T11:47:00+08:00"
 categories: [science]
 description: "Seven patients with sickle cell disease or transfusion-dependent beta thalassaemia treated with lentiviral gene therapy four to eight years earlier show no product-related adverse events, with sustained clinical remission in two of the three sickle cell patients."
 ---

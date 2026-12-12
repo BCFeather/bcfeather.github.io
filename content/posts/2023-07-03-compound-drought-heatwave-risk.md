@@ -1,7 +1,7 @@
 ---
 slug: "compound-drought-heatwave-risk"
 title: "Compound droughts and heatwaves will pile up across a fifth of the land"
-date: "2023-07-03T09:20:00+08:00"
+date: "2023-07-04T09:20:00+08:00"
 categories: [science]
 description: "High-end climate projections suggest that roughly a fifth of global land could see about two compound drought and heatwave events a year lasting around twenty-five days by the late century, a study in *PNAS* finds."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "assembly-of-the-human-ribosome-comes-into-view"
 title: "Assembly of the human ribosome comes into view"
-date: "2023-07-14T09:35:00+08:00"
+date: "2023-07-15T09:35:00+08:00"
 categories: [science]
 description: "Structures of assembling particles place each factor at a stage of human ribosome biogenesis and show where the eukaryotic process diverges from the bacterial one."
 ---

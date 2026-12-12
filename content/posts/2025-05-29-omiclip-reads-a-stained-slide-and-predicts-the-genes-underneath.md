@@ -1,7 +1,7 @@
 ---
 slug: "omiclip-reads-a-stained-slide-and-predicts-the-genes-underneath"
 title: "OmiCLIP reads a stained slide and predicts the genes underneath"
-date: "2025-05-29T11:35:00+08:00"
+date: "2025-05-30T11:35:00+08:00"
 categories: [technology]
 description: "A model trained on 2.2 million paired tissue images and transcriptomes across 32 organs links routine histology to spatial gene expression, and its Loki platform matches 22 competing models on five kinds of task."
 ---

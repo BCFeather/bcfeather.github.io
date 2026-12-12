@@ -1,7 +1,7 @@
 ---
 slug: "restrictive-fluids-in-sepsis-do-not-raise-or-lower-mortality"
 title: "Restrictive fluids in sepsis do not raise or lower mortality"
-date: "2023-01-21T09:30:00+08:00"
+date: "2023-01-22T09:30:00+08:00"
 categories: [science]
 description: "Restrictive fluids with earlier vasopressors give the same 90-day mortality as a liberal strategy in sepsis-induced hypotension, *The New England Journal of Medicine* reports."
 ---

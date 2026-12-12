@@ -1,7 +1,7 @@
 ---
 slug: "anticoagulation-for-the-patients-who-fall-between-the-guidelines"
 title: "Anticoagulation for the patients who fall between the guidelines"
-date: "2026-08-28T09:20:00+08:00"
+date: "2026-08-29T09:20:00+08:00"
 categories: [science]
 description: "In a Korean trial, direct oral anticoagulants cut the composite of stroke, embolism, major bleeding or cardiovascular death at 24 months from 1.5 to 0.5 per cent in atrial fibrillation with intermediate risk."
 ---

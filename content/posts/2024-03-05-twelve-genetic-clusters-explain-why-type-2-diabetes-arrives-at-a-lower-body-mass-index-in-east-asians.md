@@ -1,7 +1,7 @@
 ---
 slug: "twelve-genetic-clusters-explain-why-type-2-diabetes-arrives-at-a-lower-body-mass-index-in-east-asians"
 title: "Twelve genetic clusters explain why type 2 diabetes arrives at a lower body mass index in East Asians"
-date: "2024-03-05T09:15:00+08:00"
+date: "2024-03-06T09:15:00+08:00"
 categories: [science]
 description: "Clustering 650 variants and 110 traits across 1.4 million people produced twelve groups of type 2 diabetes risk, and adjusting for them raised the body mass index at which East Asians reach European levels of risk to 28.5, the authors report in *Nature Medicine*."
 ---

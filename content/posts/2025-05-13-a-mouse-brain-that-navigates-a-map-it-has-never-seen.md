@@ -1,7 +1,7 @@
 ---
 slug: "a-mouse-brain-that-navigates-a-map-it-has-never-seen"
 title: "A mouse brain that navigates a map it has never seen"
-date: "2025-05-13T09:25:00+08:00"
+date: "2025-05-14T09:25:00+08:00"
 categories: [science]
 description: "Neural recordings in *PNAS* show how a mouse represents a map-based route when the map is abstract rather than spatial."
 ---

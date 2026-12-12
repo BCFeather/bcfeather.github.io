@@ -1,7 +1,7 @@
 ---
 slug: "the-structure-of-an-influenza-ribonucleoprotein-complex"
 title: "The structure of an influenza ribonucleoprotein complex"
-date: "2025-05-15T09:20:00+08:00"
+date: "2025-05-16T09:20:00+08:00"
 categories: [science]
 description: "A structure of the influenza ribonucleoprotein in *Science* shows how the viral genome is packaged, and compounds that disrupt the assembly inhibit the virus."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "universal-vortex-formation-time-replaces-the-strouhal-number"
 title: "A universal vortex formation time replaces the Strouhal number"
-date: "2025-08-29T08:40:00+08:00"
+date: "2025-08-30T08:40:00+08:00"
 categories: [science]
 description: "Measured from the leading-edge vortex rather than from wingbeat frequency, the time a vortex takes to form turns out to be nearly the same for insects, birds and flapping drones."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "benralizumab-matched-mepolizumab-for-remission-in-eosinophilic-granulomatosis"
 title: "Benralizumab matched mepolizumab for remission in eosinophilic granulomatosis"
-date: "2024-02-23T10:50:00+08:00"
+date: "2024-02-24T10:50:00+08:00"
 categories: [science]
 description: "In a 140-patient noninferiority trial, benralizumab at 30 mg every four weeks produced remission in 59 per cent of patients with eosinophilic granulomatosis with polyangiitis against 56 per cent with mepolizumab at 300 mg, meeting the prespecified margin, in *The New England Journal of Medicine*."
 ---

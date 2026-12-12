@@ -1,7 +1,7 @@
 ---
 slug: "orforglipron-and-a-gut-bacterium-each-hold-lost-weight-in-place"
 title: "Orforglipron and a gut bacterium each hold lost weight in place"
-date: "2026-05-13T09:10:00+08:00"
+date: "2026-05-14T09:10:00+08:00"
 categories: [science]
 description: "Two randomized trials in *Nature Medicine* find that a daily oral GLP-1 pill preserved most of the weight lost on injectable drugs, and that a pasteurized strain of *Akkermansia muciniphila* cut regain after dieting."
 ---

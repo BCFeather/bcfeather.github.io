@@ -1,7 +1,7 @@
 ---
 slug: "shared-cryptic-peptides-as-targets-in-pancreatic-cancer"
 title: "Shared cryptic peptides as targets in pancreatic cancer"
-date: "2025-05-08T09:58:00+08:00"
+date: "2025-05-09T09:58:00+08:00"
 categories: [science]
 description: "Pancreatic tumours display peptides translated from non-canonical reading frames that recur across patients, a *Science* report describes, and the recurrence is what makes them candidate targets."
 ---

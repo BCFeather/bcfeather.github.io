@@ -1,7 +1,7 @@
 ---
 slug: "theropods-grew-huge-by-growing-faster-and-growing-longer"
 title: "Theropods grew huge by growing faster and growing longer"
-date: "2023-02-23T11:45:00+08:00"
+date: "2023-02-24T11:45:00+08:00"
 categories: [science]
 description: "A phylogenetic comparison of growth curves across non-avian theropods finds that changes in growth rate and changes in growth duration contributed almost equally to the group's thousandfold range in body mass."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "gut-lactobacillus-johnsonii-turns-tryptophan-into-oxindole-to-calm-acute-lung-injury"
 title: "Gut Lactobacillus johnsonii turns tryptophan into oxindole to calm acute lung injury"
-date: "2026-02-27T11:40:00+08:00"
+date: "2026-02-28T11:40:00+08:00"
 categories: [science]
 description: "Tryptophan fed to mice is converted by *Lactobacillus johnsonii* into oxindole, which enters lung macrophages and suppresses CXCL13, *PNAS* reports."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "glia-carry-the-memory-of-a-bad-experience"
 title: "Glia carry the memory of a bad experience"
-date: "2023-12-15T09:15:00+08:00"
+date: "2023-12-16T09:15:00+08:00"
 categories: [science]
 description: "In *Drosophila*, astrocytes and cortex glia signal negative valence during aversive learning, and blocking that signal prevents the fly from remembering which odour predicted a shock."
 ---

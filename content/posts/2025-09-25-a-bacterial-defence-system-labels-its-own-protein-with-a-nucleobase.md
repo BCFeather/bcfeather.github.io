@@ -1,7 +1,7 @@
 ---
 slug: "a-bacterial-defence-system-labels-its-own-protein-with-a-nucleobase"
 title: "A bacterial defence system labels its own protein with a nucleobase"
-date: "2025-09-25T12:40:00+08:00"
+date: "2025-09-26T12:40:00+08:00"
 categories: [science]
 description: "Type IV CBASS immunity requires Cap9 and Cap10 to attach a 7-deazaguanine to the N-terminus of a signalling enzyme, a modification that had not been seen in bacteria."
 ---

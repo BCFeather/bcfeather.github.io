@@ -1,7 +1,7 @@
 ---
 slug: "macrophage-adhesion-holds-stem-cells-in-the-niche"
 title: "Macrophage adhesion holds blood stem cells in the marrow niche"
-date: "2024-08-08T10:55:00+08:00"
+date: "2024-08-09T10:55:00+08:00"
 categories: [science]
 description: "Adhesion between bone marrow macrophages and blood stem cells holds the stem cells in their niche, according to a report in *Science*."
 ---

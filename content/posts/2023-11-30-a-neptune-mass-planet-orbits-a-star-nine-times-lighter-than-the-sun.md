@@ -1,7 +1,7 @@
 ---
 slug: "a-neptune-mass-planet-orbits-a-star-nine-times-lighter-than-the-sun"
 title: "A Neptune-mass planet orbits a star nine times lighter than the Sun"
-date: "2023-11-30T10:50:00+08:00"
+date: "2023-11-30T23:40:00+08:00"
 categories: [science]
 description: "Radial velocity measurements find a planet of at least 13.2 Earth masses on a 3.7-day orbit around LHS 3154, a star with about a ninth of the Sun's mass, and simulations say that neither core accretion nor gravitational instability should have produced it."
 ---

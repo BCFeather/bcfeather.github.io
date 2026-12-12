@@ -1,7 +1,7 @@
 ---
 slug: "replay-sequences-assemble-a-puzzle-from-its-pieces"
 title: "Replay sequences assemble a puzzle from its pieces"
-date: "2023-10-06T09:20:00+08:00"
+date: "2023-10-07T09:20:00+08:00"
 categories: [science]
 description: "A Cell study of people solving compositional puzzles finds that the hippocampus and the prefrontal cortex replay the elements in ordered sequences, each sequence acting as a hypothesis about how the parts fit together."
 ---

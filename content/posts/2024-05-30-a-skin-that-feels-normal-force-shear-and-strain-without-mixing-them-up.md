@@ -1,7 +1,7 @@
 ---
 slug: "a-skin-that-feels-normal-force-shear-and-strain-without-mixing-them-up"
 title: "A skin that feels normal force, shear and strain without mixing them up"
-date: "2024-05-30T09:03:00+08:00"
+date: "2024-05-31T09:03:00+08:00"
 categories: [technology]
 description: "A three-dimensional arrangement of sensing elements that mimics Merkel cells and Ruffini endings separated normal force, shear and strain in one patch, and let a robot judge the ripeness of fruit by touch."
 ---

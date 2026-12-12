@@ -1,7 +1,7 @@
 ---
 slug: "ketamine-needs-one-brainstem-population"
 title: "Ketamine needs one brainstem population to lift depression"
-date: "2024-08-08T10:20:00+08:00"
+date: "2024-08-09T10:20:00+08:00"
 categories: [science]
 description: "Dissecting ketamine's rapid antidepressant action in *Science* points to a specific population of neurons rather than to the drug's known receptor alone."
 ---

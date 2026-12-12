@@ -1,7 +1,7 @@
 ---
 slug: "bitcoin-as-legal-tender-buys-few-things-in-el-salvador"
 title: "Bitcoin as legal tender buys few things in El Salvador"
-date: "2023-12-22T12:10:00+08:00"
+date: "2023-12-23T12:10:00+08:00"
 categories: [economy]
 description: "A survey and wallet data from El Salvador find that most residents tried the government wallet once, few use bitcoin for purchases, and the currency that circulates remains the dollar."
 ---

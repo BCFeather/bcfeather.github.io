@@ -1,7 +1,7 @@
 ---
 slug: "gibbon-genomes-put-the-extinct-junzi-inside-nomascus-and-find-a-short-deletion-behind-long-arms"
 title: "Gibbon genomes put the extinct Junzi inside Nomascus and find a short deletion behind long arms"
-date: "2025-11-07T10:20:00+08:00"
+date: "2025-11-08T10:20:00+08:00"
 categories: [science]
 description: "Chromosome-level genomes for eighteen gibbon species and mitochondrial genomes from three ancient samples resolved the family tree, reclassified the extinct Junzi imperialis and linked a 205-base deletion near SHH to the elongated limbs."
 ---

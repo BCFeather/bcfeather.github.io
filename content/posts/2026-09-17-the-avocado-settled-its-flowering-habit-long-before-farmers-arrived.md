@@ -1,7 +1,7 @@
 ---
 slug: "the-avocado-settled-its-flowering-habit-long-before-farmers-arrived"
 title: "Avocado settled its flowering habit long before farmers arrived"
-date: "2026-09-17T09:20:00+08:00"
+date: "2026-09-18T09:20:00+08:00"
 categories: [science]
 description: "A survey of 374 avocado trees found two deeply divergent haplotypes of the transcription factor SDMYB on chromosome 10, evidence that flowering time has been under balancing selection for a very long time."
 ---

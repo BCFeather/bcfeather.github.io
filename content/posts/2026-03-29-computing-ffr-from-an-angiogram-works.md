@@ -1,7 +1,7 @@
 ---
 slug: "computing-ffr-from-an-angiogram-works"
 title: "Computing FFR from an angiogram works"
-date: "2026-03-29T09:20:00+08:00"
+date: "2026-03-30T09:20:00+08:00"
 categories: [science]
 description: "A trial of 1,930 patients found that a fractional flow reserve derived from coronary angiography alone guided stenting as well as a pressure wire, sparing patients the wire and its risks."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "a-quantum-network-links-many-chips"
 title: "Quantum network links many chips"
-date: "2023-07-14T09:30:00+08:00"
+date: "2023-07-15T09:30:00+08:00"
 categories: [science]
 description: "Photonic chips joined by low-loss waveguides distribute entanglement that can be retrieved and used, a step towards a machine assembled from modules."
 ---

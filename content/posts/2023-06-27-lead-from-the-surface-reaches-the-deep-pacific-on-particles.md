@@ -1,7 +1,7 @@
 ---
 slug: "lead-from-the-surface-reaches-the-deep-pacific-on-particles"
 title: "Lead from the surface reaches the deep Pacific on particles"
-date: "2023-06-27T09:30:00+08:00"
+date: "2023-06-28T09:30:00+08:00"
 categories: [science]
 description: "Measurements and modelling show that lead deposited at the ocean surface is carried to the deep Pacific by sinking particles."
 ---

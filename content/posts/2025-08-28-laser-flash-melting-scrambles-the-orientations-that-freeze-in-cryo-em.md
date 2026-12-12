@@ -1,7 +1,7 @@
 ---
 slug: "laser-flash-melting-scrambles-the-orientations-that-freeze-in-cryo-em"
 title: "Laser flash melting scrambles the orientations that freeze in cryo-EM"
-date: "2025-08-28T08:50:00+08:00"
+date: "2025-08-29T08:50:00+08:00"
 categories: [science]
 description: "Brief laser heating that melts and revitrifies a cryo-EM sample redistributes protein orientations, recovering the views that adsorption to the air-water interface had removed."
 ---

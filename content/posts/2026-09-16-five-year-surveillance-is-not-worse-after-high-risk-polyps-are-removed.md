@@ -1,7 +1,7 @@
 ---
 slug: "five-year-surveillance-is-not-worse-after-high-risk-polyps-are-removed"
 title: "Five-year surveillance is not worse after high-risk polyps are removed"
-date: "2026-09-16T09:20:00+08:00"
+date: "2026-09-17T09:20:00+08:00"
 categories: [science]
 description: "An interim analysis of 10,799 patients found 0.77 per cent developed colorectal cancer with five-year surveillance against 0.82 with three-year, meeting the noninferiority margin."
 ---

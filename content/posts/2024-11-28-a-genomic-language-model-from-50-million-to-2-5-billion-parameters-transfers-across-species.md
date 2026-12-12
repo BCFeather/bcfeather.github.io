@@ -1,7 +1,7 @@
 ---
 slug: "a-genomic-language-model-from-50-million-to-2-5-billion-parameters-transfers-across-species"
 title: "A genomic language model from 50 million to 2.5 billion parameters transfers across species"
-date: "2024-11-28T09:03:00+08:00"
+date: "2024-11-29T09:03:00+08:00"
 categories: [technology]
 description: "The Nucleotide Transformer was pretrained on 3,202 human genomes and 850 genomes from other species, learns regulatory elements without supervision and fine-tunes cheaply on small labelled sets."
 ---

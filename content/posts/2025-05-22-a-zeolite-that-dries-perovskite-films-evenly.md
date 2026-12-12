@@ -1,7 +1,7 @@
 ---
 slug: "a-zeolite-that-dries-perovskite-films-evenly"
 title: "A zeolite that dries perovskite films evenly"
-date: "2025-05-22T09:20:00+08:00"
+date: "2025-05-23T09:20:00+08:00"
 categories: [science]
 description: "A laminar airflow head designed with computational fluid dynamics dries perovskite films uniformly over a square metre, a *Science* paper reports, and modules made that way passed a year outdoors."
 ---

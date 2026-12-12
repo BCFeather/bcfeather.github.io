@@ -1,7 +1,7 @@
 ---
 slug: "pulsed-field-ablation-avoids-most-of-the-collateral-damage-of-thermal-ablation"
 title: "Pulsed field ablation avoids most of the collateral damage of thermal ablation"
-date: "2024-07-01T10:03:00+08:00"
+date: "2024-07-02T10:03:00+08:00"
 categories: [science]
 description: "A registry of 17,642 atrial fibrillation ablations found no oesophageal injury or pulmonary vein stenosis and a major complication rate of about one per cent."
 ---

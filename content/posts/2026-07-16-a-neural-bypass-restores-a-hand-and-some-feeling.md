@@ -1,7 +1,7 @@
 ---
 slug: "a-neural-bypass-restores-a-hand-and-some-feeling"
 title: "Neural bypass restores a hand, and some feeling"
-date: "2026-07-16T09:20:00+08:00"
+date: "2026-07-17T09:20:00+08:00"
 categories: [science]
 description: "Brain signals driving a stimulator let a man with tetraplegia move his hand and feel touch, with some gains persisting after the device was switched off."
 ---

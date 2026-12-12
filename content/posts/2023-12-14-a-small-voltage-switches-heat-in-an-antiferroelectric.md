@@ -1,7 +1,7 @@
 ---
 slug: "a-small-voltage-switches-heat-in-an-antiferroelectric"
 title: "A small voltage switches heat in an antiferroelectric"
-date: "2023-12-14T12:30:00+08:00"
+date: "2023-12-15T12:30:00+08:00"
 categories: [science]
 description: "A field-driven transition in lead zirconate changes the thermal conductivity by a large factor at a low voltage, giving an electrocaloric material a switching ratio that solid-state cooling has needed."
 ---

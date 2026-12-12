@@ -1,7 +1,7 @@
 ---
 slug: "cord-blood-car19-nk-cells-give-48-6-per-cent-response-without-cytokine-release-syndrome"
 title: "Cord-blood CAR19/IL-15 NK cells give a 48.6 per cent response in B cell cancers without cytokine release syndrome"
-date: "2024-01-18T10:40:00+08:00"
+date: "2024-01-19T10:40:00+08:00"
 categories: [science]
 description: "A phase 1/2 trial of off-the-shelf cord-blood natural killer cells carrying an anti-CD19 receptor and interleukin-15 reports a response rate of 48.6 per cent at day 30 and day 100 in 37 patients with B cell malignancies, in *Nature Medicine*."
 ---

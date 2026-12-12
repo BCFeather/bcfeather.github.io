@@ -1,7 +1,7 @@
 ---
 slug: "tdm1-extends-survival-in-residual-her2-breast-cancer"
 title: "T-DM1 extends survival in residual HER2 breast cancer"
-date: "2025-01-15T09:20:00+08:00"
+date: "2025-01-16T09:20:00+08:00"
 categories: [science]
 description: "Seven years of follow-up from the KATHERINE trial show that trastuzumab emtansine, given to women with residual disease after neoadjuvant therapy, reduced the risk of death by a third compared with trastuzumab alone."
 ---

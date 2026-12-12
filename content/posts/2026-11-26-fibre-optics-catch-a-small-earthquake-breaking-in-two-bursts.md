@@ -1,7 +1,7 @@
 ---
 slug: "fibre-optics-catch-a-small-earthquake-breaking-in-two-bursts"
 title: "Fibre optics catch a small earthquake breaking in two bursts"
-date: "2026-11-26T09:50:00+08:00"
+date: "2026-11-27T09:50:00+08:00"
 categories: [science]
 description: "Near-source fibre-optic sensing resolves a magnitude 2 rupture into two episodes 42 milliseconds apart, the team reports in *Science*."
 ---

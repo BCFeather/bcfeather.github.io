@@ -1,7 +1,7 @@
 ---
 slug: "laser-boosted-cryo-electron-microscopy-looks-inside-cells"
 title: "Laser-boosted cryo-electron microscopy looks inside cells"
-date: "2026-06-11T09:25:00+08:00"
+date: "2026-06-12T09:25:00+08:00"
 categories: [science]
 description: "*Science* reports a cryo-electron microscopy method that uses laser excitation to sharpen images of proteins in their cellular context, opening drug targets that structural biology has struggled to reach."
 ---

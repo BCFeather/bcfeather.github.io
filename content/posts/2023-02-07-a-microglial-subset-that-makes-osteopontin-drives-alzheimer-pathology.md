@@ -1,7 +1,7 @@
 ---
 slug: "a-microglial-subset-that-makes-osteopontin-drives-alzheimer-pathology"
 title: "A microglial subset that makes osteopontin drives Alzheimer pathology"
-date: "2023-02-07T09:30:00+08:00"
+date: "2023-02-08T09:30:00+08:00"
 categories: [science]
 description: "A CD11c-positive microglial subset that produces osteopontin contributes to the neuropathology of Alzheimer's disease, according to a study accompanied by a commentary on the protein's role."
 ---

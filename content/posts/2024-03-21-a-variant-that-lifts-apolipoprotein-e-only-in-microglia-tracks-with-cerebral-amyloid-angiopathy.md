@@ -1,7 +1,7 @@
 ---
 slug: "a-variant-that-lifts-apolipoprotein-e-only-in-microglia-tracks-with-cerebral-amyloid-angiopathy"
 title: "A variant that lifts apolipoprotein E only in microglia tracks with cerebral amyloid angiopathy"
-date: "2024-03-21T09:25:00+08:00"
+date: "2024-03-22T09:25:00+08:00"
 categories: [science]
 description: "Single nucleus RNA sequencing of neocortex from 424 older donors mapped expression quantitative trait loci to 64 cell subtypes, and one variant raised apolipoprotein E expression only in microglia, the authors report in *Nature Genetics*."
 ---

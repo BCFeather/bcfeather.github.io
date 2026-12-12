@@ -1,7 +1,7 @@
 ---
 slug: "a-bcma-car-t-with-a-smaller-binder-avoids-neurotoxicity"
 title: "BCMA CAR T with a smaller binder avoids neurotoxicity"
-date: "2026-09-23T09:20:00+08:00"
+date: "2026-09-24T09:20:00+08:00"
 categories: [science]
 description: "In a phase 1 study of 38 treated myeloma patients, anito-cel produced a response in everyone and a complete response in 79 per cent, with only rare severe cytokine release or neurotoxicity."
 ---

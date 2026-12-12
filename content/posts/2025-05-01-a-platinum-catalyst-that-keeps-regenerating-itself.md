@@ -1,7 +1,7 @@
 ---
 slug: "a-platinum-catalyst-that-keeps-regenerating-itself"
 title: "A platinum catalyst that keeps regenerating itself"
-date: "2025-05-01T09:35:00+08:00"
+date: "2025-05-02T09:35:00+08:00"
 categories: [science]
 description: "Germanium in a zeolite framework holds platinum in a form that survives propane dehydrogenation, a *Science* paper reports, extending the life of a catalyst that normally cokes and sinters."
 ---

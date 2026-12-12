@@ -1,7 +1,7 @@
 ---
 slug: "scgpt-pretrained-on-33-million-cells-transfers-to-annotation-integration-and-perturbation"
 title: "scGPT, pretrained on 33 million cells, transfers to annotation, integration and perturbation"
-date: "2024-02-26T10:30:00+08:00"
+date: "2024-02-27T10:30:00+08:00"
 categories: [technology]
 description: "A generative pretrained transformer trained on more than 33 million single-cell profiles learned gene and cell representations that transfer, after fine-tuning, to cell type annotation, multi-batch and multi-omic integration, perturbation response prediction and gene network inference, the authors report in *Nature Methods*."
 ---

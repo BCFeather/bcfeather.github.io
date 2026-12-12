@@ -1,7 +1,7 @@
 ---
 slug: "rna-from-a-thirty-nine-thousand-year-old-mammoth-still-shows-which-tissue-it-was"
 title: "RNA from a thirty-nine-thousand-year-old mammoth still shows which tissue it was"
-date: "2025-11-14T11:30:00+08:00"
+date: "2025-11-15T11:30:00+08:00"
 categories: [science]
 description: "Transcriptional profiles from ten Late Pleistocene woolly mammoths, one dated to about thirty-nine thousand years, recovered tissue-specific regulation and skeletal muscle metabolism, the oldest ancient RNA reported."
 ---

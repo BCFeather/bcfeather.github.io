@@ -1,7 +1,7 @@
 ---
 slug: "ancient-chicken-bones-record-the-birth-of-a-virus-strain"
 title: "Ancient chicken bones record the birth of a virus strain"
-date: "2023-12-14T10:20:00+08:00"
+date: "2023-12-15T10:20:00+08:00"
 categories: [science]
 description: "DNA from chicken remains spanning a thousand years shows that Marek disease virus became virulent only after poultry keeping intensified, which ties the emergence of a pathogen to the scale of its host population."
 ---

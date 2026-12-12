@@ -1,7 +1,7 @@
 ---
 slug: "vitamin-d-shapes-the-gut-microbiome-to-boost-cancer-immunity-in-mice"
 title: "Vitamin D shapes the gut microbiome to boost cancer immunity in mice"
-date: "2024-04-26T11:00:00+08:00"
+date: "2024-04-27T11:00:00+08:00"
 categories: [science]
 description: "In mice, vitamin D availability reshaped the gut microbiome toward Bacteroides fragilis and strengthened anti-tumour immunity and checkpoint-blockade response, with human data supporting the link, the team reports in *Science*."
 ---

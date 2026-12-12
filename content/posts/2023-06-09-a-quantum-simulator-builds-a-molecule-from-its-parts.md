@@ -1,7 +1,7 @@
 ---
 slug: "a-quantum-simulator-builds-a-molecule-from-its-parts"
 title: "Quantum simulator builds a molecule from its parts"
-date: "2023-06-09T09:30:00+08:00"
+date: "2023-06-10T09:30:00+08:00"
 categories: [science]
 description: "A quantum simulator reproduces the electronic structure of a lower-dimensional molecular system, extending simulation from lattice models to molecular orbitals."
 ---

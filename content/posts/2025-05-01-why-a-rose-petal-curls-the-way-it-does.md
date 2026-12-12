@@ -1,7 +1,7 @@
 ---
 slug: "why-a-rose-petal-curls-the-way-it-does"
 title: "Why a rose petal curls the way it does"
-date: "2025-05-01T09:45:00+08:00"
+date: "2025-05-02T09:45:00+08:00"
 categories: [science]
 description: "A geometric argument in *Science* explains the curved shapes of rose petals as a frustrated balance between bending in two directions."
 ---

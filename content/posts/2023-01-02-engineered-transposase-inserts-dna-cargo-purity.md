@@ -1,7 +1,7 @@
 ---
 slug: "engineered-transposase-inserts-dna-cargo-purity"
 title: "Engineered transposase inserts long DNA cargo with near-perfect purity"
-date: "2023-01-02T09:15:00+08:00"
+date: "2023-01-03T09:15:00+08:00"
 categories: [science]
 description: "A nicking endonuclease fusion restores cut-and-paste excision in type V-K CRISPR transposases, raising simple insertion product purity to 99.4 per cent in *Nature Biotechnology*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "broad-ras-blockade-doubles-survival-in-pancreatic-cancer"
 title: "Broad RAS blockade doubles survival in pancreatic cancer"
-date: "2026-05-31T09:25:00+08:00"
+date: "2026-05-31T23:40:00+08:00"
 categories: [science]
 description: "Daraxonrasib, an oral inhibitor that blocks active RAS regardless of the mutation, doubled median survival in previously treated metastatic pancreatic cancer, *The New England Journal of Medicine* reports."
 ---

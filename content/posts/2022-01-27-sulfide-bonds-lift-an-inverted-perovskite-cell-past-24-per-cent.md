@@ -1,7 +1,7 @@
 ---
 slug: "sulfide-bonds-lift-an-inverted-perovskite-cell-past-24-per-cent"
 title: "Sulfide bonds lift an inverted perovskite cell past 24 per cent"
-date: "2022-01-27T10:21:00+08:00"
+date: "2022-01-28T10:21:00+08:00"
 categories: [science]
 description: "Treating the surface of a lead-rich perovskite film with a sulfur source forms lead-sulfur bonds that raise the Fermi level, add a back-surface field for electrons and hold more than 90 per cent of the initial efficiency through 2,200 hours at 85 degrees Celsius."
 aliases: ["/posts/sulphide-bonds-lift-an-inverted-perovskite-cell-past-24-per-cent/"]

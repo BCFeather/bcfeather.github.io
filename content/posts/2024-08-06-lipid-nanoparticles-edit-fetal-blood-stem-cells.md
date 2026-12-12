@@ -1,7 +1,7 @@
 ---
 slug: "lipid-nanoparticles-edit-fetal-blood-stem-cells"
 title: "Lipid nanoparticles edit blood stem cells in the fetal circulation"
-date: "2024-08-06T09:15:00+08:00"
+date: "2024-08-07T09:15:00+08:00"
 categories: [science]
 description: "Lipid nanoparticles delivered into the fetal circulation edited haematopoietic stem cells in utero, a study in *PNAS* reports."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "one-cortical-implant-decodes-speech-and-gesture-at-the-same-time"
 title: "One cortical implant decodes speech and gesture at the same time"
-date: "2026-09-14T10:50:00+08:00"
+date: "2026-09-15T10:50:00+08:00"
 categories: [science]
 description: "High-density electrode recordings from three people with paralysis supported speech and gesture decoders running in parallel, letting them steer an avatar by speaking and gesturing at once, *Nature Neuroscience* reports."
 ---

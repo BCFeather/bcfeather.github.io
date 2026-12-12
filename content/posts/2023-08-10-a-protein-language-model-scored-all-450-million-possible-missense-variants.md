@@ -1,7 +1,7 @@
 ---
 slug: "a-protein-language-model-scored-all-450-million-possible-missense-variants"
 title: "A protein language model scored all 450 million possible missense variants"
-date: "2023-08-10T10:20:00+08:00"
+date: "2023-08-11T10:20:00+08:00"
 categories: [science]
 description: "ESM1b, a 650-million-parameter model, predicted the effects of every possible missense variant in the human genome and outperformed existing methods on 150,000 clinical variants and 28 deep mutational scans, *Nature Genetics* reports."
 ---

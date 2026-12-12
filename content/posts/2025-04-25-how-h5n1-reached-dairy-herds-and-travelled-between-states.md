@@ -1,7 +1,7 @@
 ---
 slug: "how-h5n1-reached-dairy-herds-and-travelled-between-states"
 title: "Genomes trace H5N1 entering US dairy herds along cattle shipments"
-date: "2025-04-25T09:25:00+08:00"
+date: "2025-04-26T09:25:00+08:00"
 categories: [science]
 description: "Genomic and epidemiological tracing in *Science* reconstructs the introduction of H5N1 into American dairy cattle and its spread along the routes that move animals."
 ---

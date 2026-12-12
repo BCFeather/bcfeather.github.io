@@ -1,7 +1,7 @@
 ---
 slug: "telitacicept-cuts-protein-leak-in-iga-nephropathy"
 title: "Telitacicept cuts protein leak in IgA nephropathy"
-date: "2026-05-13T09:20:00+08:00"
+date: "2026-05-14T09:20:00+08:00"
 categories: [science]
 description: "An interim analysis in *The New England Journal of Medicine* reports a 55 per cent relative reduction in urinary protein excretion with telitacicept in IgA nephropathy."
 ---

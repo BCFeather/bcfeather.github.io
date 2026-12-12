@@ -1,7 +1,7 @@
 ---
 slug: "hibernating-bears-keep-their-blood-flowing-without-moving"
 title: "Hibernating bears keep their blood flowing without moving"
-date: "2023-04-14T09:22:00+08:00"
+date: "2023-04-15T09:22:00+08:00"
 categories: [science]
 description: "Hibernating bears avoid the clots that immobility usually causes, and the mechanism they use is conserved in people with spinal cord injury."
 ---

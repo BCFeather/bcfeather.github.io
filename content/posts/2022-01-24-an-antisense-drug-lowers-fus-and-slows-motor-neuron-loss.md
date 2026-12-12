@@ -1,7 +1,7 @@
 ---
 slug: "an-antisense-drug-lowers-fus-and-slows-motor-neuron-loss"
 title: "An antisense drug lowers FUS and slows motor neuron loss"
-date: "2022-01-24T09:12:00+08:00"
+date: "2022-01-25T09:12:00+08:00"
 categories: [science]
 description: "Knock-in mice carrying ALS-linked FUS mutations lose motor neurons in proportion to the dose of the mutant protein, and an antisense oligonucleotide that silences both copies of the gene delayed the loss and lowered FUS aggregates in a patient."
 ---

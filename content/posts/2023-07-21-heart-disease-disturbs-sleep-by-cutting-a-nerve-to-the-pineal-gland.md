@@ -1,7 +1,7 @@
 ---
 slug: "heart-disease-disturbs-sleep-by-cutting-a-nerve-to-the-pineal-gland"
 title: "Heart disease disturbs sleep by cutting a nerve to the pineal gland"
-date: "2023-07-21T09:25:00+08:00"
+date: "2023-07-22T09:25:00+08:00"
 categories: [science]
 description: "Cardiac disease provokes an immune attack on the sympathetic fibres serving the pineal gland, which lowers melatonin and fragments sleep in mice and in patients."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "tandem-solar-cells-pass-thirty-per-cent"
 title: "Tandem solar cells pass thirty per cent"
-date: "2023-07-07T09:25:00+08:00"
+date: "2023-07-08T09:25:00+08:00"
 categories: [science]
 description: "Perovskite-silicon tandem cells exceed thirty per cent efficiency, with two papers reporting the optics and the stability the combination needs."
 ---

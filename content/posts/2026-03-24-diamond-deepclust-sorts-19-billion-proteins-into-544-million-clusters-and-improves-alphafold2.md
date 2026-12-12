@@ -1,7 +1,7 @@
 ---
 slug: "diamond-deepclust-sorts-19-billion-proteins-into-544-million-clusters-and-improves-alphafold2"
 title: "DIAMOND DeepClust sorts 19 billion proteins into 544 million clusters and improves AlphaFold2"
-date: "2026-03-24T09:25:00+08:00"
+date: "2026-03-25T09:25:00+08:00"
 categories: [science]
 description: "A cascaded clustering method scales to trillions of sequences, aggregates 19 billion biosphere proteins into 544 million nonsingleton clusters, and the resulting database improves structure prediction with AlphaFold2, *Nature Methods* reports."
 ---

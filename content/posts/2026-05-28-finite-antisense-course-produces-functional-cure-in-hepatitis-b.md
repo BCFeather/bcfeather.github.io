@@ -1,7 +1,7 @@
 ---
 slug: "finite-antisense-course-produces-functional-cure-in-hepatitis-b"
 title: "Finite antisense course produces functional cure in hepatitis B"
-date: "2026-05-28T09:40:00+08:00"
+date: "2026-05-29T09:40:00+08:00"
 categories: [science]
 description: "Two phase 3 trials in *The New England Journal of Medicine* report that bepirovirsen, given for a fixed course, produced a functional cure in about one in five patients with chronic hepatitis B."
 ---

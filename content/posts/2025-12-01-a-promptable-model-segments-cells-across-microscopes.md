@@ -1,7 +1,7 @@
 ---
 slug: "a-promptable-model-segments-cells-across-microscopes"
 title: "A promptable model segments cells across microscopes"
-date: "2025-12-01T09:03:00+08:00"
+date: "2025-12-02T09:03:00+08:00"
 categories: [technology]
 description: "CellSAM pairs a cell detector with the Segment Anything Model and reaches human-level segmentation of mammalian cells, yeast and bacteria across imaging modalities without retraining."
 ---

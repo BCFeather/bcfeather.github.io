@@ -1,7 +1,7 @@
 ---
 slug: "a-45-nucleotide-ribozyme-copies-itself-and-its-complement-in-ice"
 title: "A 45-nucleotide ribozyme copies itself and its complement in ice"
-date: "2026-02-12T11:25:00+08:00"
+date: "2026-02-13T11:25:00+08:00"
 categories: [science]
 description: "QT45, a 45-nucleotide polymerase ribozyme found in random sequence pools, synthesizes its complement at 94.1% fidelity and a copy of itself in eutectic ice, *Science* reports."
 ---

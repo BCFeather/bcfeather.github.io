@@ -1,7 +1,7 @@
 ---
 slug: "an-oral-glp-1-pill-enters-the-obesity-race"
 title: "An oral GLP-1 pill enters the obesity race"
-date: "2026-06-05T09:25:00+08:00"
+date: "2026-06-06T09:25:00+08:00"
 categories: [science]
 description: "A phase 2b trial in *Nature Medicine* reports weight loss with aleniglipron, an oral small-molecule GLP-1 receptor agonist, in people with overweight or obesity."
 ---

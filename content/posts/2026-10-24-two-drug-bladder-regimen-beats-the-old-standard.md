@@ -1,7 +1,7 @@
 ---
 slug: "two-drug-bladder-regimen-beats-the-old-standard"
 title: "Two-drug bladder regimen beats the old standard"
-date: "2026-10-24T09:15:00+08:00"
+date: "2026-10-25T09:15:00+08:00"
 categories: [science]
 description: "In muscle-invasive bladder cancer, durvalumab with enfortumab vedotin raised 24-month event-free survival to 63.5 per cent from 45.1, and the triplet did not beat the pair."
 ---

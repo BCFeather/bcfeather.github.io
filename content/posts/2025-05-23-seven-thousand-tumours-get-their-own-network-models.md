@@ -1,7 +1,7 @@
 ---
 slug: "seven-thousand-tumours-get-their-own-network-models"
 title: "Seven thousand tumours get their own network models"
-date: "2025-05-23T09:40:00+08:00"
+date: "2025-05-24T09:40:00+08:00"
 categories: [science]
 description: "A method in *PNAS* learns a transcriptional network for each tumour rather than one per cancer type, and the individual networks differ in ways that the type does not."
 ---

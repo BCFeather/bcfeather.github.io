@@ -1,7 +1,7 @@
 ---
 slug: "chatgpt-cut-writing-time-by-40-per-cent-and-lifted-quality-by-18-per-cent"
 title: "ChatGPT cut writing time by 40 per cent and lifted quality by 18 per cent in a 453-person trial"
-date: "2023-07-13T09:10:00+08:00"
+date: "2023-07-14T09:10:00+08:00"
 categories: [science]
 description: "A preregistered experiment put 453 college-educated professionals through occupation-specific writing tasks, and the half given ChatGPT finished 40 per cent faster with output that scored 18 per cent higher."
 ---

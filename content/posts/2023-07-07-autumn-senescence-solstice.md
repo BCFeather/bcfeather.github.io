@@ -1,7 +1,7 @@
 ---
 slug: "autumn-senescence-solstice"
 title: "Warming before the solstice makes leaves fall earlier, while autumn heat slows the fade"
-date: "2023-07-07T09:45:00+08:00"
+date: "2023-07-08T09:45:00+08:00"
 categories: [science]
 description: "Across 84 per cent of northern forests, pre-solstice warming advances autumn leaf senescence by about 1.9 days per degree while post-solstice warmth lengthens it by 2.6 days, a study in *Science* finds."
 ---

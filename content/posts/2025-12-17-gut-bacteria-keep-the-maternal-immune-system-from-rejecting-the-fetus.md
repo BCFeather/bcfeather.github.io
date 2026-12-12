@@ -1,7 +1,7 @@
 ---
 slug: "gut-bacteria-keep-the-maternal-immune-system-from-rejecting-the-fetus"
 title: "Gut bacteria keep the maternal immune system from rejecting the fetus"
-date: "2025-12-17T09:45:00+08:00"
+date: "2025-12-18T09:45:00+08:00"
 categories: [science]
 description: "In pregnant mice, gut microbiota-derived tryptophan metabolites suppress interferon-gamma and interleukin-17 T cells at the maternal-fetal interface through myeloid suppressor cells and gut-derived regulatory T cells, and indole-3-carbinol rescued fetal loss."
 ---

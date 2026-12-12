@@ -1,7 +1,7 @@
 ---
 slug: "primate-genomes-show-how-often-speciation-leaves-a-tangle"
 title: "Primate genomes show how often speciation leaves a tangle"
-date: "2023-06-02T09:50:00+08:00"
+date: "2023-06-03T09:50:00+08:00"
 categories: [science]
 description: "A comparison across primate genomes finds incomplete lineage sorting so widespread that the branching tree cannot represent the order's early history."
 ---

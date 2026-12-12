@@ -1,7 +1,7 @@
 ---
 slug: "thresholds-in-collective-behaviour-change-how-fast-an-epidemic-runs"
 title: "Thresholds in collective behaviour change how fast an epidemic runs"
-date: "2023-05-09T09:35:00+08:00"
+date: "2023-05-10T09:35:00+08:00"
 categories: [science]
 description: "Models that give people a threshold before they change their behaviour predict epidemic trajectories that differ sharply from models with a smooth response."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "virtual-stainings-from-routine-biopsies-build-a-tumour-microenvironment-population"
 title: "Virtual stainings from routine biopsies build a tumour microenvironment population"
-date: "2025-12-09T10:35:00+08:00"
+date: "2025-12-10T10:35:00+08:00"
 categories: [science]
 description: "A cross-modal model trained on forty million paired H&E and multiplex immunofluorescence cells generated 299,376 virtual mIF slides from 14,256 patients and turned up 1,234 associations across 24 cancer types."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "tenecteplase-given-4-5-to-24-hours-after-stroke-onset-did-not-improve-outcomes"
 title: "Tenecteplase given 4.5 to 24 hours after stroke onset did not improve outcomes"
-date: "2024-02-08T10:15:00+08:00"
+date: "2024-02-09T10:15:00+08:00"
 categories: [science]
 description: "In the TIMELESS trial of 458 patients with large-vessel occlusion and salvageable tissue on perfusion imaging, tenecteplase at 0.25 mg per kilogram given 4.5 to 24 hours after onset produced a common odds ratio of 1.13 on the 90-day modified Rankin scale, in *The New England Journal of Medicine*."
 ---

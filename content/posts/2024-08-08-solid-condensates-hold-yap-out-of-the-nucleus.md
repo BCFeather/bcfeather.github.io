@@ -1,7 +1,7 @@
 ---
 slug: "solid-condensates-hold-yap-out-of-the-nucleus"
 title: "Solid condensates of Hippo kinases hold YAP out of the nucleus"
-date: "2024-08-08T10:40:00+08:00"
+date: "2024-08-09T10:40:00+08:00"
 categories: [science]
 description: "Clusters of Hippo pathway kinases behave as solids and decide whether the YAP coactivator reaches the nucleus, work in *Science* reports."
 ---

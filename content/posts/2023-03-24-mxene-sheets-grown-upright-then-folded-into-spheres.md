@@ -1,7 +1,7 @@
 ---
 slug: "mxene-sheets-grown-upright-then-folded-into-spheres"
 title: "MXene sheets grown upright then folded into spheres"
-date: "2023-03-24T09:20:00+08:00"
+date: "2023-03-25T09:20:00+08:00"
 categories: [science]
 description: "Chemical vapour deposition grows a chlorine-terminated MXene as sheets standing perpendicular to the substrate, which then fold into microspheres, a route to electrodes that ions can enter quickly."
 ---

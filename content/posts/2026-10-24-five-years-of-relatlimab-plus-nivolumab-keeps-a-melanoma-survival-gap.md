@@ -1,7 +1,7 @@
 ---
 slug: "five-years-of-relatlimab-plus-nivolumab-keeps-a-melanoma-survival-gap"
 title: "Five years of relatlimab plus nivolumab keeps a melanoma survival gap"
-date: "2026-10-24T09:55:00+08:00"
+date: "2026-10-25T09:55:00+08:00"
 categories: [science]
 description: "The 5-year analysis in *Nature Medicine* reports hazard ratios of 0.77 for progression-free and 0.78 for overall survival with the LAG-3 and PD-1 combination."
 ---

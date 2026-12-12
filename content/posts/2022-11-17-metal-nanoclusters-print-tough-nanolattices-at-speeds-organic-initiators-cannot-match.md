@@ -1,7 +1,7 @@
 ---
 slug: "metal-nanoclusters-print-tough-nanolattices-at-speeds-organic-initiators-cannot-match"
 title: "Metal nanoclusters print tough nanolattices at speeds organic initiators cannot match"
-date: "2022-11-17T11:10:00+08:00"
+date: "2022-11-18T11:10:00+08:00"
 categories: [science]
 description: "Gold and silver-platinum nanoclusters act as efficient two-photon initiators for 3D printing, producing pillars that fail at 1.0 gigapascal with 70 per cent recovery, the study reports in *Science*."
 ---

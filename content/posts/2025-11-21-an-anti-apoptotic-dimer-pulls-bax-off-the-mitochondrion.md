@@ -1,7 +1,7 @@
 ---
 slug: "an-anti-apoptotic-dimer-pulls-bax-off-the-mitochondrion"
 title: "An anti-apoptotic dimer pulls BAX off the mitochondrion"
-date: "2025-11-21T09:35:00+08:00"
+date: "2025-11-22T09:35:00+08:00"
 categories: [science]
 description: "Full-length BCL-w forms a symmetric dimer that binds oligomeric BAX, blocks its membrane poration and reverses the curvature it imposes, a mode of apoptotic control that sits downstream of the classic monomer-to-monomer blockade."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "ten-thousand-hippocampal-neurons-sort-into-43-projection-types"
 title: "Ten thousand hippocampal neurons sort into 43 projection types"
-date: "2024-02-02T09:10:00+08:00"
+date: "2024-02-03T09:10:00+08:00"
 categories: [science]
 description: "Reconstruction of 10,100 single-neuron projectomes in the mouse hippocampus defined 43 projection subtypes whose target number and axon-tip distribution follow the soma's position along the longitudinal and transverse axes, the authors report in *Science*."
 ---

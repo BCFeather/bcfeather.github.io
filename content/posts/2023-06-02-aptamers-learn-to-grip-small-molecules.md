@@ -1,7 +1,7 @@
 ---
 slug: "aptamers-learn-to-grip-small-molecules"
 title: "Aptamers learn to grip small molecules"
-date: "2023-06-02T09:25:00+08:00"
+date: "2023-06-03T09:25:00+08:00"
 categories: [science]
 description: "A selection strategy that organizes aptamer libraries around chemical functional groups yields binders for small molecules."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "plastic-particles-inside-carotid-plaque-raised-cardiovascular-risk-four-and-a-half-fold"
 title: "Plastic particles inside carotid plaque raised cardiovascular risk by a factor of four and a half"
-date: "2024-03-01T11:15:00+08:00"
+date: "2024-03-02T11:15:00+08:00"
 categories: [science]
 description: "Polyethylene turned up in the carotid plaque of 58.4 per cent of patients who had endarterectomy, and those carrying plastic debris had a 4.53 fold hazard of heart attack, stroke or death, according to *The New England Journal of Medicine*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "entropy-helps-a-molecular-machine-find-its-way"
 title: "Entropy helps a molecular machine find its way"
-date: "2023-05-23T09:25:00+08:00"
+date: "2023-05-24T09:25:00+08:00"
 categories: [science]
 description: "Simulations of an archetypal biomolecular machine show that entropy, rather than a single energy barrier, shapes the free-energy landscape it must cross."
 ---

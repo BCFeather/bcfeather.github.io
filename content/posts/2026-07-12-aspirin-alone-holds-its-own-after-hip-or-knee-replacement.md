@@ -1,7 +1,7 @@
 ---
 slug: "aspirin-alone-holds-its-own-after-hip-or-knee-replacement"
 title: "Aspirin alone holds its own after hip or knee replacement"
-date: "2026-07-12T09:20:00+08:00"
+date: "2026-07-13T09:20:00+08:00"
 categories: [science]
 description: "A 5,429-patient trial finds aspirin alone no worse than rivaroxaban followed by aspirin after joint replacement."
 ---

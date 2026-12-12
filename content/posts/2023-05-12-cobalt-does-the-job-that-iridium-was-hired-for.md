@@ -1,7 +1,7 @@
 ---
 slug: "cobalt-does-the-job-that-iridium-was-hired-for"
 title: "Cobalt does the job that iridium was hired for"
-date: "2023-05-12T09:25:00+08:00"
+date: "2023-05-13T09:25:00+08:00"
 categories: [science]
 description: "Doping a cobalt catalyst with a small amount of a second metal stabilizes it for oxygen evolution in acid, which offers a cheaper alternative to iridium for water electrolysis."
 ---

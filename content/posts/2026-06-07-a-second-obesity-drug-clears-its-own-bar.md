@@ -1,7 +1,7 @@
 ---
 slug: "a-second-obesity-drug-clears-its-own-bar"
 title: "A second obesity drug clears its own bar"
-date: "2026-06-07T09:20:00+08:00"
+date: "2026-06-08T09:20:00+08:00"
 categories: [science]
 description: "Survodutide, a dual glucagon and GLP-1 receptor agonist, produced significantly greater weight loss than placebo as a phase 3 trial in *The New England Journal of Medicine* shows."
 ---

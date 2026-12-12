@@ -1,7 +1,7 @@
 ---
 slug: "yunxian-skull-and-the-hominin-family-tree"
 title: "Yunxian skull and the hominin family tree"
-date: "2025-09-25T09:15:00+08:00"
+date: "2025-09-26T09:15:00+08:00"
 categories: [science]
 description: "A cranium recovered in Hubei in 1990 and reconstructed digitally has been placed in the *Homo longi* lineage, in a paper in *Science* that puts that branch close to the origin of Denisovans."
 ---

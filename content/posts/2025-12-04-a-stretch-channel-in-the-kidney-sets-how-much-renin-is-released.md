@@ -1,7 +1,7 @@
 ---
 slug: "a-stretch-channel-in-the-kidney-sets-how-much-renin-is-released"
 title: "A stretch channel in the kidney sets how much renin is released"
-date: "2025-12-04T09:50:00+08:00"
+date: "2025-12-05T09:50:00+08:00"
 categories: [science]
 description: "PIEZO2 in juxtaglomerular cells is required for their calcium dynamics and restrains renin, and its loss deregulates the renin-angiotensin system during blood volume challenges, identifying the mechanosensor that has been sought for decades."
 ---

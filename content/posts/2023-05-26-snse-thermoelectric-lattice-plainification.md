@@ -1,7 +1,7 @@
 ---
 slug: "snse-thermoelectric-lattice-plainification"
 title: "Copper filling lifts tin selenide thermoelectrics to a figure of merit near 1.5 at room temperature"
-date: "2023-05-26T10:50:00+08:00"
+date: "2023-05-27T10:50:00+08:00"
 categories: [science]
 description: "Filling tin vacancies with copper weakens defect scattering in tin selenide crystals, raising the room-temperature thermoelectric figure of merit to about 1.5 and a seven-pair cooling module to a 61.2 kelvin temperature span, the group writes in *Science*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "watching-a-carbon-hydrogen-bond-break-orbital-by-orbital"
 title: "Watching a carbon-hydrogen bond break, orbital by orbital"
-date: "2023-06-02T09:55:00+08:00"
+date: "2023-06-03T09:55:00+08:00"
 categories: [science]
 description: "An ultrafast spectroscopic study follows the orbital changes that accompany carbon-hydrogen activation on a metal surface."
 ---

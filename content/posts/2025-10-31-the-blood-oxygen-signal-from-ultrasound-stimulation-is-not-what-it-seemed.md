@@ -1,7 +1,7 @@
 ---
 slug: "the-blood-oxygen-signal-from-ultrasound-stimulation-is-not-what-it-seemed"
 title: "The blood oxygen signal from ultrasound stimulation is not what it seemed"
-date: "2025-10-31T12:15:00+08:00"
+date: "2025-10-31T23:40:00+08:00"
 categories: [science]
 description: "Concurrent optical imaging during transcranial ultrasound stimulation showed that the paradoxical BOLD response reflects a vascular effect as much as a neural one."
 ---

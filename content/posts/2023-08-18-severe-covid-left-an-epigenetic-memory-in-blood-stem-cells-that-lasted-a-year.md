@@ -1,7 +1,7 @@
 ---
 slug: "severe-covid-left-an-epigenetic-memory-in-blood-stem-cells-that-lasted-a-year"
 title: "Severe COVID left an epigenetic memory in blood stem cells that lasted a year"
-date: "2023-08-18T10:15:00+08:00"
+date: "2023-08-19T10:15:00+08:00"
 categories: [science]
 description: "Haematopoietic stem and progenitor cells from patients who had severe COVID-19 carried altered chromatin programmes for up to a year that were inherited by their immune progeny, *Cell* reports."
 ---

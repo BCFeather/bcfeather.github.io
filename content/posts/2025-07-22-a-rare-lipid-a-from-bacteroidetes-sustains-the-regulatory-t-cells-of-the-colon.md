@@ -1,7 +1,7 @@
 ---
 slug: "a-rare-lipid-a-from-bacteroidetes-sustains-the-regulatory-t-cells-of-the-colon"
 title: "A rare lipid A from Bacteroidetes sustains the regulatory T cells of the colon"
-date: "2025-07-22T12:30:00+08:00"
+date: "2025-07-23T12:30:00+08:00"
 categories: [science]
 description: "The most abundant lipid A in a common gut symbiont does nothing to the immune system, while a minor tetra-acylated form drives the interferon response that keeps the colon calm."
 ---

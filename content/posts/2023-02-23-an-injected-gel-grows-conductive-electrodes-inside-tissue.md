@@ -1,7 +1,7 @@
 ---
 slug: "an-injected-gel-grows-conductive-electrodes-inside-tissue"
 title: "An injected gel grows conductive electrodes inside tissue"
-date: "2023-02-23T10:30:00+08:00"
+date: "2023-02-24T10:30:00+08:00"
 categories: [science]
 description: "Precursors delivered in an injectable gel polymerize where endogenous metabolites are present, forming soft conducting electrodes inside zebrafish and leech tissue that can drive nerves."
 ---

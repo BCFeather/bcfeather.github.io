@@ -1,7 +1,7 @@
 ---
 slug: "phage-protein-e-phix174"
 title: "A tiny phage protein bridges two bacterial proteins to kill its host"
-date: "2023-07-14T09:50:00+08:00"
+date: "2023-07-15T09:50:00+08:00"
 categories: [science]
 description: "The 91-residue protein E of bacteriophage PhiX174 bridges two bacterial proteins to disrupt cell-wall synthesis, a structural study in *Science* reports."
 ---

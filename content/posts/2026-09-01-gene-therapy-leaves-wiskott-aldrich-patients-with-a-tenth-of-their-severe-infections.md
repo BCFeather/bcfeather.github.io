@@ -1,7 +1,7 @@
 ---
 slug: "gene-therapy-leaves-wiskott-aldrich-patients-with-a-tenth-of-their-severe-infections"
 title: "Gene therapy leaves Wiskott-Aldrich patients with a tenth of their severe infections"
-date: "2026-09-01T09:20:00+08:00"
+date: "2026-09-02T09:20:00+08:00"
 categories: [science]
 description: "A lentiviral correction of *WAS* in the patient's own stem cells held five-year survival at 96 per cent and cut severe infections from two a year to 0.15, the group reports in *The New England Journal of Medicine*."
 ---

@@ -1,7 +1,7 @@
 ---
 slug: "heart-and-brain-turn-out-to-share-their-genetics"
 title: "Heart and brain turn out to share their genetics"
-date: "2023-06-02T09:35:00+08:00"
+date: "2023-06-03T09:35:00+08:00"
 categories: [science]
 description: "Magnetic resonance images of the heart and the brain, paired with genetic data from a large cohort, reveal shared genetic influences on structure and function in both organs."
 ---

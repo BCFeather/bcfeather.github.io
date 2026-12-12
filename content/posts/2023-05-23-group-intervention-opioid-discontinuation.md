@@ -1,7 +1,7 @@
 ---
 slug: "group-intervention-opioid-discontinuation"
 title: "A group self-management intervention helps chronic pain patients stop opioids"
-date: "2023-05-23T10:30:00+08:00"
+date: "2023-05-24T10:30:00+08:00"
 categories: [science]
 description: "A randomized trial of 608 adults on strong opioids found that a three-day group intervention with ongoing support raised 12-month opioid discontinuation to 29 per cent from 7 per cent under usual care, without worsening pain interference, the team reports in *JAMA*."
 ---

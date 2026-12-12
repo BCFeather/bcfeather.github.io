@@ -4,7 +4,9 @@ title: "Suzhou's Humble Administrator's Garden borrows a pagoda and holds it in 
 date: "2026-03-31T09:20:00+08:00"
 categories: [essay]
 description: "The Humble Administrator's Garden in Suzhou covers five hectares and is the largest of the classical gardens of the city, and the pond at its centre takes up a third of the ground."
----The Humble Administrator's Garden in Suzhou covers five hectares and is the largest of the classical gardens of the city. The pond at its centre takes up a third of the ground. The garden was laid out in 1509 by a retired official named Wang Xianchen, who took the name from a line of poetry about a man who grows vegetables for his own table. In late March the magnolias and the crab apple are out, the willows along the water have greened, while the white walls take the shadows of the branches.
+---
+
+The Humble Administrator's Garden in Suzhou covers five hectares and is the largest of the classical gardens of the city. The pond at its centre takes up a third of the ground. The garden was laid out in 1509 by a retired official named Wang Xianchen, who took the name from a line of poetry about a man who grows vegetables for his own table. In late March the magnolias and the crab apple are out, the willows along the water have greened, while the white walls take the shadows of the branches.
 
 The garden is built as a sequence of courts and of views rather than as a single space. The walls that divide it are pierced by openings that frame what lies beyond. The device that the designers used is called borrowed scenery. The most famous example is the pagoda of the temple outside the wall, which is seen above the trees from a particular spot on the pond. The pavilion that frames it was placed to make the pagoda appear to belong to the garden, and the composition depends on the height of the trees.
 

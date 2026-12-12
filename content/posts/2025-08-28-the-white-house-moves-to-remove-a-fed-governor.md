@@ -6,7 +6,7 @@ categories: [economy]
 description: "The president said he would dismiss Lisa Cook over mortgage documents, the first attempt to remove a sitting governor in the Fed's history, and she chose to sue instead of resigning."
 ---
 
-The president announced on 25 August that he would remove Lisa Cook from the Federal Reserve's board of governors, citing allegations that she had misstated her residence on mortgage documents. The action is the first attempt by a president to dismiss a governor in the institution's 112-year history. The announcement came in a social media post at 08:00, and the board's staff learned of it from the news, before any call came from the White House.
+The president announced on 25 August that he would remove Lisa Cook from the Federal Reserve's board of governors, citing allegations that she had misstated her residence on mortgage documents. The action is the first attempt by a president to dismiss a governor in the institution's 112-year history. The announcement came in a social media post at 8:00, and the board's staff learned of it from the news, before any call came from the White House.
 
 Cook had been appointed in 2022 and her term runs to 2038. She said through her lawyers that she would not resign and that the allegations were a pretext, and she filed a suit on 28 August asking a court to declare the dismissal unlawful. The suit names the board and the treasury as defendants and asks for a declaratory judgment, and it was filed in the district court in Washington.
 

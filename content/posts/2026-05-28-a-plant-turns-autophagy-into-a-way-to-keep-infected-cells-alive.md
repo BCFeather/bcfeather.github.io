@@ -1,7 +1,7 @@
 ---
 slug: "a-plant-turns-autophagy-into-a-way-to-keep-infected-cells-alive"
 title: "A plant turns autophagy into a way to keep infected cells alive"
-date: "2026-05-28T09:30:00+08:00"
+date: "2026-05-29T09:30:00+08:00"
 categories: [science]
 description: "*Science* reports that selective autophagy in Arabidopsis protects virus-infected cells by destroying an immune regulator, with two metabolic enzymes acting as the receptors."
 ---

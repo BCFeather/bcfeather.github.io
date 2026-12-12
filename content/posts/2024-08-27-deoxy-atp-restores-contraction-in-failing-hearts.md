@@ -1,7 +1,7 @@
 ---
 slug: "deoxy-atp-restores-contraction-in-failing-hearts"
 title: "Deoxy-ATP restores contraction in failing heart muscle"
-date: "2024-08-27T09:20:00+08:00"
+date: "2024-08-28T09:20:00+08:00"
 categories: [science]
 description: "A multiscale study in *PNAS* shows that replacing ATP with its deoxy analogue improves contraction in failing heart muscle."
 ---

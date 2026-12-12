@@ -1,7 +1,7 @@
 ---
 slug: "ferroptosis-releases-gpx4-which-binds-zp3-on-dendritic-cells-and-blunts-t-cell-priming"
 title: "Ferroptosis releases GPX4, which binds ZP3 on dendritic cells and blunts T cell priming"
-date: "2026-01-05T11:50:00+08:00"
+date: "2026-01-06T11:50:00+08:00"
 categories: [science]
 description: "Cancer cells dying by ferroptosis release the enzyme GPX4, which binds ZP3 on dendritic cells and switches off their metabolism, *Cell* reports."
 ---

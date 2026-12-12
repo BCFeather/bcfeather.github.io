@@ -1,7 +1,7 @@
 ---
 slug: "the-oldest-site-in-south-america-gets-younger"
 title: "South America's oldest site gets younger"
-date: "2026-03-19T09:20:00+08:00"
+date: "2026-03-20T09:20:00+08:00"
 categories: [science]
 description: "A stratigraphic reanalysis published in *Science* dates the Monte Verde site in southern Chile to the mid-Holocene, a revision that, if accepted, removes the strongest pre-Clovis claim from the continent."
 ---

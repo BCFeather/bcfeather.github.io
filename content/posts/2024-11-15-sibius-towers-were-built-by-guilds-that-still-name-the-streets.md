@@ -4,7 +4,9 @@ title: "Sibiu's towers were built by guilds that still name the streets"
 date: "2024-11-15T09:10:00+08:00"
 categories: [essay]
 description: "Sibiu sits in a valley in Transylvania where two rivers meet, and the old town is built on two levels connected by stairways and by a street that climbs through a gate."
----Sibiu sits in a valley in Transylvania where two rivers meet, and the old town is built on two levels connected by stairways and by a street that climbs through a gate. The city was founded by German settlers in the twelfth century, who were invited by the kings of Hungary to defend and to farm the frontier. The guilds that they formed paid for the towers and the walls. Each tower carried the name of the trade that maintained it, while the streets below still carry those names.
+---
+
+Sibiu sits in a valley in Transylvania where two rivers meet, and the old town is built on two levels connected by stairways and by a street that climbs through a gate. The city was founded by German settlers in the twelfth century, who were invited by the kings of Hungary to defend and to farm the frontier. The guilds that they formed paid for the towers and the walls. Each tower carried the name of the trade that maintained it, while the streets below still carry those names.
 
 The fortifications went up in stages from the fourteenth century, each one answering a siege. The towers that survive were the responsibility of the guilds that used them as stores and as meeting rooms. The Council Tower beside the main square has been rebuilt several times, while the staircase that leads through it is one of the passages that connect the upper town with the lower. The wall that enclosed the city had thirty-nine towers, of which a few remain, and the rest were demolished in the nineteenth century when the city outgrew them.
 

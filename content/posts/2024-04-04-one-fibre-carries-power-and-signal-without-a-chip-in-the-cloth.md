@@ -1,7 +1,7 @@
 ---
 slug: "one-fibre-carries-power-and-signal-without-a-chip-in-the-cloth"
 title: "One fibre carries power and signal without a chip in the cloth"
-date: "2024-04-04T09:03:00+08:00"
+date: "2024-04-05T09:03:00+08:00"
 categories: [technology]
 description: "A single body-coupled fibre harvests ambient electromagnetic energy and transmits a wireless signal, letting a garment respond to touch and show a display with no chip or battery woven into it."
 ---
