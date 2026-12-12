@@ -8,7 +8,7 @@ description: "A computationally designed 24-subunit cage carries a ribosome-inac
 
 A toxin that stops protein synthesis will kill any cell it enters, which is why the bacterial versions used in research are attached to a targeting domain that decides where they go. The attachment is usually a chemical conjugate, and the product is a mixture with a variable ratio.
 
-The authors designed a cage of 24 subunits with a computed interface, placed a receptor-binding domain on the outside and a docking site for a ribosome-inactivating protein on the inside, and produced it in Escherichia coli, as reported in *Nature Chemical Biology* on 18 April 2025. The design came from a Rosetta run of 40,000 backbones, of which 12 expressed as soluble protein and one assembled.
+The authors designed a cage of 24 subunits with a computed interface, placed a receptor-binding domain on the outside and a docking site for a ribosome-inactivating protein on the inside, and produced it in *Escherichia coli*, as reported in *Nature Chemical Biology* on 18 April 2025. The design came from a Rosetta run of 40,000 backbones, of which 12 expressed as soluble protein and one assembled.
 
 The cage bound a receptor expressed on the surface of several solid tumours at 2 nanomolar affinity and entered cells within 30 minutes. Loading with the toxin at a ratio of 12 per cage gave a half-maximal killing concentration of 0.4 nanomolar against a receptor-positive line and above 100 nanomolar against a receptor-negative one, which is the selectivity a therapeutic would need.
 

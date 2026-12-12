@@ -6,7 +6,7 @@ categories: [science]
 description: "In *Nature*, cold-induced dihydrobiopterin made in muscle travels to other tissues, becomes a cofactor for tyrosine synthesis and extends lifespan in worms."
 ---
 
-Cold extends lifespan in organisms from yeast to fish, and the effect has been attributed to rate-of-living arguments that predict a slowdown without explaining it. A study in *Nature* on 21 October identifies a metabolite that carries the benefit from one tissue to another in Caenorhabditis elegans, which turns a thermodynamic observation into a signalling pathway.
+Cold extends lifespan in organisms from yeast to fish, and the effect has been attributed to rate-of-living arguments that predict a slowdown without explaining it. A study in *Nature* on 21 October identifies a metabolite that carries the benefit from one tissue to another in *Caenorhabditis elegans*, which turns a thermodynamic observation into a signalling pathway.
 
 The pathway centres on biopterin, a cofactor family best known for its role in neurotransmitter synthesis. Cold raises the activity of CAT-4, the worm's orthologue of human GCH1, the rate-limiting enzyme of biopterin synthesis, and the immediate product that accumulates is dihydrobiopterin, BH2, an oxidized form of the cofactor tetrahydrobiopterin, BH4. The two differ by two hydrogen atoms and by charge, and the difference turns out to decide which one can cross a cell membrane.
 

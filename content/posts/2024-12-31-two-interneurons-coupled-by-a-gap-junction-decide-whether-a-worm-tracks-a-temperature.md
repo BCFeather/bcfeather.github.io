@@ -3,7 +3,7 @@ slug: "two-interneurons-coupled-by-a-gap-junction-decide-whether-a-worm-tracks-a
 title: "Two interneurons coupled by a gap junction decide whether a worm tracks a temperature"
 date: "2024-12-31T12:40:00+08:00"
 categories: [science]
-description: "In Caenorhabditis elegans, the gap junction protein INX-1 couples two symmetric interneurons, and uncoupling raised excitability so that animals tracked isotherms instead of moving towards a preferred temperature."
+description: "In *Caenorhabditis elegans*, the gap junction protein INX-1 couples two symmetric interneurons, and uncoupling raised excitability so that animals tracked isotherms instead of moving towards a preferred temperature."
 ---
 
 Electrical synapses are fast and bidirectional, and how their arrangement shapes a behaviour is far less studied than chemical synapses. A paper in *Cell* works out one case. Thermotaxis is a classic assay because the stimulus is a single number, and a single number is easy to control. Gap junctions are ubiquitous in vertebrate brains as well, and a worm circuit is a tractable model of a general motif. Membrane capacitance depends on surface area, and a coupled cell has effectively more area. Electrical synapses are drug targets in several diseases, and a mechanism from a worm is a starting point.

@@ -8,7 +8,7 @@ description: "Radio mapping of lightning in an eruption column gave an ash top w
 
 An ash cloud that reaches cruise altitude closes airspace, and the warning depends on an estimate of the plume's height. Radar struggles with a volcanic column because the ash reflects weakly and the plume is often above the radar's beam, and a satellite gives a temperature that conflates height with thickness.
 
-The authors deployed three radio receivers at 12, 40 and 70 kilometres from a volcano in Indonesia and located very high frequency emissions from lightning in the plume at 1-microsecond resolution, as reported in *Geophysical Research Letters* on 17 July 2025. Each receiver is a loop antenna and a digitiser, which is hardware a observatory can build. The array resolves a source to 300 metres over 30 kilometres of column.
+The authors deployed three radio receivers at 12, 40 and 70 kilometres from a volcano in Indonesia and located very high frequency emissions from lightning in the plume at 1-microsecond resolution, as reported in *Geophysical Research Letters* on 17 July 2025. Each receiver is a loop antenna and a digitiser, which is hardware an observatory can build. The array resolves a source to 300 metres over 30 kilometres of column.
 
 The top of the lightning activity sat 500 metres below the ash top measured by a lidar on the same day, and it tracked the plume's rise over 40 minutes with a lag of one minute. The relation held across three eruptions of different intensity, which is the evidence that makes it a method rather than a coincidence.
 

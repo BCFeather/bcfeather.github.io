@@ -6,7 +6,7 @@ categories: [science]
 description: "A two-component lantibiotic from a soil bacterium binds lipid II at a site that vancomycin does not touch, and it sterilised abscesses that resisted the standard drug."
 ---
 
-Antibiotic resistance in Staphylococcus aureus has been managed by holding newer drugs in reserve. That reserve is finite, and the pipeline behind it is thin. Vancomycin remains the workhorse for methicillin-resistant strains, binding the lipid II precursor of the cell wall at the D-alanyl-D-alanine terminus. A strain that remodels that terminus loses susceptibility, and such strains are now found in about 2 per cent of clinical isolates in East Asia.
+Antibiotic resistance in *Staphylococcus aureus* has been managed by holding newer drugs in reserve. That reserve is finite, and the pipeline behind it is thin. Vancomycin remains the workhorse for methicillin-resistant strains, binding the lipid II precursor of the cell wall at the D-alanyl-D-alanine terminus. A strain that remodels that terminus loses susceptibility, and such strains are now found in about 2 per cent of clinical isolates in East Asia.
 
 The authors screened a library of bacterial extracts from 3,000 soil isolates and found a two-component lantibiotic produced by a Bacillus species that inhibits cell wall synthesis at a second site on lipid II, as reported in *Nature Microbiology* on 21 November 2025. The two peptides act together: one binds the pyrophosphate moiety, the other inserts into the membrane and forms a pore; neither is active alone at the concentrations tested.
 

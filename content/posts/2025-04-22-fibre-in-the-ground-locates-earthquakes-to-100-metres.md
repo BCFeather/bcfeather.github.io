@@ -6,7 +6,7 @@ categories: [science]
 description: "A 50-kilometre telecoms cable converted into a seismic array located 1,200 small earthquakes within 100 metres, using the fibre that was already buried."
 ---
 
-A seismic network is expensive because a station needs a sensor, a power supply and a permit. Fibre optic cable already runs under most cities, and a interrogator at one end can turn 50 kilometres of it into thousands of strain sensors without touching the ground again.
+A seismic network is expensive because a station needs a sensor, a power supply and a permit. Fibre optic cable already runs under most cities, and an interrogator at one end can turn 50 kilometres of it into thousands of strain sensors without touching the ground again.
 
 The authors connected an interrogator to a dark fibre pair in a metropolitan network, sampled the Rayleigh backscatter at 2 metres along the cable, and detected strain rate at 500 channels, as reported in *Science* on 21 April 2025. The cable runs through a basin with active faults and through a city with construction noise, which is a harder test than a quiet site and is what a municipal deployment would face.
 

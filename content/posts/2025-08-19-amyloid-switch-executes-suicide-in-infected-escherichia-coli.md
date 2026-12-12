@@ -3,7 +3,7 @@ slug: "amyloid-switch-executes-suicide-in-infected-escherichia-coli"
 title: "An amyloid switch executes suicide in infected E. coli"
 date: "2025-08-19T09:10:00+08:00"
 categories: [science]
-description: "Two adjacent genes in Escherichia coli build an amyloid that, once triggered by phage infection, kills the cell and takes the phage with it, a mechanism shared with fungal death proteins."
+description: "Two adjacent genes in *Escherichia coli* build an amyloid that, once triggered by phage infection, kills the cell and takes the phage with it, a mechanism shared with fungal death proteins."
 ---
 
 Amyloids are usually met as pathology, the misfolded fibres of neurodegeneration. The same cross-beta structure also serves a purpose in cells that use it as a switch: a protein converts to the fibre form, and the conversion is the signal. Fungi use it to regulate a cell death programme, and animals use it in immunity and in melanin synthesis.

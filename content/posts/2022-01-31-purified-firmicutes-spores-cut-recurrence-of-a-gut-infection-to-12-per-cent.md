@@ -6,7 +6,7 @@ categories: [science]
 description: "Three days of an oral spore therapy cut eight-week recurrence of a gut infection from 40 per cent to 12 per cent in a phase 3 trial."
 ---
 
-Recurrent infection with a bacterium that thrives after antibiotics has a standard treatment, and it is the same antibiotic course again. The course clears the pathogen and leaves the microbiome more open to it, which is why recurrence rates sit near 40 per cent. The pathogen is Clostridioides difficile, a spore-former that germinates when the bile-acid balance of the colon shifts after antibiotics.
+Recurrent infection with a bacterium that thrives after antibiotics has a standard treatment, and it is the same antibiotic course again. The course clears the pathogen and leaves the microbiome more open to it, which is why recurrence rates sit near 40 per cent. The pathogen is *Clostridioides difficile*, a spore-former that germinates when the bile-acid balance of the colon shifts after antibiotics.
 
 SER-109 is a consortium of purified Firmicutes spores, given as four capsules a day for three days once the antibiotic course has finished. The phase 3 trial randomized 182 patients who had had at least three episodes, double-blind and placebo-controlled, and followed them for eight weeks. Manufacture starts from stool donated by screened donors, and the spores are separated from the vegetative fraction before encapsulation.
 

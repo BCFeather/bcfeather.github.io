@@ -3,10 +3,10 @@ slug: "a-second-receptor-explains-why-some-c-difficile-strains-are-worse"
 title: "A second receptor explains why some C. difficile strains are worse"
 date: "2022-03-31T23:05:00+08:00"
 categories: [science]
-description: "Toxin B from hypervirulent Clostridioides difficile uses tissue factor pathway inhibitor as its entry receptor in colonic crypts, which accounts for the severity of clade 2 strains."
+description: "Toxin B from hypervirulent *Clostridioides difficile* uses tissue factor pathway inhibitor as its entry receptor in colonic crypts, which accounts for the severity of clade 2 strains."
 ---
 
-Clostridioides difficile causes antibiotic-associated colitis, and the severity of the disease varies with the strain. Hypervirulent strains of clade 2 produce two variants of toxin B that bind a receptor distinct from the one the classical toxin uses, and the difference in receptor is what makes them more damaging. Identifying that receptor has been a goal since the variants were described. The severity of an infection is usually attributed to the amount of toxin produced, and a difference in receptor changes that explanation without changing the amount.
+*Clostridioides difficile* causes antibiotic-associated colitis, and the severity of the disease varies with the strain. Hypervirulent strains of clade 2 produce two variants of toxin B that bind a receptor distinct from the one the classical toxin uses, and the difference in receptor is what makes them more damaging. Identifying that receptor has been a goal since the variants were described. The severity of an infection is usually attributed to the amount of toxin produced, and a difference in receptor changes that explanation without changing the amount.
 
 In a genome-wide screen of colonic cells, the authors ran a genome-wide CRISPR screen for the receptor of one of the variants and found tissue factor pathway inhibitor, a protein best known for regulating coagulation. Cells that lacked the protein were resistant to the toxin, and cells that expressed it were sensitive. The receptor is displayed on the surface of colonocytes at the base of the crypt, which is where the toxin does its damage.
 

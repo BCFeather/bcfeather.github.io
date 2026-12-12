@@ -3,7 +3,7 @@ slug: "the-gut-sheds-decoys-that-carry-the-receptor-a-pathogen-wants"
 title: "The gut sheds decoys that carry the receptor a pathogen wants"
 date: "2024-09-12T18:20:00+08:00"
 categories: [science]
-description: "Heat-labile toxin raises CEACAM expression on extracellular vesicles shed by intestinal epithelium, and those vesicles scavenge enterotoxigenic Escherichia coli, reducing the pathogen's access to the cell surface."
+description: "Heat-labile toxin raises CEACAM expression on extracellular vesicles shed by intestinal epithelium, and those vesicles scavenge enterotoxigenic *Escherichia coli*, reducing the pathogen's access to the cell surface."
 ---
 
 

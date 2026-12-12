@@ -3,7 +3,7 @@ slug: "east-african-climate-tracked-hominin-turns"
 title: "East African climate tracked hominin turns"
 date: "2022-09-26T10:20:00+08:00"
 categories: [science]
-description: "A 620,000-year sediment record from Chew Bahir in southern Ethiopia links stable humid conditions from about 620,000 to 275,000 years ago with anatomical diversity in hominins, and pronounced climatic cycles from 275,000 to 60,000 years ago with the Acheulean to Middle Stone Age transition and the appearance of Homo sapiens."
+description: "A 620,000-year sediment record from Chew Bahir in southern Ethiopia links stable humid conditions from about 620,000 to 275,000 years ago with anatomical diversity in hominins, and pronounced climatic cycles from 275,000 to 60,000 years ago with the Acheulean to Middle Stone Age transition and the appearance of *Homo sapiens*."
 ---
 
 A fossil site tells you who was there and a lake core tells you what the weather was, and the two records have rarely been aligned at the same resolution. A basin in southern Ethiopia contains both, and the alignment is the paper. The two archives sit within a few tens of kilometres of each other, which is what makes a joint reading possible.

@@ -3,14 +3,14 @@ slug: "a-gut-metabolite-from-tryptophan-speeds-up-nerve-repair"
 title: "Fasting speeds nerve repair through a clostridial metabolite that pulls neutrophils to the injury"
 date: "2022-06-28T10:03:00+08:00"
 categories: [science]
-description: "Intermittent fasting accelerates axon regrowth after sciatic nerve crush in mice, and the effect depends on Clostridium sporogenes making indole-3-propionic acid, which acts through neutrophil chemotaxis."
+description: "Intermittent fasting accelerates axon regrowth after sciatic nerve crush in mice, and the effect depends on *Clostridium sporogenes* making indole-3-propionic acid, which acts through neutrophil chemotaxis."
 ---
 
 A peripheral nerve regrows after injury at about a millimetre per day, and the slowness is what leaves patients with permanent loss of sensation. Exercise and environmental enrichment speed the process, and intermittent fasting activates some of the same pathways. Whether fasting changes regeneration itself was the open question. A nerve that regrows slowly leaves its muscle without a signal long enough to atrophy, which is why speed matters.
 
 Sciatic nerves were crushed in mice and half the animals went on an intermittent fasting schedule. Fasted animals regrew axons faster and recovered sensory function sooner. The effect did not depend on weight loss, which is the first control that separates fasting from simple caloric restriction. Recovery was scored by a reflex and by a sensory test, and both improved in the fasted group.
 
-Gut microbiome is the route, since fasting raised the serum level of indole-3-propionic acid, a metabolite that gram-positive bacteria make from tryptophan. Clostridium sporogenes is the producer, and its presence was required for the effect. A germ-free animal did not respond until the bacterium or the metabolite was supplied. Tryptophan is an amino acid the diet supplies, so the metabolite's supply depends on what the animal eats.
+Gut microbiome is the route, since fasting raised the serum level of indole-3-propionic acid, a metabolite that gram-positive bacteria make from tryptophan. *Clostridium sporogenes* is the producer, and its presence was required for the effect. A germ-free animal did not respond until the bacterium or the metabolite was supplied. Tryptophan is an amino acid the diet supplies, so the metabolite's supply depends on what the animal eats.
 
 Delivering the metabolite after the injury accelerated regeneration and shortened the time to recovery of sensation. Indole-3-propionic acid therefore works as a treatment and not only as a marker of fasting. A small molecule that can be injected is a more practical therapy than a feeding schedule. The dose was given after the crush, which is the timing a patient would present with.
 

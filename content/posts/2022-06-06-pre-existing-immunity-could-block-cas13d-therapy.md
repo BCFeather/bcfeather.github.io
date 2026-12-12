@@ -3,7 +3,7 @@ slug: "pre-existing-immunity-could-block-cas13d-therapy"
 title: "Pre-existing immunity could block Cas13d therapy"
 date: "2022-06-06T10:15:00+08:00"
 categories: [science]
-description: "Most healthy donors carried antibodies and CD4 and CD8 T cell responses against RfxCas13d, comparable in magnitude to responses against the Cas9 proteins of Staphylococcus aureus and Streptococcus pyogenes, and the T cells released interferon gamma, TNF and interleukin 17."
+description: "Most healthy donors carried antibodies and CD4 and CD8 T cell responses against RfxCas13d, comparable in magnitude to responses against the Cas9 proteins of *Staphylococcus aureus* and Streptococcus pyogenes, and the T cells released interferon gamma, TNF and interleukin 17."
 ---
 
 Gene editing with a bacterial nuclease requires the patient to tolerate a protein that no human immune system has seen, and the assumption has been that the protein is immunologically invisible because it is delivered briefly. A survey of healthy donors challenges the assumption. A therapeutic protein that comes from a bacterium is a protein that the immune system may already know, and the survey of donors is the test that the field had not run.

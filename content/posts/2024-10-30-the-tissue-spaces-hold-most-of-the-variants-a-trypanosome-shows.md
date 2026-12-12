@@ -3,7 +3,7 @@ slug: "the-tissue-spaces-hold-most-of-the-variants-a-trypanosome-shows"
 title: "The tissue spaces hold most of the variants a trypanosome shows"
 date: "2024-10-30T09:50:00+08:00"
 categories: [science]
-description: "Profiling variant surface glycoprotein expression showed that more than seventy-five per cent of variants in Trypanosoma brucei infections were found only in extravascular tissue, which makes tissue the reservoir of antigenic diversity rather than blood."
+description: "Profiling variant surface glycoprotein expression showed that more than seventy-five per cent of variants in *Trypanosoma brucei* infections were found only in extravascular tissue, which makes tissue the reservoir of antigenic diversity rather than blood."
 ---
 
 A trypanosome survives by changing its coat, and the coat is one protein chosen from a large genomic library. A paper in *Nature* asks where the switching happens. Sleeping sickness is caused by the parasite, and the disease progresses when the immune system loses the race against the coat. The tissue population may be the one that survives treatment, and survival is the definition of a reservoir. Interstitial fluid is drained by lymphatics, and parasites in that fluid can reach a lymph node before they reach the blood.

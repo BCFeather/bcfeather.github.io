@@ -3,7 +3,7 @@ slug: "plague-killed-hunter-gatherers-at-lake-baikal-5500-years-ago"
 title: "Plague killed hunter-gatherers at Lake Baikal 5,500 years ago"
 date: "2026-06-18T18:15:00+08:00"
 categories: [science]
-description: "Ancient DNA from four cemeteries in Siberia finds Yersinia pestis in 18 of 42 people, in two outbreaks that struck small family groups hundreds of years before farming reached the region."
+description: "Ancient DNA from four cemeteries in Siberia finds *Yersinia pestis* in 18 of 42 people, in two outbreaks that struck small family groups hundreds of years before farming reached the region."
 ---
 
 Plague is usually told as a disease of cities, rats and crowding, and the earliest lethal strains have now been found among people who had none of the three. A paper in *Nature* on 17 June reports two outbreaks of *Yersinia pestis* among hunter-gatherers buried at Lake Baikal in south-east Siberia, beginning about 5,500 years ago.

@@ -3,7 +3,7 @@ slug: "a-three-part-nuclease-starts-pirna-processing-in-the-worm"
 title: "A three part nuclease starts piRNA processing in the worm"
 date: "2023-09-27T12:30:00+08:00"
 categories: [science]
-description: "PUCH, a trimer of Schlafen-like domain proteins in Caenorhabditis elegans, cleaves the five prime end of piRNA precursors and needs a 7-methyl guanosine cap and a uracil at the third position to do it."
+description: "PUCH, a trimer of Schlafen-like domain proteins in *Caenorhabditis elegans*, cleaves the five prime end of piRNA precursors and needs a 7-methyl guanosine cap and a uracil at the third position to do it."
 ---
 
 Small RNAs defend the germline against transposons, and how their precursors are cut had been a gap. A paper in *Nature* names the enzyme. PIWI proteins hold the small RNAs, and the small RNA tells PIWI where to go. PETISCO was known from genetics, and biochemistry gave it a molecular partner. Worms silence foreign genes with small RNAs, and the machinery is shared with that response. Precursors are long transcripts, and cutting one end sets the register of the small RNA. Worms tolerate loss of some piRNA components, and tolerance made the pathway genetically tractable.

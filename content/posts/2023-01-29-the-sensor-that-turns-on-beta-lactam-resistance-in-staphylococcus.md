@@ -6,7 +6,7 @@ categories: [science]
 description: "Cryo-electron microscopy structures of *BlaR1* show how the sensor protein passes a signal through the membrane to switch on beta-lactam resistance in *Staphylococcus aureus*."
 ---
 
-Staphylococcus aureus resists penicillins by two routes, and both are switched on by the same sensor. The bacterium carries a membrane protein, BlaR1, that detects the drug and transmits the signal inward, and a repressor, BlaI, that sits on the DNA until the signal arrives. The structures in *Nature*, 4 January 2023 show that transmission. J. Andrew Alexander, Liam Worrall, Natalie Strynadka and colleagues solved cryo-electron microscopy structures of BlaR1 in states that correspond to the resting and the signalling conformations, and the difference is a change that activates a protease.
+*Staphylococcus aureus* resists penicillins by two routes, and both are switched on by the same sensor. The bacterium carries a membrane protein, BlaR1, that detects the drug and transmits the signal inward, and a repressor, BlaI, that sits on the DNA until the signal arrives. The structures in *Nature*, 4 January 2023 show that transmission. J. Andrew Alexander, Liam Worrall, Natalie Strynadka and colleagues solved cryo-electron microscopy structures of BlaR1 in states that correspond to the resting and the signalling conformations, and the difference is a change that activates a protease.
 
 The sensor's mechanism is acylation. A beta-lactam binds a serine in the sensor's extracellular domain and forms a covalent adduct, the same chemistry that inhibits the transpeptidases the drug targets. The adduct is not chemistry for nothing: it is the event that switches the protein on.
 

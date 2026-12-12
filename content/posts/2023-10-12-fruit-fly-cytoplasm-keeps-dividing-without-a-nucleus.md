@@ -3,7 +3,7 @@ slug: "fruit-fly-cytoplasm-keeps-dividing-without-a-nucleus"
 title: "Fruit-fly cytoplasm keeps dividing without a nucleus"
 date: "2023-10-12T10:08:00+08:00"
 categories: [science]
-description: "Embryos of Drosophila melanogaster can pinch their cytoplasm into compartments repeatedly with no nuclei present and no mitotic CDK activity, which separates the cytoplasmic division cycle from the nuclear one."
+description: "Embryos of *Drosophila melanogaster* can pinch their cytoplasm into compartments repeatedly with no nuclei present and no mitotic CDK activity, which separates the cytoplasmic division cycle from the nuclear one."
 ---
 
 Cell division is taught as one event with two halves, a nucleus that splits and a cytoplasm that follows. Work in fruit-fly embryos, published in *Cell* on 12 October, separates the halves and shows that the cytoplasm can keep dividing on its own schedule, without nuclei and without the kinase that is supposed to license mitosis. The claim is narrow, since it concerns a syncytial embryo with an unusual cell cycle, and its implications for ordinary cells remain to be drawn.

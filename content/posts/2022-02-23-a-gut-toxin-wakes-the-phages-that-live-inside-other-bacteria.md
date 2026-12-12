@@ -6,7 +6,7 @@ categories: [science]
 description: "Colibactin, a genotoxin made by some gut bacteria, induces the SOS response in neighbouring bacteria and triggers the lytic cycle of the prophages they carry."
 ---
 
-Colibactin is made by strains of Escherichia coli that live in the human gut, and it is a genotoxin that damages DNA. The interest in it comes from epidemiology, where carriage of colibactin-producing strains is associated with colorectal cancer. The molecule is unstable and difficult to study, and most of the work on it has been done in mammalian cells. A molecule that cannot be stored is a molecule that has to be made where it is used, and the assay is built around that constraint.
+Colibactin is made by strains of *Escherichia coli* that live in the human gut, and it is a genotoxin that damages DNA. The interest in it comes from epidemiology, where carriage of colibactin-producing strains is associated with colorectal cancer. The molecule is unstable and difficult to study, and most of the work on it has been done in mammalian cells. A molecule that cannot be stored is a molecule that has to be made where it is used, and the assay is built around that constraint.
 
 Among a panel of strains from the gut, the authors asked what colibactin does to bacteria, which is a different question from what it does to a human cell. They exposed a panel of strains to the toxin and found that strains carrying prophages were killed, while strains without prophages survived. The killing was accompanied by the release of phage particles, which means the toxin had induced the lytic cycle.
 

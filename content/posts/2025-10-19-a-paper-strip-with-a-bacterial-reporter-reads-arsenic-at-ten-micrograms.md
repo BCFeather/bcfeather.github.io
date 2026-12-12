@@ -8,7 +8,7 @@ description: "Freeze-dried ArsR circuits on paper turn a colour within 30 minute
 
 Arsenic in groundwater is measured in laboratories that most affected villages do not have, and the field kits that exist need a cold chain for their reagents and a trained reader for their colour chart. A biosensor built from dried bacteria would avoid both, since the cells need only water to restart, and the question is whether a living circuit can hold its calibration after a year on a shelf.
 
-The authors printed a strain of Escherichia coli carrying an ArsR repressor and a chromoprotein reporter onto paper discs, then freeze-dried the discs in the presence of trehalose and skimmed milk powder, according to a study in *Environmental Science and Technology* on 18 October 2025. The repressor releases the promoter when arsenite binds, so the colour deepens with concentration rather than fading.
+The authors printed a strain of *Escherichia coli* carrying an ArsR repressor and a chromoprotein reporter onto paper discs, then freeze-dried the discs in the presence of trehalose and skimmed milk powder, according to a study in *Environmental Science and Technology* on 18 October 2025. The repressor releases the promoter when arsenite binds, so the colour deepens with concentration rather than fading.
 
 A disc rehydrated with 100 microlitres of sample develops visible colour in 30 minutes at 30 micrograms per litre. The detection limit after 90 minutes is 10 micrograms, which is the WHO guideline. The response is monotonic to 200 micrograms, and the coefficient of variation across 20 discs from one batch is 11 per cent, which is adequate to sort a well into safe or unsafe rather than to report a number.
 

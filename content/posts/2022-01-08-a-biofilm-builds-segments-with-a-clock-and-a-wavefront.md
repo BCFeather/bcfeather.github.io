@@ -3,7 +3,7 @@ slug: "a-biofilm-builds-segments-with-a-clock-and-a-wavefront"
 title: "A biofilm builds segments with a clock and a wavefront"
 date: "2022-01-08T11:14:00+08:00"
 categories: [science]
-description: "The nitrogen stress response of a Bacillus subtilis biofilm organizes into concentric rings through a clock and wavefront mechanism, the same logic that segments vertebrate embryos, and the pattern also schedules where spores form."
+description: "The nitrogen stress response of a *Bacillus subtilis* biofilm organizes into concentric rings through a clock and wavefront mechanism, the same logic that segments vertebrate embryos, and the pattern also schedules where spores form."
 ---
 
 Communities of single cells are not supposed to build patterns the way embryos do. Segmentation requires a clock that marks time, a wavefront that marks position, and a coupling between them that converts a temporal oscillation into a spatial repeat. A biofilm of *Bacillus subtilis* turns out to run all three, in a paper in *Cell* published on 6 January 2022.
