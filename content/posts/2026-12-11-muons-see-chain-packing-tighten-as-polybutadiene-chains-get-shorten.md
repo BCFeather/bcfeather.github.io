@@ -1,7 +1,7 @@
 ---
 slug: "muons-see-chain-packing-tighten-as-polybutadiene-chains-get-shorten"
 title: "Muons see chain packing tighten as polybutadiene chains shorten"
-date: "2026-12-10T14:25:00+08:00"
+date: "2026-12-11T14:25:00+08:00"
 categories: [science]
 description: "A muon spin relaxation study of amorphous polybutadiene finds that the local density of proton moments rises as molecular weight falls, and that the temperature where molecular motion sets in moves the other way from the glass transition."
 ---

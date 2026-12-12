@@ -1,7 +1,7 @@
 ---
 slug: "an-agent-that-turns-a-sentence-into-a-validated-particle-simulation"
 title: "An agent that turns a sentence into a validated particle simulation"
-date: "2026-12-10T11:40:00+08:00"
+date: "2026-12-11T11:40:00+08:00"
 categories: [science]
 description: "SOFIA translates a stated scientific objective into Brownian or dissipative particle dynamics runs on HOOMD-blue, checks the parameters before launching and diagnoses a broken trajectory afterwards."
 ---
