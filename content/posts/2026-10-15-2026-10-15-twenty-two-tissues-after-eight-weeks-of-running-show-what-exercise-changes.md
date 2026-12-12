@@ -1,7 +1,7 @@
 ---
 slug: "2026-10-15-twenty-two-tissues-after-eight-weeks-of-running-show-what-exercise-changes"
 title: "Twenty-two tissues after eight weeks of running show what exercise changes"
-date: "2026-10-15T11:20:00+08:00"
+date: "2026-10-16T11:20:00+08:00"
 categories: [science]
 description: "A multi-omic atlas in *Cell* sampled 22 mouse tissues across the day and found that training rewrites epigenetics cell by cell, with females responding more broadly."
 ---
