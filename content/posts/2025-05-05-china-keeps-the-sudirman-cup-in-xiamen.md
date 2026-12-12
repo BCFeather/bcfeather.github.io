@@ -6,7 +6,7 @@ categories: [sport]
 description: "The mixed-team badminton title stayed at home after a final against Korea that turned on the doubles, and on a home crowd that had bought tickets months earlier."
 ---
 
-The Sudirman Cup final in Xiamen ended with China beating Korea, and the mixed-team trophy stayed where the tournament was being played. The format is unusual in badminton: five matches across the disciplines, with the winner needing three, and the order of play decided by ranking rather than by choice. A team that is deep in the doubles can therefore protect a weak singles player, and a team with one superstar cannot hide the rest of the squad. which means a team can be strong everywhere and still lose if the draw is unkind.
+The Sudirman Cup final in Xiamen ended with China beating Korea, and the mixed-team trophy stayed where the tournament was being played. The format is unusual in badminton: five matches across the disciplines, with the winner needing three, and the order of play decided by ranking rather than by choice. A team that is deep in the doubles can therefore protect a weak singles player, and a team with one superstar cannot hide the rest of the squad, which means a team can be strong everywhere and still lose if the draw is unkind.
 
 Xiamen's Fenghuang gymnasium held crowds for eight days. Tickets for the final went on sale in the spring and sold out quickly, and the stands were full for sessions that began in the morning, which is not always the case at team events in badminton, where the early rounds can be thinly attended. Xiamen's organizers had priced the week as a festival rather than as a qualifier, with fan zones outside the hall and a shuttle from the metro station that ran until midnight.
 

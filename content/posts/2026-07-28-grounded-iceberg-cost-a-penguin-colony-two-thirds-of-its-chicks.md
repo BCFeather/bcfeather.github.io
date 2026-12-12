@@ -6,7 +6,7 @@ categories: [science]
 description: "Chick counts at Coulman Island fell 69 per cent in 2025 after a 42.7 square kilometre iceberg grounded north of the colony and lengthened the adults' route to open water."
 ---
 
-Colonies are counted from the air, and what the survey records is the number of chicks large enough to be seen beside an adult. through the Antarctic winter, and their calendar leaves little room for delay. Eggs are laid in May and June, males incubate for two months, and chicks hatch in July and August, when both parents begin shuttling between the colony and open water. A paper in *Communications Earth & Environment* on 23 July reports what happened at Coulman Island in the Ross Sea when that shuttle was blocked.
+Colonies are counted from the air, and what the survey records is the number of chicks large enough to be seen beside an adult. The count runs through the Antarctic winter, and the breeding calendar leaves little room for delay. Eggs are laid in May and June, males incubate for two months, and chicks hatch in July and August, when both parents begin shuttling between the colony and open water. A paper in *Communications Earth & Environment* on 23 July reports what happened at Coulman Island in the Ross Sea when that shuttle was blocked.
 
 Jeong-Hoon Kim of the Korea Polar Research Institute and colleagues flew two aerial surveys over the colony in November and December 2025 and counted 6,658 live chicks. The previous year's count was 21,242, and the 2017 to 2024 average was 21,202, so the fall was about 69 per cent and the lowest figure in a record that begins in 1983. Chicks are the index because adults move in and out of the group and are far harder to see from the air.
 

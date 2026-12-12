@@ -6,7 +6,7 @@ categories: [economy]
 description: "The October flash estimate was the lowest in more than two years, and the output contracted in the third quarter as the industry and the construction cut back."
 ---
 
-Eurozone consumer prices rose 2.9 per cent in the year to October, the flash estimate said on 31 October, down from 4.3 per cent in September. The core measure fell to 4.2 per cent from 4.5. The figure was in line with the forecast, and the measure is now below 3 per cent for the first time since the summer of 2021. The month was the first since the summer of 2021 in which the measure was below 3 per cent, and the figure came a day before the bank's own forecast.
+Eurozone consumer prices rose 2.9 per cent in the year to October, the flash estimate said on 31 October, down from 4.3 per cent in September. The core measure fell to 4.2 per cent from 4.5. The figure was in line with the forecast, and the measure is now below 3 per cent for the first time since the summer of 2021. The timing matters, because the number arrived a day before the bank's own forecast, which is the document the December meeting will be argued from.
 
 Energy did the trick. The prices fell by about 11 per cent over the year as the gas and the electricity settled below the peaks, and the base effects from last year's spike are now working in the other direction. A base that passes is a headline that falls without a recession. The gas prices are about 40 per cent below their level a year earlier, and the electricity is about a quarter lower, which the households will see in the winter bills.
 

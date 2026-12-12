@@ -6,7 +6,7 @@ categories: [science]
 description: "Radial velocity measurements of the brown dwarf CD-35 2722 B point to a satellite about 0.9 times Jupiter's mass on a 170-day orbit, the first three-tier system found outside the solar system."
 ---
 
-The candidate has survived two years of observation, and none of the scrutiny has removed the signal. around other stars, and not one of their moons has been confirmed. A paper in *Nature* on 22 July reports the strongest candidate yet, and it comes with a taxonomic problem attached: the object orbits a brown dwarf, which is neither a star nor, by the usual definition, a planet.
+The candidate has survived two years of observation, and none of the scrutiny has removed the signal. Planets are known around other stars, and not one of their moons has been confirmed. A paper in *Nature* on 22 July reports the strongest candidate yet, and it comes with a taxonomic problem attached: the object orbits a brown dwarf, which is neither a star nor, by the usual definition, a planet.
 
 Kevin Hoy of the European Southern Observatory and Diego Portales University, with Alice Zurlo and Ilaria Giovannini, observed the brown dwarf CD-35 2722 B with the CRIRES+ spectrograph on the Very Large Telescope in Chile, collecting 23 usable radial velocity measurements between October 2023 and February 2026. The brown dwarf has about 37 times the mass of Jupiter and circles a star of roughly half the Sun's mass at a separation about 60 times the Earth-Sun distance, far enough that its spectrum can be read without correcting for the star's light.
 

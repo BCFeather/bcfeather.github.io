@@ -6,7 +6,7 @@ categories: [science]
 description: "One infusion of a base editor changed a single letter in a liver gene and held a monkey's cholesterol down for eight months, with no sign of the edit spreading to other tissue."
 ---
 
-A base editor changes one letter of DNA without cutting the double helix, and the liver is the organ where an infusion reaches most of the cells. A treatment for a inherited cholesterol disorder would need an edit in a fraction of the liver and a guarantee that no other tissue takes it up.
+A base editor changes one letter of DNA without cutting the double helix, and the liver is the organ where an infusion reaches most of the cells. A treatment for an inherited cholesterol disorder would need an edit in a fraction of the liver and a guarantee that no other tissue takes it up.
 
 Work reported in *Nature* on 23 November packaged a base editor and a guide in a lipid nanoparticle and infused it into six monkeys. The authors measured the editing in a biopsy of the liver, the cholesterol in the blood and the sequences of 30 other tissues.
 

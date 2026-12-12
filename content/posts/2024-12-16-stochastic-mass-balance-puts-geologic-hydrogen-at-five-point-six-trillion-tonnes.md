@@ -6,7 +6,7 @@ categories: [science]
 description: "A stochastic model of hydrogen generation, migration and trapping estimates a most probable in-place resource of 5.6 trillion tonnes, most of it too dispersed to recover."
 ---
 
-Natural hydrogen seeps from ophiolite belts and from iron-rich rock where water reacts with ferrous minerals, and the scale of the resource has been guessed rather than modelled. A study in *Science Advances* on 13 December builds a mass balance for the planet and reports a most probable in-place endowment of 5.6 million million tonnes, with a range that spans seven orders of magnitude.
+Natural hydrogen seeps from ophiolite belts and from iron-rich rock where water reacts with ferrous minerals, and the scale of the resource has been guessed rather than modelled. A study in *Science Advances* on 13 December builds a mass balance for the planet and reports a most probable in-place endowment of 5.6 trillion tonnes, with a range that spans seven orders of magnitude.
 
 The model combines what is known about hydrogen generation, migration and trapping with analogues from petroleum systems, where the same sequence of source, pathway and seal determines whether a resource accumulates into something drillable. Stochastic sampling then produces a distribution rather than a single figure, and the spread from \(10^{3}\) to \(10^{10}\) million tonnes is the honest part of the result.
 

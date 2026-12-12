@@ -10,7 +10,7 @@ An animal grows, and its surface has to grow with it. The skin is a sheet of cel
 
 The authors developed a tagging system that labels the membranes of individual cells in several colours, so that a clone and its descendants can be followed in a living embryo. The system is called palmskin, and it resolves the boundaries between neighbouring cells well enough to count them and to measure their shapes over hours.
 
-Under the microscope, many skin cells divide without replicating their DNA, the observation is that many skin cells divide without replicating their DNA. The cell rounds up, the membrane pinches, and two cells appear with the same amount of DNA as the parent, which the authors confirm by measuring the DNA content and by labelling the replication phase. They call the process asynthetic fission, and it produces cells with half the volume and the same genome.
+Under the microscope, the observation is that many skin cells divide without replicating their DNA. The cell rounds up, the membrane pinches, and two cells appear with the same amount of DNA as the parent, which the authors confirm by measuring the DNA content and by labelling the replication phase. They call the process asynthetic fission, and it produces cells with half the volume and the same genome.
 
 For a sheet that has to cover a growing body, the division keeps the sheet covered. A cell that splits in two increases its perimeter without changing its area, and the increase in perimeter is what allows the sheet to accommodate the growth of the tissue beneath it. The authors show that blocking the process leaves gaps in the epithelium, which is the functional evidence that the division has a purpose.
 

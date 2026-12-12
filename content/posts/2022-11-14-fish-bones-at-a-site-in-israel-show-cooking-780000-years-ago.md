@@ -16,6 +16,6 @@ A hearth is the third line, and the layers contain burnt flint and ash. A fish b
 
 A natural death is the alternative, and a fish that dies in a dry lake bed could be heated by the sun. The authors compare with the natural assemblage. The natural bones do not show the signature. The comparison is the control. A date of 780,000 years is before the earliest *Homo sapiens* and it is within the range of *Homo erectus*. A previous claim for cooking rested on burnt flint and on seeds, and the fish bone is direct evidence of a meal.
 
-Cooking is older than the previous evidence by a large margin, which is the implication than the previous evidence by a large margin. A date of 780,000 years places it before the arrival of modern humans. The authors argue that the behaviour was established early. A wetland that is rich in fish would support a group for a season, and the site is on a shore.
+Cooking is older than the previous evidence by a large margin, and that gap is the implication of the find. A date of 780,000 years places it before the arrival of modern humans. The authors argue that the behaviour was established early. A wetland that is rich in fish would support a group for a season, and the site is on a shore.
 
 The site is a wetland, and a fish is a resource that needs processing. A cooked fish is easier to eat and it keeps longer. The authors make the nutritional argument. A cooked fish is softer and it needs less chewing, and the authors note the advantage for a small-toothed hominin.

@@ -18,4 +18,4 @@ Frequency is the key to the click, since the authors show that it sits at the ba
 
 Attention is what the click costs, since a clicking moth was attacked twice as often as a silent one. A moth that clicked and then flew erratically escaped more often, which the authors report as the combination that works. Whether the click is a warning as well as a jam is the older hypothesis, and the authors test it. A bat that had heard a click before attacked less, which the authors report as a learned avoidance that adds to the jam.
 
-A lesson for a sonar engineer is that a jammer need not be louder than the echo, and the authors argue that the timing is the lever, which a matched filter cannot defeat. They report that a echo-location system with a matched filter would resist the moth's click, which is a design that a bat has not evolved.
+A lesson for a sonar engineer is that a jammer need not be louder than the echo, and the authors argue that the timing is the lever, which a matched filter cannot defeat. They report that an echo-location system with a matched filter would resist the moth's click, which is a design that a bat has not evolved.

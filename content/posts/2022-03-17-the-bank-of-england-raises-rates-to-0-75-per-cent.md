@@ -14,6 +14,6 @@ Traders priced the rate at 2 per cent by December, and the bank's governor said 
 
 It raised to 2.25 per cent in September, and it was the fastest series of rises since 1997. The bank raised to 1 per cent in May, and to 1.75 in June. The bank said the inflation had reached 9.4 per cent in June, and that the energy had risen 80 per cent.
 
-It raised to 4.25 per cent in February 2023, and to 5.25 in August. The bank raised to 4 per cent in December, and it said the economy had fallen into a recession. It held at 5.25 per cent until August 2024, and then it cut. Rates reached 2.25 per cent in September, the fastest series since 1997. Inflation reached 9.4 per cent in June, with energy up 80 per cent.
+It raised to 4.25 per cent in February 2023, and to 5.25 in August. The bank raised to 4 per cent in December, and it said the economy had fallen into a recession. It held at 5.25 per cent until August 2024, and then it cut. The peak is the number the committee had to defend twice: once for the pace that produced it and once for the level at which it stopped.
 
 It said the inflation had fallen to 2.5 per cent, and that the wages had risen 5 per cent. The bank cut to 5 per cent in August 2024, and to 4.75 in November. The bank cut to 4.5 per cent in February 2025. The committee split in 2024, and three members voted for cuts before the majority. The bank said the inflation would reach 2 per cent in 2026, and that the rates would fall slowly from there.

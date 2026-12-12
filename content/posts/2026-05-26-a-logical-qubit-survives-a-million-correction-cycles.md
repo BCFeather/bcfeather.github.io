@@ -8,7 +8,7 @@ description: "A distance-5 surface code on 49 physical qubits holds a logical qu
 
 Quantum error correction has been demonstrated in small systems for a decade, and the demonstrations have all been short, because a logical qubit that outlives its components requires a cycle time faster than the physical error rate. A paper in *Nature* on 20 May reports a distance-5 surface code that executed a million syndrome-extraction cycles in total and stayed below the break-even threshold throughout.
 
-The processor carries 105 qubits, 49 of them in the code and the rest for readout and routing, with a two-qubit gate fidelity of 99.6 per cent and a measurement fidelity of 99.4. The cycle takes 1.1 microseconds, and the decoder is a neural network running on an field-programmable gate array that returns a correction within 600 nanoseconds.
+The processor carries 105 qubits, 49 of them in the code and the rest for readout and routing, with a two-qubit gate fidelity of 99.6 per cent and a measurement fidelity of 99.4. The cycle takes 1.1 microseconds, and the decoder is a neural network running on a field-programmable gate array that returns a correction within 600 nanoseconds.
 
 Logical error per cycle came out at 2.4 times 10 to the minus 4, against a physical error rate of 4 times 10 to the minus 3, which is a suppression factor of 17 at distance 5. The mean interval between logical errors was 4,200 cycles, which is what a rate of 2.4 times 10 to the minus 4 predicts, and at 1.1 microseconds a cycle the whole experiment is 1.1 seconds of continuous operation. The authors ran a second code at distance 7 to confirm that the suppression deepens rather than saturates.
 

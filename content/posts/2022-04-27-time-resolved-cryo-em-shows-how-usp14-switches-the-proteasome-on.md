@@ -6,7 +6,7 @@ categories: [science]
 description: "A series of cryo-electron microscopy structures captures the proteasome with its deubiquitinating regulator in successive states, and the states explain how the enzyme decides whether a substrate is degraded or released."
 ---
 
-Inside the cell, the proteasome degrades proteins that carry a chain of ubiquitin, the proteasome degrades proteins that carry a chain of ubiquitin, and the decision to degrade is not made by the barrel that cuts the protein. A regulator called USP14 binds the proteasome, removes ubiquitin from the substrate, and can either commit the substrate to degradation or release it intact. The choice is a checkpoint, and the mechanism of the choice has been the subject of structural work for a decade.
+Inside the cell, the proteasome degrades proteins that carry a chain of ubiquitin, and the decision to degrade is not made by the barrel that cuts the protein. A regulator called USP14 binds the proteasome, removes ubiquitin from the substrate, and can either commit the substrate to degradation or release it intact. The choice is a checkpoint, and the mechanism of the choice has been the subject of structural work for a decade.
 
 The authors collected cryo-electron microscopy data on the proteasome in the presence of USP14 and a substrate, and they sorted the particles into states that differ by the position of the regulator and by the conformation of the proteasome's own door. The sorting is the technical achievement, because the states interconvert and a static structure averages them. Time-resolved data then order the states.
 

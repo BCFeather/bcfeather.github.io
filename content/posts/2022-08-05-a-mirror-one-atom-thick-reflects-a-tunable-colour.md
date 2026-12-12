@@ -16,6 +16,6 @@ Shifts come from the exciton, since the voltage fills the layer with electrons t
 
 Switching speed is the advantage that the authors measure, since the peak moved within a nanosecond of the voltage step. A liquid crystal takes a millisecond, which is the reason that a fast display needs a different technology for a headset that moves.
 
-Whether the layer survives the voltage is the question a product would face, since a monolayer degrades in air. The authors report a device that held its contrast for 10,000 cycles under a encapsulation, and they argue that a nitride layer would seal it.
+Whether the layer survives the voltage is the question a product would face, since a monolayer degrades in air. The authors report a device that held its contrast for 10,000 cycles under an encapsulation, and they argue that a nitride layer would seal it.
 
 A wider range than 30 nanometres is what a display needs, and the authors report a stack of three layers with different thicknesses that gave red, green and blue, each tuned by its own voltage. They argue that a pixel of 5 micrometres could be built, which is smaller than a liquid crystal cell.

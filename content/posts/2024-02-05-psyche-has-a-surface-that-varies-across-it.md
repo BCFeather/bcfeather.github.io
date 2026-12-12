@@ -6,7 +6,7 @@ categories: [science]
 description: "Fitting the ALMA observations with a model that lets thermal inertia and dielectric constant vary shows a heterogeneous asteroid whose metal content and regolith cover do not vary together."
 ---
 
-One object in the main belt is treated as a fossil. that planetary scientists treat as a fossil: 16 Psyche, the largest of the M-type asteroids, a body long read as the stripped metallic core of a differentiated planetesimal and the parent of the iron meteorites. A NASA mission of the same name is on its way to look at it. Until the spacecraft arrives, the surface has to be inferred from remote sensing, and a preprint posted to arXiv on 5 February 2024 argues that the inference has been too uniform.
+One object in the main belt is one that planetary scientists treat as a fossil: 16 Psyche, the largest of the M-type asteroids, a body long read as the stripped metallic core of a differentiated planetesimal and the parent of the iron meteorites. A NASA mission of the same name is on its way to look at it. Until the spacecraft arrives, the surface has to be inferred from remote sensing, and a preprint posted to arXiv on 5 February 2024 argues that the inference has been too uniform.
 
 Work began from Atacama Large Millimeter Array data analysed by de Kleer, Cambioni and Shepard in 2021, which yielded a single global thermal inertia and dielectric constant. Those two numbers are proxies: thermal inertia speaks to regolith grain size, porosity and consolidation, while the dielectric constant speaks to metal content against silicate. The 2021 work also noted thermal anomalies that surface albedo alone could not explain. The new analysis refits the same data set with both parameters free to vary across the surface.
 
