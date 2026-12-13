@@ -16,4 +16,4 @@ A double retirement from the lead is the most expensive kind of reliability fail
 
 Mercedes struggled with the new cars, as Hamilton finished third and said the car had bounced. Russell finished fourth, the principal said the car was not fast enough and a new floor was promised for April. The rules had brought ground effect floors, 50 kilograms of extra weight and larger tyres, and the governing body said the cost cap had cut spending by 20 per cent. The floor that produced the bouncing was the same device that produced the closer racing, so the two complaints of the season came from one rule.
 
-The season turned after April. Leclerc had won two of the first three races with Ferrari leading the standings, then Red Bull won 12 of the last 15 while Leclerc finished second and the team second. Ferrari won 4 races in 2022 against 2 in 2020, finished third in 2023 with 5 wins, and took the constructors' title in 2024 as Leclerc won 3.
+The season turned after April. Leclerc had won two of the first three races with Ferrari leading the standings, then Red Bull won 12 of the last 15 while Leclerc finished second and the team second.

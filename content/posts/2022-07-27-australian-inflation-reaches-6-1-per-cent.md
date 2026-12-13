@@ -16,4 +16,4 @@ Wages were rising. The minimum wage rose 5.2 per cent in July, and the unemploym
 
 Inflation reached 7.8 per cent in the December quarter, and it fell to 7 per cent in the first of 2023. The government said it would cut spending, and it forecast a smaller deficit. Its treasurer said the inflation was the largest challenge, and that the budget would not add to demand. The states were told to slow their infrastructure projects. The bank raised again in November, and its rate reached 3.1 per cent, which was the peak. The bank paused in April 2023.
 
-House prices fell 9 per cent from their peak, and the bank said the decline would continue. Unemployment stayed at 3.5 per cent through 2023, and inflation fell to 4.1 per cent in the December quarter. The bank cut rates in 2024. House prices fell 9 per cent from their peak, and the rate peaked at 3.1 per cent in November.
+House prices fell 9 per cent from their peak, and the bank said the decline would continue. Unemployment stayed at 3.5 per cent through 2023, and inflation fell to 4.1 per cent in the December quarter. House prices fell 9 per cent from their peak, and the rate peaked at 3.1 per cent in November.

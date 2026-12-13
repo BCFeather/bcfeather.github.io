@@ -8,7 +8,7 @@ description: "Asteroid 2024 YR4 reached a three per cent chance of hitting Earth
 
 Discovery came on 27 December 2024 by the ATLAS survey in Hawaii, two days before it passed close to Earth, and the orbit that the discovery provided was good enough to show that a similar pass was due in December 2032. A body of forty to ninety metres, with a most likely diameter near sixty, is large enough to damage a city and small enough that the catalogue had never contained it.
 
-Probability climbed as the observations accumulated. The impact corridor on 22 December 2032 crossed the eastern Pacific, the Atlantic, Africa and South Asia, and the chance rose from about one per cent to 2 per cent and then, on 18 February, to 3.1 per cent. That is the highest probability ever recorded for an object above one per cent in this size class, and it triggered the notification procedures that the international asteroid warning network exists to run.
+Probability climbed as the observations accumulated. That is the highest probability ever recorded for an object above one per cent in this size class, and it triggered the notification procedures that the international asteroid warning network exists to run.
 
 Rise in probability was not a change in the rock's path. It was a narrowing of the uncertainty, and a narrowing band that still contains Earth raises the fraction of the probability that falls on the planet. A prediction with a wide error bar spreads the chance across a corridor several thousand kilometres wide; a prediction with a narrow one concentrates it, and the concentration is what a probability of impact measures.
 

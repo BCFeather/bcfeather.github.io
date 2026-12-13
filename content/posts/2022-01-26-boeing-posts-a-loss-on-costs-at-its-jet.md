@@ -14,8 +14,6 @@ Deliveries of the 737 Max resumed, and the company handed over 340 planes in 202
 
 Cash is where the slip hurts first, since free cash flow was negative 3.4 billion dollars for the year and the company expects it to turn positive in 2023, a date that assumes the Max keeps its pace and the 777X stops costing money rather than starting to. Debt stood at 60 billion dollars, most of it borrowed in 2020 when the pandemic closed the travel market and the company raised money against future deliveries.
 
-The larger hole is the one 2020 left, and a loss of 12 billion dollars that year was followed by this smaller one, a pattern of a manufacturer that writes down a programme every few years and that a buyer now discounts when signing for an aircraft that arrives in 2025 with an engine and a certification both still moving.
-
 What the results settle is the shape of the recovery rather than its speed. A 4,000 plane backlog is a decade of work at the current rate, the Max is flying again, and the 777X has a date that the company will be judged on; between the backlog and the cash, the backlog is the stronger of the two.
 
 That backlog also carries the risk, because a customer who ordered a widebody in 2013 has waited long enough to reconsider, and 300 orders for a jet that keeps slipping is a number that can shrink without anyone cancelling in public. Boeing's year now rests on delivering what it has already sold, on the schedule it has just published.

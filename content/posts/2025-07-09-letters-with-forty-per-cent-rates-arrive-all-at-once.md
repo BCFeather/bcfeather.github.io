@@ -1,7 +1,7 @@
 ---
 slug: "letters-with-forty-per-cent-rates-arrive-all-at-once"
 title: "Letters with 40 per cent rates arrive all at once"
-date: "2025-07-08T20:40:00+08:00"
+date: "2025-07-09T20:40:00+08:00"
 categories: [economy]
 description: "The American administration sent tariff letters to fourteen countries on 7 July, setting rates between 25 and 40 per cent from 1 August and replacing negotiation with notification."
 ---

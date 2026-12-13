@@ -16,4 +16,4 @@ Rates went up by 50 basis points on 15 December, and the bank said it would rais
 
 Chemical output in Germany fell 12 per cent in the year, and the survey said some plants had closed permanently. The survey's weakness was concentrated in energy-intensive manufacturing. The service sector was supported by the return of tourism, and the Spanish index was above 50 for the third month.
 
-Output fell 0.1 per cent in the fourth quarter and again in the first, and growth returned in the second quarter of 2023. The index rose through the winter as the gas price fell. It passed 50 in April and reached 54 in May, and the recession the survey had predicted was a shallow one.
+The index rose through the winter as the gas price fell. It passed 50 in April and reached 54 in May, and the recession the survey had predicted was a shallow one.

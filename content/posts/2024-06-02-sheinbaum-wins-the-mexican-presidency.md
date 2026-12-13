@@ -6,7 +6,7 @@ categories: [news]
 description: "Claudia Sheinbaum won the Mexican presidential election on 2 June with about 60 per cent of the vote, and she becomes the first woman to lead the country in its two hundred years of the republic."
 ---
 
-Claudia Sheinbaum won the Mexican presidential election on 2 June with about 60 per cent of the vote, and she becomes the first woman to lead the country in the two hundred years of the republic. The count was completed through the night, the margin over the opposition candidate reached thirty points, and the outgoing president handed her the sash on 1 October.
+Claudia Sheinbaum won the Mexican presidential election on 2 June with about 60 per cent of the vote, and she becomes the first woman to lead the country in the two hundred years of the republic. The count was completed through the night, the margin over the opposition candidate reached thirty points, and she was due to receive the sash from the outgoing president on 1 October.
 
 Her party machine carried the vote. The Morena movement founded by the outgoing president has been in the government since 2018, it holds the majority in both chambers, and the governors of twenty-three states belong to it. A party of that reach is one where the nomination is the election.
 

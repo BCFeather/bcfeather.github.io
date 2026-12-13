@@ -6,7 +6,7 @@ categories: [news]
 description: "Chad notified its withdrawal from the Rome Statute on 27 July, with the departure taking effect in July 2027, which removes from the International Criminal Court a state whose army has been fighting in three theatres."
 ---
 
-Chad notified the United Nations on 27 July that it was withdrawing from the Rome Statute, and the withdrawal becomes effective a year later, in July 2027, which is the timetable that the statute sets. The government gave no detailed reason beyond the sovereignty that every withdrawal statement cites, and the court's presidency said it regretted a decision taken by a state that had referred cases to it. The notification was deposited with the secretary general's treaty office.
+The government gave no detailed reason beyond the sovereignty that every withdrawal statement cites, and the court's presidency said it regretted a decision taken by a state that had referred cases to it. The notification was deposited with the secretary general's treaty office.
 
 The court's work in the region is the context that makes the timing notable. The prosecutor has been investigating the war in the Sudanese Darfur region and the conflict in the Sahel, the cases have included the militias that operate across the Chadian border, and Chad has been the base from which the French and the regional forces have worked. A state that leaves the statute removes the legal channel that the court uses to reach the individuals on its territory. The court's docket for the region has grown since 2023.
 

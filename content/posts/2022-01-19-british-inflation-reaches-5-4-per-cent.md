@@ -16,6 +16,6 @@ A cap that is reset twice a year turns a price into an appointment. The 12 per c
 
 A real wage fall of 1 per cent is small in a quarter and large over a year, and retail sales of minus 2 per cent in December is the same fact counted at the till. Households that cut spending 1 per cent and then face a 54 per cent cap in April will cut again, which is why the governor's forecast of a fall in the second half rested on the cap rather than on the labour market.
 
-It could. Inflation reached 9.1 per cent in July and 11.1 in October, the highest since 1981, the cap rose to 2,500 pounds in October, and the bank raised to 3.5 per cent by December and to 4 per cent in February 2023.
+It could.
 
-The fall took two years and left the level higher than it started. Inflation was 10.1 per cent in January 2023 and 4 per cent in December 2023, the bank raised to 5.25 per cent in August 2023 and held there until August 2024, and by December 2024 the rate was 2.5 per cent with the bank at 4.75. The office said food prices had stopped rising and energy had fallen, which is the description of an unwind in the two components that had caused the surge.
+The fall took two years and left the level higher than it started. The office said food prices had stopped rising and energy had fallen, which is the description of an unwind in the two components that had caused the surge.

@@ -14,6 +14,6 @@ Reluctance had come from the currency, because the franc had been strong and the
 
 Its balance sheet was 700 billion francs, larger than the economy. It had bought foreign currency to hold the franc down, and it said it would reduce the holdings slowly. Its chairman said the balance sheet was a tool, and that the bank would use it if needed. The government had cut its growth forecast to 2.6 per cent from 3, and it said the war had raised the price of energy. The bank said the economy would grow 2.5 per cent, and that unemployment would stay at 2 per cent. The country imports most of its energy. Its assets were 120 per cent of output, and it had bought currency in every month since 2015.
 
-Another 75 points came in September, and the rate reached 0.5 per cent. It raised in December to 1 per cent and in March 2023 to 1.5, and the peak was 1.75 in June 2023. Its chairman said the bank would keep going until inflation fell. The bank raised three times in 2022, and the rate reached 1 per cent in December.
+Its chairman said the bank would keep going until inflation fell.
 
-Inflation peaked at 3.5 per cent in August and fell to 2.8 in December. The bank said the franc's strength had helped, and that the imported inflation had peaked. The rate stayed at 1.75 per cent until March 2024, when the bank cut by 25 points, the first cut among the large central banks.
+The bank said the franc's strength had helped, and that the imported inflation had peaked. The rate stayed at 1.75 per cent until March 2024, when the bank cut by 25 points, the first cut among the large central banks.

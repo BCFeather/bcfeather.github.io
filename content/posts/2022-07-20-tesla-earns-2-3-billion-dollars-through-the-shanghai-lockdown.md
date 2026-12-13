@@ -16,4 +16,4 @@ Revenue from storage and from solar rose 8 per cent, and the company said it had
 
 Shares had fallen 30 per cent in the year before the results, and they rose 5 per cent after them. The company's value was 750 billion dollars, and it was the most valuable car maker. Its chief executive sold 8 billion dollars of stock in the year to buy a social media company.
 
-Deliveries rose to 343,000 in the third quarter and to 405,000 in the fourth, and the company missed its 1.5 million target with 1.31 million. Prices were cut in 2023, and the margin fell to 19 per cent. Its shares rose 100 per cent in 2023. It missed its target of 1.5 million cars, and prices were cut in 2023.
+Deliveries rose to 343,000 in the third quarter and to 405,000 in the fourth, and the company missed its 1.5 million target with 1.31 million. It missed its target of 1.5 million cars, and prices were cut in 2023.

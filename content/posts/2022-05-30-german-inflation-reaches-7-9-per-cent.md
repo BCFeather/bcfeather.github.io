@@ -14,6 +14,6 @@ Wages had begun to rise. The government had introduced a fuel discount of 30 cen
 
 Output had grown 0.2 per cent in the first quarter, and the war had cut the forecast. The government cut its growth forecast to 2.2 per cent from 3.6, and it said the gas supply was the largest risk. Its chemical industry had cut output 10 per cent on the same calculation.
 
-Rates went up in July for the first time in 11 years, and again in September. Its president said the bank would go as far as needed, and the market priced a peak of 3 per cent. The actual peak was 4 per cent in September 2023.
+Its president said the bank would go as far as needed, and the market priced a peak of 3 per cent.
 
-Inflation stayed above 7 per cent through the summer and reached 8.8 in October. The government's relief package of 200 billion euros was announced in September, and it capped the price of gas for households. The rate fell to 8.6 in December and to 3.3 in June 2023. Negotiated wages had risen 4 per cent, and the bank said they would reach 5. The cap took the gas out of the index faster than it took the cost out of a factory, and the chemical plants were where the difference showed.
+Inflation stayed above 7 per cent through the summer and reached 8.8 in October. Negotiated wages had risen 4 per cent, and the bank said they would reach 5. The cap took the gas out of the index faster than it took the cost out of a factory, and the chemical plants were where the difference showed.

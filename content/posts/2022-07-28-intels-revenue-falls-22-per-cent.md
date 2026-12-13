@@ -16,4 +16,4 @@ Share had been lost to AMD. Its server share was 80 per cent, and it had been 90
 
 Gross margin was 36 per cent, and it had been 57 a year earlier. It said the price of materials had risen, and that it had cut prices to clear the inventory. Its cash flow was negative 1 billion. The company's shares had fallen 40 per cent in the year, and they fell 10 per cent after the results. Its value was 140 billion dollars, and it had been 250 in 2021. It was the worst performer among the large chip makers. Plants were planned in Ohio and in Germany, and 10 customers had signed.
 
-A loss of 700 million dollars followed in the next quarter, and revenue fell 20 per cent. It cut 5,000 jobs in the autumn, and it said it would cut 10 billion dollars of costs. Its shares rose 90 per cent in 2023 as the market recovered. Shares had fallen 40 per cent in the year, and value was 140 billion dollars.
+A loss of 700 million dollars followed in the next quarter, and revenue fell 20 per cent. It cut 5,000 jobs in the autumn, and it said it would cut 10 billion dollars of costs. Shares had fallen 40 per cent in the year, and value was 140 billion dollars.

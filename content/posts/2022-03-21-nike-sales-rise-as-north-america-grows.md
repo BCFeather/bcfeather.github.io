@@ -18,4 +18,4 @@ An inventory that rises 40 per cent while sales grow 8 per cent is the arithmeti
 
 The guidance was the part the shares answered. Revenue was guided flat for the year with margins down 2 points, the company cut that forecast in June, and the shares fell 20 per cent over 2022 as inventories rose 65 per cent. The year to May closed with revenue up 10 per cent and profit down 3, North America up 12 per cent and China down 9.
 
-What followed was the unwind. Inventories fell 20 per cent in 2023, margins recovered to 44 per cent, revenue rose 1 per cent and profit fell 10. Revenue fell 10 per cent in 2024 with China down 20 per cent and digital sales up 20 per cent, and the shares fell 25 per cent over that year, which is a market pricing a brand that has to earn in China what it earns in Ohio.
+What followed was the unwind.

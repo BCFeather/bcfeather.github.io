@@ -16,4 +16,4 @@ Employment was growing slowly. The index was 51, and firms said they were reluct
 
 Published in November, the commission's forecast said the economy would shrink 0.5 per cent in 2023. The bank's own forecast was similar, and both were revised upward in the spring as the energy price fell. The winter was warmer than usual, and gas consumption fell 20 per cent. The bank raised by 50 basis points in December, and by 50 again in February.
 
-January brought an upward turn as the gas price fell and as China reopened. It passed 50 in April, and it stayed there through 2023. The recession the survey had predicted was a shallow one, and output fell only in the fourth quarter of 2022 and the first of 2023.
+January brought an upward turn as the gas price fell and as China reopened. It passed 50 in April, and it stayed there through 2023.

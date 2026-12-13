@@ -14,6 +14,6 @@ Inflation was 8.9 per cent in July, and the bank raised rates on 21 July. Its pr
 
 Unemployment was 6.6 per cent in June, which is the lowest since the currency began. The labour market was strong. The number in work was 160 million, a record, and the hotels had added 200,000 jobs. Wages rose 2.8 per cent. The differences between countries were wide. Ireland grew 11 per cent, and it had grown 10 in the first quarter. Latvia fell 1 per cent, and it was the only country to contract. The office said the figures were distorted by the base effects. The bank raised rates on 21 July, and it said it would raise again in September.
 
-Inflation peaked at 10.6 per cent in October. The economy contracted 0.1 per cent in the third quarter, and it grew 0.1 in the fourth. The bank said a recession was possible if gas supplies stopped, and that the risk had risen in September. Ireland grew 11 per cent, and Latvia was the only country to contract. Tourism had added 200,000 hotel jobs, and the number in work was a record.
+The economy contracted 0.1 per cent in the third quarter, and it grew 0.1 in the fourth. The bank said a recession was possible if gas supplies stopped, and that the risk had risen in September. Ireland grew 11 per cent, and Latvia was the only country to contract. Tourism had added 200,000 hotel jobs, and the number in work was a record.
 
-Growth for the year was 3.4 per cent, and the economy stagnated in 2023. Germany's output fell 0.5 per cent, and it was the weakest of the large economies. The bank raised rates to 4 per cent, and it cut them in 2024. Output fell 0.1 per cent in the third quarter, and inflation peaked at 10.6 in October.
+Germany's output fell 0.5 per cent, and it was the weakest of the large economies.

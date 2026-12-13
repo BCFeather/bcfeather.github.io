@@ -16,4 +16,4 @@ Gas was the reason. The flow through the Nord Stream pipeline had fallen to 40 p
 
 Measures to cut demand included a 9 euro monthly transport ticket and a three month cut in fuel tax. It also said it would restart coal plants, and that it would extend the life of three nuclear ones. The survey covers 9,000 firms, and it is published in the last week of each month. Its reading is watched as a sign of the industrial cycle, because it asks firms about their expectations and their current conditions. It has been published since 1949. Coal plants would be restarted, and the life of three nuclear ones would be extended. The measures cost 30 billion euros, and the government said it would extend them if needed.
 
-It fell to 88.6 in July and 84.3 in September, and it stayed below 90 until January 2023. The economy grew 0.4 per cent in the third quarter, which was stronger than the survey had suggested. The government's package of 200 billion euros was announced in September.
+It fell to 88.6 in July and 84.3 in September, and it stayed below 90 until January 2023. The economy grew 0.4 per cent in the third quarter, which was stronger than the survey had suggested.

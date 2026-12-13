@@ -16,4 +16,4 @@ Consumer spending rose 0.9 per cent in the month, and it was stronger than expec
 
 Incomes rose 0.4 per cent, and wages rose 0.5. The gap between spending and income was filled by savings, and economists said it could not last. The stimulus payments of 2021 had been spent, and the excess savings were estimated at 1 trillion dollars. The report supported two more half-point increases. The Fed raised by 50 basis points in June and by 75 in July, and it said the inflation data had not improved enough. The chairman said the committee would keep going until it saw a series of declines.
 
-Inflation peaked at 7 per cent in June on this measure and fell to 5.5 per cent in November. The core rate peaked at 5.4 per cent in February 2023, and it fell to 4 per cent in December. The Fed's target is 2 per cent, and the index reached it in 2024. Excess savings were estimated at 1 trillion dollars, and they were falling.
+The Fed's target is 2 per cent, and the index reached it in 2024. Excess savings were estimated at 1 trillion dollars, and they were falling.

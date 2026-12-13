@@ -1,7 +1,7 @@
 ---
 slug: "argentinas-inflation-passes-100-per-cent-for-the-first-time-since-1991"
 title: "Argentina's inflation passes 100 per cent for the first time since 1991"
-date: "2023-04-14T22:00:00+08:00"
+date: "2023-04-20T22:00:00+08:00"
 categories: [news]
 description: "Prices rose 7.7 per cent in March and 104.3 per cent over twelve months, and the central bank answered by lifting its policy rate to 81 per cent."
 ---

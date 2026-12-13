@@ -16,6 +16,6 @@ The comparison with 1969 is what decides how the record should be read. The labo
 
 Economists expected the claims to rise in the spring. The war cut confidence, firms reported fewer orders in March and fuel prices had risen, and the Federal Reserve raised rates on 16 March while saying the market was tight. The rise came in the summer, with claims below 200,000 until May and then at 260,000 in July as tech firms cut 20,000 jobs and housing 30,000.
 
-The softening was gradual across the second half. Claims reached 300,000 in June 2023 and 220,000 in December 2023, with layoffs rising in tech and finance and hiring slowing.
+The softening was gradual across the second half.
 
-By 2024 the level had settled higher without a break. Claims were 210,000 in December 2024 and continuing claims had risen to 1.9 million as the unemployed took longer to find work, the report said the market had cooled, and claims rose to 250,000 in 2025 as the federal cuts began. A market that cools without a jump in layoffs is a market that stops hiring, and the continuing claims line is where that shows first.
+By 2024 the level had settled higher without a break. A market that cools without a jump in layoffs is a market that stops hiring, and the continuing claims line is where that shows first.

@@ -16,4 +16,4 @@ Data centre had become the largest business. Its growth came from the cloud prov
 
 Analysts said the inventory charge and the Russia exit were the reasons, and that the gaming business had peaked. The company had announced a four-for-one stock split, and it took effect in July. It also said it would buy back 15 billion dollars of stock, and it raised its dividend by 4 cents. Its cash flow was 2.4 billion dollars in the quarter. The shares fell 5 per cent after the results and 50 per cent in the year. The company's value was 400 billion dollars, down from 800 billion in 2021. It held 21 billion dollars of cash, and its debt was 11 billion.
 
-Gaming's decline was confirmed in August. The company reported a 33 per cent fall in gaming revenue and a 19 per cent fall in total revenue, and it said it had cut prices. Its data centre business kept growing, and it reached 15 billion dollars in the year to January 2023.
+The company reported a 33 per cent fall in gaming revenue and a 19 per cent fall in total revenue, and it said it had cut prices.

@@ -8,7 +8,7 @@ description: "The fund's annual meetings ended with a warning that a third of th
 
 Meetings of the International Monetary Fund closed on 14 October with a warning that about a third of emerging market economies were in or near debt distress, and that the number was rising. The managing director said the world was moving from a period in which borrowing was cheap to one in which it was expensive, adding that the countries with the least room to adjust would suffer most. The dollar index stood near its highest level in twenty years.
 
-Mechanical is the transmission, since most debt of the poorer countries is denominated in dollars, while the revenue that services it is collected in local currency, so an appreciation of the dollar raises the burden without any change in the underlying debt. Interest rates on new borrowing had risen with American rates, and the countries that needed to refinance in 2023 faced a market closed to all but the strongest issuers.
+Mechanical is the transmission, since most debt of the poorer countries is denominated in dollars, while the revenue that services it is collected in local currency, so an appreciation of the dollar raises the burden without any change in the underlying debt.
 
 Instruments of the fund were part of the problem, since its lending is conditional on fiscal adjustment, and adjustment is harder to deliver when the currency is falling and the subsidies on food and fuel are the only thing keeping the peace. Programmes in Sri Lanka, Pakistan, Egypt and Ghana were being negotiated at once, and the fund's resources were being stretched by the number of cases rather than by the size of any one of them.
 

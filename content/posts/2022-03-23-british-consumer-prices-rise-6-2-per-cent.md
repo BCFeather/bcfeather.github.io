@@ -18,4 +18,4 @@ An inflation rate that is set by a regulated cap behaves differently from one se
 
 The peak came in the autumn. Inflation passed 10 per cent in September and stayed above it in October, when the cap rose 27 per cent and the bank raised its rate to 3 per cent, having gone to 1.75 per cent in June and 2.25 per cent in September. Energy was 80 per cent higher over the year by June and food 10 per cent higher.
 
-The unwind was gradual. Inflation fell to 3.9 per cent in December 2023 and to 2.5 per cent in December 2024, energy was 20 per cent lower over the year and food 1 per cent lower, services were 5 per cent higher, and the bank had cut its rate to 4.75 per cent.
+The unwind was gradual.

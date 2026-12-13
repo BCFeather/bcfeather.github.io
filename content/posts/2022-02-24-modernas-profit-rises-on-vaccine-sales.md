@@ -14,6 +14,6 @@ A company that sells a single product at a price it sets has one year in which t
 
 The risk arrived on schedule. Revenue was guided to 18 billion dollars for 2023, a billion dollars of doses were written off, and the shares fell 70 per cent over 2022 as demand for vaccines fell.
 
-The write-off became a smaller company. Revenue fell 30 per cent in 2023 and profit 60, vaccine sales fell to 6 billion dollars, 500 jobs were cut, and the shares fell 20 per cent over the year. The chief executive said the company would focus on other vaccines.
+The write-off became a smaller company. The chief executive said the company would focus on other vaccines.
 
-Two of those came. An RSV vaccine was ready for approval in 2022, having cut the disease by 84 per cent in older people in a market the company put at 10 billion dollars, and it was approved in 2024 with sales of 1 billion dollars. Revenue still fell 40 per cent in 2024, the shares were 70 per cent below their peak, and the company said it would cut 2 billion dollars of costs and put its research behind cancer vaccines. A vaccine business that grew on a pandemic has to replace a market that disappears with one that arrives slowly, and the arithmetic of that replacement is what the four years show.
+Two of those came. Revenue still fell 40 per cent in 2024, the shares were 70 per cent below their peak, and the company said it would cut 2 billion dollars of costs and put its research behind cancer vaccines. A vaccine business that grew on a pandemic has to replace a market that disappears with one that arrives slowly, and the arithmetic of that replacement is what the four years show.

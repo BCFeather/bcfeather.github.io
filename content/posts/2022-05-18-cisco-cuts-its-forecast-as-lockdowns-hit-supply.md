@@ -16,4 +16,4 @@ He said the company had 200,000 customers waiting for equipment, and that some h
 
 Analysts said the guidance was the problem rather than the quarter. The shares had fallen 30 per cent in the year before the results, and they fell to 42 dollars from 47. The company's value was 180 billion dollars, and it was 10 per cent below its level of 2019. It said it would divest its cable business, and that it had hired advisers. Free cash flow was 3.2 billion dollars in the quarter, and it held 20 billion in cash.
 
-Supply chains eased in 2023. The company reported revenue growth of 5 per cent in the July quarter and 14 per cent in the October one, and it raised its forecast three times. Its shares rose 10 per cent in the year, and its order backlog fell as the components arrived.
+The company reported revenue growth of 5 per cent in the July quarter and 14 per cent in the October one, and it raised its forecast three times. Its shares rose 10 per cent in the year, and its order backlog fell as the components arrived.

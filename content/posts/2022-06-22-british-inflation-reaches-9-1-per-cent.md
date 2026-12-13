@@ -16,4 +16,4 @@ Five increases since December had taken the bank's rate to 1 per cent. It raised
 
 Growth was weak. The economy had contracted 0.1 per cent in the first quarter, and the office said it would contract in the second. The bank forecast a recession in the autumn, and it said output would not recover until 2025. The actual figure was growth of 0.1 per cent in the second quarter. It said the economy would shrink 0.1 per cent in the quarter, and that the recession would last a year.
 
-Inflation peaked at 11.1 per cent in October, which was the highest since 1981. The pound fell to 1.21 dollars in June, and it reached a record low of 1.03 in September. The government's borrowing costs rose after its mini-budget in September, and the bank raised by 50 points in the autumn. The market said the country was paying for its reliance on imported gas. The bank raised rates to 4 per cent by December, and it reached 5.25 in August 2023. The rate fell to 10.7 per cent in November and to 4 per cent in December 2023.
+The market said the country was paying for its reliance on imported gas.

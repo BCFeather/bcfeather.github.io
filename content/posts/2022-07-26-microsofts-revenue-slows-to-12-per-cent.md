@@ -16,4 +16,4 @@ Spending rose. Its operating expenses rose 15 per cent, and it said it had hired
 
 Shares had fallen 25 per cent in the year, and they rose 5 per cent in the week after the results. Its value was 1.9 trillion dollars, and it was the third largest company in the world. It said it would buy back 10 billion dollars of stock. Value stood at 1.9 trillion dollars, and 10 billion dollars of stock would be bought back.
 
-Revenue rose 11 per cent in the next quarter and 7 in the one after. Its cloud growth fell to 35 per cent and to 27, and it said the customers had become cautious. It cut 10,000 jobs in January 2023, and its shares rose 60 per cent in the year. Cloud growth fell to 35 per cent and then to 27, and 10,000 jobs went in January 2023.
+Revenue rose 11 per cent in the next quarter and 7 in the one after. Its cloud growth fell to 35 per cent and to 27, and it said the customers had become cautious.

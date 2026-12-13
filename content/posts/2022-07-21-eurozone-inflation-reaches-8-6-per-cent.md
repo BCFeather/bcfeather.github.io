@@ -14,6 +14,6 @@ Estonia's rate was 22 per cent, and Lithuania's 20. The differences between coun
 
 Wages had begun to follow prices. Negotiated pay rose 2.8 per cent in the first quarter, and the bank said it expected 4 by the end of the year. Germany's metal workers won 6.5 per cent, and the chemical workers 6. The bank said the risk was a wage price spiral, and that it would watch the settlements. The bank raised rates on 21 July, for the first time in 11 years. It raised by 50 basis points, and it said it would raise again in September. Its president said the bank would go as far as needed, and that the process would take two years.
 
-Tourism had recovered, and the reopening of services had offset the fall in industry. The economy had grown 0.7 per cent in the second quarter. The bank said a recession was possible if gas supplies stopped, and that the risk had risen since June. Inflation peaked at 10.6 per cent in October and stayed above 10 until December. The bank raised by 75 points twice in the autumn, and its rate reached 2 per cent in October. Core inflation fell slowly, and it reached 5 per cent in December.
+Tourism had recovered, and the reopening of services had offset the fall in industry. The economy had grown 0.7 per cent in the second quarter. The bank said a recession was possible if gas supplies stopped, and that the risk had risen since June. Inflation peaked at 10.6 per cent in October and stayed above 10 until December.
 
-Inflation reached 10 per cent in September and 10.6 in October, and it fell below 8 in the spring of 2023. The rate fell to 8.9 per cent in July and rose to 9.1 in August. The bank said the peak would come in the autumn, and it did.
+The bank said the peak would come in the autumn, and it did.

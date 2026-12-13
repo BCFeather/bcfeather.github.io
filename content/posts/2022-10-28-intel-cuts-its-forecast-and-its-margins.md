@@ -16,4 +16,4 @@ Building factories for other companies was the company's new strategy, and it is
 
 Its rivals had overtaken it in market value: 120 billion dollars at the end of the year against 400 billion for NVIDIA. The company said it would report a loss in the next quarter, which it did, and the shares fell to their lowest level since 2009 in the autumn.
 
-Recovery took two years. Revenue fell 16 per cent in 2023, and it returned to growth in 2024 as the personal computer market recovered and as its new server chips shipped. The foundry business signed its first large customer in 2024, and the company said the plan was on schedule. Its shares recovered 30 per cent in 2023 as the personal computer market stabilized.
+Recovery took two years. The foundry business signed its first large customer in 2024, and the company said the plan was on schedule.

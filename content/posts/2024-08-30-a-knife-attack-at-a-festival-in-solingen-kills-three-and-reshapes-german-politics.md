@@ -1,7 +1,7 @@
 ---
 slug: "a-knife-attack-at-a-festival-in-solingen-kills-three-and-reshapes-german-politics"
 title: "A knife attack at a festival in Solingen kills three and reshapes German politics"
-date: "2024-08-24T20:10:00+08:00"
+date: "2024-08-30T20:10:00+08:00"
 categories: [news]
 description: "A Syrian man attacked a crowd at a diversity festival on 23 August, and within a week the government had announced deportations to Afghanistan and border checks."
 ---

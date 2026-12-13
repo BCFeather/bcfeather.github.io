@@ -16,4 +16,4 @@ A control group that falls in the month the season starts is a control group tha
 
 Rates had risen 4 points over the year and credit had become dearer, petrol reached 4 dollars a gallon in June and households had cut their spending, and real sales had fallen for four months running. Four months is the length at which a run stops being a run and becomes a level, and the level was below where it had been in the spring.
 
-The turn came in the new year, with sales down 1.1 per cent in December and up 8 per cent over the year, then up 3 per cent in January 2023 as consumers spent what was left of their savings. Sales rose 4 per cent across 2023 with 1 per cent of that real, and the savings rate had fallen below 3 per cent, which is the buffer that made the 2024 slowdown sharper than the income data alone would suggest.
+Sales rose 4 per cent across 2023 with 1 per cent of that real, and the savings rate had fallen below 3 per cent, which is the buffer that made the 2024 slowdown sharper than the income data alone would suggest.

@@ -8,7 +8,7 @@ description: "The European Central Bank lowered its deposit rate to 2 per cent o
 
 A central bank that has been cutting for a year is a central bank looking for a place to stop, and on 5 June the European Central Bank found one that looked like the target. The Governing Council cut all three key rates by 25 basis points, taking the deposit rate to 2 per cent, the main refinancing rate to 2.15 per cent and the marginal lending rate to 2.40 per cent, with effect from 11 June.
 
-Projections explain the decision. Eurosystem staff put headline inflation at 2.0 per cent this year, 1.6 per cent in 2026 and 2.0 per cent in 2027, which is a downward revision of three tenths for both of the first two years and mostly the consequence of lower energy prices and a stronger euro. Core inflation was left almost unchanged at 2.4 per cent this year and 1.9 per cent after that.
+Projections explain the decision. Core inflation was left almost unchanged at 2.4 per cent this year and 1.9 per cent after that.
 
 Growth is the weaker half of the story. Staff kept 2025 at 0.9 per cent and raised the later years to 1.1 and 1.3 per cent, which is a recovery that depends on public investment, real wages and a labour market that has held up better than the surveys suggested. A first quarter flattered by exporters front-running American tariffs makes the second half look worse.
 

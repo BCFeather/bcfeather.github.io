@@ -14,6 +14,6 @@ Brent reached 139 dollars in March, and the group said the spare capacity was th
 
 Brent fell to 100 dollars in August, and the group said the demand had slowed as the prices rose. The group raised the quotas again in June, and it agreed to a bigger rise in July and August. The group cut output by 100,000 barrels in September and by 2 million in October.
 
-A mistake, the group said later, was the autumn cut, and that the prices had fallen to 80 dollars. The group cut again in 2023, and it said the demand had weakened as the rates rose. A bigger rise was agreed for July and August, and Brent fell to 100 dollars.
+A mistake, the group said later, was the autumn cut, and that the prices had fallen to 80 dollars. A bigger rise was agreed for July and August, and Brent fell to 100 dollars.
 
-Brent settled at 75 dollars, and the group said the market had found a floor. The group met in June 2023, and it extended its cuts to 2024. The group said the cuts would stay until the demand recovered. Prices fell to 80 dollars after the autumn cut. Brent settled at 75 dollars in June 2023.
+Brent settled at 75 dollars, and the group said the market had found a floor. The group said the cuts would stay until the demand recovered. Prices fell to 80 dollars after the autumn cut. Brent settled at 75 dollars in June 2023.

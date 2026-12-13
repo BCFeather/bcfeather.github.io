@@ -16,4 +16,4 @@ Microsoft books half its revenue outside the United States, and the euro and the
 
 Shares fell 7 per cent on the day and 25 per cent over the year. The company had been the most valuable in the world in 2021, and it lost that position to Apple in the autumn. Its Azure business was the second largest cloud provider, behind Amazon and ahead of Google.
 
-Azure growth bottomed at 26 per cent in the quarter to March 2023, and it recovered as the dollar weakened and as customers resumed projects. The slowdown was short. The company's revenue rose 7 per cent for the year ended June 2023, and it announced 10,000 job cuts in January. The company had 220,000 employees at the end of the quarter, and it said the number would fall. Its shares had risen 50 per cent in 2021, and they gave back most of that gain in 2022.
+The slowdown was short. The company had 220,000 employees at the end of the quarter, and it said the number would fall. Its shares had risen 50 per cent in 2021, and they gave back most of that gain in 2022.

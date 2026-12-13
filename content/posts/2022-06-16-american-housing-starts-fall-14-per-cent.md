@@ -16,4 +16,4 @@ Completions rose 4 per cent, and they were 1.4 million. Units under construction
 
 Starts fell to 1.4 million in July and to 1.2 in December. The Fed raised rates by 75 basis points on the same day. The housing data showed that the rises were working, and economists said residential investment would subtract from growth in the second quarter. It fell 4.8 per cent annualized in the first quarter. The market cooled through the summer. Permits fell below starts, which is unusual, and builders said they would wait. Sales of new homes fell 30 per cent in the year. Builders said they would cut prices and offer incentives, and the supply of new homes was nine months.
 
-Starts reached 1.3 million in January, and they recovered to 1.5 in the summer. The decline lasted into 2023. Prices fell 2 per cent from their peak, less than the market had feared. Mortgage rates peaked at 7.1 per cent in October 2022, and they fell to 6.3 in 2023.
+Starts reached 1.3 million in January, and they recovered to 1.5 in the summer. The decline lasted into 2023. Prices fell 2 per cent from their peak, less than the market had feared.

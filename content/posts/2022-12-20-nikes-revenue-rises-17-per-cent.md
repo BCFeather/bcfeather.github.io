@@ -16,4 +16,4 @@ Discounts cut 2 points from the gross margin, and freight costs cut 1. The direc
 
 Guidance was for revenue growth in the high single digits for the year, and the market had expected 10 per cent. The company said the strong dollar would take 4 points off reported growth. It said earnings per share would be 3.20 to 3.30, and the forecast was 3.30. The company's shares had fallen 35 per cent in the year before the results, and they rose 12 per cent after them. The inventory problem had been the largest concern for investors, and the improvement in the number was the reason for the rally. The company said the discounts would continue through the spring.
 
-Revenue for the year was 51 billion dollars, up 10 per cent, and the margin was 43 per cent. It announced a $4 billion buyback in 2023 and raised the dividend 15 per cent. The inventory was back to normal by the summer, and the shares ended 2023 up 10 per cent.
+Revenue for the year was 51 billion dollars, up 10 per cent, and the margin was 43 per cent.

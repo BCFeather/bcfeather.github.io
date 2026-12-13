@@ -16,4 +16,4 @@ Participation was 62.1 per cent, down 0.1 on the month. The rate for prime age w
 
 After the release, traders priced a 75 point rise in September with 70 per cent probability, and the two-year yield rose 20 points. The report changed the market's view of the Fed. The bank had raised by 75 basis points in July, and traders had expected a slower pace in September.
 
-Hiring stayed strong, and payrolls rose 290,000 in October. The household survey showed a fall of 68,000 in employment, and it was the fourth monthly fall. Its measure had diverged from the payroll figure by 2 million jobs over the year, and economists said the gap was a puzzle. The Fed raised by 75 basis points in September and by 75 in November. The rate reached 3.7 per cent in October, and the Fed said it wanted a slower pace of hiring.
+The household survey showed a fall of 68,000 in employment, and it was the fourth monthly fall. Its measure had diverged from the payroll figure by 2 million jobs over the year, and economists said the gap was a puzzle. The Fed raised by 75 basis points in September and by 75 in November.
