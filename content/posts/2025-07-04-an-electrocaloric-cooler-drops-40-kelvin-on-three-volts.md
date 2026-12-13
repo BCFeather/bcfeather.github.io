@@ -18,4 +18,4 @@ Conduction through the ceramic is the main loss channel, at 0.4 milliamps of lea
 
 Whether a device can be built at a size a market wants is the next question. A 40-layer stack delivers 8 watts of cooling, so a domestic refrigerator would need 30 stacks and a control board, and no such prototype is reported. The authors estimate a cost of 12 dollars per stack at volume, which is below the compressor it would replace.
 
-Fatigue is untested beyond the 100,000 cycles reported, which at 1 hertz is about a day of operation. An appliance needs 10^8 cycles over 15 years, and the paper's own data show a 4 per cent drift, which extrapolates to a failure the authors do not model.
+Fatigue is untested beyond the 100,000 cycles reported, which at 1 hertz is about a day of operation. An appliance needs \(10^{8}\) cycles over 15 years, and the paper's own data show a 4 per cent drift, which extrapolates to a failure the authors do not model. A day of cycling is the whole test, so endurance here rests on extrapolation rather than on measurement.

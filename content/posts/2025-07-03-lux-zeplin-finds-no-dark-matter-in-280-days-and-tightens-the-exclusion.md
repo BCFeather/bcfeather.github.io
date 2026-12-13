@@ -3,7 +3,7 @@ slug: "lux-zeplin-finds-no-dark-matter-in-280-days-and-tightens-the-exclusion"
 title: "LUX-ZEPLIN finds no dark matter in 280 days and tightens the exclusion"
 date: "2025-07-03T10:15:00+08:00"
 categories: [science]
-description: "With 4.2 tonne-years of xenon exposure and a new way to reject lead-214 background, the LUX-ZEPLIN experiment saw no WIMP recoils and set a spin-independent limit of 2.2 times ten to the minus 48 square centimetres at 40 GeV."
+description: "With 4.2 tonne-years of xenon exposure and a new way to reject lead-214 background, the LUX-ZEPLIN experiment saw no WIMP recoils and set a spin-independent limit of two thousandths of a zeptobarn at 40 GeV."
 ---
 
 A dark matter detector is a machine for converting absence into a number. Every month without a signal lowers the cross section that a weakly interacting massive particle could still have, and the field advances by exclusion rather than by discovery. The discrimination is statistical rather than perfect, and every analysis is a statement about how many nuclear recoils would have been visible above the leakage of electronic ones.

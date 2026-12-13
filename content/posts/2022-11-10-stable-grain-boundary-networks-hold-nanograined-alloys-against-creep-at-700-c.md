@@ -12,7 +12,7 @@ Deformation was the lever, since the boundaries stayed and their character chang
 
 A twin boundary has low energy and a stable structure, so it resists the sliding and diffusion an ordinary boundary allows. A network that is mostly twins and special boundaries closes the paths creep uses. A twin boundary is coherent, so the lattice continues across it and diffusion has no disordered layer to use.
 
-A creep rate near 10^{-7} per second under gigapascal stress at 700 °C, about 61 per cent of the melting point. Conventional superalloys do worse at that stress and temperature. A stress of a gigapascal at 700 °C is the regime a turbine disc sees, and the comparison is against alloys designed for it. A creep rate at that stress is a rate a design can tolerate over a service life.
+A creep rate near \(10^{-7}\) per second under gigapascal stress at 700 °C, about 61 per cent of the melting point. Conventional superalloys do worse at that stress and temperature. A stress of a gigapascal at 700 °C is the regime a turbine disc sees, and the comparison is against alloys designed for it. A creep rate at that stress is a rate a design can tolerate over a service life.
 
 Nanograined metals usually fail at high temperature because the boundaries coarsen, and a stable network prevents that. Stability here comes from the twin-locked structure rather than from a solute or a particle that would coarsen itself. A solute that stabilizes a boundary also coarsens at temperature, and the twin-locked network avoids that trade-off.
 

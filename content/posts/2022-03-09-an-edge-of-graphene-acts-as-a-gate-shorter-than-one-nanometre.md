@@ -12,7 +12,7 @@ The device reported here sidesteps both. The gate is the edge of a graphene laye
 
 Fabrication used chemical vapour deposition for both films across a two-inch wafer. That matters because a device defined by a material edge is only useful if the edge can be made everywhere at once. A single hand-made structure would demonstrate physics and prove nothing about manufacturing. Wafer-scale growth is the step that most two-dimensional devices never reach, and a process that covers two inches is the claim here.
 
-Measured gate length came in under one nanometre, and the on/off ratio reached 1.02 × 10^{5} with a subthreshold swing down to 117 mV per decade. Simulations put the effective channel near 0.34 nm in the on state and 4.54 nm in the off state. The current at that ratio is small, and a logic gate needs a drive current as well as a contrast.
+Measured gate length came in under one nanometre, and the on/off ratio reached \(1.02\times10^{5}\) with a subthreshold swing down to 117 mV per decade. Simulations put the effective channel near 0.34 nm in the on state and 4.54 nm in the off state. The current at that ratio is small, and a logic gate needs a drive current as well as a contrast.
 
 The geometry is what lets so short a gate work. Current flows along the wall rather than through a thin film, so the gate wraps a longer effective channel than its physical length. The off state rests on a real barrier rather than on the absence of one. A gate that wraps the channel also screens the fringing fields that make a short channel leak.
 

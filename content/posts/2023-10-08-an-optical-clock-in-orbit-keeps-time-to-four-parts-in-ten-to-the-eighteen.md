@@ -3,7 +3,7 @@ slug: "an-optical-clock-in-orbit-keeps-time-to-four-parts-in-ten-to-the-eighteen
 title: "An optical clock in orbit keeps time to four parts in ten to the eighteen"
 date: "2023-10-08T13:25:00+08:00"
 categories: [science]
-description: "A strontium clock flown for twenty days on a small satellite held a fractional frequency instability of 4 in 10^18, which is enough to map the geoid from orbit."
+description: "A strontium clock flown for twenty days on a small satellite held a fractional frequency instability of four parts in a quintillion, which is enough to map the geoid from orbit."
 ---
 
 An optical clock counts oscillations of a transition that runs at a few hundred terahertz. Its stability is high enough that gravity changes the rate by a measurable amount over a height difference of a centimetre. That sensitivity is what makes a clock a gravimeter, and it is also what makes one hard to fly, since the vibration and the temperature swings of a launch shift the cavity that the laser is locked to. Clocks have run on the ground for years at this level, and the orbital demonstrations have been two orders of magnitude worse.

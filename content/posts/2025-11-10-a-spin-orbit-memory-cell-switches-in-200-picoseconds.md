@@ -10,7 +10,7 @@ A memory cell that sits next to a processor has to write fast enough to keep up 
 
 The authors built a magnetic tunnel junction on a tantalum strip, with a free layer of cobalt-iron-boron 1.4 nanometres thick, and drove the strip with 0.9-volt pulses while measuring the switching probability against pulse width, as reported in *Nature Electronics* on 10 November 2025. A wide tantalum strip gives a spin current at the interface that is larger than the charge current would suggest, which is the spin Hall effect doing the work.
 
-Half-select switching occurs at 200 picoseconds with a write energy of 42 femtojoules per bit, and the error rate at that width is below one in ten thousand over a billion trials. Endurance ran to 10^11 cycles with a 6 per cent change in the switching current, which is within the range that a cache would tolerate, and the cell held its state for 10 years at 85 degrees on an Arrhenius extrapolation.
+Half-select switching occurs at 200 picoseconds with a write energy of 42 femtojoules per bit, and the error rate at that width is below one in ten thousand over a billion trials. Endurance ran to \(10^{11}\) cycles with a 6 per cent change in the switching current, which is within the range that a cache would tolerate, and the cell held its state for 10 years at 85 degrees on an Arrhenius extrapolation.
 
 Speed does not come from a larger current alone. The paper shows that the precessional path of the free layer depends on the pulse shape, and a pulse with a 30-picosecond rise time lands the magnetisation in the switched state more reliably than a square pulse of the same energy. Shaping the pulse therefore buys a factor of two in error rate, which is a circuit-level trick that costs a driver rather than a material.
 
