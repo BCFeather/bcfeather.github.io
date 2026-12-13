@@ -1,6 +1,6 @@
 ---
 slug: "one-antibody-neutralises-a-family-of-flaviviruses"
-title: "One antibody neutralises a family of flaviviruses"
+title: "An antibody neutralises a family of flaviviruses"
 date: "2022-03-24T11:40:00+08:00"
 categories: [science]
 description: "An antibody from a survivor of a dengue infection bound a fusion-loop site that is shared across the flaviviruses and neutralised four of them in mice, which is a step towards a pan-flavivirus vaccine."

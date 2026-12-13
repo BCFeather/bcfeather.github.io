@@ -1,6 +1,6 @@
 ---
 slug: "one-model-predicts-choices-in-160-psychology-experiments"
-title: "One model predicts choices in 160 psychology experiments"
+title: "A model predicts choices in 160 psychology experiments"
 date: "2025-07-05T14:40:00+08:00"
 categories: [society]
 description: "Fine-tuned on trial-by-trial data from more than 60,000 participants making over ten million choices, Centaur predicts held-out behaviour better than existing cognitive models and generalizes to new tasks and cover stories."

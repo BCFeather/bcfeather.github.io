@@ -1,6 +1,6 @@
 ---
 slug: "one-toolkit-measures-water-at-every-interface-the-same-way"
-title: "One toolkit measures water at every interface the same way"
+title: "A toolkit measures water at every interface the same way"
 date: "2026-12-12T16:30:00+08:00"
 categories: [science]
 description: "MAICoS computes density, orientation and dielectric profiles for planar, cylindrical and spherical confinements inside one Python library, with error estimates that carry the covariances between observables."

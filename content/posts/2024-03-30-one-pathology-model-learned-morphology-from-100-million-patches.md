@@ -1,6 +1,6 @@
 ---
 slug: "one-pathology-model-learned-morphology-from-100-million-patches"
-title: "One pathology model learned morphology from 100 million patches"
+title: "A pathology model learned morphology from 100 million patches"
 date: "2024-03-30T10:50:00+08:00"
 categories: [science]
 description: "Pretrained on more than 100 million image patches from over 100,000 diagnostic slides, a self-supervised model called UNI beat earlier encoders across 34 computational pathology tasks, the authors report in *Nature Medicine*."

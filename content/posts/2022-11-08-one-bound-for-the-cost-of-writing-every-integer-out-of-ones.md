@@ -1,6 +1,6 @@
 ---
 slug: "one-bound-for-the-cost-of-writing-every-integer-out-of-ones"
-title: "One bound covers the cost of writing every integer out of ones"
+title: "A bound covers the cost of writing every integer out of ones"
 date: "2022-11-08T16:20:00+08:00"
 categories: [science]
 description: "The first non-trivial upper bound that holds for every integer, not almost every one, improves what is known about how few ones a number needs when addition and multiplication are allowed."

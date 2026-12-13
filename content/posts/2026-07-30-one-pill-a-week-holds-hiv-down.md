@@ -1,6 +1,6 @@
 ---
 slug: "one-pill-a-week-holds-hiv-down"
-title: "One pill a week holds HIV down"
+title: "A pill a week holds HIV down"
 date: "2026-07-30T09:23:00+08:00"
 categories: [science]
 description: "A phase 3 trial finds weekly oral islatravir plus lenacapavir as good as daily triple therapy at keeping the virus suppressed."

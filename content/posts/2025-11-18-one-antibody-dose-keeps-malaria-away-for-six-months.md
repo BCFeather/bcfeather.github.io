@@ -1,6 +1,6 @@
 ---
 slug: "one-antibody-dose-keeps-malaria-away-for-six-months"
-title: "One antibody dose keeps malaria away for six months"
+title: "An antibody dose keeps malaria away for six months"
 date: "2025-11-18T09:35:00+08:00"
 categories: [science]
 description: "A single injection of a monoclonal antibody against the circumsporozoite protein cut malaria incidence by 77 per cent over six months in Malian children."

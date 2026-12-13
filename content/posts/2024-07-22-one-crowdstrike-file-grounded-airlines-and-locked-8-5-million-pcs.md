@@ -1,6 +1,6 @@
 ---
 slug: "one-crowdstrike-file-grounded-airlines-and-locked-8-5-million-pcs"
-title: "One CrowdStrike file grounded airlines and locked 8.5 million Windows machines"
+title: "A single CrowdStrike file grounded airlines and locked 8.5 million Windows machines"
 date: "2024-07-22T18:35:00+08:00"
 categories: [technology]
 description: "A faulty configuration update pushed by CrowdStrike at 4:09 UTC on 19 July crashed Windows machines worldwide, grounding flights and closing hospitals, and recovery required manual access to each affected computer."

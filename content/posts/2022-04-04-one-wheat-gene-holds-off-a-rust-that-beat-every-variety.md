@@ -1,6 +1,6 @@
 ---
 slug: "one-wheat-gene-holds-off-a-rust-that-beat-every-variety"
-title: "One wheat gene holds off a rust that beat every variety"
+title: "A wheat gene holds off a rust that beat every variety"
 date: "2022-04-04T11:20:00+08:00"
 categories: [science]
 description: "A wheat line carrying a single resistance gene kept a virulent stem rust at bay in field trials across three countries, and the gene encodes a kinase that the fungus has not learned to evade."

@@ -1,6 +1,6 @@
 ---
 slug: "one-karakoram-glacier-advances-while-its-neighbours-lose-mass"
-title: "One Karakoram glacier advances while its neighbours lose mass"
+title: "A Karakoram glacier advances while its neighbours lose mass"
 date: "2026-01-31T09:40:00+08:00"
 categories: [science]
 description: "Stereo satellite measurements of sixty glaciers put one tongue 180 metres forward since 2014 while the rest thinned, and a debris cover thick enough to insulate the ice is the explanation the authors favour in *The Cryosphere*."

@@ -1,6 +1,6 @@
 ---
 slug: "one-model-release-erases-589-billion-dollars-of-chip-value"
-title: "One model release erases 589 billion dollars of chip value in a day"
+title: "A model release erases 589 billion dollars of chip value in a day"
 date: "2025-01-27T23:40:00+08:00"
 categories: [business]
 description: "NVIDIA fell 17 per cent as investors read DeepSeek's cheap reasoning model as evidence that the demand for its accelerators had been overestimated."

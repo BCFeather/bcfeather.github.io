@@ -1,6 +1,6 @@
 ---
 slug: "one-fundus-image-dates-diabetic-retinopathy-progression"
-title: "One fundus image dates diabetic retinopathy progression within five years"
+title: "A fundus image dates diabetic retinopathy progression within five years"
 date: "2024-01-08T11:05:00+08:00"
 categories: [technology]
 description: "A deep learning system trained on more than 800,000 retinal photographs, described in *Nature Medicine*, predicts when diabetic retinopathy will progress and would stretch the average screening interval from twelve months to nearly 32."

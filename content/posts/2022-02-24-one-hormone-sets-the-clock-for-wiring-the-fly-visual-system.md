@@ -1,6 +1,6 @@
 ---
 slug: "one-hormone-sets-the-clock-for-wiring-the-fly-visual-system"
-title: "One hormone sets the clock for wiring the fly visual system"
+title: "A hormone sets the clock for wiring the fly visual system"
 date: "2022-02-24T15:41:00+08:00"
 categories: [science]
 description: "A pulse of the steroid hormone ecdysone triggers a cascade of transcription factors in every neuron of the fly visual system, timing both the shared maturation programme and the cell-type-specific wiring genes."

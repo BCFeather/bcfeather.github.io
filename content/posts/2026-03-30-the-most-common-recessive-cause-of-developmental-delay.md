@@ -1,6 +1,6 @@
 ---
 slug: "the-most-common-recessive-cause-of-developmental-delay"
-title: "One small RNA gene explains a tenth of recessive delay"
+title: "A small RNA gene explains a tenth of recessive delay"
 date: "2026-03-30T14:08:00+08:00"
 categories: [science]
 description: "Variants in a tiny non-coding gene, RNU2-2, turn out to account for about a tenth of recessive neurodevelopmental disorders with a known cause."

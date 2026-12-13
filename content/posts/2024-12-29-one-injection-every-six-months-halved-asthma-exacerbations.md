@@ -1,6 +1,6 @@
 ---
 slug: "one-injection-every-six-months-halved-asthma-exacerbations"
-title: "One injection every six months halved asthma exacerbations"
+title: "An injection every six months halved asthma exacerbations"
 date: "2024-12-29T09:03:00+08:00"
 categories: [science]
 description: "In two replicate trials covering 762 patients with eosinophilic severe asthma, depemokimab given at weeks 0 and 26 cut the annualized exacerbation rate to 0.46 from 1.11 and to 0.56 from 1.08."

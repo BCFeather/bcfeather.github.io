@@ -1,6 +1,6 @@
 ---
 slug: "a-single-family-tree-for-modern-and-ancient-genomes"
-title: "One genealogy connects ancient and modern human genomes"
+title: "A genealogy connects ancient and modern human genomes"
 date: "2022-02-26T09:10:00+08:00"
 categories: [science]
 description: "A nonparametric method infers a single ancestral tree from modern and ancient genomes, tolerates missing and error-prone data, and dates relationships using the ancient samples as calibration points."

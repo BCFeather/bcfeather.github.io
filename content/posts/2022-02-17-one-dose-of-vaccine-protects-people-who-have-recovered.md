@@ -1,6 +1,6 @@
 ---
 slug: "one-dose-of-vaccine-protects-people-who-have-recovered"
-title: "One vaccine dose protects people who have already recovered"
+title: "A vaccine dose protects people who have already recovered"
 date: "2022-02-17T13:20:00+08:00"
 categories: [science]
 description: "Among 149,032 recovered patients in Israel, vaccination was 82 per cent effective against reinfection in those aged 16 to 64 and 60 per cent in those aged 65 or older."

@@ -1,6 +1,6 @@
 ---
 slug: "one-infusion-every-week-holds-factor-viii-levels-in-severe-haemophilia"
-title: "One infusion every week holds factor VIII levels in severe haemophilia"
+title: "An infusion every week holds factor VIII levels in severe haemophilia"
 date: "2023-01-26T09:35:00+08:00"
 categories: [science]
 description: "Efanesoctocog alfa given once weekly keeps factor VIII activity high enough to prevent bleeds in severe haemophilia A, with no bleeding into joints in most patients during prophylaxis, the authors write in *The New England Journal of Medicine*."

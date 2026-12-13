@@ -1,6 +1,6 @@
 ---
 slug: "one-class-of-interneurons-organizes-behaviour-across-timescales"
-title: "One class of interneurons organizes behaviour across timescales"
+title: "A class of interneurons organises behaviour across timescales"
 date: "2024-11-12T18:20:00+08:00"
 categories: [science]
 description: "In *Caenorhabditis elegans*, a single identified class of interneurons spans the temporal scales that a layered architecture is supposed to divide between separate levels."

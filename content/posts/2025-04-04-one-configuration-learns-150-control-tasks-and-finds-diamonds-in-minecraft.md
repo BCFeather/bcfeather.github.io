@@ -1,6 +1,6 @@
 ---
 slug: "one-configuration-learns-150-control-tasks-and-finds-diamonds-in-minecraft"
-title: "One configuration learns 150 control tasks and finds diamonds in Minecraft"
+title: "A configuration learns 150 control tasks and finds diamonds in Minecraft"
 date: "2025-04-04T09:20:00+08:00"
 categories: [technology]
 description: "The third Dreamer learns a model of its environment and plans inside it, matching or beating specialists across more than 150 tasks with a single set of hyperparameters."

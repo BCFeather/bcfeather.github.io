@@ -1,6 +1,6 @@
 ---
 slug: "one-population-of-lumbar-interneurons-is-required-to-walk-again-after-paralysis"
-title: "One population of lumbar interneurons is required to walk again after paralysis"
+title: "A population of lumbar interneurons is required to walk again after paralysis"
 date: "2022-11-09T08:03:00+08:00"
 categories: [science]
 description: "Mouse and human data identify an excitatory interneuron cluster that becomes essential for walking only after spinal cord injury, and whose activity reproduces epidural stimulation."

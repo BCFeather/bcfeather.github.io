@@ -1,6 +1,6 @@
 ---
 slug: "one-antibody-shot-carries-an-infant-through-rsv-season"
-title: "One antibody shot carries an infant through RSV season"
+title: "An antibody shot carries an infant through RSV season"
 date: "2023-11-06T11:15:00+08:00"
 categories: [science]
 description: "A single dose of a modified monoclonal antibody kept infants out of hospital for respiratory syncytial virus through a five-month season, with a 75 per cent reduction in admissions."

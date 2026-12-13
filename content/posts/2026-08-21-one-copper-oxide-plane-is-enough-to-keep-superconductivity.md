@@ -1,6 +1,6 @@
 ---
 slug: "one-copper-oxide-plane-is-enough-to-keep-superconductivity"
-title: "One copper-oxide plane is enough to keep superconductivity"
+title: "A single copper-oxide plane is enough to keep superconductivity"
 date: "2026-08-21T09:30:00+08:00"
 categories: [science]
 description: "A monolayer of a bismuth cuprate containing a single copper-oxide plane superconducts about a tenth below the bulk transition temperature and exposes an anomalous metal state at low temperature."

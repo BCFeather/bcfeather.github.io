@@ -1,6 +1,6 @@
 ---
 slug: "one-infusion-of-an-in-vivo-editor-lowers-transthyretin-for-months"
-title: "One infusion of an in vivo editor lowers transthyretin for months"
+title: "An infusion of an in vivo editor lowers transthyretin for months"
 date: "2025-09-26T10:50:00+08:00"
 categories: [science]
 description: "Nexiguran ziclumeran, a CRISPR-Cas9 therapy delivered in a single infusion, reduced serum transthyretin in patients with hereditary ATTR amyloidosis and polyneuropathy in a phase 1 trial."

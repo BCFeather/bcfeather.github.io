@@ -1,6 +1,6 @@
 ---
 slug: "one-titanium-catalyst-runs-both-halves-of-a-deracemization"
-title: "One titanium catalyst runs both halves of a deracemization"
+title: "A titanium catalyst runs both halves of a deracemization"
 date: "2023-10-26T14:45:00+08:00"
 categories: [science]
 description: "A chiral titanium catalyst excited by light cleaves and then re-forms a carbon-carbon bond in the same substrate, and because both steps are stereoselective the enrichment multiplies, reaching enantiomeric ratios of 99 to 1 for fully substituted alcohols."

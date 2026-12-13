@@ -1,6 +1,6 @@
 ---
 slug: "one-methylation-clock-told-the-age-of-185-mammalian-species"
-title: "One methylation clock told the age of 185 mammalian species"
+title: "A methylation clock told the age of 185 mammalian species"
 date: "2023-08-10T16:45:00+08:00"
 categories: [science]
 description: "A clock built from 11,754 methylation arrays spanning 59 tissues and 185 species predicted tissue age with correlations above 0.96 and placed age-related cytosines at polycomb targets, *Nature Aging* reports."

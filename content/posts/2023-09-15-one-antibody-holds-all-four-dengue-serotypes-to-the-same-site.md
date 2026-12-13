@@ -1,6 +1,6 @@
 ---
 slug: "one-antibody-holds-all-four-dengue-serotypes-to-the-same-site"
-title: "One antibody holds all four dengue serotypes to the same site"
+title: "An antibody holds all four dengue serotypes to the same site"
 date: "2023-09-15T14:10:00+08:00"
 categories: [science]
 description: "A human antibody binds a pocket in the envelope dimer that all four dengue serotypes share and protects mice against each of them, which a serotype-specific vaccine has never managed."

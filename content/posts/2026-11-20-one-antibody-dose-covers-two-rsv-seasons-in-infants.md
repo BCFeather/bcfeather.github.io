@@ -1,6 +1,6 @@
 ---
 slug: "one-antibody-dose-covers-two-rsv-seasons-in-infants"
-title: "One antibody dose covers two RSV seasons in infants"
+title: "An antibody dose covers two RSV seasons in infants"
 date: "2026-11-20T14:25:00+08:00"
 categories: [science]
 description: "Extending the constant region raised the half-life to about 150 days, and a trial in three thousand infants cut hospitalisation for lower respiratory infection by 78 per cent across two winters."

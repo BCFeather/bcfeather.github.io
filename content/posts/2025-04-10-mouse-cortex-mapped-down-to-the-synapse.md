@@ -1,6 +1,6 @@
 ---
 slug: "mouse-cortex-mapped-down-to-the-synapse"
-title: "One mouse cortical column imaged for wiring and activity together"
+title: "A mouse cortical column imaged for wiring and activity together"
 date: "2025-04-10T09:25:00+08:00"
 categories: [science]
 description: "One volume of mouse cortex is imaged for its wiring and its activity together, giving a map in which a connection and its function can be read at once, as reported in *Nature*."

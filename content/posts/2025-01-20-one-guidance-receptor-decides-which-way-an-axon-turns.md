@@ -1,6 +1,6 @@
 ---
 slug: "one-guidance-receptor-decides-which-way-an-axon-turns"
-title: "One guidance receptor decides which way an axon turns"
+title: "A guidance receptor decides which way an axon turns"
 date: "2025-01-20T09:35:00+08:00"
 categories: [science]
 description: "A single protein at the tip of a growing axon decides whether the tip advances or turns, and its abundance sets the direction in which the cell extends."

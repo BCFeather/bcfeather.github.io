@@ -1,6 +1,6 @@
 ---
 slug: "one-car-t-infusion-puts-lupus-and-myositis-into-drug-free-remission"
-title: "One CAR T infusion puts lupus and myositis into drug-free remission"
+title: "A CAR T infusion puts lupus and myositis into drug-free remission"
 date: "2024-02-21T09:03:00+08:00"
 categories: [science]
 description: "Fifteen patients with severe lupus, inflammatory myositis or systemic sclerosis received a single infusion of CD19 CAR T cells and all of them stopped immunosuppressive drugs, with a median follow-up of fifteen months."

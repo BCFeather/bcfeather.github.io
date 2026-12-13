@@ -1,6 +1,6 @@
 ---
 slug: "one-amino-acid-change-let-bovine-h5n1-bind-human-receptors"
-title: "One amino-acid change let bovine H5N1 bind human receptors"
+title: "A single amino-acid change let bovine H5N1 bind human receptors"
 date: "2024-12-23T09:03:00+08:00"
 categories: [science]
 description: "The haemagglutinin of the first human-infecting bovine H5N1 virus binds avian receptors, and a single glutamine-to-leucine change at position 226 switches it to human-type binding, enhanced by a second change."

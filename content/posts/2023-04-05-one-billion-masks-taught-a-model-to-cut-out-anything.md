@@ -1,6 +1,6 @@
 ---
 slug: "one-billion-masks-taught-a-model-to-cut-out-anything"
-title: "One billion masks taught a model to cut out anything"
+title: "A billion masks taught a model to cut out anything"
 date: "2023-04-05T23:30:00+08:00"
 categories: [technology]
 description: "Meta released a segmentation model on 5 April trained on 1.1 billion masks over 11 million images, built so that a click or a box is enough to isolate an object it has never seen."

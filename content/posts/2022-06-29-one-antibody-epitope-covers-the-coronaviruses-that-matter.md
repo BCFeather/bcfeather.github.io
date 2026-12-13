@@ -1,6 +1,6 @@
 ---
 slug: "one-antibody-epitope-covers-the-coronaviruses-that-matter"
-title: "One antibody epitope covers the coronaviruses that matter"
+title: "An antibody epitope covers the coronaviruses that matter"
 date: "2022-06-29T13:51:00+08:00"
 categories: [science]
 description: "A therapeutic antibody binds a site on the spike that is shared across SARS-related coronaviruses, and the site is the reason it neutralizes the variants that escape other antibodies."

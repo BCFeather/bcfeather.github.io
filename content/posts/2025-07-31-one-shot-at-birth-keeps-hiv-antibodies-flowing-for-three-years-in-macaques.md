@@ -1,6 +1,6 @@
 ---
 slug: "one-shot-at-birth-keeps-hiv-antibodies-flowing-for-three-years-in-macaques"
-title: "One shot at birth keeps HIV antibodies flowing for three years in macaques"
+title: "A shot at birth keeps HIV antibodies flowing for three years in macaques"
 date: "2025-07-31T09:30:00+08:00"
 categories: [science]
 description: "An AAV vector given to newborn rhesus macaques sustained a broadly neutralizing antibody for more than three years and protected them against mucosal challenge, with age at dosing deciding the outcome."
