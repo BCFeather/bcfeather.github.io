@@ -12,8 +12,12 @@ Prices cut the mood. The survey said the consumers had reported paying 30 per ce
 
 War cut confidence. The survey said the consumers had reported the invasion as a concern, and that the confidence in Europe had fallen 20 points. The group said the consumers expected the war to cut their income, and that the spending would slow. Buying plans for homes fell to the lowest since 2011. Consumers named the invasion as a concern, and confidence in Europe fell 20 points.
 
-A fall to 95.7 in June as petrol reached 5 dollars a gallon, and it was the lowest since 2021. The survey said the expectations had fallen 15 points, and that the buying plans had fallen. The bank raised rates by 75 basis points in June. Expectations fell 15 points, and buying plans fell, by June. The index was the lowest since 2021.
+The contrast between jobs and prices explained the rebound. Consumers could find work and expected incomes to rise, which supported current conditions, while petrol and food reduced what those incomes could buy. The gap between the two components showed that the rebound was concentrated in the present rather than in expectations, so the improvement in the headline did not remove the uncertainty about the year ahead.
 
-A rise to 103.2 in August as petrol fell, and it fell to 95.3 in July. The survey said the consumers expected the inflation to fall, and that the buying plans had risen 5 points. The survey said the inflation had fallen to 2.9 per cent, and that the consumers were the most confident since 2021.
+Housing was the point at which the two forces met. Employment supported the ability to buy, but higher mortgage rates and prices reduced the incentive, and buying plans fell to their lowest since 2011. Cars showed the opposite movement in the same survey, which made the aggregate figure an average of very different household decisions.
 
-Inflation fell to 2.9 per cent, and confidence reached its best since 2021.
+The invasion also separated American and European confidence. A 20-point fall in Europe reflected closer exposure to energy supplies and the economic consequences of the war, while the American labour market remained strong. Consumers nevertheless named the invasion as a concern, particularly where it fed into petrol and income expectations.
+
+For policymakers, the 7.9 per cent inflation expectation was more troubling than the rise in confidence. A strong jobs market could encourage spending and wage growth, while high expected inflation made it easier for firms to raise prices. The survey therefore supported the case for tighter policy even as it showed consumers becoming slightly more optimistic.
+
+The next test was whether confidence could remain above 100 if fuel stayed expensive. A labour market with jobs widely described as plentiful offered substantial support, but home-buying plans already showed how quickly higher rates could alter behaviour. The balance between employment and inflation would decide whether March's rebound lasted.

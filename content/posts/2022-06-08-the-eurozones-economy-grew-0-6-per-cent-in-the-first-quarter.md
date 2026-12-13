@@ -12,8 +12,14 @@ Employment rose 0.5 per cent, and the number in work reached 159 million. Unempl
 
 Inflation was 8.1 per cent in May, and the bank had signalled a rise in July. Its president said the bank would raise by 25 basis points, and that it would end its bond buying in June. The market priced a rise of 50 points after the May figure.
 
-The second quarter was stronger. Germany grew 0.1, and the industry began to slow as the price of gas rose. The office said the third quarter would be weaker. The market priced a 50 point rise after the May inflation figure.
+The second quarter would test whether reopening could continue to offset industrial weakness. Tourism and hospitality benefited from released demand, but factories faced higher gas prices and uncertain supplies. Germany's dependence on industry made that contrast especially important, while Spain and Italy had a larger direct stake in the return of visitors.
 
-Rates rose in July for the first time in 11 years. It raised by 50 basis points, and it said it would raise again in September. Its president said the inflation would peak in the autumn, and that the growth would slow. Tourism had its best summer since 2019, and output rose 0.7 per cent in the second quarter. Germany grew 0.1 per cent, and industry slowed as gas prices rose.
+Employment gave the recovery a firmer foundation than output alone. A labour force of 159 million and unemployment at 6.8 per cent meant that households had income to support services, even as inflation reduced real purchasing power. The addition of 300,000 hotel jobs also suggested that businesses expected the tourist season to last beyond a single month.
 
-Growth for the year was 3.4 per cent, and the economy stagnated in 2023. Germany's output fell 0.5 per cent, and it was the weakest of the large economies. The bank raised to 4 per cent by September 2023. The office revised the figures in 2024. It said the first quarter of 2022 had grown 0.7 per cent, and that the year had grown 3.5. The revisions were small, and they did not change the picture of a strong reopening.
+The European Central Bank had signalled a 25-point increase for July and an end to bond buying in June. Markets were considering whether 50 points might be necessary after inflation reached 8.1 per cent in May. That decision would affect the recovery through borrowing costs, but the immediate supply of gas remained outside monetary policy's reach.
+
+Germany's slower industrial outlook illustrated the uneven effect of tightening. Construction and capital goods were sensitive to interest rates, while tourism responded more to travel rules and household confidence. A single growth rate for the currency area could therefore conceal a strong service economy beside a weakening industrial one.
+
+Revisions to the quarterly figures would refine the starting point without changing that mechanism. The annual rate of 5.4 per cent included the rebound from earlier restrictions, and it would slow as the comparison became less favourable. Sequential growth and employment were better guides to the current phase.
+
+June's report consequently showed resilience rather than immunity. Services, tourism and jobs had produced 0.6 per cent growth during a difficult quarter, while energy and industry defined the risk for the rest of the year. The bank's July decision would add a financial test to that supply problem.

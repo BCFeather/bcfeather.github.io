@@ -14,6 +14,10 @@ Leisure and hospitality added 78,000 jobs, and the sector was still 1.5 million 
 
 The household survey showed employment falling by 30,000, which is the survey that produces the unemployment rate. The two surveys had diverged for six months, and the gap was 1.5 million jobs. Its own measure of employment, adjusted to the payroll concept, showed a rise of 500,000.
 
-Futures priced a 50 basis point rise at the June and July meetings, and the market expected the rate to reach 3 per cent by the end of the year. The report supported the Fed's plan for two more half-point increases. The actual peak was 4 per cent in November. Hiring stayed strong through the summer. Payrolls rose 390,000 in May and 372,000 in June, and the unemployment rate stayed at 3.6 per cent. The Fed raised by 75 basis points in June, which was the largest increase since 1994.
+Futures priced a 50 basis point rise at the June and July meetings, and the market expected the policy rate to approach 3 per cent by the end of the year. The report supported that path because strong hiring and low unemployment left the Fed free to concentrate on inflation. The small decline in annual wage growth offered only limited reassurance while prices remained higher than pay.
 
-Payroll growth averaged 250,000 in the first half and 180,000 in the second, and the unemployment rate rose to 3.7 per cent in August. The labour market cooled in 2023.
+The participation fall made the employment figures less straightforward. Fewer people actively seeking work could keep the unemployment rate low even when hiring slowed, and retirements among people over 55 reduced the pool available to employers. A recovery in participation would ease that pressure without requiring a collapse in vacancies.
+
+The divergence between the household and payroll surveys also deserved attention. Different coverage and self-employment could explain part of the gap, and the adjusted household measure pointed in the same direction as payrolls. The unemployment rate nevertheless came from the household survey, so its composition mattered alongside the stronger establishment count.
+
+April therefore showed a labour market that remained robust as monetary policy tightened. The useful question was not whether another month could exceed 400,000, but whether participation and wage growth would move towards a more sustainable balance while employment continued to expand.

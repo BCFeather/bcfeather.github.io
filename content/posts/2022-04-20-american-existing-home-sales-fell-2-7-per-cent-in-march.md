@@ -14,6 +14,12 @@ Supply could not answer the prices: permits rose in March while completions fell
 
 Seventeen days on market is the number that explains the rest. A house that sells in under three weeks is priced below what the market would pay, and a seller who sees the same queue each week raises the price instead, which is how a volume can fall 2.7 per cent in a month while the median price rises 15 per cent over a year. The rate that moved from 3.8 to 4.2 per cent removed the marginal buyer before it removed the marginal seller.
 
-The fall ran through the year, from 5.6 million sales in April to 4.7 million in December, as the rate reached 6.3 per cent in October and sales came in 35 per cent lower over the year and fell for nine straight months. The median price was 3 per cent below its June peak, and inventory reached 2.9 months as sales fell to 4.1 million in January 2023, the lowest since 2010.
+The spring market would test whether higher rates eventually changed prices as well as volumes. Buyers who had already secured a mortgage commitment could complete quickly, while new borrowers faced a different monthly payment. That lag allowed transactions to remain strong for a time after financing costs had begun to rise.
 
-Recovery has been slow, with sales up to 4.2 million in 2024 as the rate fell to 6.1 per cent and the median price rose 4 per cent, supply still short, and the group expecting sales to rise 5 per cent in 2025 with rates at 6 per cent.
+Inventory was the reason a fall in demand did not immediately produce a fall in prices. Two months of supply left sellers with alternative buyers, and cash purchasers and investors accounted for a substantial share of the market. First-time buyers were most exposed to the rate increase because they had neither an existing property to sell nor the option of paying cash.
+
+Construction offered only a delayed answer. Permits had risen, but completions fell 5 per cent and builders still faced shortages of labour and materials. More stock could arrive later in the year, although the timing would vary by region and the new homes would not necessarily be priced for the buyers leaving the existing-home market.
+
+The regional figures would show where affordability bit first. A 15 per cent fall in the west suggested that higher prices made that market especially sensitive to mortgage rates, while areas with more supply could adjust differently. National averages concealed those differences.
+
+March therefore recorded a market losing transactions before it lost pricing power. The 15 per cent annual price increase and seventeen-day selling time described scarcity, while the 2.7 per cent fall in sales described the first effect of tighter finance. Whether prices followed would depend on how many sellers were prepared to wait and how quickly new supply arrived.

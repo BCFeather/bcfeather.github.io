@@ -18,4 +18,12 @@ Prices were still rising, though more slowly, at 13.4 per cent over the year aga
 
 First time buyers were 30 per cent of the market against 31 a year earlier, sales fell 6 per cent in the South, 5 in the Midwest, 4 in the West and 3 in the Northeast, and the West, with the highest prices, had the largest fall in affordability.
 
-The year closed at 4.4 million sales in December, the lowest since 2010, with the rate at 7.1 per cent in October and 5 million sales for the year, down 18 per cent. Sales recovered to 4.1 million in January 2023 and 4.3 in the summer as the rates fell, and the median price fell 2 per cent over the year with the shortage keeping it from falling further.
+The next stage depended on sellers as much as on buyers. Owners with low fixed-rate mortgages had little incentive to move and finance another property at a higher rate, which kept new listings limited. A reduction in transactions could therefore coexist with scarce inventory, even as the buyers who remained gained more room to negotiate.
+
+The record median price also lagged the change in demand. Contracts were negotiated before the latest mortgage rate applied, and the fourteen-day selling time reflected homes that had been priced for earlier queues. Falling sales above asking price offered a more current indication that the balance was shifting.
+
+Cash purchasers and investors softened the immediate effect of mortgage rates, but they could not determine the whole market indefinitely. First-time buyers provided the chain of transactions that allowed existing owners to move, and their reduced participation could eventually slow higher-priced sales as well.
+
+Regional affordability made the adjustment uneven. The west combined high prices with a large loss of purchasing power, while the south had both substantial construction and a 6 per cent fall in sales. Areas with more new supply could see prices respond sooner than places where almost nothing was listed.
+
+June consequently showed a slowdown without a general price collapse. The rate increase had removed enough buyers to cut volume by 5.4 per cent, while years of underbuilding continued to support values. Later reports would show whether rising inventory gave buyers lasting leverage or whether sellers simply withdrew and left both listings and transactions scarce.

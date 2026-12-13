@@ -14,6 +14,14 @@ Traders priced a 75 point rise in September with 60 per cent probability, and th
 
 In July, the chairman had said the bank would slow the pace of rises, and the market had read that as a pivot. The speech was a departure from the bank's earlier view. He said the bank would need to see the inflation fall before it paused, and that the data had not shown it.
 
-Two governors said the bank would raise by 75 points in September, and one said the bank should raise by 100. The other officials spoke in the same terms. The market said the bank would raise to 4 per cent by December, and it did. The president of the European Central Bank said the same week that the bank would raise rates until the inflation fell. The Bank of England said the country was heading into a recession. The three banks had raised by a total of 5 points in the year.
+Two governors said the bank could raise by 75 points in September, and one argued for 100. Other officials spoke in similar terms, while the market expected the policy rate to approach 4 per cent by December. The European Central Bank had also signalled further increases, and the Bank of England had paired its own tightening with a recession forecast. The three institutions were responding to the same energy and wage pressures through different domestic conditions.
 
-Inflation fell to 3 per cent in June 2023, and the bank began to cut in September 2024. The bank raised by 75 basis points in September and in November, and by 50 in December. Its rate reached 4.5 per cent by that December, the market then moved its expectation to 5, and the bank raised by 25 points in February 2023. It reached 5.5 per cent in July 2023 and held there until September.
+The speech deliberately reduced the importance of the next single meeting. Whether September brought 50, 75 or 100 points mattered less than the commitment to reach a restrictive level and hold it there. That made incoming inflation and employment reports evidence for the destination rather than triggers for an immediate reversal.
+
+The market reaction showed how much of the earlier rally had depended on expecting a quick pivot. A 3.4 per cent fall in the S and P 500 and a higher two-year yield tightened financial conditions directly, reducing asset values and raising borrowing costs before the next rate decision. In that sense the communication was already part of the policy.
+
+Households would experience the warning through mortgages, credit and hiring rather than through the wording of the speech. Businesses would reconsider projects whose expected returns depended on cheap finance. Those effects were the pain Powell described, and they were also the mechanism by which demand would move closer to supply.
+
+The reference to the 1970s set the test for the months ahead. Cutting before inflation had clearly declined risked requiring another tightening cycle later, while holding for too long could produce unnecessary unemployment. The chairman offered no mechanical rule for avoiding both errors, only a commitment to wait for convincing evidence.
+
+Jackson Hole therefore changed expectations about duration rather than revealing a new terminal rate. The market had treated slower increases as the beginning of an early reversal, and Powell separated those ideas. Rates could rise more slowly and still remain high for a considerable period.

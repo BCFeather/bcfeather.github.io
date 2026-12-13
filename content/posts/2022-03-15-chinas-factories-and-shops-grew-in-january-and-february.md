@@ -16,4 +16,6 @@ A combined January and February is a deliberate distortion, because the holidays
 
 Unemployment reached 5.5 per cent in February with 10 million people looking for work and youth unemployment at 15 per cent, which is the measure that the services sector's weak hiring shows up in first.
 
-March changed the picture. Retail sales fell 3.5 per cent while industrial output rose 5, the Shanghai lockdown cut the ports and exports fell 3 per cent in April, and growth came in at 4.8 per cent for the first quarter and 0.4 for the second. Property sales fell 30 per cent over the year as the government cut rates, and the office put growth for 2022 at 3 per cent with property taking 5 points off it.
+March presented a different risk as new outbreaks met the zero-COVID rules. Restrictions in large cities could interrupt factory logistics and restaurant spending at the same time, which the combined January and February figures could not capture. The strong opening to the year therefore established a starting level rather than a reliable forecast for the quarter.
+
+The policy balance was equally uneven. Infrastructure investment could be accelerated through public projects, while property sales depended on household confidence and developers' access to credit. Lower borrowing costs would help at the margin, but a 10 per cent fall in sales suggested that finance alone would not restore demand. The next monthly figures would show whether consumption and construction could join factories in the recovery.

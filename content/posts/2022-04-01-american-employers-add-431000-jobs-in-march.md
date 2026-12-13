@@ -16,4 +16,10 @@ A hiring number that misses the forecast while unemployment falls is a number ab
 
 The survey week was 12 March, after the invasion. Leisure hiring slowed, petrol prices cut spending, and the Federal Reserve raised rates on 16 March while describing the market as tight.
 
-The revisions moved the level without moving the story. The spring gain was put at 398,000 and February's at 714,000, unemployment stayed at 3.6 per cent in April, and the bank raised by half a point in May. The rate held at 3.6 per cent for four months, the monthly gain slowed to 260,000 in September and 200,000 in December, which is the level that keeps unemployment still while the labour force grows, and by March 2023 wages were 4.7 per cent higher with hiring at 180,000 a month.
+Revisions to earlier payroll figures would change the level of employment without necessarily changing this interpretation. The important features were broad hiring, falling unemployment and rising participation, all of which described a market still able to absorb new workers. February's unusually large gain also made a smaller March increase unsurprising.
+
+Wage growth was the figure most likely to concern the Federal Reserve. An annual increase of 5.6 per cent helped households recover some purchasing power, but it also exceeded a pace compatible with 2 per cent inflation unless productivity rose substantially. Overtime and a longer workweek showed employers using existing staff more intensively as well as adding new ones.
+
+Higher interest rates would affect interest-sensitive sectors before they reached every employer. Construction, housing and durable goods were exposed, while leisure still had 1.4 million jobs to recover to its pre-pandemic level. That remaining gap allowed employment to grow for a time even as monetary policy became less supportive.
+
+The next reports would therefore be judged by participation, hours and wages as well as by the payroll headline. Slower hiring accompanied by more people entering the labour force could ease shortages without a recession. Slower hiring caused by cancelled orders would carry a different meaning, and March's figures did not yet show that turn.

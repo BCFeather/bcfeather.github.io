@@ -16,4 +16,12 @@ Defence orders rose 5 per cent as the budget grew while aircraft fell as the air
 
 Prices were the worry. Firms paid 15 per cent more for materials and passed the costs on, orders rose over the year and factories hired, and the report said demand had begun to cool in May. The month in which a backlog stops growing is the month the cycle turns, and it usually comes a quarter before the orders fall.
 
-The cooling came slowly, with orders up 1.2 per cent in May and down 1 per cent in June, core orders up 0.5 per cent while aircraft fell 10, and firms spending on automation to cover the labour they could not hire. Orders fell 3 per cent in 2023 as aircraft fell 20 per cent, factories cut output and backlogs fell, then rose 4 per cent in 2024 with computers up 20 per cent.
+The next reports would show whether May's signs of cooler demand became a sustained change. A single decline in aircraft could move the headline without describing the wider factory sector, while machinery, computers and core capital goods provided a better guide to business investment. The composition was therefore as important as the direction.
+
+Automation offered one response to labour shortages, but it required investment and could itself be delayed by shortages of components. Firms facing long delivery times had an incentive to order early, which increased current backlogs and could later make the cycle look stronger than final demand warranted. Cancellations would reveal how much of that ordering reflected precaution.
+
+Inventories and shipments helped distinguish those possibilities. Rising inventories beside rising shipments suggested that production was reaching customers while firms rebuilt stocks. Rising inventories beside weaker shipments would instead indicate unsold goods. April's figures supported the former interpretation, with shipments up 1.5 per cent.
+
+The backlog remained the strongest evidence that factories still had work to do. At 8 per cent above a year earlier, it gave output some protection even if new orders slowed. The risk was that higher material and financing costs would eventually reduce the profitability of completing that work.
+
+April thus described demand holding up under an increasingly difficult cost structure. A 1.6 per cent increase beat the forecast, but the report's real value lay in the relationship between orders, backlogs and deliveries. Those three series would show whether the factory expansion could continue as the Fed raised rates and supply problems slowly eased.

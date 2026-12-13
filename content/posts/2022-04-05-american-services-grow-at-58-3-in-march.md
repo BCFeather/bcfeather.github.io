@@ -14,6 +14,12 @@ War cut confidence rather than demand. Firms expected fuel to rise 20 per cent a
 
 An index above 50 measures the direction of activity, not its size, so a reading of 58.3 said that more firms were busier than in February and nothing about how much busier. The two numbers that described the quarter were the prices index at 84.6 and the delivery index at 63.4, one recording what firms paid and the other how long they waited, and both were still worsening in the month the headline rose.
 
-The cooling showed up in the spring, with the index at 57.1 in April and 55.3 in June, the prices index at 85.1 in April, and the bank raising by three quarters of a point in June.
+A cooling in the headline would not necessarily mean that inflation was cooling with it. The prices index could remain high while activity slowed, particularly if fuel and wages stayed expensive and customers delayed projects. New orders at 60.1 gave firms a cushion, but postponed work was an early indication of how higher costs could affect future activity.
 
-The end of the year was a contraction. The index fell to 53.9 in September and 49.6 in December as new orders dropped below 50 and employment held at 51, and it recovered to 55.2 in December 2023 and 54.1 in December 2024 with the prices index down to 58 and supply back to normal after 30 months of growth. What ended the run was not a fall in demand but the price of the inputs, which took two years to pass through and then stopped being a story.
+The employment index at 54 also mattered because services are labour-intensive. Ten per cent more vacancies than a year earlier meant that firms were competing for workers while trying to meet strong orders. That competition supported household income, and it raised the possibility that higher wages would become part of the price of a meal, a repair or a professional service.
+
+Supply constraints linked the domestic and international parts of the report. Fuel costs and the war's effect on food supply arrived from outside the firm, while delivery delays and vacancies constrained what the firm could provide. Strong demand under those conditions produced higher prices as readily as higher output.
+
+For the Federal Reserve, the survey showed why the services component deserved attention after goods inflation began to ease. A restaurant or transport company could not replace every labour and fuel cost with a more efficient machine, so the pass-through could be slower and more persistent.
+
+March was therefore an expansion accompanied by unusually strong cost pressure. The direction of the headline was encouraging, and the prices and delivery components described the unresolved part. Future readings would need to show whether new orders remained strong as rates rose and whether firms could hire enough workers to turn those orders into output.

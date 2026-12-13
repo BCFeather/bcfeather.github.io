@@ -16,4 +16,12 @@ Business investment fell 0.7 per cent, and it had fallen for two quarters. Machi
 
 Rates stayed at minus 0.1 per cent, and the yield cap was held. Its governor said the weak yen was helping exports, and that the bank would not tighten. It bought 10 trillion yen of bonds in the quarter, and the yen reached 130 to the dollar.
 
-Growth for the year was 1 per cent, and inflation reached 3.8 per cent in November. The economy grew 0.6 per cent in the second quarter and 0.8 in the third. The bank raised its yield cap in December, and it raised rates in March 2024.
+The second quarter would reveal whether the inventory contribution reversed as stocks were run down. Such a reversal would not necessarily imply weaker final demand, because firms could sell from inventory while adjusting production. Consumption and business investment offered a better guide to the underlying recovery than the stock movement alone.
+
+Reopening also changed the composition of spending. Services had room to recover as restrictions eased, while goods demand could soften after the earlier period of home consumption. A rise in services would therefore be compatible with weaker retail goods figures, and the two should not be treated as contradictory measures of household confidence.
+
+Energy imports remained the external constraint. A 40 per cent increase in their cost transferred income abroad and weakened the effect of the trade balance on growth. The yen at about 130 to the dollar made imported fuel more expensive, even while it improved the competitiveness of exporters whose production was not interrupted by supply shortages.
+
+The Bank of Japan's unchanged policy rested on that distinction between demand and imported costs. Negative rates and the yield cap supported domestic activity, while the currency amplified the energy bill. Other central banks were tightening, which made the policy difference increasingly visible in the exchange rate.
+
+June's revision consequently reduced the estimated contraction without establishing a strong expansion. Inventories accounted for much of the improvement, consumption was weaker than first reported and investment had fallen for two quarters. The recovery depended on services reopening and firms gaining enough confidence to invest despite higher input costs.

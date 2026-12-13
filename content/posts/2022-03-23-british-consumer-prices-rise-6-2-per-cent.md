@@ -16,6 +16,10 @@ The squeeze on incomes is the channel that decides how long the inflation lasts.
 
 An inflation rate that is set by a regulated cap behaves differently from one set by a market. The 54 per cent rise in the cap was announced in February and took effect in April, so the April figure was known before the March figure was published, which is why the bank could forecast a jump to 7.5 per cent while the current reading was 6.2. A cap also delays the pass-through in both directions, and the delay is what made the peak look abrupt and the fall look slow.
 
-The peak came in the autumn. Inflation passed 10 per cent in September and stayed above it in October, when the cap rose 27 per cent and the bank raised its rate to 3 per cent, having gone to 1.75 per cent in June and 2.25 per cent in September. Energy was 80 per cent higher over the year by June and food 10 per cent higher.
+The April increase was already visible in the regulated tariff, but the later peak remained uncertain. Oil and wheat prices had responded to the invasion, while the next energy-cap decision would determine how much of the wholesale market reached households in the autumn. A forecast of 7.5 per cent for April was therefore unusually concrete, and the figures beyond it depended on markets outside the bank's control.
 
-The unwind was gradual.
+The policy difficulty was the distribution of the squeeze. Higher rates could discourage wage-driven inflation and reduce demand, but they could not reverse a 54 per cent increase in the energy tariff. Households with mortgages would pay more to the bank at the same time as they paid more for heat and food, while households without mortgages experienced mainly the inflation side.
+
+Wage settlements in the spring would show whether twelve months of falling real earnings were producing a broader response. A one-off catch-up would be compatible with inflation eventually declining, while repeated claims linked to current prices would make the bank's task harder. The 5.2 per cent core rate suggested that the issue already extended beyond energy.
+
+March's 6.2 per cent reading was consequently both a record and an incomplete account of the coming shock. The known April tariff, the unknown autumn tariff and the labour-market response formed three separate stages. Treating them as one smooth inflation path would hide the timing of the pressure on households.

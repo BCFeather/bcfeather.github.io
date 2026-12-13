@@ -14,4 +14,12 @@ Mortgage rates reached 5.8 per cent in July, and they had been 3.1 in January. T
 
 Builders' confidence fell to 55 in July from 67 in June, the largest monthly fall on record. The association said the market had turned. Its component for future sales fell 12 points, and the component for buyer traffic fell 10. Starts fell in every region except the Midwest. The South fell 3, and it had been the strongest region. Economists said the South would lead the decline because it had built the most. The permits figure suggested more falls. The permit for single family fell 8 per cent, and it had fallen for four months. Builders said they would wait until the rates fell, and that they had stopped buying land. The West fell 5 per cent, and the Northeast 2, and the South led the decline.
 
-Starts fell to 1.4 million in July and to 1.3 in December. They reached 1.3 million in January 2023, and they recovered to 1.4 in the summer. Mortgage rates peaked at 7.1 per cent in October, and they fell to 6.3 in 2023.
+The record number of homes under construction gave the industry work even if new starts slowed further. Units begun before mortgage rates rose still had to be completed, and longer building times kept labour and materials tied up. That pipeline could support activity for several months while the permits and confidence figures pointed to weaker demand later.
+
+Single-family construction was more exposed to the change in affordability than apartment building. A buyer could withdraw when the monthly payment rose, while an apartment project already financed and begun could not be stopped as easily. The two segments therefore responded differently to the same rise in mortgage rates.
+
+Completions falling below starts also meant that supply was arriving more slowly than the headline pipeline implied. A house under construction did not help a buyer until it was finished, and an average building time of nine months delayed the effect of any earlier increase in permits. Materials shortages and labour availability would influence that timing.
+
+Builders' incentives provided an early indication of pricing pressure. Discounts on finished stock and help with mortgage costs could preserve a sale without immediately reducing the published list price by the full amount. Buyer traffic and expected future sales falling faster than current activity suggested that more such incentives were likely.
+
+June's 1.56 million starts consequently described a pipeline still large but a market turning. Permits, confidence and land purchases looked weaker than current construction. The autumn would test whether completions could clear the backlog before higher financing costs produced a deeper reduction in new projects.
