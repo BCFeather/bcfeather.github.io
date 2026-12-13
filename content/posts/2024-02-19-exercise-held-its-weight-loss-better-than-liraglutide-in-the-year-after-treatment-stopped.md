@@ -3,7 +3,7 @@ slug: "exercise-held-its-weight-loss-better-than-liraglutide-in-the-year-after-t
 title: "Exercise held its weight loss better than liraglutide in the year after treatment stopped"
 date: "2024-02-19T09:25:00+08:00"
 categories: [science]
-description: "One year after a maintenance phase ended, participants who had exercised regained less weight than those who had taken liraglutide, and the combination held the best result, with 5.1 kg less weight and 2.3 percentage points less body fat than the drug alone, in *EClinicalMedicine*."
+description: "A year after a maintenance phase ended, participants who had exercised regained less weight than those who had taken liraglutide, and the combination held the best result, with 5.1 kg less weight and 2.3 percentage points less body fat than the drug alone, in *EClinicalMedicine*."
 ---
 
 Weight lost with a GLP-1 receptor agonist comes back when the drug stops, and the same is true of weight lost with diet alone. A post-treatment analysis of a Copenhagen trial, published in *EClinicalMedicine* on 19 February, compares what happens a year after four different maintenance strategies are withdrawn. The design therefore compares maintenance strategies after a common starting point, which removes the variation that a free-living diet would introduce.

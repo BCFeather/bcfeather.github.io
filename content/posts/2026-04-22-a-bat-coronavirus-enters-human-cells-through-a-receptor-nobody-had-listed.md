@@ -3,7 +3,7 @@ slug: "a-bat-coronavirus-enters-human-cells-through-a-receptor-nobody-had-listed
 title: "A bat coronavirus enters human cells through a receptor nobody had listed"
 date: "2026-04-22T22:15:00+08:00"
 categories: [science]
-description: "One alphacoronavirus from a heart-nosed bat uses CEACAM6 to enter human cells, a gateway outside the six receptors the field had catalogued, the study in *Nature* reports."
+description: "An alphacoronavirus from a heart-nosed bat uses CEACAM6 to enter human cells, a gateway outside the six receptors the field had catalogued, the study in *Nature* reports."
 ---
 
 Six receptors are known to carry coronaviruses into human cells, and almost everything known about them comes from betacoronaviruses, the group that includes the virus behind the 2003 outbreak and the one behind the pandemic. Alphacoronaviruses form the other large branch, they circulate mostly in bats, and their entry routes have been studied far less, which leaves a gap in any assessment of what could cross next.

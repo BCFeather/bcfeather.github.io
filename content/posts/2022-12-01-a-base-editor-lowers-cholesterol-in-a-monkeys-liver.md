@@ -3,7 +3,7 @@ slug: "a-base-editor-lowers-cholesterol-in-a-monkeys-liver"
 title: "A base editor lowers cholesterol in a monkey's liver"
 date: "2022-12-01T11:05:00+08:00"
 categories: [science]
-description: "One infusion of a base editor changed a single letter in a liver gene and held a monkey's cholesterol down for eight months, with no sign of the edit spreading to other tissue."
+description: "An infusion of a base editor changed a single letter in a liver gene and held a monkey's cholesterol down for eight months, with no sign of the edit spreading to other tissue."
 ---
 
 A base editor changes one letter of DNA without cutting the double helix, and the liver is the organ where an infusion reaches most of the cells. A treatment for an inherited cholesterol disorder would need an edit in a fraction of the liver and a guarantee that no other tissue takes it up.

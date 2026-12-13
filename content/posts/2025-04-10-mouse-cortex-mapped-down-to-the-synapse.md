@@ -3,7 +3,7 @@ slug: "mouse-cortex-mapped-down-to-the-synapse"
 title: "A mouse cortical column imaged for wiring and activity together"
 date: "2025-04-10T09:25:00+08:00"
 categories: [science]
-description: "One volume of mouse cortex is imaged for its wiring and its activity together, giving a map in which a connection and its function can be read at once, as reported in *Nature*."
+description: "A volume of mouse cortex is imaged for its wiring and its activity together, giving a map in which a connection and its function can be read at once, as reported in *Nature*."
 ---
 
 Anatomy and physiology have usually been measured on different animals. A connectome comes from fixed tissue and a recording comes from a live brain, and the two are then aligned by coordinates that are approximate at the scale of a synapse. What a field has lacked is one specimen measured twice, and the lack is a problem of registration rather than of effort, because two imaging modalities leave a brain in different shapes.

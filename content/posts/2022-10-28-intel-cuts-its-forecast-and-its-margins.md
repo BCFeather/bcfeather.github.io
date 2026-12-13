@@ -14,6 +14,6 @@ Shipments fell 19 per cent in the quarter, and Intel's client business fell 17 p
 
 Building factories for other companies was the company's new strategy, and it is a capital-intensive one. It said it would spend 20 billion dollars on plants in Ohio and in Germany, and it delayed both projects. The chief executive said the plan was unchanged and that the timing would depend on demand. The cost cuts were announced with the results. The company said it would cut 3 billion dollars a year by 2025, and it would reduce its workforce by 20 per cent in some units. It also said it would stop paying dividends above the minimum, and it suspended buybacks.
 
-Its rivals had overtaken it in market value: 120 billion dollars at the end of the year against 400 billion for NVIDIA. The company said it would report a loss in the next quarter, which it did, and the shares fell to their lowest level since 2009 in the autumn.
+Its rivals had overtaken it in market value, with 120 billion dollars at the end of the preceding year against 400 billion for NVIDIA. The company said it would report a loss in the next quarter, and the shares had fallen to their lowest level since 2009.
 
-Recovery took two years. The foundry business signed its first large customer in 2024, and the company said the plan was on schedule.
+The foundry strategy remained a capital-intensive bet rather than a proven recovery. The company had delayed both the Ohio and German projects, and its chief executive said the timing would depend on demand. The next results would show whether cost cuts and slower spending preserved cash while the new server chip ramped, and whether the foundry business could attract customers before the heavy factory costs arrived.

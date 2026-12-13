@@ -3,7 +3,7 @@ slug: "hungary-blocks-the-fifty-billion-and-the-summit-adjourns"
 title: "Hungary blocks the fifty billion and the summit adjourns"
 date: "2023-12-15T22:03:00+08:00"
 categories: [news]
-description: "One leader holds up the money that the other twenty-six had agreed for Kyiv, and the summit ends with the promise to try again in the new year while the officials say the budget has the weeks."
+description: "A leader holds up the money that the other twenty-six had agreed for Kyiv, and the summit ends with the promise to try again in the new year while the officials say the budget has the weeks."
 ---
 
 The prime minister of Hungary blocked the fifty billion euros that the union had planned for Ukraine at the summit of 14 and 15 December, and the leaders left Brussels without the deal that the officials had expected. The leaders left Brussels without the deal that the officials had expected, and the statement that they issued promised the return to the question.
