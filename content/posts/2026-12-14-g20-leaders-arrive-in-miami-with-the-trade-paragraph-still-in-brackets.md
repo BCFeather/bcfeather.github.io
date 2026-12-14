@@ -1,0 +1,19 @@
+---
+slug: "g20-leaders-arrive-in-miami-with-the-trade-paragraph-still-in-brackets"
+title: "G20 leaders arrive in Miami with the trade paragraph still in brackets"
+date: "2026-12-14T14:20:00+08:00"
+categories: [economy]
+description: "Sherpas carried the draft's trade section into the leaders' meeting still in square brackets, and the group has no vote that could settle it."
+---
+
+Consensus is the only decision rule the G20 possesses, and the rule is written nowhere, because the group has no charter and no permanent secretariat. Its output each year is a communiqué that binds none of its members and is enforced, where it is enforced at all, by the cost of walking away from a sentence one has already accepted. Twenty summits have each closed with a joint declaration under that arrangement, Johannesburg last year included even though the United States stayed away from the table. The twenty-first meeting tests whether the arrangement still holds.
+
+Leaders began arriving in Miami on Sunday for a summit that convenes on 14 December at a resort in Doral and runs for two days. Membership stands at nineteen countries plus the European Union and, since 2023, the African Union, and together they cover about 85 per cent of world output and close to two-thirds of the world's population. The leaders' track dates from November 2008, when the financial crisis pushed the recommendations of finance ministers up to heads of government for the first time, and the habit of issuing a single closing document began there.
+
+What the sherpas could not close on Sunday was the trade section. Several members read the draft's language as loosening the core rules of the World Trade Organization, and Brazil had lodged a formal objection to the section on energy. Text that survives a first reading is carried into the leaders' session in square brackets, and the bracket is the visible form of the problem: a bracketed sentence belongs to no delegation and cannot be printed as the group's view.
+
+Where consensus fails, the host issues a chair's statement in its own name, and that document enters the record as one government's account of a meeting rather than as the group's. The fallback has covered more ground than its name suggests. Bali in 2022 produced a declaration in which most members strongly condemned the war in Ukraine and others were recorded as holding different views, which kept a divided group inside one text. Johannesburg in 2025 produced a declaration that Washington did not sign.
+
+A chair's statement would leave the ministerial record untouched, and the ministerial record is where much of the G20's technical work now sits. Innovation ministers closed a consensus statement at Chapel Hill in September that endorsed 'AI for standards and standards for AI', asked members to compare data on safety and performance, and imposed no binding requirement for testing or labelling. The text prefers sector-specific rules applied at national discretion. A leaders' communiqué would bind nobody either. The draft itself has not been published, so what is known of its trade language comes from negotiators rather than from the page.
+
+The closing session on 15 December decides which document leaves the building. A declaration that carries the contested sentences as agreed language keeps the trade section intact, while one that moves them into an annex or a footnote records the disagreement without adopting it. A chair's statement speaks for the host alone. Each outcome is visible from outside within minutes of the closing press appearance, and the sentence to watch in any of them is the one that names the World Trade Organization, because that reference is what a number of delegations came to Miami to keep.
