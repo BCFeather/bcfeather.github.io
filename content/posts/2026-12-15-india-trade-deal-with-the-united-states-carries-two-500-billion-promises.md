@@ -1,0 +1,19 @@
+---
+slug: "india-trade-deal-with-the-united-states-carries-two-500-billion-promises"
+title: "India's trade deal with the United States carries two $500 billion promises"
+date: "2026-12-15T14:10:00+08:00"
+categories: [economy]
+description: "An interim agreement signed at the Miami summit commits India to a five-year purchase programme, and the same figure appears in a different sense in the trade target it sets for 2030."
+---
+
+On 14 December, at the Doral resort where the leaders' meeting was in session, the United States and India signed an interim bilateral trade agreement while the summit's own trade paragraph stayed in square brackets. The two trade officials signed it, and the heads of government stood beside them. The office of the United States Trade Representative calls the result the substantial conclusion of a negotiation that had run for close to two years.
+
+India's side of the bargain is written as tariff relief plus a purchase programme. Under the trade representative's statement, India will eliminate or reduce tariffs on all United States industrial goods and on a wide range of American food and agricultural products, and it will buy $500 billion of American energy products, aircraft and aircraft parts, technology products and coal over the next five years. A summary issued by the Indian government put the arrangement in the same terms and added that dairy, meat, poultry, corn, ethanol and genetically modified foods stay protected.
+
+The same figure carries two meanings. In the American statement it is a five-year purchase commitment, while the Indian summary uses it as a target for annual two-way trade by 2030, more than double the $239.8 billion recorded in 2025. The trade representative's own figures put the 2025 goods deficit at $58.4 billion and the services deficit at $4.7 billion, which is the arithmetic the purchase commitment is meant to move.
+
+Concessions from Washington appear only in the Indian summary, which lists preferential tariff treatment for Indian auto parts, duty-free entry for some generic medicines and active pharmaceutical ingredients, and the removal of some national security tariffs on aircraft and aircraft parts. The rate that governs everything else is not in the agreement. It depends on an investigation into whether India is a source of excess industrial capacity, under which the trade representative proposed a 17 per cent cap if a deal was concluded and 25 per cent if it was not, with the final figure not expected before early 2027.
+
+Read as institutional evidence, the signing locates the binding part of trade governance somewhere other than the communiqué. The G20 has no charter and no secretariat with rule-making power, so its closing text commits nobody, which is why the trade paragraph could enter the leaders' session still bracketed. An instrument signed at the venue carries obligations that the venue cannot produce, and this one is described by both sides as the first component of a wider agreement rather than as the agreement itself. That reading is an inference from where the signature took place, and neither government has offered it.
+
+Because the full text has not been published, both commitments can be read only through summaries. The tariff schedule is to be settled by a determination due in early 2027, and both governments must complete domestic procedures before the interim terms take effect. India's summary preserves protection for its most sensitive farm categories, which limits how far the tariff relief reaches. The published text and the investigation's determination are the documents that would settle what the $500 billion buys.
