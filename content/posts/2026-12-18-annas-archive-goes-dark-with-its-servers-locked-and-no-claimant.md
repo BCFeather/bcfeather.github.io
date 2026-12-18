@@ -1,0 +1,19 @@
+---
+slug: "annas-archive-goes-dark-with-its-servers-locked-and-no-claimant"
+title: "Anna's Archive goes dark with its servers locked and no claimant"
+date: "2026-12-18T14:30:00+08:00"
+categories: [technology]
+description: "The shadow library's last three domains now serve a farewell note after an enforcement action nobody has claimed, while copies of its 72 million books sit with volunteers."
+---
+
+Visitors to Anna's Archive on 16 December found a farewell note where the search box had been. It reads the same on each of the three domains that still resolve. Its operators write that they are locked out of their servers by what appears to be an enforcement action, and that the volunteer team is safe. Without the machines and the data stored on them, they say, the service cannot continue, and neither a copyright holder nor an agency has claimed the act. The index has stopped; the corpus it pointed at survives in copies held elsewhere.
+
+The site was a meta-search engine rather than a collection. It indexed records from Library Genesis, Sci-Hub and Z-Library and returned links to files, putting its own holdings at 72 million books and 240 million papers. It opened in November 2022, days after American prosecutors seized the domains of Z-Library, and its timing followed the pattern of those years: a seizure removed an address and the audience moved to another one.
+
+Litigation followed on two fronts, both in the Southern District of New York before Judge Jed Rakoff. Spotify and three record companies sued on 2 January and won a temporary restraining order the same day. A preliminary injunction followed on 20 January, and a default judgment on 14 April set their damages at $322 million. Of that sum $300 million came from the anti-circumvention provision of the Digital Millennium Copyright Act, charged at $2,500 for each of 120,000 files; the recordings themselves accounted for the remaining $22 million. Thirteen publishers, Penguin Random House and Elsevier among them, won $19.5 million on 19 May, and the order attached to it told more than 20 registries, hosts and service providers to disable the remaining domains.
+
+None of that money will be collected from defendants who never appeared, and the sums measure exposure more than they transfer anything. The orders that bit were the ones aimed at intermediaries, since a default judgment against an anonymous operator is a piece of paper until an intermediary enforces it. Something of that kind appears to have happened in the middle of December, and the notice names no authority and no country.
+
+Preservation is the part the operators addressed at length. Most of the collection had been copied by volunteers and by a small number of companies, the note says, and the team will spend what savings it has left on keeping those copies alive. A snapshot of the source code dated 16 December was released with the note, along with a public key for verifying later messages and a request that anyone hosting the code or the data not use the site's name. A copy without an index is a different object from a library.
+
+What the shutdown leaves open is whether the corpus becomes reachable again and whether the claim that gave it value to model makers is ever tested. The publishers' filings described the site as a source of training data for AI developers, an argument no court has ruled on, and the 2.8 million music files released in February in defiance of an injunction now sit outside any catalogue. The note's last instruction is the key itself, and any announcement that arrives without its signature comes from someone else.
