@@ -6,7 +6,7 @@ categories: [science]
 description: "A Würzburg team reports in the *Proceedings of the National Academy of Sciences* that *Eciton burchellii* colonies triage injured nestmates where the fighting happens, and that the care prevents an estimated 32 per cent loss in colony growth."
 ---
 
-Eciton burchellii army ants carry out wound care on injured nestmates at the site of a raid rather than back at the nest, and the treatment prevents an estimated 32 per cent drop in the colony's growth rate. The finding comes from a team at Julius-Maximilians-Universität Würzburg and appears in the *Proceedings of the National Academy of Sciences*. The colonies studied exceed one million workers, which makes the logistics of the behaviour as interesting as the behaviour itself.
+*Eciton burchellii* army ants carry out wound care on injured nestmates at the site of a raid rather than back at the nest, and the treatment prevents an estimated 32 per cent drop in the colony's growth rate. The finding comes from a team at Julius-Maximilians-Universität Würzburg and appears in the *Proceedings of the National Academy of Sciences*. The colonies studied exceed one million workers, which makes the logistics of the behaviour as interesting as the behaviour itself.
 
 Army ants raid in columns and fight over brood and territory, and injuries are routine. A worker that loses a limb or takes a cut that does not kill it becomes a liability unless the wound is cleaned, since an open cut in a humid tropical environment is an invitation to infection. The Würzburg team reports that nestmates respond at the point of injury, which is where the injured ant is most likely to be found and least likely to survive a return journey.
 

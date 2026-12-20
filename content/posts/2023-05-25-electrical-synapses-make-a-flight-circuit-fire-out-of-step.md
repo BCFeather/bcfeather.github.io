@@ -8,7 +8,7 @@ description: "In the fruit fly's flight circuit, neurons joined by electrical sy
 
 Central pattern generators produce rhythmic movement, and the textbook version of a coupled oscillator network is one in which the units synchronize. A network whose units deliberately desynchronize is a different solution to the same problem.
 
-In *Nature* on 24 May 2023, that solution is described. The authors study the flight control network of Drosophila, find that its motoneurons are connected by electrical synapses, and show that the connections produce activity splayed out in time rather than synchronized.
+In *Nature* on 24 May 2023, that solution is described. The authors study the flight control network of *Drosophila*, find that its motoneurons are connected by electrical synapses, and show that the connections produce activity splayed out in time rather than synchronized.
 
 Counterintuitive as the arrangement sounds, the explanation is physical. An electrical synapse equalizes voltage, and equalization usually means synchrony, yet here the coupling is weak and the neurons' resting excitability differs, so the connection produces a phase lag instead of a lockstep. Under weak coupling a neuron's phase shifts without being forced, and a cell sitting near threshold answers a small shift with a large change in timing, which is the whole mechanism in two sentences.
 

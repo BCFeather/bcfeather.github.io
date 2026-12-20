@@ -8,7 +8,7 @@ description: "A nucleotide-binding leucine-rich repeat protein from *Arabidopsis
 
 Plants have an immune system built on intracellular receptors that recognise a pathogen effector and then trigger a localised cell death. The receptor family, called NLRs after their nucleotide-binding and leucine-rich repeat domains, is the same one that in animals underlies inflammation, and the plant versions have been harder to solve because they assemble into oligomers that resist crystallisation.
 
-The authors purified an Arabidopsis NLR called ZAR1 in three nucleotide states and imaged each by cryo-electron microscopy at 3.4 to 3.8 angstroms, as reported in *Nature* on 1 December 2025. They captured the resting state bound to ADP, an intermediate state after nucleotide exchange, and the assembled wheel that forms when a pathogen effector is present.
+The authors purified an *Arabidopsis* NLR called ZAR1 in three nucleotide states and imaged each by cryo-electron microscopy at 3.4 to 3.8 angstroms, as reported in *Nature* on 1 December 2025. They captured the resting state bound to ADP, an intermediate state after nucleotide exchange, and the assembled wheel that forms when a pathogen effector is present.
 
 The resting protein is a monomer with the leucine-rich repeat folded back against the nucleotide-binding domain. Exchange of ADP for ATP releases that fold, and five monomers then assemble into a pentamer with a central pore, which is the structure that inserts into the plasma membrane. Domain resolution is uneven: the nucleotide-binding core is at 3.4 angstroms and the repeat domain at 3.8, which is where the flexibility sits.
 

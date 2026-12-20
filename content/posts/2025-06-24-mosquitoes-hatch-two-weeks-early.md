@@ -6,11 +6,11 @@ categories: [science]
 description: "A wet spring filled the containers that *Aedes* larvae need, and the public health notices went out before the schools closed."
 ---
 
-The mosquito that carries dengue in southern China is Aedes albopictus, a species that breeds in small containers rather than in marshes: a flower pot, a discarded tyre, a bucket left under a tap. A wet spring fills those containers, and the larvae that hatch in them develop faster in warm weather. A species that breeds in a flower pot is a species a household can control without a spraying programme.
+The mosquito that carries dengue in southern China is *Aedes albopictus*, a species that breeds in small containers rather than in marshes: a flower pot, a discarded tyre, a bucket left under a tap. A wet spring fills those containers, and the larvae that hatch in them develop faster in warm weather. A species that breeds in a flower pot is a species a household can control without a spraying programme.
 
 This year the first generation emerged about two weeks earlier than usual. The winter was mild, the spring rain was heavy, and the temperatures in May were high enough that the development time from egg to adult shortened. The public health authorities issued their first notices in the middle of June, before the schools closed.
 
-Aedes albopictus is an urban mosquito, which is why the risk is concentrated in cities. It bites during the day, it flies short distances, and it breeds in the water that people keep on their balconies and in the drains that they do not clean. A neighbourhood can have a high mosquito density and a low infection rate, or the reverse, and the difference is usually a few containers.
+*Aedes albopictus* is an urban mosquito, which is why the risk is concentrated in cities. It bites during the day, it flies short distances, and it breeds in the water that people keep on their balconies and in the drains that they do not clean. A neighbourhood can have a high mosquito density and a low infection rate, or the reverse, and the difference is usually a few containers.
 
 Dengue is the disease that the surveillance tracks. The cases in Guangdong and Yunnan arrive with the monsoon and peak in the autumn, and the local transmission is usually seeded by travellers from Southeast Asia. A serotype that has not circulated for a few years can produce an outbreak, because immunity in the population has waned.
 

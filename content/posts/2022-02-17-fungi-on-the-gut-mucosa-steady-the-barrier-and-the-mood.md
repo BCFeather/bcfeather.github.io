@@ -6,7 +6,7 @@ categories: [science]
 description: "A consortium of mucosa-associated fungi strengthened the intestinal barrier through interleukin-22 and changed social behaviour in mice through interleukin-17 signalling in neurons."
 ---
 
-Bacterial members of the gut microbiota have been studied for two decades, while the fungal component has been treated as a bystander that matters only when it overgrows. Candida after antibiotics and fungal sepsis in immunocompromised patients are the events that made fungi visible, and both are departures from a healthy state. A community that is present in health and that does something useful has been harder to demonstrate.
+Bacterial members of the gut microbiota have been studied for two decades, while the fungal component has been treated as a bystander that matters only when it overgrows. *Candida* after antibiotics and fungal sepsis in immunocompromised patients are the events that made fungi visible, and both are departures from a healthy state. A community that is present in health and that does something useful has been harder to demonstrate.
 
 A study mapped where fungi sit along the gastrointestinal tract and found a community associated with the mucosa and not with the lumen, in mice and in human samples. Colonizing germ-free mice with a defined consortium of those mucosa-associated fungi protected them against intestinal injury and bacterial infection. The paper appeared in *Cell*, 16 February 2022. These organisms adhered to the epithelium, which is a different ecology from the luminal community that grows in food residue.
 

@@ -12,7 +12,7 @@ The pore of TOC turns out to be a hybrid barrel built from Toc120 and Toc75, whi
 
 Between the two membranes the authors find a rigid scaffold that holds the envelopes at a fixed distance, and a hydrophilic cleft on the scaffold connects the exit of TOC to the entrance of TIC. A preprotein therefore never enters the watery space between the envelopes, and it stays on a guarded route from start to finish. A scaffold that is rigid also explains how the two membranes keep their spacing during import. A scaffold that is made of several proteins could also regulate the spacing, and the authors note that the copies differ between species.
 
-The alga is Chlamydomonas, and its complex contains fourteen proteins where a land plant may contain more. A comparison across species would show which parts are conserved and which were added later. The authors argue that the core is ancient, since the same folds appear in lineages that diverged more than a billion years ago.
+The alga is *Chlamydomonas*, and its complex contains fourteen proteins where a land plant may contain more. A comparison across species would show which parts are conserved and which were added later. The authors argue that the core is ancient, since the same folds appear in lineages that diverged more than a billion years ago.
 
 A snapshot does not show the motor that pulls the protein through, and the authors discuss the candidates without settling the question. A series of states would be needed, and a membrane mimic that keeps both envelopes intact would be the system to use. The paper therefore ends with a mechanism that is structurally plausible and not yet observed in motion.
 

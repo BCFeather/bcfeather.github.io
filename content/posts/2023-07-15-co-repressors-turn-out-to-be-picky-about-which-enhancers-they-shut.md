@@ -6,7 +6,7 @@ categories: [science]
 description: "Perturbing each co-repressor in the fly shows that every brake is wired to a distinct set of enhancers rather than silencing genes indiscriminately."
 ---
 
-A co-repressor is a protein a transcription factor recruits to silence a gene, and the textbook picture is a general brake. A survey of the fly genome suggests each brake is wired to a particular set of enhancers. In *Science* on 14 July 2023, that picture is tested. The authors perturb each co-repressor in Drosophila, measure expression across a large set of genes, and identify which enhancers respond to which repressor. Specificity is the result. Each co-repressor has a distinct set of targets, and overlap between two repressors' targets is smaller than a general-brake model predicts.
+A co-repressor is a protein a transcription factor recruits to silence a gene, and the textbook picture is a general brake. A survey of the fly genome suggests each brake is wired to a particular set of enhancers. In *Science* on 14 July 2023, that picture is tested. The authors perturb each co-repressor in *Drosophila*, measure expression across a large set of genes, and identify which enhancers respond to which repressor. Specificity is the result. Each co-repressor has a distinct set of targets, and overlap between two repressors' targets is smaller than a general-brake model predicts.
 
 Wiring supplies the mechanism. A repressor's effect depends on the DNA-binding factor recruiting it and on the enhancer's architecture, and those combinations produce the specificity. Identity of the recruiter is the first variable, since a repressor recruited by one factor acts where that factor binds, and the motif is therefore part of the answer.
 

@@ -6,7 +6,7 @@ categories: [science]
 description: "Fish remains from Gesher Benot Ya'aqov carry crystal and oxygen isotope signatures of heating, and their clustering around hearth layers pushes evidence of cooking back to about 780,000 years ago."
 ---
 
-Cooking is a defining behaviour of the genus Homo, and its origin is unknown. A site in Israel has yielded more than forty thousand fish bones. The layers are dated to about 780,000 years ago. The authors compare the bones with a natural assemblage from the same area. The archaeological bones are different. A bone that is boiled loses collagen and it becomes brittle, and the fragments in the layer are consistent with that. A hearth that is reused for generations concentrates the remains, and the density of bones is the sign.
+Cooking is a defining behaviour of the genus *Homo*, and its origin is unknown. A site in Israel has yielded more than forty thousand fish bones. The layers are dated to about 780,000 years ago. The authors compare the bones with a natural assemblage from the same area. The archaeological bones are different. A bone that is boiled loses collagen and it becomes brittle, and the fragments in the layer are consistent with that. A hearth that is reused for generations concentrates the remains, and the density of bones is the sign.
 
 Cooking changes the crystal structure of a bone, and the change is visible in the shape of the crystals. The authors use a microscope and a diffraction method. A heated bone has larger crystals. The difference is a signature of fire. A crystal that grows during heating has a different shape from one that grows in a lake, and the authors measure both. A diffraction pattern from a heated bone is sharper, and the sharpness is a proxy for the crystal size.
 
