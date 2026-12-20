@@ -25,7 +25,11 @@ THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ## Content on this site
 
-Written content, including blog posts and pages, is licensed under the [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0) License.
+Written content, including blog posts and pages, is licensed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0) License.
+
+The grant is narrow on two axes. You may copy and redistribute the material in any medium or format, for any purpose that is not primarily intended for or directed towards commercial advantage or monetary compensation, on three conditions: give appropriate credit, link to the licence, and state whether changes were made. If you remix, transform or build upon the material, you may not distribute the result. Quotation, criticism, review and the other exceptions and limitations to copyright are untouched by the licence, so short excerpts with attribution remain available exactly as before.
+
+Earlier posts were released under CC BY 4.0. A licence already granted cannot be withdrawn, so material copied and redistributed in reliance on it stays lawful for whoever received it on those terms. The terms above govern every use that begins after this change.
 
 ### Reservation of rights and excluded uses
 

@@ -9,7 +9,7 @@ Unless otherwise stated, all content published on this site is owned by its resp
 
 ## Text and Original Written Content
 
-All original written material on BlogFeather, including blog posts, the About page, this Copyright Information page and the Licence page, is authored by Caozhe Bao. Unless a specific post states otherwise, such text is made available under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You may share and adapt the material for any purpose, including commercial use, provided that you give appropriate credit, provide a link to the licence and indicate if changes were made.
+All original written material on BlogFeather, including blog posts, the About page, this Copyright Information page and the Licence page, is authored by Caozhe Bao. Unless a specific post states otherwise, such text is made available under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0). You may copy and redistribute the material in any medium or format for non-commercial purposes, provided that you give appropriate credit, provide a link to the licence and indicate if changes were made. You may not distribute adaptations of the material or use it for commercial advantage or monetary compensation. Posts published under the earlier CC BY 4.0 terms remain available to those who received them on those terms, since a licence already granted cannot be withdrawn.
 
 ## Images and Other Media
 
@@ -21,7 +21,7 @@ Code and configuration files released under the name BCFeather are governed by t
 
 ## Quoting and Sharing
 
-Short quotations from this site are welcome. For brief excerpts, a link and proper attribution are sufficient. For substantial reproduction, please comply with the terms of the CC BY 4.0 licence described above.
+Short quotations from this site are welcome. For brief excerpts, a link and proper attribution are sufficient. For substantial reproduction, please comply with the terms of the CC BY-NC-ND 4.0 licence described above.
 
 ## Use of Artificial Intelligence
 
