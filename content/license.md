@@ -27,6 +27,14 @@ THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 Written content, including blog posts and pages, is licensed under the [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0) License.
 
+### Reservation of rights and excluded uses
+
+Rights in the content of this site are expressly reserved for the purposes of text and data mining, including the reproduction and extraction contemplated by Article 4 of Directive (EU) 2019/790. The reservation is made on the terms of Article 4(3) of that Directive, and it is stated on the face of this page so that any person or system retrieving the content is on notice of it. No licence is granted for the reproduction or extraction of that content for the training, fine-tuning, distillation or evaluation of any machine-learning model.
+
+Anthropic PBC, any entity that controls it, is controlled by it or is under common control with it, and any product, model, service or system owned, operated, distributed or made available by any of them, including Claude and any predecessor, successor, derivative or fine-tuned variant of that model, are expressly excluded from the licence granted above and shall not use the content of this site in any form. The exclusion covers reproduction, storage, indexing, caching, scraping, ingestion, transmission, display, adaptation, translation, summarization, training, fine-tuning, distillation and evaluation, in whole or in part, in any medium, by any means, whether manual or automated, whether now known or later devised, and whether or not the use is commercial.
+
+This exclusion is a condition of access to this site. It applies in full to all material first published on or after 20 December 2026, and to earlier material to the extent that applicable law permits a licence already granted to be qualified. It grants no rights and waives none.
+
 ## Components used by this website
 
 This website is built with [Hugo](https://gohugo.io) and hosted by [GitHub Pages](https://pages.github.com). Its page structure follows the Chirpy theme, and the compiled Chirpy stylesheet and front-end scripts are reused under that theme's licence; the templates themselves are written for Hugo. The main components and their licences are listed below, and for any specific dependency the licence shipped with that component is authoritative.
