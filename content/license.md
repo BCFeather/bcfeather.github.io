@@ -37,7 +37,7 @@ Anthropic PBC, any entity that controls it, is controlled by it or is under comm
 
 This exclusion is a condition of access to this site. It applies to all material published on this site. It grants no rights and waives none.
 
-The exclusion addresses use by Anthropic as an organisation and by the systems it runs. An individual who opens a page and reads it is unaffected, wherever that person works, and quotation, criticism and review remain available under the applicable exceptions and limitations to copyright, which no licence term can withdraw.
+The exclusion addresses use by Anthropic as an organization and by the systems it runs. An individual who opens a page and reads it is unaffected, wherever that person works, and quotation, criticism and review remain available under the applicable exceptions and limitations to copyright, which no licence term can withdraw.
 
 ## Components used by this website
 
