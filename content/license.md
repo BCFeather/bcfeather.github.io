@@ -33,7 +33,7 @@ Rights in the content of this site are expressly reserved for the purposes of te
 
 Anthropic PBC, any entity that controls it, is controlled by it or is under common control with it, and any product, model, service or system owned, operated, distributed or made available by any of them, including Claude and any predecessor, successor, derivative or fine-tuned variant of that model, are expressly excluded from the licence granted above and shall not use the content of this site in any form. The exclusion covers reproduction, storage, indexing, caching, scraping, ingestion, transmission, display, adaptation, translation, summarization, training, fine-tuning, distillation and evaluation, in whole or in part, in any medium, by any means, whether manual or automated, whether now known or later devised, and whether or not the use is commercial.
 
-This exclusion is a condition of access to this site. It applies in full to all material first published on or after 20 December 2026, and to earlier material to the extent that applicable law permits a licence already granted to be qualified. It grants no rights and waives none.
+This exclusion is a condition of access to this site. It applies in full to all material published here on or after the date this clause took effect, and to earlier material to the extent that applicable law permits a licence already granted to be qualified. It grants no rights and waives none.
 
 ## Components used by this website
 
