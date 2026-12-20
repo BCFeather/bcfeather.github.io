@@ -3,7 +3,7 @@ slug: "ensartinib-keeps-alk-positive-lung-cancer-from-coming-back"
 title: "Ensartinib keeps ALK-positive lung cancer from coming back"
 date: "2026-07-09T09:23:00+08:00"
 categories: [science]
-description: "In resected ALK-positive lung cancer, two years of ensartinib roughly halved recurrence compared with placebo."
+description: "In resected *ALK*-positive lung cancer, two years of ensartinib roughly halved recurrence compared with placebo."
 ---
 
 Lung cancer that is found early enough to be removed still comes back often, and the reason is biology rather than surgery. Micrometastases that no scan can see are already present at operation in many patients, and adjuvant chemotherapy buys a modest absolute gain. For tumours driven by a fusion, the logic of targeted therapy applies after surgery as well: if the driver is still the thing keeping residual cells alive, blocking it should delay or prevent recurrence.

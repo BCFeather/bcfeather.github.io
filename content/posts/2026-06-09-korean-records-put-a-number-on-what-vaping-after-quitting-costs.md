@@ -3,7 +3,7 @@ slug: "korean-records-put-a-number-on-what-vaping-after-quitting-costs"
 title: "Korean records put a number on what vaping after quitting costs"
 date: "2026-06-09T09:20:00+08:00"
 categories: [science]
-description: "In Nature Medicine, researchers following 4.5 million former smokers in South Korea find that those who used e-cigarettes had 56 per cent more lung cancer and twice the lung cancer deaths of those who quit entirely."
+description: "In *Nature Medicine*, researchers following 4.5 million former smokers in South Korea find that those who used e-cigarettes had 56 per cent more lung cancer and twice the lung cancer deaths of those who quit entirely."
 ---
 
 South Korea keeps a single insurer for almost everyone, and the health checks it requires produce a record that epidemiologists rarely get to work with. A team used that record to follow more than 4.5 million people who had smoked and then stopped, sorting them by whether they took up e-cigarettes, and published the result in *Nature Medicine* on 8 June. Every insured adult is invited to a check-up every two years, so the cohort is close to a census of smokers rather than a volunteer sample.

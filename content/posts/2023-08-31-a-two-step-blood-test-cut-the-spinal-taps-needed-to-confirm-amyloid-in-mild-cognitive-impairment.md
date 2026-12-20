@@ -3,7 +3,7 @@ slug: "a-two-step-blood-test-cut-the-spinal-taps-needed-to-confirm-amyloid-in-mi
 title: "A two-step blood test cut the spinal taps needed to confirm amyloid in mild cognitive impairment"
 date: "2023-08-31T09:15:00+08:00"
 categories: [science]
-description: "A model combining plasma p-tau217, age and APOE ε4 sorted patients with mild cognitive impairment by amyloid risk and reduced confirmatory cerebrospinal fluid testing by 61 to 86 per cent at 88 to 92 per cent accuracy, *Nature Aging* reports."
+description: "A model combining plasma p-tau217, age and *APOE* ε4 sorted patients with mild cognitive impairment by amyloid risk and reduced confirmatory cerebrospinal fluid testing by 61 to 86 per cent at 88 to 92 per cent accuracy, *Nature Aging* reports."
 ---
 
 Amyloid pathology is now treatable, which turns identifying it into a clinical problem with a waiting list. Confirmation requires cerebrospinal fluid testing or amyloid positron emission tomography, and neither can be offered to the millions of people with mild cognitive impairment who might qualify for a new drug. Plasma p-tau217 tracks the phosphorylation that occurs when amyloid drives tau pathology, and it has displaced other blood markers because it separates amyloid-positive from amyloid-negative patients more cleanly.

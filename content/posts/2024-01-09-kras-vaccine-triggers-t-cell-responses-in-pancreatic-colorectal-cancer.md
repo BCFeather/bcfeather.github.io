@@ -3,7 +3,7 @@ slug: "kras-vaccine-triggers-t-cell-responses-in-pancreatic-colorectal-cancer"
 title: "A lymph-node-targeted KRAS vaccine triggers T-cell responses in 21 of 25 pancreatic and colorectal cancer patients"
 date: "2024-01-09T16:20:00+08:00"
 categories: [science]
-description: "The phase 1 AMPLIFY-201 trial of a lymph-node-targeted mutant-KRAS vaccine reports T-cell responses in 21 of 25 patients and biomarker clearance in six, the authors write in *Nature Medicine*."
+description: "The phase 1 AMPLIFY-201 trial of a lymph-node-targeted mutant-*KRAS* vaccine reports T-cell responses in 21 of 25 patients and biomarker clearance in six, the authors write in *Nature Medicine*."
 ---
 
 Pancreatic and colorectal cancers often carry *KRAS* mutations and remain hard to cure when tumour DNA or protein persists after curative-intent treatment, and a phase 1 vaccine trial now reports strong T-cell responses in patients with minimal residual disease. The AMPLIFY-201 trial, published in *Nature Medicine* on 9 January, tested an amphiphile-modified peptide vaccine targeting the G12D and G12R mutant forms of *KRAS* together with a CpG adjuvant.

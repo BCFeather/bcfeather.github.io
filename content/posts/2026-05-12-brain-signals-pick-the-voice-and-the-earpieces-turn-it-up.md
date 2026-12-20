@@ -3,7 +3,7 @@ slug: "brain-signals-pick-the-voice-and-the-earpieces-turn-it-up"
 title: "Brain signals pick the voice and the earpieces turn it up"
 date: "2026-05-12T09:10:00+08:00"
 categories: [technology]
-description: "A closed-loop brain-computer interface reported in Nature Neuroscience reads which of two conversations a listener is following from intracranial recordings and amplifies that voice in real time, and a group of 40 people with hearing loss preferred the result."
+description: "A closed-loop brain-computer interface reported in *Nature Neuroscience* reads which of two conversations a listener is following from intracranial recordings and amplifies that voice in real time, and a group of 40 people with hearing loss preferred the result."
 ---
 
 Hearing aids amplify what reaches the ear, and the ear does not know which of six voices at a table the wearer cares about. Auditory attention decoding has promised for a decade to supply that missing instruction, and a study in *Nature Neuroscience* on 11 May shows it working in a closed loop, at speed, on people. The underlying problem has a name, the cocktail party effect, and it has defeated engineers since the 1950s.

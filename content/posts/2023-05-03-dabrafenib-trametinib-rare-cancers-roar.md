@@ -3,7 +3,7 @@ slug: "dabrafenib-trametinib-rare-cancers-roar"
 title: "Dabrafenib plus trametinib shows broad activity across rare BRAF-mutant cancers"
 date: "2023-05-03T10:10:00+08:00"
 categories: [science]
-description: "A phase 2 basket trial across eight rare cancer cohorts finds response rates from 0 to 89 per cent for dabrafenib plus trametinib in BRAF V600E tumours, with manageable toxicity, the investigators report in *Nature Medicine*."
+description: "A phase 2 basket trial across eight rare cancer cohorts finds response rates from 0 to 89 per cent for dabrafenib plus trametinib in *BRAF* V600E tumours, with manageable toxicity, the investigators report in *Nature Medicine*."
 ---
 
 BRAF V600E alterations occur across multiple tumour types, and patients with rare advanced cancers often lack disease-specific trials or approved targeted options. The combination of the BRAF kinase inhibitor dabrafenib and the MEK inhibitor trametinib is established in common BRAF-mutant cancers, but its activity across the heterogeneous rare-tumour landscape needed a systematic basket evaluation. A basket design tests one targeted regimen across several histologies sharing the same molecular alteration, which is especially useful when each rare disease is too uncommon for a standalone trial.

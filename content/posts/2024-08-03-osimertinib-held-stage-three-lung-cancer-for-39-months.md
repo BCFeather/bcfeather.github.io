@@ -3,7 +3,7 @@ slug: "osimertinib-held-stage-three-lung-cancer-for-39-months"
 title: "Osimertinib held stage three lung cancer for 39 months"
 date: "2024-08-03T10:15:00+08:00"
 categories: [science]
-description: "In a phase 3 trial of 216 patients with unresectable EGFR-mutated stage III lung cancer that had not progressed after chemoradiotherapy, osimertinib gave a median progression-free survival of 39.1 months against 5.6 months on placebo, the authors report in the *New England Journal of Medicine*."
+description: "In a phase 3 trial of 216 patients with unresectable EGFR-mutated stage III lung cancer that had not progressed after chemoradiotherapy, osimertinib gave a median progression-free survival of 39.1 months against 5.6 months on placebo, the authors report in *The New England Journal of Medicine*."
 ---
 
 Stage III lung cancer sits between a tumour that surgery can remove and one that has spread, and the standard treatment is chemoradiotherapy followed by observation. A third of these patients carry a mutation in EGFR, and their tumours respond to tyrosine kinase inhibitors, which were approved for advanced disease and for resected early disease. The gap was the unresectable middle. Chemoradiotherapy sterilizes the tumour in a minority of these patients and the rest relapse within a year, which is why a consolidation strategy was worth testing.

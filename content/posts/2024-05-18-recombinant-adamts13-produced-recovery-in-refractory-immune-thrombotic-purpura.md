@@ -3,7 +3,7 @@ slug: "recombinant-adamts13-produced-recovery-in-refractory-immune-thrombotic-pu
 title: "Recombinant ADAMTS13 produced complete recovery in a refractory case of immune thrombotic thrombocytopenic purpura"
 date: "2024-05-18T10:08:00+08:00"
 categories: [science]
-description: "A compassionate-use case report in NEJM described recombinant ADAMTS13 given at 80 IU per kilogram every 12 hours to a patient with treatment-refractory immune TTP, with rapid suppression of disease activity and complete recovery."
+description: "A compassionate-use case report in *The New England Journal of Medicine* described recombinant ADAMTS13 given at 80 IU per kilogram every 12 hours to a patient with treatment-refractory immune TTP, with rapid suppression of disease activity and complete recovery."
 ---
 
 Immune thrombotic thrombocytopenic purpura, or iTTP, arises when autoantibodies block the metalloprotease ADAMTS13, leaving ultra-large von Willebrand factor multimers to drive catastrophic microvascular thrombosis. A paper in *The New England Journal of Medicine* reported the clinical use of recombinant human ADAMTS13 in a critically ill patient whose disease had resisted all available treatments. The drug had previously been approved for congenital TTP, where the enzyme is absent from birth, but its value in immune TTP was uncertain because inhibitory autoantibodies might neutralise it.

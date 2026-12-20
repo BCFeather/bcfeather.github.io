@@ -3,7 +3,7 @@ slug: "an-antisense-drug-lowers-fus-and-slows-motor-neuron-loss"
 title: "An antisense drug lowers FUS and slows motor neuron loss"
 date: "2022-01-25T09:12:00+08:00"
 categories: [science]
-description: "Knock-in mice carrying ALS-linked FUS mutations lose motor neurons in proportion to the dose of the mutant protein, and an antisense oligonucleotide that silences both copies of the gene delayed the loss and lowered FUS aggregates in a patient."
+description: "Knock-in mice carrying ALS-linked *FUS* mutations lose motor neurons in proportion to the dose of the mutant protein, and an antisense oligonucleotide that silences both copies of the gene delayed the loss and lowered FUS aggregates in a patient."
 ---
 
 Amyotrophic lateral sclerosis is a disease of motor neurons with a long list of genetic causes, and one of them is FUS, an RNA-binding protein that aggregates in the cytoplasm of patients with the most aggressive forms. Whether the damage comes from a gain of toxic function in the mutant protein or from the loss of the normal one determines what a drug should do. Mice built to carry patient mutations answer that question, and they appear in *Nature Medicine* on 24 January 2022. The gene is small, the protein is essential to RNA processing and the mutations that cause disease cluster in the region that lets FUS leave the nucleus.

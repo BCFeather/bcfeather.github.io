@@ -3,7 +3,7 @@ slug: "a-cell-free-dna-blood-test-found-83-per-cent-of-colorectal-cancers"
 title: "A blood test found 83 per cent of colorectal cancers and 13 per cent of advanced polyps"
 date: "2024-03-02T09:40:00+08:00"
 categories: [science]
-description: "In the ECLIPSE validation cohort, a cell-free DNA blood test detected 83.1 per cent of colorectal cancers with 89.6 per cent specificity but only 13.2 per cent of advanced precancerous lesions, the authors report in the *New England Journal of Medicine*."
+description: "In the ECLIPSE validation cohort, a cell-free DNA blood test detected 83.1 per cent of colorectal cancers with 89.6 per cent specificity but only 13.2 per cent of advanced precancerous lesions, the authors report in *The New England Journal of Medicine*."
 ---
 
 Roughly a third of Americans who are eligible for colorectal cancer screening are not up to date with it, and the shortfall has survived two decades of campaigns that pushed colonoscopy and stool testing. Colonoscopy needs bowel preparation and a day away from work, stool kits ask for a sample most people would rather not handle, and both routes lose people at the step where they have to act. A blood draw taken during an ordinary appointment removes much of that friction, which is why a test that gives up some sensitivity may still avert deaths.

@@ -3,7 +3,7 @@ slug: "a-plant-immune-circuit-can-be-retuned-for-a-warmer-world"
 title: "A plant immune circuit can be retuned for a warmer world"
 date: "2022-06-29T10:10:00+08:00"
 categories: [science]
-description: "At 28 degrees Celsius, Arabidopsis makes less salicylic acid because GBPL3 defence-activated biomolecular condensates form less readily, and driving CBP60g expression from a strong promoter restored basal and effector-triggered immunity without a growth penalty."
+description: "At 28 degrees Celsius, *Arabidopsis* makes less salicylic acid because GBPL3 defence-activated biomolecular condensates form less readily, and driving CBP60g expression from a strong promoter restored basal and effector-triggered immunity without a growth penalty."
 ---
 
 A plant that grows at 28 degrees Celsius is a plant that is easier to infect, and the phenomenon has been known since the 1980s without a mechanism. A phase separation that melts turns out to be the mechanism. A phenomenon that has been known for forty years without a mechanism is a phenomenon that plant pathology has had to work around, and the condensate is the mechanism.

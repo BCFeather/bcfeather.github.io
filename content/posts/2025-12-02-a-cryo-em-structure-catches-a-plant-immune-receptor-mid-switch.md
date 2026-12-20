@@ -3,7 +3,7 @@ slug: "a-cryo-em-structure-catches-a-plant-immune-receptor-mid-switch"
 title: "A cryo-EM structure catches a plant immune receptor mid-switch"
 date: "2025-12-02T10:35:00+08:00"
 categories: [science]
-description: "A nucleotide-binding leucine-rich repeat protein from Arabidopsis is resolved in three states, which shows how a small molecule of pathogen origin flips a plant cell into defence."
+description: "A nucleotide-binding leucine-rich repeat protein from *Arabidopsis* is resolved in three states, which shows how a small molecule of pathogen origin flips a plant cell into defence."
 ---
 
 Plants have an immune system built on intracellular receptors that recognise a pathogen effector and then trigger a localised cell death. The receptor family, called NLRs after their nucleotide-binding and leucine-rich repeat domains, is the same one that in animals underlies inflammation, and the plant versions have been harder to solve because they assemble into oligomers that resist crystallisation.

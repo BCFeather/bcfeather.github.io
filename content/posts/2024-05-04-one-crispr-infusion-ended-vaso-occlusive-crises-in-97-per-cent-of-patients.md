@@ -3,7 +3,7 @@ slug: "one-crispr-infusion-ended-vaso-occlusive-crises-in-97-per-cent-of-patient
 title: "A CRISPR infusion ended vaso-occlusive crises in 97 per cent of patients"
 date: "2024-05-04T09:35:00+08:00"
 categories: [science]
-description: "In a phase 3 trial of 44 patients with severe sickle cell disease, a single infusion of exagamglogene autotemcel, which edits the BCL11A enhancer to restore fetal haemoglobin, left 29 of 30 evaluable patients free of severe crises for a year, the authors report in the *New England Journal of Medicine*."
+description: "In a phase 3 trial of 44 patients with severe sickle cell disease, a single infusion of exagamglogene autotemcel, which edits the BCL11A enhancer to restore fetal haemoglobin, left 29 of 30 evaluable patients free of severe crises for a year, the authors report in *The New England Journal of Medicine*."
 ---
 
 Sickle cell disease turns a single substitution in beta-globin into a lifetime of pain, organ damage and early death, and the mutation is common enough that the burden falls on health systems in poor countries and rich ones alike. Hydroxyurea reduces crises, transfusions buy time, and a matched transplant can cure, if a donor exists. Editing a patient's own stem cells removes the donor problem, which is why the field has waited for this trial.

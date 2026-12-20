@@ -3,7 +3,7 @@ slug: "the-western-bumble-bee-lost-fifty-seven-per-cent-of-its-predicted-range-i
 title: "The western bumble bee lost fifty-seven per cent of its predicted range in twenty-two years"
 date: "2023-01-23T18:20:00+08:00"
 categories: [science]
-description: "Occupancy models built from 14,457 surveys across 2.8 million square kilometres link the decline of Bombus occidentalis to rising temperature, drought and neonicotinoid use, and project further losses in most ecoregions by the 2050s."
+description: "Occupancy models built from 14,457 surveys across 2.8 million square kilometres link the decline of *Bombus occidentalis* to rising temperature, drought and neonicotinoid use, and project further losses in most ecoregions by the 2050s."
 ---
 
 Extinction attracts attention when a species is rare. The collapse of a common one is harder to notice and matters more, because abundance is what ecosystems run on. The western bumble bee, once widespread across western North America, is the case in point. It is the species that pollinates crops and wildflowers across a dozen states, so its loss is felt as a price before it is felt as a headline.

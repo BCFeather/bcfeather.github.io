@@ -3,7 +3,7 @@ slug: "crenezumab-fails-in-the-colombian-presen1-cohort"
 title: "Crenezumab fails in the Colombian PSEN1 cohort"
 date: "2026-02-01T09:20:00+08:00"
 categories: [science]
-description: "Five to eight years of crenezumab in cognitively unimpaired carriers of a PSEN1 variant did not slow cognitive decline, with an annualized change of minus 1.10 on the composite against minus 1.43 on placebo."
+description: "Five to eight years of crenezumab in cognitively unimpaired carriers of a *PSEN1* variant did not slow cognitive decline, with an annualized change of minus 1.10 on the composite against minus 1.43 on placebo."
 ---
 
 The Colombian kindred that carries the *PSEN1* Glu280Ala variant is the best-studied example of autosomal dominant Alzheimer's disease, with a large extended family, a predictable age of onset and a mutation that can be tested in childhood. A prevention trial in this population can start before any symptom and can ask whether a drug delays the onset, which is a question that a trial in sporadic disease cannot answer cleanly.

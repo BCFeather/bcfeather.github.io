@@ -3,7 +3,7 @@ slug: "replay-sequences-assemble-a-puzzle-from-its-pieces"
 title: "Replay sequences assemble a puzzle from its pieces"
 date: "2023-10-07T09:20:00+08:00"
 categories: [science]
-description: "A Cell study of people solving compositional puzzles finds that the hippocampus and the prefrontal cortex replay the elements in ordered sequences, each sequence acting as a hypothesis about how the parts fit together."
+description: "A *Cell* study of people solving compositional puzzles finds that the hippocampus and the prefrontal cortex replay the elements in ordered sequences, each sequence acting as a hypothesis about how the parts fit together."
 ---
 
 Compositional reasoning is the trick of reusing familiar pieces in an unfamiliar order, and the brain has to build that order somewhere. A paper in *Cell* on 6 October reports where: the hippocampus and the prefrontal cortex, working together, replay the pieces in sequences that amount to candidate arrangements. Participants solved a series of visual puzzles, each of which could only be answered by combining a set of elements, and the same elements recurred across puzzles so that their changing roles could be tracked.

@@ -3,7 +3,7 @@ slug: "obesity-has-stopped-climbing-in-rich-countries-and-sped-up-in-poor-ones"
 title: "Obesity has stopped climbing in rich countries and sped up in poor ones"
 date: "2026-05-14T08:50:00+08:00"
 categories: [society]
-description: "A Nature analysis of measured height and weight from 232 million people in 200 countries finds obesity plateaus in most high-income countries at prevalences from 3 to 25 per cent, while rates in low- and middle-income countries keep rising or accelerate."
+description: "A *Nature* analysis of measured height and weight from 232 million people in 200 countries finds obesity plateaus in most high-income countries at prevalences from 3 to 25 per cent, while rates in low- and middle-income countries keep rising or accelerate."
 ---
 
 Calling obesity a global epidemic has always been a convenience, and a paper in *Nature* on 13 May shows what the phrase hides. Prevalence has flattened in most rich countries and is still climbing, sometimes faster each year, in most poor and middle-income ones. The two trends have been running in opposite directions for long enough that they now describe different problems.

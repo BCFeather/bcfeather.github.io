@@ -3,7 +3,7 @@ slug: "enterococcus-toxins-use-an-immune-molecule-as-their-door"
 title: "Enterococcus toxins use an immune molecule as their door"
 date: "2022-03-31T11:26:00+08:00"
 categories: [science]
-description: "A family of pore-forming toxins from Enterococcus species binds MHC class I molecules as their receptor, which explains how a gut commensal becomes a systemic pathogen."
+description: "A family of pore-forming toxins from *Enterococcus* species binds MHC class I molecules as their receptor, which explains how a gut commensal becomes a systemic pathogen."
 ---
 
 *Enterococcus faecalis* and *Enterococcus faecium* are gut commensals that have become leading causes of hospital-acquired infection, and their resistance to antibiotics is part of the reason. The strains that cause disease carry toxins that damage host cells, and the toxins are pore-forming proteins that insert into membranes. Which molecule on the cell surface they use to get there had not been identified. A hospital-acquired infection by an organism that lives in the gut of healthy people is an infection that starts with a change in the host rather than in the organism.

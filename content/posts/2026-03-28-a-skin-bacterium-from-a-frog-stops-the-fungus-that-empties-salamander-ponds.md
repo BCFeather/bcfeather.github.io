@@ -3,7 +3,7 @@ slug: "a-skin-bacterium-from-a-frog-stops-the-fungus-that-empties-salamander-pon
 title: "A skin bacterium from a frog stops the fungus that empties salamander ponds"
 date: "2026-03-28T17:20:00+08:00"
 categories: [science]
-description: "A Pseudomonas strain carried by a common pond frog inhibits the chytrid fungus on salamander skin for three weeks after a single inoculation, without colonising the host permanently."
+description: "A *Pseudomonas* strain carried by a common pond frog inhibits the chytrid fungus on salamander skin for three weeks after a single inoculation, without colonising the host permanently."
 ---
 
 A bacterium isolated from the skin of a common pond frog suppresses the chytrid fungus that has driven salamander populations to extinction in Central America, and a single application protected inoculated animals for three weeks. The strain does not persist on the new host, so the protection is temporary rather than a permanent colonisation.

@@ -3,7 +3,7 @@ slug: "a-gut-metabolite-from-fibre-slows-tumour-growth-in-mice"
 title: "A gut metabolite from fibre slows tumour growth in mice"
 date: "2025-12-08T10:45:00+08:00"
 categories: [science]
-description: "A Lactobacillus species converts a fibre-derived sugar into a metabolite that blocks a histone deacetylase in tumour cells, and the effect needs the bacterium, not the fibre alone."
+description: "A *Lactobacillus* species converts a fibre-derived sugar into a metabolite that blocks a histone deacetylase in tumour cells, and the effect needs the bacterium, not the fibre alone."
 ---
 
 Epidemiology links a diet high in fibre to lower rates of colorectal cancer, and the mechanism has been a matter of guesswork. Fibre is fermented by gut bacteria into short-chain fatty acids, and those acids do have effects on cell growth in culture, though the concentrations required exceed what the colon reaches.

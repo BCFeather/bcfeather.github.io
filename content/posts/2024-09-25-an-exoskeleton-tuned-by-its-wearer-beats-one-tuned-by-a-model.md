@@ -3,7 +3,7 @@ slug: "an-exoskeleton-tuned-by-its-wearer-beats-one-tuned-by-a-model"
 title: "An exoskeleton tuned by its wearer beats one tuned by a model"
 date: "2024-09-25T17:20:00+08:00"
 categories: [science]
-description: "A Perspective in Nature argues that human-in-the-loop optimization, which measures the wearer's own performance while device parameters change, is the practical route to robotic devices that fit a person rather than an average."
+description: "A Perspective in *Nature* argues that human-in-the-loop optimization, which measures the wearer's own performance while device parameters change, is the practical route to robotic devices that fit a person rather than an average."
 ---
 
 A person on an exoskeleton changes how they walk, and the change is not captured by a model of the limb. A Perspective in *Nature* sets out a method for designing around that gap. A model of a leg is a model of an average leg, and a device built from it is tuned for someone who is not there. Clinical translation needs a procedure that a therapist can run, and a procedure of an hour is realistic. A device that a person tunes in a clinic is a device that arrives fitted, and fitting is half of the benefit.

@@ -3,7 +3,7 @@ slug: "a-plant-made-vaccine-reaches-70-per-cent-efficacy"
 title: "A vaccine grown in plants reaches 70 per cent efficacy"
 date: "2022-05-12T10:20:00+08:00"
 categories: [science]
-description: "CoVLP, a virus-like particle produced in Nicotiana benthamiana and adjuvanted with AS03, prevented symptomatic COVID in 69.5 per cent of 24,141 adults and moderate to severe disease in 78.8 per cent, with no severe cases among the vaccinated."
+description: "CoVLP, a virus-like particle produced in *Nicotiana benthamiana* and adjuvanted with AS03, prevented symptomatic COVID in 69.5 per cent of 24,141 adults and moderate to severe disease in 78.8 per cent, with no severe cases among the vaccinated."
 ---
 
 A vaccine that can be grown rather than fermented is a vaccine that a country can make without a bioreactor, and the idea has been pursued since the 1990s without a licensed product. The pandemic supplied the trial that the platform needed. A facility that grows plants is a facility that a middle-income country can build without a stainless-steel plant, and that is the argument that has kept the platform alive through two decades of setbacks.

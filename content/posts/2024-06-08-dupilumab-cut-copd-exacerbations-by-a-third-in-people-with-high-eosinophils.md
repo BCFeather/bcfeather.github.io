@@ -3,7 +3,7 @@ slug: "dupilumab-cut-copd-exacerbations-by-a-third-in-people-with-high-eosinophi
 title: "Dupilumab cut COPD exacerbations by a third in people with high eosinophils"
 date: "2024-06-08T09:15:00+08:00"
 categories: [science]
-description: "In a phase 3 trial of 935 patients with COPD and blood eosinophils of at least 300 cells per microlitre, dupilumab lowered the annualized rate of moderate or severe exacerbations to 0.86 from 1.30, a rate ratio of 0.66, the authors report in the *New England Journal of Medicine*."
+description: "In a phase 3 trial of 935 patients with COPD and blood eosinophils of at least 300 cells per microlitre, dupilumab lowered the annualized rate of moderate or severe exacerbations to 0.86 from 1.30, a rate ratio of 0.66, the authors report in *The New England Journal of Medicine*."
 ---
 
 Chronic obstructive pulmonary disease has been treated as a disease of smoke-damaged airways, and the drugs that reduce exacerbations are bronchodilators and inhaled steroids. A subgroup of patients carries the signature of type 2 inflammation, with eosinophils in the blood, and that subgroup resembles asthma in its biology more than it resembles the emphysema phenotype. Treating it with a biologic was the logical next test.

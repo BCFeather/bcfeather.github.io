@@ -3,7 +3,7 @@ slug: "a-million-dollar-prize-for-mental-health-science-opens-for-entries"
 title: "Wellcome opens a million-dollar prize for mental health science"
 date: "2026-05-15T12:08:00+08:00"
 categories: [news]
-description: "Wellcome and Nature have launched a prize of $1 million for interventions against anxiety, depression and psychosis, with applications closing on 18 September."
+description: "Wellcome and *Nature* have launched a prize of $1 million for interventions against anxiety, depression and psychosis, with applications closing on 18 September."
 ---
 
 A prize of $1 million for mental health science opened for applications on 14 May, with three runners-up to receive $250,000 each. The Wellcome Prize for Mental Health Science with Nature is financed by the London biomedical funder and administered with the journal, and its organizers describe it as the largest award of its kind in the field. Entries close on 18 September, finalists are named in May 2027 and the winner in June 2027.

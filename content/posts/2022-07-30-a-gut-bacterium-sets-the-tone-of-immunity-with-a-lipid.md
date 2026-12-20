@@ -3,7 +3,7 @@ slug: "a-gut-bacterium-sets-the-tone-of-immunity-with-a-lipid"
 title: "A gut bacterium sets the tone of immunity with a lipid"
 date: "2022-07-30T10:08:00+08:00"
 categories: [science]
-description: "A diacyl phosphatidylethanolamine with two branched chains, a15:0-i15:0 PE, from the membrane of Akkermansia muciniphila signals through a TLR2-TLR1 heterodimer, is far weaker than canonical agonists, and at one per cent of its EC50 resets immune activation thresholds."
+description: "A diacyl phosphatidylethanolamine with two branched chains, a15:0-i15:0 PE, from the membrane of *Akkermansia muciniphila* signals through a TLR2-TLR1 heterodimer, is far weaker than canonical agonists, and at one per cent of its EC50 resets immune activation thresholds."
 ---
 
 A bacterium that makes up a small fraction of the gut community and correlates with metabolic health has been sold as a probiotic candidate without anyone knowing what molecule does the work. The lipid that reproduces its effect is now identified.

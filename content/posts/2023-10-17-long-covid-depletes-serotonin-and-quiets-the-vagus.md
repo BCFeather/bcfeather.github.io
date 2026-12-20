@@ -3,7 +3,7 @@ slug: "long-covid-depletes-serotonin-and-quiets-the-vagus"
 title: "Long Covid depletes serotonin and quiets the vagus"
 date: "2023-10-17T11:15:00+08:00"
 categories: [science]
-description: "A Cell study traces persistent viral infection and interferon signalling to a fall in serotonin, produced through reduced tryptophan uptake, platelet depletion and faster degradation, and links the drop to weaker vagal signalling and impaired memory."
+description: "A *Cell* study traces persistent viral infection and interferon signalling to a fall in serotonin, produced through reduced tryptophan uptake, platelet depletion and faster degradation, and links the drop to weaker vagal signalling and impaired memory."
 ---
 
 Long Covid has accumulated descriptions faster than explanations, and four candidate mechanisms have competed for the space. Viral persistence, chronic inflammation, clotting abnormalities and autonomic dysfunction each explain part of the picture. A study in *Cell* on 16 October proposes that all four meet in one pathway, with a fall in serotonin as the intermediate that connects them.

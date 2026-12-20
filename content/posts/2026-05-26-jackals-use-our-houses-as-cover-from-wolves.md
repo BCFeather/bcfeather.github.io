@@ -3,7 +3,7 @@ slug: "jackals-use-our-houses-as-cover-from-wolves"
 title: "Jackals use our houses as cover from wolves"
 date: "2026-05-26T11:30:00+08:00"
 categories: [science]
-description: "A Nature Ecology & Evolution analysis of howling surveys at 8,991 sites finds that golden jackals keep away from people where wolves are absent and move close to them where wolves are present, and that up to 75 per cent of Europe could suit the species."
+description: "A *Nature Ecology & Evolution* analysis of howling surveys at 8,991 sites finds that golden jackals keep away from people where wolves are absent and move close to them where wolves are present, and that up to 75 per cent of Europe could suit the species."
 ---
 
 Golden jackals have been moving west across Europe since the 1980s, and the usual explanations involve warmer winters, changed land cover and the absence of big predators. A study in *Nature Ecology & Evolution* on 26 May puts the last of those first, and adds a twist that only shows up once people are in the model. The animal itself is a mid-sized canid, bigger than a fox and smaller than a wolf, and an opportunistic eater of rodents, fruit, carrion and lambs.

@@ -3,7 +3,7 @@ slug: "crispr-keeps-a-bacteriums-second-line-of-defence-on-a-leash"
 title: "CRISPR keeps a bacterium's second line of defence on a leash"
 date: "2026-07-22T18:20:00+08:00"
 categories: [science]
-description: "A small regulatory RNA made by the CRISPR-Cas system holds the other anti-phage defences of a bacterium at a low level until the adaptive system is disabled, a paper in Nature reports."
+description: "A small regulatory RNA made by the CRISPR-Cas system holds the other anti-phage defences of a bacterium at a low level until the adaptive system is disabled, a paper in *Nature* reports."
 ---
 
 Bacteria carry two kinds of immunity against the viruses that prey on them. One is adaptive: the CRISPR-Cas system stores fragments of past attackers and uses them to cut the same sequences when they return. The other is innate, a set of defence systems encoded in the same neighbourhood that act on infection without any memory of it. A paper in *Nature* on 22 July describes how the two are wired together.

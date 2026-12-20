@@ -3,7 +3,7 @@ slug: "natural-igm-antibodies-push-leishmania-into-mating-clumps"
 title: "Natural IgM antibodies push Leishmania into mating clumps"
 date: "2023-10-25T16:20:00+08:00"
 categories: [science]
-description: "Natural IgM from hosts that never met the parasite binds the Leishmania surface, aggregates the cells into transient clumps and raises hybrid formation 12-fold in sand flies given a second blood meal."
+description: "Natural IgM from hosts that never met the parasite binds the *Leishmania* surface, aggregates the cells into transient clumps and raises hybrid formation 12-fold in sand flies given a second blood meal."
 ---
 
 Leishmania parasites reproduce asexually in the sand fly, and yet their populations carry the signatures of recombination. Hybrids appear in nature, and the mechanism that brings two parasites together inside an insect gut has been one of the more obscure corners of parasitology. Work in *Nature* on 25 October names a host factor that does the bringing. Sexual reproduction in a parasite that also divides asexually is unusual, and the frequency of the event has been estimated from population genetics and seldom observed directly.

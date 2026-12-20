@@ -3,7 +3,7 @@ slug: "tdp-43-loss-exposes-a-cryptic-exon-in-unc13a"
 title: "TDP-43 loss exposes a cryptic exon in UNC13A"
 date: "2022-02-24T12:26:00+08:00"
 categories: [science]
-description: "Two studies show that depletion of TDP-43 lets a hidden exon into the UNC13A message, that the resulting transcript is degraded, and that risk variants sit where the protein would have bound."
+description: "Two studies show that depletion of TDP-43 lets a hidden exon into the *UNC13A* message, that the resulting transcript is degraded, and that risk variants sit where the protein would have bound."
 ---
 
 Amyotrophic lateral sclerosis and frontotemporal dementia share a pathology. The RNA-binding protein TDP-43 leaves the nucleus and aggregates in the cytoplasm, and the neurons that lose it degenerate. Which transcripts depend on the protein for correct splicing has been the question that connects the pathology to a mechanism, and the answer has been slow to arrive because the protein binds thousands of targets. A gene that appears in both diseases and behaves like a strong risk factor is where to look first.

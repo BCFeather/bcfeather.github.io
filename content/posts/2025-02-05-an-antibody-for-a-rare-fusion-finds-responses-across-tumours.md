@@ -3,7 +3,7 @@ slug: "an-antibody-for-a-rare-fusion-finds-responses-across-tumours"
 title: "Antibody for a rare fusion finds responses across tumours"
 date: "2025-02-05T14:08:00+08:00"
 categories: [science]
-description: "Zenocutuzumab produced responses in 30 per cent of patients with tumours carrying an NRG1 fusion, a molecular target that appears in lung, pancreatic and other cancers and that has had no approved drug."
+description: "Zenocutuzumab produced responses in 30 per cent of patients with tumours carrying an *NRG1* fusion, a molecular target that appears in lung, pancreatic and other cancers and that has had no approved drug."
 ---
 
 NRG1 fusions are rare. The gene encodes a growth factor that binds the HER3 receptor, and a fusion joins its coding region to a partner that drives expression, which turns the growth factor into a signal that the cell cannot switch off and that no upstream inhibitor can reach. The fusion appears in about one in a hundred lung adenocarcinomas, in a small share of pancreatic cancers and in a scattering of others, and a patient with one has had no targeted option, only chemotherapy and the hope that the tumour is slow.

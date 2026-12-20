@@ -3,7 +3,7 @@ slug: "gut-bacteria-trade-butyrate-for-glycan-access"
 title: "Gut bacteria trade butyrate for glycan access"
 date: "2022-02-27T15:11:00+08:00"
 categories: [science]
-description: "Fitness among Bacteroides strains is an emergent property of which glycans are available and how much butyrate accumulates, with the same metabolite inhibiting some strains and feeding others."
+description: "Fitness among *Bacteroides* strains is an emergent property of which glycans are available and how much butyrate accumulates, with the same metabolite inhibiting some strains and feeding others."
 ---
 
 The human gut holds hundreds of bacterial species at densities that make the colon one of the most competitive ecosystems known, and the rules that decide which strain wins are poorly understood. Bacteroides species are the most abundant group, and they specialize in breaking down the glycans that the host sheds and eats. Each strain carries a different complement of polysaccharide utilization loci, so the resource landscape is strain-specific even when the species is shared.

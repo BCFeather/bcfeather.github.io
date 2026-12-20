@@ -3,7 +3,7 @@ slug: "sorting-plastic-out-of-mixed-rubbish-adds-tonnage-and-adds-cadmium"
 title: "Sorting plastic out of mixed rubbish adds tonnage, and adds cadmium"
 date: "2026-06-05T17:50:00+08:00"
 categories: [science]
-description: "Bales recovered from mixed household waste at a Dutch plant matched household-sorted bales for polymer purity but carried more dirt, moisture, cadmium and lead, a study in Nature finds."
+description: "Bales recovered from mixed household waste at a Dutch plant matched household-sorted bales for polymer purity but carried more dirt, moisture, cadmium and lead, a study in *Nature* finds."
 ---
 
 The case for putting every scrap of household waste into one bin is arithmetic: more plastic gets captured, so more gets recycled. A study in *Nature* on 3 June accepts the arithmetic and prices the cost of it, measuring what arrives at the recycler when households stop sorting.

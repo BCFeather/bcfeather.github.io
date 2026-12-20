@@ -3,7 +3,7 @@ slug: "a-sinking-starch-grain-relocates-the-protein-that-tells-a-root-which-way-
 title: "A sinking starch grain relocates the protein that tells a root which way is down"
 date: "2023-09-22T09:03:00+08:00"
 categories: [science]
-description: "Gravity sensing in Arabidopsis rests on amyloplasts: a MAPK signal phosphorylates LAZY proteins so they bind the starch grain surface, and the grain's fall drags them to the new lower membrane where auxin is then distributed asymmetrically."
+description: "Gravity sensing in *Arabidopsis* rests on amyloplasts: a MAPK signal phosphorylates LAZY proteins so they bind the starch grain surface, and the grain's fall drags them to the new lower membrane where auxin is then distributed asymmetrically."
 ---
 
 A root knows which way is down, and the century old starch statolith hypothesis had the mechanism half right. A paper in *Cell* connects the grain to the protein. Columella cells sit at the root tip, and their position is where the first decision is made. Auxin transporters move the hormone directionally, and their placement follows the LAZY signal. Imaging tracked the grain and the protein together, and tracking both is what shows the causal order. The root cap sheds cells continuously, and the sensing cells are replaced as the tip advances.

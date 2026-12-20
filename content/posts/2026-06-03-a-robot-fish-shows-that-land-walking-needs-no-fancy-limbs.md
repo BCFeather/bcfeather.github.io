@@ -3,7 +3,7 @@ slug: "a-robot-fish-shows-that-land-walking-needs-no-fancy-limbs"
 title: "A robot fish shows that walking on land needs no fancy limbs"
 date: "2026-06-03T18:10:00+08:00"
 categories: [technology]
-description: "A Cambridge-built robot and a computer model of bichirs and lungfish show that a tail pushing against a front-fin anchor is enough for fish to cross land, a gait described in Nature Communications."
+description: "A Cambridge-built robot and a computer model of bichirs and lungfish show that a tail pushing against a front-fin anchor is enough for fish to cross land, a gait described in *Nature Communications*."
 ---
 
 Several living fish walk out of water: bichirs, catfish, lungfish, sculpins and snakeheads, none of them close relatives, all of them using what looks like the same clumsy shuffle. A paper in *Nature Communications* on 2 June builds a robot to ask whether the resemblance is real and what it implies for the first vertebrates to leave the sea.

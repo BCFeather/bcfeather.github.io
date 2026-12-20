@@ -3,7 +3,7 @@ slug: "one-copy-of-apoe3-christchurch-delays-alzheimers-onset-by-five-years-in-a
 title: "One copy of APOE3 Christchurch delays Alzheimer's onset by five years in a Colombian kindred"
 date: "2024-06-20T10:15:00+08:00"
 categories: [science]
-description: "Among 1,077 carriers of the PSEN1 E280A mutation in Antioquia, the 27 people with a single copy of the APOE3 Christchurch variant reached cognitive impairment at a median age of 52 instead of 47, with imaging and autopsy evidence of milder pathology."
+description: "Among 1,077 carriers of the *PSEN1* E280A mutation in Antioquia, the 27 people with a single copy of the APOE3 Christchurch variant reached cognitive impairment at a median age of 52 instead of 47, with imaging and autopsy evidence of milder pathology."
 ---
 
 A single protective variant in a family that carries a dominant Alzheimer's mutation has been the clearest window into resilience biology. The previously described case was a woman homozygous for the APOE3 Christchurch variant, who remained cognitively intact for decades despite heavy amyloid. One extreme case invites a question that a cohort can answer: does a single copy of the variant shift the age of onset across a whole kindred?

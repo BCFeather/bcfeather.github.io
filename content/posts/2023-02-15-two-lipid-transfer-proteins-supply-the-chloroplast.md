@@ -3,7 +3,7 @@ slug: "two-lipid-transfer-proteins-supply-the-chloroplast"
 title: "Two lipid transfer proteins supply the chloroplast"
 date: "2023-02-15T09:25:00+08:00"
 categories: [science]
-description: "Arabidopsis Sec14 proteins SFH5 and SFH7 mediate interorganelle transport of phosphatidic acid and regulate chloroplast development, which fills a gap in how thylakoid lipids reach the organelle."
+description: "*Arabidopsis* Sec14 proteins SFH5 and SFH7 mediate interorganelle transport of phosphatidic acid and regulate chloroplast development, which fills a gap in how thylakoid lipids reach the organelle."
 ---
 
 

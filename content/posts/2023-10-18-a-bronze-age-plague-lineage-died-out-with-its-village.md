@@ -3,7 +3,7 @@ slug: "a-bronze-age-plague-lineage-died-out-with-its-village"
 title: "A bronze age plague lineage died out with its village"
 date: "2023-10-18T12:30:00+08:00"
 categories: [science]
-description: "Genomes from three people buried in a Siberian settlement carry a Yersinia pestis lineage that lacks the gene for flea transmission and has no descendants among modern strains."
+description: "Genomes from three people buried in a Siberian settlement carry a *Yersinia pestis* lineage that lacks the gene for flea transmission and has no descendants among modern strains."
 ---
 
 Plague has caused three pandemics, and the bacterium that causes it has been recovered from skeletons that are thousands of years old. The early genomes differ from the medieval ones in the genes that allow transmission by fleas, which is the adaptation that made the second pandemic explosive. Whether the earliest lineages spread between people or died out in the settlements where they appeared is a question that a single genome cannot answer.

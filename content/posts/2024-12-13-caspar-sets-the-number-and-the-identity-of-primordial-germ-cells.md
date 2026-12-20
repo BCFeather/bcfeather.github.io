@@ -3,7 +3,7 @@ slug: "caspar-sets-the-number-and-the-identity-of-primordial-germ-cells"
 title: "Caspar sets the number and the identity of primordial germ cells"
 date: "2024-12-13T18:20:00+08:00"
 categories: [science]
-description: "A single pleiotropic factor, Caspar, determines how many primordial germ cells a Drosophila embryo makes and what kind of cells they become."
+description: "A single pleiotropic factor, Caspar, determines how many primordial germ cells a *Drosophila* embryo makes and what kind of cells they become."
 ---
 
 Primordial germ cells are set aside early, and the number set aside is a life-history variable rather than a developmental detail. A paper in *eLife* on 13 December 2024 shows that one factor sets both the number and the identity. A life-history variable is set by a developmental mechanism, and the coupling is what makes germ cell number a trait that selection can act on. The germline is where a cell-fate decision has to be both quantitative and qualitative, and that requirement is why one factor doing both is plausible. Separable axes are what allow a mutation to change number without changing identity, and separation is the engineer's solution to a coupled problem. Dose and timing experiments are cheap in a fly, and the cheapness is why the mechanism could be dissected at all.

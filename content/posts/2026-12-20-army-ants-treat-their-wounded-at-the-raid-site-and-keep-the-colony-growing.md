@@ -3,7 +3,7 @@ slug: "army-ants-treat-their-wounded-at-the-raid-site-and-keep-the-colony-growin
 title: "Army ants treat their wounded at the raid site and keep the colony growing"
 date: "2026-12-20T17:05:00+08:00"
 categories: [science]
-description: "A Würzburg team reports in the *Proceedings of the National Academy of Sciences* that Eciton burchellii colonies triage injured nestmates where the fighting happens, and that the care prevents an estimated 32 per cent loss in colony growth."
+description: "A Würzburg team reports in the *Proceedings of the National Academy of Sciences* that *Eciton burchellii* colonies triage injured nestmates where the fighting happens, and that the care prevents an estimated 32 per cent loss in colony growth."
 ---
 
 Eciton burchellii army ants carry out wound care on injured nestmates at the site of a raid rather than back at the nest, and the treatment prevents an estimated 32 per cent drop in the colony's growth rate. The finding comes from a team at Julius-Maximilians-Universität Würzburg and appears in the *Proceedings of the National Academy of Sciences*. The colonies studied exceed one million workers, which makes the logistics of the behaviour as interesting as the behaviour itself.

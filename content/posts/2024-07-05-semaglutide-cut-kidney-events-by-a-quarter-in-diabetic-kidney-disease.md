@@ -3,7 +3,7 @@ slug: "semaglutide-cut-kidney-events-by-a-quarter-in-diabetic-kidney-disease"
 title: "Semaglutide cut kidney events by a quarter in diabetic kidney disease"
 date: "2024-07-05T14:10:00+08:00"
 categories: [science]
-description: "In a trial of 3,533 patients with type 2 diabetes and chronic kidney disease, semaglutide lowered the risk of major kidney events by 24 per cent over a median of 3.4 years, the authors report in the *New England Journal of Medicine*."
+description: "In a trial of 3,533 patients with type 2 diabetes and chronic kidney disease, semaglutide lowered the risk of major kidney events by 24 per cent over a median of 3.4 years, the authors report in *The New England Journal of Medicine*."
 ---
 
 Diabetic kidney disease is the leading cause of kidney failure in most countries, and the drugs that slow it work on blood pressure and on glucose. A GLP-1 receptor agonist lowers both, and observational data had suggested a kidney benefit, but the outcome trials that regulators require were missing. The FLOW trial was designed to supply them. Patients in the trial were already on standard care, which for most included an inhibitor of the renin-angiotensin system and often an SGLT2 inhibitor.

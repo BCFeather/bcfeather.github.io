@@ -3,7 +3,7 @@ slug: "the-oldest-teeth-belong-to-a-jawed-fish"
 title: "The oldest teeth belong to a jawed fish"
 date: "2022-09-28T10:10:00+08:00"
 categories: [science]
-description: "Tooth whorls of Qianodus duplicis from the early Silurian of Guizhou, around 439 million years old, show non-shedding teeth arranged in offset rows added lingually, which pushes the record of toothed jawed vertebrates back 14 million years."
+description: "Tooth whorls of *Qianodus duplicis* from the early Silurian of Guizhou, around 439 million years old, show non-shedding teeth arranged in offset rows added lingually, which pushes the record of toothed jawed vertebrates back 14 million years."
 ---
 
 A tooth is a hard tissue that a jaw can use, and the oldest teeth that palaeontologists had found came from rocks of the late Silurian. The new material comes from the early Silurian of Guizhou, and the difference of 14 million years is the point of the paper. Whether the whorls belonged to a fish with a full jaw or to a closer relative is the question the fragments leave open.

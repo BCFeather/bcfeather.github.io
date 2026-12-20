@@ -3,7 +3,7 @@ slug: "kras-g12d-monobody-inhibitors"
 title: "Engineered binding proteins trap the open pocket of a common cancer mutation"
 date: "2023-07-03T13:40:00+08:00"
 categories: [science]
-description: "Synthetic monobodies selective for the KRAS G12D mutant bind an unusually open switch II pocket and block mutant signalling in cells, the team reports in *PNAS*."
+description: "Synthetic monobodies selective for the *KRAS* G12D mutant bind an unusually open switch II pocket and block mutant signalling in cells, the team reports in *PNAS*."
 ---
 
 The G12D substitution in KRAS is among the most common oncogenic mutations, particularly in pancreatic cancer, but it has proved difficult to drug because the mutant protein lacks a clean binding groove. Small molecules such as MTRX1133 target the switch II pocket, yet many candidate inhibitors still bind wild-type KRAS or other RAS isoforms. A selective intracellular reagent would both clarify the pocket's conformation and offer a route towards mutant-specific therapy, which is why synthetic binding proteins have attracted attention as tools and possible leads. The mutation replaces glycine at position 12 with aspartate, locking the protein in a signalling-competent state that drives proliferation in many tumours.

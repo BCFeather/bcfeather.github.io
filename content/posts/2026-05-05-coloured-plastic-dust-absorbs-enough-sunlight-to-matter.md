@@ -3,7 +3,7 @@ slug: "coloured-plastic-dust-absorbs-enough-sunlight-to-matter"
 title: "Coloured plastic dust absorbs enough sunlight to matter"
 date: "2026-05-05T10:15:00+08:00"
 categories: [science]
-description: "A Nature Climate Change study finds that pigmented microplastics and nanoplastics absorb light 74.8 times more strongly than clean particles and exert about 16 per cent of the radiative forcing of black carbon."
+description: "A *Nature Climate Change* study finds that pigmented microplastics and nanoplastics absorb light 74.8 times more strongly than clean particles and exert about 16 per cent of the radiative forcing of black carbon."
 ---
 
 Climate models have carried an unexamined assumption about plastic dust: that the particles are colourless, and that their effect on sunlight is small enough to ignore. A study in *Nature Climate Change* on 4 May tests that assumption particle by particle and finds the colour is most of the story. Previous estimates put the plastic contribution close to zero, and those estimates rested on clean white particles that rarely occur in the air.

@@ -3,7 +3,7 @@ slug: "a-squirrel-monkeys-birth-squeeze-is-tighter-than-a-humans"
 title: "A squirrel monkey's birth squeeze is tighter than a human's"
 date: "2026-06-29T17:25:00+08:00"
 categories: [science]
-description: "Measuring primate pelves the way each species actually gives birth, rather than with human landmarks, shows several monkeys facing a tighter fit than people, a study in Nature Ecology & Evolution finds."
+description: "Measuring primate pelves the way each species actually gives birth, rather than with human landmarks, shows several monkeys facing a tighter fit than people, a study in *Nature Ecology & Evolution* finds."
 ---
 
 Obstetrics has treated human birth as the difficult case among primates, the price of walking upright with a large-headed baby. A comparative study in *Nature Ecology & Evolution* on 29 June measures the pelvis of 26 primate species and finds several with a tighter squeeze than people. The claim is narrow and worth stating precisely: the human fit is the tightest among apes, and it is not the tightest among primates.

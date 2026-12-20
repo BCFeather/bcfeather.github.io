@@ -3,7 +3,7 @@ slug: "a-whole-fly-brain-connectome-maps-139-255-neurons-and-50-million-synapses
 title: "A whole fly brain connectome maps 139,255 neurons and 50 million synapses"
 date: "2024-10-03T09:03:00+08:00"
 categories: [science]
-description: "An electron-microscopy reconstruction of an adult female Drosophila brain annotates every neuron, its cell type and its neurotransmitter, and traces circuits from photoreceptors to motor output."
+description: "An electron-microscopy reconstruction of an adult female *Drosophila* brain annotates every neuron, its cell type and its neurotransmitter, and traces circuits from photoreceptors to motor output."
 ---
 
 A connectome of a brain region tells you how its local circuit is wired and leaves open how the region talks to the rest. The gap is why partial maps of the fly brain, informative as they were, could not answer questions about information flow from sense to action across a whole animal. A local map answers questions about a column or a lobe and cannot say how the two are connected, which is why the whole-brain version was the goal. The fly was chosen because its brain is small enough to section completely and complex enough to behave.

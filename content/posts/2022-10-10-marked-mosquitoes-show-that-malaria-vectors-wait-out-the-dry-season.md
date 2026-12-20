@@ -3,7 +3,7 @@ slug: "marked-mosquitoes-show-that-malaria-vectors-wait-out-the-dry-season"
 title: "Marked mosquitoes show that malaria vectors wait out the dry season"
 date: "2022-10-10T11:03:00+08:00"
 categories: [science]
-description: "Deuterium labelling of larvae in two Malian villages shows that a third of Anopheles coluzzii carry the mark into the dry season and keep it for seven months, which supports aestivation over migration."
+description: "Deuterium labelling of larvae in two Malian villages shows that a third of *Anopheles coluzzii* carry the mark into the dry season and keep it for seven months, which supports aestivation over migration."
 ---
 
 Malaria in the Sahel disappears in the dry season and it returns when the rain comes. Whether the mosquito survives in place or arrives from elsewhere has been argued for decades. The authors mark larvae with deuterium and they follow the label. A label in the tissue of an adult proves that the insect grew in the marked water. The method is a natural tag. The answer is that many stay. A mosquito that survives seven months without rain must find shade and it must stop laying eggs, and both behaviours are hard to observe.

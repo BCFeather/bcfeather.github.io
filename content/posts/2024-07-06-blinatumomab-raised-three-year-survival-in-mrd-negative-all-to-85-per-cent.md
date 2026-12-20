@@ -3,7 +3,7 @@ slug: "blinatumomab-raised-three-year-survival-in-mrd-negative-all-to-85-per-cen
 title: "Blinatumomab raised three-year survival in MRD-negative ALL to 85 per cent"
 date: "2024-07-06T20:20:00+08:00"
 categories: [science]
-description: "Adding blinatumomab to chemotherapy for adults with BCR-ABL1-negative B-cell acute lymphoblastic leukaemia in MRD-negative remission raised three-year overall survival to 85 per cent from 68 per cent, the authors report in the *New England Journal of Medicine*."
+description: "Adding blinatumomab to chemotherapy for adults with *BCR*-*ABL1*-negative B-cell acute lymphoblastic leukaemia in MRD-negative remission raised three-year overall survival to 85 per cent from 68 per cent, the authors report in *The New England Journal of Medicine*."
 ---
 
 Acute lymphoblastic leukaemia in adults has a better prognosis than it did, and the improvement comes from measuring what remains after treatment. A patient in morphological remission can still carry leukaemic cells that a sequencing assay detects, and that measurable residual disease predicts relapse more reliably than any other variable. Patients who are negative do better, and they were the group left out of the trials of the bispecific antibody. Measurable residual disease is assayed by flow cytometry or by sequencing, and the two disagree at the boundary, which makes the definition of negative a matter of technique.

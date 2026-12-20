@@ -3,7 +3,7 @@ slug: "a-mosquito-gut-bacterium-blocks-dengue-and-zika-by-acidifying-the-gut-lum
 title: "A mosquito gut bacterium blocks dengue and Zika by acidifying the gut"
 date: "2024-04-20T09:40:00+08:00"
 categories: [science]
-description: "A Rosenbergiella bacterium isolated from field Aedes albopictus mosquitoes secretes an enzyme that acidifies the gut and denatures flavivirus envelope protein, with strong prevalence differences between low- and high-dengue areas."
+description: "A Rosenbergiella bacterium isolated from field *Aedes albopictus* mosquitoes secretes an enzyme that acidifies the gut and denatures flavivirus envelope protein, with strong prevalence differences between low- and high-dengue areas."
 ---
 
 The mosquito gut microbiome is a known determinant of whether a blood meal becomes an infection, but most control strategies still target the insect rather than its commensal bacteria. A study in *Science* on 19 April 2024 identifies a field bacterium that renders *Aedes albopictus* mosquitoes refractory to dengue and Zika viruses through a specific chemical mechanism, adding a candidate to the small set of gut microbes being explored for vector control.

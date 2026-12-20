@@ -3,7 +3,7 @@ slug: "a-gut-bacterium-removes-the-drug-that-treats-parkinsons-disease"
 title: "A gut bacterium removes the drug that treats Parkinson's disease"
 date: "2023-09-20T13:35:00+08:00"
 categories: [science]
-description: "A strain of Enterococcus faecalis decarboxylates levodopa in the small intestine, and inhibiting its enzyme raised the plasma level of the drug fourfold in mice colonized with it."
+description: "A strain of *Enterococcus faecalis* decarboxylates levodopa in the small intestine, and inhibiting its enzyme raised the plasma level of the drug fourfold in mice colonized with it."
 ---
 
 Levodopa is the most effective treatment for Parkinson's disease, and its effect varies between patients in a way that the dose does not explain. The drug is absorbed in the small intestine and crosses into the brain, where it is converted to dopamine. Any conversion that happens before absorption reduces what reaches the target. The gut holds a dense community of bacteria. Some of them carry the same decarboxylase that the drug's peripheral inhibitor is meant to block.

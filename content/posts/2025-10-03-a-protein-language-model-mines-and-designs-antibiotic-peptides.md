@@ -3,7 +3,7 @@ slug: "a-protein-language-model-mines-and-designs-antibiotic-peptides"
 title: "A protein language model mines and designs peptides that kill resistant bacteria"
 date: "2025-10-03T09:03:00+08:00"
 categories: [science]
-description: "A pipeline built on a pretrained protein language model screened hundreds of millions of peptide sequences and produced antimicrobial peptides that worked against carbapenem-resistant Acinetobacter and MRSA in mice."
+description: "A pipeline built on a pretrained protein language model screened hundreds of millions of peptide sequences and produced antimicrobial peptides that worked against carbapenem-resistant *Acinetobacter* and MRSA in mice."
 ---
 
 Antimicrobial peptides are the natural answer to a resistance problem that conventional antibiotics keep losing. They are short, they act on membranes rather than on enzymes, and a bacterium finds it harder to mutate a lipid bilayer than to mutate a target protein. The difficulty has always been the search: the space of possible peptides is astronomically large and the useful ones are rare. Resistance is a slow emergency, and the pipeline of new antibiotic classes has been nearly empty for forty years.

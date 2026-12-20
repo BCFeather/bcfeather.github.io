@@ -3,7 +3,7 @@ slug: "a-millimetre-of-sperm-in-a-two-hundred-micrometre-sac-stays-untangled"
 title: "A millimetre of sperm in a two-hundred-micrometre sac stays untangled"
 date: "2026-06-23T18:15:00+08:00"
 categories: [science]
-description: "Fruit fly sperm are about as long as the fly, and thousands of them share a storage organ far smaller than one tail, yet imaging in Nature Physics shows they keep order by pushing off each other."
+description: "Fruit fly sperm are about as long as the fly, and thousands of them share a storage organ far smaller than one tail, yet imaging in *Nature Physics* shows they keep order by pushing off each other."
 ---
 
 Pack a thousand threads a millimetre long into a sac a fifth of a millimetre across and the result should be a knot. Something in the fly keeps that from happening, with no lubricant and no plan behind it. Male *Drosophila melanogaster* do exactly that with their sperm, and a paper in *Nature Physics* on 23 June explains why the sac does not fill with tangled protein.

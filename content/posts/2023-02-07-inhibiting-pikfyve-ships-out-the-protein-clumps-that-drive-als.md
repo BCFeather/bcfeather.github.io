@@ -3,7 +3,7 @@ slug: "inhibiting-pikfyve-ships-out-the-protein-clumps-that-drive-als"
 title: "Inhibiting PIKFYVE ships out the protein clumps that drive ALS"
 date: "2023-02-07T09:03:00+08:00"
 categories: [science]
-description: "Pharmacological inhibition of the kinase PIKFYVE activated an unconventional clearance route that moves aggregation prone proteins out of the cell by exocytosis, and the treatment eased pathology and extended survival in models carrying C9ORF72, TARDBP, FUS and sporadic ALS."
+description: "Pharmacological inhibition of the kinase PIKFYVE activated an unconventional clearance route that moves aggregation prone proteins out of the cell by exocytosis, and the treatment eased pathology and extended survival in models carrying *C9ORF72*, *TARDBP*, *FUS* and sporadic ALS."
 ---
 
 ALS has dozens of genetic causes and one clinical course, and a drug aimed at a single mutation helps few patients. A paper in *Cell* targets a shared consequence. Protein aggregates in motor neurons are a hallmark of ALS, and the aggregates correlate with degeneration. Patient derived motor neurons were reprogrammed from skin or blood, and reprogramming gives a human substrate. Dosing has to reach the central nervous system, and a small molecule can cross the barrier that blocks proteins. Motor neuron loss is irreversible, and early treatment is where the largest benefit sits.

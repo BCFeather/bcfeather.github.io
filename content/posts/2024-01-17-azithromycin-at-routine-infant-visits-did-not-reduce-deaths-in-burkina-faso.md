@@ -3,7 +3,7 @@ slug: "azithromycin-at-routine-infant-visits-did-not-reduce-deaths-in-burkina-fa
 title: "Azithromycin given at routine infant visits did not reduce deaths in Burkina Faso"
 date: "2024-01-17T21:00:00+08:00"
 categories: [science]
-description: "A large randomized trial in Burkina Faso found that a single dose of azithromycin at routine well-infant visits did not lower mortality before six months, the authors report in The New England Journal of Medicine."
+description: "A large randomized trial in Burkina Faso found that a single dose of azithromycin at routine well-infant visits did not lower mortality before six months, the authors report in *The New England Journal of Medicine*."
 ---
 
 Mass administration of the antibiotic azithromycin to young children has reduced mortality in some African settings, most notably in trials in Malawi, and the question was whether the same strategy would work when delivered through routine well-child visits in a different health system. A randomized, placebo-controlled trial in Burkina Faso tested a single dose given to infants aged 5 to 12 weeks during vaccination or other routine visits. The results were published in *The New England Journal of Medicine* on 17 January 2024.

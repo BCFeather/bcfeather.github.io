@@ -3,7 +3,7 @@ slug: "a-gene-drive-collapses-a-caged-mosquito-population"
 title: "A gene drive collapses a caged mosquito population"
 date: "2025-08-25T09:50:00+08:00"
 categories: [science]
-description: "A drive that targets a sex-determination gene wiped out a caged population of Anopheles gambiae in seven generations, with the cage holding 600 insects."
+description: "A drive that targets a sex-determination gene wiped out a caged population of *Anopheles gambiae* in seven generations, with the cage holding 600 insects."
 ---
 
 A gene drive spreads a modification faster than ordinary inheritance, which is why a construct that breaks a gene for reproduction can shrink a population instead of merely tagging it. A decade of work has produced drives that spread in cages and stalled at the point where a field release would be contemplated.

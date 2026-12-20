@@ -3,7 +3,7 @@ slug: "homo-and-australopithecus-shared-the-afar-before-2-5-million-years"
 title: "Homo and Australopithecus shared the Afar before 2.5 million years ago"
 date: "2025-08-14T08:50:00+08:00"
 categories: [science]
-description: "New fossils from Ledi-Geraru date early Homo to 2.78 and 2.59 million years ago and a second australopith to 2.63 million years ago, putting four hominin lineages in eastern Africa at once."
+description: "New fossils from Ledi-Geraru date early *Homo* to 2.78 and 2.59 million years ago and a second australopith to 2.63 million years ago, putting four hominin lineages in eastern Africa at once."
 ---
 
 Between three and two million years ago the hominin record changes character. *Homo* and *Paranthropus* appear, *Australopithecus afarensis* disappears, and the interval that produced both events is one of the thinnest in the East African sedimentary record. Few exposures preserve it, so most accounts of what happened rest on a handful of sites.

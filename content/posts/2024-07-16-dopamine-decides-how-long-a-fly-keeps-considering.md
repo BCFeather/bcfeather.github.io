@@ -3,7 +3,7 @@ slug: "dopamine-decides-how-long-a-fly-keeps-considering"
 title: "Dopamine decides how long a fly keeps considering"
 date: "2024-07-16T17:50:00+08:00"
 categories: [science]
-description: "Copulation decision neurons in Drosophila accumulate evidence over a window that dopamine shortens early in mating, so that a competing drive biases a decision by limiting how long the evidence is integrated."
+description: "Copulation decision neurons in *Drosophila* accumulate evidence over a window that dopamine shortens early in mating, so that a competing drive biases a decision by limiting how long the evidence is integrated."
 ---
 
 A motivation changes what an animal does without changing what it senses, and the mechanism has been a black box. A paper in *Nature* puts the bias in the arithmetic of a decision. Decision neurons are a population that accumulates evidence for a behaviour, and an accumulator has a gain and a leak. The result reframes a motivational conflict as a change in a parameter, and a parameter can be measured in other species. A window that is set by a conductance is a window that a drug can find, and the site is in the channel. A simpler account would be a change in the threshold, and the authors distinguish the two by measuring the accumulation itself.

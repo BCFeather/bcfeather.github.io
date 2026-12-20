@@ -3,7 +3,7 @@ slug: "algae-carry-antibiotics-into-the-lung"
 title: "Algae carry antibiotics into the lung"
 date: "2022-09-22T11:03:00+08:00"
 categories: [science]
-description: "Antibiotic-loaded nanoparticles attached by click chemistry to green algae swim through simulated lung fluid, spread through deep tissue and hold their cargo for days, cutting bacterial burden and mortality in a mouse model of Pseudomonas pneumonia."
+description: "Antibiotic-loaded nanoparticles attached by click chemistry to green algae swim through simulated lung fluid, spread through deep tissue and hold their cargo for days, cutting bacterial burden and mortality in a mouse model of *Pseudomonas* pneumonia."
 ---
 
 A drug delivered into the lung has to reach the alveoli and it has to stay there. An aerosol deposits in the upper airways and a macrophage clears what lands. A microrobot that swims could distribute the dose and hold it in place. The authors attach antibiotic-loaded nanoparticles to a green alga and send the hybrid into the lung. The alga supplies the motion and the particle supplies the drug.

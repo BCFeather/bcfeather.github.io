@@ -3,7 +3,7 @@ slug: "a-collagen-keeps-dormant-colon-cancer-cells-asleep-through-chemotherapy"
 title: "A hemidesmosome collagen holds dormant LGR5 colon cancer stem cells through chemotherapy, and YAP wakes them"
 date: "2022-07-17T10:03:00+08:00"
 categories: [science]
-description: "Lineage tracing in human colorectal organoids identifies LGR5-positive cells marked by p27 and COL17A1 that survive chemotherapy, where loss of the collagen or YAP activation breaks dormancy and regrowth follows."
+description: "Lineage tracing in human colorectal organoids identifies *LGR5*-positive cells marked by p27 and COL17A1 that survive chemotherapy, where loss of the collagen or YAP activation breaks dormancy and regrowth follows."
 ---
 
 Relapse after chemotherapy is usually explained by cancer stem cells that survive the drug and then rebuild the tumour. Testing that explanation needs a way to watch individual cells through treatment, and organoids in a mouse give that resolution. A lineage trace turns a population into a set of identifiable families. A stem cell that survives a drug is a cell that did not divide while the drug was present, and dormancy is a state rather than a property. A lineage trace is what makes a rare state visible, since a population average hides the few cells that matter.

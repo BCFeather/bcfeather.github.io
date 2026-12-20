@@ -3,7 +3,7 @@ slug: "phytoplankton-fumes-fill-the-hole-in-the-marine-aerosol-budget"
 title: "Phytoplankton fumes fill the hole in the marine aerosol budget"
 date: "2026-06-24T18:40:00+08:00"
 categories: [science]
-description: "The CLOUD collaboration at CERN reports in Nature that methanesulfonic acid from marine phytoplankton nucleates new particles as well as sulfuric acid does, raising nucleation rates up to tenfold over cool oceans."
+description: "The CLOUD collaboration at CERN reports in *Nature* that methanesulfonic acid from marine phytoplankton nucleates new particles as well as sulfuric acid does, raising nucleation rates up to tenfold over cool oceans."
 ---
 
 Clouds need something to condense on, and over the cleanest parts of the ocean the supply of that something has never added up. Models built on sulfuric acid alone predict too few particles against what ships, aircraft and ground stations actually measure, and the shortfall is largest over the Southern Ocean, a discrepancy that matters because it sets how bright marine clouds are and therefore how much sunlight the planet reflects. Aerosol particles also cool the climate by seeding more, smaller droplets, which keeps clouds brighter and longer-lived.

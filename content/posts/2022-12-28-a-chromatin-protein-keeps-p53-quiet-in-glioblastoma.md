@@ -3,7 +3,7 @@ slug: "a-chromatin-protein-keeps-p53-quiet-in-glioblastoma"
 title: "A chromatin protein keeps p53 quiet in glioblastoma"
 date: "2022-12-28T11:03:00+08:00"
 categories: [science]
-description: "In glioblastoma with wild-type TP53, BRD8 holds the histone variant H2AZ at p53 target genes through the EP400 complex, and blocking the bromodomain of BRD8 restores p53 transactivation and arrests the tumour cells."
+description: "In glioblastoma with wild-type *TP53*, BRD8 holds the histone variant H2AZ at p53 target genes through the EP400 complex, and blocking the bromodomain of BRD8 restores p53 transactivation and arrests the tumour cells."
 ---
 
 A tumour that keeps a working copy of p53 must have found another way to silence it, and glioblastoma usually does keep one. The gene is intact in most of these tumours and the protein is present, so the suppression happens downstream. Authors identify a chromatin regulator that maintains a repressive state at the genes that p53 would switch on. A tumour that loses p53 by mutation and one that silences it by chromatin arrive at the same place, and the second route is reversible.

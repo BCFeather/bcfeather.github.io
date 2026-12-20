@@ -3,7 +3,7 @@ slug: "federated-learning-outperforms-single-site-models-in-pathology"
 title: "Swarm learning lets hospitals train one model without sharing slides"
 date: "2022-04-25T09:30:00+08:00"
 categories: [science]
-description: "Across more than 5,000 patients in Northern Ireland, Germany and the United States, models trained by swarm learning predicted BRAF status and microsatellite instability from H&E slides as well as models trained on pooled data."
+description: "Across more than 5,000 patients in Northern Ireland, Germany and the United States, models trained by swarm learning predicted *BRAF* status and microsatellite instability from H&E slides as well as models trained on pooled data."
 ---
 
 Pathology images are the largest dataset in medicine by volume and the most difficult to move across borders, because a gigapixel slide contains identifying tissue and because hospitals are reluctant to release it. A model trained at one hospital learns that hospital's staining, scanner and patient mix. A model that reads a slide is a convolutional network trained on patches, and its performance depends as much on the diversity of the training data as on the architecture.

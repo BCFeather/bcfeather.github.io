@@ -3,7 +3,7 @@ slug: "a-medical-model-can-give-away-the-patient-who-trained-it"
 title: "A medical model can give away the patient who trained it"
 date: "2026-06-25T18:30:00+08:00"
 categories: [technology]
-description: "A patient-level audit in Nature finds membership inference attacks succeed almost perfectly against individual records in medical AI training sets, and hit under-represented groups hardest."
+description: "A patient-level audit in *Nature* finds membership inference attacks succeed almost perfectly against individual records in medical AI training sets, and hit under-represented groups hardest."
 ---
 
 Aggregate privacy scores for medical AI read like reassurance: an attacker guessing which records trained a model gets close to chance, so the model is treated as safe. A paper in *Nature* on 25 June redoes the arithmetic one patient at a time and finds near-certain identification for some of them.

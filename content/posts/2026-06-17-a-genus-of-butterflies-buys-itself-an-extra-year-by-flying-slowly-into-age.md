@@ -3,7 +3,7 @@ slug: "a-genus-of-butterflies-buys-itself-an-extra-year-by-flying-slowly-into-ag
 title: "A genus of butterflies buys itself an extra year by ageing slowly"
 date: "2026-06-17T18:08:00+08:00"
 categories: [science]
-description: "Heliconius butterflies live about three times as long as close relatives, with one species reaching 348 days, and some show no measurable decline in grip strength with age."
+description: "*Heliconius* butterflies live about three times as long as close relatives, with one species reaching 348 days, and some show no measurable decline in grip strength with age."
 ---
 
 Most adult butterflies last a fortnight. One genus in the neotropics lasts most of a year, and a paper in *Nature Communications* on 16 June attributes the difference to a slower rate of ageing.

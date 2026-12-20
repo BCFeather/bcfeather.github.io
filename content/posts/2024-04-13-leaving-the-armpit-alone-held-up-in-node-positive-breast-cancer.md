@@ -3,7 +3,7 @@ slug: "leaving-the-armpit-alone-held-up-in-node-positive-breast-cancer"
 title: "Leaving the armpit alone held up in node-positive breast cancer"
 date: "2024-04-13T18:35:00+08:00"
 categories: [science]
-description: "In the SENOMAC trial of 2,540 patients with one or two sentinel-node macrometastases, omitting completion axillary dissection gave five-year recurrence-free survival of 89.7 per cent against 88.7 per cent with dissection, meeting noninferiority, the authors report in the *New England Journal of Medicine*."
+description: "In the SENOMAC trial of 2,540 patients with one or two sentinel-node macrometastases, omitting completion axillary dissection gave five-year recurrence-free survival of 89.7 per cent against 88.7 per cent with dissection, meeting noninferiority, the authors report in *The New England Journal of Medicine*."
 ---
 
 Breast cancer surgery removed lymph nodes from the armpit for a century on the reasoning that cancer spreads through them and that taking more is safer. Removing them causes lymphoedema, nerve injury and shoulder stiffness, and the operation adds nothing if the nodes are already clear. When sentinel-node biopsy showed that a positive node could be found without clearing the axilla, the question became whether the rest of the nodes still needed removal. Surgeons noticed the lymphoedema in the 1990s, when sentinel biopsy entered practice and women who had one node removed did better than women who had ten.

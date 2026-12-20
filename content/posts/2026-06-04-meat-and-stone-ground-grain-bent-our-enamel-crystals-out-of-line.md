@@ -3,7 +3,7 @@ slug: "meat-and-stone-ground-grain-bent-our-enamel-crystals-out-of-line"
 title: "Meat and stone-ground grain bent our enamel crystals out of line"
 date: "2026-06-04T17:55:00+08:00"
 categories: [science]
-description: "Measuring 12 primate teeth spanning 17.8 million years, researchers report in Nature that enamel nanocrystals sit at wider angles to each other as diets get harder, a shift recorded twice in human evolution."
+description: "Measuring 12 primate teeth spanning 17.8 million years, researchers report in *Nature* that enamel nanocrystals sit at wider angles to each other as diets get harder, a shift recorded twice in human evolution."
 ---
 
 Enamel is the hardest tissue a vertebrate makes, and it is built from rods about five micrometres wide, each rod a bundle of hydroxyapatite crystals 50 to 70 nanometres across, packed long-axis to long-axis. A study in *Nature* on 3 June measures the angle at which neighbouring crystals sit and finds that the angle opens as diets get tougher, in monkeys, apes and people alike.

@@ -3,7 +3,7 @@ slug: "haplo-cord-transplant-gives-woman-hiv-remission"
 title: "A stem-cell transplant gives a woman HIV remission without antiretroviral therapy"
 date: "2023-03-17T14:10:00+08:00"
 categories: [science]
-description: "A woman with acute leukaemia received a CCR5 delta-32 haplo-cord transplant and remained aviraemic for eighteen months off antiretroviral therapy, with no detectable replication-competent reservoir, the team reports in *Cell*."
+description: "A woman with acute leukaemia received a *CCR5* delta-32 haplo-cord transplant and remained aviraemic for eighteen months off antiretroviral therapy, with no detectable replication-competent reservoir, the team reports in *Cell*."
 ---
 
 Only a handful of people have achieved HIV remission after stem-cell transplantation, and the two earlier cases involved men who received CCR5 delta-32 homozygous donor cells for cancer. Whether the same approach can work in a woman of mixed ancestry, using a less matched haplo-cord graft, remained an open question, especially because the transplant is given to treat leukaemia rather than HIV. A detailed case with long follow-up can show whether the reservoir is truly cleared and whether therapy can be stopped.

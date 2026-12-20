@@ -3,7 +3,7 @@ slug: "phytochrome-b-signals-as-an-asymmetric-dimer"
 title: "Phytochrome B signals as an asymmetric dimer"
 date: "2022-03-31T16:24:00+08:00"
 categories: [science]
-description: "A cryo-electron microscopy structure of Arabidopsis phytochrome B shows a dimer whose two halves adopt different conformations, which gives the photoreceptor a way to signal in one direction."
+description: "A cryo-electron microscopy structure of *Arabidopsis* phytochrome B shows a dimer whose two halves adopt different conformations, which gives the photoreceptor a way to signal in one direction."
 ---
 
 Plants read light with photoreceptors that switch between two states, and phytochrome B is the one that reports the ratio of red to far-red light. The protein carries a bilin chromophore that absorbs red light and isomerizes, and the isomerization propagates through the protein to a domain that interacts with signalling partners. How the conformational change is transmitted across the dimer has been unclear because no structure of the plant protein existed. A photoreceptor that absorbs red light and switches off in the dark has to reset, and the reset is a chemical reaction whose rate sets the time constant of the response.

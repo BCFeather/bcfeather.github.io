@@ -3,7 +3,7 @@ slug: "mosquitoes-hatch-two-weeks-early"
 title: "Mosquitoes hatch two weeks early"
 date: "2025-06-24T09:20:00+08:00"
 categories: [science]
-description: "A wet spring filled the containers that Aedes larvae need, and the public health notices went out before the schools closed."
+description: "A wet spring filled the containers that *Aedes* larvae need, and the public health notices went out before the schools closed."
 ---
 
 The mosquito that carries dengue in southern China is Aedes albopictus, a species that breeds in small containers rather than in marshes: a flower pot, a discarded tyre, a bucket left under a tap. A wet spring fills those containers, and the larvae that hatch in them develop faster in warm weather. A species that breeds in a flower pot is a species a household can control without a spraying programme.

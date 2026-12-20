@@ -3,7 +3,7 @@ slug: "helper-t-cells-release-immune-alarm-through-gasdermin-pores"
 title: "Human helper T cells repurpose gasdermin pores to release an immune alarm"
 date: "2023-01-06T11:25:00+08:00"
 categories: [science]
-description: "Candida-specific human TH17 cells use gasdermin E pores to release interleukin-1 alpha without dying, a non-canonical secretion route reported in *Nature Immunology*."
+description: "*Candida*-specific human TH17 cells use gasdermin E pores to release interleukin-1 alpha without dying, a non-canonical secretion route reported in *Nature Immunology*."
 ---
 
 Innate immune responses can acquire adaptive-like properties such as memory, but whether T cells draw on innate signalling machinery to diversify their effector functions has been less clear. Gasdermin E is a membrane pore-forming protein best known for executing pyroptotic cell death, which has made it a candidate cancer checkpoint. A new study shows that human T cells can express the same protein and put it to a different, non-lethal use, expanding the known mechanics of cytokine release in adaptive immunity.

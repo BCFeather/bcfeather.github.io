@@ -3,7 +3,7 @@ slug: "cosmic-protons-could-expose-a-warhead-in-orbit"
 title: "Cosmic protons could expose a warhead in orbit"
 date: "2026-07-08T19:30:00+08:00"
 categories: [technology]
-description: "A modelling study in Nature finds that a nine-unit CubeSat could identify a thermonuclear weapon on a satellite 4 kilometres away after about a week of counting neutrons."
+description: "A modelling study in *Nature* finds that a nine-unit CubeSat could identify a thermonuclear weapon on a satellite 4 kilometres away after about a week of counting neutrons."
 ---
 
 The Outer Space Treaty has forbidden nuclear weapons in orbit since 1967, and 117 states are party to it, among them the United States, China and Russia. None of them has a way to check. A weapon detonated in low orbit would damage or destroy most of the satellites that carry navigation, weather and broadband traffic, which makes the prohibition one of the most consequential clauses in space law and one of the least verifiable.

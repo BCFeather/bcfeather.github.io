@@ -3,7 +3,7 @@ slug: "a-catalogue-of-met-receptor-mutations-tells-clinicians-which-ones-to-trea
 title: "A catalogue of MET receptor mutations tells clinicians which ones to treat"
 date: "2024-04-23T18:20:00+08:00"
 categories: [science]
-description: "MET inhibitors are approved for some lung cancers, and a systematic record of MET mutations classifies which variants respond and which do not."
+description: "MET inhibitors are approved for some lung cancers, and a systematic record of *MET* mutations classifies which variants respond and which do not."
 ---
 
 MET is a receptor tyrosine kinase that drives growth when mutated or amplified, and inhibitors against it are approved for advanced lung cancer. A paper in *eLife* on 23 April 2024 builds a catalogue of MET mutations. MET exon 14 skipping is the alteration with an approved indication, and a skipping event is a splicing change rather than a point mutation. Prediction of a second drug is the practical value of a resistance map, and the map is what the paper assembles. A catalogue is a reference and not a recommendation, and the difference is what keeps it useful to a clinician. Practice without a guide still treats patients, and treatment without a guide is what a catalogue is meant to replace.
