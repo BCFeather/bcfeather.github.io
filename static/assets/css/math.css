@@ -31,3 +31,26 @@ article .content .katex .mathnormal,
 article .content .katex .textit {
   font-style: italic;
 }
+
+/* Alphabet variants carry glyphs the prose face lacks, so they keep their own. */
+article .content .katex .mathbb,
+article .content .katex .textbb,
+article .content .katex .amsrm {
+  font-family: "KaTeX_AMS", "NewComputerModern Web", serif;
+}
+
+article .content .katex .mathfrak,
+article .content .katex .textfrak {
+  font-family: "KaTeX_Fraktur", "NewComputerModern Web", serif;
+}
+
+article .content .katex .mathcal,
+article .content .katex .mathscr {
+  font-family: "KaTeX_Caligraphic", "NewComputerModern Web", serif;
+}
+
+article .content .katex .mathbf {
+  font-family: inherit;
+  font-weight: 700;
+}
+
