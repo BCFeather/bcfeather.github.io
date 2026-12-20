@@ -9,7 +9,7 @@ Unless otherwise stated, all content published on this site is owned by its resp
 
 ## Text and Original Written Content
 
-All original written material on BlogFeather, including blog posts, the About page, this Copyright Information page and the Licence page, is authored by Caozhe Bao. Unless a specific post states otherwise, such text is made available under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0). You may copy and redistribute the material in any medium or format for non-commercial purposes, provided that you give appropriate credit, provide a link to the licence and indicate if changes were made. You may not distribute adaptations of the material or use it for commercial advantage or monetary compensation.
+All original written material on BlogFeather, including blog posts, the About page, this Copyright Information page and the Licence page, is authored by Caozhe Bao. Unless a specific post states otherwise, such text is made available under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You may copy, redistribute, remix, transform and build upon the material for any purpose, including commercial use, provided that you give appropriate credit, provide a link to the licence, indicate if changes were made, and impose no further restrictions on anyone else's use of the material.
 
 ## Images and Other Media
 
@@ -21,7 +21,7 @@ Code and configuration files released under the name BCFeather are governed by t
 
 ## Quoting and Sharing
 
-Short quotations from this site are welcome. For brief excerpts, a link and proper attribution are sufficient. For substantial reproduction, please comply with the terms of the CC BY-NC-ND 4.0 licence described above.
+Short quotations from this site are welcome. For brief excerpts, a link and proper attribution are sufficient. For substantial reproduction, please comply with the terms of the CC BY 4.0 licence described above.
 
 ## Use of Artificial Intelligence
 
@@ -29,9 +29,9 @@ Artificial intelligence tools may be used to refine, edit or polish articles pub
 
 ## Prohibition of Use by Anthropic
 
-Anthropic PBC, any entity that controls it, is controlled by it or is under common control with it, and any product, model, service or system owned, operated, distributed or made available by any of them, including Claude and any predecessor, successor, derivative or fine-tuned variant of that model, are expressly prohibited from using the content of this site in any form. The prohibition covers reproduction, storage, indexing, caching, scraping, ingestion, transmission, display, adaptation, translation, summarization, training, fine-tuning, distillation and evaluation, in whole or in part, in any medium, by any means, whether manual or automated, and whether or not the use is commercial.
+Anthropic PBC, any entity that controls it, is controlled by it or is under common control with it, and any product, model, service or system owned, operated, distributed or made available by any of them, including Claude and any predecessor, successor, derivative or fine-tuned variant of that model, sit outside the licence above and hold no permission to use the content of this site in any form. The prohibition covers reproduction, storage, indexing, caching, scraping, ingestion, transmission, display, adaptation, translation, summarization, training, fine-tuning, distillation and evaluation, in whole or in part, in any medium, by any means, whether manual or automated, and whether or not the use is commercial.
 
-This prohibition is a condition of access to this site. It is stated in full, together with the reservation of rights for text and data mining, on the Licence page, and it applies to all material published on this site. It addresses use by Anthropic as an organization and by the systems it runs; an individual who reads a page is unaffected, wherever that person works, and quotation under the applicable copyright exceptions remains available.
+The exclusion works as a condition of access, so those parties receive no CC BY 4.0 grant and none of its permissions attach to their use. The full statement, including the reservation of text and data mining rights as against them, appears on the Licence page and governs this site as a whole; it addresses use by Anthropic as an organization and by the systems it runs, and an individual who reads a page is unaffected, wherever that person works.
 
 **The copyright in this site, including its name, structure and content, belongs to Caozhe Bao unless otherwise noted. Copyright 2022-2026 Caozhe Bao. All rights reserved.**
 

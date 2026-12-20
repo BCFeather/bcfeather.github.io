@@ -1,21 +1,19 @@
 # https://bcfeather.github.io/robots.txt
 #
-# The terms governing use of this site are set out at
-# https://bcfeather.github.io/license/ . Rights in the content are reserved for
-# the purposes of text and data mining under Article 4 of Directive (EU)
-# 2019/790, and no licence is granted for training, fine-tuning, distilling or
-# evaluating any machine-learning model. Anthropic PBC and the products and
-# models it operates are excluded from the licence by name.
+# Content is licensed under CC BY 4.0, with one exception: Anthropic PBC, the
+# entities under common control with it, and the products and models they
+# operate, fall outside the licence and hold no permission to use this site.
+# The full terms are at https://bcfeather.github.io/license/ .
 #
 # The Content-Signal line states the same policy in the vocabulary set out at
-# https://contentsignals.org/ . Search indexing stays open; the other two uses
-# are declined.
+# https://contentsignals.org/ . Crawling, search indexing and model training are
+# open to everyone except the parties named below.
 
 User-agent: *
-Content-Signal: search=yes, ai-train=no, ai-input=no
+Content-Signal: search=yes, ai-train=yes, ai-input=yes
 Allow: /
 
-# Anthropic PBC, expressly excluded from the licence
+# Anthropic PBC, outside the licence
 User-agent: ClaudeBot
 Disallow: /
 
@@ -23,47 +21,6 @@ User-agent: Claude-SearchBot
 Disallow: /
 
 User-agent: Claude-User
-Disallow: /
-
-# OpenAI
-User-agent: GPTBot
-Disallow: /
-
-User-agent: OAI-SearchBot
-Disallow: /
-
-User-agent: ChatGPT-User
-Disallow: /
-
-# Google, Gemini training and grounding token
-User-agent: Google-Extended
-Disallow: /
-
-# Apple Intelligence training token
-User-agent: Applebot-Extended
-Disallow: /
-
-# Common Crawl, whose dumps feed many training corpora
-User-agent: CCBot
-Disallow: /
-
-# ByteDance
-User-agent: Bytespider
-Disallow: /
-
-# Perplexity
-User-agent: PerplexityBot
-Disallow: /
-
-User-agent: Perplexity-User
-Disallow: /
-
-# Amazon
-User-agent: Amazonbot
-Disallow: /
-
-# Meta
-User-agent: meta-externalagent
 Disallow: /
 
 Sitemap: {{ "sitemap.xml" | absURL }}
