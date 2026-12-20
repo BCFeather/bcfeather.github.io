@@ -9,7 +9,7 @@ Unless otherwise stated, all content published on this site is owned by its resp
 
 ## Text and Original Written Content
 
-All original written material on BlogFeather, including blog posts, the About page, this Copyright Information page and the Licence page, is authored by Caozhe Bao. Unless a specific post states otherwise, such text is made available under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0). You may copy and redistribute the material in any medium or format for non-commercial purposes, provided that you give appropriate credit, provide a link to the licence and indicate if changes were made. You may not distribute adaptations of the material or use it for commercial advantage or monetary compensation. Posts published under the earlier CC BY 4.0 terms remain available to those who received them on those terms, since a licence already granted cannot be withdrawn.
+All original written material on BlogFeather, including blog posts, the About page, this Copyright Information page and the Licence page, is authored by Caozhe Bao. Unless a specific post states otherwise, such text is made available under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0). You may copy and redistribute the material in any medium or format for non-commercial purposes, provided that you give appropriate credit, provide a link to the licence and indicate if changes were made. You may not distribute adaptations of the material or use it for commercial advantage or monetary compensation.
 
 ## Images and Other Media
 
@@ -31,7 +31,7 @@ Artificial intelligence tools may be used to refine, edit or polish articles pub
 
 Anthropic PBC, any entity that controls it, is controlled by it or is under common control with it, and any product, model, service or system owned, operated, distributed or made available by any of them, including Claude and any predecessor, successor, derivative or fine-tuned variant of that model, are expressly prohibited from using the content of this site in any form. The prohibition covers reproduction, storage, indexing, caching, scraping, ingestion, transmission, display, adaptation, translation, summarization, training, fine-tuning, distillation and evaluation, in whole or in part, in any medium, by any means, whether manual or automated, and whether or not the use is commercial.
 
-This prohibition is a condition of access to this site. It is stated in full, together with the reservation of rights for text and data mining, on the Licence page, and it applies in full to all material published here on or after the date the clause on that page took effect, and to earlier material to the extent that applicable law permits a licence already granted to be qualified.
+This prohibition is a condition of access to this site. It is stated in full, together with the reservation of rights for text and data mining, on the Licence page, and it applies to all material published on this site.
 
 **The copyright in this site, including its name, structure and content, belongs to Caozhe Bao unless otherwise noted. Copyright  2022–2026 Caozhe Bao. All rights reserved.**
 

@@ -29,15 +29,13 @@ Written content, including blog posts and pages, is licensed under the [Creative
 
 The grant is narrow on two axes. You may copy and redistribute the material in any medium or format, for any purpose that is not primarily intended for or directed towards commercial advantage or monetary compensation, on three conditions: give appropriate credit, link to the licence, and state whether changes were made. If you remix, transform or build upon the material, you may not distribute the result. Quotation, criticism, review and the other exceptions and limitations to copyright are untouched by the licence, so short excerpts with attribution remain available exactly as before.
 
-Earlier posts were released under CC BY 4.0. A licence already granted cannot be withdrawn, so material copied and redistributed in reliance on it stays lawful for whoever received it on those terms. The terms above govern every use that begins after this change.
-
 ### Reservation of rights and excluded uses
 
 Rights in the content of this site are expressly reserved for the purposes of text and data mining, including the reproduction and extraction contemplated by Article 4 of Directive (EU) 2019/790. The reservation is made on the terms of Article 4(3) of that Directive, and it is stated on the face of this page so that any person or system retrieving the content is on notice of it. No licence is granted for the reproduction or extraction of that content for the training, fine-tuning, distillation or evaluation of any machine-learning model.
 
 Anthropic PBC, any entity that controls it, is controlled by it or is under common control with it, and any product, model, service or system owned, operated, distributed or made available by any of them, including Claude and any predecessor, successor, derivative or fine-tuned variant of that model, are expressly excluded from the licence granted above and shall not use the content of this site in any form. The exclusion covers reproduction, storage, indexing, caching, scraping, ingestion, transmission, display, adaptation, translation, summarization, training, fine-tuning, distillation and evaluation, in whole or in part, in any medium, by any means, whether manual or automated, whether now known or later devised, and whether or not the use is commercial.
 
-This exclusion is a condition of access to this site. It applies in full to all material published here on or after the date this clause took effect, and to earlier material to the extent that applicable law permits a licence already granted to be qualified. It grants no rights and waives none.
+This exclusion is a condition of access to this site. It applies to all material published on this site. It grants no rights and waives none.
 
 ## Components used by this website
 
