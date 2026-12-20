@@ -6,7 +6,7 @@ categories: [science]
 description: "In 1,074 previously untreated EGFR-mutated lung cancers, the pair reached 23.7 months of progression-free survival against 16.6 on osimertinib, at the price of more discontinuations."
 ---
 
-Osimertinib has been the first-line standard in EGFR-mutated lung cancer since 2018, and the field has spent six years looking for something to add to it. Adding a drug to a drug that works has a poor record in this disease, mostly because the toxicity arrives before the benefit. The combination pairs an antibody against EGFR and MET with a third-generation tablet inhibitor, on the theory that hitting the receptor from two directions delays the resistance that one direction selects.
+Osimertinib has been the first-line standard in *EGFR*-mutated lung cancer since 2018, and the field has spent six years looking for something to add to it. Adding a drug to a drug that works has a poor record in this disease, mostly because the toxicity arrives before the benefit. The combination pairs an antibody against EGFR and MET with a third-generation tablet inhibitor, on the theory that hitting the receptor from two directions delays the resistance that one direction selects.
 
 The MARIPOSA trial tested a combination rather than an addition, publishing in the *New England Journal of Medicine* on 24 October under a June report. It randomized 1,074 patients with previously untreated exon 19 deletion or L858R disease to amivantamab plus lazertinib, to osimertinib or to lazertinib alone, in a 2:2:1 ratio. The third arm, lazertinib alone, is what a regulator asks for, and it shows how much of the effect the oral drug carries.
 

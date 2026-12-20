@@ -14,7 +14,7 @@ Arms differed in structure. One group received coached sessions with accountabil
 
 Global cognition rose in both groups over two years, which is expected in a trial that keeps people engaged, and a rising control score makes the between-group difference the only interpretable quantity. The rates were 0.243 standard deviations a year with coaching and 0.213 with self-guidance. The difference of 0.029 is statistically significant and small. An improvement in both arms is a reminder that a trial enrols volunteers who expect to change something.
 
-Subgroup analysis found the benefit consistent in carriers and non-carriers of APOE epsilon-4, and larger in participants who started with lower cognition. A prevention programme that helps the most impaired is doing something different from one that helps the healthiest. An interaction favouring the lower-functioning participants is what a prevention programme would want, since they have the most to lose.
+Subgroup analysis found the benefit consistent in carriers and non-carriers of *APOE* epsilon-4, and larger in participants who started with lower cognition. A prevention programme that helps the most impaired is doing something different from one that helps the healthiest. An interaction favouring the lower-functioning participants is what a prevention programme would want, since they have the most to lose.
 
 Adverse events were fewer in the structured arm, which is a plausible consequence of supervised exercise replacing unsupervised inactivity. Retention was 89 per cent at two years, which is high for a lifestyle trial. Supervised exercise also reduces falls, which is a plausible route to fewer adverse events in a group of people in their seventies.
 

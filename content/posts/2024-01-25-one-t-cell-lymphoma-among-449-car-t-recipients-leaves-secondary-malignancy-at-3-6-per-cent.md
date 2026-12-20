@@ -8,7 +8,7 @@ description: "A single T cell lymphoma appeared three months after anti-CD19 CAR
 
 Reports of T cell cancers arising after chimeric antigen receptor therapy raised a question that post-marketing surveillance could not answer quickly: whether the vector itself is inserting into a gene that drives a clone. A paper in *Nature Medicine* on 24 January documents one such case in detail and puts the rate in a cohort of 449 recipients.
 
-The case was a T cell lymphoma diagnosed three months after anti-CD19 CAR T therapy for non-Hodgkin B cell lymphoma. It was found in a thoracic lymph node removed during surgery for lung cancer. The tumour had a CD8-positive cytotoxic phenotype and a JAK3 variant, and the CAR transgene was present at very low level.
+The case was a T cell lymphoma diagnosed three months after anti-CD19 CAR T therapy for non-Hodgkin B cell lymphoma. It was found in a thoracic lymph node removed during surgery for lung cancer. The tumour had a CD8-positive cytotoxic phenotype and a *JAK3* variant, and the CAR transgene was present at very low level.
 
 The clone was also identified at low abundance in blood taken before the infusion and in the lung cancer tissue, which places its origin before the engineered cells were given. That temporal sequence is the strongest argument that the lymphoma was a pre-existing or independently arising clone, and it is the kind of evidence a registry report cannot supply. Whether that clone would have progressed without the therapy is unknowable in one patient.
 

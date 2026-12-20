@@ -6,7 +6,7 @@ categories: [science]
 description: "A whole-genome CRISPR activation screen identifies MBOAT1 and MBOAT2 as ferroptosis suppressors that work independently of GPX4 and are switched on by oestrogen and androgen receptors, *Cell* reports."
 ---
 
-Lipid peroxides kill a cell when they accumulate faster than it can dispose of them, and the process, ferroptosis, has become one of the more promising ways to attack tumours that resist apoptosis. Defence has been thought to rest on two systems. Glutathione peroxidase 4 reduces phospholipid peroxides using glutathione, and FSP1 regenerates radical-trapping antioxidants in membranes.
+Lipid peroxides kill a cell when they accumulate faster than it can dispose of them, and the process, ferroptosis, has become one of the more promising ways to attack tumours that resist apoptosis. Defence has been thought to rest on two systems. Glutathione peroxidase 4 reduces phospholipid peroxides using glutathione, and *FSP1* regenerates radical-trapping antioxidants in membranes.
 
 A whole-genome CRISPR activation screen has now turned up a third. Overexpressing every gene in the genome one at a time, the authors asked which additions let cells survive a ferroptosis inducer, and the screen returned two members of the membrane-bound O-acyltransferase family, MBOAT1 and MBOAT2.
 
