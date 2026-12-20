@@ -3,7 +3,7 @@ slug: "atlas-and-cms-find-first-evidence-for-the-rare-higgs-decay-to-a-z-boson-a
 title: "ATLAS and CMS find first evidence for the rare Higgs decay to a Z boson and a photon"
 date: "2024-01-14T10:00:00+08:00"
 categories: [science]
-description: "Combined Run 2 data from ATLAS and CMS show evidence at 3.4 standard deviations for the Higgs boson decaying to a Z boson and a photon, a rare loop-mediated channel sensitive to new particles, the collaborations report in Physical Review Letters."
+description: "Combined Run 2 data from ATLAS and CMS show evidence at 3.4 standard deviations for the Higgs boson decaying to a Z boson and a photon, a rare loop-mediated channel sensitive to new particles, the collaborations report in *Physical Review Letters*."
 ---
 
 The Higgs boson decays through many channels, and the rarest ones probe the quantum loops through which the particle interacts with virtual particles. The decay to a Z boson and a photon, written \(H\to Z\gamma\), proceeds through such a loop and is predicted by the Standard Model at a small rate. The ATLAS and CMS collaborations reported the first evidence for this channel in *Physical Review Letters* on 11 January 2024.

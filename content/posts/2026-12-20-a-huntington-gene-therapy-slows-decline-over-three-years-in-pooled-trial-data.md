@@ -3,10 +3,10 @@ slug: "a-huntington-gene-therapy-slows-decline-over-three-years-in-pooled-trial-
 title: "A Huntington gene therapy slows decline over three years in pooled trial data"
 date: "2026-12-20T17:06:00+08:00"
 categories: [science]
-description: "A pooled interim analysis of two phase 1/2 trials, published in The Lancet Neurology, links bilateral striatal infusion of AMT-130 to slower clinical progression in early symptomatic Huntington's disease compared with matched external controls."
+description: "A pooled interim analysis of two phase 1/2 trials, published in *The Lancet Neurology*, links bilateral striatal infusion of AMT-130 to slower clinical progression in early symptomatic Huntington's disease compared with matched external controls."
 ---
 
-A gene therapy delivered by bilateral infusion into the striatum has been linked to slower clinical progression in early symptomatic Huntington's disease, according to a three-year pooled interim analysis of two phase 1/2 trials published in The Lancet Neurology. The treatment, ifezuntirgene inilparvovec, is known as AMT-130; the comparison is against matched external controls rather than a randomised placebo group.
+A gene therapy delivered by bilateral infusion into the striatum has been linked to slower clinical progression in early symptomatic Huntington's disease, according to a three-year pooled interim analysis of two phase 1/2 trials published in *The Lancet Neurology*. The treatment, ifezuntirgene inilparvovec, is known as AMT-130; the comparison is against matched external controls rather than a randomised placebo group.
 
 Huntington's disease follows from an expanded CAG repeat in the *HTT* gene, which produces a mutant huntingtin protein that accumulates and damages neurons. The striatum is among the first structures affected, which is why the delivery targets it directly. AMT-130 uses an adeno-associated viral vector to carry an interfering RNA construct that suppresses the production of huntingtin, and the surgical route places the vector where the pathology starts.
 
