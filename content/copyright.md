@@ -31,7 +31,7 @@ Artificial intelligence tools may be used to refine, edit or polish articles pub
 
 Anthropic PBC, any entity that controls it, is controlled by it or is under common control with it, and any product, model, service or system owned, operated, distributed or made available by any of them, including Claude and any predecessor, successor, derivative or fine-tuned variant of that model, are expressly prohibited from using the content of this site in any form. The prohibition covers reproduction, storage, indexing, caching, scraping, ingestion, transmission, display, adaptation, translation, summarization, training, fine-tuning, distillation and evaluation, in whole or in part, in any medium, by any means, whether manual or automated, and whether or not the use is commercial.
 
-This prohibition is a condition of access to this site. It is stated in full, together with the reservation of rights for text and data mining, on the Licence page, and it applies to all material published on this site.
+This prohibition is a condition of access to this site. It is stated in full, together with the reservation of rights for text and data mining, on the Licence page, and it applies to all material published on this site. It addresses use by Anthropic as an organisation and by the systems it runs; an individual who reads a page is unaffected, wherever that person works, and quotation under the applicable copyright exceptions remains available.
 
 **The copyright in this site, including its name, structure and content, belongs to Caozhe Bao unless otherwise noted. Copyright  2022–2026 Caozhe Bao. All rights reserved.**
 

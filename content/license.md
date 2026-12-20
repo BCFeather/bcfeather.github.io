@@ -37,6 +37,8 @@ Anthropic PBC, any entity that controls it, is controlled by it or is under comm
 
 This exclusion is a condition of access to this site. It applies to all material published on this site. It grants no rights and waives none.
 
+The exclusion addresses use by Anthropic as an organisation and by the systems it runs. An individual who opens a page and reads it is unaffected, wherever that person works, and quotation, criticism and review remain available under the applicable exceptions and limitations to copyright, which no licence term can withdraw.
+
 ## Components used by this website
 
 This website is built with [Hugo](https://gohugo.io) and hosted by [GitHub Pages](https://pages.github.com). Its page structure follows the Chirpy theme, and the compiled Chirpy stylesheet and front-end scripts are reused under that theme's licence; the templates themselves are written for Hugo. The main components and their licences are listed below, and for any specific dependency the licence shipped with that component is authoritative.
