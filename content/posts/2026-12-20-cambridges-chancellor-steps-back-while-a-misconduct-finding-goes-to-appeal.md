@@ -1,0 +1,21 @@
+---
+slug: "cambridges-chancellor-steps-back-while-a-misconduct-finding-goes-to-appeal"
+title: "Cambridge's chancellor steps back from duties while a misconduct finding goes to appeal"
+date: "2026-12-20T20:50:00+08:00"
+categories: [society]
+description: "Lord Smith of Finsbury has withdrawn from some official duties at Cambridge on an interim basis after an inquiry found that he kissed a postgraduate student while master of Pembroke College."
+---
+
+Cambridge keeps its chancellor for life and asks little of the office beyond ceremony, which is why a quarrel about a college can unsettle a university. On 19 December the University of Cambridge and Pembroke College said in a joint statement that the chancellor, Lord Smith of Finsbury, had stepped back from certain official duties on an interim basis, and that their processes were continuing. Smith, 75, is a Labour peer and a former cabinet minister who was master of Pembroke from 2015 until 2025 and was elected chancellor the year he left the college.
+
+The two complaints arrived in April, and both institutions describe them as alleging serious misconduct involving inappropriate staff-student relationships, together with breaches of the college's standards of conduct, while Smith held the mastership. An urgent independent investigation began in May under Fiona Scolding, a King's Counsel, and produced a report of some sixty pages that reached the university and the college in October. Neither has released it.
+
+What the report decided has become known through *The Telegraph*, which saw excerpts and interviewed Smith on 18 December. Scolding concluded that it was more likely than not that he had kissed a postgraduate student, then 25, at the master's lodge after a High Table dinner in 2018, and that a second kiss took place at an alumni event in 2023; the student's account of both was preferred on the balance of probabilities. The report also called Smith's invitations to male students to join him on walking and climbing trips in Scotland ill-advised, and recorded that nothing untoward had happened on those trips.
+
+His answer disputes the finding at its central point. Smith denies misconduct in the strongest terms. His account has the student beginning the kiss at the end of an evening on which both had been drinking, the exchange lasting seconds, and a message from the student about two hours later reading 'Looking forward to meeting again. Much fun to be had'. He accepts that he did not stop the advance and calls the episode a lapse of judgement. The inquiry, in his view, has been grossly disproportionate, with legal costs on his side above £100,000. He has appealed the findings to the Commissary, the university office that reviews whether a decision was reached properly.
+
+The letter that made the affair a question about his office rather than his conduct came from the vice-chancellor, Professor Deborah Prentice, who wrote in October that in her view Smith was not a fit and proper person to be chancellor. Cambridge will say nothing further, on the ground that comment would prejudice a fair process. Removal is available only through a vote of the Senate, which confirmed his appointment a year ago, and no chancellor has been removed since the Duke of Monmouth was deprived of the office in 1682.
+
+Smith has a second explanation for the timing, which turns on the university's handling of another case. He argues that the inquiry became useful to a university under pressure over Jason Arday, the professor accused of plagiarism who resigned in August and was found dead at home nine days later. The university denies any link between the two. Both claims now sit beside an unpublished report, whose detail was selected by a newspaper and answered by its subject.
+
+What settles the question is procedural, with the path running through two offices. The Commissary can review whether the findings were reached effectively. A vote of the Senate would follow if the university pressed for removal, which would test an office ceremonial for three centuries against a complaint about the conduct of a college master with authority over the students and staff around him. The report stays the missing document: its reasoning, its view of consent where both men had been drinking and its treatment of a decade-old episode remain known only at second hand.
