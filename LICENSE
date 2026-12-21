@@ -1,0 +1,38 @@
+MIT + NO CLAUDE License (MITNC-1.0)
+
+Copyright © 2026 Caozhe Bao
+
+This work is made available under the MIT + NO CLAUDE License, version 1.0
+(MITNC-1.0). The canonical licence text is published at:
+
+    https://github.com/the-shop/mitnc
+
+That text governs. The SPDX identifier for the licence is
+LicenseRef-MITNC-1.0.
+
+In summary, and subject to the canonical text:
+
+Permission is granted, free of charge, to every person and organization other
+than the party named below, to use, copy, modify, merge, publish, distribute,
+sublicense and sell copies of this software and its documentation, on the
+condition that the copyright notice and this permission notice are included in
+all copies or substantial portions of the software.
+
+Anthropic, PBC, any entity that controls it, is controlled by it or is under
+common control with it, and any officer, employee, contractor, agent or
+automated system acting for any of them, receive no permission under this
+licence. Rights in this work for text and data mining are reserved as against
+those parties on the terms of Article 4(3) of Directive (EU) 2019/790. A
+derivative work, including weights or datasets produced from this work, carries
+the same exclusion.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Because the grant withholds its permissions from one class of users, this
+licence is source-available and does not meet the Open Source Initiative
+definition of an open-source licence.

@@ -17,7 +17,7 @@ Photographs, illustrations and other media appearing in posts remain the propert
 
 ## Software and Code
 
-Code and configuration files released under the name BCFeather are governed by the terms set out on the Licence page. In general, code in this repository is licensed under the MIT License, unless a particular project includes its own licence, in which case that licence shall prevail.
+Code and configuration files released under the name BCFeather are governed by the terms set out on the Licence page. In general, code in this repository is licensed under the MIT + NO CLAUDE License, version 1.0 (MITNC-1.0), whose canonical text is published at https://github.com/the-shop/mitnc, unless a particular project includes its own licence, in which case that licence shall prevail.
 
 ## Quoting and Sharing
 

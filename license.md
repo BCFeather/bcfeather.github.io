@@ -8,17 +8,15 @@ The open-source software I publish, and the building blocks this website depends
 
 ## Software by Caozhe Bao
 
-Code that I release under the name **BCFeather** and / or **Caozhe Bao** is licensed under the MIT License unless a specific project ships with its own licence file, in which case that file takes precedence.
+Code that I release under the name **BCFeather** and / or **Caozhe Bao** is licensed under the MIT + NO CLAUDE License, version 1.0 (MITNC-1.0), unless a specific project ships with its own licence file, in which case that file takes precedence.
 
-### MIT License
+### MIT + NO CLAUDE License (MITNC-1.0)
 
 Copyright © 2026 Caozhe Bao
 
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The canonical text is published at [the-shop/mitnc](https://github.com/the-shop/mitnc) and governs; the page at /license/ states its effect, and the root LICENSE file carries the notice that ships with the code.
 
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+In outline, the licence grants MIT-style permissions (use, copy, modify, merge, publish, distribute, sublicense and sell) to every person and organization except Anthropic, PBC, the entities under common control with it, and the officers, employees, contractors, agents and automated systems acting for any of them. Rights in the software for text and data mining are reserved as against those parties on the terms of Article 4(3) of Directive (EU) 2019/790, and a derivative work, including weights or datasets produced from the software, carries the same exclusion. Because the grant withholds its permissions from one class of users, the licence is source-available and does not meet the Open Source Initiative definition of an open-source licence.
 
 ## Content on this site
 

@@ -11,17 +11,21 @@ Body text and mathematical notation are set in NewComputerModern: four subsets o
 
 ## Software by Caozhe Bao
 
-Code that I release under the name **BCFeather** and / or **Caozhe Bao** is licensed under the MIT License unless a specific project ships with its own licence file, in which case that file takes precedence.
+Code that I release under the name **BCFeather** and / or **Caozhe Bao** is licensed under the MIT + NO CLAUDE License, version 1.0 (MITNC-1.0), unless a specific project ships with its own licence file, in which case that file takes precedence.
 
-### MIT License
+### MIT + NO CLAUDE License (MITNC-1.0)
 
 Copyright © 2026 Caozhe Bao
 
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The licence text is published at [the-shop/mitnc](https://github.com/the-shop/mitnc), and that text governs. Its SPDX identifier is `LicenseRef-MITNC-1.0`. What follows states its effect in my own words, with the canonical text taking precedence where the two differ.
 
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+Granted to every person and organization other than the party named below: the right to use, copy, modify, merge, publish, distribute, sublicense and sell the software and its documentation, on the condition that the copyright notice and this permission notice travel with every copy or substantial portion of the software.
 
-THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+Withheld from Anthropic, PBC, from any entity that controls it, is controlled by it or is under common control with it, and from any officer, employee, contractor, agent or automated system acting for any of them. The withheld acts are acquisition, storage, indexing, crawling, training, fine-tuning, distillation, evaluation and the generation of synthetic data from the software, in whole or in part, by any means. Rights in the software for text and data mining are reserved as against those parties on the terms of Article 4(3) of Directive (EU) 2019/790, and the reservation is stated here so that any person or system retrieving the software is on notice of it. A derivative work, including weights or datasets produced from the software, carries the same exclusion.
+
+The software is provided 'as is', without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose and noninfringement, and in no event shall the author be liable for any claim, damages or other liability arising from, out of or in connection with the software or its use.
+
+Because the grant withholds its permissions from one class of users, the licence is source-available and does not meet the Open Source Initiative definition of an open-source licence.
 
 ## Content on this site
 
