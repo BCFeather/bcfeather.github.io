@@ -23,4 +23,7 @@ Disallow: /
 User-agent: Claude-User
 Disallow: /
 
+User-agent: Claude-Agent
+Disallow: /
+
 Sitemap: {{ "sitemap.xml" | absURL }}
