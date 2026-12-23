@@ -32,3 +32,18 @@ here (Book, BookItalic, Bold, BoldItalic) are distributed under the GUST Font
 License. `NewCM10-Regular` and the Devanagari and Uncial families carry
 GPL3 with the Font Exception and the Distribution Exception instead, and are
 not served from this site.
+
+The Latin motto in the footer uses Cormorant Garamond italic 500, which used to
+be fetched from a font host on every page load. Two Google-served subsets are
+mirrored here unchanged, with the `unicode-range` values that came with them:
+
+| File | Subset | Size |
+| --- | --- | --- |
+| `cormorant-garamond-italic-latin.woff2` | Latin | 24 kB |
+| `cormorant-garamond-italic-latin-ext.woff2` | Latin Extended | 20 kB |
+
+The family is licensed under the SIL Open Font License 1.1, reproduced in
+`CormorantGaramond-LICENSE.txt`.
+
+Everything else on the page, body and headings included, is set in the
+operating system's own UI font; see the comment in `assets/css/fonts.css`.
