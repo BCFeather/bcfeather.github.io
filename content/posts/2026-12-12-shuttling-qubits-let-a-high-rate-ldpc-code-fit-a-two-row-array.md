@@ -8,7 +8,7 @@ description: "A mapping protocol places small quantum LDPC codes on conveyor-mod
 
 Quantum low-density parity-check codes promise to cut the spacetime overhead of fault tolerance, and their weakness is that the checks they need are nonlocal, which is awkward on a planar array of spins. A preprint posted on 10 December takes the difficulty seriously and asks how small a code can be mapped onto a device with shuttling, using a noise model built from the device rather than from a generic circuit.
 
-The hardware in question is a quantum dot array with conveyor-mode shuttling, in which spins are physically moved along a channel so that qubits which must interact can be brought together. The authors develop an optimisation protocol that maps stabiliser codes onto arrays of two or three rows of dots, and they test it on a 54-dot device, which is small enough that the mapping is a real constraint rather than a formality.
+The hardware in question is a quantum dot array with conveyor-mode shuttling, in which spins are physically moved along a channel so that qubits which must interact can be brought together. The authors develop an optimization protocol that maps stabilizer codes onto arrays of two or three rows of dots, and they test it on a 54-dot device, which is small enough that the mapping is a real constraint rather than a formality.
 
 Codes of several families are placed, among them colour codes, surface codes and a quantum Reed-Muller code, along with two small bivariate bicycle codes. Circuit-level memory simulations then run under a noise model that captures both coherent errors and correlations in space and time, with dynamical decoupling sequences included and state preparation and measurement treated as stochastic Pauli faults.
 
