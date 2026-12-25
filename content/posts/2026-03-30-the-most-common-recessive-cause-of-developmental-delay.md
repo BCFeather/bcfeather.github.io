@@ -8,7 +8,7 @@ description: "Variants in a tiny non-coding gene, RNU2-2, turn out to account fo
 
 Genetic diagnosis in neurodevelopmental disorders succeeds in perhaps half of cases, and the failures cluster where the tools do not look. Exome sequencing covers protein-coding exons, which is most of the genome's function and about one per cent of its sequence, and non-coding genes are covered incidentally if at all. A gene that produces an RNA and no protein is therefore easy to miss, which is why the discovery of a new one is worth attention.
 
-*RNU2-2* encodes a small RNA that is part of the spliceosome, the machine that removes introns from messenger RNA. It is one of many copies of the U2 gene in the human genome, and it was treated as redundant, which is a reasonable assumption for a gene with dozens of paralogues and an unreasonable one for a gene that turns out to be the only copy a cell can use at scale.
+*RNU2-2* encodes a small RNA that is part of the spliceosome, the machine that removes introns from messenger RNA. It is one of many copies of the *U2* gene in the human genome, and it was treated as redundant, which is a reasonable assumption for a gene with dozens of paralogues and an unreasonable one for a gene that turns out to be the only copy a cell can use at scale.
 
 Researchers at the University of Bristol, with collaborators at Mount Sinai and Stanford, found that biallelic variants in *RNU2-2* cause a neurodevelopmental disorder and that the variants result in a near-complete absence of the U2-2 RNA. The work appeared in *Nature Genetics* on 30 March, and the affected children shared hypotonia, developmental delay, limited speech and, in some, epilepsy and movement disorders.
 
