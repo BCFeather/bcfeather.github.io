@@ -1,6 +1,6 @@
 ---
 slug: "a-lanthanum-scandium-hydride-superconducts-above-270-k-at-two-megabar"
-title: "A lanthanum-scandium hydride superconducts above 270 K at two million atmospheres"
+title: "Lanthanum-scandium hydride superconducts above 270 K at two million atmospheres"
 date: "2026-12-18T10:15:00+08:00"
 categories: [science]
 description: "Three papers report superconductivity above 270 kelvin in a ternary hydride of lanthanum, scandium and hydrogen, with zero resistance near 236 kelvin and only at pressures around two megabar."

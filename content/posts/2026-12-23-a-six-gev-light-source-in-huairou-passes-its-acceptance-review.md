@@ -1,6 +1,6 @@
 ---
 slug: "a-six-gev-light-source-in-huairou-passes-its-acceptance-review"
-title: "A six-GeV light source in Huairou passes its acceptance review"
+title: "Huairou's high-energy photon source passes its acceptance review"
 date: "2026-12-23T17:10:00+08:00"
 categories: [technology]
 description: "The High Energy Photon Source passed national acceptance with 14 of a planned 90 beamlines built, and its operators say its measured brightness is the highest of any operating synchrotron."

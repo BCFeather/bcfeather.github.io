@@ -1,6 +1,6 @@
 ---
 slug: "a-methylated-nucleotide-turns-a-bacterial-defence-into-filaments"
-title: "A methylated nucleotide turns a bacterial defence into filaments"
+title: "Methylated nucleotide turns a bacterial defence into filaments"
 date: "2026-12-24T23:20:00+08:00"
 categories: [science]
 description: "When a phage breaks up methylated host DNA it releases a methylated adenine nucleotide, and that fragment makes a sensor protein stack into filaments that drain the nucleotides the virus needs, a system reported in *Science*."

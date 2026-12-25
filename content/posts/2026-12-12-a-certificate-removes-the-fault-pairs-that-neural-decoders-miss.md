@@ -1,6 +1,6 @@
 ---
 slug: "a-certificate-removes-the-fault-pairs-that-neural-decoders-miss"
-title: "A certificate removes the fault pairs that neural decoders miss"
+title: "Exhaustive enumeration certifies the fault pairs neural decoders miss"
 date: "2026-12-12T09:40:00+08:00"
 categories: [science]
 description: "Counting every one- and two-fault set in a distance-five surface code showed that two widely used neural decoders miss a handful of pairs, and adversarial training against the exact count removed them."

@@ -1,6 +1,6 @@
 ---
 slug: "a-molecular-pump-sets-the-handedness-of-a-rotaxane-and-then-swaps-in-cargo"
-title: "A chiral loading step gives a rotaxane the handedness its later chemistry keeps"
+title: "Molecular pump fixes a rotaxane's handedness and then swaps in cargo"
 date: "2026-12-07T16:30:00+08:00"
 categories: [science]
 description: "A chiral auxiliary at the terminus of a transamidation-driven pump biases which way an unsymmetric macrocycle threads, and the resulting mechanically planar chiral rotaxanes keep their handedness while the pump site is regenerated for a second loading step or for cargo."

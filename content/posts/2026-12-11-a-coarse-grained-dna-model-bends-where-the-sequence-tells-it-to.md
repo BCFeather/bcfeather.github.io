@@ -1,6 +1,6 @@
 ---
 slug: "a-coarse-grained-dna-model-bends-where-the-sequence-tells-it-to"
-title: "A coarse-grained DNA model bends where the sequence tells it to"
+title: "oxDNA bends where the sequence tells it to"
 date: "2026-12-11T09:15:00+08:00"
 categories: [science]
 description: "The third version of the oxDNA coarse-grained model builds sequence-dependent curvature and elasticity into its interactions, so a duplex deforms the way its own bases say it should rather than the way a restraint forces it."

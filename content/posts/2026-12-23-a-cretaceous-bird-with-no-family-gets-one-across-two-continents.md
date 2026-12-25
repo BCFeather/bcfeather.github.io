@@ -1,6 +1,6 @@
 ---
 slug: "a-cretaceous-bird-with-no-family-gets-one-across-two-continents"
-title: "A Cretaceous bird with no family gets one across two continents"
+title: "Cretaceous bird with no family finds one across two continents"
 date: "2026-12-23T09:30:00+08:00"
 categories: [science]
 description: "New bones from Alberta and the western United States place *Apsaravis*, alone for a quarter of a century, in a ground-dwelling clade that ran from partridge to peacock in size, the group reports in *PNAS*."

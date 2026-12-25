@@ -1,6 +1,6 @@
 ---
 slug: "a-charge-aware-potential-scales-linearly-and-reproduces-molten-salt-densities"
-title: "A charge-aware potential scales linearly and reproduces molten salt densities"
+title: "Charge-aware potential scales linearly and reproduces molten salt densities"
 date: "2026-12-17T15:05:00+08:00"
 categories: [science]
 description: "A machine-learned potential that equilibrates atomic charges from local neighbours instead of solving a global system reaches linear scaling and gets the structure of a molten salt right, its authors report in Nature Computational Science."

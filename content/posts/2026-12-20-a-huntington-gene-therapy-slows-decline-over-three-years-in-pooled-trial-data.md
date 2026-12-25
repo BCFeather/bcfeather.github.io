@@ -1,6 +1,6 @@
 ---
 slug: "a-huntington-gene-therapy-slows-decline-over-three-years-in-pooled-trial-data"
-title: "A Huntington gene therapy slows decline over three years in pooled trial data"
+title: "Gene therapy slows Huntington's decline over three years in pooled trial data"
 date: "2026-12-20T17:06:00+08:00"
 categories: [science]
 description: "A pooled interim analysis of two phase 1/2 trials, published in *The Lancet Neurology*, links bilateral striatal infusion of AMT-130 to slower clinical progression in early symptomatic Huntington's disease compared with matched external controls."

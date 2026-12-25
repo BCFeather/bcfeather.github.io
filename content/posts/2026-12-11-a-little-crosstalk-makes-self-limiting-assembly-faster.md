@@ -1,6 +1,6 @@
 ---
 slug: "a-little-crosstalk-makes-self-limiting-assembly-faster"
-title: "A little crosstalk makes self-limiting assembly faster"
+title: "Crosstalk makes self-limiting assembly faster than suppressing it"
 date: "2026-12-11T13:10:00+08:00"
 categories: [science]
 description: "Simulations of patchy particles find that nonspecific interactions, usually treated as the enemy of programmable assembly, speed up the formation of finite structures without costing yield up to a crossover point."

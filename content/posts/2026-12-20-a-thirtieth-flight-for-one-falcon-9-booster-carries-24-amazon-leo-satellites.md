@@ -1,6 +1,6 @@
 ---
 slug: "a-thirtieth-flight-for-one-falcon-9-booster-carries-24-amazon-leo-satellites"
-title: "A thirtieth flight for one Falcon 9 booster carries 24 Amazon Leo satellites"
+title: "Reused Falcon 9 booster reaches thirty flights with 24 Amazon Leo satellites"
 date: "2026-12-20T17:00:00+08:00"
 categories: [business]
 description: "SpaceX launched the fourth Falcon 9 mission booked by Amazon for its Leo constellation on 19 December, with the same first stage flying for the thirtieth time and landing on a droneship in the Atlantic."

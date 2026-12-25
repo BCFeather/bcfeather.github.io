@@ -1,6 +1,6 @@
 ---
 slug: "a-classical-simulation-beats-the-willow-processor-on-out-of-time-order-correlators"
-title: "A classical simulation beats the Willow processor on out-of-time-order correlators"
+title: "Classical simulation beats the Willow processor on out-of-time-order correlators"
 date: "2026-12-13T01:15:00+08:00"
 categories: [science]
 description: "Coherent-core simulation reproduces first- and second-order out-of-time-order correlators measured on a 40- and 65-qubit processor, reaching a higher signal-to-noise ratio than the hardware on one of them while running on four CPU threads."

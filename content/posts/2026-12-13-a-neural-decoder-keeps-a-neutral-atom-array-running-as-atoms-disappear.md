@@ -1,6 +1,6 @@
 ---
 slug: "a-neural-decoder-keeps-a-neutral-atom-array-running-as-atoms-disappear"
-title: "A neural decoder keeps a neutral-atom array running as atoms disappear"
+title: "Vacancy-aware decoder keeps a neutral-atom array running as atoms disappear"
 date: "2026-12-13T00:45:00+08:00"
 categories: [science]
 description: "A single convolutional network grown from distance three to nineteen decodes surface-code syndromes and estimates where atoms have been lost, cutting logical errors and replacement counts at the same time."
