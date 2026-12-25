@@ -3,7 +3,7 @@ slug: "a-gene-therapy-restores-hearing-in-five-deaf-infants"
 title: "A gene therapy restores hearing in five deaf infants"
 date: "2025-09-06T10:20:00+08:00"
 categories: [science]
-description: "Five infants born with a mutation in OTOF heard speech after a single inner-ear injection, and two of them reached normal thresholds at six months."
+description: "Five infants born with a mutation in *OTOF* heard speech after a single inner-ear injection, and two of them reached normal thresholds at six months."
 ---
 
 Hearing loss from birth usually means a cochlea that cannot convert sound into a nerve signal, and a cochlear implant substitutes for that conversion. A small share of cases come from a single missing protein, and a missing protein is a target a virus can carry a replacement for.
