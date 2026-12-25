@@ -8,7 +8,7 @@ description: "Two goals from Gustav Isaksen gave Lazio a 2-1 win over Inter at S
 
 Lazio won the Supercoppa Italiana at San Siro on 22 December, beating Inter 2-1 with both goals from Gustav Isaksen, and the win extends an unbeaten run to 17 matches for a side that leads Serie A by five points.
 
-Isaksen opened the scoring on 29 minutes, taking the ball back inside the area and lifting a finish over the goalkeeper. He doubled the lead on 56 with a curling shot from just inside the penalty area. Djed Spence pulled one back for Inter on 76 with a strike into the top corner, and the last quarter of an hour turned on two saves from Christos Mandas, who denied substitutes Pio Esposito and Curtis Jones as Inter pressed for an equaliser.
+Isaksen opened the scoring on 29 minutes, taking the ball back inside the area and lifting a finish over the goalkeeper. He doubled the lead on 56 with a curling shot from just inside the penalty area. Djed Spence pulled one back for Inter on 76 with a strike into the top corner, and the last quarter of an hour turned on two saves from Christos Mandas, who denied substitutes Pio Esposito and Curtis Jones as Inter pressed for an equalizer.
 
 The league record behind the trophy is the more striking number. Lazio have won 13 and drawn three of their first 16 matches, five points clear of the champions, and their only defeat of the season came in August, at home to Mantova of Serie B, in the first round of the Coppa Italia. A team eliminated in its opening cup tie has since gone 17 matches without losing.
 
