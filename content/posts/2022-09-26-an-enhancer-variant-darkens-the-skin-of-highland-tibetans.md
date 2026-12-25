@@ -3,7 +3,7 @@ slug: "an-enhancer-variant-darkens-the-skin-of-highland-tibetans"
 title: "An enhancer variant darkens the skin of highland Tibetans"
 date: "2022-09-26T12:03:00+08:00"
 categories: [science]
-description: "Tibetans have darker baseline skin and a stronger tanning response than lowland Han Chinese, and an enhancer variant in GNPAT, present in 58 per cent of Tibetans and rare elsewhere, raises expression under ultraviolet light."
+description: "Tibetans have darker baseline skin and a stronger tanning response than lowland Han Chinese, and an enhancer variant in *GNPAT*, present in 58 per cent of Tibetans and rare elsewhere, raises expression under ultraviolet light."
 ---
 
 Ultraviolet light at high altitude is strong, and the skin of people who live there is under selection. Tibetans have darker skin at baseline than Han Chinese who live at low altitude, and they tan more readily. The combination is a two-level adaptation, and the new work finds a variant behind it. The study links a genotype to a phenotype in a population adapted to hypoxia and to radiation. A variant that raises pigment in a population under strong light is a variant with a plausible benefit.
