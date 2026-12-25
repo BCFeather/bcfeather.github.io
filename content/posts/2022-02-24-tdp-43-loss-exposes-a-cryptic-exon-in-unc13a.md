@@ -1,6 +1,6 @@
 ---
 slug: "tdp-43-loss-exposes-a-cryptic-exon-in-unc13a"
-title: "TDP-43 loss exposes a cryptic exon in UNC13A"
+title: "TDP-43 loss exposes a cryptic exon in *UNC13A*"
 date: "2022-02-24T12:26:00+08:00"
 categories: [science]
 description: "Two studies show that depletion of TDP-43 lets a hidden exon into the *UNC13A* message, that the resulting transcript is degraded, and that risk variants sit where the protein would have bound."

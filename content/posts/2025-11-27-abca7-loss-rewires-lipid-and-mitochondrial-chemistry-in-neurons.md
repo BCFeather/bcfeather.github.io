@@ -1,6 +1,6 @@
 ---
 slug: "abca7-loss-rewires-lipid-and-mitochondrial-chemistry-in-neurons"
-title: "ABCA7 loss rewires lipid and mitochondrial chemistry in neurons"
+title: "*ABCA7* loss rewires lipid and mitochondrial chemistry in neurons"
 date: "2025-11-27T09:25:00+08:00"
 categories: [science]
 description: "Loss-of-function variants of *ABCA7*, a gene linked to Alzheimer's disease, disrupt phosphatidylcholine metabolism, mitochondrial function, DNA repair and synaptic signalling in the human brain, the group describes in *Nature*."

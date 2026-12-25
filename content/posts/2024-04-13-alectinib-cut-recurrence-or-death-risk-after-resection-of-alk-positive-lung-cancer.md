@@ -1,6 +1,6 @@
 ---
 slug: "alectinib-cut-recurrence-or-death-risk-after-resection-of-alk-positive-lung-cancer"
-title: "Alectinib cut recurrence or death risk after resection of ALK-positive lung cancer"
+title: "Alectinib cut recurrence or death risk after resection of *ALK*-positive lung cancer"
 date: "2024-04-13T10:00:00+08:00"
 categories: [science]
 description: "Adjuvant alectinib after surgery for resected *ALK*-positive non-small-cell lung cancer reduced the risk of recurrence or death by 76 per cent compared with chemotherapy in the ALINA trial, reported in *The New England Journal of Medicine*."

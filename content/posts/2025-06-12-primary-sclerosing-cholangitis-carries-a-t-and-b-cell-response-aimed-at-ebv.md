@@ -6,7 +6,7 @@ categories: [science]
 description: "T cell repertoires from 504 patients converged on Epstein-Barr virus epitopes, antibodies against the virus were more abundant than in controls, and infectious mononucleosis carried an odds ratio of 12 for the disease."
 ---
 
-Primary sclerosing cholangitis inflames and scars the bile ducts, has no approved treatment and often arrives with inflammatory bowel disease. It is treated as an autoimmune disease by default, because no antigen has been identified and because the immune infiltrate looks like one. The disease also clusters in families and in people with the HLA-DRB1*03:01 allele, which is the pattern of an immune response to a specific antigen rather than of a general loss of tolerance.
+Primary sclerosing cholangitis inflames and scars the bile ducts, has no approved treatment and often arrives with inflammatory bowel disease. It is treated as an autoimmune disease by default, because no antigen has been identified and because the immune infiltrate looks like one. The disease also clusters in families and in people with the *HLA-DRB1*\*03:01 allele, which is the pattern of an immune response to a specific antigen rather than of a general loss of tolerance.
 
 T cell receptor repertoires were sequenced in 504 patients and 904 controls, antibody repertoires were profiled by phage immunoprecipitation in 120 patients and 202 controls, and electronic health records covering more than 116 million people were searched for an association with infectious mononucleosis. The work appeared in *Nature Medicine* on 11 June 2025. Epstein-Barr virus infects most adults and persists for life in B cells, which makes it the usual suspect in any disease with a chronic T cell infiltrate.
 

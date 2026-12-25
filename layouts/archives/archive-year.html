@@ -16,7 +16,7 @@
           <li>
             <span class="date day" data-ts="{{ .Date.Unix }}" data-df="DD">{{ .Date.Format "02" }}</span>
             <span class="date month small text-muted ms-1" data-ts="{{ .Date.Unix }}" data-df="MMM">{{ .Date.Format "Jan" }}</span>
-            <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            <a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>
           </li>
           {{ end }}
         </ul>

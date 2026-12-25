@@ -10,7 +10,7 @@
   <ul class="content ps-0">
     {{ range .Pages.ByDate.Reverse }}
     <li class="d-flex justify-content-between px-md-3">
-      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      <a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a>
       <span class="dash flex-grow-1"></span>
       <time class="text-muted small text-nowrap" data-ts="{{ .Date.Unix }}" data-df="D MMM YYYY">{{ .Date.Format "2 Jan 2006" }}</time>
     </li>

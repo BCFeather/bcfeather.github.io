@@ -1,6 +1,6 @@
 ---
 slug: "repotrectinib-shrinks-most-untreated-ros1-positive-lung-cancers"
-title: "Repotrectinib shrinks most untreated ROS1-positive lung cancers in a registrational trial"
+title: "Repotrectinib shrinks most untreated *ROS1*-positive lung cancers in a registrational trial"
 date: "2024-01-11T10:20:00+08:00"
 categories: [science]
 description: "The next-generation *ROS1* inhibitor repotrectinib produced an objective response in 79 per cent of untreated *ROS1*-fusion-positive non-small-cell lung cancer patients in a phase 1-2 trial, the authors report in *The New England Journal of Medicine*."

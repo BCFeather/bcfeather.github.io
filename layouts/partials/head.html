@@ -7,7 +7,7 @@
   {{- $isPost := eq .Type "posts" -}}
   {{- $desc := "" -}}
   {{- with .Description }}{{ $desc = . | markdownify | plainify }}{{ else }}{{ with .Summary }}{{ $desc = . | plainify | truncate 160 }}{{ end }}{{ end -}}
-  <meta property="og:title" content="{{ .Title }}">
+  <meta property="og:title" content="{{ .Title | markdownify | plainify }}">
   <meta property="og:locale" content="en">
   {{- with $desc }}
   {{/* One tag carries both names: search engines read name="description", link
@@ -24,7 +24,7 @@
   {{- end }}
   <meta name="twitter:card" content="summary">
   <meta name="twitter:site" content="@CaozheB72170">
-  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title | markdownify | plainify }} | {{ site.Title }}{{ end }}</title>
   <link rel="icon" type="image/png" href="/assets/img/favicons/favicon-96x96.png" sizes="96x96">
   <link rel="shortcut icon" href="/assets/img/favicons/favicon-96x96.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicons/apple-touch-icon.png">

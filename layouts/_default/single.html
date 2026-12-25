@@ -4,7 +4,7 @@
 {{ $enableToc := and (default true .Params.toc) (strings.Contains .Content "<h2") }}
 <article class="px-1" data-toc="{{ $enableToc }}">
   <header>
-    <h1 data-toc-skip>{{ .Title }}</h1>
+    <h1 data-toc-skip>{{ .Title | markdownify }}</h1>
     {{ with .Description }}<p class="post-desc fw-light mb-4">{{ partial "desc-inline.html" . }}</p>{{ end }}
     <div class="post-meta text-muted">
       <span>
@@ -26,7 +26,7 @@
   </header>
   {{ if $enableToc }}
   <div id="toc-bar" class="d-flex align-items-center justify-content-between invisible">
-    <span class="label text-truncate">{{ .Title }}</span>
+    <span class="label text-truncate">{{ .Title | markdownify }}</span>
     <button type="button" class="toc-trigger btn me-1">
       <i class="fa-solid fa-list-ul fa-fw"></i>
     </button>
@@ -37,7 +37,7 @@
   </button>
   <dialog id="toc-popup" class="p-0">
     <div class="header d-flex flex-row align-items-center justify-content-between">
-      <div class="label text-truncate py-2 ms-4">{{ .Title }}</div>
+      <div class="label text-truncate py-2 ms-4">{{ .Title | markdownify }}</div>
       <button id="toc-popup-close" type="button" class="btn-close btn-sm mx-3" aria-label="Close"></button>
     </div>
     <div id="toc-popup-content" class="px-4 py-3 pb-4"></div>
@@ -59,7 +59,7 @@
       <div class="license-wrapper">
         This post is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> by the author.
       </div>
-      {{ $t := .Title }}
+      {{ $t := .Title | markdownify | plainify }}
       {{ $u := .Permalink }}
       <div class="share-wrapper d-flex align-items-center">
         <span class="share-label text-muted">Share</span>

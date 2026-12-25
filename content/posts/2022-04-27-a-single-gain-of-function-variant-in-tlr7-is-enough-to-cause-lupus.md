@@ -1,6 +1,6 @@
 ---
 slug: "a-single-gain-of-function-variant-in-tlr7-is-enough-to-cause-lupus"
-title: "A single gain-of-function variant in TLR7 is enough to cause lupus"
+title: "A single gain-of-function variant in *TLR7* is enough to cause lupus"
 date: "2022-04-27T10:26:00+08:00"
 categories: [science]
 description: "A de novo variant that makes the viral RNA sensor TLR7 more active causes systemic lupus erythematosus in a child, which turns a long-suspected mechanism into a demonstrated cause in humans."

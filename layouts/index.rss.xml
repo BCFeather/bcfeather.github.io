@@ -16,8 +16,8 @@
   <logo>/assets/img/favicons/favicon-96x96.png</logo>
   {{- range first 10 (where site.RegularPages "Type" "posts").ByDate.Reverse }}
   <entry>
-    <title>{{ .Title }}</title>
-    <link href="{{ .Permalink }}" rel="alternate" type="text/html" title="{{ .Title }}"/>
+    <title>{{ .Title | markdownify | plainify }}</title>
+    <link href="{{ .Permalink }}" rel="alternate" type="text/html" title="{{ .Title | markdownify | plainify }}"/>
     <published>{{ .Date.Format "2006-01-02T15:04:05-07:00" }}</published>
     <updated>{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}</updated>
     <id>{{ .Permalink }}</id>

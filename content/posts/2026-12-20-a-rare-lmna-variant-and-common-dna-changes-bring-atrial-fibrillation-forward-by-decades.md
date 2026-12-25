@@ -1,6 +1,6 @@
 ---
 slug: "a-rare-lmna-variant-and-common-dna-changes-bring-atrial-fibrillation-forward-by-decades"
-title: "A rare LMNA variant and common DNA changes bring atrial fibrillation forward by decades"
+title: "A rare *LMNA* variant and common DNA changes bring atrial fibrillation forward by decades"
 date: "2026-12-20T16:50:00+08:00"
 categories: [science]
 description: "A Penn State-led study in *Nature Communications* shows how one rare mutation plus widely carried polymorphisms suppress the genes that keep the heart's electrical rhythm, producing an irregular heartbeat in people still in their thirties and forties."

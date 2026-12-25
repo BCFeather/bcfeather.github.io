@@ -21,7 +21,7 @@
   {{- end -}}
   {{- $x := .Content | plainify | replaceRE "\\s+" " " | truncate 160 -}}
   {{- $items = $items | append (dict
-      "t" .Title
+      "t" (.Title | markdownify | plainify)
       "u" .RelPermalink
       "c" $c
       "g" $g

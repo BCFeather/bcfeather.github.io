@@ -1,6 +1,6 @@
 ---
 slug: "dabrafenib-trametinib-rare-cancers-roar"
-title: "Dabrafenib plus trametinib shows broad activity across rare BRAF-mutant cancers"
+title: "Dabrafenib plus trametinib shows broad activity across rare *BRAF*-mutant cancers"
 date: "2023-05-03T10:10:00+08:00"
 categories: [science]
 description: "A phase 2 basket trial across eight rare cancer cohorts finds response rates from 0 to 89 per cent for dabrafenib plus trametinib in *BRAF* V600E tumours, with manageable toxicity, the investigators report in *Nature Medicine*."

@@ -1,6 +1,6 @@
 ---
 slug: "a-cochlear-gene-therapy-restores-hearing-in-children-with-otof-mutations"
-title: "A cochlear gene therapy restores hearing in children with OTOF mutations"
+title: "A cochlear gene therapy restores hearing in children with *OTOF* mutations"
 date: "2026-02-24T19:55:00+08:00"
 categories: [science]
 description: "Six children with mutations in *OTOF* gained hearing thresholds between 45 and 60 decibels after a dual-vector infusion into the cochlea, in a condition where the hair cells survive and only the transmitter release is missing."

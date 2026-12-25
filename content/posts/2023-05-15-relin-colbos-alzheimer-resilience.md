@@ -1,6 +1,6 @@
 ---
 slug: "relin-colbos-alzheimer-resilience"
-title: "Rare RELN variant protects an Alzheimer mutation carrier from dementia"
+title: "Rare *RELN* variant protects an Alzheimer mutation carrier from dementia"
 date: "2023-05-15T10:45:00+08:00"
 categories: [science]
 description: "A man carrying the *PSEN1*-E280A Alzheimer mutation stayed cognitively intact to age 67 despite heavy amyloid plaques, and a rare gain-of-function *RELN* variant that reduces tau phosphorylation offers a new resilience pathway, the team reports in *Nature Medicine*."

@@ -1,6 +1,6 @@
 ---
 slug: "speckle-proteins-make-microphases-and-malat1-picks-which-one-to-bind"
-title: "Speckle proteins make microphases, and MALAT1 picks which one to bind"
+title: "Speckle proteins make microphases, and *MALAT1* picks which one to bind"
 date: "2025-12-19T10:40:00+08:00"
 categories: [science]
 description: "Splicing factors and TDP-43 behave as block copolymers whose attractions produce microphases of 23 to 45 nanometres, and the long non-coding RNA MALAT1 binds SRSF1 microphases preferentially."

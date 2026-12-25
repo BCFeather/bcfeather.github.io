@@ -1,6 +1,6 @@
 ---
 slug: "crenezumab-fails-in-the-colombian-presen1-cohort"
-title: "Crenezumab fails in the Colombian PSEN1 cohort"
+title: "Crenezumab fails in the Colombian *PSEN1* cohort"
 date: "2026-02-01T09:20:00+08:00"
 categories: [science]
 description: "Five to eight years of crenezumab in cognitively unimpaired carriers of a *PSEN1* variant did not slow cognitive decline, with an annualized change of minus 1.10 on the composite against minus 1.43 on placebo."
