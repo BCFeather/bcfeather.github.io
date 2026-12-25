@@ -1,7 +1,7 @@
 ---
 slug: "david-baker-reopens-four-lab-papers-after-agents-audit-two-hundred"
 title: "David Baker reopens four lab papers after agents audit two hundred"
-date: "2026-12-25T14:40:00+08:00"
+date: "2026-12-19T16:10:00+08:00"
 categories: [news]
 description: "A one-person screening company reproduced 450 published particle sizes from NumPy output, and the lab's own AI review then found grounds for concern in three more papers, two of them on Ras sensors."
 ---
