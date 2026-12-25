@@ -33,7 +33,7 @@ enableRobotsTXT = true
   [markup.highlight]
     noClasses = false
   [markup.goldmark.extensions.typographer]
-    disable = true
+    disable = false
 
 [params]
   tagline = "Your view also matters."
