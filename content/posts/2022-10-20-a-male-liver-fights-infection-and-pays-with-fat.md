@@ -14,7 +14,7 @@ Mechanistically the programme runs through a set of hepatic genes that a male li
 
 Evolutionary logic says that infection was a stronger pressure than dietary excess for most of mammalian history. A genotype that defends against sepsis would spread even if it predisposed to fatty liver in old age. The authors make that argument and they note that the environment has changed. A modern diet exposes the cost. The framing is the contribution of the paper.
 
-Human relevance is suggested and not shown, since the authors work in mice. A sex difference in fatty liver disease exists in people, and it is larger before menopause. The pattern is consistent with the model. The authors mention the clinical literature. A study of BCL6 variants in a cohort would test the idea.
+Human relevance is suggested and not shown, since the authors work in mice. A sex difference in fatty liver disease exists in people, and it is larger before menopause. The pattern is consistent with the model. The authors mention the clinical literature. A study of *BCL6* variants in a cohort would test the idea.
 
 A drug against BCL6 would trade one risk for another, which is the therapeutic implication. An inhibitor that protects the liver would weaken the response to infection. The authors are explicit about the trade. A partial inhibitor might split the difference. The paper does not test one. A trial in people would have to separate the metabolic cost from the immune benefit, and no marker for that exists yet.
 

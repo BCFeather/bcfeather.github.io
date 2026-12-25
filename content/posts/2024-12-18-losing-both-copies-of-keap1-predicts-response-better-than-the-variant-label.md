@@ -16,6 +16,6 @@ A third group was mostly inactivated on one allele, and the exception proves tha
 
 Selection for two hits identified drivers among variants of unknown significance, and a variant that the genome itself selects for is a driver by evidence. Zygosity is read from coverage and allele fraction, and both are routine in a clinical report. Non canonical drivers are genes that matter in one lineage, and a list of them guides trials. The taxonomy is a resource, and a resource is judged by whether others use it.
 
-KEAP1 variants behaved like known oncogenic alleles, and a phenocopy in functional data closes the argument. Two hits in one gene imply a complete loss of function, and a complete loss is easier to interpret than a partial one. Tumours that lose both copies may depend on a pathway that a drug can block, and dependency is the actionable part.
+*KEAP1* variants behaved like known oncogenic alleles, and a phenocopy in functional data closes the argument. Two hits in one gene imply a complete loss of function, and a complete loss is easier to interpret than a partial one. Tumours that lose both copies may depend on a pathway that a drug can block, and dependency is the actionable part.
 
 Zygosity predicted response to therapy, and a predictive biomarker that a sequencing report already contains costs nothing extra.

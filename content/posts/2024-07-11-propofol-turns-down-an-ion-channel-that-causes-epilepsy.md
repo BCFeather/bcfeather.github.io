@@ -12,7 +12,7 @@ HCN1 carries the pacemaker current, and it opens when a cell hyperpolarizes rath
 
 Propofol sits in a groove between the S5 and S6 helices, which is a site that other modulators also use. A lipophilic pocket in a membrane protein is a common drug site. Propofol shifted the activation curve in the hyperpolarized direction, and a shift restores the voltage dependence that a mutant had lost. An anaesthetic that also blocks a pacemaker current explains why propofol slows the heart, and the explanation is clinically useful.
 
-Mutant channels from patients with epilepsy gate at the wrong voltage, and propofol restored the normal dependence in the assays. A pharmacological chaperone that fixes gating is a mechanism and not a cure. Patients with HCN1 mutations have early infantile epileptic encephalopathy, and a channel that is stuck in one state is a neuron that fires at the wrong time. A structure of a mutant would show how the gating is broken, and that experiment is the next one.
+Mutant channels from patients with epilepsy gate at the wrong voltage, and propofol restored the normal dependence in the assays. A pharmacological chaperone that fixes gating is a mechanism and not a cure. Patients with *HCN1* mutations have early infantile epileptic encephalopathy, and a channel that is stuck in one state is a neuron that fires at the wrong time. A structure of a mutant would show how the gating is broken, and that experiment is the next one.
 
 The concentration needed is anaesthetic, so the finding is a lead and not a treatment. A lead is what medicinal chemistry needs. Single-particle microscopy resolves the protein in a detergent or a nanodisc, and the lipid environment affects the conformation.
 

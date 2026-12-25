@@ -14,7 +14,7 @@ A membrane protein that sits in two orientations can build a mesh that spans the
 
 A receptor that carries aromatic residues partitions into the gel, and a mutation of those residues keeps it out. A cargo that is attached to the receptor follows it, and the selectivity comes from the partitioning and not from a size filter. A folded protein can therefore pass without unfolding. A mutation that removes an aromatic residue would lower the partitioning, and the authors test several and they rank the effect.
 
-A peroxisome that fails to import a protein causes a disease that affects the brain and the liver, and a mutation in PEX13 is one cause. A structure of the domain is a start for explaining a patient mutation. The authors map several variants onto the model. A patient mutation that sits in the domain would break the mesh, and a cell from the patient would show a mislocalized protein.
+A peroxisome that fails to import a protein causes a disease that affects the brain and the liver, and a mutation in *PEX13* is one cause. A structure of the domain is a start for explaining a patient mutation. The authors map several variants onto the model. A patient mutation that sits in the domain would break the mesh, and a cell from the patient would show a mislocalized protein.
 
 A gel that is selective for a receptor is a general solution to a transport problem, and the authors argue that the nuclear pore and the peroxisome arrived at it independently. A convergent evolution of a mechanism is a strong hint that the physics is the only way. The comparison is the conceptual contribution. A convergent solution in two organelles is a hint that the physics constrains the design, and the authors make the comparison explicit.
 

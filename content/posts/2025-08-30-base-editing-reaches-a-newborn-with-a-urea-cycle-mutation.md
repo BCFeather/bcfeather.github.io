@@ -6,7 +6,7 @@ categories: [science]
 description: "A tailored CRISPR therapy corrects a CPS1 mutation in an infant through lipid nanoparticles, in a case that took about six months from sequencing to treatment, *Nature* reports."
 ---
 
-A newborn with a mutation in the gene CPS1 was treated with a base editor delivered by lipid nanoparticles, according to a case reported in *The New England Journal of Medicine* and discussed in *Nature* on 28 August. The child had a severe form of a urea-cycle disorder, in which ammonia accumulates because the enzyme that clears it is missing or defective, and high ammonia causes brain damage within days.
+A newborn with a mutation in the gene *CPS1* was treated with a base editor delivered by lipid nanoparticles, according to a case reported in *The New England Journal of Medicine* and discussed in *Nature* on 28 August. The child had a severe form of a urea-cycle disorder, in which ammonia accumulates because the enzyme that clears it is missing or defective, and high ammonia causes brain damage within days.
 
 The sequence of events was unusually fast. Rapid genomic sequencing of the newborn found two mutations, one inherited from each parent, and the paternal one was of the type that an adenine base editor can correct: a single adenine that should be a guanine. The team, led by Kiran Musunuru and colleagues, designed a guide RNA and an editor protein for that specific change, tested them in cell lines and in mice, and produced a clinical-grade formulation in a little over six months.
 
