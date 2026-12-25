@@ -3,7 +3,7 @@ slug: "the-most-common-recessive-cause-of-developmental-delay"
 title: "A small RNA gene explains a tenth of recessive delay"
 date: "2026-03-30T14:08:00+08:00"
 categories: [science]
-description: "Variants in a tiny non-coding gene, RNU2-2, turn out to account for about a tenth of recessive neurodevelopmental disorders with a known cause."
+description: "Variants in a tiny non-coding gene, *RNU2-2*, turn out to account for about a tenth of recessive neurodevelopmental disorders with a known cause."
 ---
 
 Genetic diagnosis in neurodevelopmental disorders succeeds in perhaps half of cases, and the failures cluster where the tools do not look. Exome sequencing covers protein-coding exons, which is most of the genome's function and about one per cent of its sequence, and non-coding genes are covered incidentally if at all. A gene that produces an RNA and no protein is therefore easy to miss, which is why the discovery of a new one is worth attention.

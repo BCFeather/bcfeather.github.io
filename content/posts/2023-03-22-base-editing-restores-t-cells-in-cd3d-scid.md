@@ -3,10 +3,10 @@ slug: "base-editing-restores-t-cells-in-cd3d-scid"
 title: "Adenine base editing restores T-cell generation in CD3 delta SCID cells"
 date: "2023-03-22T10:30:00+08:00"
 categories: [science]
-description: "Adenine base editing corrected the pathogenic CD3D mutation in patient haematopoietic stem cells at 71.2 per cent efficiency and restored mature T-cell production in organoids and mice, the team reports in *Cell*."
+description: "Adenine base editing corrected the pathogenic *CD3D* mutation in patient haematopoietic stem cells at 71.2 per cent efficiency and restored mature T-cell production in organoids and mice, the team reports in *Cell*."
 ---
 
-CD3 delta severe combined immunodeficiency is a devastating inherited immune disorder caused by mutations in CD3D, which encodes an invariant chain of the T-cell receptor complex. Without functional CD3 delta, thymocytes cannot mature into T cells, and patients require lifelong immune support or a stem-cell transplant. A one-time gene-editing approach that corrects the mutation in the patient's own blood stem cells would avoid donor matching and graft-versus-host disease.
+CD3 delta severe combined immunodeficiency is a devastating inherited immune disorder caused by mutations in *CD3D*, which encodes an invariant chain of the T-cell receptor complex. Without functional CD3 delta, thymocytes cannot mature into T cells, and patients require lifelong immune support or a stem-cell transplant. A one-time gene-editing approach that corrects the mutation in the patient's own blood stem cells would avoid donor matching and graft-versus-host disease.
 
 In *Cell* in March 2023, the authors used adenine base editing to restore CD3 delta in autologous haematopoietic stem and progenitor cells from a patient with CD3 delta SCID. They delivered mRNA encoding a laboratory-evolved adenine base editor together with a guide RNA, then tested edited cells in artificial thymic organoids and in immunodeficient mice. The work moves from correction efficiency to T-cell function and long-term stem-cell engraftment.
 

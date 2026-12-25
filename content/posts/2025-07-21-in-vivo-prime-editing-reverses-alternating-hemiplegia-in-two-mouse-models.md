@@ -3,7 +3,7 @@ slug: "in-vivo-prime-editing-reverses-alternating-hemiplegia-in-two-mouse-models
 title: "In vivo prime editing reverses alternating hemiplegia in two mouse models"
 date: "2025-07-21T15:20:00+08:00"
 categories: [science]
-description: "Correcting the ATP1A3 mutation in the brain restored pump activity, cut the paralytic spells and extended survival in mice, with up to 48 per cent of the DNA corrected."
+description: "Correcting the *ATP1A3* mutation in the brain restored pump activity, cut the paralytic spells and extended survival in mice, with up to 48 per cent of the DNA corrected."
 ---
 
 Alternating hemiplegia of childhood begins in infancy with episodes of paralysis that switch sides, and it brings developmental delay and seizures with it. Roughly 70 per cent of cases trace to mutations in *ATP1A3*, which encodes a sodium and potassium pump subunit, and no treatment alters the course of the disease. Care is supportive: a drug to shorten a spell, a plan for avoiding triggers, and a family that learns to wait.
