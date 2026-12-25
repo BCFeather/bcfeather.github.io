@@ -1,5 +1,17 @@
 """Reshape the Hugo JSON dump into the three index files the site expects."""
-import json, os, io, sys, shutil
+import json, os, io, sys, shutil, html
+
+# Hugo's typographer writes entities into index.json (a straight apostrophe
+# becomes &rsquo;), but the carousel and the search results insert these
+# strings as text, so an entity arrives on screen as the literal "&rsquo;".
+# Decode them once here, at the single point all three indexes pass through.
+def text(value):
+    return html.unescape(value or '')
+
+# The content field goes through plainify, which escapes the already-escaped
+# body a second time, so it needs one more pass than titles and descriptions.
+def body(value):
+    return html.unescape(text(value))
 
 PUB = sys.argv[1] if len(sys.argv) > 1 else 'public'
 src = os.path.join(PUB, 'index.json')
@@ -36,22 +48,22 @@ index = []
 for p in posts:
     dt = parse(p['d'])
     search.append({
-        'title': p['t'],
+        'title': text(p['t']),
         'url': p['u'],
         'categories': p['c'],
         'tags': p['g'],
         'date': dt.strftime('%Y-%m-%d %H:%M:%S %z'),
-        'content': p['x'],
+        'content': body(p['x']),
     })
     if cutoff is None or dt >= cutoff:
         featured.append({
             'u': p['u'],
-            't': p['t'],
+            't': text(p['t']),
             'd': '%d %s %d' % (dt.day, dt.strftime('%b'), dt.year),
-            's': p['s'],
+            's': text(p['s']),
             'e': p.get('e', ''),
         })
-    index.append({'t': p['t'], 'u': p['u'], 'd': dt.strftime('%Y%m%d')})
+    index.append({'t': text(p['t']), 'u': p['u'], 'd': dt.strftime('%Y%m%d')})
 
 os.makedirs(os.path.join(PUB, 'assets/js/data'), exist_ok=True)
 os.makedirs(os.path.join(PUB, 'assets/data'), exist_ok=True)

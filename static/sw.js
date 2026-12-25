@@ -3,7 +3,7 @@
    (bypassing the browser's HTTP cache), so a freshly deployed build is
    visible on the next refresh without the user having to clear the cache.
    Cached copies are kept only as an offline fallback. */
-const CACHE_NAME = 'bf-site-v3';
+const CACHE_NAME = 'bf-site-v4';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();

@@ -7,7 +7,7 @@
   {{- $g := "" -}}
   {{- with .Params.tags }}{{ $g = delimit . ", " }}{{ end -}}
   {{- $e := "" -}}
-  {{- with .Description }}{{ $s = . | markdownify | plainify | htmlUnescape | truncate 120 }}{{ end -}}
+  {{- with .Description }}{{ $s = . | markdownify | plainify | truncate 120 }}{{ end -}}
   {{- with .Description -}}
     {{- $h := . | markdownify -}}
     {{- $h = replace $h "<p>" "" -}}
@@ -21,7 +21,7 @@
   {{- end -}}
   {{- $x := .Content | plainify | replaceRE "\\s+" " " | truncate 160 -}}
   {{- $items = $items | append (dict
-      "t" (.Title | markdownify | plainify | htmlUnescape)
+      "t" (.Title | markdownify | plainify)
       "u" .RelPermalink
       "c" $c
       "g" $g
