@@ -3,7 +3,7 @@ slug: "human-stem-cells-with-all-39-homeobox-genes-deleted-form-somite-precursor
 title: "Human stem cells with all 39 homeobox genes deleted form somite precursors but no epithelial somite"
 date: "2026-12-27T03:20:00+08:00"
 categories: [science]
-description: "Deleting all 39 *HOX* genes from human stem cells left the segmentation clock running and the presomitic mesoderm forming, but the cells never produced an epithelial somite until one HOX gene or retinoic acid was supplied."
+description: "Deleting all 39 *HOX* genes from human stem cells left the segmentation clock running and the presomitic mesoderm forming, but the cells never produced an epithelial somite until one *HOX* gene or retinoic acid was supplied."
 ---
 
 Vertebrate bodies are built in segments, and the human version needs about 40 pairs of somites, budded off one at a time at intervals of five to six hours. The genes that give each vertebra its identity are the *HOX* clusters, 39 genes in four groups whose redundancy has kept the whole set out of reach. Knocking out one gene in a mouse usually produces a shifted vertebra rather than a missing body part, and no vertebrate had been stripped of all of them. A human stem-cell line now supplies that experiment. Its result separates two jobs that the textbooks run together.
