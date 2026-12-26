@@ -1,0 +1,19 @@
+---
+slug: "bottromycin-glues-one-delivery-protein-to-the-ribosome-and-stalls-glycine-codons"
+title: "Bottromycin glues one delivery protein to the ribosome and stalls glycine codons"
+date: "2026-12-27T04:10:00+08:00"
+categories: [science]
+description: "The 1950s antibiotic bottromycin holds elongation factor Tu and its glycine-carrying tRNA on the ribosome, stops growth of Clostridioides difficile at 0.094 micrograms per millilitre, and resists resistance better than its age suggests."
+---
+
+Antibiotics that stop bacterial protein synthesis almost all reach the ribosome itself, and bottromycin, isolated from a soil streptomycete in the 1950s, was assumed to belong to that family. The assumption made the drug hard to explain, since its inhibition depended on which amino acid the ribosome needed next, while its structure was only settled in 2009. Work published in *Nature* on 23 December moves the target off the ribosome and onto the delivery system, which is where the selectivity comes from.
+
+Elongation factor Tu carries each amino acid to the ribosome as a complex with its transfer RNA, releases the cargo and leaves. Bottromycin binds at the interface between the factor and the end of the tRNA that carries glycine, the smallest of the 20 amino acids, and holds the pair in a pre-accommodated state that cannot enter the A site. The ribosome then stalls at every glycine codon in the message. A cryo-electron microscopy structure at 2.01 ångströms shows the drug wedged between two domains of the factor, with a stacking contact against the glycine itself, which is why larger amino acids leave no room for it.
+
+The mechanism predicts the resistance genetics; the genetics confirm the target. Bacteria selected for resistance carried point mutations in the factor at or near the drug's binding site, not in ribosomal RNA. One working copy of the gene kept Bacillus subtilis sensitive, so the team searched 6,096 bacterial genomes for species carrying more than one copy, and Clostridioides difficile came out of that search with two.
+
+That duplication makes the gut pathogen unusually exposed. Bottromycin stopped the growth of C. difficile at 0.094 micrograms per millilitre, three to 13 times lower than the concentration needed against a panel of multidrug-resistant enterococci that had been considered the drug's best target. Resistance arose in roughly one cell in 25 million, a rate close to that of fidaxomicin, the approved treatment for the same infections. Of six resistant isolates examined, two carried factor mutations and needed a 128-fold higher dose, while four were eightfold less sensitive without any mutation found.
+
+Selectivity in the other direction is partial, and it is the part that decides whether the drug is usable. Protein synthesis in an extract of rabbit cells was barely affected, and the structural comparison suggests the human factor's shape does not admit the drug, which is a promising sign rather than a demonstrated safety margin. Bottromycin is not specific to C. difficile in the way fidaxomicin is, so an antibiotic that also hits the commensal gut flora would trade one problem for another in a patient whose infection followed exactly that kind of disruption.
+
+None of this has been tested in an animal, and the distance between a broth and a patient is long. The minimum inhibitory concentration comes from broth, the resistance frequency from a laboratory passage experiment, the pharmacology from nothing at all What the paper supplies is a target that no approved drug uses, a bound structure detailed enough for medicinal chemistry, and a rationale for why a two-copy gene leaves a pathogen with little room to mutate. Whether a molecule built on that scaffold reaches a clinic is a question for the next decade. The 1950s shelf has more candidates on it.
