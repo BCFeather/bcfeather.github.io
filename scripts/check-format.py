@@ -67,7 +67,8 @@ ALLOW_LEAD = ("un", "in", "im", "il", "ir", "non", "pre", "post", "over",
               "under", "re", "dis", "mis", "out", "co", "anti", "semi",
               "sub", "super")
 # Whole words whose -ise is not a suffix; the leading prefix hides the stem.
-ALLOW_WORDS = ("immunocompromised", "immunocompromise", "uncompromised")
+ALLOW_WORDS = ("immunocompromised", "immunocompromise", "uncompromised",
+               "braise", "braises", "braised", "braising")
 # Proper names that carry an -ise ending.
 PROPER_NAMES = ("scalise",)
 

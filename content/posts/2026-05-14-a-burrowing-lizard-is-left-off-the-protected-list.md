@@ -3,7 +3,7 @@ slug: "a-burrowing-lizard-is-left-off-the-protected-list"
 title: "Temblor legless lizard denied a listing"
 date: "2026-05-14T16:38:00+08:00"
 categories: [news]
-description: "On 4 May the US Fish and Wildlife Service decided not to list the Temblor legless lizard under the Endangered Species Act, after a petitioned review. The decision is a reminder that protection is a slow, bureaucratic process, and that 'not warranted' is rarely the end of the story."
+description: "On 4 May the US Fish and Wildlife Service decided not to list the Temblor legless lizard under the Endangered Species Act, after a petitioned review. The decision is a reminder that protection is a slow, bureaucratic process, and that &lsquo;not warranted' is rarely the end of the story."
 ---
 
 On 4 May, a notice appeared in the Federal Register that almost no one outside a small circle herpetologists would read. The United States Fish and Wildlife Service announced that it had finished its review of a petition to protect the Temblor legless lizard, a thin, snake-like burrowing reptile found in central California, and had concluded that listing it under the Endangered Species Act was, for now, not warranted. To the untrained eye this was a quiet bureaucratic footnote. To anyone who has watched how American endangered-species policy actually works, it was a small and revealing case study.

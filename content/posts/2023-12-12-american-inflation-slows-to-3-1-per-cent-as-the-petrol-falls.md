@@ -10,7 +10,7 @@ American consumer prices rose 3.1 per cent in the year to November, the Bureau o
 
 Petrol did the work. The energy prices fell by about 5 per cent over the month and about 5 over the year, and the pump price is now below the level of last autumn. A gallon that costs less is an index that falls. The electricity rose by about 3 per cent over the year, and the gas in the pipes fell by about 10 as the winter began mild.
 
-Rents stayed high. The shelter measure rose by about 6.5 per cent over the year, and it is about a third of the index and the slowest part to turn. A rent that is signed is a price that is locked. The rent rose by about 0.5 per cent on the month, and the owners' equivalent rent was about the same as the tenants'.
+Rents stayed high. The shelter measure rose by about 6.5 per cent over the year, and it is about a third of the index and the slowest part to turn. A rent that is signed is a price that is locked. The rent rose by about 0.5 per cent on the month, and the owners' equivalent rent was about the same as the tenants&rsquo;.
 
 Services were mixed. The transport services fell by about 3 per cent as the air fares dropped, and the medical care rose by about 4. A fare that is cheaper is a service that is discounted. The used cars fell by about 4 per cent over the year, and the new cars were flat as the incentives returned.
 
