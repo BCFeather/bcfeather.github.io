@@ -1,7 +1,7 @@
 ---
 slug: "our-2026-from-ai-to-geopolitics"
 title: "Our 2026: from AI to geopolitics"
-date: "2026-12-30T22:40:00+08:00"
+date: "2026-12-31T23:57:00+08:00"
 categories: [essay]
 description: "The year argued about custody rather than capability: a charter whose annexes set hosting terms, a publisher dark over Christmas, a proof checked in a day, and a safety score that fell away after one objection."
 ---
