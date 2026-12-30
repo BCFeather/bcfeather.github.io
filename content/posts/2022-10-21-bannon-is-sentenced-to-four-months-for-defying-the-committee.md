@@ -1,12 +1,12 @@
 ---
 slug: "bannon-is-sentenced-to-four-months-for-defying-the-committee"
-title: "Bannon is sentenced to four months in prison for defying the January 6 committee"
+title: "Bannon is sentenced to four months in prison for defying the Capitol attack committee"
 date: "2022-10-21T23:20:00+08:00"
 categories: [news]
 description: "The judge fined him six thousand five hundred dollars and said that respect for the rule of law had to be vindicated, and the sentence was put on hold while he appeals."
 ---
 
-Steve Bannon was sentenced on 21 October to four months in prison and a fine of six thousand five hundred dollars for refusing to comply with a subpoena from the House committee investigating the attack on the Capitol. He was convicted in July on two counts of contempt of Congress, one for refusing to produce documents and one for refusing to appear for a deposition, and the judge sentenced him to four months on each count, to run concurrently. The judge allowed him to remain free while he appeals.
+Steve Bannon was sentenced on 21 October to four months in prison and a fine of six thousand five hundred dollars for refusing to comply with a subpoena from the Select Committee to Investigate the Attack on the United States Capitol. He was convicted in July on two counts of contempt of Congress, one for refusing to produce documents and one for refusing to appear for a deposition, and the judge sentenced him to four months on each count, to run concurrently. The judge allowed him to remain free while he appeals.
 
 The judge, Carl Nichols, said before imposing the sentence that the defendant had shown no remorse and had treated the proceedings as a platform, and he rejected the argument that the case was political. Bannon's lawyers had asked for probation and had argued that he had relied on the advice of his counsel, who told him that the subpoena was invalid because the former president had asserted executive privilege. The judge said that the advice did not excuse a deliberate refusal to appear.
 
