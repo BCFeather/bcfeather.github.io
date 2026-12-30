@@ -10,7 +10,7 @@ Opening on 5 April, the animated Mario film passed a billion dollars at the glob
 
 Audiences were families who came during the school holidays, since a film that plays to children and their parents earns in the breaks of several countries at once. The studio's calendar was built so that Easter in Europe and the spring break in the United States fell inside the first three weeks, which is the window a family film has to work in.
 
-The property carried most of the marketing, since Nintendo's characters are recognised by children who have never played the games and by adults who played them in the 1980s. The studio spent a fraction of a normal campaign because its poster was a brand the audience already knew from a console it had bought for a child.
+The property carried most of the marketing, since Nintendo's characters are recognized by children who have never played the games and by adults who played them in the 1980s. The studio spent a fraction of a normal campaign because its poster was a brand the audience already knew from a console it had bought for a child.
 
 Reviews were poor and made no difference to the run, since critics objected to the plot and to the product placement while audience scores stayed high. The gap between the two is the pattern the industry expects from a film bought as an outing rather than as a piece of authorship.
 

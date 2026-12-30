@@ -14,7 +14,7 @@ Errors cluster in the regions a designer changed, which is the part the models w
 
 Training data is the explanation the authors offer, since a designed protein sits outside the distribution of the protein database in sequence and in backbone geometry. A model retrained on 40,000 designs improved to 0.72, still below its own score on natural proteins. The retrained model was scored on the same benchmark, a weakness the authors acknowledge.
 
-The confound is experimental bias, since a design that fails to fold is never crystallised and never enters the set. The benchmark holds only designs that were solved, and the authors estimate that half the designs submitted to a structural pipeline never produced a crystal. Screening the benchmark's designs found that 46 per cent yielded a soluble protein at all.
+The confound is experimental bias, since a design that fails to fold is never crystallized and never enters the set. The benchmark holds only designs that were solved, and the authors estimate that half the designs submitted to a structural pipeline never produced a crystal. Screening the benchmark's designs found that 46 per cent yielded a soluble protein at all.
 
 Confidence is where the benchmark does its damage, since a model that scores a design highly and is wrong 30 per cent of the time cannot triage 500 candidates. That triage is the task the field actually has.
 

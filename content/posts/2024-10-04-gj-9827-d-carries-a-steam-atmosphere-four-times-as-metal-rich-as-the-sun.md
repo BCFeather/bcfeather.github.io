@@ -6,7 +6,7 @@ categories: [science]
 description: "Two JWST transits of the sub-Neptune GJ 9827 d, reported in *The Astrophysical Journal Letters*, reveal water as the background gas with a mixing ratio above 31 per cent and a metal enrichment of about four times solar."
 ---
 
-Sub-Neptunes are the commonest planets known and the hardest to characterise, because a hydrogen envelope and a water-rich interior can produce the same radius. A transmission spectrum reported in *The Astrophysical Journal Letters* on 1 October resolves that degeneracy for GJ 9827 d, the smallest such planet where atmospheric absorbers have been detected.
+Sub-Neptunes are the commonest planets known and the hardest to characterize, because a hydrogen envelope and a water-rich interior can produce the same radius. A transmission spectrum reported in *The Astrophysical Journal Letters* on 1 October resolves that degeneracy for GJ 9827 d, the smallest such planet where atmospheric absorbers have been detected.
 
 The planet measures \(1.98\,R_{\oplus}\) and sits close enough to its star to reach an equilibrium temperature near 620 K. Two transits observed with the NIRISS instrument's single-object spectrograph on the James Webb Space Telescope, covering 0.6 to 2.8 micrometres, were combined with an existing spectrum from the Hubble Space Telescope's wide-field camera, and the joint fit separated clouds from metallicity.
 

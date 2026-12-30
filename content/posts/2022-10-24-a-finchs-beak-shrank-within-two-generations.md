@@ -14,7 +14,7 @@ Beak depth fell by 4 per cent within two generations after the rains returned, a
 
 Selection is what the return of the rains reversed, since soft seeds favour a smaller beak and the small-beaked birds fed more efficiently. The authors report that the survival of the small birds was 15 per cent higher in the wet years, which is enough to move the mean within two generations.
 
-Genes are the other half, and the authors report that the frequency of the small-beak allele at one locus rose from 30 to 55 per cent in a decade. The change is too fast for a new mutation, which the report presents as the evidence for selection on standing variation. Hybridisation is the complication, since a large-beaked species arrived on the island in 1982 and bred with the residents. The authors report that the hybrids carried a large beak and that the introgression slowed the shrinkage by a year.
+Genes are the other half, and the authors report that the frequency of the small-beak allele at one locus rose from 30 to 55 per cent in a decade. The change is too fast for a new mutation, which the report presents as the evidence for selection on standing variation. Hybridization is the complication, since a large-beaked species arrived on the island in 1982 and bred with the residents. The authors report that the hybrids carried a large beak and that the introgression slowed the shrinkage by a year.
 
 Whether the oscillation will continue is the question, and the authors report that the beak size has tracked the rainfall for 40 years without a trend. A climate with more frequent droughts would favour the deep beak, which the authors present as the projection.
 

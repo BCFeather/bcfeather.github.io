@@ -3,14 +3,14 @@ slug: "one-antibody-dose-covers-two-rsv-seasons-in-infants"
 title: "An antibody dose covers two RSV seasons in infants"
 date: "2026-11-20T14:25:00+08:00"
 categories: [science]
-description: "Extending the constant region raised the half-life to about 150 days, and a trial in three thousand infants cut hospitalisation for lower respiratory infection by 78 per cent across two winters."
+description: "Extending the constant region raised the half-life to about 150 days, and a trial in three thousand infants cut hospitalization for lower respiratory infection by 78 per cent across two winters."
 ---
 
-Respiratory syncytial virus fills paediatric wards every winter and is the leading cause of infant hospitalisation in most countries with a cold season. Prevention exists in the form of a monoclonal antibody given before the first winter, and its limitation is duration, because protection fades within a season, so a child born in spring needs a second dose in the autumn.
+Respiratory syncytial virus fills paediatric wards every winter and is the leading cause of infant hospitalization in most countries with a cold season. Prevention exists in the form of a monoclonal antibody given before the first winter, and its limitation is duration, because protection fades within a season, so a child born in spring needs a second dose in the autumn.
 
 A trial reported in *The Lancet* on 20 November tested an antibody engineered for a longer stay. YTE substitutions in the constant region slow the recycling of the molecule by the neonatal Fc receptor, and the half-life measured here was about 150 days against roughly 70 for the antibody in current use, which is the difference between covering one season and covering two.
 
-The design randomised three thousand infants across four countries to a single dose or placebo and followed them through two winters. Hospitalisation for lower respiratory infection with confirmed virus fell by 78 per cent, the endpoint of very severe disease fell by 84 per cent, and the effect in the second winter was nearly as large as in the first, which is what a long half-life should produce and what previous products could not.
+The design randomized three thousand infants across four countries to a single dose or placebo and followed them through two winters. Hospitalization for lower respiratory infection with confirmed virus fell by 78 per cent, the endpoint of very severe disease fell by 84 per cent, and the effect in the second winter was nearly as large as in the first, which is what a long half-life should produce and what previous products could not.
 
 Safety in this class of antibody has been the question every trial since the 1960s has had to answer. The failure of a vaccine candidate in the 1960s, which enhanced disease in vaccinated children, casts a long shadow over anything that gives an infant antibody without infection, and the trial was powered partly for that concern. Serious adverse events were balanced between arms, with no signal of enhanced disease in the second season, when antibody levels had fallen.
 

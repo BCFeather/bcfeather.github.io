@@ -3,7 +3,7 @@ slug: "a-spiking-chip-classifies-gestures-at-40-microwatts"
 title: "A spiking chip classifies gestures at 40 microwatts"
 date: "2025-04-13T10:35:00+08:00"
 categories: [science]
-description: "An event-driven chip with 200,000 neurons recognises eight gestures from an electromyogram at 40 microwatts, which is a thousand times less than a microcontroller running the same model."
+description: "An event-driven chip with 200,000 neurons recognizes eight gestures from an electromyogram at 40 microwatts, which is a thousand times less than a microcontroller running the same model."
 ---
 
 A wearable that reads muscle activity has to run on a coin cell for months, and a classifier that samples continuously cannot. The alternative is to compute only when the signal changes, which is what a spiking network does in principle and what an event-driven chip does in silicon.

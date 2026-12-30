@@ -3,7 +3,7 @@ slug: "maccabi-fans-are-attacked-in-amsterdam-and-the-dutch-argue-about-what-it-
 title: "Maccabi fans are attacked in Amsterdam and the Dutch argue about what it was"
 date: "2024-11-09T18:40:00+08:00"
 categories: [news]
-description: "Groups hunted Israeli supporters through the city on the night of 7 November, five were hospitalised, and the mayor said the violence was antisemitic and also provoked."
+description: "Groups hunted Israeli supporters through the city on the night of 7 November, five were hospitalized, and the mayor said the violence was antisemitic and also provoked."
 ---
 
 Maccabi Tel Aviv supporters were in Amsterdam for a Europa League match against Ajax on 7 November, and by midnight groups of men on scooters were chasing them through the centre, beating them in alleys and throwing them into canals. Five people were taken to hospital, about 30 were injured, and 62 people were arrested over the following week. The mayor, Femke Halsema, said the violence was a pogrom and also that the visiting fans had behaved in ways that provoked it, a formulation that satisfied neither side.

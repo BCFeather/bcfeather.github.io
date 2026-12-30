@@ -16,6 +16,6 @@ A travelling wave across the pixels is the signature that works, rather than a c
 
 Robustness is the practical test, and the paper reports 100,000 contact cycles with a 4 per cent drift in the capacitive baseline. A finger that must be replaced every month would be useless in a warehouse, and the authors show a self-calibration routine that runs between grasps.
 
-Generalisation across objects is the thinner part of the result. The demonstration uses cylinders, a plastic bottle and a sponge, while a thin card or a fabric would present a different contact geometry. The authors report 8 objects and describe the controller as tuned per object class, which is a limitation the abstract does not advertise.
+Generalization across objects is the thinner part of the result. The demonstration uses cylinders, a plastic bottle and a sponge, while a thin card or a fabric would present a different contact geometry. The authors report 8 objects and describe the controller as tuned per object class, which is a limitation the abstract does not advertise.
 
 Integration is where a product team would decide, since the wiring is the obstacle. The sensor's 2-kilohertz sampling needs a dedicated microcontroller per finger, and a five-fingered hand would need five of them plus a bus, which is a wiring problem in a hand the size of a human's.

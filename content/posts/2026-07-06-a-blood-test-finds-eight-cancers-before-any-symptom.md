@@ -6,7 +6,7 @@ categories: [science]
 description: "Cell-free DNA methylation patterns in plasma detected eight cancer types at 62 per cent sensitivity and 98 per cent specificity in 4,200 people, with stage I detection at 41 per cent."
 ---
 
-Screening a population for cancers that have no organised programme depends on a test cheap enough to repeat and specific enough not to bury a clinic in false positives. A paper in *Nature Medicine* on 2 July reports a plasma test that reads methylation patterns across 12,000 sites and detects eight cancer types at 62 per cent sensitivity and 98 per cent specificity.
+Screening a population for cancers that have no organized programme depends on a test cheap enough to repeat and specific enough not to bury a clinic in false positives. A paper in *Nature Medicine* on 2 July reports a plasma test that reads methylation patterns across 12,000 sites and detects eight cancer types at 62 per cent sensitivity and 98 per cent specificity.
 
 The design is a case-control study nested in a cohort of 4,200 people, 1,100 of them with cancer diagnosed within a year of the blood draw. Methylation rather than mutation is the signal, since a tumour sheds fragments whose methylation resembles the tissue it came from, which also lets the model guess the organ of origin.
 
@@ -18,4 +18,4 @@ Specificity of 98 per cent sounds strong and is not, at population scale. One fa
 
 Cost is absent from the paper, which is a gap a health system will notice. A sequencing assay of this depth runs at 200 to 400 dollars a sample at list price, against 30 for a faecal immunochemical test, and no trial has shown that the extra detection saves lives rather than finds cancers earlier.
 
-What the study provides is a technical floor for a screening test, and what it does not provide is a trial. A randomised study of 100,000 people with mortality as the endpoint is the only design that settles whether a test that finds more cancers helps the people who have them.
+What the study provides is a technical floor for a screening test, and what it does not provide is a trial. A randomized study of 100,000 people with mortality as the endpoint is the only design that settles whether a test that finds more cancers helps the people who have them.

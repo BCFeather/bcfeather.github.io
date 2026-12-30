@@ -14,7 +14,7 @@ Two milliseconds was the delay in which the sensor caught the slip, and the auth
 
 A few pixels of marker movement carry the signal, since a slip shears the dome and the camera reads the shift. The authors show that the network read the shear from a single frame and that a frame rate of 500 per second was enough.
 
-Training is the cost, and the authors report 20,000 grasps recorded with a force plate that labelled the moment of the slip. A network trained on 2,000 grasps failed on a wet surface, which the authors report as the generalisation that a production hand would need.
+Training is the cost, and the authors report 20,000 grasps recorded with a force plate that labelled the moment of the slip. A network trained on 2,000 grasps failed on a wet surface, which the authors report as the generalization that a production hand would need.
 
 A reflex rather than a plan is the grip that follows, since the authors implemented a loop that raised the force by 20 per cent on every detected slip. A hand with the loop dropped one object in 200, and a hand without it dropped 30. Whether the sensor survives a factory is the question, since a camera inside a dome can be scratched. The authors report a prototype that lasted 100,000 grasps and a dome that can be replaced in a minute.
 

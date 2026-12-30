@@ -14,7 +14,7 @@ Cells on the outside became the trophectoderm, which makes the placenta, and the
 
 Position is what decides, since the authors show that a cell pushed inward by a glass pipette at the eight-cell stage became an inner cell. A cell pulled outward became an outer one, which the report presents as the direct test.
 
-Adhesion is the mechanism the authors propose, since an outer cell has a free surface and an inner one is squeezed on every side. They report that a drug which loosened the contacts randomised the fates, which supports the geometry, since a loosened contact removes the difference between an inside and an outside position.
+Adhesion is the mechanism the authors propose, since an outer cell has a free surface and an inner one is squeezed on every side. They report that a drug which loosened the contacts randomized the fates, which supports the geometry, since a loosened contact removes the difference between an inside and an outside position.
 
 Time is the other variable, and the authors report that the choice can be reversed until the 16-cell stage and not after. A cell moved at the 12-cell stage kept its new fate in half the cases, which the authors read as a window. Whether the same rule holds in a mouse is the comparative question, and the authors report that the mouse embryo makes the choice later. They argue that the human embryo spends longer in the plastic state, which could matter for a fertility clinic that freezes an embryo on the third day.
 

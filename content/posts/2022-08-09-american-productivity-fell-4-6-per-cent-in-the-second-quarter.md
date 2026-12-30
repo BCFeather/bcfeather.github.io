@@ -22,4 +22,4 @@ Investment offered a longer answer. Equipment, software and better processes cou
 
 The Federal Reserve therefore faced two possible readings. A temporary collapse in productivity would raise costs briefly and fade as output recovered, while a persistent slowdown would make even moderate wage growth more inflationary. Two quarters of decline could not by themselves establish which was happening.
 
-August's figures were a record of labour hoarding during falling output as much as a verdict on technology. Hours, orders and staffing in the autumn would show whether firms expected demand to return. If output recovered while hours stabilised, productivity and unit costs would improve together; if orders weakened further, the adjustment would move to employment.
+August's figures were a record of labour hoarding during falling output as much as a verdict on technology. Hours, orders and staffing in the autumn would show whether firms expected demand to return. If output recovered while hours stabilized, productivity and unit costs would improve together; if orders weakened further, the adjustment would move to employment.

@@ -3,10 +3,10 @@ slug: "an-engineered-enzyme-unpacks-pet-bottles-in-eight-hours"
 title: "An engineered enzyme unpacks PET bottles in eight hours"
 date: "2026-06-02T10:25:00+08:00"
 categories: [science]
-description: "Four substitutions and a disulphide bond raise a PET hydrolase's melting point to 84 degrees Celsius and let it depolymerise bottle flakes to 97 per cent yield in eight hours at 40 degrees."
+description: "Four substitutions and a disulphide bond raise a PET hydrolase's melting point to 84 degrees Celsius and let it depolymerize bottle flakes to 97 per cent yield in eight hours at 40 degrees."
 ---
 
-Recycling polyethylene terephthalate by enzyme has been a laboratory story since a hydrolase from a thermophilic bacterium was reported in 2016, with rates too slow for a plant. A paper in *Nature Catalysis* on 29 May reports an engineered variant that depolymerises bottle flakes to terephthalic acid and ethylene glycol in 8 hours at 40 degrees Celsius.
+Recycling polyethylene terephthalate by enzyme has been a laboratory story since a hydrolase from a thermophilic bacterium was reported in 2016, with rates too slow for a plant. A paper in *Nature Catalysis* on 29 May reports an engineered variant that depolymerizes bottle flakes to terephthalic acid and ethylene glycol in 8 hours at 40 degrees Celsius.
 
 The improvement is in the active site rather than in the support. Four substitutions widen the cleft that admits a polymer chain, and a disulphide bond between two loops raises the melting temperature from 68 to 84 degrees, which is where the stability at 40 degrees comes from. The variant came out of six rounds of error-prone PCR, each selecting on a fluorogenic ester that stands in for a polymer surface.
 

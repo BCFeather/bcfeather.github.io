@@ -13,7 +13,7 @@ The authors built a 10-kilowatt stack of 24 cells with a porous iron electrode a
 Capacity retention reached 88 per cent after 1,000 cycles, which is 11 years of daily cycling. The previous best iron-air cell lost 25 per cent in 300 cycles, so the improvement is in the electrode's structure rather than in the chemistry.
 The stack ran at 45 degrees because the electrolyte conducts poorly below 40, which is a parasitic load that the round-trip figure already includes and that a cold climate would make worse.
 
-Electrode structure is the advance, since the authors add bismuth sulphide to the iron and press the mixture into a felt that keeps its porosity as the iron oxidises. A felt that does not densify keeps the electrolyte in contact, and contact is what limits the reaction rate.
+Electrode structure is the advance, since the authors add bismuth sulphide to the iron and press the mixture into a felt that keeps its porosity as the iron oxidizes. A felt that does not densify keeps the electrolyte in contact, and contact is what limits the reaction rate.
 The felt is 3 millimetres thick and carries 60 per cent porosity at the start of a cycle, which falls to 45 per cent at full discharge and recovers, and the recovery is the property that earlier electrodes lacked.
 
 Efficiency is the weak number, at 52 per cent round trip against 85 for lithium iron phosphate. A storage asset that loses half the energy it stores can still be economic at a low enough capital cost, and the paper's model puts the break-even at 20 dollars per kilowatt-hour.

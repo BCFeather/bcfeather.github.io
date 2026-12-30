@@ -12,7 +12,7 @@ A cross-transplant experiment published in *Nature Ecology and Evolution* on 11 
 
 The alga dominated. Combinations carrying symbionts from the warmest reef bleached at 1.2 °C above combinations carrying symbionts from the coolest, while the coral genotype accounted for about 0.3 °C. The result does not surprise the field, and it does move the number onto a scale where a reef manager could use it.
 
-Two mechanisms account for part of the difference, both of them measurable in the cultures before transplantation. The warm-water symbiont maintains a higher ratio of saturated to unsaturated lipid in its thylakoid membranes, which keeps the photosystem stable as the membrane fluidises, and it expresses a chaperone at higher baseline levels. Both were measured in the cultures before transplantation, which rules out acclimation to the host as the cause.
+Two mechanisms account for part of the difference, both of them measurable in the cultures before transplantation. The warm-water symbiont maintains a higher ratio of saturated to unsaturated lipid in its thylakoid membranes, which keeps the photosystem stable as the membrane fluidizes, and it expresses a chaperone at higher baseline levels. Both were measured in the cultures before transplantation, which rules out acclimation to the host as the cause.
 
 Acclimation is not excluded, and it is where the practical question sits. Corals can acquire a more tolerant symbiont from the water column after a bleaching event, and reefs that bleached in the past two decades now host communities shifted towards the tolerant types. Whether that shift is fast enough to track the rate of warming is a different question from whether it happens.
 

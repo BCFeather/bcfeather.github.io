@@ -15,7 +15,7 @@ Intensification reached 30 knots in 24 hours while the storm crossed the eddy, a
 Depth of the warm layer is the mechanism, since a storm's mixing reaches about 60 metres. A warm layer deeper than that survives the mixing and keeps feeding the storm, which is why sea surface temperature alone predicts intensification poorly.
 The glider crossed the eddy three times and measured a salinity anomaly of 0.3 that matched the altimetry signature, which is the independent check that turns a remote-sensing feature into a physical object.
 
-Operational forecasts missed the event, and the paper shows that the global model initialised the ocean with a smooth field that contained no eddy. A forecast that resolved it would have predicted 25 knots of intensification, inside the range that triggers a different warning.
+Operational forecasts missed the event, and the paper shows that the global model initialized the ocean with a smooth field that contained no eddy. A forecast that resolved it would have predicted 25 knots of intensification, inside the range that triggers a different warning.
 
 Detection is the practical gap, since altimetry resolves features above 100 kilometres and an eddy of 60 kilometres carries the same heat. The authors propose a fleet of 30 gliders across the basin, at 12 million dollars a year against the damage one landfall causes.
 Regionally, the same eddy field recurs every summer in the Philippine Sea, so a climatology built from 20 years of altimetry would flag the likely patches before a storm forms rather than after.

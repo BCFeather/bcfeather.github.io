@@ -8,7 +8,7 @@ description: "Copilot will cost thirty dollars per user each month on top of the
 
 Microsoft told its partner conference on 18 July that Copilot, the assistant it has been testing inside Word, Outlook and Teams, will be sold for 30 dollars per user per month, billed annually, on top of the licence that already covers those applications.
 
-Thirty dollars is the number that matters, because a seat of Microsoft 365 E3 lists at about 36 dollars a month, so the assistant costs close to what the software costs, and for a company with ten thousand employees the decision is not whether the feature is pleasant but whether a fifth of the information budget should move to it. Microsoft said more than 600 organisations had used an early version and described the reception as the fastest adoption of any product it has shipped.
+Thirty dollars is the number that matters, because a seat of Microsoft 365 E3 lists at about 36 dollars a month, so the assistant costs close to what the software costs, and for a company with ten thousand employees the decision is not whether the feature is pleasant but whether a fifth of the information budget should move to it. Microsoft said more than 600 organizations had used an early version and described the reception as the fastest adoption of any product it has shipped.
 
 The pricing also answers a question the industry had been arguing about since the beginning of the year, which is whether a model inside a document editor can be charged for per seat or per use. A flat fee per person makes the revenue predictable and pushes the cost of heavy users onto Microsoft, which is a bet that the average employee will use the assistant in short bursts on tasks where a wrong answer is cheap to catch.
 

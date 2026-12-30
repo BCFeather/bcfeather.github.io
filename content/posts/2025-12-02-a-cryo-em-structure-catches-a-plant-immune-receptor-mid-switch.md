@@ -6,13 +6,13 @@ categories: [science]
 description: "A nucleotide-binding leucine-rich repeat protein from *Arabidopsis* is resolved in three states, which shows how a small molecule of pathogen origin flips a plant cell into defence."
 ---
 
-Plants have an immune system built on intracellular receptors that recognise a pathogen effector and then trigger a localised cell death. The receptor family, called NLRs after their nucleotide-binding and leucine-rich repeat domains, is the same one that in animals underlies inflammation, and the plant versions have been harder to solve because they assemble into oligomers that resist crystallisation.
+Plants have an immune system built on intracellular receptors that recognize a pathogen effector and then trigger a localized cell death. The receptor family, called NLRs after their nucleotide-binding and leucine-rich repeat domains, is the same one that in animals underlies inflammation, and the plant versions have been harder to solve because they assemble into oligomers that resist crystallization.
 
 The authors purified an *Arabidopsis* NLR called ZAR1 in three nucleotide states and imaged each by cryo-electron microscopy at 3.4 to 3.8 angstroms, as reported in *Nature* on 1 December 2025. They captured the resting state bound to ADP, an intermediate state after nucleotide exchange, and the assembled wheel that forms when a pathogen effector is present.
 
 The resting protein is a monomer with the leucine-rich repeat folded back against the nucleotide-binding domain. Exchange of ADP for ATP releases that fold, and five monomers then assemble into a pentamer with a central pore, which is the structure that inserts into the plasma membrane. Domain resolution is uneven: the nucleotide-binding core is at 3.4 angstroms and the repeat domain at 3.8, which is where the flexibility sits.
 
-Assembly requires a second protein, a kinase that the pathogen effector recruits, and the paper shows the kinase bridging two monomers in the intermediate state. Removing the kinase leaves the receptor in the monomeric form even with ATP bound, which explains how a single effector is recognised by a receptor that never touches it directly. The kinase is the guardee in the older terminology, and the structure shows what the guard actually does.
+Assembly requires a second protein, a kinase that the pathogen effector recruits, and the paper shows the kinase bridging two monomers in the intermediate state. Removing the kinase leaves the receptor in the monomeric form even with ATP bound, which explains how a single effector is recognized by a receptor that never touches it directly. The kinase is the guardee in the older terminology, and the structure shows what the guard actually does.
 
 Comparisons with animal inflammasomes are the reason the paper is in a general journal. The plant pentamer has the same wheel topology as a mammalian NAIP-NLRC4 assembly, with a different membrane-insertion module, and the authors argue that the mechanism dates to before the split between plants and animals, over a billion years ago.
 

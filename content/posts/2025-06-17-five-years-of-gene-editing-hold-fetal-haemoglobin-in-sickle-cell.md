@@ -18,7 +18,7 @@ The edit disrupts a repressor site so that the fetal globin gene stays on, subst
 Clonal expansion is the safety question, and the authors report no dominant clone because there is no integration at all. They do report one patient with a myeloid malignancy at year four, which the investigators attribute to busulfan and which no independent review has confirmed.
 A clonal test that sequenced 500 integration sites per patient found none, which is consistent with an edit that leaves no vector behind, while the malignancy remains the single adverse event in the cohort.
 
-Fertility is the cost patients report, and busulfan conditioning sterilises most recipients. Fourteen of the 28 were under 21 at treatment, and the discussion acknowledges that a conditioning-free protocol is the next requirement rather than an optional improvement.
+Fertility is the cost patients report, and busulfan conditioning sterilizes most recipients. Fourteen of the 28 were under 21 at treatment, and the discussion acknowledges that a conditioning-free protocol is the next requirement rather than an optional improvement.
 
 Cost determines who is treated, since the list price of the approved product is 2.2 million dollars and manufacturing takes four months per patient. A trial in sub-Saharan Africa would need point-of-care manufacturing, and three groups are working on one.
 A conditioning regimen that avoids busulfan would also remove the fertility cost, and two groups are testing an antibody-based preparation in primates with results expected next year.

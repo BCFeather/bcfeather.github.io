@@ -18,4 +18,4 @@ The fungus is not passive in the exchange, and the authors report that it delive
 
 Agriculture is where the result bears, since a field that supplies phosphorus free would need less of it. The authors calculate that a crop with an intact partnership takes up 30 per cent more phosphorus from the soil, and they argue that a breeding programme should score the transporter rather than the yield. A variety that trades well would hold its yield on a soil that has been mined, which is the case for most of the tropics. The authors report that a field trial with the transporter scored higher than the local variety on a low-phosphorus plot.
 
-A caveat is the soil, since the fungus delivers phosphorus that is already in the ground and cannot create it. A field that has been mined for decades has little to trade, and the authors argue that the partnership buys time rather than replacing the fertiliser.
+A caveat is the soil, since the fungus delivers phosphorus that is already in the ground and cannot create it. A field that has been mined for decades has little to trade, and the authors argue that the partnership buys time rather than replacing the fertilizer.

@@ -24,4 +24,4 @@ Wage increases illustrated the same dilemma. A higher minimum wage protected wor
 
 The credibility of policy depended on a consistent framework rather than on one month's decline in the annual rate. Base effects could reduce the headline without restoring confidence, and a renewed easing cycle could weaken the currency again. Investors would watch reserves, deposits and the real return on lira savings.
 
-August's cut therefore deepened an existing policy experiment. The government sought growth and lower borrowing costs while inflation approached 80 per cent, and the instruments used to protect deposits transferred risk to the state. The sustainability of that arrangement would depend on whether inflation and the exchange rate could stabilise together.
+August's cut therefore deepened an existing policy experiment. The government sought growth and lower borrowing costs while inflation approached 80 per cent, and the instruments used to protect deposits transferred risk to the state. The sustainability of that arrangement would depend on whether inflation and the exchange rate could stabilize together.

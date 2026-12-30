@@ -6,7 +6,7 @@ categories: [technology]
 description: "Rust 1.80 stabilized LazyCell and LazyLock for delayed initialization, exclusive range patterns in match arms and prelude size and alignment functions, alongside Cargo and Rustdoc improvements."
 ---
 
-Rust releases arrive on a fixed six-week cadence, and version 1.80.0 landed on 25 July with a small set of features that simplify common patterns. The headline additions stabilised lazy initialization types and exclusive range patterns in match arms, while the standard library added four size and alignment functions to the prelude. The release also advanced the compiler's configuration checking and the Cargo update workflow.
+Rust releases arrive on a fixed six-week cadence, and version 1.80.0 landed on 25 July with a small set of features that simplify common patterns. The headline additions stabilized lazy initialization types and exclusive range patterns in match arms, while the standard library added four size and alignment functions to the prelude. The release also advanced the compiler's configuration checking and the Cargo update workflow.
 
 LazyCell and LazyLock delay initialization until a value is first accessed, with the initialization function stored inside the cell. The thread-safe LazyLock suits static values, while LazyCell omits synchronization and fits thread-local storage. Both types extend the OnceCell and OnceLock types stabilized in version 1.70 by carrying the initializer with them, which removes the need to call get_or_init at every access. The language also stabilized exclusive range patterns, so a match arm can express a half-open range such as a..b without a workaround.
 

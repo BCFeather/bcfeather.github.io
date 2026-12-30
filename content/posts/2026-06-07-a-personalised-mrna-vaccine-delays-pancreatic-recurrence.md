@@ -1,16 +1,16 @@
 ---
 slug: "a-personalised-mrna-vaccine-delays-pancreatic-recurrence"
-title: "A personalised mRNA vaccine delays pancreatic recurrence"
+title: "A personalized mRNA vaccine delays pancreatic recurrence"
 date: "2026-06-07T09:40:00+08:00"
 categories: [science]
 description: "Twenty-four patients received an mRNA vaccine carrying up to 20 neoantigens from their own tumours, and median recurrence-free survival reached 18.2 months against 8.5 in a matched cohort."
 ---
 
-Pancreatic cancer recurs in most patients within a year of surgery, and the reason is that the immune system does not recognise the tumour as foreign. A paper in *The Lancet* on 3 June reports a personalised mRNA vaccine given with checkpoint blockade to 24 patients after resection, with recurrence at 18 months in 12 of them. The vaccine is made for one patient at a time, which is the economics the field still has to solve.
+Pancreatic cancer recurs in most patients within a year of surgery, and the reason is that the immune system does not recognize the tumour as foreign. A paper in *The Lancet* on 3 June reports a personalized mRNA vaccine given with checkpoint blockade to 24 patients after resection, with recurrence at 18 months in 12 of them. The vaccine is made for one patient at a time, which is the economics the field still has to solve.
 
 Each vaccine carries up to 20 neoantigens chosen from the patient's own tumour sequence, delivered in a lipid nanoparticle that drains to the lymph nodes. Manufacture took 6 weeks from resection to first dose, which is the constraint the trial was designed to test.
 
-Comparison here is historical rather than randomised, a limitation the paper states outright in the abstract. Median recurrence-free survival was 18.2 months against 8.5 in a matched cohort from the same institution, and the difference held after adjustment for stage and adjuvant chemotherapy. Matching covered age, margin status and the number of positive nodes, and the authors concede that a matched cohort cannot exclude selection.
+Comparison here is historical rather than randomized, a limitation the paper states outright in the abstract. Median recurrence-free survival was 18.2 months against 8.5 in a matched cohort from the same institution, and the difference held after adjustment for stage and adjuvant chemotherapy. Matching covered age, margin status and the number of positive nodes, and the authors concede that a matched cohort cannot exclude selection.
 
 Immune monitoring supports the mechanism. T cells specific for the vaccinated neoantigens rose 12-fold in 18 of the 24 patients, and the two who had no response recurred within 7 months. Expansion of a pre-existing clone accounted for most of the rise, which is a result the authors had not expected. A vaccine that amplifies an existing response would make neoantigen selection less decisive than the field has assumed.
 

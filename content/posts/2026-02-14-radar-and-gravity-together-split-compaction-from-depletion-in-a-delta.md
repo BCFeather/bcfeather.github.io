@@ -12,7 +12,7 @@ A study in *Water Resources Research* on 14 February separates the two by measur
 
 Subsidence in the delta runs at 4 to 11 millimetres a year, and the study attributes about two thirds of it to the seasonal and multi-year decline in head. The remainder is compaction that would continue even if pumping stopped, because fine-grained layers that have already lost water do not re-expand, and the paper's estimate of that irreversible share is 1.5 to 3 millimetres a year.
 
-The delta is the hard case for this kind of accounting. Sediment supply has fallen as upstream dams have filled, the peat layers near the surface oxidise once drained, and the monsoon delivers most of the year's recharge in three months, so the head falls steeply and recovers partially. Each of those processes produces a displacement that the radar sees and that the gravity field does not resolve.
+The delta is the hard case for this kind of accounting. Sediment supply has fallen as upstream dams have filled, the peat layers near the surface oxidize once drained, and the monsoon delivers most of the year's recharge in three months, so the head falls steeply and recovers partially. Each of those processes produces a displacement that the radar sees and that the gravity field does not resolve.
 
 Groundwater policy is where the split matters most, since a cap on abstraction addresses only the reversible part. A rule that caps abstraction addresses the reversible part and leaves the irreversible part to continue, and a rule that stops abstraction entirely costs farmers water they need for a second rice crop. Knowing that a millimetre a year is already committed changes the arithmetic of how much the cap can allow.
 

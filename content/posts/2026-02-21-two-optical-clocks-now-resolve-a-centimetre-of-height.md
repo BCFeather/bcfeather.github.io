@@ -8,7 +8,7 @@ description: "A fibre link between two lattice clocks held synchrony for thirty 
 
 Optical lattice clocks keep time to a part in ten to the eighteenth, which is enough in principle to measure the gravitational redshift between two points a centimetre apart in height. Turning that principle into a survey instrument has required two clocks that can run unattended for weeks and a link that does not drift.
 
-A campaign reported in *Physical Review Letters* on 21 February ran two strontium clocks at sites 12 kilometres apart, connected by a phase-stabilised fibre, for thirty days. The comparison was interleaved with a transportable clock that visited both sites, so the frequency difference could be checked against a third measurement rather than trusted on its own.
+A campaign reported in *Physical Review Letters* on 21 February ran two strontium clocks at sites 12 kilometres apart, connected by a phase-stabilized fibre, for thirty days. The comparison was interleaved with a transportable clock that visited both sites, so the frequency difference could be checked against a third measurement rather than trusted on its own.
 
 The clocks resolved a height difference of 100 metres with an uncertainty of 2 millimetres, and the result agreed with spirit levelling of the same pair of benchmarks. Over the campaign the two clocks held their relative frequency to within 3 parts in ten to the eighteenth, which is the stability that makes a survey rather than a demonstration.
 

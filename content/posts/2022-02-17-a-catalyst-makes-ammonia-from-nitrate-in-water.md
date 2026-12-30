@@ -3,10 +3,10 @@ slug: "a-catalyst-makes-ammonia-from-nitrate-in-water"
 title: "A catalyst makes ammonia from nitrate in water"
 date: "2022-02-17T14:05:00+08:00"
 categories: [science]
-description: "A ruthenium catalyst on a copper support reduced nitrate to ammonia with a Faradaic efficiency of 88 per cent at room temperature, which turns a pollutant into a fertiliser precursor."
+description: "A ruthenium catalyst on a copper support reduced nitrate to ammonia with a Faradaic efficiency of 88 per cent at room temperature, which turns a pollutant into a fertilizer precursor."
 ---
 
-Ammonia is made from nitrogen and hydrogen at 400 degrees and 200 atmospheres, and the process consumes 1 per cent of the world's energy. Nitrate in groundwater is a pollutant from the same fertiliser, and the two problems meet in a reaction that reduces nitrate to ammonia with electricity at room temperature. The catalysts that do it have been inefficient and have produced nitrogen gas instead.
+Ammonia is made from nitrogen and hydrogen at 400 degrees and 200 atmospheres, and the process consumes 1 per cent of the world's energy. Nitrate in groundwater is a pollutant from the same fertilizer, and the two problems meet in a reaction that reduces nitrate to ammonia with electricity at room temperature. The catalysts that do it have been inefficient and have produced nitrogen gas instead.
 
 A study in *Science* on 10 February put ruthenium clusters on a copper support and reduced nitrate in water at a potential of 0.3 volts against a reference electrode. The authors measured the ammonia, the nitrite and the nitrogen that the reaction produced, and they computed the Faradaic efficiency for each.
 

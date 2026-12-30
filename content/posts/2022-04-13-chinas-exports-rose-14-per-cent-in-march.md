@@ -14,7 +14,7 @@ The war redrew the routes: orders from Russia fell while orders from Asia rose, 
 
 An export figure is a record of what left the country, not of what arrived at the buyer, and the two diverge when the transport is the constraint. Cargo booked in the first half of March cleared the port and counted in the month, while cargo booked in the last week sat in a warehouse and counted in April or not at all, which is why a number that beat the forecast by two points was followed by a fall within four weeks.
 
-April would provide the clearer test of the lockdown's effect. Cargo delayed at the end of March could still be recorded later, so a smaller increase would not necessarily mean that foreign orders had disappeared. The distinction between goods waiting in a warehouse and orders cancelled by a customer would determine how quickly exports could recover when trucking and port operations normalised.
+April would provide the clearer test of the lockdown's effect. Cargo delayed at the end of March could still be recorded later, so a smaller increase would not necessarily mean that foreign orders had disappeared. The distinction between goods waiting in a warehouse and orders cancelled by a customer would determine how quickly exports could recover when trucking and port operations normalized.
 
 The destination figures showed that demand remained broad. Europe, America and Southeast Asia all increased their purchases, while electronics and cars offset weaker furniture sales. That composition mattered because vehicles and electronics depend on long supply chains, making them vulnerable to a missing component even when the final buyer is still willing to place the order.
 

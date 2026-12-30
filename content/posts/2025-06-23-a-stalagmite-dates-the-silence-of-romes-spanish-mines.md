@@ -17,7 +17,7 @@ The finding moves the economic decline earlier than the numismatic record sugges
 Cave ventilation is the uncertainty, since a change in airflow alters how much dust settles on the growing surface. The authors correct for it with a second stalagmite from a neighbouring chamber and report that the two records agree within 12 per cent.
 A second check comes from sulphur isotopes in the same layers, which track the smelting of sulphide ore and rise and fall with the lead, so the two proxies agree on the timing independently of each other.
 
-The method generalises to any ore province with a cave downwind, so the authors list 14 candidate sites around the Mediterranean, each capable of producing a year-by-year production curve. One cave cannot establish a regional trend, and fourteen could.
+The method generalizes to any ore province with a cave downwind, so the authors list 14 candidate sites around the Mediterranean, each capable of producing a year-by-year production curve. One cave cannot establish a regional trend, and fourteen could.
 
 What the record cannot show is who was mining and why output fell, since a decline in pollution is consistent with exhausted ore, with a labour shortage, and with a decision to stop. The paper is careful to present its contribution as a date rather than a cause.
 A production curve from one cave is a local record, and the Mediterranean programme is designed to test whether the third-century decline appears in Spain, in Greece and in Britain within the same decade.

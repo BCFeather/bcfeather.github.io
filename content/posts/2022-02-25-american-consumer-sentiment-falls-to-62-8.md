@@ -18,6 +18,6 @@ The income gap gave the headline another meaning. Households with higher earning
 
 For the Federal Reserve, expectations were as important as the level of confidence. A temporary rise in prices could become embedded if workers and businesses used it to set wages and contracts. The survey strengthened the case for tighter policy, although higher rates could not increase the supply of food or fuel and would bear most heavily on interest-sensitive purchases.
 
-The war added another possible energy shock just as the survey was completed. Its effect would appear through petrol prices, supply chains and confidence rather than through a single immediate change in output. The next surveys would show whether expectations stabilised once the initial uncertainty passed.
+The war added another possible energy shock just as the survey was completed. Its effect would appear through petrol prices, supply chains and confidence rather than through a single immediate change in output. The next surveys would show whether expectations stabilized once the initial uncertainty passed.
 
 A reading of 62.8 was therefore both a description of households and a warning about the mechanism ahead. Employment supported spending, inflation reduced what that spending could buy, and expectations determined whether families continued to make large purchases. The balance between those forces mattered more than the small difference between the result and the forecast.

@@ -14,7 +14,7 @@ The headline numbers are a seven-billion-parameter model running at twelve token
 
 Programming is the cost that the energy figure hides. Writing a weight precisely takes repeated incremental pulses and verification, it consumes far more energy than reading, and it is slow enough that the model has to be loaded once and left alone. That suits a deployed model and rules out training, and it also means a model update is a manufacturing step rather than a download.
 
-Retention and endurance then set the lifetime. The paper reports a ten-year retention projection at 85 °C from accelerated tests, with an endurance of about ten thousand write cycles per cell, which is generous for weights written once and thin for anything that adapts. Precision also drifts with temperature, and the calibration scheme assumes the die stays within the range the package was characterised for.
+Retention and endurance then set the lifetime. The paper reports a ten-year retention projection at 85 °C from accelerated tests, with an endurance of about ten thousand write cycles per cell, which is generous for weights written once and thin for anything that adapts. Precision also drifts with temperature, and the calibration scheme assumes the die stays within the range the package was characterized for.
 
 The comparison that matters is with the memory-bound digital design rather than with a data-centre accelerator. A phone running a comparable model does it by keeping weights in low-power dynamic memory and accepting the transfer, and its energy per token is perhaps three times higher than this chip's. Three times is a real gain and not the hundredfold that the analogue literature sometimes implies, because the digital core, the converters and the attention layers now dominate.
 

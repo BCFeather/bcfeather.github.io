@@ -8,7 +8,7 @@ description: "An algorithm that sets a cochlear implant from evoked potentials m
 
 A cochlear implant is fitted by an audiologist who sets the current levels for each electrode by asking the patient what sounds comfortable, which takes four to six visits over three months and depends on the patient's ability to judge. A child who cannot answer makes the process slower and less precise.
 
-The authors developed an algorithm that sets the levels from electrically evoked compound action potentials, recorded automatically on each electrode, and compared its settings against conventional fitting in 120 adults implanted for the first time, as reported in *The Lancet Digital Health* on 6 April 2025. The trial randomised one ear per patient and followed speech perception for 12 months.
+The authors developed an algorithm that sets the levels from electrically evoked compound action potentials, recorded automatically on each electrode, and compared its settings against conventional fitting in 120 adults implanted for the first time, as reported in *The Lancet Digital Health* on 6 April 2025. The trial randomized one ear per patient and followed speech perception for 12 months.
 
 Speech recognition in quiet at 12 months was 71 per cent for the algorithm and 69 per cent for the audiologist, a difference within the non-inferiority margin the trial set at 8 points. Fitting time fell from a mean of 5.4 appointments to 1.2, and the number of electrodes adjusted after the first visit was 2.1 against 14.
 

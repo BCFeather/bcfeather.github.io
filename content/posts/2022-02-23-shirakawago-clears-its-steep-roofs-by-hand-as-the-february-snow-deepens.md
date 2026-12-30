@@ -6,7 +6,7 @@ categories: [essay]
 description: "Snow lies on the Gifu mountains from December into March, when the farmhouses of Shirakawa-go show roofs pitched steeply enough for the weight to slide off in slabs during the night."
 ---
 
-Snow lies on the Gifu mountains from December into March, when the farmhouses of Shirakawa-go show roofs pitched steeply enough for the weight to slide off in slabs during the night. The shape takes its name, gassho-zukuri, from rafters that meet like hands held in prayer, and it is the one feature a visitor recognises before anything else. Beneath the thatch, three floors once held silkworms above and a family below, warmed by a hearth whose smoke cured the beams black.
+Snow lies on the Gifu mountains from December into March, when the farmhouses of Shirakawa-go show roofs pitched steeply enough for the weight to slide off in slabs during the night. The shape takes its name, gassho-zukuri, from rafters that meet like hands held in prayer, and it is the one feature a visitor recognizes before anything else. Beneath the thatch, three floors once held silkworms above and a family below, warmed by a hearth whose smoke cured the beams black.
 
 Building for snow is a discipline the valley learned from a series of failures. Houses raised with a shallow pitch collapsed under the wet snow of the Hida range, which can fall a metre in a night, so the survivors were rebuilt at sixty degrees. The attic became a workshop for sericulture in the eighteenth and nineteenth centuries, when silk from this valley reached markets in Kyoto and later Yokohama. Prosperity shows in the size of the beams, cut from cedar that the households held in common.
 

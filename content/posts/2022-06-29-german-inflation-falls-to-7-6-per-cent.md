@@ -14,7 +14,7 @@ Bank officials called the fall temporary and expected 10 per cent in October onc
 
 A headline that falls because a tax was cut is a headline about the tax. The 7.6 per cent measured a basket in which one line had been administratively reduced for three months, and every forecaster who read it as the peak was reading a number that had a date of expiry printed on it.
 
-A further form of gas relief was being debated, and the design would decide both its fiscal cost and its effect on measured inflation. A subsidy transferred money to households while leaving the market price visible, whereas a cap reduced the price on the bill and required public funds to compensate suppliers. The harmonised rate was 8.2 per cent and the monthly gain 0.1 per cent.
+A further form of gas relief was being debated, and the design would decide both its fiscal cost and its effect on measured inflation. A subsidy transferred money to households while leaving the market price visible, whereas a cap reduced the price on the bill and required public funds to compensate suppliers. The harmonized rate was 8.2 per cent and the monthly gain 0.1 per cent.
 
 The expiry of the temporary measures made the next increase easier to predict than the eventual peak. Fuel duty would return, the cheap rail ticket would end, and the annual comparison would change again. Energy markets would then determine how much of the underlying increase remained visible in the autumn.
 
@@ -22,4 +22,4 @@ Industry faced the uncertainty with less protection than households. Chemical pr
 
 The bank had to respond to inflation while that adjustment was under way. Higher rates could restrain wages and domestic demand, but they could not replace Russian gas or reverse the effect of a fuel-tax expiry. Its commitment to continue until inflation fell was a statement about the broader price process rather than a claim that rates could control the wholesale market.
 
-June's fall to 7.6 per cent was thus a policy-created pause in the headline. Food at 13 per cent and energy at 38 per cent showed the continuing pressure, and the harmonised rate of 8.2 kept Germany close to the rest of the currency area. The autumn figures would measure the underlying shock once the temporary transport and fuel measures disappeared.
+June's fall to 7.6 per cent was thus a policy-created pause in the headline. Food at 13 per cent and energy at 38 per cent showed the continuing pressure, and the harmonized rate of 8.2 kept Germany close to the rest of the currency area. The autumn figures would measure the underlying shock once the temporary transport and fuel measures disappeared.

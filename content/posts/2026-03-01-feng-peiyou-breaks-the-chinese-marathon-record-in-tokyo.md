@@ -12,7 +12,7 @@ Racing was fast from the start, with Tadese Takele of Ethiopia winning in two ho
 
 The national record has moved in steps, and Ren Longyun's 2:08:15 stood from 2007 until He Jie broke it in 2024, a drop of more than two minutes in two years that reflects a generation training abroad and racing the major marathons rather than domestic courses. Feng's mark puts him within reach of the Asian record and inside the qualifying standard for the next global championships.
 
-Tokyo suits fast times, with a flat course, cool February temperatures and a deep field of pacemakers, so a record set there carries an asterisk that a record set in heat does not. The course has produced Japanese national records in the past, and the organisers pay appearance fees to assemble a field capable of running at that pace.
+Tokyo suits fast times, with a flat course, cool February temperatures and a deep field of pacemakers, so a record set there carries an asterisk that a record set in heat does not. The course has produced Japanese national records in the past, and the organizers pay appearance fees to assemble a field capable of running at that pace.
 
 What the result does not yet show is consistency. One marathon at record pace says that Feng can handle the distance on a good day, while a career at that level requires three or four such days a year, and the Chinese federation has been short of runners who could repeat. The women's side remains thinner still, with Lu Ying's run for twelfth place the best Chinese performance in the same race.
 

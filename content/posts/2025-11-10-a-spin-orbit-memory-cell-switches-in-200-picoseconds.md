@@ -12,7 +12,7 @@ The authors built a magnetic tunnel junction on a tantalum strip, with a free la
 
 Half-select switching occurs at 200 picoseconds with a write energy of 42 femtojoules per bit, and the error rate at that width is below one in ten thousand over a billion trials. Endurance ran to \(10^{11}\) cycles with a 6 per cent change in the switching current, which is within the range that a cache would tolerate, and the cell held its state for 10 years at 85 degrees on an Arrhenius extrapolation.
 
-Speed does not come from a larger current alone. The paper shows that the precessional path of the free layer depends on the pulse shape, and a pulse with a 30-picosecond rise time lands the magnetisation in the switched state more reliably than a square pulse of the same energy. Shaping the pulse therefore buys a factor of two in error rate, which is a circuit-level trick that costs a driver rather than a material.
+Speed does not come from a larger current alone. The paper shows that the precessional path of the free layer depends on the pulse shape, and a pulse with a 30-picosecond rise time lands the magnetization in the switched state more reliably than a square pulse of the same energy. Shaping the pulse therefore buys a factor of two in error rate, which is a circuit-level trick that costs a driver rather than a material.
 
 Whether the cell can be made small is the open question. The critical current scales with area, and the paper's 40-nanometre junction is at the size where the thermal stability margin begins to fall, since a smaller magnet has fewer moments to hold the state against temperature. The authors report a margin of 62 at 40 nanometres and project a limit near 25 nanometres, which is smaller than the cache bit line pitch but not by much.
 

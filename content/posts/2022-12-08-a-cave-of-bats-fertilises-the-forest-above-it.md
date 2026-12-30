@@ -1,6 +1,6 @@
 ---
 slug: "a-cave-of-bats-fertilises-the-forest-above-it"
-title: "A cave of bats fertilises the forest above it"
+title: "A cave of bats fertilizes the forest above it"
 date: "2022-12-08T10:40:00+08:00"
 categories: [science]
 description: "Guano from two million bats put a fifth of the nitrogen into the soil within half a kilometre of a cave mouth, which makes the colony a nutrient source for the trees around it."
@@ -18,4 +18,4 @@ Colony size is the variable, and the authors report that a cave with a tenth of 
 
 Dependence is the claim that the authors test with a model of the forest's budget, and they report that the colony supplies 20 per cent of the nitrogen that the trees take up. A forest on a poor soil would need the source, which the authors argue is why the trees around a cave grow faster.
 
-Whether the bats choose the forest or the forest follows the bats is the question, and the authors report that the colony's foraging range covers 200 square kilometres. A cave that loses its colony would lose the fertiliser within a year, which the authors present as the risk. The conservation that the result supports is a buffer around a cave, and the authors report that a colony abandoned a site after a road was built at the mouth. They argue that a cave is worth protecting for the forest above it, which a land manager rarely counts.
+Whether the bats choose the forest or the forest follows the bats is the question, and the authors report that the colony's foraging range covers 200 square kilometres. A cave that loses its colony would lose the fertilizer within a year, which the authors present as the risk. The conservation that the result supports is a buffer around a cave, and the authors report that a colony abandoned a site after a road was built at the mouth. They argue that a cave is worth protecting for the forest above it, which a land manager rarely counts.

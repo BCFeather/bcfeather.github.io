@@ -8,7 +8,7 @@ description: "A single injection of a monoclonal antibody against the circumspor
 
 Malaria control relies on bed nets, spraying and drugs. Each has run into resistance or into the limits of what a campaign can deliver. A vaccine against the parasite exists and works at moderate efficacy over a year, with four doses and a cold chain. An antibody would be simpler if it lasted, and the question has been how long a single injection protects.
 
-The trial enrolled 600 children aged 6 to 10 years in Mali and randomised them to one intramuscular dose of a monoclonal antibody at two dose levels or to placebo, then followed them through one transmission season, according to the report in *The New England Journal of Medicine* on 17 November 2025. The antibody targets a repeat epitope on the circumsporozoite protein, which is the stage the mosquito injects.
+The trial enrolled 600 children aged 6 to 10 years in Mali and randomized them to one intramuscular dose of a monoclonal antibody at two dose levels or to placebo, then followed them through one transmission season, according to the report in *The New England Journal of Medicine* on 17 November 2025. The antibody targets a repeat epitope on the circumsporozoite protein, which is the stage the mosquito injects.
 
 Incidence of clinical malaria was 0.6 episodes per child over six months at the higher dose against 2.4 in the placebo group, a reduction of 77 per cent with a confidence interval of 65 to 85. Parasite prevalence at the end of the season was 8 per cent against 34, and the effect was similar in children who had prior exposure and those who did not.
 

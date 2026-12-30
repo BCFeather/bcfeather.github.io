@@ -9,7 +9,7 @@ description: "A nectin-4 conjugate extended median survival in previously treate
 Bladder cancer that has spread responds to platinum for a few months and then to little else. Immunotherapy helps a quarter of patients, and the field has been looking for a payload that works in the rest.
 Urothelial carcinoma accounts for nine in ten cases, and it is the subtype in which the target protein is most consistently present, which is why the trial enrolled without a biomarker screen.
 
-The trial randomised 608 patients who had progressed after platinum and immunotherapy to the conjugate or to chemotherapy, as reported in *The New England Journal of Medicine* on 16 May 2025. The antibody targets nectin-4, a surface protein present on most urothelial tumours.
+The trial randomized 608 patients who had progressed after platinum and immunotherapy to the conjugate or to chemotherapy, as reported in *The New England Journal of Medicine* on 16 May 2025. The antibody targets nectin-4, a surface protein present on most urothelial tumours.
 
 Median overall survival was 13.1 months against 9.0, a hazard ratio of 0.72, and progression-free survival was 5.6 months against 3.1. The response rate was 32 per cent against 16, with 8 per cent complete responses in the conjugate arm.
 Duration of response was 9.2 months against 5.1, and 24 per cent of responding patients in the conjugate arm were still in remission at the data cut-off, which is the number that matters for a disease with a median follow-up of 19 months.

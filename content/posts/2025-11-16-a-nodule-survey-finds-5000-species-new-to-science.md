@@ -8,7 +8,7 @@ description: "A decade of sampling across the Clarion-Clipperton Zone catalogues
 
 The abyssal plain of the Pacific holds trillions of polymetallic nodules, each a few centimetres across and each a concretion of manganese, nickel, copper and cobalt that grew over millions of years. Those metals are the reason companies hold exploration licences over 1.2 million square kilometres, and the animals that live on the nodules are the reason the licences carry an environmental condition.
 
-The authors compiled 12 years of box-core, trawl and photographic samples from 30 stations across the Clarion-Clipperton Zone, standardised the taxonomy against a sequence database, and applied a species-delimitation model to the molecular data, as reported in *Current Biology* on 15 November 2025. The catalogue covers 5,578 species across 27 phyla.
+The authors compiled 12 years of box-core, trawl and photographic samples from 30 stations across the Clarion-Clipperton Zone, standardized the taxonomy against a sequence database, and applied a species-delimitation model to the molecular data, as reported in *Current Biology* on 15 November 2025. The catalogue covers 5,578 species across 27 phyla.
 
 Of those, 88 per cent are undescribed, and 436 are known from a single station, which is the pattern that range estimates depend on. Nodule-dwelling assemblages are distinct from sediment-dwelling ones: 62 per cent of the species on nodules were absent from adjacent sediment cores taken 20 metres away, which is the finding that makes the mining question sharp, since a collector removes the nodules and leaves the sediment.
 

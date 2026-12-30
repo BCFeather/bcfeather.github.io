@@ -6,7 +6,7 @@ categories: [science]
 description: "A photon carrying four dimensions of orbital angular momentum kept its state over a kilometre of fibre, which raises the information that a single photon can carry through a network."
 ---
 
-A photon can carry information in its polarisation, which gives one bit, or in the twist of its wavefront, which gives as many dimensions as the optics can resolve. The twist is fragile in a fibre, since a bend mixes the modes, and the distances that have been demonstrated are metres rather than kilometres.
+A photon can carry information in its polarization, which gives one bit, or in the twist of its wavefront, which gives as many dimensions as the optics can resolve. The twist is fragile in a fibre, since a bend mixes the modes, and the distances that have been demonstrated are metres rather than kilometres.
 
 An experiment reported in *Science* on 26 May sent photons that carried four modes of orbital angular momentum through a kilometre of a few-mode fibre and measured the state at the far end with a mode sorter. The authors also sent a classical reference beam to correct the drift.
 
@@ -18,4 +18,4 @@ Mode mixing is the remaining loss, and the authors report that a straight fibre 
 
 Whether the scheme survives underground is the question a network would ask, since a buried fibre moves with the soil. The authors report a test with a fibre in a conduit that was struck with a hammer and a fidelity that recovered within a second.
 
-A quantum key distribution that sends more bits per photon is the application the authors propose, which would raise the rate without raising the detector's speed. They report a key rate of 4 megabits per second over the kilometre, which is four times what a polarisation scheme gives.
+A quantum key distribution that sends more bits per photon is the application the authors propose, which would raise the rate without raising the detector's speed. They report a key rate of 4 megabits per second over the kilometre, which is four times what a polarization scheme gives.

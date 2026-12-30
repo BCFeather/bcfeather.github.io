@@ -1,12 +1,12 @@
 ---
 slug: "machine-learning-unrolls-a-carbonised-scroll-without-touching-it"
-title: "Machine learning unrolls a carbonised scroll without touching it"
+title: "Machine learning unrolls a carbonized scroll without touching it"
 date: "2026-06-19T10:50:00+08:00"
 categories: [science]
-description: "X-ray tomography at 8 micrometres and a network trained on synthetic scrolls recovered 1,200 characters from a carbonised Herculaneum papyrus, with 30 per cent legible at confidence."
+description: "X-ray tomography at 8 micrometres and a network trained on synthetic scrolls recovered 1,200 characters from a carbonized Herculaneum papyrus, with 30 per cent legible at confidence."
 ---
 
-A papyrus scroll carbonised by the eruption of Vesuvius has been readable only as a charred cylinder since it was excavated in 1752, and unrolling it destroys it. A paper in *Nature* on 17 June reports a virtual unwrapping of one scroll by machine learning applied to X-ray tomography, with 1,200 characters recovered.
+A papyrus scroll carbonized by the eruption of Vesuvius has been readable only as a charred cylinder since it was excavated in 1752, and unrolling it destroys it. A paper in *Nature* on 17 June reports a virtual unwrapping of one scroll by machine learning applied to X-ray tomography, with 1,200 characters recovered.
 
 The scan was taken at 8 micrometres and produced 12 terabytes, and the segmentation of the rolled sheets is the step the method improves. A network trained on synthetic scrolls followed the layers where the papyrus folds back on itself, which an earlier attempt on a single scroll could not do. The scan took 12 hours on a synchrotron beamline; the reconstruction ran on 8 graphics cards over 4 days.
 

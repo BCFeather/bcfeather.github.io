@@ -12,7 +12,7 @@ Researchers at Imperial College targeted doublesex, a gene that governs sex dete
 
 The population crashed within seven generations, roughly 12 weeks at 27 degrees, and no eggs hatched after generation nine. The drive reached 100 per cent of surviving alleles by generation five, a pattern that indicates super-Mendelian inheritance rather than a fitness cost imposed on carriers.
 
-Resistance is the failure mode that has sunk earlier designs, since an imperfect repair leaves a target that the guide RNA no longer recognises. The authors chose a sequence conserved across the species complex, so a resistant allele is itself lethal in females, and they report no resistant allele above 2 per cent in 40 generations of cage testing.
+Resistance is the failure mode that has sunk earlier designs, since an imperfect repair leaves a target that the guide RNA no longer recognizes. The authors chose a sequence conserved across the species complex, so a resistant allele is itself lethal in females, and they report no resistant allele above 2 per cent in 40 generations of cage testing.
 
 Containment is what makes the experiment publishable at all. The cage sat inside a double-door insectary with negative-pressure air handling and a corridor that traps insects on sticky panels, and the team reports 14 months of monitoring with no escape, which is a record of care rather than a guarantee of safety.
 

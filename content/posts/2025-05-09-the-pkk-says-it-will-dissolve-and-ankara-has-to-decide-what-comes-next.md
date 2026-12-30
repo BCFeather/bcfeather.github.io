@@ -6,7 +6,7 @@ categories: [news]
 description: "The Kurdistan Workers' Party announced on 9 May that it would dissolve itself and end four decades of armed struggle, following Abdullah Öcalan's call from prison."
 ---
 
-The Kurdistan Workers' Party announced on 9 May that it would dissolve and end its armed struggle, a statement read out by its leadership and the most consequential move in the conflict since Abdullah Öcalan called for it from his prison island in February. The group said the decision followed Öcalan's initiative and that the modalities of disarmament would be settled with the Turkish state, which has spent forty years treating the party as a terrorist organisation.
+The Kurdistan Workers' Party announced on 9 May that it would dissolve and end its armed struggle, a statement read out by its leadership and the most consequential move in the conflict since Abdullah Öcalan called for it from his prison island in February. The group said the decision followed Öcalan's initiative and that the modalities of disarmament would be settled with the Turkish state, which has spent forty years treating the party as a terrorist organization.
 
 The sequence began on 27 February, when Öcalan, held on İmralı since 1999, issued a letter read to a delegation of the Peoples' Equality and Democracy Party calling on the movement to dissolve and to pursue its aims through politics. The party declared a ceasefire on 1 March, and a joint committee of politicians and lawyers began work on the legal and security arrangements that disarmament would require.
 

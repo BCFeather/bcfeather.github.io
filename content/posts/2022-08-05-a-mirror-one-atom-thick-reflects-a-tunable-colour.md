@@ -6,11 +6,11 @@ categories: [science]
 description: "A single layer of molybdenum disulfide in a cavity reflected a narrow band of light whose colour shifted by 30 nanometres when a voltage was applied, which makes a pixel that needs no liquid crystal."
 ---
 
-A mirror reflects the light that falls on it, and a mirror thin enough to be a single layer of atoms reflects a colour that depends on the layer's own resonances. A display that tuned those resonances with a voltage would need no polariser and no liquid crystal, which are the parts that waste the light.
+A mirror reflects the light that falls on it, and a mirror thin enough to be a single layer of atoms reflects a colour that depends on the layer's own resonances. A display that tuned those resonances with a voltage would need no polarizer and no liquid crystal, which are the parts that waste the light.
 
 An experiment reported in *Science* on 28 July placed a monolayer of molybdenum disulfide inside a cavity of two dielectric mirrors and applied a voltage across a gate. The authors measured the reflection spectrum and the shift of its peak.
 
-Six hundred and twenty nanometres was the peak with a width of 20, and a gate voltage of 4 volts moved it to 590. The authors report a contrast of 60 per cent between the on and off states, which is what a pixel needs and what a liquid crystal reaches only with two polarisers in the path.
+Six hundred and twenty nanometres was the peak with a width of 20, and a gate voltage of 4 volts moved it to 590. The authors report a contrast of 60 per cent between the on and off states, which is what a pixel needs and what a liquid crystal reaches only with two polarizers in the path.
 
 Shifts come from the exciton, since the voltage fills the layer with electrons that screen its binding. The authors show that the peak moved with the carrier density and not with the temperature, which rules out heating. A cavity is what narrows the band, since the monolayer outside one reflected a band of 60 nanometres. The authors report that a cavity with a higher finesse gave a width of 8, which is the colour purity that a display would want and which the eye can tell from 20.
 

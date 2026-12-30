@@ -6,7 +6,7 @@ categories: [science]
 description: "Raising the water table on drained peatland cut carbon dioxide loss by 88 per cent within three years, with methane emissions rising enough to cancel a fifth of the gain."
 ---
 
-Drained peatland is a small share of the land surface and a large share of the carbon budget, since a bog that has been drained for grazing oxidises the peat it accumulated over millennia. A paper in *Nature Climate Change* on 15 July reports that raising the water table back to the surface stopped 88 per cent of that loss within three years.
+Drained peatland is a small share of the land surface and a large share of the carbon budget, since a bog that has been drained for grazing oxidizes the peat it accumulated over millennia. A paper in *Nature Climate Change* on 15 July reports that raising the water table back to the surface stopped 88 per cent of that loss within three years.
 
 The experiment covered 24 sites in six countries, with paired drained and rewetted plots and eddy covariance towers measuring the carbon dioxide flux continuously. Rewetting raised the water table from 40 centimetres below the surface to 5 above, and the flux changed sign in the second year at 19 of the 24 sites. Each plot was 30 metres across, with a 10-metre buffer between treatments.
 

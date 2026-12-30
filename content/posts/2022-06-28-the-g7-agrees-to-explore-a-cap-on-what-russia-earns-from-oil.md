@@ -6,7 +6,7 @@ categories: [economy]
 description: "Leaders at Schloss Elmau said they would design a mechanism to keep Russian crude flowing while limiting the revenue, and they promised to cover Ukraine's budget shortfall."
 ---
 
-Leaders of the seven largest economies met at Schloss Elmau in Bavaria on 26 and 27 June and agreed to examine a cap on the price paid for Russian oil, a mechanism designed to keep barrels flowing to the world market while reducing the money that Moscow collects. The communique said that the group would work with the European Union and with partners to design the scheme, and it did not specify a price or a date. The summit also promised to cover Ukraine's budget shortfall and to organise a conference on reconstruction.
+Leaders of the seven largest economies met at Schloss Elmau in Bavaria on 26 and 27 June and agreed to examine a cap on the price paid for Russian oil, a mechanism designed to keep barrels flowing to the world market while reducing the money that Moscow collects. The communique said that the group would work with the European Union and with partners to design the scheme, and it did not specify a price or a date. The summit also promised to cover Ukraine's budget shortfall and to organize a conference on reconstruction.
 
 The idea behind the cap is that a ban reduces supply and raises prices for everyone, while a cap reduces revenue and leaves the barrels in circulation. To work, it needs the cooperation of insurers and shippers, most of which are based in London and in the European Union, and it needs buyers in India and China to accept a discount. Officials said the mechanism would rely on the services that make a cargo insurable rather than on the willingness of governments to enforce it at the point of sale.
 

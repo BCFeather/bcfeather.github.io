@@ -3,7 +3,7 @@ slug: "b-cells-keep-mutating-for-eighteen-months-after-a-mild-infection"
 title: "B cells keep mutating for eighteen months after a mild infection"
 date: "2025-10-26T09:20:00+08:00"
 categories: [science]
-description: "Sequencing of memory B cells from 38 convalescent donors shows continued somatic mutation and a broadening of the Spike epitopes recognised at 18 months."
+description: "Sequencing of memory B cells from 38 convalescent donors shows continued somatic mutation and a broadening of the Spike epitopes recognized at 18 months."
 ---
 
 Antibody levels fall after an infection and the protection does not fall with them at the same rate, which is the observation that made memory B cells interesting. The cells keep refining their receptors in the germinal centre, and the question is how long that process runs and whether it converges on the same epitopes in everyone.

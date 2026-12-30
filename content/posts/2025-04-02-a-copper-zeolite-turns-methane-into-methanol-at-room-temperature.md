@@ -6,7 +6,7 @@ categories: [science]
 description: "Copper sites confined in a small-pore zeolite convert methane to methanol at 25 degrees with 78 per cent selectivity, which is the step that has kept the reaction above 200."
 ---
 
-Methane is the cheapest carbon feedstock and the hardest to functionalise, because the C-H bond takes 439 kilojoules per mole to break and the product, methanol, is easier to oxidise than the starting material. Industry therefore goes through syngas at 800 degrees, and a direct route at low temperature has been a target for three decades.
+Methane is the cheapest carbon feedstock and the hardest to functionalize, because the C-H bond takes 439 kilojoules per mole to break and the product, methanol, is easier to oxidize than the starting material. Industry therefore goes through syngas at 800 degrees, and a direct route at low temperature has been a target for three decades.
 
 The authors confined copper dimers inside a small-pore zeolite of the chabazite family, activated the material in oxygen at 400 degrees, and passed a mixture of methane and steam over it at 25 degrees, as reported in *Science* on 1 April 2025. The confinement holds the dimer at a Cu-Cu distance of 2.4 angstroms, which the paper establishes by X-ray absorption and by a calculation of the active site.
 

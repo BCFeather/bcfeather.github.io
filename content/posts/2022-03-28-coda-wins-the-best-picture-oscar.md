@@ -12,7 +12,7 @@ A leaner ceremony followed. The academy had cut eight awards from the broadcast,
 
 Regina Hall and Wanda Sykes and Amy Schumer hosted, and they made jokes about the academy. The show included a tribute to the Ukrainian people, and the academy said it would help the refugees. The ceremony included a moment of silence for the war. Eight awards were handed out before the broadcast. The show opened with a tribute to the year's films and had three hosts.
 
-Will Smith slapped Chris Rock on stage after a joke about his wife, and the academy said it would review the incident. He won best actor 20 minutes later and apologised in his speech. The confrontation complicated the film's achievement and left the academy with a disciplinary question that could not be answered by the evening's awards. Its response would test whether the rules applied consistently during a live broadcast as well as afterwards.
+Will Smith slapped Chris Rock on stage after a joke about his wife, and the academy said it would review the incident. He won best actor 20 minutes later and apologized in his speech. The confrontation complicated the film's achievement and left the academy with a disciplinary question that could not be answered by the evening's awards. Its response would test whether the rules applied consistently during a live broadcast as well as afterwards.
 
 Ratings had fallen for four years, and the academy was already considering further changes to the format. The decision to present eight awards before the broadcast had been intended to shorten the show, yet the ceremony still ran for three hours and 40 minutes. The 15.4 million audience made the balance between an honour for the industry and a programme for a mass audience especially difficult.
 

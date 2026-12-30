@@ -3,7 +3,7 @@ slug: "an-engineered-petase-digests-bottle-plastic-at-room-temperature"
 title: "An engineered PETase digests bottle plastic at room temperature"
 date: "2026-02-03T17:30:00+08:00"
 categories: [science]
-description: "Four mutations widen the active-site cleft and lift the depolymerisation rate of PET to 3.4 grams per milligram of enzyme per hour at 30 °C, which is the range a washing-machine-sized reactor could use."
+description: "Four mutations widen the active-site cleft and lift the depolymerization rate of PET to 3.4 grams per milligram of enzyme per hour at 30 °C, which is the range a washing-machine-sized reactor could use."
 ---
 
 Enzymes that cut the ester bonds in polyethylene terephthalate have been known since a Japanese group found one on a bacterium that lived in a bottle-recycling plant, and the obstacle to using them has been speed at ambient temperature. Industrial hydrolysis runs at 70 °C in alkali, where the plastic softens and the enzyme would denature, so the two processes have had to be kept apart.
@@ -16,4 +16,4 @@ Product inhibition is the second constraint and the paper addresses it. Terephth
 
 Stability at temperature is what the industrial route needs and what this variant does not yet supply. The melting point rose by 8 °C, to 62 °C, which is an improvement and still short of the 70 °C that would let an enzyme replace the alkaline step in an existing plant. A process that runs at 30 °C needs a new plant rather than a retrofit.
 
-What the result changes is the economics of the feedstock. Enzymatic hydrolysis yields monomers that can be repolymerised into food-grade plastic, which mechanical recycling cannot do without a purity the sorting stream does not reach. A cost per tonne that competes with virgin resin is the number a plant would need and the paper does not provide one.
+What the result changes is the economics of the feedstock. Enzymatic hydrolysis yields monomers that can be repolymerized into food-grade plastic, which mechanical recycling cannot do without a purity the sorting stream does not reach. A cost per tonne that competes with virgin resin is the number a plant would need and the paper does not provide one.

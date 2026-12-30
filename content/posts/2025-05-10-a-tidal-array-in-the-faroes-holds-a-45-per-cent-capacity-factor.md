@@ -21,4 +21,4 @@ Maintenance was the cost that mattered, with a remotely operated vehicle servici
 Environmental monitoring ran alongside, with seal tagging and a benthic survey before and after installation. No change in seal transit was detectable, and the authors note that the survey could not resolve an effect smaller than 10 per cent.
 The benthic survey did record a shift in the coarse fraction of the sediment downstream of the third machine, and the authors attribute it to scour rather than to the rotors, though they cannot separate the two.
 
-Economics remain the barrier, since the levelised cost is 210 euros a megawatt hour against 60 for wind on the same islands. The authors argue that the comparison omits storage, and that a predictable 45 per cent displaces the battery a wind farm of the same size would need.
+Economics remain the barrier, since the levelized cost is 210 euros a megawatt hour against 60 for wind on the same islands. The authors argue that the comparison omits storage, and that a predictable 45 per cent displaces the battery a wind farm of the same size would need.

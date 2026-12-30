@@ -10,7 +10,7 @@ Bread wheat is a hybrid of three grasses and carries three genomes, and the trai
 
 The authors assembled chromosome 1D from 40 landraces and 12 wild relatives and traced a 400-kilobase haplotype that appears in every bread wheat they sequenced, as reported in *Nature Plants* on 21 January 2025. The block contains a glutenin gene with a duplicated cysteine residue, which is the feature that builds the extra cross-link.
 
-Duplication of a cysteine adds a cross-link that raises dough elasticity by 30 per cent in a mixograph, which is the measurement a miller would recognise. The same block carries no yield penalty in the 40 landraces, which is unusual for an introgression of this size.
+Duplication of a cysteine adds a cross-link that raises dough elasticity by 30 per cent in a mixograph, which is the measurement a miller would recognize. The same block carries no yield penalty in the 40 landraces, which is unusual for an introgression of this size.
 
 Timing comes from the haplotype's diversity, which is consistent with a single event 8,000 years ago in the Fertile Crescent. The donor is a wild *Aegilops* population that still grows on the same hillsides, and the authors identify three accessions carrying an identical block at the locus.
 A mixograph curve from a landrace carrying the block rises 30 per cent higher than one without it, and the authors repeat the measurement on flour milled from a glasshouse grow-out to remove the field variation.

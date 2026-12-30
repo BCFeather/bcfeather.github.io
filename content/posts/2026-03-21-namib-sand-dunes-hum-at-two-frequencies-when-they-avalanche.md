@@ -10,7 +10,7 @@ Sand sliding down the lee face of a Namib dune radiates a tone near 92 hertz, an
 
 A booming dune has been described in travellers' accounts since Marco Polo, and the sound has usually been attributed to a single resonant layer a few centimetres below the surface. The new recordings show that the sliding sheet and the stationary sand under it vibrate at separate frequencies, with the deeper layer locked to a wavelength set by the dune's own grain size.
 
-The mechanism is a feedback between grain collisions and the acoustic field they create. Once a shear layer begins to move, collisions synchronise the grains into a coherent wave that travels faster than the sand slides, and the wave in turn organises the collisions, so the emission narrows to a line instead of a hiss.
+The mechanism is a feedback between grain collisions and the acoustic field they create. Once a shear layer begins to move, collisions synchronize the grains into a coherent wave that travels faster than the sand slides, and the wave in turn organizes the collisions, so the emission narrows to a line instead of a hiss.
 
 Depth decides pitch. The surface layer, a few grains thick, carries a short wavelength and sings high, at 128 hertz in this dune, while the compacted sand below carries a longer one at 92 hertz. Which of the two dominates a recording depends on how far the microphone sits from the slip face and on how much of the surface is moving.
 

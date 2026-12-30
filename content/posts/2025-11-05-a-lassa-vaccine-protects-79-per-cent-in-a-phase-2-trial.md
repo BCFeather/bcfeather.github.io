@@ -6,9 +6,9 @@ categories: [science]
 description: "A single dose of a measles-vectored Lassa vaccine reduced laboratory-confirmed cases by 79 per cent across two seasons in Nigeria and Sierra Leone."
 ---
 
-Lassa fever kills several thousand people a year in West Africa. Among hospitalised patients the case fatality runs to 15 per cent. The reservoir is a rodent, so elimination is not on the table, and a vaccine has been on the priority list of the coalition that funds outbreak products since 2017. Two candidates have reached trials, and neither had efficacy data until now.
+Lassa fever kills several thousand people a year in West Africa. Among hospitalized patients the case fatality runs to 15 per cent. The reservoir is a rodent, so elimination is not on the table, and a vaccine has been on the priority list of the coalition that funds outbreak products since 2017. Two candidates have reached trials, and neither had efficacy data until now.
 
-The trial randomised 4,800 adults in Nigeria and Sierra Leone to a single dose of a vaccine built on a measles vector carrying the Lassa glycoprotein, or to a comparator vaccine, and followed them through two dry seasons, according to the report in *The Lancet* on 4 November 2025. Diagnosis required a positive polymerase chain reaction, which matters because the clinical case definition overlaps with malaria and typhoid in the same clinics.
+The trial randomized 4,800 adults in Nigeria and Sierra Leone to a single dose of a vaccine built on a measles vector carrying the Lassa glycoprotein, or to a comparator vaccine, and followed them through two dry seasons, according to the report in *The Lancet* on 4 November 2025. Diagnosis required a positive polymerase chain reaction, which matters because the clinical case definition overlaps with malaria and typhoid in the same clinics.
 
 Laboratory-confirmed cases numbered 21 in the vaccinated group against 99 in the control group, which gives an efficacy of 79 per cent with a confidence interval of 61 to 89. Severe cases fell by 84 per cent, and there were no deaths among the vaccinated cases against nine in the control arm. The effect was present in both countries and in both seasons, which is the consistency a single-site trial cannot show.
 

@@ -8,7 +8,7 @@ description: "Zoliflodacin cured 91 per cent of urogenital gonorrhoea infections
 
 Gonorrhoea has acquired resistance to every antibiotic deployed against it, and the current regimen is a single injection of ceftriaxone that has already lost efficacy in parts of Asia. An oral drug with a new target would take pressure off the last reliable injectable.
 
-The trial randomised 930 participants with urogenital gonorrhoea across five countries to a single 3-gram oral dose of zoliflodacin or to the standard injection, as reported in *The Lancet* on 27 September 2025. Two-thirds of the participants were men, and 40 per cent had had a previous infection, which is the group in which a new oral option matters most. The primary endpoint was cure at day six by culture.
+The trial randomized 930 participants with urogenital gonorrhoea across five countries to a single 3-gram oral dose of zoliflodacin or to the standard injection, as reported in *The Lancet* on 27 September 2025. Two-thirds of the participants were men, and 40 per cent had had a previous infection, which is the group in which a new oral option matters most. The primary endpoint was cure at day six by culture.
 
 Cure was 91 per cent in the oral arm and 96 per cent in the injected arm, which met the prespecified non-inferiority margin of 12 percentage points with room to spare. The 5-point gap is the number regulators will argue about, since a wide non-inferiority margin can hide a real difference and a narrow one demands a larger trial.
 

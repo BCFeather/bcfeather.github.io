@@ -6,7 +6,7 @@ categories: [science]
 description: "DNA preserved in the hardened plaque of 46 skeletons shows cereal farmers still gathering wild tubers and nuts two thousand years after they settled."
 ---
 
-Farming is usually told as a replacement, with domesticated grain arriving and the wild larder going out of use. Bone chemistry has never supported so clean a story, because the isotopes of a settled farmer and a mobile forager overlap in most temperate settings. What a skeleton ate is legible in a more direct place: the mineralised plaque on the teeth, which traps plant fragments and the DNA inside them.
+Farming is usually told as a replacement, with domesticated grain arriving and the wild larder going out of use. Bone chemistry has never supported so clean a story, because the isotopes of a settled farmer and a mobile forager overlap in most temperate settings. What a skeleton ate is legible in a more direct place: the mineralized plaque on the teeth, which traps plant fragments and the DNA inside them.
 
 The authors sampled calculus from 46 skeletons at four sites in the Zagros foothills, spanning 7,600 to 5,600 years before the present, and sequenced the plant DNA in each sample with a metabarcoding approach, as reported in *Nature Ecology and Evolution* on 3 October 2025. Contamination was controlled with extraction blanks and with a damage model that scores the deamination pattern at the ends of reads, which is the signature that separates ancient molecules from laboratory DNA.
 

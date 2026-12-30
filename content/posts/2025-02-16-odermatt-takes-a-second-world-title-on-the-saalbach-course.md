@@ -6,7 +6,7 @@ categories: [sport]
 description: "Marco Odermatt won the world championship giant slalom by 1.02 seconds on a course that had been watered overnight, his second title of the fortnight."
 ---
 
-A world championship giant slalom is decided on a surface that changes between runs, and the organisers at Saalbach watered the course overnight to make it hold. A hard surface rewards a skier who can carry speed across the fall line rather than one who brakes into each gate.
+A world championship giant slalom is decided on a surface that changes between runs, and the organizers at Saalbach watered the course overnight to make it hold. A hard surface rewards a skier who can carry speed across the fall line rather than one who brakes into each gate.
 
 Odermatt led the first run by 0.42 seconds and extended the margin to 1.02 in the second, as the results from the International Ski Federation show for 15 February 2025. He took the super-G title nine days earlier on the same hill.
 
@@ -20,4 +20,4 @@ Equipment mattered less than usual, since the top six all ran the same ski model
 Whether this form transfers to the overall World Cup is the season's larger question, and Odermatt leads that standings by 340 points with eight races left. A championship is one race against a field that has tapered, and the circuit is 38 starts against men who have not.
 He has now won four of the last six giant slaloms on the circuit, a run nobody has matched since Hirscher retired, while the remaining races suit him less than the championship hill did.
 
-Saalbach will host the 2029 championships, and the organisers have said the course will be shortened by 80 metres because the finish area cannot hold the crowd that a Saturday race now draws.
+Saalbach will host the 2029 championships, and the organizers have said the course will be shortened by 80 metres because the finish area cannot hold the crowd that a Saturday race now draws.

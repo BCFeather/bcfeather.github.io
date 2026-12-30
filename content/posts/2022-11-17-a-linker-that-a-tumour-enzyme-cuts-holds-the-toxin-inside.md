@@ -8,7 +8,7 @@ description: "A linker that a tumour's own enzyme cuts released the drug only af
 
 An antibody that carries a toxin should deliver it to a tumour and leave the rest of the body alone, and the linker between the two decides whether that happens. A linker that is cut in the blood releases the toxin early, and one that is too stable releases it never.
 
-Work in *Science* on 10 November built a conjugate with a linker that a protease inside a cancer cell recognises and tested it in mice with a tumour that the antibody targets. The authors measured the drug in the plasma, the tumour and the tissue that the antibody also binds.
+Work in *Science* on 10 November built a conjugate with a linker that a protease inside a cancer cell recognizes and tested it in mice with a tumour that the antibody targets. The authors measured the drug in the plasma, the tumour and the tissue that the antibody also binds.
 
 Ten times the plasma level at 48 hours was what the tumour held, and the authors report that a conjugate with a stable linker held half of that. A mouse tolerated twice the dose, which the authors report as the therapeutic window.
 

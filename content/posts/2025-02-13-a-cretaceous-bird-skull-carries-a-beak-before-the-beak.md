@@ -6,9 +6,9 @@ categories: [science]
 description: "A 66-million-year-old skull from Antarctica preserves a bony beak covered by a horny sheath, which pushes the origin of the modern bird bill back by 20 million years."
 ---
 
-A bird's bill is bone wrapped in keratin, and the keratin does not fossilise, so the fossil record has been a sequence of bones with the sheath inferred. The inference has been wrong in both directions, and a specimen that preserves the two layers together would settle a long argument about when the modern bill appeared.
+A bird's bill is bone wrapped in keratin, and the keratin does not fossilize, so the fossil record has been a sequence of bones with the sheath inferred. The inference has been wrong in both directions, and a specimen that preserves the two layers together would settle a long argument about when the modern bill appeared.
 
-The skull came from a new specimen of a vegaviid from Seymour Island, collected in 2022 and prepared over 18 months, and the authors describe it in *Nature* on 12 February 2025. The specimen is 66 million years old and preserves the rhamphotheca as a mineralised film over the premaxilla, which is the layer that a bone-only reconstruction would have missed.
+The skull came from a new specimen of a vegaviid from Seymour Island, collected in 2022 and prepared over 18 months, and the authors describe it in *Nature* on 12 February 2025. The specimen is 66 million years old and preserves the rhamphotheca as a mineralized film over the premaxilla, which is the layer that a bone-only reconstruction would have missed.
 
 Bill shape is short, deep and hooked, with a bony core 40 per cent smaller than the sheath that covers it. That ratio is the key measurement, since a reconstruction from bone alone would have produced a bill a third too small and a different feeding ecology.
 The sheath is thickest along the culmen, reaching 1.2 millimetres where the bone beneath is 0.6, a ratio that matches a modern gull and sits well above the thin film that a bacterial mat would leave.

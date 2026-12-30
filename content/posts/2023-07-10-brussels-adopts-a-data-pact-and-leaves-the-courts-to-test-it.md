@@ -12,7 +12,7 @@ The decision rests on an executive order that Washington issued in October 2022,
 
 Those limits are the fragile part. The order applies to the intelligence community by policy rather than by statute, and a future president can narrow or revoke it, which is precisely the ground on which the Court of Justice annulled the two earlier arrangements. It struck down the safe harbour in 2015 and privacy shield in 2020 on the reasoning that American law did not give Europeans a remedy, and neither ruling turned on the promises the executive branch had made.
 
-Max Schrems, the Austrian lawyer whose complaints produced both judgments, said within hours that the new framework would fail for the same reasons and that a challenge was being prepared. His organisation has won twice by arguing that a promise from one branch of government cannot substitute for a right that a court can enforce.
+Max Schrems, the Austrian lawyer whose complaints produced both judgments, said within hours that the new framework would fail for the same reasons and that a challenge was being prepared. His organization has won twice by arguing that a promise from one branch of government cannot substitute for a right that a court can enforce.
 
 Companies will use the decision immediately, because the alternative is a set of standard contractual clauses that require an assessment of each transfer and a paper trail that regulators have begun to audit. The commission paired the decision with a commitment to review it after a year, and with a promise to defend it in court, which is where the substance of the arrangement will be settled rather than in Brussels.
 

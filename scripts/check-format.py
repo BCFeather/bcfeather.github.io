@@ -68,9 +68,10 @@ ALLOW_LEAD = ("un", "in", "im", "il", "ir", "non", "pre", "post", "over",
               "sub", "super")
 # Whole words whose -ise is not a suffix; the leading prefix hides the stem.
 ALLOW_WORDS = ("immunocompromised", "immunocompromise", "uncompromised",
-               "braise", "braises", "braised", "braising")
+               "braise", "braises", "braised", "braising", "anise", "malaise")
 # Proper names that carry an -ise ending.
-PROPER_NAMES = ("scalise",)
+PROPER_NAMES = ("scalise", "madise", "moise", "qaiser", "gangdise",
+                "insoumise", "camarguaise", "exomiser")
 
 
 def stem_is_allowed(low):

@@ -6,7 +6,7 @@ categories: [news]
 description: "Reports that American intelligence agencies were ordered to focus on Greenland pushed Copenhagen to summon Washington's envoy and Greenland's government to restate that the island is not for sale."
 ---
 
-Reports on 5 May that American intelligence agencies had been directed to concentrate on Greenland, including on Danish officials and on the island's infrastructure, turned a territorial ambition into a collection problem. The directive was reported to cover signals and human intelligence and to name targets such as ports, airports and mineral sites; the office of the director of national intelligence criticised the disclosure, and Denmark's foreign ministry summoned the American charge d'affaires.
+Reports on 5 May that American intelligence agencies had been directed to concentrate on Greenland, including on Danish officials and on the island's infrastructure, turned a territorial ambition into a collection problem. The directive was reported to cover signals and human intelligence and to name targets such as ports, airports and mineral sites; the office of the director of national intelligence criticized the disclosure, and Denmark's foreign ministry summoned the American charge d'affaires.
 
 Greenland is not a colony in the sense the word had in 1953, when it became a county of Denmark, nor a sovereign state in the sense its 56,000 people have been promised. The self-rule act of 2009 gives the Naalakkersuisut control over most domestic affairs, leaves foreign and security policy in Copenhagen's hands, and sets out a procedure by which Greenland may open negotiations on independence, subject to a referendum and to Danish consent.
 

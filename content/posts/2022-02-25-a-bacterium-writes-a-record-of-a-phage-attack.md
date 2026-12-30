@@ -6,7 +6,7 @@ categories: [science]
 description: "A CRISPR system stored a fragment of a phage in the order the infection unfolded, which turns the bacterial immune memory into a log of what the cell met and when."
 ---
 
-A bacterium that survives a phage keeps a fragment of the virus in a CRISPR array and uses it to recognise the next attack. The array grows at one end, and the order of the spacers has been read as a record of past encounters without a test of the timing.
+A bacterium that survives a phage keeps a fragment of the virus in a CRISPR array and uses it to recognize the next attack. The array grows at one end, and the order of the spacers has been read as a record of past encounters without a test of the timing.
 
 Work in *Science* on 17 February infected a culture with two phages in sequence and sequenced the array after each step. The authors also varied the interval and the dose to see how the record changed.
 

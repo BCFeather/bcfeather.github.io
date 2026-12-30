@@ -3,10 +3,10 @@ slug: "cryo-em-structure-shows-how-gpr158-binds-an-rgs-signaling-complex"
 title: "Cryo-EM structure shows how the orphan receptor GPR158 binds an RGS signaling complex"
 date: "2022-01-10T11:05:00+08:00"
 categories: [science]
-description: "Cryo-electron microscopy structures of the brain receptor GPR158 reveal a phospholipid-stabilised homodimer and the docking geometry of an RGS signaling complex in *Science*."
+description: "Cryo-electron microscopy structures of the brain receptor GPR158 reveal a phospholipid-stabilized homodimer and the docking geometry of an RGS signaling complex in *Science*."
 ---
 
-Writing in *Science*, the group used single-particle cryo-electron microscopy to determine structures of human GPR158 alone and bound to the RGS7-Gβ5 signaling complex at average resolutions of 3.4 and 3.3 angstroms. GPR158 is an orphan G protein-coupled receptor highly expressed in the brain, where it controls synapse formation and function and has been linked to mood, cognition and carcinogenesis. The structures show a homodimer stabilised by a pair of phospholipids and an extracellular Cache domain, an unusual ligand-binding fold in the GPCR family.
+Writing in *Science*, the group used single-particle cryo-electron microscopy to determine structures of human GPR158 alone and bound to the RGS7-Gβ5 signaling complex at average resolutions of 3.4 and 3.3 angstroms. GPR158 is an orphan G protein-coupled receptor highly expressed in the brain, where it controls synapse formation and function and has been linked to mood, cognition and carcinogenesis. The structures show a homodimer stabilized by a pair of phospholipids and an extracellular Cache domain, an unusual ligand-binding fold in the GPCR family.
 
 Canonical GPCR signaling runs through heterotrimeric G proteins, while RGS proteins terminate it by deactivating those G proteins. GPR158 instead associates tightly with the neuronal RGS7-Gβ5 complex, and binding to the receptor potentiates RGS activity, so the pair regulates cyclic AMP homeostasis and neuronal excitability. The structural basis of this unusual partnership was unknown, and the orphan receptor's ligand and activation mechanism remain unresolved.
 

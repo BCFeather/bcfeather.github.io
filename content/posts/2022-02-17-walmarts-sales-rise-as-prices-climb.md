@@ -12,7 +12,7 @@ Costs moved faster than prices, and the two items that account for the gap are t
 
 A retailer that sells more food and less clothing reports a higher revenue and a lower margin at the same time, because food is the category that carries the traffic and general merchandise is the category that carries the profit. The 2 per cent of price increase was not enough to cover a freight bill that had risen by a billion dollars, and the guidance said so before the quarter closed.
 
-The cautious forecast recognised that the coming year would not reproduce the same mix of locked-down shopping and government support. Profit was expected to fall about 1 per cent while sales rose 3 per cent, a combination that put the burden on costs rather than on demand. Fuel, wages and freight would all have to be managed before an increase in revenue could produce an equivalent increase in earnings.
+The cautious forecast recognized that the coming year would not reproduce the same mix of locked-down shopping and government support. Profit was expected to fall about 1 per cent while sales rose 3 per cent, a combination that put the burden on costs rather than on demand. Fuel, wages and freight would all have to be managed before an increase in revenue could produce an equivalent increase in earnings.
 
 Inventory and labour were the operational tests. Hiring 100,000 workers could improve availability and service, but only if the extra hours generated enough sales to cover the wage bill. Similarly, keeping shelves full protected market share while tying up cash in goods that might sell more slowly as consumers shifted back towards services.
 

@@ -13,7 +13,7 @@ The site sits on the Wadden Sea coast, where a 400-hectare polder was breached i
 Sediment accretion reached 12 millimetres a year inside the breached area against 3 millimetres in the control, while the local sea has risen 2.6 millimetres a year over the same period. The marsh surface is therefore gaining on the water, which is the condition a coastal defence needs.
 The survey also measured surface elevation with a lidar flown each autumn, which confirms that the gain is real deposition rather than an artefact of the plates sinking into soft mud, a correction the earlier studies in the Wadden Sea did not apply.
 
-Colonisation followed a predictable order, with glasswort arriving in the first season and cordgrass by the third. Root density at the surface reached 8 per cent by volume, which is the property that holds the sediment in place and turns a mudflat into a marsh.
+Colonization followed a predictable order, with glasswort arriving in the first season and cordgrass by the third. Root density at the surface reached 8 per cent by volume, which is the property that holds the sediment in place and turns a mudflat into a marsh.
 
 Engineered breach is what separates a managed realignment from a failure, and the paper describes a 200-metre gap with a sill at mean high water so that only the upper tide enters. That detail is what separates a managed realignment from a failure, and it is the part a coastal engineer would copy.
 

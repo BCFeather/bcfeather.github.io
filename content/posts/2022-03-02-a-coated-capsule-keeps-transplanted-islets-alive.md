@@ -12,7 +12,7 @@ In a study reported in *Science Advances* on 25 February a capsule of 600 microm
 
 Six months after implantation the grafts in the coated capsules were releasing insulin at a tenth of the rate of a healthy pancreas, which held the blood glucose of the diabetic mice below 11 millimoles per litre. Uncoated capsules of the same size had scarred and failed by week six. The animals gained weight at the rate of a non-diabetic control, which the authors report as a secondary measure.
 
-Protein adsorption is what the coat prevents, since a fluorescence measurement showed that the coated surface bound a twentieth of the fibrinogen that the uncoated one did. Fibrinogen is the protein that macrophages recognise, and the fibrous layer over the coated capsules was 20 micrometres thick against 150 for the controls. Adsorption is the first event of the foreign-body response, so a surface that resists it delays everything downstream.
+Protein adsorption is what the coat prevents, since a fluorescence measurement showed that the coated surface bound a twentieth of the fibrinogen that the uncoated one did. Fibrinogen is the protein that macrophages recognize, and the fibrous layer over the coated capsules was 20 micrometres thick against 150 for the controls. Adsorption is the first event of the foreign-body response, so a surface that resists it delays everything downstream.
 
 Oxygen is the limit that the capsule still faces, and the authors report that the centre of a 600-micrometre capsule carried a third of the oxygen at its surface. A thinner capsule would diffuse better and hold fewer islets, and the authors calculate that 400 micrometres is the compromise.
 

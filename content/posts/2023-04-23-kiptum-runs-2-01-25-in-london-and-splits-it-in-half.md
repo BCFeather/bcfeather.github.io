@@ -10,7 +10,7 @@ Kelvin Kiptum won the London Marathon on 23 April in 2 hours, 1 minute and 25 se
 
 The split is the part of the run that coaches will study, since most marathon records are set by going out hard and holding on with a small slowdown in the last ten kilometres. Kiptum ran the first half in about 61 minutes and the second in about 60, a distribution that coaches treat as evidence of unused capacity.
 
-Pacing groups explain why the pattern is rare in a big-city race, since the organisers send out pacemakers to carry a group to a target time and a runner who leaves the group runs alone into the wind. Athletes who run this way are usually the ones whose target is faster than the organisers had planned for.
+Pacing groups explain why the pattern is rare in a big-city race, since the organizers send out pacemakers to carry a group to a target time and a runner who leaves the group runs alone into the wind. Athletes who run this way are usually the ones whose target is faster than the organizers had planned for.
 
 A flat course and a cool day help without explaining the time, since London is fast and the field was strong enough to keep the pace honest for thirty kilometres. The same conditions were present the year before without producing this time.
 

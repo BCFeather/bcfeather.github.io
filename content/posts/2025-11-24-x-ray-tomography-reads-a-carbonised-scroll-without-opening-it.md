@@ -1,6 +1,6 @@
 ---
 slug: "x-ray-tomography-reads-a-carbonised-scroll-without-opening-it"
-title: "X-ray tomography reads a carbonised scroll without opening it"
+title: "X-ray tomography reads a carbonized scroll without opening it"
 date: "2025-11-24T09:40:00+08:00"
 categories: [science]
 description: "Phase-contrast imaging at 3-micrometre resolution resolves the letter layers of a Herculaneum scroll, which a language model then turns into running Greek text."

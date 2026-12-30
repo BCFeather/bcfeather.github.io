@@ -19,4 +19,4 @@ A second cohort of 60 patients with muscle-invasive disease was tested separatel
 
 Cost is the commercial obstacle, and a sequencing assay at 300 dollars a test compares with 800 for a cystoscopy in the Dutch system. The arithmetic favours the test only if it replaces the scope rather than preceding it, and no trial has yet shown that a negative test is safe to act on.
 
-A randomised trial in which a negative test postpones the scope by a year is the design that would settle the question, and the authors report one being planned across four countries with a target of 2,400 patients.
+A randomized trial in which a negative test postpones the scope by a year is the design that would settle the question, and the authors report one being planned across four countries with a target of 2,400 patients.

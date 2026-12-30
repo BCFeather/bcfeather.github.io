@@ -6,7 +6,7 @@ categories: [news]
 description: "The Reserve Bank said on 19 May that it would take the highest denomination note out of circulation, that the notes would stay legal tender, and that holders had until 30 September to deposit or exchange them."
 ---
 
-The Reserve Bank of India said on 19 May that it would withdraw the 2,000-rupee note from circulation, seven years after introducing it in the weeks following the demonetisation of 2016. The note will remain legal tender, which means it can still be spent, but banks have been asked to stop issuing it and the public has until 30 September to deposit or exchange holdings. The announcement was made in a short statement that gave no reason beyond a clean note policy and the end of the note's useful life.
+The Reserve Bank of India said on 19 May that it would withdraw the 2,000-rupee note from circulation, seven years after introducing it in the weeks following the demonetization of 2016. The note will remain legal tender, which means it can still be spent, but banks have been asked to stop issuing it and the public has until 30 September to deposit or exchange holdings. The announcement was made in a short statement that gave no reason beyond a clean note policy and the end of the note's useful life.
 
 Notes worth 3.62 lakh crore rupees were in circulation at the end of March, which is 10.8 per cent of the value of all banknotes, and the central bank says about 89 per cent of them were printed before March 2017. The introduction of the note in November 2016 was meant to replace the 500 and 1,000 rupee notes that were cancelled overnight, and the printing was heavy because the replacement notes were not ready. The 2,000 note thus filled a gap that the rest of the series has since closed.
 

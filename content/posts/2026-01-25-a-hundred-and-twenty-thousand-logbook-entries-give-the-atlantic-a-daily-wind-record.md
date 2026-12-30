@@ -3,12 +3,12 @@ slug: "a-hundred-and-twenty-thousand-logbook-entries-give-the-atlantic-a-daily-w
 title: "A hundred and twenty thousand logbook entries give the Atlantic a daily wind record"
 date: "2026-01-25T11:05:00+08:00"
 categories: [science]
-description: "Officers recorded wind several times a day for two centuries, and a digitised set of 3,000 voyages now supplies a daily field for the North Atlantic that shows the modern reanalysis understating winter variability."
+description: "Officers recorded wind several times a day for two centuries, and a digitized set of 3,000 voyages now supplies a daily field for the North Atlantic that shows the modern reanalysis understating winter variability."
 ---
 
 Logbooks kept by naval and merchant officers between 1680 and 1850 record wind direction and force several times a day, which is denser sampling than most modern observing networks achieved before satellites. Those books have been read by historians for the weather that ruined a battle, and a project reported in *Climate of the Past* on 25 January has read them for the field.
 
-The authors digitised a hundred and twenty thousand daily entries from three thousand voyages, converted the Beaufort descriptions used before the scale was standardised into wind speeds through a calibration on ships of known rig, and gridded the result into a daily field for the North Atlantic between 1680 and 1850. Each cell carries the ships that happened to be in it, so the field is sparse in the south and dense along the routes that carried sugar and coal.
+The authors digitized a hundred and twenty thousand daily entries from three thousand voyages, converted the Beaufort descriptions used before the scale was standardized into wind speeds through a calibration on ships of known rig, and gridded the result into a daily field for the North Atlantic between 1680 and 1850. Each cell carries the ships that happened to be in it, so the field is sparse in the south and dense along the routes that carried sugar and coal.
 
 The comparison with the twentieth-century reanalysis is where the result lies, and it does not favour the reanalysis. The historical field shows winter variability in the western Atlantic about 25 per cent larger than the reanalysis produces, and the discrepancy is systematic rather than noisy, which points to the reanalysis smoothing a variance that the ships measured directly.
 

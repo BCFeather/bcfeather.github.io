@@ -8,7 +8,7 @@ description: "A conjugate vaccine kept typhoid cases 78 per cent lower than cont
 
 Typhoid is a disease of contaminated water and of crowded housing, and a vaccine that lasts is the cheapest way to buy time while the pipes are fixed. The conjugate vaccines introduced in 2018 were tested for two years, which is shorter than the interval between outbreaks in most endemic districts.
 
-Researchers followed 28,000 children aged 9 months to 12 years in Blantyre for five years after a cluster-randomised campaign, and reported the results in *The Lancet Infectious Diseases* on 11 September 2025. Half the clusters received the vaccine and half received a hepatitis A control.
+Researchers followed 28,000 children aged 9 months to 12 years in Blantyre for five years after a cluster-randomized campaign, and reported the results in *The Lancet Infectious Diseases* on 11 September 2025. Half the clusters received the vaccine and half received a hepatitis A control.
 
 Cases of blood-culture-confirmed typhoid were 78 per cent lower in the vaccinated clusters over five years, and the confidence interval of 66 to 86 per cent excludes waning, which is the finding the trial was built to test. Efficacy measured in year five alone was 74 per cent, inside the same range and worth stating separately, because a declining point estimate is the first thing a sceptic looks for and a flat one is the answer.
 

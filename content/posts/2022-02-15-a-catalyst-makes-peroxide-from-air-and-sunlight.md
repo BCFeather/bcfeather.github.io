@@ -14,7 +14,7 @@ Peroxide reached 4 millimoles per litre in two hours, and the authors report tha
 
 Single atoms are what the catalyst needs, since a cluster of cobalt breaks the peroxide down as fast as it forms. The authors show with a microscope that the cobalt sits as isolated atoms and that a sample with clusters produced a tenth of the peroxide.
 
-Oxygen is the other half of the reaction, since the catalyst reduces the dissolved gas and oxidises water at the same time. The authors report that a solution purged of oxygen made nothing, which the report presents as the control.
+Oxygen is the other half of the reaction, since the catalyst reduces the dissolved gas and oxidizes water at the same time. The authors report that a solution purged of oxygen made nothing, which the report presents as the control.
 
 Light is the constraint, and the authors report that the powder used 4 per cent of the photons above the band gap. A reactor would need a concentrated source or a collector that tracks the sun, which the authors present as the engineering question.
 

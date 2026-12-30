@@ -6,7 +6,7 @@ categories: [science]
 description: "A decade of hyperspectral retrievals gives emission rates for 78 volcanoes that never make the news, and finds a fifth of them degassing more than the record showed."
 ---
 
-Volcano monitoring is organised around eruptions, because an eruption is what kills people and what a budget can be justified against. The sulphur dioxide that a quiet volcano releases is a proxy for the magma beneath it, and almost none of it is measured, since a ground-based spectrometer network covers fewer than a hundred cones worldwide.
+Volcano monitoring is organized around eruptions, because an eruption is what kills people and what a budget can be justified against. The sulphur dioxide that a quiet volcano releases is a proxy for the magma beneath it, and almost none of it is measured, since a ground-based spectrometer network covers fewer than a hundred cones worldwide.
 
 A hyperspectral instrument in low Earth orbit measures the sulphur dioxide column at a resolution of 3.5 by 5.5 kilometres, which is coarse enough that only the larger plumes are legible. The authors processed ten years of overpasses over 78 volcanoes with a retrieval that fits the plume geometry rather than assuming a vertical column, as reported in *Nature Geoscience* on 27 October 2025. Emission rates follow from the column and the wind speed at the plume height.
 

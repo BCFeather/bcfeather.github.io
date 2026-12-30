@@ -8,7 +8,7 @@ description: "A synthesis of 1,200 boreholes puts the subsurface biosphere at 10
 
 Most of the living carbon on Earth sits underground, in rock pores and in sediment that has not seen the surface for millions of years. The estimate has varied by three orders of magnitude because the sampling has been scattered across disciplines that do not share a method.
 
-The authors compiled 1,200 boreholes from 40 years of drilling, standardised the cell counts against a single staining protocol, and modelled the biomass by depth and lithology, as reported in *Nature Reviews Microbiology* on 23 March 2025. The dataset covers every continent and the ocean floor to 2.5 kilometres.
+The authors compiled 1,200 boreholes from 40 years of drilling, standardized the cell counts against a single staining protocol, and modelled the biomass by depth and lithology, as reported in *Nature Reviews Microbiology* on 23 March 2025. The dataset covers every continent and the ocean floor to 2.5 kilometres.
 
 Totals come to 2 to 6 times 10 to the 29 cells, 100 times the count in the surface ocean and about 15 per cent of the planet's living carbon. The uncertainty is a factor of three, down from a factor of 1,000 in the 1990s estimate.
 

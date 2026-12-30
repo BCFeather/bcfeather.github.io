@@ -6,7 +6,7 @@ categories: [science]
 description: "Lactylation of NBS1 at lysine 388 holds the repair complex together at double-strand breaks, and blocking the modification restores sensitivity to chemotherapy in mice."
 ---
 
-Tumours that burn glucose without oxygen accumulate lactate, and the connection between that metabolite and the repair of broken DNA has been suspected without a mechanism. Work reported in *Nature* on 3 July traces the link through a single lysine on NBS1, the protein that recognises DNA double-strand breaks and recruits the machinery that mends them.
+Tumours that burn glucose without oxygen accumulate lactate, and the connection between that metabolite and the repair of broken DNA has been suspected without a mechanism. Work reported in *Nature* on 3 July traces the link through a single lysine on NBS1, the protein that recognizes DNA double-strand breaks and recruits the machinery that mends them.
 
 Lactate attaches to NBS1 at lysine 388 as a lactyl group, and the modification is required for the MRE11-RAD50-NBS1 complex to assemble and for repair proteins to gather at the break. The authors identify TIP60 as the enzyme that writes the mark and HDAC3 as the one that removes it, giving the modification the writer-and-eraser pair that makes it a regulated switch rather than a bystander of metabolism.
 

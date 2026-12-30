@@ -8,7 +8,7 @@ description: "A metre-long swimming robot steers by changing the stiffness of it
 
 A metre-long robot that swims with an undulating body has crossed a tank planted with giant kelp without displacing the blades, a manoeuvre that propellers and rigid hulls cannot manage at any speed. The design changes the stiffness of the body along its length instead of the amplitude of the tail beat, which keeps the wake narrow and the thrust steady.
 
-Soft robots usually swim by bending a single elastomer spine with cables or pressurised channels, and the tail then sweeps a wide arc that stirs everything near it. This machine is built from fourteen segments of silicone with a shape-memory alloy wire running through each, so any section can be made rigid or slack within a fraction of a second.
+Soft robots usually swim by bending a single elastomer spine with cables or pressurized channels, and the tail then sweeps a wide arc that stirs everything near it. This machine is built from fourteen segments of silicone with a shape-memory alloy wire running through each, so any section can be made rigid or slack within a fraction of a second.
 
 Stiffness control is what lets the robot pass a kelp blade. When the body meets an obstacle, the segments ahead of the contact soften and the ones behind stiffen, which converts a head-on push into a lateral slide along the blade rather than a blow that would fold it. The group measured blade displacement with strain gauges taped to the stipes.
 

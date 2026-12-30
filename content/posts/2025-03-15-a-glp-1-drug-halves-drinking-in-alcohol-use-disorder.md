@@ -8,7 +8,7 @@ description: "A once-weekly GLP-1 agonist cut heavy drinking days from 19 to 9 a
 
 Patients have reported that a drug which reduces appetite also reduces drinking, and the anecdote has run ahead of the trial evidence. Plausibility rests on the same reward circuitry responding to food and to alcohol, which leaves open whether a controlled study would show it.
 
-Randomisation covered 240 adults with alcohol use disorder who received once-weekly semaglutide or placebo for 26 weeks alongside a brief behavioural intervention, as reported in *JAMA Psychiatry* on 14 March 2025. The primary endpoint was the number of heavy drinking days in the last 28 days.
+Randomization covered 240 adults with alcohol use disorder who received once-weekly semaglutide or placebo for 26 weeks alongside a brief behavioural intervention, as reported in *JAMA Psychiatry* on 14 March 2025. The primary endpoint was the number of heavy drinking days in the last 28 days.
 
 Heavy drinking days fell from 19 to 9 in the active arm against 19 to 14 in the placebo arm, a difference of 5 days that is both statistically and clinically meaningful. Total alcohol consumed fell by 42 per cent against 21, and 34 per cent of the active arm reported no heavy day at all.
 

@@ -3,10 +3,10 @@ slug: "serbia-and-kosovo-agree-in-ohrid-to-a-plan-neither-signs"
 title: "Serbia and Kosovo agree in Ohrid to a plan that neither side signs"
 date: "2023-03-18T22:00:00+08:00"
 categories: [news]
-description: "Aleksandar Vučić and Albin Kurti accepted an eleven-point framework for normalising relations at a meeting on 18 March, and the absence of a signature left its enforcement to the two governments and to the European Union."
+description: "Aleksandar Vučić and Albin Kurti accepted an eleven-point framework for normalizing relations at a meeting on 18 March, and the absence of a signature left its enforcement to the two governments and to the European Union."
 ---
 
-Aleksandar Vučić and Albin Kurti met at Ohrid in North Macedonia on 18 March and accepted an eleven-point framework for normalising relations between Serbia and Kosovo, at a session the European Union's foreign policy chief mediated which ended without a signature. Kurti said he had been ready to sign and that Vučić refused; Vučić said the text was a verbal commitment whose obligations Serbia would honour in the areas it had accepted. The ambiguity looked deliberate, since the framework's value lies in what each government does afterwards rather than in the ceremony around the table.
+Aleksandar Vučić and Albin Kurti met at Ohrid in North Macedonia on 18 March and accepted an eleven-point framework for normalizing relations between Serbia and Kosovo, at a session the European Union's foreign policy chief mediated which ended without a signature. Kurti said he had been ready to sign and that Vučić refused; Vučić said the text was a verbal commitment whose obligations Serbia would honour in the areas it had accepted. The ambiguity looked deliberate, since the framework's value lies in what each government does afterwards rather than in the ceremony around the table.
 
 The plan opens with a sentence that neither capital wanted to read aloud, under which each side respects the other's territorial integrity and treats its institutions as legitimate on its own territory. For Serbia that meant accepting the statehood it has refused since 2008 without any act of recognition, and for Kosovo it meant accepting that Serbia's parallel structures in the north, the clinics, schools and municipal offices Belgrade pays for, would be converted rather than abolished. Recognition appears nowhere in the document, which is why both governments could present the outcome at home as a gain.
 

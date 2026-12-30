@@ -14,7 +14,7 @@ Thirty microarcseconds was the resolution, and the authors report a width of fiv
 
 Acceleration is what the profile shows, since the authors report that the flow reaches 0.9 of the speed of light within 100 gravitational radii. A jet that was already fast at the base would be narrower, which the report presents as the discriminator.
 
-Magnetic field is the driver that the authors infer from the polarised light, since the field in the base is ordered and runs along the flow. A field that were tangled would scatter the polarisation, which the image does not show.
+Magnetic field is the driver that the authors infer from the polarized light, since the field in the base is ordered and runs along the flow. A field that were tangled would scatter the polarization, which the image does not show.
 
 Mass is the number that the model needs, and the authors report a black hole of 6.5 billion solar masses from the width of the base. A mass from the stellar motion in the galaxy agrees within 20 per cent, which the authors present as the check.
 

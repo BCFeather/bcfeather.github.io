@@ -8,7 +8,7 @@ description: "High-speed imaging of *Marchantia* shows the elaters inside a caps
 
 Liverworts release their spores from a capsule the size of a pinhead, and the machinery that does it is a set of cells called elaters that store elastic energy as they dry. A study published in *Proceedings of the Royal Society B* on 18 January filmed the release at twenty thousand frames a second and put numbers on a mechanism that botanists have described qualitatively since the nineteenth century.
 
-The capsule splits along four lines when the humidity falls, and the elaters inside, which carry spiral thickenings, uncoil as water leaves them. The release takes about fifty microseconds from the first crack to the last spore, which makes it one of the fastest movements recorded in a plant that has no muscles and no specialised contractile tissue.
+The capsule splits along four lines when the humidity falls, and the elaters inside, which carry spiral thickenings, uncoil as water leaves them. The release takes about fifty microseconds from the first crack to the last spore, which makes it one of the fastest movements recorded in a plant that has no muscles and no specialized contractile tissue.
 
 Spores leave at four metres a second and land within about ten centimetres of the parent, which is a short distance in absolute terms and a long one for an organism that grows flat on a rock. The launch clears the boundary layer of still air that surrounds a thallus, and that is the part that matters, because a spore released into that layer would settle back onto the parent.
 

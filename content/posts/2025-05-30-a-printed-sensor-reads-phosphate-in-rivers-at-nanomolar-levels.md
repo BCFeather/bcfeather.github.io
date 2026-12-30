@@ -3,7 +3,7 @@ slug: "a-printed-sensor-reads-phosphate-in-rivers-at-nanomolar-levels"
 title: "A printed sensor reads phosphate in rivers at nanomolar levels"
 date: "2025-05-30T13:40:00+08:00"
 categories: [science]
-description: "An electrochemical strip costing two dollars measured phosphate down to 5 nanomolar in river water, which is the range at which a fertiliser plume can be caught before it reaches a lake."
+description: "An electrochemical strip costing two dollars measured phosphate down to 5 nanomolar in river water, which is the range at which a fertilizer plume can be caught before it reaches a lake."
 ---
 
 Phosphate is the nutrient that decides whether a lake turns green, and the instruments that measure it are laboratory spectrometers costing 30,000 dollars. Monitoring therefore runs on grab samples taken monthly, which is too sparse to catch a runoff event.

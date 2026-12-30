@@ -3,14 +3,14 @@ slug: "mnangagwa-signs-the-amendment-that-keeps-him-until-2030-and-the-promised-
 title: "Mnangagwa signs the amendment that keeps him until 2030 and the promised protests do not appear"
 date: "2026-07-31T23:10:00+08:00"
 categories: [news]
-description: "Constitutional Amendment Bill No. 3 became law on 7 July, extending presidential and parliamentary terms to seven years and removing direct presidential elections, while the nationwide demonstrations called for 31 July failed to materialise under a heavy security deployment."
+description: "Constitutional Amendment Bill No. 3 became law on 7 July, extending presidential and parliamentary terms to seven years and removing direct presidential elections, while the nationwide demonstrations called for 31 July failed to materialize under a heavy security deployment."
 ---
 
 President Emmerson Mnangagwa signed Constitutional Amendment Bill Number 3 into law on 7 July, four weeks after parliament approved it, and the text extends presidential and parliamentary terms from five years to seven while removing the direct election of the president. The practical effect is to keep Mnangagwa in office until 2030 instead of 2028, and the constitutional effect is larger, since a president chosen by parliament rather than by voters changes what an election in Zimbabwe is for.
 
 Opposition to the bill consolidated faster than its supporters expected, with a coalition of civil society groups, churches and parties launching a campaign called Sungano Yevanhu, which means let the people decide, on 3 July and demanding a referendum before the amendment took effect. The retired air marshal Henry Muchena urged Zimbabweans on 8 July to use every lawful method available to oppose the text. Several challenges were filed at the Constitutional Court, including one on 9 July, and the court's handling of them will determine whether the amendment is tested on procedure or on substance.
 
-Demonstrations called for 31 July did not happen, since organisers had planned marches in Harare and Bulawayo while the security forces deployed in strength in both cities, so that by the end of the day the streets were quiet and the arrests had begun. A prevented protest is easier to describe as unnecessary than a broken-up one, and the official account has settled on that description.
+Demonstrations called for 31 July did not happen, since organizers had planned marches in Harare and Bulawayo while the security forces deployed in strength in both cities, so that by the end of the day the streets were quiet and the arrests had begun. A prevented protest is easier to describe as unnecessary than a broken-up one, and the official account has settled on that description.
 
 Mnangagwa has denied personal motive, telling supporters on 12 July that the amendment was not designed around him, and the ruling party held rallies on 18 and 19 July to thank the legislators who voted for it. Those rallies matter because they convert a constitutional question into a loyalty test, and every official who appears on the platform has now invested in the answer that the president will run again under the new rules.
 

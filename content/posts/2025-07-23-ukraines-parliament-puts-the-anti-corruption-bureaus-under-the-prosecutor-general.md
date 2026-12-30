@@ -6,7 +6,7 @@ categories: [news]
 description: "Ukraine's parliament voted to make the anti-corruption bureau answerable to the prosecutor general, which brought the largest wartime protests since 2022 and a reversal within nine days."
 ---
 
-On 22 July the Verkhovna Rada voted 263 to 13 to place the National Anti-Corruption Bureau and the Specialised Anti-Corruption Prosecutor's Office under the prosecutor general, ending an independence written into law at the insistence of the country's Western partners. Protesters gathered outside the parliament before the count finished. Within hours there were crowds in Kyiv, Lviv, Dnipro and Odesa, the largest since the first weeks of the war.
+On 22 July the Verkhovna Rada voted 263 to 13 to place the National Anti-Corruption Bureau and the Specialized Anti-Corruption Prosecutor's Office under the prosecutor general, ending an independence written into law at the insistence of the country's Western partners. Protesters gathered outside the parliament before the count finished. Within hours there were crowds in Kyiv, Lviv, Dnipro and Odesa, the largest since the first weeks of the war.
 
 The text gives the prosecutor general, who serves at the president's pleasure, the power to appoint and dismiss the bureau's leadership, to move its cases to other agencies, and to decide which investigations proceed. Those powers had been split on purpose: the bureau answered to a commission that included foreign experts, and the Specialized Anti-Corruption Prosecutor's Office existed to keep corruption cases outside the general prosecutor's chain of command. Its detectives had been investigating ministers in the defence and agriculture ministries, which is the kind of case a supervisor can slow without touching.
 

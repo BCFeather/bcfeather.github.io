@@ -6,7 +6,7 @@ categories: [science]
 description: "A genome-wide screen in a lymphoma line identified a gene that removes the antigen from the surface, and knocking it out restored the killing that the engineered cells had lost."
 ---
 
-Engineered T cells kill a tumour that carries the antigen they recognise, and a tumour that loses the antigen escapes, which is the relapse that has followed the successes of the therapy. The loss has been documented in patients and attributed to a deletion of the gene that encodes the antigen. A tumour that keeps the gene and hides the protein would be a different problem, and a screen can find it.
+Engineered T cells kill a tumour that carries the antigen they recognize, and a tumour that loses the antigen escapes, which is the relapse that has followed the successes of the therapy. The loss has been documented in patients and attributed to a deletion of the gene that encodes the antigen. A tumour that keeps the gene and hides the protein would be a different problem, and a screen can find it.
 
 Work in *Nature* on 16 February ran a genome-wide CRISPR screen in a lymphoma line that carries the antigen and exposed the cells to engineered T cells for 14 days. The authors sequenced the guides in the survivors and validated the top candidates with a knockout and a flow measurement of the surface antigen.
 

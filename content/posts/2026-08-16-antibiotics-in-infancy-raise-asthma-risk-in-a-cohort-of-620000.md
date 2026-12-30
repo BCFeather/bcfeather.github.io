@@ -16,6 +16,6 @@ The mechanism the paper favours is the loss of the bacteria that train the immun
 
 Confounding by indication is not fully removed by a sibling comparison, since siblings share the infections that prompt treatment as well as the household. The authors argue that the dose-response curve is the part a confounder cannot easily produce.
 
-Clinical advice does not follow from a cohort, and the paper says so. A trial that randomised infants to narrow or broad-spectrum agents for a common infection would answer the question, and the authors propose one with asthma at 7 as the endpoint.
+Clinical advice does not follow from a cohort, and the paper says so. A trial that randomized infants to narrow or broad-spectrum agents for a common infection would answer the question, and the authors propose one with asthma at 7 as the endpoint.
 
 Asthma costs about 1,200 dollars a year per child in the countries where the cohort sits, which is the arithmetic any trial would have to beat. The change in practice would be to reach for narrow-spectrum amoxicillin first, which guidance already recommends and which 60 per cent of prescriptions follow. A prescribing change that costs nothing and prevents one case in 40 is a change a health service can make.

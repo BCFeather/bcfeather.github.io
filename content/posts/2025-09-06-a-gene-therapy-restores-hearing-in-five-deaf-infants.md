@@ -14,7 +14,7 @@ Auditory brainstem responses appeared in all five within four weeks, and two chi
 
 The vector is split across two viruses because *OTOF* is too long for a single capsid, and the halves recombine inside the cell by a mechanism the authors describe as inefficient but sufficient. They measured 12 per cent of cells expressing the full protein, far below the proportion a mouse study predicts is needed and enough for a behavioural change in every child treated.
 
-Age at treatment is the variable that matters most, since the auditory pathway needs stimulation to mature. All five children were treated before their second birthday, and the authors note that a child treated at five would carry a pathway that had already reorganised around silence, with the cortical space reassigned to vision.
+Age at treatment is the variable that matters most, since the auditory pathway needs stimulation to mature. All five children were treated before their second birthday, and the authors note that a child treated at five would carry a pathway that had already reorganized around silence, with the cortical space reassigned to vision.
 
 Durability is unmeasured, and the follow-up in the paper runs to 26 weeks. AAV expression in the cochlea has persisted for two years in animal work, and nobody has shown what happens over a childhood, which is the timescale a family would ask about.
 
