@@ -1,6 +1,6 @@
 ---
 slug: "goodbye-2022-a-promising-new-year-ahead"
-title: "Goodbye 2022: a promising new year ahead"
+title: "Goodbye, 2022! A promising new year ahead"
 date: "2022-12-31T23:58:00+08:00"
 categories: [essay]
 description: "The year expired four assumptions at once, that energy was cheap, that money was free, that European peace was permanent, that change would arrive slowly enough to plan for, and left an unusually explicit agenda for the twelve months that follow."
