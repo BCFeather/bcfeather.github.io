@@ -1,6 +1,6 @@
 ---
 slug: "a-christmas-shutdown-leaves-springer-natures-papers-and-submission-portals-offline"
-title: "A Christmas shutdown leaves Springer Nature's papers and submission portals offline"
+title: "Springer Nature's papers and portals go dark over the Christmas shutdown"
 date: "2026-12-30T14:05:00+08:00"
 categories: [technology]
 description: "Springer Nature took its websites and publishing systems down on Christmas Eve after finding evidence of a cybersecurity incident, and five days later *Nature*, SpringerLink, BioMed Central and the manuscript system behind more than a thousand journals were still unavailable."

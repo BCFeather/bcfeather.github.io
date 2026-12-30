@@ -1,6 +1,6 @@
 ---
 slug: "a-death-at-huawei-leaves-an-accusation-of-bullying-without-a-forum"
-title: "A death at Huawei leaves an accusation of bullying without a forum to test it"
+title: "Huawei death leaves a bullying accusation without a forum to test it"
 date: "2026-12-25T18:40:00+08:00"
 categories: [essay]
 description: "A university confirmed that one of its graduates had died, social media supplied an account of bullying at work that no institution has accepted or rejected, and the gap between the two is made of categories the law does not carry."

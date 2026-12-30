@@ -1,6 +1,6 @@
 ---
 slug: "a-complete-skull-from-la-rioja-moves-the-dinosaur-boundary-outward"
-title: "A complete skull from La Rioja moves the dinosaur boundary outward"
+title: "La Rioja's complete skull moves the dinosaur boundary outward"
 date: "2026-12-24T18:10:00+08:00"
 categories: [science]
 description: "Four specimens of *Lewisuchus admixtus* from the Chañares Formation in Talampaya National Park carry the first complete skull and hand known for any dinosaur precursor, and an eye ring that points to hunting at night."

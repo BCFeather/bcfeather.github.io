@@ -1,6 +1,6 @@
 ---
 slug: "an-excavator-moving-olive-trees-kills-a-security-guard-at-adelaides-motogp-circuit-site"
-title: "An excavator moving olive trees kills a security guard at Adelaide's MotoGP circuit site"
+title: "Adelaide's MotoGP site loses a security guard to an excavator moving olive trees"
 date: "2026-12-29T00:55:00+08:00"
 categories: [news]
 description: "A woman in her twenties employed by a security contractor died at the East Terrace worksite on 22 December when an excavator relocating olive trees struck her, and SafeWork SA has stopped the affected work while it investigates."

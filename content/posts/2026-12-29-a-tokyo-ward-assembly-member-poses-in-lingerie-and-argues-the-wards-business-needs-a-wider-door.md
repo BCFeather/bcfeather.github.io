@@ -1,6 +1,6 @@
 ---
 slug: "a-tokyo-ward-assembly-member-poses-in-lingerie-and-argues-the-wards-business-needs-a-wider-door"
-title: "A Tokyo ward assembly member poses in lingerie and argues the ward's business needs a wider door"
+title: "Tokyo ward member Kana Shindo poses in lingerie and argues the ward's business needs a wider door"
 date: "2026-12-29T14:15:00+08:00"
 categories: [culture]
 description: "Kana Shindo, 33, an independent member of the Minato ward assembly, appeared in lingerie and swimwear across six pages of the weekly *FRIDAY* in its 20 November double issue, and the argument she made for the shoot has travelled much further than the ward she represents."

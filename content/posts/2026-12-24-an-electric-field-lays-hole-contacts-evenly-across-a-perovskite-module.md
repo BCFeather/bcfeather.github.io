@@ -1,6 +1,6 @@
 ---
 slug: "an-electric-field-lays-hole-contacts-evenly-across-a-perovskite-module"
-title: "An electric field lays hole contacts evenly across a perovskite module"
+title: "Hole contacts settle evenly across a perovskite module under an electric field"
 date: "2026-12-24T22:05:00+08:00"
 categories: [science]
 description: "Applying a bias between the blade and the substrate while coating self-assembled hole contacts in air gave perovskite cells that held 93.7 per cent of their efficiency through 2,300 hours of tracking, and a 20-square-centimetre module certified at 25.4 per cent."

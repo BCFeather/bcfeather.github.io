@@ -1,6 +1,6 @@
 ---
 slug: "an-employee-credential-let-an-intruder-copy-code-from-two-gemini-4-models"
-title: "An employee credential let an intruder copy code from two Gemini 4 models"
+title: "Two Gemini 4 models lost code to an intruder holding an employee credential"
 date: "2026-12-30T08:00:00+08:00"
 categories: [technology]
 description: "Google says an attacker spent Christmas Eve and Christmas Day inside a standalone cloud testing environment and left with copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon, and the company has not said whether the models' weights went with it."

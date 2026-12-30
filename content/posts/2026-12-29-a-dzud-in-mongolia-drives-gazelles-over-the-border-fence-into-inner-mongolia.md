@@ -1,6 +1,6 @@
 ---
 slug: "a-dzud-in-mongolia-drives-gazelles-over-the-border-fence-into-inner-mongolia"
-title: "A dzud in Mongolia drives gazelles over the border fence into Inner Mongolia"
+title: "Mongolia's dzud drives gazelles over the border fence into Inner Mongolia"
 date: "2026-12-29T13:20:00+08:00"
 categories: [news]
 description: "Snow covering four fifths of Mongolia and drifts deep enough to stop a hoof have pushed Mongolian gazelles south through the Xilingol fence, where the receiving counties pay for a movement they cannot turn back."
