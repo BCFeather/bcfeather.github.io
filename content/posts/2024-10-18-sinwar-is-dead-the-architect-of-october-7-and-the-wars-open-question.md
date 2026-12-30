@@ -1,12 +1,12 @@
 ---
 slug: "sinwar-is-dead-the-architect-of-october-7-and-the-wars-open-question"
-title: "Sinwar is dead: the architect of October 7 and the war's open question"
+title: "Sinwar is dead: the architect of 7 October and the war's open question"
 date: "2024-10-18T15:16:00+08:00"
 categories: [news]
-description: "Israeli forces killed Yahya Sinwar, the leader of Hamas and the architect of the October 7 attack, in a chance encounter in Gaza. His death removes the war's central figure without resolving the war itself."
+description: "Israeli forces killed Yahya Sinwar, the leader of Hamas and the architect of the 7 October attack, in a chance encounter in Gaza. His death removes the war's central figure without resolving the war itself."
 ---
 
-Yahya Sinwar is dead, killed in a firefight in southern Gaza on 16 October, his body identified by dental records and DNA, the confirmation delivered by the Israeli military on the evening of the 17th. The death of the man who planned the October 7 attack, who spent years in Israeli prisons learning Hebrew and the language of his captors, who returned to Gaza to build the organization that would carry out the worst day in Israel's history, was announced as a triumph by a government that had been waiting for the news for more than a year. The prime minister called it the beginning of the end; the president of the United States called it a good day; and the families of the hostages, who had hoped that Sinwar might become the currency of a deal, watched the celebrations with a different set of feelings.
+Yahya Sinwar is dead, killed in a firefight in southern Gaza on 16 October, his body identified by dental records and DNA, the confirmation delivered by the Israeli military on the evening of the 17th. The death of the man who planned the 7 October attack, who spent years in Israeli prisons learning Hebrew and the language of his captors, who returned to Gaza to build the organization that would carry out the worst day in Israel's history, was announced as a triumph by a government that had been waiting for the news for more than a year. The prime minister called it the beginning of the end; the president of the United States called it a good day; and the families of the hostages, who had hoped that Sinwar might become the currency of a deal, watched the celebrations with a different set of feelings.
 
 The details of the killing were almost anticlimactic. The soldiers who encountered him were not on a mission to find him; they were patrolling in the ruins of Rafah, and the firefight with a small group of fighters left a body in a building, unrecognized until the unit returned to check. The most wanted man in the war died in a chance engagement, surrounded not by his bodyguards but by rubble, a detail that the Israeli press noted with satisfaction and the war's chroniclers will note with irony. The death of the leader who had spent the war in the tunnels, releasing messages from underground, was the death of a man the war had already made invisible.
 

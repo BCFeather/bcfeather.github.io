@@ -3,10 +3,10 @@ slug: "tower-caught-the-rocket-starships-fifth-flight-ends-in-an-embrace"
 title: "Tower caught the rocket"
 date: "2024-10-14T06:52:00+08:00"
 categories: [news]
-description: "On October 13, the Super Heavy booster of SpaceX's Starship returned from space and was caught in mid-air by the mechanical arms of its launch tower, a first in the history of rocketry. The flight was the fifth test of the largest rocket ever built, and the catch was the moment the industry had been waiting for."
+description: "On 13 October, the Super Heavy booster of SpaceX's Starship returned from space and was caught in mid-air by the mechanical arms of its launch tower, a first in the history of rocketry. The flight was the fifth test of the largest rocket ever built, and the catch was the moment the industry had been waiting for."
 ---
 
-On the morning of October 13, the most powerful rocket ever built lifted off from the Texas coast, and seven minutes later its booster came back and was caught, in mid-air, by the mechanical arms of the launch tower. The catch was the first of its kind in the history of spaceflight: a twenty-three-storey first stage, descending at hundreds of kilometres an hour, slowed itself, hovered beside the tower, and was gripped by the pair of steel arms that SpaceX calls the chopsticks, part of the system named, with characteristic drama, Mechazilla.
+On the morning of 13 October, the most powerful rocket ever built lifted off from the Texas coast, and seven minutes later its booster came back and was caught, in mid-air, by the mechanical arms of the launch tower. The catch was the first of its kind in the history of spaceflight: a twenty-three-storey first stage, descending at hundreds of kilometres an hour, slowed itself, hovered beside the tower, and was gripped by the pair of steel arms that SpaceX calls the chopsticks, part of the system named, with characteristic drama, Mechazilla.
 
 The ship it had carried continued on its way across the Atlantic and splashed down in the Indian Ocean, as planned, and the flight was declared a success within the hour.
 

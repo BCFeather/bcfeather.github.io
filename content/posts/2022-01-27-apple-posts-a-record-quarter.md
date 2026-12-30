@@ -3,7 +3,7 @@ slug: "apple-posts-a-record-quarter"
 title: "Apple earns 34.6 billion dollars and warns that the March quarter shrinks"
 date: "2022-01-27T09:20:00+08:00"
 categories: [technology]
-description: "The company reported its best revenue on 27 January, with phones at 58 per cent of it, and guided the quarter to March 4 per cent lower as chip supply improved."
+description: "The company reported its best revenue on 27 January, with phones at 58 per cent of it, and said chip supply was improving."
 ---
 
 Apple reported its largest quarter on 27 January, with revenue 11 per cent above a year earlier and a profit of 34.6 billion dollars. The iPhone carried 58 per cent of the revenue after a 9 per cent rise, the services grew 24 per cent, and the wearables added 13 per cent, which is a mix that has held for several years and that the company now treats as its base case rather than its ambition.
