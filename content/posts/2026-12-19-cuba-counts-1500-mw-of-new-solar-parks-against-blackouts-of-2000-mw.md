@@ -1,0 +1,19 @@
+---
+slug: "cuba-counts-1500-mw-of-new-solar-parks-against-blackouts-of-2000-mw"
+title: "Cuba counts 1,500 MW of new solar parks against blackouts of 2,000 MW"
+date: "2026-12-19T19:40:00+08:00"
+categories: [news]
+description: "Cuban officials have presented a solar build-out of more than 1,500 MW and a 2027 target of 26.6 per cent renewable generation, while the energy and mines minister puts the shortfall behind this winter's blackouts at up to 2,000 MW and hospital waiting lists climb past 100,000."
+---
+
+Cuban officials used the middle of December to present an energy transition that is easy to count in megawatts and hard to find after dark. Speaking on the radio programme *Criterio Compartido* on 16 December, President Miguel Díaz-Canel said rotation should spread cuts so that no circuit stays dark for months, and put installed solar capacity above 1,500 MW after roughly 500 MW of parks were added this year on top of more than 1,000 MW the year before, with three battery stations holding 150 MW between them. He added that more than 190,000 homes carry panels of their own, and that household, state and private installations together contribute over 700 MW.
+
+Vicente de la O Levy, the energy and mines minister, supplied the other half of the ledger on the same programme. Planned rotation once managed outages of about 500 MW a day, he said, and the system now sheds 1,800 MW or 2,000 MW at a time, sometimes to cover breakdowns that cannot be scheduled. Transformer output has fallen from the 15,000 units a year the country used to make to between 3,000 and 4,000, more than 1,000 transformers serving households are out of service, and Havana alone fields 14,000 to 15,000 calls a day. A new application called Hay Luz lets residents check their own circuit and compare outage statistics.
+
+The programme's own tally of what the shortfall costs ran into health. Díaz-Canel put surgical waiting lists above 100,000, more than 11,000 of them children, and traced delays in dialysis, radiotherapy and radiology to the same shortage of fuel. A day later, Prime Minister Manuel Marrero told the eighth session of the tenth National Assembly that generation should rise 4.5 per cent in 2027 with renewables at 26.6 per cent of output, and that the island has received about 7 per cent of the fuel it needs under the restrictions in force since January.
+
+Who pays for the panels is the part official statements leave out. A dispatch by Agence France-Presse on 18 December described the build-out as funded largely by small private firms and by relatives abroad, with a basic household installation costing around $1,000, more than 300 months of the minimum wage of 3,210 pesos, worth about $3.29 at the informal rate. In Villa Clara, 80 per cent of domestic installations were paid for by family living off the island, and American exports of solar equipment to Cuba rose by more than 1,000 per cent from January to July against the whole of 2025.
+
+A rising share on a shrinking base is the arithmetic worth holding on to. Cuba generated less electricity in 2026 than in 2025, and the national system suffered at least eight total collapses during the year, so the 22 per cent that officials cite for the end of 2026 describes a fraction of a smaller total and the 26.6 per cent set for 2027 remains a target. Neither figure measures the electricity a household receives at eight in the evening.
+
+What would settle the question is capacity that can be counted at peak rather than installed on paper. Parks of 1,500 MW nameplate deliver only what the sun and the inverters allow at the moment of demand, and the batteries behind them hold 150 MW, so the distance between the parks and the 2,000 MW shortfall the minister describes is what rotation has to absorb. The promised 4.5 per cent generation increase for 2027 will show whether the build-out outruns the decline, and Havana's published rotation figures will show it sooner.
