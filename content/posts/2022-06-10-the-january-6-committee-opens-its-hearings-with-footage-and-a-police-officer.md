@@ -1,6 +1,6 @@
 ---
 slug: "the-january-6-committee-opens-its-hearings-with-footage-and-a-police-officer"
-title: "The 6 January committee opens its hearings with footage and a police officer's account"
+title: "The January 6 committee opens its hearings with footage and a police officer's account"
 date: "2022-06-10T09:40:00+08:00"
 categories: [news]
 description: "The first prime-time session put the attack on screen minute by minute and heard from an officer who was knocked unconscious, while the panel said the president watched and did nothing for 187 minutes."

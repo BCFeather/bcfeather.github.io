@@ -1,6 +1,6 @@
 ---
 slug: "the-january-6-committee-subpoenas-trump-for-his-own-testimony"
-title: "The 6 January committee subpoenas Trump for his own testimony and his records"
+title: "The January 6 committee subpoenas Trump for his own testimony and his records"
 date: "2022-10-14T03:40:00+08:00"
 categories: [news]
 description: "The panel voted nine to nothing at the end of what it said would be its last hearing, and it set a deadline of 14 November for documents and testimony."

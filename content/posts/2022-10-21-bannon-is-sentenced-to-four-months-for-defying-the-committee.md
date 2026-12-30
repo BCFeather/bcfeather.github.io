@@ -1,6 +1,6 @@
 ---
 slug: "bannon-is-sentenced-to-four-months-for-defying-the-committee"
-title: "Bannon is sentenced to four months in prison for defying the 6 January committee"
+title: "Bannon is sentenced to four months in prison for defying the January 6 committee"
 date: "2022-10-21T23:20:00+08:00"
 categories: [news]
 description: "The judge fined him six thousand five hundred dollars and said that respect for the rule of law had to be vindicated, and the sentence was put on hold while he appeals."
