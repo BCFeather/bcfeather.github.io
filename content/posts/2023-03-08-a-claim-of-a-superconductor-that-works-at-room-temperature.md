@@ -1,6 +1,6 @@
 ---
 slug: "a-claim-of-a-superconductor-that-works-at-room-temperature"
-title: "Claim of a room-temperature superconductor draws scrutiny"
+title: "Did a lutetium-hydrogen compound superconduct at room temperature?"
 date: "2023-03-08T09:20:00+08:00"
 categories: [science]
 description: "A paper in *Nature* described a material conducting without resistance at 21 degrees, and other groups began trying to repeat it."

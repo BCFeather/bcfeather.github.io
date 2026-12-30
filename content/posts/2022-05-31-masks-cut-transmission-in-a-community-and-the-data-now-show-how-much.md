@@ -1,6 +1,6 @@
 ---
 slug: "masks-cut-transmission-in-a-community-and-the-data-now-show-how-much"
-title: "Masks cut transmission in a community and the data now show how much"
+title: "How much does a mask mandate cut transmission in a community?"
 date: "2022-05-31T08:26:00+08:00"
 categories: [science]
 description: "A comparison of mask mandates across regions finds a measurable reduction in transmission, with the size of the effect depending on how quickly a mandate was introduced."

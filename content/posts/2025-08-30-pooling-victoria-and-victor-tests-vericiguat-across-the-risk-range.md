@@ -1,6 +1,6 @@
 ---
 slug: "pooling-victoria-and-victor-tests-vericiguat-across-the-risk-range"
-title: "Pooling VICTORIA and VICTOR asks whether vericiguat helps across the heart failure risk range"
+title: "Does vericiguat help across the whole range of heart failure risk?"
 date: "2025-08-30T11:40:00+08:00"
 categories: [science]
 description: "Patient-level data from VICTORIA and VICTOR were combined to ask whether the soluble guanylate cyclase stimulator helps across the whole range of heart failure risk, not only after a recent worsening."

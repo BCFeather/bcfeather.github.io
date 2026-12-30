@@ -1,6 +1,6 @@
 ---
 slug: "desis-first-map-leaves-the-cosmological-constant-in-question"
-title: "DESI's first map leaves the cosmological constant in question"
+title: "Has dark energy changed over cosmic time?"
 date: "2024-07-17T08:20:00+08:00"
 categories: [science]
 description: "The Dark Energy Spectroscopic Instrument released its first year of baryon-acoustic measurements in early 2024. Alone, the data agree with the cosmological constant; paired with the microwave sky and supernovae, they hint that dark energy is evolving."

@@ -1,6 +1,6 @@
 ---
 slug: "the-webb-telescope-sends-back-its-first-pictures"
-title: "The Webb telescope sends back its first pictures and they are already a surprise"
+title: "The Webb telescope's first pictures came back better than the simulations!"
 date: "2022-07-12T23:50:00+08:00"
 categories: [science]
 description: "Five images released at once show galaxies at the edge of the observable universe, a dying star and the water in an exoplanet's atmosphere."

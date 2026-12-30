@@ -1,6 +1,6 @@
 ---
 slug: "bindcraft-designs-a-working-binder-on-the-first-attempt"
-title: "BindCraft designs a working binder on the first attempt"
+title: "BindCraft built a working binder on its first attempt!"
 date: "2025-08-28T10:10:00+08:00"
 categories: [technology]
 description: "Using AlphaFold2 weights without high-throughput screening, BindCraft produced nanomolar binders against cell-surface receptors, allergens, CRISPR-Cas9 and an enterotoxin, with success rates from 10 to 100 per cent."
