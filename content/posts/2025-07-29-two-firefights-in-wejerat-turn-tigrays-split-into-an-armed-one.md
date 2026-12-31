@@ -1,7 +1,7 @@
 ---
 slug: "two-firefights-in-wejerat-turn-tigrays-split-into-an-armed-one"
 title: "Two firefights in Wejerat turn Tigray's political split into an armed one"
-date: "2025-07-31T09:40:00+08:00"
+date: "2025-07-29T09:40:00+08:00"
 categories: [news]
 description: "A unit of the Tigray Peace Force crossed from Afar in July and fought the region's own security force, turning a year of political schism into an armed contest that the Pretoria accord has no referee to settle."
 ---

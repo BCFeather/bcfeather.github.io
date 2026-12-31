@@ -12,7 +12,7 @@ A survey reported on 30 July that an asteroid of 60 kilometres has a moon of 4 k
 
 The 4 is the size the survey reports, since a body at 4 kilometres reflects enough for a 2-metre telescope and an orbit at 300 kilometres with a 4-day period gives a mass of 2 times 10 to the 18 kilograms, and a mass that a pair gives is 10 times more precise than a thermal model's. The survey's 40,000 objects include 200 pairs. A pair at 4 days is 1 per cent.
 
-The orbit is the mechanism, since a moon that a gravity holds at 300 kilometres completes a circle in 4 days and a period that a survey measures to a minute gives a mass, and a mass against a size that a brightness gives a density that tells a rubble from a rock. The pair's density is 1.8. A rock at 3 is a solid.
+The orbit is the mechanism, since a moon that a gravity holds at 300 kilometres completes a circle in 4 days and a period that a survey measures to a minute gives a mass, and a mass against a size that a brightness gives a density that tells a rubble from a rock. A density at 1.8 against a rock's 3 reads as a heap.
 
 A survey is also a survey that a mission's target list uses, since a pair that a telescope finds is a binary that a spacecraft can visit at a cost of a fuel and a moon that a probe orbits gives a gravity field. The survey has 200 pairs. A mission at 2 billion visits one.
 
