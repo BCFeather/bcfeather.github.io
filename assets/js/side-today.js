@@ -116,8 +116,14 @@
 
     function load() {
       if (window.innerWidth < 1200) { return; }
-      if (!document.querySelector('#panel-wrapper .access')) { return; }
-      fetch('/assets/data/posts-index.json')
+      var aside = document.getElementById('panel-wrapper');
+      if (!aside || !aside.querySelector('.access')) { return; }
+      /* The index sits under /assets/, which the service worker keeps in the
+         browser between visits. A build stamp in the URL gives each deploy its
+         own cache entry, so the counts beside this panel never lag a release. */
+      var v = aside.getAttribute('data-index-v');
+      var url = '/assets/data/posts-index.json' + (v ? '?v=' + encodeURIComponent(v) : '');
+      fetch(url)
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (data) { if (data) { build(data); } })
         .catch(function () {});

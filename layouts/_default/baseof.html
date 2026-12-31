@@ -10,7 +10,8 @@
           <main aria-label="Main Content" class="col-12 col-lg-11 col-xl-9 px-md-4">
             {{ block "main" . }}{{ end }}
           </main>
-          <aside aria-label="Panel" id="panel-wrapper" class="col-xl-3 ps-2 text-muted">
+          {{- $postCount := len (where site.RegularPages "Type" "posts") -}}
+          <aside aria-label="Panel" id="panel-wrapper" class="col-xl-3 ps-2 text-muted" data-index-v="{{ $postCount }}-{{ site.Lastmod.Unix }}">
             <div class="access">
               {{ partialCached "update-list.html" . "all" }}
             </div>
