@@ -15,7 +15,7 @@ Code that I release under the name **BCFeather** and / or **Caozhe Bao** is lice
 
 ### MIT + NO CLAUDE License (MITNC-1.0)
 
-Copyright © 2026 Caozhe Bao
+Copyright © 2027 Caozhe Bao
 
 The licence text is published at [the-shop/mitnc](https://github.com/the-shop/mitnc), and that text governs. Its SPDX identifier is `LicenseRef-MITNC-1.0`. What follows states its effect in my own words, with the canonical text taking precedence where the two differ.
 
