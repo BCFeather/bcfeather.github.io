@@ -1,0 +1,19 @@
+---
+slug: "variant-predictors-flag-harm-four-times-more-often-in-some-ancestries"
+title: "Variant predictors flag harm four times more often in some ancestries, and evolutionary tools stay consistent"
+date: "2026-12-10T17:30:00+08:00"
+categories: [science]
+description: "Across 55 tools and 14 ancestry groups, predictors trained on clinical databases flagged variants as harmful far more often for underrepresented populations, while models built from cross-species conservation held their calls steady and matched the best clinical tools."
+---
+
+When a sequenced genome returns a variant no clinician has seen before, a prediction program usually supplies the first verdict. Those programs learn from databases in which European-ancestry genomes and classified variants dominate, and a study in *Nature Genetics* asks whether the imbalance survives into the answer a patient receives. It does, by a margin large enough to change who gets a false alarm.
+
+The team applied 55 widely used variant-effect predictors to genomes from 14 ancestry groups, drawing on cohorts that include Singapore's SG10K Health project, the Mexico City Prospective Study and the global gnomAD database, with African, East Asian, Indigenous Mexican and Malay populations among those compared. For each tool, the question was how often it labelled a variant potentially harmful as ancestry changed.
+
+Several predictors trained on clinical data produced large gaps, and the size of a gap tracked how well each group was represented in the training labels. One tool was four times more likely to flag a variant as harmful in one population than in another. The authors caution that some frequency differences between groups are genuine, but the correlation with database coverage points to amplification by the models: missing labels for a population leave the predictor to extrapolate, and extrapolation tends towards the more alarming class. A second measurement concerned benchmarking. Tools tested on variants drawn from the same sources as their training data looked more accurate than they were on unseen variants, a leakage effect that flatters the reported performance.
+
+The alternative family learns from evolution rather than from patient labels. These population-free models align a human protein sequence with its counterparts across many species and score how long each position has been conserved, so no human ancestry database enters the calculation. Their calls were substantially more consistent across the 14 groups, and the strongest of them matched the clinical-data tools when tested on variants already known to cause disease.
+
+'Tools trained on clinical data can inherit the imbalances in those databases, whereas tools based on evolutionary information give much more consistent results across ancestry groups,' said Joe Marsh of the University of Edinburgh, who co-led the work with Joanne Ngeow of Nanyang Technological University. Marsh's practical conclusion is that clinicians can reduce the bias now by choosing the prediction method, even while the slower work of diversifying genomic databases continues. Ngeow framed the cost in diagnostic terms: patients outside the well-represented groups face more false positives and unnecessary follow-up, including harmless variants recorded as disease-causing.
+
+Consistency is not yet the same as demonstrated accuracy in a clinic. The study measures agreement with existing labels and evolutionary evidence rather than prospective patient outcomes, and a conservation score can be uniform across ancestries while still missing mechanisms specific to recent human variation. The next test is calibration within each population, where thresholds chosen for one group are checked against real diagnoses in another. Until that exists, the finding gives diagnostic pipelines a concrete audit: measure the flag rate by ancestry before a prediction is allowed to drive a referral.
