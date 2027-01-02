@@ -1,6 +1,6 @@
 ---
 slug: "wandering-earth-2-opens-with-430-million-yuan-in-a-day"
-title: "Wandering Earth 2 opens with 430 million yuan in a day"
+title: "A science-fiction sequel opens with 430 million yuan in a day"
 date: "2023-01-22T09:20:00+08:00"
 categories: [culture]
 description: "The science fiction sequel took the lunar new year slot and earned about 430 million yuan on its first day, the largest opening of the holiday."

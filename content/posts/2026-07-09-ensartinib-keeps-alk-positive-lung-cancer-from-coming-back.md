@@ -1,6 +1,6 @@
 ---
 slug: "ensartinib-keeps-alk-positive-lung-cancer-from-coming-back"
-title: "Ensartinib keeps ALK-positive lung cancer from coming back"
+title: "Ensartinib keeps fusion-positive lung cancer from coming back"
 date: "2026-07-09T09:23:00+08:00"
 categories: [science]
 description: "In resected *ALK*-positive lung cancer, two years of ensartinib roughly halved recurrence compared with placebo."

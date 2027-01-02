@@ -1,6 +1,6 @@
 ---
 slug: "the-avatar-sequel-opens-to-441-million-dollars"
-title: "Avatar sequel opens to 441 million dollars"
+title: "A fantasy sequel opens to 441 million dollars"
 date: "2022-12-16T09:20:00+08:00"
 categories: [culture]
 description: "The film opened on 16 December, and its first weekend was the third largest for a film in the decade."

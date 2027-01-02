@@ -1,6 +1,6 @@
 ---
 slug: "oldest-paranthropus-jaw-from-the-afar-region"
-title: "Oldest Paranthropus jaw from the Afar region"
+title: "Oldest robust-jawed hominin jaw from the Afar region"
 date: "2026-01-22T20:40:00+08:00"
 categories: [science]
 description: "A left mandible with two worn molars from Mille-Logya in Ethiopia dates to about 2.6 million years ago and places Paranthropus outside the eastern and southern African sites where it is usually found."

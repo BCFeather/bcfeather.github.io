@@ -1,6 +1,6 @@
 ---
 slug: "oppenheimer-wins-five-golden-globes-as-succession-takes-the-drama-prize"
-title: "Oppenheimer wins five Golden Globes as Succession takes the drama prize"
+title: "A film and a drama series take the Golden Globe drama prizes"
 date: "2024-01-08T16:10:00+08:00"
 categories: [culture]
 description: "The 81st ceremony in Beverly Hills gave Oppenheimer the drama film prize and Succession the drama series, while Poor Things and The Bear took the comedy honours."

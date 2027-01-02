@@ -1,6 +1,6 @@
 ---
 slug: "a-drug-that-remodelled-cyclophilin-a-reached-the-active-form-of-mutant-kras"
-title: "A drug that remodelled cyclophilin A reached the active form of mutant KRAS"
+title: "A drug that remodelled cyclophilin A reached the active form of a mutant oncoprotein"
 date: "2023-08-17T16:15:00+08:00"
 categories: [science]
 description: "A natural-product-inspired compound turned cyclophilin A into a chaperone that bound active KRASG12C, inactivating signalling and shrinking tumours in several models, *Science* reports."

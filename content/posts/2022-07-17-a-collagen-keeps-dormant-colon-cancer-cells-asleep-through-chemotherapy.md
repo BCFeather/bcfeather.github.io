@@ -1,6 +1,6 @@
 ---
 slug: "a-collagen-keeps-dormant-colon-cancer-cells-asleep-through-chemotherapy"
-title: "A hemidesmosome collagen holds dormant LGR5 colon cancer stem cells through chemotherapy, and YAP wakes them"
+title: "A hemidesmosome collagen keeps dormant colon cancer stem cells asleep through chemotherapy, and YAP wakes them"
 date: "2022-07-17T10:03:00+08:00"
 categories: [science]
 description: "Lineage tracing in human colorectal organoids identifies *LGR5*-positive cells marked by p27 and COL17A1 that survive chemotherapy, where loss of the collagen or YAP activation breaks dormancy and regrowth follows."

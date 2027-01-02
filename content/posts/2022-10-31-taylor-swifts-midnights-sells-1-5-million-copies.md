@@ -1,6 +1,6 @@
 ---
 slug: "taylor-swifts-midnights-sells-1-5-million-copies"
-title: "Taylor Swift's Midnights sells 1.5 million copies"
+title: "Taylor Swift's latest album sold 1.5 million copies in its first week"
 date: "2022-10-31T09:20:00+08:00"
 categories: [culture]
 description: "The album released on 21 October had the biggest first week for any record since 2015."

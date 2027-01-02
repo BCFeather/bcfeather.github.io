@@ -1,6 +1,6 @@
 ---
 slug: "anatomy-of-a-fall-wins-the-palme-dor-at-cannes"
-title: "Anatomy of a Fall wins the Palme d'Or at Cannes"
+title: "A courtroom drama wins the Palme d'Or at Cannes"
 date: "2023-05-27T09:20:00+08:00"
 categories: [culture]
 description: "Justine Triet took the top prize for a courtroom drama about a novelist accused of her husband's death, the third woman to win in the history of the festival."

@@ -1,6 +1,6 @@
 ---
 slug: "everything-everywhere-leads-the-oscar-nominations-with-eleven"
-title: "Everything Everywhere leads the Oscar nominations with eleven"
+title: "A film leads the Oscar nominations with eleven"
 date: "2023-01-24T22:30:00+08:00"
 categories: [culture]
 description: "The film took eleven nominations on 24 January, with All Quiet on the Western Front and The Banshees of Inisherin on nine each, and Michelle Yeoh became the first woman of Asian descent nominated for the lead actress award."

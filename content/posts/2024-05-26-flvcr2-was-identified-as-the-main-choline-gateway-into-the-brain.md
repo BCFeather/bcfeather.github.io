@@ -1,6 +1,6 @@
 ---
 slug: "flvcr2-was-identified-as-the-main-choline-gateway-into-the-brain"
-title: "FLVCR2 was identified as the main choline gateway into the brain"
+title: "A blood-brain barrier transporter carries most choline into the brain"
 date: "2024-05-26T10:28:00+08:00"
 categories: [science]
 description: "Cryo-electron microscopy and in vivo and in vitro experiments showed that FLVCR2, expressed in blood-brain barrier endothelial cells, carries most choline into the brain through an aromatic cage binding site."

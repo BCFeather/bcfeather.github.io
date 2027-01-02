@@ -1,6 +1,6 @@
 ---
 slug: "oral-porphyromonas-gingivalis-worsens-colitis-by-draining-linoleic-acid-and-tilting-th17"
-title: "Oral Porphyromonas gingivalis worsens colitis by draining linoleic acid and tilting Th17"
+title: "An oral periodontal bacterium worsens colitis by draining linoleic acid and tilting Th17"
 date: "2024-02-22T09:35:00+08:00"
 categories: [science]
 description: "Gavage with *Porphyromonas gingivalis* aggravated intestinal inflammation in mice by suppressing the microbial linoleic acid pathway, and linoleic acid acted as an aryl hydrocarbon receptor ligand that restrained Th17 cells and promoted regulatory T cells, the authors report in *Nature Communications*."

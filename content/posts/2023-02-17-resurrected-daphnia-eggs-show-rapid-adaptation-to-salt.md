@@ -1,6 +1,6 @@
 ---
 slug: "resurrected-daphnia-eggs-show-rapid-adaptation-to-salt"
-title: "Resurrected Daphnia eggs show rapid adaptation to salt"
+title: "Resurrected water-flea eggs show rapid adaptation to salt"
 date: "2023-02-17T09:30:00+08:00"
 categories: [science]
 description: "Dormant *Daphnia* eggs hatched from lake sediments show that a population adapted to rising salinity within decades, a rate of evolution that the fossil record rarely captures."

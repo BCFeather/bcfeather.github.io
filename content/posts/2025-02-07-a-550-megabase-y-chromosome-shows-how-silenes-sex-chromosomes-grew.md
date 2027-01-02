@@ -1,6 +1,6 @@
 ---
 slug: "a-550-megabase-y-chromosome-shows-how-silenes-sex-chromosomes-grew"
-title: "A 550-megabase Y chromosome shows how Silene's sex chromosomes grew"
+title: "A 550-megabase Y chromosome shows how the white campion's sex chromosomes grew"
 date: "2025-02-07T14:30:00+08:00"
 categories: [science]
 description: "A chromosome-scale assembly of the white campion genome resolves a 550-megabase Y chromosome that is highly rearranged, repeat-rich and degenerate, and dates two steps of recombination suppression to 11 and 5 million years ago."

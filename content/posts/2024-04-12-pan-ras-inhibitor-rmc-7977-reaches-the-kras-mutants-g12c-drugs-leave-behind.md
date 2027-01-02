@@ -1,6 +1,6 @@
 ---
 slug: "pan-ras-inhibitor-rmc-7977-reaches-the-kras-mutants-g12c-drugs-leave-behind"
-title: "Pan-RAS inhibitor RMC-7977 reaches the KRAS mutants that G12C drugs leave behind"
+title: "Pan-RAS inhibitor RMC-7977 reaches the mutants that G12C drugs leave behind"
 date: "2024-04-12T10:15:00+08:00"
 categories: [science]
 description: "A reversible tri-complex inhibitor blocks the active form of mutant and wild-type RAS across codons and shrinks tumours in mouse models that resist the G12C drugs."

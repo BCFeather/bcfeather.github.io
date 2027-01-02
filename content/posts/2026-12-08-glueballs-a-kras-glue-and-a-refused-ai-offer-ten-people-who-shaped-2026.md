@@ -1,6 +1,6 @@
 ---
 slug: "glueballs-a-kras-glue-and-a-refused-ai-offer-ten-people-who-shaped-2026"
-title: "Glueballs, a KRAS glue and a refused AI offer: ten people who shaped 2026"
+title: "Glueballs, a pancreatic cancer drug and a refused AI offer: ten people who shaped 2026"
 date: "2026-12-08T09:40:00+08:00"
 categories: [news]
 description: "The annual list from *Nature* mixes a seventeen-year particle hunt, a pancreatic cancer drug that doubled median survival, and a mathematician who turned down an AI company's terms."

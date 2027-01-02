@@ -1,6 +1,6 @@
 ---
 slug: "politico-publishes-a-draft-opinion-that-would-overturn-roe"
-title: "Politico publishes a draft opinion that would overturn Roe"
+title: "A newsroom publishes a draft opinion that would overturn Roe"
 date: "2022-05-02T23:10:00+08:00"
 categories: [news]
 description: "A ninety-eight page draft written by Justice Samuel Alito and circulated in February reached a newsroom on the evening of 2 May, and by the next afternoon the chief justice had confirmed it was real and ordered an investigation into who let it out."

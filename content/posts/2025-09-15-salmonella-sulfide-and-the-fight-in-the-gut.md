@@ -1,6 +1,6 @@
 ---
 slug: "salmonella-sulfide-and-the-fight-in-the-gut"
-title: "Salmonella's sulfide, and the fight in the gut"
+title: "A gut bacterium's sulfide, and the fight in the gut"
 date: "2025-09-15T09:40:00+08:00"
 categories: [science]
 description: "A study in *PNAS* finds that *Salmonella* uses hydrogen sulfide to hold its ground against *E. coli* in the anaerobic reaches of the gut, turning a waste product into a weapon of competition."

@@ -1,6 +1,6 @@
 ---
 slug: "sean-bakers-anora-wins-the-palme-dor-at-the-cannes-film-festival"
-title: "Sean Baker's Anora wins the Palme d'Or at the Cannes Film Festival"
+title: "Sean Baker's drama wins the Palme d'Or at the Cannes Film Festival"
 date: "2024-05-26T10:50:00+08:00"
 categories: [culture]
 description: "Sean Baker's Anora won the Palme d'Or at the 77th Cannes Film Festival, making him the first American director to take the prize since 2011, while Emilia Pérez took two acting awards and George Lucas received an honorary Palme."

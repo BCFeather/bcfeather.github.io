@@ -1,6 +1,6 @@
 ---
 slug: "a-yxf-motif-lets-ctcf-and-mcm3-shield-sister-chromatid-cohesion-from-wapl"
-title: "A YxF motif lets CTCF and MCM3 shield sister-chromatid cohesion from WAPL"
+title: "A short conserved motif lets two chromosome proteins shield sister-chromatid cohesion from the release factor"
 date: "2027-01-02T09:20:00+08:00"
 categories: [science]
 description: "Two papers in *Nature* on 16 December map the two contacts by which the release factor *WAPL* opens cohesin, and show that *CTCF* and the replication subunit *MCM3* occupy one of those surfaces with matching YxF motifs to keep sister chromatids aligned."

@@ -1,6 +1,6 @@
 ---
 slug: "enamel-from-six-chinese-teeth-ties-homo-erectus-to-modern-genes"
-title: "Enamel from six Chinese teeth ties Homo erectus to genes modern people carry"
+title: "Enamel from six Chinese teeth ties an early hominin to genes modern people carry"
 date: "2026-05-14T10:03:00+08:00"
 categories: [science]
 description: "Proteins washed out of 400,000-year-old teeth from three sites in China carry a variant previously thought to belong to Denisovans, suggesting gene flow out of *Homo erectus* into later humans."

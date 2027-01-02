@@ -1,6 +1,6 @@
 ---
 slug: "pan-kras-inhibitor-binds-both-states-and-degrader-built-on-it"
-title: "Pan-KRAS inhibitor binds both states, and a degrader built on it follows"
+title: "A switch-II inhibitor binds both nucleotide states, and a degrader built on it follows"
 date: "2025-08-07T14:10:00+08:00"
 categories: [science]
 description: "Two compounds from one chemical series engage KRAS whether it carries GTP or GDP, and the second removes the protein outright, including in cells that resist covalent inhibitors."

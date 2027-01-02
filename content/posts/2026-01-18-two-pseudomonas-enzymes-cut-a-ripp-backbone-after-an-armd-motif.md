@@ -1,6 +1,6 @@
 ---
 slug: "two-pseudomonas-enzymes-cut-a-ripp-backbone-after-an-armd-motif"
-title: "Two Pseudomonas enzymes cut a RiPP backbone after an ARMD motif"
+title: "Two bacterial enzymes cut a RiPP backbone after an ARMD motif"
 date: "2026-01-18T14:08:00+08:00"
 categories: [science]
 description: "Two α-ketoglutarate-dependent HEXXH enzymes hydroxylate consecutive glutamines and cleave the peptide backbone after a C-terminal ARMD motif, *JACS* reports."

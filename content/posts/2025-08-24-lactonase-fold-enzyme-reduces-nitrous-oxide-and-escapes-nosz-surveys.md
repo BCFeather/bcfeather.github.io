@@ -1,6 +1,6 @@
 ---
 slug: "lactonase-fold-enzyme-reduces-nitrous-oxide-and-escapes-nosz-surveys"
-title: "A lactonase-fold enzyme reduces nitrous oxide and escapes the nosZ surveys"
+title: "A lactonase-fold enzyme reduces nitrous oxide and escapes the canonical reductase surveys"
 date: "2025-08-24T09:20:00+08:00"
 categories: [science]
 description: "A lactonase-type protein that reduces nitrous oxide to dinitrogen has been found in bacteria, a family distinct in sequence from the canonical reductases yet sharing their three-dimensional architecture."

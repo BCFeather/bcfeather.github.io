@@ -1,6 +1,6 @@
 ---
 slug: "p53-xenopus-hybrid-inviability"
-title: "P53 activation helps explain why Xenopus hybrids die before gastrulation"
+title: "P53 activation helps explain why clawed-frog hybrids die before gastrulation"
 date: "2023-05-24T13:40:00+08:00"
 categories: [science]
 description: "Crosses between two *Xenopus* species lose paternal chromosomes and activate the tumour suppressor P53 at the late blastula stage, and blocking P53 rescues early hybrid lethality, the study shows in *PNAS*."

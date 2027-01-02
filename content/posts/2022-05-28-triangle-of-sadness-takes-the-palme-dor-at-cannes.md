@@ -1,6 +1,6 @@
 ---
 slug: "triangle-of-sadness-takes-the-palme-dor-at-cannes"
-title: "Triangle of Sadness takes the Palme d'Or at Cannes"
+title: "A luxury-cruise satire takes the Palme d'Or at Cannes"
 date: "2022-05-28T23:40:00+08:00"
 categories: [culture]
 description: "Ruben Östlund's satire of a luxury cruise, its passengers and the crew who serve them won the top prize at the seventy-fifth festival on 28 May, a second Palme for a director whose films have made a habit of humiliating the comfortable."

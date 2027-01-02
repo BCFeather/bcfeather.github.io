@@ -1,6 +1,6 @@
 ---
 slug: "everything-everywhere-wins-seven-oscars"
-title: "Everything Everywhere wins seven Oscars"
+title: "A film wins seven Oscars"
 date: "2023-03-12T09:20:00+08:00"
 categories: [culture]
 description: "The film took best picture, director and three acting awards, and the ceremony ran long with a single host."

@@ -1,6 +1,6 @@
 ---
 slug: "bangaranga-won-eurovision-because-a-chorus-needs-no-dictionary"
-title: "Bangaranga won Eurovision because a chorus needs no dictionary"
+title: "Bulgaria won Eurovision with a chorus built on a made-up word"
 date: "2026-05-31T09:40:00+08:00"
 categories: [essay]
 description: "Bulgaria's winning entry set a made-up word to a dance-hall beat, and the televote rewarded it more heavily than the juries did, which is what a chorus is for."

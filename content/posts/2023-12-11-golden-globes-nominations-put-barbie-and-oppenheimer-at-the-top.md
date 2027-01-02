@@ -1,6 +1,6 @@
 ---
 slug: "golden-globes-nominations-put-barbie-and-oppenheimer-at-the-top"
-title: "Golden Globes nominations put Barbie and Oppenheimer at the top"
+title: "Golden Globes nominations put two films at the top"
 date: "2023-12-11T09:20:00+08:00"
 categories: [culture]
 description: "The two films took nine and eight nominations, and the ceremony returns in January after a year of the disputes over the awards body."

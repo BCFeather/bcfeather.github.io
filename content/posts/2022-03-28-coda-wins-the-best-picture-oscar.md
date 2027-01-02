@@ -1,6 +1,6 @@
 ---
 slug: "coda-wins-the-best-picture-oscar"
-title: "CODA wins the best picture Oscar"
+title: "A sign-language family drama wins the best picture Oscar"
 date: "2022-03-28T09:20:00+08:00"
 categories: [culture]
 description: "The ceremony on 27 March gave the top prize to a streamer for the first time."

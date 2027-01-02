@@ -1,6 +1,6 @@
 ---
 slug: "a-brassica-pan-genome-shows-structural-variants-pushing-expression-both-ways"
-title: "A Brassica pan-genome shows structural variants pushing expression both ways"
+title: "A cabbage-family pan-genome shows structural variants pushing expression both ways"
 date: "2024-02-14T11:25:00+08:00"
 categories: [science]
 description: "Twenty-seven chromosome-level assemblies spanning the morphotypes of *Brassica oleracea* and a graphic pan-genome of 704 accessions show structural variants both suppressing expression through methylation and raising it where they carry transcription factor binding sites, the authors report in *Nature Genetics*."

@@ -1,6 +1,6 @@
 ---
 slug: "beyonce-releases-renaissance-as-the-first-act-of-a-three-part-project"
-title: "Beyoncé releases Renaissance as act one of a project built on house and ballroom records"
+title: "Beyoncé releases act one of a three-part project built on house and ballroom records"
 date: "2022-07-30T13:30:00+08:00"
 categories: [culture]
 description: "The sixteen-track album arrived two days after a leak, credits a long list of dance producers, and reached number one with the largest opening week of her career."

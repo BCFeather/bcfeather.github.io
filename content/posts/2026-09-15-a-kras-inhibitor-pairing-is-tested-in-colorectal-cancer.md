@@ -1,6 +1,6 @@
 ---
 slug: "a-kras-inhibitor-pairing-is-tested-in-colorectal-cancer"
-title: "KRAS inhibitor pairing is tested in colorectal cancer"
+title: "A cancer-driver inhibitor pairing is tested in colorectal cancer"
 date: "2026-09-15T09:20:00+08:00"
 categories: [science]
 description: "Ifebemtinib plus garsorasib produced responses in previously treated KRAS G12C colorectal cancer with manageable toxicity, though the randomized comparison missed statistical significance."

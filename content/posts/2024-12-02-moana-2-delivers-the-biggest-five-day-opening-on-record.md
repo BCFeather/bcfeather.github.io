@@ -1,6 +1,6 @@
 ---
 slug: "moana-2-delivers-the-biggest-five-day-opening-on-record"
-title: "Moana 2 delivers the biggest five-day opening on record"
+title: "An animated sequel delivers the biggest five-day opening on record"
 date: "2024-12-02T09:20:00+08:00"
 categories: [culture]
 description: "The animated sequel took 221 million dollars at home over the Thanksgiving holiday and 386 million worldwide, the largest debut any animated film has recorded."

@@ -1,6 +1,6 @@
 ---
 slug: "barbie-passes-a-billion-dollars-at-the-box-office"
-title: "Barbie passes a billion dollars at the box office"
+title: "A toy film passes a billion dollars at the box office"
 date: "2023-08-06T09:20:00+08:00"
 categories: [culture]
 description: "The film crossed the mark in 17 days, the fastest for the studio, and the director became the first woman working alone to reach it."

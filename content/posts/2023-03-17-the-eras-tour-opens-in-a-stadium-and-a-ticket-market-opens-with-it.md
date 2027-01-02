@@ -1,6 +1,6 @@
 ---
 slug: "the-eras-tour-opens-in-a-stadium-and-a-ticket-market-opens-with-it"
-title: "The Eras Tour opens in a stadium and a ticket market opens with it"
+title: "A 52-date stadium tour opens and a ticket market opens with it"
 date: "2023-03-17T23:15:00+08:00"
 categories: [culture]
 description: "Taylor Swift began a 52-date tour in Glendale on 17 March with a set of more than three hours, and the demand that broke a ticketing site in November had already made the tour a subject for a Senate hearing."

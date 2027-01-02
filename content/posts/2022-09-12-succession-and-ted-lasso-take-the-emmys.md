@@ -1,6 +1,6 @@
 ---
 slug: "succession-and-ted-lasso-take-the-emmys"
-title: "Succession and Ted Lasso take the Emmys"
+title: "Two series repeat their Emmy wins, and Zendaya takes a second acting award"
 date: "2022-09-12T09:20:00+08:00"
 categories: [culture]
 description: "The two series repeated their wins on 12 September, and Zendaya became the youngest person to take two acting awards."

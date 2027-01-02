@@ -1,6 +1,6 @@
 ---
 slug: "barbie-and-oppenheimer-give-the-cinema-its-best-weekend-since-2020"
-title: "Barbie and Oppenheimer give the cinema its best weekend since 2020"
+title: "Two films open against each other and give the cinema its best weekend since 2020"
 date: "2023-07-24T21:20:00+08:00"
 categories: [culture]
 description: "Two films opened against each other and pulled a combined 244 million dollars from North America, with Barbie setting the record for a film directed by a woman."

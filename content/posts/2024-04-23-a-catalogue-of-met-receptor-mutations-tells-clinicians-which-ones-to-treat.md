@@ -1,6 +1,6 @@
 ---
 slug: "a-catalogue-of-met-receptor-mutations-tells-clinicians-which-ones-to-treat"
-title: "A catalogue of MET receptor mutations tells clinicians which ones to treat"
+title: "A catalogue of receptor mutations tells clinicians which lung cancers to treat"
 date: "2024-04-23T18:20:00+08:00"
 categories: [science]
 description: "MET inhibitors are approved for some lung cancers, and a systematic record of *MET* mutations classifies which variants respond and which do not."

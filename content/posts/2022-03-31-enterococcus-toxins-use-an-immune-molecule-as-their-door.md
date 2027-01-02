@@ -1,6 +1,6 @@
 ---
 slug: "enterococcus-toxins-use-an-immune-molecule-as-their-door"
-title: "Enterococcus toxins use an immune molecule as their door"
+title: "Gut commensal toxins use an immune molecule as their door"
 date: "2022-03-31T11:26:00+08:00"
 categories: [science]
 description: "A family of pore-forming toxins from *Enterococcus* species binds MHC class I molecules as their receptor, which explains how a gut commensal becomes a systemic pathogen."

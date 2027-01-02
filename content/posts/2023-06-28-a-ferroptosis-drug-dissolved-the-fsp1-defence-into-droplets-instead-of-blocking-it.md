@@ -1,6 +1,6 @@
 ---
 slug: "a-ferroptosis-drug-dissolved-the-fsp1-defence-into-droplets-instead-of-blocking-it"
-title: "A ferroptosis drug dissolved the FSP1 defence into droplets instead of blocking it"
+title: "A ferroptosis drug dissolved the defence protein into droplets instead of blocking it"
 date: "2023-06-28T11:03:00+08:00"
 categories: [science]
 description: "The compound icFSP1 triggers phase separation of FSP1 away from membranes rather than inhibiting its enzyme activity, and it slowed tumour growth in mice, *Nature* reports."

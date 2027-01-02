@@ -1,6 +1,6 @@
 ---
 slug: "succession-the-bear-and-beef-split-the-75th-primetime-emmys"
-title: "Succession, The Bear and Beef split the 75th Primetime Emmys"
+title: "Three series split the 75th Primetime Emmys after the Hollywood strikes"
 date: "2024-01-16T15:40:00+08:00"
 categories: [culture]
 description: "The ceremony delayed by the Hollywood strikes gave Succession and The Bear six awards each and Beef five, with the final season of Succession taking the drama series prize for a third time."

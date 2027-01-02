@@ -1,6 +1,6 @@
 ---
 slug: "nsd2-inhibition-re-silences-chromatin-that-kras-keeps-open"
-title: "NSD2 inhibition re-silences chromatin that KRAS keeps open"
+title: "Methyltransferase inhibition re-silences chromatin that a cancer driver keeps open"
 date: "2025-08-06T10:20:00+08:00"
 categories: [science]
 description: "Clinical-grade inhibitors of the methyltransferase NSD2 reverse the H3K36me2 mark that KRAS-driven tumours depend on, restoring silencing at loci the cancers had opened."

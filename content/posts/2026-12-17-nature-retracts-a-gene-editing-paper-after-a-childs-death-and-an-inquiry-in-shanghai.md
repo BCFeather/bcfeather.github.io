@@ -1,6 +1,6 @@
 ---
 slug: "nature-retracts-a-gene-editing-paper-after-a-childs-death-and-an-inquiry-in-shanghai"
-title: "Nature retracts a gene-editing paper after a child's death and an inquiry in Shanghai"
+title: "A gene-editing paper is retracted after a child's death and an inquiry in Shanghai"
 date: "2026-12-17T11:20:00+08:00"
 categories: [news]
 description: "The notice posted on 15 December cites data inconsistencies and problems with ethical approval for animal experiments, and several of the paper's authors disagree with the decision."

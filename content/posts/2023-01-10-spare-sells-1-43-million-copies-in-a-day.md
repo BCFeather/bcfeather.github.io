@@ -1,6 +1,6 @@
 ---
 slug: "spare-sells-1-43-million-copies-in-a-day"
-title: "Spare sells 1.43 million copies in a day"
+title: "Prince Harry's memoir sells 1.43 million copies in a day"
 date: "2023-01-10T18:20:00+08:00"
 categories: [culture]
 description: "Prince Harry's memoir sold 1.43 million copies in its first day across the United States, Britain and Canada, its publisher said, a figure that made it the fastest-selling nonfiction book it had released."

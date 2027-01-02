@@ -1,6 +1,6 @@
 ---
 slug: "the-sensor-that-turns-on-beta-lactam-resistance-in-staphylococcus"
-title: "The sensor that turns on beta-lactam resistance in Staphylococcus"
+title: "The sensor that turns on beta-lactam resistance in a common skin bacterium"
 date: "2023-01-29T09:15:00+08:00"
 categories: [science]
 description: "Cryo-electron microscopy structures of *BlaR1* show how the sensor protein passes a signal through the membrane to switch on beta-lactam resistance in *Staphylococcus aureus*."

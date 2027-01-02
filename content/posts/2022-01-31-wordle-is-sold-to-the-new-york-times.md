@@ -1,6 +1,6 @@
 ---
 slug: "wordle-is-sold-to-the-new-york-times"
-title: "Wordle sells for a low seven-figure sum and stays free to play"
+title: "A word game sells for a low seven-figure sum and stays free to play"
 date: "2022-01-31T09:20:00+08:00"
 categories: [culture]
 description: "*The New York Times* bought Wordle for a price in the low seven figures on 31 January and said the game would stay free."

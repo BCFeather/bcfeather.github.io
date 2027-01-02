@@ -1,6 +1,6 @@
 ---
 slug: "the-brutalist-and-emilia-perez-split-the-globes-as-shogun-sweeps-television"
-title: "The Brutalist and Emilia Perez split the Globes as Shogun sweeps television"
+title: "Two films split the Globes as one series sweeps television"
 date: "2025-01-05T23:30:00+08:00"
 categories: [culture]
 description: "The 82nd Golden Globe Awards gave the drama prize to *The Brutalist* and the comedy prize to *Emilia Pérez*, with the television awards going almost entirely to *Shōgun*."
